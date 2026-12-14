@@ -62,5 +62,266 @@
   ],
   "price_sar_m2": 260,
   "price_est": true
+ },
+ "MAT-MET-BLK-046": {
+  "type": "metal",
+  "subtype": "black powder-coated steel",
+  "name_en": "Black powder-coated steel",
+  "name_ar": "حديد مطلي بالبودرة أسود",
+  "src_dir": "_sources/ambientcg/Metal046A/2K",
+  "acg_id": "Metal046A",
+  "res": "2K",
+  "repeat_m": 0.5,
+  "tintable": true,
+  "bsdf": {},
+  "applies_to": [
+   "legs",
+   "frame",
+   "metal",
+   "base"
+  ],
+  "price_sar_m2": 380,
+  "price_est": true,
+  "repeat_estimated": true
+ },
+ "MAT-WOD-WAL-066": {
+  "type": "wood",
+  "subtype": "walnut, satin lacquer",
+  "name_en": "Walnut, satin lacquer",
+  "name_ar": "خشب الجوز بورنيش ساتان",
+  "src_dir": "_sources/ambientcg/Wood066/2K",
+  "acg_id": "Wood066",
+  "res": "2K",
+  "repeat_m": 0.4,
+  "tintable": true,
+  "bsdf": {},
+  "applies_to": [
+   "body",
+   "frame",
+   "door",
+   "drawer",
+   "panel",
+   "base",
+   "legs",
+   "top",
+   "wood"
+  ],
+  "price_sar_m2": 520,
+  "price_est": true
+ },
+ "MAT-STN-TRV-009": {
+  "type": "stone",
+  "subtype": "travertine, honed, filled",
+  "name_en": "Beige travertine, honed and filled",
+  "name_ar": "حجر ترافرتين بيج مصقول ومعبأ",
+  "src_dir": "_sources/derived/Travertine009Honed/2K",
+  "acg_id": "Travertine009",
+  "res": "2K",
+  "repeat_m": 1.2,
+  "tintable": true,
+  "bsdf": {},
+  "applies_to": [
+   "top",
+   "stone",
+   "base"
+  ],
+  "price_sar_m2": 650,
+  "price_est": true,
+  "derived": "Travertine009Honed"
+ },
+ "MAT-LEA-TAN-029": {
+  "type": "leather",
+  "subtype": "full-grain leather, cognac tan",
+  "name_en": "Full-grain leather, tan",
+  "name_ar": "جلد طبيعي كامل الحبيبات، لون عسلي",
+  "src_dir": "_sources/derived/Leather029Cognac/2K",
+  "acg_id": "Leather029",
+  "res": "2K",
+  "repeat_m": 0.45,
+  "tintable": true,
+  "bsdf": {},
+  "applies_to": [
+   "leather",
+   "fabric",
+   "cushion"
+  ],
+  "price_sar_m2": 420,
+  "price_est": true,
+  "derived": "Leather029Cognac"
+ },
+ "MAT-FAB-TER-085": {
+  "type": "fabric",
+  "subtype": "woven upholstery, terracotta",
+  "name_en": "Woven upholstery fabric, terracotta",
+  "name_ar": "قماش تنجيد منسوج، لون طيني",
+  "src_dir": "_sources/derived/Fabric085Terracotta/2K",
+  "acg_id": "Fabric085",
+  "res": "2K",
+  "repeat_m": 0.3,
+  "tintable": true,
+  "bsdf": {
+   "Sheen Weight": 0.15
+  },
+  "applies_to": [
+   "fabric",
+   "cushion",
+   "shade"
+  ],
+  "price_sar_m2": 120,
+  "price_est": true,
+  "derived": "Fabric085Terracotta"
+ },
+ "MAT-CER-WHT-001": {
+  "type": "ceramic",
+  "subtype": "glazed ceramic, white",
+  "name_en": "Glazed ceramic, gloss white",
+  "name_ar": "سيراميك مزجج أبيض لامع",
+  "src_dir": "_sources/ambientcg/Porcelain001/2K",
+  "acg_id": "Porcelain001",
+  "res": "2K",
+  "repeat_m": 0.5,
+  "tintable": true,
+  "bsdf": {},
+  "applies_to": [
+   "base",
+   "body",
+   "pot"
+  ],
+  "price_sar_m2": 300,
+  "price_est": true,
+  "repeat_estimated": true
+ },
+ "MAT-PLS-LIM-001": {
+  "type": "plaster",
+  "subtype": "lime plaster, smooth",
+  "name_en": "Smooth lime plaster, off-white",
+  "name_ar": "لياسة جيرية ناعمة، أبيض مكسور",
+  "src_dir": "_sources/ambientcg/Plaster001/2K",
+  "acg_id": "Plaster001",
+  "res": "2K",
+  "repeat_m": 1.0,
+  "tintable": true,
+  "bsdf": {},
+  "applies_to": [
+   "panel"
+  ],
+  "price_sar_m2": 140,
+  "price_est": true,
+  "repeat_estimated": true
+ },
+ "MAT-GLS-CLR-001": {
+  "type": "glass",
+  "subtype": "clear float glass",
+  "name_en": "Clear glass",
+  "name_ar": "زجاج شفاف",
+  "src_dir": "_sources/owned/GlassClear001/2K",
+  "acg_id": null,
+  "owned_id": "GlassClear001",
+  "res": "2K",
+  "repeat_m": 0.5,
+  "tintable": false,
+  "bsdf": {
+   "Transmission Weight": 1.0,
+   "IOR": 1.5,
+   "Roughness": 0.03
+  },
+  "applies_to": [
+   "glass"
+  ],
+  "price_sar_m2": 260,
+  "price_est": true
+ },
+ "MAT-GLS-OPL-001": {
+  "type": "glass",
+  "subtype": "opal glass",
+  "name_en": "Opal (frosted white) glass",
+  "name_ar": "زجاج أوبال أبيض مصنفر",
+  "src_dir": "_sources/owned/GlassOpal001/2K",
+  "acg_id": null,
+  "owned_id": "GlassOpal001",
+  "res": "2K",
+  "repeat_m": 0.5,
+  "tintable": false,
+  "bsdf": {
+   "Transmission Weight": 0.6,
+   "IOR": 1.5,
+   "Roughness": 0.35
+  },
+  "applies_to": [
+   "glass",
+   "shade"
+  ],
+  "price_sar_m2": 320,
+  "price_est": true
+ },
+ "MAT-LGT-BLB-001": {
+  "type": "light",
+  "subtype": "lamp bulb, warm white 2700 K",
+  "name_en": "Lamp bulb, warm white (2700 K)",
+  "name_ar": "مصباح أبيض دافئ 2700 كلفن",
+  "src_dir": "_sources/owned/BulbWarm001/2K",
+  "acg_id": null,
+  "owned_id": "BulbWarm001",
+  "res": "2K",
+  "repeat_m": 0.5,
+  "tintable": false,
+  "bsdf": {
+   "Emission Color": [
+    1.0,
+    0.8,
+    0.55,
+    1.0
+   ],
+   "Emission Strength": 6.0
+  },
+  "applies_to": [
+   "bulb"
+  ],
+  "price_sar_m2": 0,
+  "price_est": true
+ },
+ "MAT-TEX-SAD-001": {
+  "type": "textile",
+  "subtype": "Sadu-style flat-weave wool rug design",
+  "name_en": "Sadu-style flat-weave rug design (2.0 x 3.0 m)",
+  "name_ar": "تصميم سجاد سدو منسوج مسطح (2.0 × 3.0 م)",
+  "src_dir": "_sources/owned/SaduRug001/2K",
+  "acg_id": null,
+  "owned_id": "SaduRug001",
+  "res": "2K",
+  "repeat_m": 3.0,
+  "tintable": false,
+  "bsdf": {},
+  "applies_to": [
+   "fabric"
+  ],
+  "price_sar_m2": 0,
+  "price_est": true,
+  "repeat_xy": [
+   2.0,
+   3.0
+  ]
+ },
+ "MAT-MET-BRS-007": {
+  "type": "metal",
+  "subtype": "aged brass, satin, lightly hammered",
+  "name_en": "Aged brass, satin finish",
+  "name_ar": "نحاس أصفر معتّق بلمسة ساتان",
+  "src_dir": "_sources/derived/Metal007Aged/2K",
+  "acg_id": "Metal007",
+  "res": "2K",
+  "repeat_m": 0.5,
+  "tintable": true,
+  "bsdf": {},
+  "applies_to": [
+   "metal",
+   "handle",
+   "legs",
+   "frame"
+  ],
+  "price_sar_m2": 900,
+  "price_est": true,
+  "repeat_estimated": true,
+  "derived": "Metal007Aged"
  }
 }

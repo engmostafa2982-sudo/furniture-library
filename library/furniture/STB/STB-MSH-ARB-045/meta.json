@@ -1,0 +1,51 @@
+{
+ "code": "STB-MSH-ARB-045",
+ "dims_m": [
+  0.46,
+  0.46,
+  0.5
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "body",
+  "top"
+ ],
+ "full_tris": 15272,
+ "web_tris": 15272,
+ "web_bytes": 543812,
+ "web_tex_px": 1024,
+ "web_draco": true,
+ "textures": [
+  "STB-MSH-ARB-045_Travertine009Honed_Color_2k.jpg",
+  "STB-MSH-ARB-045_Travertine009Honed_NormalGL_2k.jpg",
+  "STB-MSH-ARB-045_Travertine009Honed_Roughness_2k.jpg",
+  "STB-MSH-ARB-045_Wood066_Color_2k.jpg",
+  "STB-MSH-ARB-045_Wood066_NormalGL_2k.jpg",
+  "STB-MSH-ARB-045_Wood066_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/arabic.py, lattice_side_table)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/STB/STB-MSH-ARB-045/STB-MSH-ARB-045.blend",
+  "glb": "library/furniture/STB/STB-MSH-ARB-045/STB-MSH-ARB-045.glb",
+  "web_glb": "library/furniture/STB/STB-MSH-ARB-045/STB-MSH-ARB-045_web.glb",
+  "plan_svg": "library/furniture/STB/STB-MSH-ARB-045/STB-MSH-ARB-045_plan.svg",
+  "ifc": "library/furniture/STB/STB-MSH-ARB-045/STB-MSH-ARB-045.ifc",
+  "thumb": "library/furniture/STB/STB-MSH-ARB-045/STB-MSH-ARB-045_thumb.png",
+  "textures": "library/furniture/STB/STB-MSH-ARB-045/textures/"
+ },
+ "build_log": [
+  "   0.3s geometry ok dims=[0.46, 0.46, 0.5] faces=11632 slots=['body', 'top']",
+  "   0.3s seat height None",
+  "   1.2s blend + full glb ok, textures=6",
+  "   4.0s plan svg ok",
+  "   4.2s ifc ok",
+  "  95.1s thumbnail ok",
+  "  98.4s web glb 0.54 MB, tex 1024px q80, tris 15272, draco=True"
+ ]
+}

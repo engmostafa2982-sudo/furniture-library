@@ -1,0 +1,54 @@
+{
+ "code": "CTB-GEO-ARB-120",
+ "dims_m": [
+  1.1991,
+  1.1997,
+  0.3692
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "base",
+  "wood"
+ ],
+ "full_tris": 13641,
+ "web_tris": 13641,
+ "web_bytes": 423864,
+ "web_tex_px": 1024,
+ "web_draco": true,
+ "textures": [
+  "CTB-GEO-ARB-120_modern_coffee_table_02_base_diff_4k.jpg",
+  "CTB-GEO-ARB-120_modern_coffee_table_02_base_nor_gl_4k.jpg",
+  "CTB-GEO-ARB-120_modern_coffee_table_02_base_rough_4k.jpg",
+  "CTB-GEO-ARB-120_modern_coffee_table_02_wood_diff_4k.jpg",
+  "CTB-GEO-ARB-120_modern_coffee_table_02_wood_nor_gl_4k.jpg",
+  "CTB-GEO-ARB-120_modern_coffee_table_02_wood_rough_4k.jpg"
+ ],
+ "texture_res": "4k",
+ "licence": {
+  "source": "Poly Haven: Modern Coffee Table 02 (modern_coffee_table_02)",
+  "licence": "CC0 1.0 Universal (public domain dedication)",
+  "licence_url": "https://polyhaven.com/license",
+  "source_url": "https://polyhaven.com/a/modern_coffee_table_02",
+  "author": "Amin"
+ },
+ "files": {
+  "blend": "library/furniture/CTB/CTB-GEO-ARB-120/CTB-GEO-ARB-120.blend",
+  "glb": "library/furniture/CTB/CTB-GEO-ARB-120/CTB-GEO-ARB-120.glb",
+  "web_glb": "library/furniture/CTB/CTB-GEO-ARB-120/CTB-GEO-ARB-120_web.glb",
+  "plan_svg": "library/furniture/CTB/CTB-GEO-ARB-120/CTB-GEO-ARB-120_plan.svg",
+  "ifc": "library/furniture/CTB/CTB-GEO-ARB-120/CTB-GEO-ARB-120.ifc",
+  "thumb": "library/furniture/CTB/CTB-GEO-ARB-120/CTB-GEO-ARB-120_thumb.png",
+  "textures": "library/furniture/CTB/CTB-GEO-ARB-120/textures/"
+ },
+ "build_log": [
+  "cleanup: 11 degenerate/duplicate faces removed (4 duplicates)",
+  "cleanup: 8 loose vertices removed",
+  "   0.4s geometry ok dims=[1.1991, 1.1997, 0.3692] faces=13634 slots=['base', 'wood']",
+  "   0.4s seat height None",
+  "   3.1s blend + full glb ok, textures=6",
+  "   6.6s plan svg ok",
+  "   6.9s ifc ok",
+  "  71.5s thumbnail ok",
+  "  76.1s web glb 0.42 MB, tex 1024px q80, tris 13641, draco=True"
+ ]
+}

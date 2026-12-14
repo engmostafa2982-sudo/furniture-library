@@ -1,7 +1,7 @@
 """Sample-room render: places library items (appended from their .blend files, untouched)
 in a simple living room and renders with Cycles.
 Usage: python3 tools/render_room.py <layout.json> <out.png> [samples] [res_x]
-layout.json: {"room":{"w":5.0,"d":4.2,"h":2.9}, "items":[{"code":..,"blend":..,"x":..,"y":..,"rot":deg}],
+layout.json: {"room":{"w":5.0,"d":4.2,"h":2.9}, "items":[{"code":..,"blend":..,"x":..,"y":..,"z":0,"rot":deg}],
               "camera":{"loc":[x,y,z],"target":[x,y,z],"lens":24}}"""
 import sys, os, json, math
 HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE)
@@ -82,7 +82,7 @@ for it in L["items"]:
     with bpy.data.libraries.load(path, link=False) as (src, dst):
         dst.objects = [n for n in src.objects if n == it["code"]]
     o = dst.objects[0]; sc.collection.objects.link(o)
-    o.location = (it["x"], it["y"], 0); o.rotation_euler = (0, 0, math.radians(it.get("rot", 0)))
+    o.location = (it["x"], it["y"], it.get("z", 0)); o.rotation_euler = (0, 0, math.radians(it.get("rot", 0)))
 
 cam = bpy.data.objects.new("cam", bpy.data.cameras.new("cam")); sc.collection.objects.link(cam); sc.camera = cam
 c = L["camera"]; cam.location = c["loc"]; cam.data.lens = c.get("lens", 24)

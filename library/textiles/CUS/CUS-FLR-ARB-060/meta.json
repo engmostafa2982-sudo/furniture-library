@@ -1,0 +1,47 @@
+{
+ "code": "CUS-FLR-ARB-060",
+ "dims_m": [
+  0.624,
+  0.624,
+  0.1959
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "fabric"
+ ],
+ "full_tris": 25500,
+ "web_tris": 25500,
+ "web_bytes": 608456,
+ "web_tex_px": 1024,
+ "web_draco": true,
+ "textures": [
+  "CUS-FLR-ARB-060_Fabric085Terracotta_Color_2k.jpg",
+  "CUS-FLR-ARB-060_Fabric085Terracotta_NormalGL_2k.jpg",
+  "CUS-FLR-ARB-060_Fabric085Terracotta_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/arabic.py, floor_cushion)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/textiles/CUS/CUS-FLR-ARB-060/CUS-FLR-ARB-060.blend",
+  "glb": "library/textiles/CUS/CUS-FLR-ARB-060/CUS-FLR-ARB-060.glb",
+  "web_glb": "library/textiles/CUS/CUS-FLR-ARB-060/CUS-FLR-ARB-060_web.glb",
+  "plan_svg": "library/textiles/CUS/CUS-FLR-ARB-060/CUS-FLR-ARB-060_plan.svg",
+  "ifc": "library/textiles/CUS/CUS-FLR-ARB-060/CUS-FLR-ARB-060.ifc",
+  "thumb": "library/textiles/CUS/CUS-FLR-ARB-060/CUS-FLR-ARB-060_thumb.png",
+  "textures": "library/textiles/CUS/CUS-FLR-ARB-060/textures/"
+ },
+ "build_log": [
+  "   0.2s geometry ok dims=[0.624, 0.624, 0.1959] faces=13266 slots=['fabric']",
+  "   0.2s seat height None",
+  "   0.7s blend + full glb ok, textures=3",
+  "   7.8s plan svg ok",
+  "   8.2s ifc ok",
+  "  71.2s thumbnail ok",
+  "  73.1s web glb 0.61 MB, tex 1024px q80, tris 25500, draco=True"
+ ]
+}

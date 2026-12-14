@@ -1,0 +1,52 @@
+{
+ "code": "SOF-3-ARB-260",
+ "dims_m": [
+  2.5997,
+  0.9809,
+  0.743
+ ],
+ "seat_height_m": 0.43,
+ "slots": [
+  "fabric",
+  "cushion",
+  "base"
+ ],
+ "full_tris": 66656,
+ "web_tris": 24000,
+ "web_bytes": 930476,
+ "web_tex_px": 512,
+ "web_draco": false,
+ "textures": [
+  "SOF-3-ARB-260_Fabric066_Color_2k.jpg",
+  "SOF-3-ARB-260_Fabric066_NormalGL_2k.jpg",
+  "SOF-3-ARB-260_Fabric066_Roughness_2k.jpg",
+  "SOF-3-ARB-260_Wood066_Color_2k.jpg",
+  "SOF-3-ARB-260_Wood066_NormalGL_2k.jpg",
+  "SOF-3-ARB-260_Wood066_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/arabic.py, sofa_plinth)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/SOF/SOF-3-ARB-260/SOF-3-ARB-260.blend",
+  "glb": "library/furniture/SOF/SOF-3-ARB-260/SOF-3-ARB-260.glb",
+  "web_glb": "library/furniture/SOF/SOF-3-ARB-260/SOF-3-ARB-260_web.glb",
+  "plan_svg": "library/furniture/SOF/SOF-3-ARB-260/SOF-3-ARB-260_plan.svg",
+  "ifc": "library/furniture/SOF/SOF-3-ARB-260/SOF-3-ARB-260.ifc",
+  "thumb": "library/furniture/SOF/SOF-3-ARB-260/SOF-3-ARB-260_thumb.png",
+  "textures": "library/furniture/SOF/SOF-3-ARB-260/textures/"
+ },
+ "build_log": [
+  "   0.4s geometry ok dims=[2.5997, 0.9809, 0.743] faces=34508 slots=['fabric', 'cushion', 'base']",
+  "   0.4s seat height 0.43",
+  "   2.1s blend + full glb ok, textures=6",
+  "  12.4s plan svg ok",
+  "  12.7s ifc ok",
+  "  85.3s thumbnail ok",
+  "  91.5s web glb 0.93 MB, tex 512px q75, tris 24000, draco=False"
+ ]
+}

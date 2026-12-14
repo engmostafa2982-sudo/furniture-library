@@ -73,8 +73,11 @@ for code, m in M.items():
                   "base_colour_hex": base, "tintable": m["tintable"], "repeat_m": m["repeat_m"],
                   "texture_res": m["res"], "texture_files": files, "applies_to": m["applies_to"],
                   "price_sar_m2": m["price_sar_m2"], "price_estimated": m["price_est"],
-                  "source": f"ambientCG {m['acg_id']}", "source_url": src["source_url"], "licence": src["license"],
-                  "licence_url": src["license_url"], "status": "approved" if src["dimensionX_cm"] else "needs_review"})
+                  "source": (f"ambientCG {m['acg_id']}" + (f" (adjusted: {src.get('adjustment')})" if m.get("derived") else "")) if m.get("acg_id") else f"Made for this library ({src.get('generator')}, {m.get('owned_id')})",
+                  "source_url": src["source_url"], "licence": src["license"],
+                  "licence_url": src["license_url"],
+                  # approved only when the real-world repeat size is sourced, not estimated
+                  "status": "approved" if src["dimensionX_cm"] and not m.get("repeat_estimated") else "needs_review"})
 json.dump(mrows, open(os.path.join(ROOT, "catalogue", "materials.json"), "w"), indent=1, ensure_ascii=False)
 with open(os.path.join(ROOT, "catalogue", "materials.csv"), "w", newline="", encoding="utf-8-sig") as fh:
     flatm = [{**r, "texture_files": "|".join(r["texture_files"]), "applies_to": "|".join(r["applies_to"])} for r in mrows]

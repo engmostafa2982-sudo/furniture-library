@@ -1,0 +1,51 @@
+{
+ "code": "ART-GEO-ARB-090",
+ "dims_m": [
+  0.9,
+  0.045,
+  0.9
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "panel",
+  "wood"
+ ],
+ "full_tris": 9148,
+ "web_tris": 9148,
+ "web_bytes": 674288,
+ "web_tex_px": 1024,
+ "web_draco": true,
+ "textures": [
+  "ART-GEO-ARB-090_Plaster001_Color_2k.jpg",
+  "ART-GEO-ARB-090_Plaster001_NormalGL_2k.jpg",
+  "ART-GEO-ARB-090_Plaster001_Roughness_2k.jpg",
+  "ART-GEO-ARB-090_Wood066_Color_2k.jpg",
+  "ART-GEO-ARB-090_Wood066_NormalGL_2k.jpg",
+  "ART-GEO-ARB-090_Wood066_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/arabic.py, wall_art)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/decor/ART/ART-GEO-ARB-090/ART-GEO-ARB-090.blend",
+  "glb": "library/decor/ART/ART-GEO-ARB-090/ART-GEO-ARB-090.glb",
+  "web_glb": "library/decor/ART/ART-GEO-ARB-090/ART-GEO-ARB-090_web.glb",
+  "plan_svg": "library/decor/ART/ART-GEO-ARB-090/ART-GEO-ARB-090_plan.svg",
+  "ifc": "library/decor/ART/ART-GEO-ARB-090/ART-GEO-ARB-090.ifc",
+  "thumb": "library/decor/ART/ART-GEO-ARB-090/ART-GEO-ARB-090_thumb.png",
+  "textures": "library/decor/ART/ART-GEO-ARB-090/textures/"
+ },
+ "build_log": [
+  "   0.1s geometry ok dims=[0.9, 0.045, 0.9] faces=5758 slots=['panel', 'wood']",
+  "   0.1s seat height None",
+  "   1.1s blend + full glb ok, textures=6",
+  "   2.4s plan svg ok",
+  "   2.6s ifc ok",
+  "  81.3s thumbnail ok",
+  "  84.6s web glb 0.67 MB, tex 1024px q80, tris 9148, draco=True"
+ ]
+}

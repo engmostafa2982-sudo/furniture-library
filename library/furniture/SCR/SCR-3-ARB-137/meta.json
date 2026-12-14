@@ -1,0 +1,53 @@
+{
+ "code": "SCR-3-ARB-137",
+ "dims_m": [
+  1.3778,
+  0.2737,
+  1.8
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "panel",
+  "metal"
+ ],
+ "full_tris": 66572,
+ "web_tris": 66572,
+ "web_bytes": 889416,
+ "web_tex_px": 1024,
+ "web_draco": true,
+ "textures": [
+  "SCR-3-ARB-137_Metal007Aged_Color_2k.jpg",
+  "SCR-3-ARB-137_Metal007Aged_Metalness_2k.jpg",
+  "SCR-3-ARB-137_Metal007Aged_NormalGL_2k.jpg",
+  "SCR-3-ARB-137_Metal007Aged_Roughness_2k.jpg",
+  "SCR-3-ARB-137_Wood066_Color_2k.jpg",
+  "SCR-3-ARB-137_Wood066_NormalGL_2k.jpg",
+  "SCR-3-ARB-137_Wood066_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/arabic.py, screen3)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/SCR/SCR-3-ARB-137/SCR-3-ARB-137.blend",
+  "glb": "library/furniture/SCR/SCR-3-ARB-137/SCR-3-ARB-137.glb",
+  "web_glb": "library/furniture/SCR/SCR-3-ARB-137/SCR-3-ARB-137_web.glb",
+  "plan_svg": "library/furniture/SCR/SCR-3-ARB-137/SCR-3-ARB-137_plan.svg",
+  "ifc": "library/furniture/SCR/SCR-3-ARB-137/SCR-3-ARB-137.ifc",
+  "thumb": "library/furniture/SCR/SCR-3-ARB-137/SCR-3-ARB-137_thumb.png",
+  "textures": "library/furniture/SCR/SCR-3-ARB-137/textures/"
+ },
+ "build_log": [
+  "cleanup: 9 degenerate faces dissolved",
+  "   0.6s geometry ok dims=[1.3778, 0.2737, 1.8] faces=42115 slots=['panel', 'metal']",
+  "   0.6s seat height None",
+  "   1.7s blend + full glb ok, textures=7",
+  "  10.1s plan svg ok",
+  "  10.4s ifc ok",
+  "  85.5s thumbnail ok",
+  "  89.4s web glb 0.89 MB, tex 1024px q80, tris 66572, draco=True"
+ ]
+}

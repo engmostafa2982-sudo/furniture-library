@@ -1,21 +1,61 @@
 # Licence register
 
-Every asset below is cleared for commercial use in client deliverables (rendered images and model files handed to clients). No purchases were made and no licence terms were accepted on your behalf: CC0 assets need no acceptance.
+Every asset below is cleared for commercial use in client deliverables (rendered images and model files handed to clients). No purchases were made and no licence terms were accepted on your behalf: CC0 assets need no acceptance. Items with status `rejected` failed the automated check and must not be used, although their licence is clear.
 
 ## Models
 
-| Code | Source | Author | Licence | Source URL |
-|---|---|---|---|---|
-| SOF-3-STR-230 | Procedural (this library, tools/procedural/sofa_straight.py) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
-| SOF-2-CLS-157 | Poly Haven: Sofa 01 (Sofa_01) | Kirill Sannikov | CC0 1.0 Universal (public domain dedication) | https://polyhaven.com/a/Sofa_01 |
-| ARM-STD-CLS-085 | Poly Haven: Arm Chair 01 (ArmChair_01) | Kirill Sannikov | CC0 1.0 Universal (public domain dedication) | https://polyhaven.com/a/ArmChair_01 |
-| ARM-LNG-STR-082 | Poly Haven: Modern Arm Chair 01 (modern_arm_chair_01) | Vibrant Nordic | CC0 1.0 Universal (public domain dedication) | https://polyhaven.com/a/modern_arm_chair_01 |
-| POF-REC-STR-088 | Poly Haven: Ottoman 01 (Ottoman_01) | Caspian Fortune | CC0 1.0 Universal (public domain dedication) | https://polyhaven.com/a/Ottoman_01 |
-| CTB-RND-CRV-130 | Poly Haven: Coffee Table Round 01 (coffee_table_round_01) | Ulan Cabanilla | CC0 1.0 Universal (public domain dedication) | https://polyhaven.com/a/coffee_table_round_01 |
-| CTB-REC-STR-120 | Poly Haven: Modern Coffee Table 01 (modern_coffee_table_01) | Amin | CC0 1.0 Universal (public domain dedication) | https://polyhaven.com/a/modern_coffee_table_01 |
-| STB-REC-STR-055 | Poly Haven: Side Table 01 (side_table_01) | James Ray Cock | CC0 1.0 Universal (public domain dedication) | https://polyhaven.com/a/side_table_01 |
-| TVU-LOW-STR-244 | Poly Haven: Modern Wooden Cabinet (modern_wooden_cabinet) | Patrik Pangerl | CC0 1.0 Universal (public domain dedication) | https://polyhaven.com/a/modern_wooden_cabinet |
-| BKC-CUB-STR-108 | Poly Haven: Wooden Display Shelves 01 (wooden_display_shelves_01) | James Ray Cock | CC0 1.0 Universal (public domain dedication) | https://polyhaven.com/a/wooden_display_shelves_01 |
+| Code | Status | Source | Author | Licence | Source URL |
+|---|---|---|---|---|---|
+| SOF-3-STR-230 | needs_review | Procedural (this library, tools/procedural/sofa_straight.py) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| SOF-2-CLS-157 | approved | Poly Haven: Sofa 01 (Sofa_01) | Kirill Sannikov | CC0 1.0 Universal (public domain dedication) | https://polyhaven.com/a/Sofa_01 |
+| ARM-STD-CLS-085 | approved | Poly Haven: Arm Chair 01 (ArmChair_01) | Kirill Sannikov | CC0 1.0 Universal (public domain dedication) | https://polyhaven.com/a/ArmChair_01 |
+| ARM-LNG-STR-082 | needs_review | Poly Haven: Modern Arm Chair 01 (modern_arm_chair_01) | Vibrant Nordic | CC0 1.0 Universal (public domain dedication) | https://polyhaven.com/a/modern_arm_chair_01 |
+| POF-REC-STR-088 | needs_review | Poly Haven: Ottoman 01 (Ottoman_01) | Caspian Fortune | CC0 1.0 Universal (public domain dedication) | https://polyhaven.com/a/Ottoman_01 |
+| CTB-RND-CRV-130 | approved | Poly Haven: Coffee Table Round 01 (coffee_table_round_01) | Ulan Cabanilla | CC0 1.0 Universal (public domain dedication) | https://polyhaven.com/a/coffee_table_round_01 |
+| CTB-REC-STR-120 | approved | Poly Haven: Modern Coffee Table 01 (modern_coffee_table_01) | Amin | CC0 1.0 Universal (public domain dedication) | https://polyhaven.com/a/modern_coffee_table_01 |
+| STB-REC-STR-055 | approved | Poly Haven: Side Table 01 (side_table_01) | James Ray Cock | CC0 1.0 Universal (public domain dedication) | https://polyhaven.com/a/side_table_01 |
+| TVU-LOW-STR-244 | approved | Poly Haven: Modern Wooden Cabinet (modern_wooden_cabinet) | Patrik Pangerl | CC0 1.0 Universal (public domain dedication) | https://polyhaven.com/a/modern_wooden_cabinet |
+| BKC-CUB-STR-108 | needs_review | Poly Haven: Wooden Display Shelves 01 (wooden_display_shelves_01) | James Ray Cock | CC0 1.0 Universal (public domain dedication) | https://polyhaven.com/a/wooden_display_shelves_01 |
+| MJL-3-ARB-240 | needs_review | Procedural (this library, tools/procedural/arabic.py, majlis) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| SOF-3-ARB-260 | needs_review | Procedural (this library, tools/procedural/arabic.py, sofa_plinth) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| POF-RND-ARB-055 | approved | Procedural (this library, tools/procedural/arabic.py, pouf_round) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| STB-TRY-ARB-070 | approved | Procedural (this library, tools/procedural/arabic.py, tray_table) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| SCR-3-ARB-137 | approved | Procedural (this library, tools/procedural/arabic.py, screen3) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| STB-MSH-ARB-045 | approved | Procedural (this library, tools/procedural/arabic.py, lattice_side_table) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| CNS-ARC-ARB-140 | approved | Procedural (this library, tools/procedural/arabic.py, console_arch) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| BKC-ARC-ARB-090 | approved | Procedural (this library, tools/procedural/arabic.py, bookcase_arch) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| TVU-MSH-ARB-220 | approved | Procedural (this library, tools/procedural/arabic.py, tv_lattice) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| CTB-OCT-ARB-110 | approved | Procedural (this library, tools/procedural/arabic.py, coffee_octagon) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| PND-LNT-ARB-030 | approved | Procedural (this library, tools/procedural/arabic.py, pendant_lantern) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| FLP-LNT-ARB-032 | approved | Procedural (this library, tools/procedural/arabic.py, floor_lantern) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| TLP-CER-ARB-040 | approved | Procedural (this library, tools/procedural/arabic.py, table_lamp) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| WSC-ARC-ARB-016 | needs_review | Procedural (this library, tools/procedural/arabic.py, wall_sconce) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| RUG-SAD-ARB-200 | approved | Procedural (this library, tools/procedural/arabic.py, rug) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| CUS-FLR-ARB-060 | approved | Procedural (this library, tools/procedural/arabic.py, floor_cushion) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| CUR-WAV-STR-140 | needs_review | Procedural (this library, tools/procedural/arabic.py, curtain) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| DEC-MBK-ARB-015 | approved | Procedural (this library, tools/procedural/arabic.py, mabkhara) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| DEC-DLH-ARB-022 | approved | Procedural (this library, tools/procedural/arabic.py, dallah) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| ART-GEO-ARB-090 | approved | Procedural (this library, tools/procedural/arabic.py, wall_art) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| CTB-GEO-ARB-120 | approved | Poly Haven: Modern Coffee Table 02 (modern_coffee_table_02) | Amin | CC0 1.0 Universal (public domain dedication) | https://polyhaven.com/a/modern_coffee_table_02 |
+| PND-LNT-CLS-058 | approved | Poly Haven: Lantern Chandelier 01 (lantern_chandelier_01) | Kirill Sannikov | CC0 1.0 Universal (public domain dedication) | https://polyhaven.com/a/lantern_chandelier_01 |
+| LNT-HNG-CLS-012 | approved | Poly Haven: Brass Diya Lantern (brass_diya_lantern) | Bhargav Kubal | CC0 1.0 Universal (public domain dedication) | https://polyhaven.com/a/brass_diya_lantern |
+| CDL-SET-CLS-105 | needs_review | Poly Haven: Brass Candleholders (brass_candleholders) | Tina | CC0 1.0 Universal (public domain dedication) | https://polyhaven.com/a/brass_candleholders |
+| VAS-BRS-CLS-023 | approved | Poly Haven: Brass Vase 01 (brass_vase_01) | Rico Cilliers | CC0 1.0 Universal (public domain dedication) | https://polyhaven.com/a/brass_vase_01 |
+| VAS-EWR-CLS-021 | approved | Poly Haven: Brass Vase 02 (brass_vase_02) | Rico Cilliers | CC0 1.0 Universal (public domain dedication) | https://polyhaven.com/a/brass_vase_02 |
+| VAS-BRS-CLS-008 | approved | Poly Haven: Brass Vase 03 (brass_vase_03) | Rico Cilliers | CC0 1.0 Universal (public domain dedication) | https://polyhaven.com/a/brass_vase_03 |
+| DEC-JAR-CLS-030 | approved | Poly Haven: Brass Pot 01 (brass_pot_01) | Rico Cilliers | CC0 1.0 Universal (public domain dedication) | https://polyhaven.com/a/brass_pot_01 |
+| VAS-CER-CRV-020 | approved | Poly Haven: Ceramic Vase 01 (ceramic_vase_01) | James Ray Cock | CC0 1.0 Universal (public domain dedication) | https://polyhaven.com/a/ceramic_vase_01 |
+| VAS-CER-CRV-022 | approved | Poly Haven: Ceramic Vase 02 (ceramic_vase_02) | James Ray Cock | CC0 1.0 Universal (public domain dedication) | https://polyhaven.com/a/ceramic_vase_02 |
+| BWL-WOD-CRV-027 | approved | Poly Haven: Carved Wooden Plate (carved_wooden_plate) | Jan Martens | CC0 1.0 Universal (public domain dedication) | https://polyhaven.com/a/carved_wooden_plate |
+| BWL-WOD-CRV-031 | approved | Poly Haven: Wooden Bowl 01 (wooden_bowl_01) | Oliver Harries | CC0 1.0 Universal (public domain dedication) | https://polyhaven.com/a/wooden_bowl_01 |
+| BSK-WCK-CRV-035 | approved | Poly Haven: Wicker Basket 02 (wicker_basket_02) | Kuutti Siitonen | CC0 1.0 Universal (public domain dedication) | https://polyhaven.com/a/wicker_basket_02 |
+| MIR-ARC-CLS-049 | approved | Poly Haven: Ornate Mirror 01 (ornate_mirror_01) | James Ray Cock | CC0 1.0 Universal (public domain dedication) | https://polyhaven.com/a/ornate_mirror_01 |
+| CUS-PR2-STR-094 | approved | Poly Haven: Throw Pillows 01 (throw_pillows_01) | Serhii Khromov | CC0 1.0 Universal (public domain dedication) | https://polyhaven.com/a/throw_pillows_01 |
+| PLT-FLR-CRV-063 | approved | Poly Haven: Potted Plant 01 (potted_plant_01) | Rico Cilliers | CC0 1.0 Universal (public domain dedication) | https://polyhaven.com/a/potted_plant_01 |
+| PLT-FLR-CRV-070 | approved | Poly Haven: Potted Plant 02 (potted_plant_02) | Rico Cilliers | CC0 1.0 Universal (public domain dedication) | https://polyhaven.com/a/potted_plant_02 |
+| PLT-TBL-CRV-018 | approved | Poly Haven: Potted Plant 04 (potted_plant_04) | James Ray Cock | CC0 1.0 Universal (public domain dedication) | https://polyhaven.com/a/potted_plant_04 |
+| SCU-HRS-CRV-016 | rejected | Poly Haven: Horse Statue 01 (horse_statue_01) | Rico Cilliers | CC0 1.0 Universal (public domain dedication) | https://polyhaven.com/a/horse_statue_01 |
+| BKS-SET-STR-055 | approved | Poly Haven: Book Encyclopedia Set 01 (book_encyclopedia_set_01) | John Malcolm | CC0 1.0 Universal (public domain dedication) | https://polyhaven.com/a/book_encyclopedia_set_01 |
 
 ## Materials and textures
 
@@ -24,14 +64,27 @@ Every asset below is cleared for commercial use in client deliverables (rendered
 | MAT-FAB-LIN-066 | ambientCG Fabric066 | CC0 1.0 | https://ambientcg.com/view?id=Fabric066 |
 | MAT-WOD-OAK-049 | ambientCG Wood049 | CC0 1.0 | https://ambientcg.com/view?id=Wood049 |
 | MAT-WOD-FLR-051 | ambientCG WoodFloor051 | CC0 1.0 | https://ambientcg.com/view?id=WoodFloor051 |
-| (room render only) | Poly Haven HDRI kloofendal_48d_partly_cloudy_puresky | CC0 1.0 | https://polyhaven.com/a/kloofendal_48d_partly_cloudy_puresky |
+| MAT-MET-BLK-046 | ambientCG Metal046A | CC0 1.0 | https://ambientcg.com/view?id=Metal046A |
+| MAT-WOD-WAL-066 | ambientCG Wood066 | CC0 1.0 | https://ambientcg.com/view?id=Wood066 |
+| MAT-STN-TRV-009 | ambientCG Travertine009 (adjusted: roughness mean raised from 0.04 (polished) to 0.46 (honed)) | CC0 1.0 | https://ambientcg.com/view?id=Travertine009 |
+| MAT-LEA-TAN-029 | ambientCG Leather029 (adjusted: colour multiplied (1.02, 1.0, 0.66) to remove the pink cast (cognac tan)) | CC0 1.0 | https://ambientcg.com/view?id=Leather029 |
+| MAT-FAB-TER-085 | ambientCG Fabric085 (adjusted: colour multiplied (0.86, 0.90, 0.76): browner, less saturated terracotta) | CC0 1.0 | https://ambientcg.com/view?id=Fabric085 |
+| MAT-CER-WHT-001 | ambientCG Porcelain001 | CC0 1.0 | https://ambientcg.com/view?id=Porcelain001 |
+| MAT-PLS-LIM-001 | ambientCG Plaster001 | CC0 1.0 | https://ambientcg.com/view?id=Plaster001 |
+| MAT-GLS-CLR-001 | Made for this library (tools/make_owned_textures.py, GlassClear001) | Owned (made for this library) | made in this library |
+| MAT-GLS-OPL-001 | Made for this library (tools/make_owned_textures.py, GlassOpal001) | Owned (made for this library) | made in this library |
+| MAT-LGT-BLB-001 | Made for this library (tools/make_owned_textures.py, BulbWarm001) | Owned (made for this library) | made in this library |
+| MAT-TEX-SAD-001 | Made for this library (tools/make_owned_textures.py, SaduRug001) | Owned (made for this library) | made in this library |
+| MAT-MET-BRS-007 | ambientCG Metal007 (adjusted: colour re-centred to aged brass sRGB (186,146,88), contrast x0.8; roughness mean 0.34) | CC0 1.0 | https://ambientcg.com/view?id=Metal007 |
+| (room renders only) | Poly Haven HDRI kloofendal_48d_partly_cloudy_puresky | CC0 1.0 | https://polyhaven.com/a/kloofendal_48d_partly_cloudy_puresky |
 
 ## Licence texts
 
 * Poly Haven: all assets CC0 1.0. https://polyhaven.com/license . Attribution is not required (authors credited above anyway).
-* ambientCG: all assets CC0 1.0. https://docs.ambientcg.com/license/
+* ambientCG: all assets CC0 1.0. https://docs.ambientcg.com/license/ . Sets marked *adjusted* are colour/roughness-edited copies (`_sources/derived/<set>/source.json` records the original and the change); CC0 permits modification.
 * Procedural items: geometry generated by this library's own code (tools/procedural/), owned by you.
+* Owned textures (Sadu rug design, clear/opal glass, warm bulb): generated by tools/make_owned_textures.py, owned by you.
 
 ## Excluded / needs purchase
 
-Nothing in batch 1 was excluded. Candidate paid sources for later batches (not bought, prices not checked): CGTrader / TurboSquid royalty-free licences for modern upholstered pieces and majlis seating. I'll list specific items with prices when a batch needs them, for your decision.
+Nothing has been excluded so far. Open decision: photoreal modern and Arabic upholstered seating (sofas, majlis) is not available from free CC0 sources; candidate paid sources are CGTrader / TurboSquid royalty-free licences. Nothing has been bought. I'll list specific models with prices for your decision when you want them.

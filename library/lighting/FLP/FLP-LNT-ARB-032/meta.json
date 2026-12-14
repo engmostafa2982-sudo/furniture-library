@@ -1,0 +1,52 @@
+{
+ "code": "FLP-LNT-ARB-032",
+ "dims_m": [
+  0.35,
+  0.35,
+  1.4025
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "frame",
+  "shade"
+ ],
+ "full_tris": 32204,
+ "web_tris": 32204,
+ "web_bytes": 366068,
+ "web_tex_px": 512,
+ "web_draco": true,
+ "textures": [
+  "FLP-LNT-ARB-032_Fabric066_Color_2k.jpg",
+  "FLP-LNT-ARB-032_Fabric066_NormalGL_2k.jpg",
+  "FLP-LNT-ARB-032_Fabric066_Roughness_2k.jpg",
+  "FLP-LNT-ARB-032_Wood066_Color_2k.jpg",
+  "FLP-LNT-ARB-032_Wood066_NormalGL_2k.jpg",
+  "FLP-LNT-ARB-032_Wood066_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/arabic.py, floor_lantern)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/lighting/FLP/FLP-LNT-ARB-032/FLP-LNT-ARB-032.blend",
+  "glb": "library/lighting/FLP/FLP-LNT-ARB-032/FLP-LNT-ARB-032.glb",
+  "web_glb": "library/lighting/FLP/FLP-LNT-ARB-032/FLP-LNT-ARB-032_web.glb",
+  "plan_svg": "library/lighting/FLP/FLP-LNT-ARB-032/FLP-LNT-ARB-032_plan.svg",
+  "ifc": "library/lighting/FLP/FLP-LNT-ARB-032/FLP-LNT-ARB-032.ifc",
+  "thumb": "library/lighting/FLP/FLP-LNT-ARB-032/FLP-LNT-ARB-032_thumb.png",
+  "textures": "library/lighting/FLP/FLP-LNT-ARB-032/textures/"
+ },
+ "build_log": [
+  "cleanup: 32 degenerate faces dissolved",
+  "   0.5s geometry ok dims=[0.35, 0.35, 1.4025] faces=24210 slots=['frame', 'shade']",
+  "   0.5s seat height None",
+  "   1.7s blend + full glb ok, textures=6",
+  "   6.3s plan svg ok",
+  "   6.5s ifc ok",
+  "  75.3s thumbnail ok",
+  "  80.2s web glb 0.37 MB, tex 512px q75, tris 32204, draco=True"
+ ]
+}

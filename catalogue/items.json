@@ -687,5 +687,2750 @@
   "qa_failed_checks": [],
   "photoreal_review": "Wood frame is photo-real, but the three fabric bins render as flat white panels with no fabric texture or handle cut-out detail. Needs remodelled bins (planned with the textiles batch).",
   "status": "needs_review"
+ },
+ {
+  "code": "MJL-3-ARB-240",
+  "type": "majlis_seating",
+  "section": "furniture",
+  "form_family": "ARB",
+  "name_en": "Floor majlis seating unit, 240 cm",
+  "name_ar": "جلسة عربية أرضية 240 سم",
+  "styles": [
+   "modern_arabic",
+   "bohemian"
+  ],
+  "rooms": [
+   "living",
+   "majlis"
+  ],
+  "width_m": 2.412,
+  "depth_m": 0.84,
+  "height_m": 0.738,
+  "seat_height_m": 0.313,
+  "seats": 3,
+  "clearance_m": {
+   "front": 0.9,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "base": [
+    "MAT-WOD-WAL-066",
+    "MAT-WOD-OAK-049"
+   ],
+   "fabric": [
+    "MAT-FAB-LIN-066",
+    "MAT-FAB-TER-085",
+    "MAT-LEA-TAN-029"
+   ],
+   "cushion": [
+    "MAT-FAB-TER-085",
+    "MAT-FAB-LIN-066",
+    "MAT-LEA-TAN-029"
+   ]
+  },
+  "default_materials": {
+   "base": "MAT-WOD-WAL-066",
+   "fabric": "MAT-FAB-LIN-066",
+   "cushion": "MAT-FAB-TER-085"
+  },
+  "price_tier": "mid",
+  "price_sar": 4800,
+  "price_estimated": true,
+  "spec_en": "Floor majlis seating unit 2400 x 800 mm, seat height 300 mm: recessed solid-walnut plinth 100 mm, high-density foam seat mattress 200 mm with welted linen-look cover, three upright back cushions 170 mm thick leaning on the wall. Covers removable.",
+  "spec_ar": "جلسة عربية أرضية 2400 × 800 مم بارتفاع جلوس 300 مم: قاعدة من خشب الجوز الصلب بارتفاع 100 مم مع تجويف سفلي، مرتبة جلوس من إسفنج عالي الكثافة سماكة 200 مم بغطاء قماش بمظهر الكتان مع حواف بارزة، وثلاث وسائد ظهر قائمة سماكة 170 مم تستند إلى الجدار. الأغطية قابلة للفك.",
+  "source": "Procedural (this library, tools/procedural/arabic.py, majlis)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/furniture/MJL/MJL-3-ARB-240/MJL-3-ARB-240.blend",
+   "glb": "library/furniture/MJL/MJL-3-ARB-240/MJL-3-ARB-240.glb",
+   "web_glb": "library/furniture/MJL/MJL-3-ARB-240/MJL-3-ARB-240_web.glb",
+   "plan_svg": "library/furniture/MJL/MJL-3-ARB-240/MJL-3-ARB-240_plan.svg",
+   "ifc": "library/furniture/MJL/MJL-3-ARB-240/MJL-3-ARB-240.ifc",
+   "thumb": "library/furniture/MJL/MJL-3-ARB-240/MJL-3-ARB-240_thumb.png",
+   "textures": "library/furniture/MJL/MJL-3-ARB-240/textures/"
+  },
+  "web_glb_bytes": 437108,
+  "tris_full": 56724,
+  "tris_web": 56724,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Procedural (owned geometry). Correct floor-majlis proportions, walnut plinth and welted covers read well, but the upholstery is too taut (no slack, creasing or seat compression), so it reads as a high-end CG render rather than a photo. Same upgrade path as SOF-3-STR-230.",
+  "status": "needs_review"
+ },
+ {
+  "code": "SOF-3-ARB-260",
+  "type": "sofa",
+  "section": "furniture",
+  "form_family": "ARB",
+  "name_en": "Low 3-seat sofa on walnut plinth, 260 cm",
+  "name_ar": "كنبة ثلاثية منخفضة على قاعدة من خشب الجوز 260 سم",
+  "styles": [
+   "modern_arabic",
+   "warm_contemporary",
+   "modern"
+  ],
+  "rooms": [
+   "living",
+   "majlis"
+  ],
+  "width_m": 2.6,
+  "depth_m": 0.981,
+  "height_m": 0.743,
+  "seat_height_m": 0.43,
+  "seats": 3,
+  "clearance_m": {
+   "front": 0.9,
+   "back": 0,
+   "left": 0.1,
+   "right": 0.1
+  },
+  "parts": {
+   "fabric": [
+    "MAT-FAB-LIN-066",
+    "MAT-FAB-TER-085",
+    "MAT-LEA-TAN-029"
+   ],
+   "cushion": [
+    "MAT-FAB-LIN-066",
+    "MAT-FAB-TER-085",
+    "MAT-LEA-TAN-029"
+   ],
+   "base": [
+    "MAT-WOD-WAL-066",
+    "MAT-WOD-OAK-049"
+   ]
+  },
+  "default_materials": {
+   "fabric": "MAT-FAB-LIN-066",
+   "cushion": "MAT-FAB-LIN-066",
+   "base": "MAT-WOD-WAL-066"
+  },
+  "price_tier": "premium",
+  "price_sar": 7900,
+  "price_estimated": true,
+  "spec_en": "Low three-seat sofa 2600 x 980 x 740 mm, seat height 420 mm: kiln-dried hardwood frame, sinuous springs, HR foam seat cushions with fibre wrap, welted linen-look covers, slim track arms, recessed solid-walnut plinth 100 mm.",
+  "spec_ar": "كنبة ثلاثية منخفضة 2600 × 980 × 740 مم بارتفاع جلوس 420 مم: هيكل من الخشب الصلب المجفف، نوابض متعرجة، وسائد جلوس من إسفنج عالي المرونة مغلفة بالألياف، أغطية بمظهر الكتان بحواف بارزة، ذراعان نحيفان، وقاعدة غائرة من خشب الجوز الصلب بارتفاع 100 مم.",
+  "source": "Procedural (this library, tools/procedural/arabic.py, sofa_plinth)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/furniture/SOF/SOF-3-ARB-260/SOF-3-ARB-260.blend",
+   "glb": "library/furniture/SOF/SOF-3-ARB-260/SOF-3-ARB-260.glb",
+   "web_glb": "library/furniture/SOF/SOF-3-ARB-260/SOF-3-ARB-260_web.glb",
+   "plan_svg": "library/furniture/SOF/SOF-3-ARB-260/SOF-3-ARB-260_plan.svg",
+   "ifc": "library/furniture/SOF/SOF-3-ARB-260/SOF-3-ARB-260.ifc",
+   "thumb": "library/furniture/SOF/SOF-3-ARB-260/SOF-3-ARB-260_thumb.png",
+   "textures": "library/furniture/SOF/SOF-3-ARB-260/textures/"
+  },
+  "web_glb_bytes": 930476,
+  "tris_full": 66656,
+  "tris_web": 24000,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Procedural (owned geometry). Clean proportions and walnut plinth; upholstery too taut, as with all procedural sofas so far. Needs a wrinkle-sculpt pass or a purchased scanned sofa.",
+  "status": "needs_review"
+ },
+ {
+  "code": "POF-RND-ARB-055",
+  "type": "pouf",
+  "section": "furniture",
+  "form_family": "ARB",
+  "name_en": "Round leather pouf, stitched gores, 55 cm",
+  "name_ar": "بوف دائري من الجلد بخياطات طولية 55 سم",
+  "styles": [
+   "modern_arabic",
+   "bohemian",
+   "warm_contemporary"
+  ],
+  "rooms": [
+   "living",
+   "majlis"
+  ],
+  "width_m": 0.577,
+  "depth_m": 0.577,
+  "height_m": 0.422,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.45,
+   "back": 0.45,
+   "left": 0.45,
+   "right": 0.45
+  },
+  "parts": {
+   "leather": [
+    "MAT-LEA-TAN-029",
+    "MAT-FAB-TER-085",
+    "MAT-FAB-LIN-066"
+   ]
+  },
+  "default_materials": {
+   "leather": "MAT-LEA-TAN-029"
+  },
+  "price_tier": "mid",
+  "price_sar": 950,
+  "price_estimated": true,
+  "spec_en": "Round pouf, diameter 550 mm, height 400 mm, full-grain tan leather in eight stitched gores with welted top and bottom seams, firm foam and fibre fill.",
+  "spec_ar": "بوف دائري بقطر 550 مم وارتفاع 400 مم، من الجلد الطبيعي العسلي في ثماني شرائح مخيطة مع حواف بارزة أعلى وأسفل، حشوة من الإسفنج المتماسك والألياف.",
+  "source": "Procedural (this library, tools/procedural/arabic.py, pouf_round)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/furniture/POF/POF-RND-ARB-055/POF-RND-ARB-055.blend",
+   "glb": "library/furniture/POF/POF-RND-ARB-055/POF-RND-ARB-055.glb",
+   "web_glb": "library/furniture/POF/POF-RND-ARB-055/POF-RND-ARB-055_web.glb",
+   "plan_svg": "library/furniture/POF/POF-RND-ARB-055/POF-RND-ARB-055_plan.svg",
+   "ifc": "library/furniture/POF/POF-RND-ARB-055/POF-RND-ARB-055.ifc",
+   "thumb": "library/furniture/POF/POF-RND-ARB-055/POF-RND-ARB-055_thumb.png",
+   "textures": "library/furniture/POF/POF-RND-ARB-055/textures/"
+  },
+  "web_glb_bytes": 886356,
+  "tris_full": 11072,
+  "tris_web": 11072,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Procedural (owned geometry). Cognac leather with gore seams and welts; reads as a product photo at catalogue scale.",
+  "status": "approved"
+ },
+ {
+  "code": "STB-TRY-ARB-070",
+  "type": "tray_table",
+  "section": "furniture",
+  "form_family": "ARB",
+  "name_en": "Brass tray table on walnut stand, 70 cm",
+  "name_ar": "طاولة صينية نحاسية على حامل من خشب الجوز 70 سم",
+  "styles": [
+   "modern_arabic",
+   "bohemian",
+   "modern_classic"
+  ],
+  "rooms": [
+   "living",
+   "majlis"
+  ],
+  "width_m": 0.7,
+  "depth_m": 0.7,
+  "height_m": 0.499,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.4,
+   "back": 0.4,
+   "left": 0.4,
+   "right": 0.4
+  },
+  "parts": {
+   "metal": [
+    "MAT-MET-BRS-007"
+   ],
+   "frame": [
+    "MAT-WOD-WAL-066",
+    "MAT-WOD-OAK-049",
+    "MAT-MET-BLK-046"
+   ]
+  },
+  "default_materials": {
+   "metal": "MAT-MET-BRS-007",
+   "frame": "MAT-WOD-WAL-066"
+  },
+  "price_tier": "mid",
+  "price_sar": 1650,
+  "price_estimated": true,
+  "spec_en": "Tray table, overall diameter 700 mm, height 500 mm: hand-spun aged-brass tray 2.5 mm with 30 mm raised rim and engraved concentric rings, on a solid-walnut stand 480 x 480 mm with scalloped arched aprons and lower stretchers.",
+  "spec_ar": "طاولة صينية بقطر كلي 700 مم وارتفاع 500 مم: صينية من النحاس الأصفر المعتق مشغولة يدوياً سماكة 2.5 مم بحافة مرتفعة 30 مم ونقوش دائرية متحدة المركز، على حامل من خشب الجوز الصلب 480 × 480 مم بأطراف مقوسة مزخرفة وروابط سفلية.",
+  "source": "Procedural (this library, tools/procedural/arabic.py, tray_table)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/furniture/STB/STB-TRY-ARB-070/STB-TRY-ARB-070.blend",
+   "glb": "library/furniture/STB/STB-TRY-ARB-070/STB-TRY-ARB-070.glb",
+   "web_glb": "library/furniture/STB/STB-TRY-ARB-070/STB-TRY-ARB-070_web.glb",
+   "plan_svg": "library/furniture/STB/STB-TRY-ARB-070/STB-TRY-ARB-070_plan.svg",
+   "ifc": "library/furniture/STB/STB-TRY-ARB-070/STB-TRY-ARB-070.ifc",
+   "thumb": "library/furniture/STB/STB-TRY-ARB-070/STB-TRY-ARB-070_thumb.png",
+   "textures": "library/furniture/STB/STB-TRY-ARB-070/textures/"
+  },
+  "web_glb_bytes": 905424,
+  "tris_full": 12884,
+  "tris_web": 12884,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Procedural (owned geometry). Aged brass tray with engraved rings on a walnut stand with arched scalloped aprons. Photo-real.",
+  "status": "approved"
+ },
+ {
+  "code": "SCR-3-ARB-137",
+  "type": "room_divider",
+  "section": "furniture",
+  "form_family": "ARB",
+  "name_en": "Three-panel mashrabiya folding screen, 180 cm",
+  "name_ar": "قاطع مشربية قابل للطي بثلاث ألواح 180 سم",
+  "styles": [
+   "modern_arabic",
+   "modern_classic"
+  ],
+  "rooms": [
+   "living",
+   "majlis",
+   "entrance"
+  ],
+  "width_m": 1.378,
+  "depth_m": 0.274,
+  "height_m": 1.8,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.3,
+   "back": 0.1,
+   "left": 0.05,
+   "right": 0.05
+  },
+  "parts": {
+   "panel": [
+    "MAT-WOD-WAL-066",
+    "MAT-WOD-OAK-049",
+    "MAT-MET-BLK-046"
+   ],
+   "metal": [
+    "MAT-MET-BRS-007"
+   ]
+  },
+  "default_materials": {
+   "panel": "MAT-WOD-WAL-066",
+   "metal": "MAT-MET-BRS-007"
+  },
+  "price_tier": "mid",
+  "price_sar": 3200,
+  "price_estimated": true,
+  "spec_en": "Folding screen of three panels 500 x 1800 x 26 mm, walnut-veneered MDF, CNC-cut eight-point-star mashrabiya lattice in a round-headed window, framed edges, aged-brass barrel hinges. Shown folded at 30 degrees.",
+  "spec_ar": "قاطع قابل للطي من ثلاث ألواح 500 × 1800 × 26 مم، خشب MDF بقشرة الجوز، شبك مشربية بنجمة ثمانية مقصوص بالـ CNC داخل نافذة بقوس نصف دائري، حواف مؤطرة، ومفصلات أسطوانية من النحاس المعتق. معروض بزاوية طي 30 درجة.",
+  "source": "Procedural (this library, tools/procedural/arabic.py, screen3)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/furniture/SCR/SCR-3-ARB-137/SCR-3-ARB-137.blend",
+   "glb": "library/furniture/SCR/SCR-3-ARB-137/SCR-3-ARB-137.glb",
+   "web_glb": "library/furniture/SCR/SCR-3-ARB-137/SCR-3-ARB-137_web.glb",
+   "plan_svg": "library/furniture/SCR/SCR-3-ARB-137/SCR-3-ARB-137_plan.svg",
+   "ifc": "library/furniture/SCR/SCR-3-ARB-137/SCR-3-ARB-137.ifc",
+   "thumb": "library/furniture/SCR/SCR-3-ARB-137/SCR-3-ARB-137_thumb.png",
+   "textures": "library/furniture/SCR/SCR-3-ARB-137/textures/"
+  },
+  "web_glb_bytes": 889416,
+  "tris_full": 66572,
+  "tris_web": 66572,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Procedural (owned geometry). Walnut mashrabiya lattice with arched panels and brass hinges. Lattice is real cut geometry; web GLB keeps it via Draco.",
+  "status": "approved"
+ },
+ {
+  "code": "STB-MSH-ARB-045",
+  "type": "side_table",
+  "section": "furniture",
+  "form_family": "ARB",
+  "name_en": "Mashrabiya cube side table, travertine top, 45 cm",
+  "name_ar": "طاولة جانبية مكعبة بشبك مشربية وسطح ترافرتين 45 سم",
+  "styles": [
+   "modern_arabic",
+   "modern_classic",
+   "warm_contemporary"
+  ],
+  "rooms": [
+   "living",
+   "majlis",
+   "master_bedroom"
+  ],
+  "width_m": 0.46,
+  "depth_m": 0.46,
+  "height_m": 0.5,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.3,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "body": [
+    "MAT-WOD-WAL-066",
+    "MAT-WOD-OAK-049",
+    "MAT-MET-BLK-046"
+   ],
+   "top": [
+    "MAT-STN-TRV-009",
+    "MAT-WOD-WAL-066"
+   ]
+  },
+  "default_materials": {
+   "body": "MAT-WOD-WAL-066",
+   "top": "MAT-STN-TRV-009"
+  },
+  "price_tier": "mid",
+  "price_sar": 1450,
+  "price_estimated": true,
+  "spec_en": "Side table 450 x 450 x 500 mm: four walnut mashrabiya lattice sides 18 mm, inner shelf, honed and filled beige travertine top 30 mm.",
+  "spec_ar": "طاولة جانبية 450 × 450 × 500 مم: أربعة جوانب من شبك المشربية بخشب الجوز سماكة 18 مم، رف داخلي، وسطح من حجر الترافرتين البيج المصقول والمعبأ سماكة 30 مم.",
+  "source": "Procedural (this library, tools/procedural/arabic.py, lattice_side_table)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/furniture/STB/STB-MSH-ARB-045/STB-MSH-ARB-045.blend",
+   "glb": "library/furniture/STB/STB-MSH-ARB-045/STB-MSH-ARB-045.glb",
+   "web_glb": "library/furniture/STB/STB-MSH-ARB-045/STB-MSH-ARB-045_web.glb",
+   "plan_svg": "library/furniture/STB/STB-MSH-ARB-045/STB-MSH-ARB-045_plan.svg",
+   "ifc": "library/furniture/STB/STB-MSH-ARB-045/STB-MSH-ARB-045.ifc",
+   "thumb": "library/furniture/STB/STB-MSH-ARB-045/STB-MSH-ARB-045_thumb.png",
+   "textures": "library/furniture/STB/STB-MSH-ARB-045/textures/"
+  },
+  "web_glb_bytes": 543812,
+  "tris_full": 15272,
+  "tris_web": 15272,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Procedural (owned geometry). Lattice-sided walnut cube with honed travertine top. Photo-real.",
+  "status": "approved"
+ },
+ {
+  "code": "CNS-ARC-ARB-140",
+  "type": "console",
+  "section": "furniture",
+  "form_family": "ARB",
+  "name_en": "Arched walnut console, travertine top, 140 cm",
+  "name_ar": "كونسول بأقواس من خشب الجوز وسطح ترافرتين 140 سم",
+  "styles": [
+   "modern_arabic",
+   "modern_classic"
+  ],
+  "rooms": [
+   "living",
+   "entrance",
+   "majlis"
+  ],
+  "width_m": 1.4,
+  "depth_m": 0.38,
+  "height_m": 0.8,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.6,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "body": [
+    "MAT-WOD-WAL-066",
+    "MAT-WOD-OAK-049",
+    "MAT-MET-BLK-046"
+   ],
+   "top": [
+    "MAT-STN-TRV-009",
+    "MAT-WOD-WAL-066"
+   ]
+  },
+  "default_materials": {
+   "body": "MAT-WOD-WAL-066",
+   "top": "MAT-STN-TRV-009"
+  },
+  "price_tier": "premium",
+  "price_sar": 3600,
+  "price_estimated": true,
+  "spec_en": "Console 1400 x 380 x 800 mm: solid-walnut end frames 45 mm with round-arch openings, front apron with five arched scallops, lower shelf, honed beige travertine top 30 mm.",
+  "spec_ar": "كونسول 1400 × 380 × 800 مم: جانبان من خشب الجوز الصلب سماكة 45 مم بفتحات مقوسة، واجهة أمامية بخمسة أقواس، رف سفلي، وسطح من الترافرتين البيج المصقول سماكة 30 مم.",
+  "source": "Procedural (this library, tools/procedural/arabic.py, console_arch)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/furniture/CNS/CNS-ARC-ARB-140/CNS-ARC-ARB-140.blend",
+   "glb": "library/furniture/CNS/CNS-ARC-ARB-140/CNS-ARC-ARB-140.glb",
+   "web_glb": "library/furniture/CNS/CNS-ARC-ARB-140/CNS-ARC-ARB-140_web.glb",
+   "plan_svg": "library/furniture/CNS/CNS-ARC-ARB-140/CNS-ARC-ARB-140_plan.svg",
+   "ifc": "library/furniture/CNS/CNS-ARC-ARB-140/CNS-ARC-ARB-140.ifc",
+   "thumb": "library/furniture/CNS/CNS-ARC-ARB-140/CNS-ARC-ARB-140_thumb.png",
+   "textures": "library/furniture/CNS/CNS-ARC-ARB-140/textures/"
+  },
+  "web_glb_bytes": 540320,
+  "tris_full": 1604,
+  "tris_web": 1604,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Procedural (owned geometry). Arched-apron walnut console with honed travertine top. Photo-real.",
+  "status": "approved"
+ },
+ {
+  "code": "BKC-ARC-ARB-090",
+  "type": "bookcase",
+  "section": "furniture",
+  "form_family": "ARB",
+  "name_en": "Arched bookcase, walnut with plaster back, 90 cm",
+  "name_ar": "مكتبة مقوسة من خشب الجوز بظهر جصي 90 سم",
+  "styles": [
+   "modern_arabic",
+   "modern_classic",
+   "warm_contemporary"
+  ],
+  "rooms": [
+   "living",
+   "majlis",
+   "home_office"
+  ],
+  "width_m": 0.9,
+  "depth_m": 0.35,
+  "height_m": 2.0,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.9,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "body": [
+    "MAT-WOD-WAL-066",
+    "MAT-WOD-OAK-049"
+   ],
+   "panel": [
+    "MAT-PLS-LIM-001",
+    "MAT-WOD-WAL-066",
+    "MAT-FAB-TER-085"
+   ]
+  },
+  "default_materials": {
+   "body": "MAT-WOD-WAL-066",
+   "panel": "MAT-PLS-LIM-001"
+  },
+  "price_tier": "premium",
+  "price_sar": 4200,
+  "price_estimated": true,
+  "spec_en": "Round-headed bookcase 900 x 350 x 2000 mm: walnut-veneered carcass 28 mm in one continuous arch, four fixed shelves, solid base, back panel finished in smooth lime plaster. Wall fixing required.",
+  "spec_ar": "مكتبة بقوس نصف دائري 900 × 350 × 2000 مم: هيكل بقشرة الجوز سماكة 28 مم على شكل قوس متصل، أربعة رفوف ثابتة، قاعدة مصمتة، ولوح خلفي بلياسة جيرية ناعمة. يلزم التثبيت بالجدار.",
+  "source": "Procedural (this library, tools/procedural/arabic.py, bookcase_arch)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/furniture/BKC/BKC-ARC-ARB-090/BKC-ARC-ARB-090.blend",
+   "glb": "library/furniture/BKC/BKC-ARC-ARB-090/BKC-ARC-ARB-090.glb",
+   "web_glb": "library/furniture/BKC/BKC-ARC-ARB-090/BKC-ARC-ARB-090_web.glb",
+   "plan_svg": "library/furniture/BKC/BKC-ARC-ARB-090/BKC-ARC-ARB-090_plan.svg",
+   "ifc": "library/furniture/BKC/BKC-ARC-ARB-090/BKC-ARC-ARB-090.ifc",
+   "thumb": "library/furniture/BKC/BKC-ARC-ARB-090/BKC-ARC-ARB-090_thumb.png",
+   "textures": "library/furniture/BKC/BKC-ARC-ARB-090/textures/"
+  },
+  "web_glb_bytes": 670652,
+  "tris_full": 1128,
+  "tris_web": 1128,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Procedural (owned geometry). Arched walnut bookcase with limewash plaster back. Photo-real; simple geometry.",
+  "status": "approved"
+ },
+ {
+  "code": "TVU-MSH-ARB-220",
+  "type": "tv_unit",
+  "section": "furniture",
+  "form_family": "ARB",
+  "name_en": "Mashrabiya TV unit with brass pulls, 220 cm",
+  "name_ar": "وحدة تلفزيون بأبواب مشربية ومقابض نحاسية 220 سم",
+  "styles": [
+   "modern_arabic",
+   "modern_classic",
+   "warm_contemporary"
+  ],
+  "rooms": [
+   "living",
+   "majlis",
+   "master_bedroom"
+  ],
+  "width_m": 2.2,
+  "depth_m": 0.463,
+  "height_m": 0.52,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.9,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "body": [
+    "MAT-WOD-WAL-066",
+    "MAT-WOD-OAK-049"
+   ],
+   "door": [
+    "MAT-WOD-WAL-066",
+    "MAT-WOD-OAK-049",
+    "MAT-MET-BLK-046"
+   ],
+   "drawer": [
+    "MAT-WOD-WAL-066",
+    "MAT-WOD-OAK-049"
+   ],
+   "handle": [
+    "MAT-MET-BRS-007",
+    "MAT-MET-BLK-046"
+   ]
+  },
+  "default_materials": {
+   "body": "MAT-WOD-WAL-066",
+   "door": "MAT-WOD-WAL-066",
+   "drawer": "MAT-WOD-WAL-066",
+   "handle": "MAT-MET-BRS-007"
+  },
+  "price_tier": "premium",
+  "price_sar": 5200,
+  "price_estimated": true,
+  "spec_en": "Low TV unit 2200 x 450 x 520 mm: walnut-veneered carcass on recessed plinth 80 mm, two hinged doors with CNC mashrabiya lattice fronts, two centre drawers on soft-close runners, aged-brass bar pulls, cable outlets in the back panel.",
+  "spec_ar": "وحدة تلفزيون منخفضة 2200 × 450 × 520 مم: هيكل بقشرة الجوز على قاعدة غائرة 80 مم، بابان مفصليان بواجهات مشربية مقصوصة بالـ CNC، درجان في المنتصف بمجاري إغلاق هادئ، مقابض طولية من النحاس المعتق، وفتحات أسلاك في اللوح الخلفي.",
+  "source": "Procedural (this library, tools/procedural/arabic.py, tv_lattice)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/furniture/TVU/TVU-MSH-ARB-220/TVU-MSH-ARB-220.blend",
+   "glb": "library/furniture/TVU/TVU-MSH-ARB-220/TVU-MSH-ARB-220.glb",
+   "web_glb": "library/furniture/TVU/TVU-MSH-ARB-220/TVU-MSH-ARB-220_web.glb",
+   "plan_svg": "library/furniture/TVU/TVU-MSH-ARB-220/TVU-MSH-ARB-220_plan.svg",
+   "ifc": "library/furniture/TVU/TVU-MSH-ARB-220/TVU-MSH-ARB-220.ifc",
+   "thumb": "library/furniture/TVU/TVU-MSH-ARB-220/TVU-MSH-ARB-220_thumb.png",
+   "textures": "library/furniture/TVU/TVU-MSH-ARB-220/textures/"
+  },
+  "web_glb_bytes": 556496,
+  "tris_full": 11192,
+  "tris_web": 11192,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Procedural (owned geometry). Walnut TV unit with lattice doors, two drawers and brass pulls. Photo-real.",
+  "status": "approved"
+ },
+ {
+  "code": "CTB-OCT-ARB-110",
+  "type": "coffee_table",
+  "section": "furniture",
+  "form_family": "ARB",
+  "name_en": "Octagonal travertine coffee table, arched walnut base, 110 cm",
+  "name_ar": "طاولة قهوة مثمنة من الترافرتين بقاعدة مقوسة من خشب الجوز 110 سم",
+  "styles": [
+   "modern_arabic",
+   "modern_classic",
+   "warm_contemporary"
+  ],
+  "rooms": [
+   "living",
+   "majlis"
+  ],
+  "width_m": 1.1,
+  "depth_m": 1.1,
+  "height_m": 0.38,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.45,
+   "back": 0.45,
+   "left": 0.45,
+   "right": 0.45
+  },
+  "parts": {
+   "top": [
+    "MAT-STN-TRV-009",
+    "MAT-WOD-WAL-066"
+   ],
+   "base": [
+    "MAT-WOD-WAL-066",
+    "MAT-WOD-OAK-049",
+    "MAT-STN-TRV-009"
+   ]
+  },
+  "default_materials": {
+   "top": "MAT-STN-TRV-009",
+   "base": "MAT-WOD-WAL-066"
+  },
+  "price_tier": "premium",
+  "price_sar": 4800,
+  "price_estimated": true,
+  "spec_en": "Octagonal coffee table, 1100 mm across flats, height 380 mm: honed beige travertine top 35 mm with chamfered edge on a square solid-walnut drum base 680 mm with a round-arch opening on each side.",
+  "spec_ar": "طاولة قهوة مثمنة بعرض 1100 مم بين الأضلاع وارتفاع 380 مم: سطح من الترافرتين البيج المصقول سماكة 35 مم بحافة مشطوفة، على قاعدة مربعة من خشب الجوز الصلب 680 مم بفتحة مقوسة في كل جانب.",
+  "source": "Procedural (this library, tools/procedural/arabic.py, coffee_octagon)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/furniture/CTB/CTB-OCT-ARB-110/CTB-OCT-ARB-110.blend",
+   "glb": "library/furniture/CTB/CTB-OCT-ARB-110/CTB-OCT-ARB-110.glb",
+   "web_glb": "library/furniture/CTB/CTB-OCT-ARB-110/CTB-OCT-ARB-110_web.glb",
+   "plan_svg": "library/furniture/CTB/CTB-OCT-ARB-110/CTB-OCT-ARB-110_plan.svg",
+   "ifc": "library/furniture/CTB/CTB-OCT-ARB-110/CTB-OCT-ARB-110.ifc",
+   "thumb": "library/furniture/CTB/CTB-OCT-ARB-110/CTB-OCT-ARB-110_thumb.png",
+   "textures": "library/furniture/CTB/CTB-OCT-ARB-110/textures/"
+  },
+  "web_glb_bytes": 500392,
+  "tris_full": 672,
+  "tris_web": 672,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Procedural (owned geometry). Octagonal honed travertine top on an arched walnut drum. Photo-real.",
+  "status": "approved"
+ },
+ {
+  "code": "PND-LNT-ARB-030",
+  "type": "pendant",
+  "section": "lighting",
+  "form_family": "ARB",
+  "name_en": "Pierced brass lantern pendant, 30 cm",
+  "name_ar": "فانوس معلق من النحاس المخرّم 30 سم",
+  "styles": [
+   "modern_arabic",
+   "bohemian",
+   "modern_classic"
+  ],
+  "rooms": [
+   "living",
+   "majlis",
+   "entrance",
+   "dining"
+  ],
+  "width_m": 0.286,
+  "depth_m": 0.286,
+  "height_m": 1.12,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.0,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "metal": [
+    "MAT-MET-BRS-007",
+    "MAT-MET-BLK-046"
+   ],
+   "bulb": [
+    "MAT-LGT-BLB-001"
+   ]
+  },
+  "default_materials": {
+   "metal": "MAT-MET-BRS-007",
+   "bulb": "MAT-LGT-BLB-001"
+  },
+  "price_tier": "mid",
+  "price_sar": 950,
+  "price_estimated": true,
+  "spec_en": "Octagonal pendant lantern 300 mm across, body 320 mm, overall drop 1150 mm: aged-brass sheet pierced with an eight-point-star lattice, cast finials, 600 mm rod and ceiling canopy. E27, LED 8 W 2700 K, 230 V; casts a patterned light.",
+  "spec_ar": "فانوس معلق مثمن بعرض 300 مم وارتفاع جسم 320 مم وتدلٍّ كلي 1150 مم: صفائح من النحاس المعتق مخرّمة بنقش النجمة الثمانية، نهايات مصبوبة، ذراع 600 مم وقاعدة سقفية. قاعدة E27 بمصباح LED قدرة 8 واط 2700 كلفن، 230 فولت؛ يعطي ظلالاً منقوشة.",
+  "source": "Procedural (this library, tools/procedural/arabic.py, pendant_lantern)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/lighting/PND/PND-LNT-ARB-030/PND-LNT-ARB-030.blend",
+   "glb": "library/lighting/PND/PND-LNT-ARB-030/PND-LNT-ARB-030.glb",
+   "web_glb": "library/lighting/PND/PND-LNT-ARB-030/PND-LNT-ARB-030_web.glb",
+   "plan_svg": "library/lighting/PND/PND-LNT-ARB-030/PND-LNT-ARB-030_plan.svg",
+   "ifc": "library/lighting/PND/PND-LNT-ARB-030/PND-LNT-ARB-030.ifc",
+   "thumb": "library/lighting/PND/PND-LNT-ARB-030/PND-LNT-ARB-030_thumb.png",
+   "textures": "library/lighting/PND/PND-LNT-ARB-030/textures/"
+  },
+  "web_glb_bytes": 335540,
+  "tris_full": 19432,
+  "tris_web": 19432,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Procedural (owned geometry). Pierced aged-brass lantern pendant with warm bulb. Photo-real.",
+  "status": "approved"
+ },
+ {
+  "code": "FLP-LNT-ARB-032",
+  "type": "floor_lamp",
+  "section": "lighting",
+  "form_family": "ARB",
+  "name_en": "Mashrabiya floor lantern, 140 cm",
+  "name_ar": "فانوس أرضي بشبك مشربية 140 سم",
+  "styles": [
+   "modern_arabic",
+   "modern_classic"
+  ],
+  "rooms": [
+   "living",
+   "majlis",
+   "entrance",
+   "master_bedroom"
+  ],
+  "width_m": 0.35,
+  "depth_m": 0.35,
+  "height_m": 1.403,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.2,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "frame": [
+    "MAT-WOD-WAL-066",
+    "MAT-WOD-OAK-049",
+    "MAT-MET-BLK-046"
+   ],
+   "shade": [
+    "MAT-FAB-LIN-066",
+    "MAT-GLS-OPL-001"
+   ]
+  },
+  "default_materials": {
+   "frame": "MAT-WOD-WAL-066",
+   "shade": "MAT-FAB-LIN-066"
+  },
+  "price_tier": "mid",
+  "price_sar": 1350,
+  "price_estimated": true,
+  "spec_en": "Floor lantern 320 x 320 x 1400 mm: solid-walnut posts and stepped crown and base, four mashrabiya lattice panels, inner linen diffuser cylinder. E27, LED 9 W 2700 K, foot switch, 230 V.",
+  "spec_ar": "فانوس أرضي 320 × 320 × 1400 مم: قوائم وتاج وقاعدة متدرجة من خشب الجوز الصلب، أربعة ألواح من شبك المشربية، واسطوانة ناشرة للضوء من الكتان. قاعدة E27 بمصباح LED قدرة 9 واط 2700 كلفن، مفتاح قدم، 230 فولت.",
+  "source": "Procedural (this library, tools/procedural/arabic.py, floor_lantern)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/lighting/FLP/FLP-LNT-ARB-032/FLP-LNT-ARB-032.blend",
+   "glb": "library/lighting/FLP/FLP-LNT-ARB-032/FLP-LNT-ARB-032.glb",
+   "web_glb": "library/lighting/FLP/FLP-LNT-ARB-032/FLP-LNT-ARB-032_web.glb",
+   "plan_svg": "library/lighting/FLP/FLP-LNT-ARB-032/FLP-LNT-ARB-032_plan.svg",
+   "ifc": "library/lighting/FLP/FLP-LNT-ARB-032/FLP-LNT-ARB-032.ifc",
+   "thumb": "library/lighting/FLP/FLP-LNT-ARB-032/FLP-LNT-ARB-032_thumb.png",
+   "textures": "library/lighting/FLP/FLP-LNT-ARB-032/textures/"
+  },
+  "web_glb_bytes": 366068,
+  "tris_full": 32204,
+  "tris_web": 32204,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Procedural (owned geometry). Walnut lattice floor lantern with opal inner shade. Photo-real.",
+  "status": "approved"
+ },
+ {
+  "code": "TLP-CER-ARB-040",
+  "type": "table_lamp",
+  "section": "lighting",
+  "form_family": "ARB",
+  "name_en": "Ceramic gourd table lamp, linen drum shade",
+  "name_ar": "أباجورة بقاعدة سيراميك على شكل قرعة وغطاء كتان أسطواني",
+  "styles": [
+   "modern_arabic",
+   "warm_contemporary",
+   "modern_classic"
+  ],
+  "rooms": [
+   "living",
+   "majlis",
+   "master_bedroom"
+  ],
+  "width_m": 0.4,
+  "depth_m": 0.4,
+  "height_m": 0.66,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.0,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "base": [
+    "MAT-CER-WHT-001",
+    "MAT-FAB-TER-085"
+   ],
+   "metal": [
+    "MAT-MET-BRS-007",
+    "MAT-MET-BLK-046"
+   ],
+   "shade": [
+    "MAT-FAB-LIN-066",
+    "MAT-FAB-TER-085"
+   ],
+   "bulb": [
+    "MAT-LGT-BLB-001"
+   ]
+  },
+  "default_materials": {
+   "base": "MAT-CER-WHT-001",
+   "metal": "MAT-MET-BRS-007",
+   "shade": "MAT-FAB-LIN-066",
+   "bulb": "MAT-LGT-BLB-001"
+  },
+  "price_tier": "mid",
+  "price_sar": 690,
+  "price_estimated": true,
+  "spec_en": "Table lamp, overall height 660 mm: glazed white ceramic gourd base 245 mm diameter, aged-brass neck, harp and finial, linen drum shade 400 x 270 mm. E27, LED 8 W 2700 K, inline switch, 230 V.",
+  "spec_ar": "أباجورة بارتفاع كلي 660 مم: قاعدة من السيراميك الأبيض المزجج على شكل قرعة بقطر 245 مم، رقبة وحامل ونهاية من النحاس المعتق، غطاء أسطواني من الكتان 400 × 270 مم. قاعدة E27 بمصباح LED قدرة 8 واط 2700 كلفن، مفتاح على السلك، 230 فولت.",
+  "source": "Procedural (this library, tools/procedural/arabic.py, table_lamp)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/lighting/TLP/TLP-CER-ARB-040/TLP-CER-ARB-040.blend",
+   "glb": "library/lighting/TLP/TLP-CER-ARB-040/TLP-CER-ARB-040.glb",
+   "web_glb": "library/lighting/TLP/TLP-CER-ARB-040/TLP-CER-ARB-040_web.glb",
+   "plan_svg": "library/lighting/TLP/TLP-CER-ARB-040/TLP-CER-ARB-040_plan.svg",
+   "ifc": "library/lighting/TLP/TLP-CER-ARB-040/TLP-CER-ARB-040.ifc",
+   "thumb": "library/lighting/TLP/TLP-CER-ARB-040/TLP-CER-ARB-040_thumb.png",
+   "textures": "library/lighting/TLP/TLP-CER-ARB-040/textures/"
+  },
+  "web_glb_bytes": 947568,
+  "tris_full": 5932,
+  "tris_web": 5932,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Procedural (owned geometry). Glazed ceramic gourd lamp with linen drum shade and brass fittings. Photo-real; the white glaze is plain.",
+  "status": "approved"
+ },
+ {
+  "code": "WSC-ARC-ARB-016",
+  "type": "wall_light",
+  "section": "lighting",
+  "form_family": "ARB",
+  "name_en": "Arched brass wall sconce, opal glass",
+  "name_ar": "إضاءة جدارية نحاسية بقوس وزجاج أوبال",
+  "styles": [
+   "modern_arabic",
+   "modern_classic",
+   "warm_contemporary"
+  ],
+  "rooms": [
+   "living",
+   "majlis",
+   "entrance",
+   "master_bedroom"
+  ],
+  "width_m": 0.16,
+  "depth_m": 0.149,
+  "height_m": 0.42,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.0,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "metal": [
+    "MAT-MET-BRS-007",
+    "MAT-MET-BLK-046"
+   ],
+   "glass": [
+    "MAT-GLS-OPL-001",
+    "MAT-GLS-CLR-001"
+   ]
+  },
+  "default_materials": {
+   "metal": "MAT-MET-BRS-007",
+   "glass": "MAT-GLS-OPL-001"
+  },
+  "price_tier": "mid",
+  "price_sar": 480,
+  "price_estimated": true,
+  "spec_en": "Wall sconce 160 x 145 x 420 mm: aged-brass round-arch backplate with raised rim, curved arm, opal glass cylinder 76 x 186 mm. G9 LED 4 W 2700 K, 230 V, concealed box fixing.",
+  "spec_ar": "إضاءة جدارية 160 × 145 × 420 مم: لوح خلفي بقوس نصف دائري من النحاس المعتق بإطار بارز، ذراع منحنٍ، أسطوانة زجاج أوبال 76 × 186 مم. مصباح G9 LED قدرة 4 واط 2700 كلفن، 230 فولت، تثبيت على علبة مخفية.",
+  "source": "Procedural (this library, tools/procedural/arabic.py, wall_sconce)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/lighting/WSC/WSC-ARC-ARB-016/WSC-ARC-ARB-016.blend",
+   "glb": "library/lighting/WSC/WSC-ARC-ARB-016/WSC-ARC-ARB-016.glb",
+   "web_glb": "library/lighting/WSC/WSC-ARC-ARB-016/WSC-ARC-ARB-016_web.glb",
+   "plan_svg": "library/lighting/WSC/WSC-ARC-ARB-016/WSC-ARC-ARB-016_plan.svg",
+   "ifc": "library/lighting/WSC/WSC-ARC-ARB-016/WSC-ARC-ARB-016.ifc",
+   "thumb": "library/lighting/WSC/WSC-ARC-ARB-016/WSC-ARC-ARB-016_thumb.png",
+   "textures": "library/lighting/WSC/WSC-ARC-ARB-016/textures/"
+  },
+  "web_glb_bytes": 309700,
+  "tris_full": 2080,
+  "tris_web": 2080,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Procedural (owned geometry). Arched aged-brass backplate with opal glass. The hammered-brass texture still reads slightly blotchy at close range; acceptable in a room, not as a hero shot.",
+  "status": "needs_review"
+ },
+ {
+  "code": "RUG-SAD-ARB-200",
+  "type": "rug",
+  "section": "textiles",
+  "form_family": "ARB",
+  "name_en": "Sadu-style flat-weave rug, 200 x 300 cm",
+  "name_ar": "سجادة منسوجة مسطحة بطابع السدو 200 × 300 سم",
+  "styles": [
+   "modern_arabic",
+   "bohemian"
+  ],
+  "rooms": [
+   "living",
+   "majlis",
+   "entrance"
+  ],
+  "width_m": 2.004,
+  "depth_m": 3.154,
+  "height_m": 0.009,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.0,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "fabric": [
+    "MAT-TEX-SAD-001"
+   ],
+   "fill": [
+    "MAT-FAB-LIN-066"
+   ]
+  },
+  "default_materials": {
+   "fabric": "MAT-TEX-SAD-001",
+   "fill": "MAT-FAB-LIN-066"
+  },
+  "price_tier": "mid",
+  "price_sar": 3800,
+  "price_estimated": true,
+  "spec_en": "Flat-weave wool rug 2000 x 3000 mm, thickness 9 mm, original Sadu-style design (geometric bands, triangles and diamonds in black, madder red, natural white and camel), bound selvedges, knotted warp fringes 70 mm on both ends.",
+  "spec_ar": "سجادة صوف منسوجة مسطحة 2000 × 3000 مم بسماكة 9 مم، بتصميم أصلي بطابع السدو (أشرطة هندسية ومثلثات ومعينات بالأسود والأحمر الفوي والأبيض الطبيعي ولون الجمل)، حواف جانبية مقفلة، وأهداب معقودة 70 مم في الطرفين.",
+  "source": "Procedural (this library, tools/procedural/arabic.py, rug)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/textiles/RUG/RUG-SAD-ARB-200/RUG-SAD-ARB-200.blend",
+   "glb": "library/textiles/RUG/RUG-SAD-ARB-200/RUG-SAD-ARB-200.glb",
+   "web_glb": "library/textiles/RUG/RUG-SAD-ARB-200/RUG-SAD-ARB-200_web.glb",
+   "plan_svg": "library/textiles/RUG/RUG-SAD-ARB-200/RUG-SAD-ARB-200_plan.svg",
+   "ifc": "library/textiles/RUG/RUG-SAD-ARB-200/RUG-SAD-ARB-200.ifc",
+   "thumb": "library/textiles/RUG/RUG-SAD-ARB-200/RUG-SAD-ARB-200_thumb.png",
+   "textures": "library/textiles/RUG/RUG-SAD-ARB-200/textures/"
+  },
+  "web_glb_bytes": 900624,
+  "tris_full": 12604,
+  "tris_web": 12604,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Procedural (owned geometry). Original Sadu design (owned texture), flat-weave relief in the normal map. Reads as a real flat-weave; fringes are small and only visible close up.",
+  "status": "approved"
+ },
+ {
+  "code": "CUS-FLR-ARB-060",
+  "type": "floor_cushion",
+  "section": "textiles",
+  "form_family": "ARB",
+  "name_en": "Tufted floor cushion, terracotta, 60 cm",
+  "name_ar": "وسادة أرضية مزررة بلون طيني 60 سم",
+  "styles": [
+   "modern_arabic",
+   "bohemian"
+  ],
+  "rooms": [
+   "living",
+   "majlis",
+   "children_bedroom"
+  ],
+  "width_m": 0.624,
+  "depth_m": 0.624,
+  "height_m": 0.196,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.0,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "fabric": [
+    "MAT-FAB-TER-085",
+    "MAT-FAB-LIN-066",
+    "MAT-LEA-TAN-029"
+   ]
+  },
+  "default_materials": {
+   "fabric": "MAT-FAB-TER-085"
+  },
+  "price_tier": "economy",
+  "price_sar": 280,
+  "price_estimated": true,
+  "spec_en": "Square floor cushion 600 x 600 x 160 mm, woven terracotta upholstery fabric, welted edges, centre tuft with covered buttons both sides, removable cover with zip, fibre and foam-chip fill.",
+  "spec_ar": "وسادة أرضية مربعة 600 × 600 × 160 مم، قماش تنجيد منسوج بلون طيني، حواف بارزة، تزرير في المنتصف بأزرار مكسوة من الجهتين، غطاء قابل للفك بسحاب، وحشوة من الألياف وقطع الإسفنج.",
+  "source": "Procedural (this library, tools/procedural/arabic.py, floor_cushion)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/textiles/CUS/CUS-FLR-ARB-060/CUS-FLR-ARB-060.blend",
+   "glb": "library/textiles/CUS/CUS-FLR-ARB-060/CUS-FLR-ARB-060.glb",
+   "web_glb": "library/textiles/CUS/CUS-FLR-ARB-060/CUS-FLR-ARB-060_web.glb",
+   "plan_svg": "library/textiles/CUS/CUS-FLR-ARB-060/CUS-FLR-ARB-060_plan.svg",
+   "ifc": "library/textiles/CUS/CUS-FLR-ARB-060/CUS-FLR-ARB-060.ifc",
+   "thumb": "library/textiles/CUS/CUS-FLR-ARB-060/CUS-FLR-ARB-060_thumb.png",
+   "textures": "library/textiles/CUS/CUS-FLR-ARB-060/textures/"
+  },
+  "web_glb_bytes": 608456,
+  "tris_full": 25500,
+  "tris_web": 25500,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Procedural (owned geometry). Tufted terracotta floor cushion with buttons. Photo-real at room scale.",
+  "status": "approved"
+ },
+ {
+  "code": "CUR-WAV-STR-140",
+  "type": "curtain",
+  "section": "textiles",
+  "form_family": "STR",
+  "name_en": "Linen ripple-fold curtain panel, 140 x 260 cm",
+  "name_ar": "ستارة كتان بطيات موجية 140 × 260 سم",
+  "styles": [
+   "modern_arabic",
+   "warm_contemporary",
+   "scandinavian",
+   "modern"
+  ],
+  "rooms": [
+   "living",
+   "majlis",
+   "master_bedroom",
+   "dining"
+  ],
+  "width_m": 1.411,
+  "depth_m": 0.173,
+  "height_m": 2.608,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.1,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "fabric": [
+    "MAT-FAB-LIN-066",
+    "MAT-FAB-TER-085"
+   ]
+  },
+  "default_materials": {
+   "fabric": "MAT-FAB-LIN-066"
+  },
+  "price_tier": "mid",
+  "price_sar": 650,
+  "price_estimated": true,
+  "spec_en": "Curtain panel, finished width 1400 mm, drop 2600 mm: natural linen-look woven fabric, ripple-fold heading tape (100% fullness), weighted hem 40 mm. Price per panel, made to measure; track and installation excluded.",
+  "spec_ar": "ستارة بعرض نهائي 1400 مم وطول 2600 مم: قماش منسوج بمظهر الكتان الطبيعي، شريط علوي بطيات موجية (امتلاء 100%)، حاشية سفلية مثقلة 40 مم. السعر للوح الواحد حسب المقاس، لا يشمل المجرى والتركيب.",
+  "source": "Procedural (this library, tools/procedural/arabic.py, curtain)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/textiles/CUR/CUR-WAV-STR-140/CUR-WAV-STR-140.blend",
+   "glb": "library/textiles/CUR/CUR-WAV-STR-140/CUR-WAV-STR-140.glb",
+   "web_glb": "library/textiles/CUR/CUR-WAV-STR-140/CUR-WAV-STR-140_web.glb",
+   "plan_svg": "library/textiles/CUR/CUR-WAV-STR-140/CUR-WAV-STR-140_plan.svg",
+   "ifc": "library/textiles/CUR/CUR-WAV-STR-140/CUR-WAV-STR-140.ifc",
+   "thumb": "library/textiles/CUR/CUR-WAV-STR-140/CUR-WAV-STR-140_thumb.png",
+   "textures": "library/textiles/CUR/CUR-WAV-STR-140/textures/"
+  },
+  "web_glb_bytes": 903476,
+  "tris_full": 177588,
+  "tris_web": 100000,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Procedural (owned geometry). Ripple-fold curtain with randomised folds. The fold rhythm is still too regular and the hem too clean, so it reads as CG. Needs a cloth-simulated drape.",
+  "status": "needs_review"
+ },
+ {
+  "code": "DEC-MBK-ARB-015",
+  "type": "incense_burner",
+  "section": "decor",
+  "form_family": "ARB",
+  "name_en": "Walnut and brass mabkhara (incense burner)",
+  "name_ar": "مبخرة من خشب الجوز والنحاس",
+  "styles": [
+   "modern_arabic"
+  ],
+  "rooms": [
+   "living",
+   "majlis",
+   "entrance"
+  ],
+  "width_m": 0.15,
+  "depth_m": 0.15,
+  "height_m": 0.24,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.0,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "wood": [
+    "MAT-WOD-WAL-066",
+    "MAT-WOD-OAK-049"
+   ],
+   "metal": [
+    "MAT-MET-BRS-007"
+   ]
+  },
+  "default_materials": {
+   "wood": "MAT-WOD-WAL-066",
+   "metal": "MAT-MET-BRS-007"
+  },
+  "price_tier": "economy",
+  "price_sar": 350,
+  "price_estimated": true,
+  "spec_en": "Mabkhara (incense burner) 150 x 150 x 236 mm: stepped square solid-walnut body, aged-brass bands and corner studs, removable brass bowl for coal and oud.",
+  "spec_ar": "مبخرة 150 × 150 × 236 مم: جسم مربع متدرج من خشب الجوز الصلب، أحزمة وزوايا من النحاس المعتق، ووعاء نحاسي قابل للإزالة للفحم والعود.",
+  "source": "Procedural (this library, tools/procedural/arabic.py, mabkhara)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/decor/DEC/DEC-MBK-ARB-015/DEC-MBK-ARB-015.blend",
+   "glb": "library/decor/DEC/DEC-MBK-ARB-015/DEC-MBK-ARB-015.glb",
+   "web_glb": "library/decor/DEC/DEC-MBK-ARB-015/DEC-MBK-ARB-015_web.glb",
+   "plan_svg": "library/decor/DEC/DEC-MBK-ARB-015/DEC-MBK-ARB-015_plan.svg",
+   "ifc": "library/decor/DEC/DEC-MBK-ARB-015/DEC-MBK-ARB-015.ifc",
+   "thumb": "library/decor/DEC/DEC-MBK-ARB-015/DEC-MBK-ARB-015_thumb.png",
+   "textures": "library/decor/DEC/DEC-MBK-ARB-015/textures/"
+  },
+  "web_glb_bytes": 551444,
+  "tris_full": 1264,
+  "tris_web": 1264,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Procedural (owned geometry). Walnut mabkhara (incense burner) with brass bands and bowl. Photo-real.",
+  "status": "approved"
+ },
+ {
+  "code": "DEC-DLH-ARB-022",
+  "type": "coffee_pot",
+  "section": "decor",
+  "form_family": "ARB",
+  "name_en": "Brass dallah (Arabic coffee pot)",
+  "name_ar": "دلة قهوة عربية نحاسية",
+  "styles": [
+   "modern_arabic"
+  ],
+  "rooms": [
+   "living",
+   "majlis",
+   "dining"
+  ],
+  "width_m": 0.226,
+  "depth_m": 0.136,
+  "height_m": 0.3,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.0,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "metal": [
+    "MAT-MET-BRS-007"
+   ]
+  },
+  "default_materials": {
+   "metal": "MAT-MET-BRS-007"
+  },
+  "price_tier": "economy",
+  "price_sar": 420,
+  "price_estimated": true,
+  "spec_en": "Dallah (Arabic coffee pot), height 300 mm, capacity approx. 1 L: spun aged-brass body on a stepped foot, tall neck, crescent beak spout, stepped lid with finial, cast handle. Decorative and serving use.",
+  "spec_ar": "دلة قهوة عربية بارتفاع 300 مم وسعة تقريبية 1 لتر: جسم من النحاس المعتق المشكل بالدوران على قاعدة متدرجة، رقبة طويلة، صنبور هلالي، غطاء متدرج بنهاية زخرفية، ومقبض مصبوب. للزينة والتقديم.",
+  "source": "Procedural (this library, tools/procedural/arabic.py, dallah)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/decor/DEC/DEC-DLH-ARB-022/DEC-DLH-ARB-022.blend",
+   "glb": "library/decor/DEC/DEC-DLH-ARB-022/DEC-DLH-ARB-022.glb",
+   "web_glb": "library/decor/DEC/DEC-DLH-ARB-022/DEC-DLH-ARB-022_web.glb",
+   "plan_svg": "library/decor/DEC/DEC-DLH-ARB-022/DEC-DLH-ARB-022_plan.svg",
+   "ifc": "library/decor/DEC/DEC-DLH-ARB-022/DEC-DLH-ARB-022.ifc",
+   "thumb": "library/decor/DEC/DEC-DLH-ARB-022/DEC-DLH-ARB-022_thumb.png",
+   "textures": "library/decor/DEC/DEC-DLH-ARB-022/textures/"
+  },
+  "web_glb_bytes": 369460,
+  "tris_full": 4344,
+  "tris_web": 4344,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Procedural (owned geometry). Aged-brass dallah (Arabic coffee pot). Photo-real at decor scale.",
+  "status": "approved"
+ },
+ {
+  "code": "ART-GEO-ARB-090",
+  "type": "wall_art",
+  "section": "decor",
+  "form_family": "ARB",
+  "name_en": "Geometric star relief wall panel, 90 cm",
+  "name_ar": "لوحة جدارية بنقش النجمة الهندسية البارز 90 سم",
+  "styles": [
+   "modern_arabic",
+   "modern_classic"
+  ],
+  "rooms": [
+   "living",
+   "majlis",
+   "entrance",
+   "dining"
+  ],
+  "width_m": 0.9,
+  "depth_m": 0.045,
+  "height_m": 0.9,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.0,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "panel": [
+    "MAT-PLS-LIM-001",
+    "MAT-FAB-TER-085",
+    "MAT-FAB-LIN-066"
+   ],
+   "wood": [
+    "MAT-WOD-WAL-066",
+    "MAT-WOD-OAK-049",
+    "MAT-MET-BRS-007"
+   ]
+  },
+  "default_materials": {
+   "panel": "MAT-PLS-LIM-001",
+   "wood": "MAT-WOD-WAL-066"
+  },
+  "price_tier": "mid",
+  "price_sar": 1100,
+  "price_estimated": true,
+  "spec_en": "Wall panel 900 x 900 x 45 mm: smooth lime-plaster backing board with a raised CNC-cut walnut lattice of eight-point stars, walnut frame 35 mm, concealed French-cleat fixing.",
+  "spec_ar": "لوحة جدارية 900 × 900 × 45 مم: لوح خلفي بلياسة جيرية ناعمة عليه شبك بارز من خشب الجوز مقصوص بالـ CNC بنقش النجوم الثمانية، إطار من الجوز 35 مم، وتثبيت مخفي.",
+  "source": "Procedural (this library, tools/procedural/arabic.py, wall_art)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/decor/ART/ART-GEO-ARB-090/ART-GEO-ARB-090.blend",
+   "glb": "library/decor/ART/ART-GEO-ARB-090/ART-GEO-ARB-090.glb",
+   "web_glb": "library/decor/ART/ART-GEO-ARB-090/ART-GEO-ARB-090_web.glb",
+   "plan_svg": "library/decor/ART/ART-GEO-ARB-090/ART-GEO-ARB-090_plan.svg",
+   "ifc": "library/decor/ART/ART-GEO-ARB-090/ART-GEO-ARB-090.ifc",
+   "thumb": "library/decor/ART/ART-GEO-ARB-090/ART-GEO-ARB-090_thumb.png",
+   "textures": "library/decor/ART/ART-GEO-ARB-090/textures/"
+  },
+  "web_glb_bytes": 674288,
+  "tris_full": 9148,
+  "tris_web": 9148,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Procedural (owned geometry). Walnut geometric lattice wall panel on a limewash plaster ground. Photo-real.",
+  "status": "approved"
+ },
+ {
+  "code": "CTB-GEO-ARB-120",
+  "type": "coffee_table",
+  "section": "furniture",
+  "form_family": "ARB",
+  "name_en": "Square coffee table, geometric fretwork base, 120 cm",
+  "name_ar": "طاولة قهوة مربعة بقاعدة مفرغة هندسية 120 سم",
+  "styles": [
+   "modern_arabic",
+   "modern",
+   "warm_contemporary"
+  ],
+  "rooms": [
+   "living",
+   "majlis"
+  ],
+  "width_m": 1.199,
+  "depth_m": 1.2,
+  "height_m": 0.369,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.45,
+   "back": 0.45,
+   "left": 0.45,
+   "right": 0.45
+  },
+  "parts": {
+   "base": [
+    "original",
+    "MAT-MET-BLK-046"
+   ],
+   "wood": [
+    "original",
+    "MAT-WOD-WAL-066",
+    "MAT-WOD-OAK-049"
+   ]
+  },
+  "default_materials": {
+   "base": "original",
+   "wood": "original"
+  },
+  "price_tier": "mid",
+  "price_sar": 2900,
+  "price_estimated": true,
+  "spec_en": "Square coffee table 1200 x 1200 x 370 mm: black lacquered top and sides over an open geometric fretwork frame in solid wood.",
+  "spec_ar": "طاولة قهوة مربعة 1200 × 1200 × 370 مم: سطح وجوانب بطلاء أسود فوق إطار مفرغ بنقش هندسي من الخشب الصلب.",
+  "source": "Poly Haven: Modern Coffee Table 02 (modern_coffee_table_02)",
+  "source_url": "https://polyhaven.com/a/modern_coffee_table_02",
+  "author": "Amin",
+  "licence": "CC0 1.0 Universal (public domain dedication)",
+  "licence_url": "https://polyhaven.com/license",
+  "files": {
+   "blend": "library/furniture/CTB/CTB-GEO-ARB-120/CTB-GEO-ARB-120.blend",
+   "glb": "library/furniture/CTB/CTB-GEO-ARB-120/CTB-GEO-ARB-120.glb",
+   "web_glb": "library/furniture/CTB/CTB-GEO-ARB-120/CTB-GEO-ARB-120_web.glb",
+   "plan_svg": "library/furniture/CTB/CTB-GEO-ARB-120/CTB-GEO-ARB-120_plan.svg",
+   "ifc": "library/furniture/CTB/CTB-GEO-ARB-120/CTB-GEO-ARB-120.ifc",
+   "thumb": "library/furniture/CTB/CTB-GEO-ARB-120/CTB-GEO-ARB-120_thumb.png",
+   "textures": "library/furniture/CTB/CTB-GEO-ARB-120/textures/"
+  },
+  "web_glb_bytes": 423864,
+  "tris_full": 13641,
+  "tris_web": 13641,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Scanned/pro-modelled (Poly Haven). Dark-stained box table with a geometric wood fretwork top. Photo-real; 4 duplicate source faces removed in the build.",
+  "status": "approved"
+ },
+ {
+  "code": "PND-LNT-CLS-058",
+  "type": "pendant",
+  "section": "lighting",
+  "form_family": "CLS",
+  "name_en": "Ornate lantern chandelier, 58 cm",
+  "name_ar": "ثريا فانوس مزخرفة 58 سم",
+  "styles": [
+   "modern_arabic",
+   "modern_classic"
+  ],
+  "rooms": [
+   "living",
+   "majlis",
+   "entrance",
+   "dining"
+  ],
+  "width_m": 0.579,
+  "depth_m": 0.575,
+  "height_m": 0.878,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.0,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "metal": [
+    "original"
+   ],
+   "glass": [
+    "original"
+   ],
+   "bulb": [
+    "MAT-LGT-BLB-001"
+   ]
+  },
+  "default_materials": {
+   "metal": "original",
+   "glass": "original",
+   "bulb": "MAT-LGT-BLB-001"
+  },
+  "price_tier": "premium",
+  "price_sar": 2400,
+  "price_estimated": true,
+  "spec_en": "Lantern chandelier 580 x 575 mm, height 880 mm: cast and wrought metal frame in antique bronze finish with scroll arms, seeded glass panels, single E27 lamp, LED 10 W 2700 K, 230 V.",
+  "spec_ar": "ثريا فانوس 580 × 575 مم وارتفاع 880 مم: هيكل معدني مصبوب ومشغول بتشطيب برونزي عتيق مع أذرع حلزونية، ألواح زجاج، مصباح واحد E27 بقدرة LED 10 واط 2700 كلفن، 230 فولت.",
+  "source": "Poly Haven: Lantern Chandelier 01 (lantern_chandelier_01)",
+  "source_url": "https://polyhaven.com/a/lantern_chandelier_01",
+  "author": "Kirill Sannikov",
+  "licence": "CC0 1.0 Universal (public domain dedication)",
+  "licence_url": "https://polyhaven.com/license",
+  "files": {
+   "blend": "library/lighting/PND/PND-LNT-CLS-058/PND-LNT-CLS-058.blend",
+   "glb": "library/lighting/PND/PND-LNT-CLS-058/PND-LNT-CLS-058.glb",
+   "web_glb": "library/lighting/PND/PND-LNT-CLS-058/PND-LNT-CLS-058_web.glb",
+   "plan_svg": "library/lighting/PND/PND-LNT-CLS-058/PND-LNT-CLS-058_plan.svg",
+   "ifc": "library/lighting/PND/PND-LNT-CLS-058/PND-LNT-CLS-058.ifc",
+   "thumb": "library/lighting/PND/PND-LNT-CLS-058/PND-LNT-CLS-058_thumb.png",
+   "textures": "library/lighting/PND/PND-LNT-CLS-058/textures/"
+  },
+  "web_glb_bytes": 699164,
+  "tris_full": 5971,
+  "tris_web": 5971,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Scanned/pro-modelled (Poly Haven). Antique-bronze lantern chandelier with patterned glass. The source bulb had no textures, so it uses the library warm bulb.",
+  "status": "approved"
+ },
+ {
+  "code": "LNT-HNG-CLS-012",
+  "type": "lantern",
+  "section": "decor",
+  "form_family": "CLS",
+  "name_en": "Small hanging brass lantern with glass",
+  "name_ar": "فانوس نحاسي صغير معلق بزجاج",
+  "styles": [
+   "modern_arabic",
+   "bohemian"
+  ],
+  "rooms": [
+   "living",
+   "majlis",
+   "entrance"
+  ],
+  "width_m": 0.123,
+  "depth_m": 0.123,
+  "height_m": 0.381,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.0,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "metal": [
+    "original"
+   ],
+   "glass": [
+    "MAT-GLS-CLR-001"
+   ]
+  },
+  "default_materials": {
+   "metal": "original",
+   "glass": "MAT-GLS-CLR-001"
+  },
+  "price_tier": "economy",
+  "price_sar": 260,
+  "price_estimated": true,
+  "spec_en": "Hanging candle lantern, diameter 123 mm, height 380 mm including chain: brass body and chain, glass panels. For tea-light or LED candle.",
+  "spec_ar": "فانوس شموع معلق بقطر 123 مم وارتفاع 380 مم مع السلسلة: جسم وسلسلة من النحاس وألواح زجاجية. لشمعة صغيرة أو شمعة LED.",
+  "source": "Poly Haven: Brass Diya Lantern (brass_diya_lantern)",
+  "source_url": "https://polyhaven.com/a/brass_diya_lantern",
+  "author": "Bhargav Kubal",
+  "licence": "CC0 1.0 Universal (public domain dedication)",
+  "licence_url": "https://polyhaven.com/license",
+  "files": {
+   "blend": "library/decor/LNT/LNT-HNG-CLS-012/LNT-HNG-CLS-012.blend",
+   "glb": "library/decor/LNT/LNT-HNG-CLS-012/LNT-HNG-CLS-012.glb",
+   "web_glb": "library/decor/LNT/LNT-HNG-CLS-012/LNT-HNG-CLS-012_web.glb",
+   "plan_svg": "library/decor/LNT/LNT-HNG-CLS-012/LNT-HNG-CLS-012_plan.svg",
+   "ifc": "library/decor/LNT/LNT-HNG-CLS-012/LNT-HNG-CLS-012.ifc",
+   "thumb": "library/decor/LNT/LNT-HNG-CLS-012/LNT-HNG-CLS-012_thumb.png",
+   "textures": "library/decor/LNT/LNT-HNG-CLS-012/textures/"
+  },
+  "web_glb_bytes": 433660,
+  "tris_full": 12670,
+  "tris_web": 12670,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Scanned/pro-modelled (Poly Haven). Brass hanging lantern. The source gave its glass no transparency (it rendered black), so it uses library clear glass; the candle flame is removed.",
+  "status": "approved"
+ },
+ {
+  "code": "CDL-SET-CLS-105",
+  "type": "candle_holder",
+  "section": "decor",
+  "form_family": "CLS",
+  "name_en": "Brass candelabra set of three",
+  "name_ar": "طقم شمعدانات نحاسية من ثلاث قطع",
+  "styles": [
+   "modern_arabic",
+   "modern_classic"
+  ],
+  "rooms": [
+   "living",
+   "majlis",
+   "dining"
+  ],
+  "width_m": 1.053,
+  "depth_m": 0.365,
+  "height_m": 0.809,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.0,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "metal": [
+    "original"
+   ],
+   "fill": [
+    "original"
+   ]
+  },
+  "default_materials": {
+   "metal": "original",
+   "fill": "original"
+  },
+  "price_tier": "mid",
+  "price_sar": 520,
+  "price_estimated": true,
+  "spec_en": "Set of three cast-brass candle holders (single, three-arm and five-arm), heights 300 to 835 mm, with ivory pillar candles. Set footprint 1050 x 365 mm as arranged.",
+  "spec_ar": "طقم من ثلاثة شمعدانات نحاسية مصبوبة (فردي، بثلاثة أذرع، وبخمسة أذرع) بارتفاعات من 300 إلى 835 مم مع شموع عاجية. مساحة الطقم 1050 × 365 مم كما هو مرتب.",
+  "source": "Poly Haven: Brass Candleholders (brass_candleholders)",
+  "source_url": "https://polyhaven.com/a/brass_candleholders",
+  "author": "Tina",
+  "licence": "CC0 1.0 Universal (public domain dedication)",
+  "licence_url": "https://polyhaven.com/license",
+  "files": {
+   "blend": "library/decor/CDL/CDL-SET-CLS-105/CDL-SET-CLS-105.blend",
+   "glb": "library/decor/CDL/CDL-SET-CLS-105/CDL-SET-CLS-105.glb",
+   "web_glb": "library/decor/CDL/CDL-SET-CLS-105/CDL-SET-CLS-105_web.glb",
+   "plan_svg": "library/decor/CDL/CDL-SET-CLS-105/CDL-SET-CLS-105_plan.svg",
+   "ifc": "library/decor/CDL/CDL-SET-CLS-105/CDL-SET-CLS-105.ifc",
+   "thumb": "library/decor/CDL/CDL-SET-CLS-105/CDL-SET-CLS-105_thumb.png",
+   "textures": "library/decor/CDL/CDL-SET-CLS-105/textures/"
+  },
+  "web_glb_bytes": 902080,
+  "tris_full": 41848,
+  "tris_web": 41848,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Scanned/pro-modelled (Poly Haven). Photo-real brass candelabra, but the three pieces (1, 3 and 5 arms) are laid out 1.05 m apart as one item, as in the source. For BoQ and placement they should be split into three items: needs your decision.",
+  "status": "needs_review"
+ },
+ {
+  "code": "VAS-BRS-CLS-023",
+  "type": "vase",
+  "section": "decor",
+  "form_family": "CLS",
+  "name_en": "Tall brass vase, 69 cm",
+  "name_ar": "مزهرية نحاسية طويلة 69 سم",
+  "styles": [
+   "modern_arabic",
+   "modern_classic"
+  ],
+  "rooms": [
+   "living",
+   "majlis",
+   "entrance"
+  ],
+  "width_m": 0.227,
+  "depth_m": 0.227,
+  "height_m": 0.693,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.0,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "metal": [
+    "original"
+   ]
+  },
+  "default_materials": {
+   "metal": "original"
+  },
+  "price_tier": "mid",
+  "price_sar": 650,
+  "price_estimated": true,
+  "spec_en": "Floor or console vase, spun brass with engraved bands, diameter 227 mm, height 692 mm.",
+  "spec_ar": "مزهرية أرضية أو للكونسول من النحاس المشكل بالدوران بأحزمة محفورة، بقطر 227 مم وارتفاع 692 مم.",
+  "source": "Poly Haven: Brass Vase 01 (brass_vase_01)",
+  "source_url": "https://polyhaven.com/a/brass_vase_01",
+  "author": "Rico Cilliers",
+  "licence": "CC0 1.0 Universal (public domain dedication)",
+  "licence_url": "https://polyhaven.com/license",
+  "files": {
+   "blend": "library/decor/VAS/VAS-BRS-CLS-023/VAS-BRS-CLS-023.blend",
+   "glb": "library/decor/VAS/VAS-BRS-CLS-023/VAS-BRS-CLS-023.glb",
+   "web_glb": "library/decor/VAS/VAS-BRS-CLS-023/VAS-BRS-CLS-023_web.glb",
+   "plan_svg": "library/decor/VAS/VAS-BRS-CLS-023/VAS-BRS-CLS-023_plan.svg",
+   "ifc": "library/decor/VAS/VAS-BRS-CLS-023/VAS-BRS-CLS-023.ifc",
+   "thumb": "library/decor/VAS/VAS-BRS-CLS-023/VAS-BRS-CLS-023_thumb.png",
+   "textures": "library/decor/VAS/VAS-BRS-CLS-023/textures/"
+  },
+  "web_glb_bytes": 907656,
+  "tris_full": 21440,
+  "tris_web": 21440,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Scanned/pro-modelled (Poly Haven). Brass vase. Photo-real.",
+  "status": "approved"
+ },
+ {
+  "code": "VAS-EWR-CLS-021",
+  "type": "vase",
+  "section": "decor",
+  "form_family": "CLS",
+  "name_en": "Brass ewer, 53 cm",
+  "name_ar": "إبريق نحاسي للزينة 53 سم",
+  "styles": [
+   "modern_arabic",
+   "modern_classic"
+  ],
+  "rooms": [
+   "living",
+   "majlis",
+   "entrance"
+  ],
+  "width_m": 0.21,
+  "depth_m": 0.21,
+  "height_m": 0.529,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.0,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "metal": [
+    "original"
+   ]
+  },
+  "default_materials": {
+   "metal": "original"
+  },
+  "price_tier": "mid",
+  "price_sar": 480,
+  "price_estimated": true,
+  "spec_en": "Decorative brass ewer with long neck and handle, diameter 210 mm, height 529 mm.",
+  "spec_ar": "إبريق زينة من النحاس برقبة طويلة ومقبض، بقطر 210 مم وارتفاع 529 مم.",
+  "source": "Poly Haven: Brass Vase 02 (brass_vase_02)",
+  "source_url": "https://polyhaven.com/a/brass_vase_02",
+  "author": "Rico Cilliers",
+  "licence": "CC0 1.0 Universal (public domain dedication)",
+  "licence_url": "https://polyhaven.com/license",
+  "files": {
+   "blend": "library/decor/VAS/VAS-EWR-CLS-021/VAS-EWR-CLS-021.blend",
+   "glb": "library/decor/VAS/VAS-EWR-CLS-021/VAS-EWR-CLS-021.glb",
+   "web_glb": "library/decor/VAS/VAS-EWR-CLS-021/VAS-EWR-CLS-021_web.glb",
+   "plan_svg": "library/decor/VAS/VAS-EWR-CLS-021/VAS-EWR-CLS-021_plan.svg",
+   "ifc": "library/decor/VAS/VAS-EWR-CLS-021/VAS-EWR-CLS-021.ifc",
+   "thumb": "library/decor/VAS/VAS-EWR-CLS-021/VAS-EWR-CLS-021_thumb.png",
+   "textures": "library/decor/VAS/VAS-EWR-CLS-021/textures/"
+  },
+  "web_glb_bytes": 544296,
+  "tris_full": 6890,
+  "tris_web": 6890,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Scanned/pro-modelled (Poly Haven). Brass ewer. Photo-real.",
+  "status": "approved"
+ },
+ {
+  "code": "VAS-BRS-CLS-008",
+  "type": "vase",
+  "section": "decor",
+  "form_family": "CLS",
+  "name_en": "Small engraved brass vase, 20 cm",
+  "name_ar": "مزهرية نحاسية صغيرة محفورة 20 سم",
+  "styles": [
+   "modern_arabic",
+   "modern_classic",
+   "bohemian"
+  ],
+  "rooms": [
+   "living",
+   "majlis",
+   "master_bedroom"
+  ],
+  "width_m": 0.083,
+  "depth_m": 0.083,
+  "height_m": 0.2,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.0,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "metal": [
+    "original"
+   ]
+  },
+  "default_materials": {
+   "metal": "original"
+  },
+  "price_tier": "economy",
+  "price_sar": 120,
+  "price_estimated": true,
+  "spec_en": "Small brass bud vase with chased decoration, diameter 83 mm, height 200 mm.",
+  "spec_ar": "مزهرية صغيرة من النحاس بزخرفة مطروقة، بقطر 83 مم وارتفاع 200 مم.",
+  "source": "Poly Haven: Brass Vase 03 (brass_vase_03)",
+  "source_url": "https://polyhaven.com/a/brass_vase_03",
+  "author": "Rico Cilliers",
+  "licence": "CC0 1.0 Universal (public domain dedication)",
+  "licence_url": "https://polyhaven.com/license",
+  "files": {
+   "blend": "library/decor/VAS/VAS-BRS-CLS-008/VAS-BRS-CLS-008.blend",
+   "glb": "library/decor/VAS/VAS-BRS-CLS-008/VAS-BRS-CLS-008.glb",
+   "web_glb": "library/decor/VAS/VAS-BRS-CLS-008/VAS-BRS-CLS-008_web.glb",
+   "plan_svg": "library/decor/VAS/VAS-BRS-CLS-008/VAS-BRS-CLS-008_plan.svg",
+   "ifc": "library/decor/VAS/VAS-BRS-CLS-008/VAS-BRS-CLS-008.ifc",
+   "thumb": "library/decor/VAS/VAS-BRS-CLS-008/VAS-BRS-CLS-008_thumb.png",
+   "textures": "library/decor/VAS/VAS-BRS-CLS-008/textures/"
+  },
+  "web_glb_bytes": 357920,
+  "tris_full": 2616,
+  "tris_web": 2616,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Scanned/pro-modelled (Poly Haven). Small embossed copper-brass vase. Photo-real.",
+  "status": "approved"
+ },
+ {
+  "code": "DEC-JAR-CLS-030",
+  "type": "lidded_jar",
+  "section": "decor",
+  "form_family": "CLS",
+  "name_en": "Lidded brass jar, 30 cm",
+  "name_ar": "وعاء نحاسي بغطاء 30 سم",
+  "styles": [
+   "modern_arabic",
+   "modern_classic"
+  ],
+  "rooms": [
+   "living",
+   "majlis",
+   "dining"
+  ],
+  "width_m": 0.302,
+  "depth_m": 0.302,
+  "height_m": 0.291,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.0,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "metal": [
+    "original"
+   ]
+  },
+  "default_materials": {
+   "metal": "original"
+  },
+  "price_tier": "economy",
+  "price_sar": 380,
+  "price_estimated": true,
+  "spec_en": "Decorative lidded brass jar with turned finial, diameter 302 mm, height 291 mm.",
+  "spec_ar": "وعاء زينة من النحاس بغطاء ونهاية مخروطة، بقطر 302 مم وارتفاع 291 مم.",
+  "source": "Poly Haven: Brass Pot 01 (brass_pot_01)",
+  "source_url": "https://polyhaven.com/a/brass_pot_01",
+  "author": "Rico Cilliers",
+  "licence": "CC0 1.0 Universal (public domain dedication)",
+  "licence_url": "https://polyhaven.com/license",
+  "files": {
+   "blend": "library/decor/DEC/DEC-JAR-CLS-030/DEC-JAR-CLS-030.blend",
+   "glb": "library/decor/DEC/DEC-JAR-CLS-030/DEC-JAR-CLS-030.glb",
+   "web_glb": "library/decor/DEC/DEC-JAR-CLS-030/DEC-JAR-CLS-030_web.glb",
+   "plan_svg": "library/decor/DEC/DEC-JAR-CLS-030/DEC-JAR-CLS-030_plan.svg",
+   "ifc": "library/decor/DEC/DEC-JAR-CLS-030/DEC-JAR-CLS-030.ifc",
+   "thumb": "library/decor/DEC/DEC-JAR-CLS-030/DEC-JAR-CLS-030_thumb.png",
+   "textures": "library/decor/DEC/DEC-JAR-CLS-030/textures/"
+  },
+  "web_glb_bytes": 367020,
+  "tris_full": 3760,
+  "tris_web": 3760,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Scanned/pro-modelled (Poly Haven). Lidded copper jar with wooden knob. Photo-real.",
+  "status": "approved"
+ },
+ {
+  "code": "VAS-CER-CRV-020",
+  "type": "vase",
+  "section": "decor",
+  "form_family": "CRV",
+  "name_en": "White ceramic vase with spout, 40 cm",
+  "name_ar": "مزهرية سيراميك بيضاء بفوهة 40 سم",
+  "styles": [
+   "modern_arabic",
+   "warm_contemporary",
+   "scandinavian"
+  ],
+  "rooms": [
+   "living",
+   "majlis",
+   "entrance"
+  ],
+  "width_m": 0.204,
+  "depth_m": 0.204,
+  "height_m": 0.4,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.0,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "body": [
+    "original"
+   ]
+  },
+  "default_materials": {
+   "body": "original"
+  },
+  "price_tier": "economy",
+  "price_sar": 220,
+  "price_estimated": true,
+  "spec_en": "Glazed white stoneware vase with pinched spout, diameter 204 mm, height 400 mm.",
+  "spec_ar": "مزهرية من الفخار الحجري المزجج الأبيض بفوهة مقروصة، بقطر 204 مم وارتفاع 400 مم.",
+  "source": "Poly Haven: Ceramic Vase 01 (ceramic_vase_01)",
+  "source_url": "https://polyhaven.com/a/ceramic_vase_01",
+  "author": "James Ray Cock",
+  "licence": "CC0 1.0 Universal (public domain dedication)",
+  "licence_url": "https://polyhaven.com/license",
+  "files": {
+   "blend": "library/decor/VAS/VAS-CER-CRV-020/VAS-CER-CRV-020.blend",
+   "glb": "library/decor/VAS/VAS-CER-CRV-020/VAS-CER-CRV-020.glb",
+   "web_glb": "library/decor/VAS/VAS-CER-CRV-020/VAS-CER-CRV-020_web.glb",
+   "plan_svg": "library/decor/VAS/VAS-CER-CRV-020/VAS-CER-CRV-020_plan.svg",
+   "ifc": "library/decor/VAS/VAS-CER-CRV-020/VAS-CER-CRV-020.ifc",
+   "thumb": "library/decor/VAS/VAS-CER-CRV-020/VAS-CER-CRV-020_thumb.png",
+   "textures": "library/decor/VAS/VAS-CER-CRV-020/textures/"
+  },
+  "web_glb_bytes": 472440,
+  "tris_full": 10296,
+  "tris_web": 10296,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Scanned/pro-modelled (Poly Haven). White ceramic bottle vase. Photo-real.",
+  "status": "approved"
+ },
+ {
+  "code": "VAS-CER-CRV-022",
+  "type": "vase",
+  "section": "decor",
+  "form_family": "CRV",
+  "name_en": "Textured white ceramic jar vase, 31 cm",
+  "name_ar": "مزهرية جرة سيراميك بيضاء محببة 31 سم",
+  "styles": [
+   "modern_arabic",
+   "warm_contemporary",
+   "scandinavian",
+   "bohemian"
+  ],
+  "rooms": [
+   "living",
+   "majlis",
+   "master_bedroom"
+  ],
+  "width_m": 0.218,
+  "depth_m": 0.218,
+  "height_m": 0.309,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.0,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "body": [
+    "original"
+   ]
+  },
+  "default_materials": {
+   "body": "original"
+  },
+  "price_tier": "economy",
+  "price_sar": 240,
+  "price_estimated": true,
+  "spec_en": "Textured matt-white stoneware jar vase, diameter 218 mm, height 309 mm.",
+  "spec_ar": "مزهرية جرة من الفخار الحجري بلون أبيض مطفي وملمس محبب، بقطر 218 مم وارتفاع 309 مم.",
+  "source": "Poly Haven: Ceramic Vase 02 (ceramic_vase_02)",
+  "source_url": "https://polyhaven.com/a/ceramic_vase_02",
+  "author": "James Ray Cock",
+  "licence": "CC0 1.0 Universal (public domain dedication)",
+  "licence_url": "https://polyhaven.com/license",
+  "files": {
+   "blend": "library/decor/VAS/VAS-CER-CRV-022/VAS-CER-CRV-022.blend",
+   "glb": "library/decor/VAS/VAS-CER-CRV-022/VAS-CER-CRV-022.glb",
+   "web_glb": "library/decor/VAS/VAS-CER-CRV-022/VAS-CER-CRV-022_web.glb",
+   "plan_svg": "library/decor/VAS/VAS-CER-CRV-022/VAS-CER-CRV-022_plan.svg",
+   "ifc": "library/decor/VAS/VAS-CER-CRV-022/VAS-CER-CRV-022.ifc",
+   "thumb": "library/decor/VAS/VAS-CER-CRV-022/VAS-CER-CRV-022_thumb.png",
+   "textures": "library/decor/VAS/VAS-CER-CRV-022/textures/"
+  },
+  "web_glb_bytes": 677736,
+  "tris_full": 11128,
+  "tris_web": 11128,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Scanned/pro-modelled (Poly Haven). Matt white ceramic vase. Photo-real.",
+  "status": "approved"
+ },
+ {
+  "code": "BWL-WOD-CRV-027",
+  "type": "decorative_plate",
+  "section": "decor",
+  "form_family": "CRV",
+  "name_en": "Carved wooden platter, 27 cm",
+  "name_ar": "طبق خشبي منحوت 27 سم",
+  "styles": [
+   "modern_arabic",
+   "bohemian",
+   "warm_contemporary"
+  ],
+  "rooms": [
+   "living",
+   "majlis",
+   "dining"
+  ],
+  "width_m": 0.272,
+  "depth_m": 0.269,
+  "height_m": 0.038,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.0,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "wood": [
+    "original"
+   ]
+  },
+  "default_materials": {
+   "wood": "original"
+  },
+  "price_tier": "economy",
+  "price_sar": 140,
+  "price_estimated": true,
+  "spec_en": "Hand-carved solid-wood platter with chip-carved rim, 272 x 269 x 38 mm.",
+  "spec_ar": "طبق من الخشب الصلب منحوت يدوياً بحافة محفورة، 272 × 269 × 38 مم.",
+  "source": "Poly Haven: Carved Wooden Plate (carved_wooden_plate)",
+  "source_url": "https://polyhaven.com/a/carved_wooden_plate",
+  "author": "Jan Martens",
+  "licence": "CC0 1.0 Universal (public domain dedication)",
+  "licence_url": "https://polyhaven.com/license",
+  "files": {
+   "blend": "library/decor/BWL/BWL-WOD-CRV-027/BWL-WOD-CRV-027.blend",
+   "glb": "library/decor/BWL/BWL-WOD-CRV-027/BWL-WOD-CRV-027.glb",
+   "web_glb": "library/decor/BWL/BWL-WOD-CRV-027/BWL-WOD-CRV-027_web.glb",
+   "plan_svg": "library/decor/BWL/BWL-WOD-CRV-027/BWL-WOD-CRV-027_plan.svg",
+   "ifc": "library/decor/BWL/BWL-WOD-CRV-027/BWL-WOD-CRV-027.ifc",
+   "thumb": "library/decor/BWL/BWL-WOD-CRV-027/BWL-WOD-CRV-027_thumb.png",
+   "textures": "library/decor/BWL/BWL-WOD-CRV-027/textures/"
+  },
+  "web_glb_bytes": 310768,
+  "tris_full": 2112,
+  "tris_web": 2112,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Scanned/pro-modelled (Poly Haven). Carved wooden plate. Photo-real.",
+  "status": "approved"
+ },
+ {
+  "code": "BWL-WOD-CRV-031",
+  "type": "bowl",
+  "section": "decor",
+  "form_family": "CRV",
+  "name_en": "Live-edge wooden bowl, 31 cm",
+  "name_ar": "وعاء خشبي بحافة طبيعية 31 سم",
+  "styles": [
+   "modern_arabic",
+   "bohemian",
+   "warm_contemporary"
+  ],
+  "rooms": [
+   "living",
+   "majlis",
+   "dining"
+  ],
+  "width_m": 0.313,
+  "depth_m": 0.309,
+  "height_m": 0.094,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.0,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "wood": [
+    "original"
+   ]
+  },
+  "default_materials": {
+   "wood": "original"
+  },
+  "price_tier": "economy",
+  "price_sar": 190,
+  "price_estimated": true,
+  "spec_en": "Turned root-wood bowl with natural edge, 313 x 309 x 94 mm, oiled finish.",
+  "spec_ar": "وعاء من خشب الجذور مخروط بحافة طبيعية، 313 × 309 × 94 مم، بتشطيب زيتي.",
+  "source": "Poly Haven: Wooden Bowl 01 (wooden_bowl_01)",
+  "source_url": "https://polyhaven.com/a/wooden_bowl_01",
+  "author": "Oliver Harries",
+  "licence": "CC0 1.0 Universal (public domain dedication)",
+  "licence_url": "https://polyhaven.com/license",
+  "files": {
+   "blend": "library/decor/BWL/BWL-WOD-CRV-031/BWL-WOD-CRV-031.blend",
+   "glb": "library/decor/BWL/BWL-WOD-CRV-031/BWL-WOD-CRV-031.glb",
+   "web_glb": "library/decor/BWL/BWL-WOD-CRV-031/BWL-WOD-CRV-031_web.glb",
+   "plan_svg": "library/decor/BWL/BWL-WOD-CRV-031/BWL-WOD-CRV-031_plan.svg",
+   "ifc": "library/decor/BWL/BWL-WOD-CRV-031/BWL-WOD-CRV-031.ifc",
+   "thumb": "library/decor/BWL/BWL-WOD-CRV-031/BWL-WOD-CRV-031_thumb.png",
+   "textures": "library/decor/BWL/BWL-WOD-CRV-031/textures/"
+  },
+  "web_glb_bytes": 755588,
+  "tris_full": 14122,
+  "tris_web": 14122,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Scanned/pro-modelled (Poly Haven). Rustic wooden bowl. Photo-real.",
+  "status": "approved"
+ },
+ {
+  "code": "BSK-WCK-CRV-035",
+  "type": "basket",
+  "section": "decor",
+  "form_family": "CRV",
+  "name_en": "Woven basket with lid, 35 cm",
+  "name_ar": "سلة منسوجة بغطاء 35 سم",
+  "styles": [
+   "modern_arabic",
+   "bohemian",
+   "scandinavian"
+  ],
+  "rooms": [
+   "living",
+   "majlis",
+   "children_bedroom"
+  ],
+  "width_m": 0.347,
+  "depth_m": 0.255,
+  "height_m": 0.201,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.0,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "rattan": [
+    "original"
+   ]
+  },
+  "default_materials": {
+   "rattan": "original"
+  },
+  "price_tier": "economy",
+  "price_sar": 160,
+  "price_estimated": true,
+  "spec_en": "Hand-woven natural fibre storage basket with hinged lid, 347 x 254 x 200 mm.",
+  "spec_ar": "سلة تخزين منسوجة يدوياً من الألياف الطبيعية بغطاء مفصلي، 347 × 254 × 200 مم.",
+  "source": "Poly Haven: Wicker Basket 02 (wicker_basket_02)",
+  "source_url": "https://polyhaven.com/a/wicker_basket_02",
+  "author": "Kuutti Siitonen",
+  "licence": "CC0 1.0 Universal (public domain dedication)",
+  "licence_url": "https://polyhaven.com/license",
+  "files": {
+   "blend": "library/decor/BSK/BSK-WCK-CRV-035/BSK-WCK-CRV-035.blend",
+   "glb": "library/decor/BSK/BSK-WCK-CRV-035/BSK-WCK-CRV-035.glb",
+   "web_glb": "library/decor/BSK/BSK-WCK-CRV-035/BSK-WCK-CRV-035_web.glb",
+   "plan_svg": "library/decor/BSK/BSK-WCK-CRV-035/BSK-WCK-CRV-035_plan.svg",
+   "ifc": "library/decor/BSK/BSK-WCK-CRV-035/BSK-WCK-CRV-035.ifc",
+   "thumb": "library/decor/BSK/BSK-WCK-CRV-035/BSK-WCK-CRV-035_thumb.png",
+   "textures": "library/decor/BSK/BSK-WCK-CRV-035/textures/"
+  },
+  "web_glb_bytes": 621356,
+  "tris_full": 17850,
+  "tris_web": 17850,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Scanned/pro-modelled (Poly Haven). Lidded woven basket. Photo-real.",
+  "status": "approved"
+ },
+ {
+  "code": "MIR-ARC-CLS-049",
+  "type": "mirror",
+  "section": "decor",
+  "form_family": "CLS",
+  "name_en": "Arched gilt-frame wall mirror, 49 x 74 cm",
+  "name_ar": "مرآة جدارية مقوسة بإطار مذهب 49 × 74 سم",
+  "styles": [
+   "modern_arabic",
+   "modern_classic"
+  ],
+  "rooms": [
+   "living",
+   "majlis",
+   "entrance",
+   "master_bedroom"
+  ],
+  "width_m": 0.486,
+  "depth_m": 0.026,
+  "height_m": 0.744,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.0,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "frame": [
+    "original"
+   ],
+   "glass": [
+    "original"
+   ]
+  },
+  "default_materials": {
+   "frame": "original",
+   "glass": "original"
+  },
+  "price_tier": "mid",
+  "price_sar": 1250,
+  "price_estimated": true,
+  "spec_en": "Wall mirror with arched top, carved and gilded frame, overall 486 x 26 x 744 mm, 4 mm silvered glass, D-ring fixings.",
+  "spec_ar": "مرآة جدارية بقمة مقوسة وإطار منحوت ومذهب، المقاس الكلي 486 × 26 × 744 مم، زجاج فضي 4 مم، وحلقات تعليق.",
+  "source": "Poly Haven: Ornate Mirror 01 (ornate_mirror_01)",
+  "source_url": "https://polyhaven.com/a/ornate_mirror_01",
+  "author": "James Ray Cock",
+  "licence": "CC0 1.0 Universal (public domain dedication)",
+  "licence_url": "https://polyhaven.com/license",
+  "files": {
+   "blend": "library/decor/MIR/MIR-ARC-CLS-049/MIR-ARC-CLS-049.blend",
+   "glb": "library/decor/MIR/MIR-ARC-CLS-049/MIR-ARC-CLS-049.glb",
+   "web_glb": "library/decor/MIR/MIR-ARC-CLS-049/MIR-ARC-CLS-049_web.glb",
+   "plan_svg": "library/decor/MIR/MIR-ARC-CLS-049/MIR-ARC-CLS-049_plan.svg",
+   "ifc": "library/decor/MIR/MIR-ARC-CLS-049/MIR-ARC-CLS-049.ifc",
+   "thumb": "library/decor/MIR/MIR-ARC-CLS-049/MIR-ARC-CLS-049_thumb.png",
+   "textures": "library/decor/MIR/MIR-ARC-CLS-049/textures/"
+  },
+  "web_glb_bytes": 812916,
+  "tris_full": 14246,
+  "tris_web": 14246,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Scanned/pro-modelled (Poly Haven). Arched gilt mirror. Glass is split from the frame by its plane (verified on the slot map). Photo-real.",
+  "status": "approved"
+ },
+ {
+  "code": "CUS-PR2-STR-094",
+  "type": "throw_cushion",
+  "section": "textiles",
+  "form_family": "STR",
+  "name_en": "Chevron throw cushions, pair, 45 cm",
+  "name_ar": "زوج وسائد بنقش متعرج 45 سم",
+  "styles": [
+   "modern_arabic",
+   "bohemian"
+  ],
+  "rooms": [
+   "living",
+   "majlis",
+   "master_bedroom"
+  ],
+  "width_m": 0.94,
+  "depth_m": 0.452,
+  "height_m": 0.45,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.0,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "cushion": [
+    "original"
+   ]
+  },
+  "default_materials": {
+   "cushion": "original"
+  },
+  "price_tier": "economy",
+  "price_sar": 240,
+  "price_estimated": true,
+  "spec_en": "Pair of scatter cushions 450 x 450 mm, woven chevron pattern in rust, ochre and charcoal (Sadu-like palette), feather-fibre inners, zip covers.",
+  "spec_ar": "زوج وسائد صغيرة 450 × 450 مم بنقش متعرج منسوج بألوان الصدأ والمغرة والفحمي (قريبة من ألوان السدو)، حشوة ريش وألياف، وأغطية بسحاب.",
+  "source": "Poly Haven: Throw Pillows 01 (throw_pillows_01)",
+  "source_url": "https://polyhaven.com/a/throw_pillows_01",
+  "author": "Serhii Khromov",
+  "licence": "CC0 1.0 Universal (public domain dedication)",
+  "licence_url": "https://polyhaven.com/license",
+  "files": {
+   "blend": "library/textiles/CUS/CUS-PR2-STR-094/CUS-PR2-STR-094.blend",
+   "glb": "library/textiles/CUS/CUS-PR2-STR-094/CUS-PR2-STR-094.glb",
+   "web_glb": "library/textiles/CUS/CUS-PR2-STR-094/CUS-PR2-STR-094_web.glb",
+   "plan_svg": "library/textiles/CUS/CUS-PR2-STR-094/CUS-PR2-STR-094_plan.svg",
+   "ifc": "library/textiles/CUS/CUS-PR2-STR-094/CUS-PR2-STR-094.ifc",
+   "thumb": "library/textiles/CUS/CUS-PR2-STR-094/CUS-PR2-STR-094_thumb.png",
+   "textures": "library/textiles/CUS/CUS-PR2-STR-094/textures/"
+  },
+  "web_glb_bytes": 945972,
+  "tris_full": 6362,
+  "tris_web": 6362,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Scanned/pro-modelled (Poly Haven). Pair of chevron cushions. Photo-real; the pattern leans bohemian.",
+  "status": "approved"
+ },
+ {
+  "code": "PLT-FLR-CRV-063",
+  "type": "plant",
+  "section": "decor",
+  "form_family": "CRV",
+  "name_en": "Floor plant in terracotta bowl, 135 cm",
+  "name_ar": "نبتة أرضية في حوض فخاري 135 سم",
+  "styles": [
+   "modern_arabic",
+   "bohemian",
+   "warm_contemporary",
+   "scandinavian"
+  ],
+  "rooms": [
+   "living",
+   "majlis",
+   "entrance",
+   "home_office"
+  ],
+  "width_m": 0.587,
+  "depth_m": 0.634,
+  "height_m": 1.337,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.0,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "foliage": [
+    "original"
+   ],
+   "soil": [
+    "original"
+   ],
+   "pot": [
+    "original"
+   ]
+  },
+  "default_materials": {
+   "foliage": "original",
+   "soil": "original",
+   "pot": "original"
+  },
+  "price_tier": "mid",
+  "price_sar": 450,
+  "price_estimated": true,
+  "spec_en": "Ficus-type indoor floor plant approx. 1350 mm tall in a footed terracotta bowl 630 mm, pebble top dressing. Live plant; specify species with supplier.",
+  "spec_ar": "نبتة داخلية أرضية من نوع الفيكس بارتفاع تقريبي 1350 مم في حوض فخاري بقاعدة 630 مم مع حصى للتغطية. نبتة حية؛ يحدد النوع مع المورد.",
+  "source": "Poly Haven: Potted Plant 01 (potted_plant_01)",
+  "source_url": "https://polyhaven.com/a/potted_plant_01",
+  "author": "Rico Cilliers",
+  "licence": "CC0 1.0 Universal (public domain dedication)",
+  "licence_url": "https://polyhaven.com/license",
+  "files": {
+   "blend": "library/decor/PLT/PLT-FLR-CRV-063/PLT-FLR-CRV-063.blend",
+   "glb": "library/decor/PLT/PLT-FLR-CRV-063/PLT-FLR-CRV-063.glb",
+   "web_glb": "library/decor/PLT/PLT-FLR-CRV-063/PLT-FLR-CRV-063_web.glb",
+   "plan_svg": "library/decor/PLT/PLT-FLR-CRV-063/PLT-FLR-CRV-063_plan.svg",
+   "ifc": "library/decor/PLT/PLT-FLR-CRV-063/PLT-FLR-CRV-063.ifc",
+   "thumb": "library/decor/PLT/PLT-FLR-CRV-063/PLT-FLR-CRV-063_thumb.png",
+   "textures": "library/decor/PLT/PLT-FLR-CRV-063/textures/"
+  },
+  "web_glb_bytes": 764180,
+  "tris_full": 176094,
+  "tris_web": 23999,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Scanned/pro-modelled (Poly Haven). Floor plant in a terracotta urn. Photo-real. Web GLB is a 24k-triangle reduction of 176k, so leaves are simplified in the 3D viewer.",
+  "status": "approved"
+ },
+ {
+  "code": "PLT-FLR-CRV-070",
+  "type": "plant",
+  "section": "decor",
+  "form_family": "CRV",
+  "name_en": "Leafy plant in terracotta pot, 84 cm",
+  "name_ar": "نبتة ورقية في أصيص فخاري 84 سم",
+  "styles": [
+   "modern_arabic",
+   "bohemian",
+   "warm_contemporary"
+  ],
+  "rooms": [
+   "living",
+   "majlis",
+   "home_office"
+  ],
+  "width_m": 0.701,
+  "depth_m": 0.657,
+  "height_m": 0.841,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.0,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "foliage": [
+    "original"
+   ],
+   "soil": [
+    "original"
+   ],
+   "pot": [
+    "original"
+   ]
+  },
+  "default_materials": {
+   "foliage": "original",
+   "soil": "original",
+   "pot": "original"
+  },
+  "price_tier": "economy",
+  "price_sar": 380,
+  "price_estimated": true,
+  "spec_en": "Broad-leaf indoor plant (syngonium type) approx. 840 mm tall, spread 700 mm, in a terracotta pot. Live plant; specify species with supplier.",
+  "spec_ar": "نبتة داخلية عريضة الأوراق (من نوع السينجونيوم) بارتفاع تقريبي 840 مم وانتشار 700 مم في أصيص فخاري. نبتة حية؛ يحدد النوع مع المورد.",
+  "source": "Poly Haven: Potted Plant 02 (potted_plant_02)",
+  "source_url": "https://polyhaven.com/a/potted_plant_02",
+  "author": "Rico Cilliers",
+  "licence": "CC0 1.0 Universal (public domain dedication)",
+  "licence_url": "https://polyhaven.com/license",
+  "files": {
+   "blend": "library/decor/PLT/PLT-FLR-CRV-070/PLT-FLR-CRV-070.blend",
+   "glb": "library/decor/PLT/PLT-FLR-CRV-070/PLT-FLR-CRV-070.glb",
+   "web_glb": "library/decor/PLT/PLT-FLR-CRV-070/PLT-FLR-CRV-070_web.glb",
+   "plan_svg": "library/decor/PLT/PLT-FLR-CRV-070/PLT-FLR-CRV-070_plan.svg",
+   "ifc": "library/decor/PLT/PLT-FLR-CRV-070/PLT-FLR-CRV-070.ifc",
+   "thumb": "library/decor/PLT/PLT-FLR-CRV-070/PLT-FLR-CRV-070_thumb.png",
+   "textures": "library/decor/PLT/PLT-FLR-CRV-070/textures/"
+  },
+  "web_glb_bytes": 947952,
+  "tris_full": 69806,
+  "tris_web": 69806,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Scanned/pro-modelled (Poly Haven). Arrowhead plant in a terracotta pot. Photo-real.",
+  "status": "approved"
+ },
+ {
+  "code": "PLT-TBL-CRV-018",
+  "type": "plant",
+  "section": "decor",
+  "form_family": "CRV",
+  "name_en": "Haworthia succulent in white pot, 27 cm",
+  "name_ar": "نبتة هاورثيا عصارية في أصيص أبيض 27 سم",
+  "styles": [
+   "modern_arabic",
+   "scandinavian",
+   "modern",
+   "warm_contemporary"
+  ],
+  "rooms": [
+   "living",
+   "majlis",
+   "home_office",
+   "master_bedroom"
+  ],
+  "width_m": 0.168,
+  "depth_m": 0.185,
+  "height_m": 0.268,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.0,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "foliage": [
+    "original"
+   ],
+   "soil": [
+    "original"
+   ],
+   "pot": [
+    "original"
+   ]
+  },
+  "default_materials": {
+   "foliage": "original",
+   "soil": "original",
+   "pot": "original"
+  },
+  "price_tier": "economy",
+  "price_sar": 85,
+  "price_estimated": true,
+  "spec_en": "Haworthia succulent approx. 270 mm tall in a white ceramic pot 185 mm, pebble dressing. Low water; suits bright interiors.",
+  "spec_ar": "نبتة هاورثيا عصارية بارتفاع تقريبي 270 مم في أصيص سيراميك أبيض 185 مم مع حصى. قليلة الري؛ تناسب المساحات المضيئة.",
+  "source": "Poly Haven: Potted Plant 04 (potted_plant_04)",
+  "source_url": "https://polyhaven.com/a/potted_plant_04",
+  "author": "James Ray Cock",
+  "licence": "CC0 1.0 Universal (public domain dedication)",
+  "licence_url": "https://polyhaven.com/license",
+  "files": {
+   "blend": "library/decor/PLT/PLT-TBL-CRV-018/PLT-TBL-CRV-018.blend",
+   "glb": "library/decor/PLT/PLT-TBL-CRV-018/PLT-TBL-CRV-018.glb",
+   "web_glb": "library/decor/PLT/PLT-TBL-CRV-018/PLT-TBL-CRV-018_web.glb",
+   "plan_svg": "library/decor/PLT/PLT-TBL-CRV-018/PLT-TBL-CRV-018_plan.svg",
+   "ifc": "library/decor/PLT/PLT-TBL-CRV-018/PLT-TBL-CRV-018.ifc",
+   "thumb": "library/decor/PLT/PLT-TBL-CRV-018/PLT-TBL-CRV-018_thumb.png",
+   "textures": "library/decor/PLT/PLT-TBL-CRV-018/textures/"
+  },
+  "web_glb_bytes": 803872,
+  "tris_full": 8929,
+  "tris_web": 8929,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Scanned/pro-modelled (Poly Haven). Small succulent in a white pot. Photo-real.",
+  "status": "approved"
+ },
+ {
+  "code": "SCU-HRS-CRV-016",
+  "type": "sculpture",
+  "section": "decor",
+  "form_family": "CRV",
+  "name_en": "Rearing horse porcelain figure, 22 cm",
+  "name_ar": "تمثال حصان من البورسلين 22 سم",
+  "styles": [
+   "modern_arabic",
+   "modern_classic"
+  ],
+  "rooms": [
+   "living",
+   "majlis",
+   "home_office"
+  ],
+  "width_m": 0.163,
+  "depth_m": 0.108,
+  "height_m": 0.22,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.0,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "body": [
+    "original"
+   ],
+   "base": [
+    "original"
+   ]
+  },
+  "default_materials": {
+   "body": "original",
+   "base": "original"
+  },
+  "price_tier": "economy",
+  "price_sar": 260,
+  "price_estimated": true,
+  "spec_en": "White glazed porcelain figure of a rearing horse on an oval base, 163 x 108 x 220 mm.",
+  "spec_ar": "تمثال من البورسلين الأبيض المزجج لحصان واقف على قائمتيه فوق قاعدة بيضاوية، 163 × 108 × 220 مم.",
+  "source": "Poly Haven: Horse Statue 01 (horse_statue_01)",
+  "source_url": "https://polyhaven.com/a/horse_statue_01",
+  "author": "Rico Cilliers",
+  "licence": "CC0 1.0 Universal (public domain dedication)",
+  "licence_url": "https://polyhaven.com/license",
+  "files": {
+   "blend": "library/decor/SCU/SCU-HRS-CRV-016/SCU-HRS-CRV-016.blend",
+   "glb": "library/decor/SCU/SCU-HRS-CRV-016/SCU-HRS-CRV-016.glb",
+   "web_glb": "library/decor/SCU/SCU-HRS-CRV-016/SCU-HRS-CRV-016_web.glb",
+   "plan_svg": "library/decor/SCU/SCU-HRS-CRV-016/SCU-HRS-CRV-016_plan.svg",
+   "ifc": "library/decor/SCU/SCU-HRS-CRV-016/SCU-HRS-CRV-016.ifc",
+   "thumb": "library/decor/SCU/SCU-HRS-CRV-016/SCU-HRS-CRV-016_thumb.png",
+   "textures": "library/decor/SCU/SCU-HRS-CRV-016/textures/"
+  },
+  "web_glb_bytes": 807608,
+  "tris_full": 22388,
+  "tris_web": 22388,
+  "qa_pass": false,
+  "qa_review_flags": [],
+  "qa_failed_checks": [
+   "normals_consistent"
+  ],
+  "photoreal_review": "Scanned/pro-modelled (Poly Haven). Looks fine but REJECTED by the automated check: about 11% of faces sit inside other parts of the same mesh (self-intersecting scan; 382 overlapping face pairs), which fails the normals test. Recalculating normals does not fix it; it would need a manual remesh.",
+  "status": "rejected"
+ },
+ {
+  "code": "BKS-SET-STR-055",
+  "type": "books",
+  "section": "decor",
+  "form_family": "STR",
+  "name_en": "Decorative leather-bound book set, 55 cm",
+  "name_ar": "طقم كتب زينة بأغلفة جلدية 55 سم",
+  "styles": [
+   "modern_arabic",
+   "modern_classic"
+  ],
+  "rooms": [
+   "living",
+   "majlis",
+   "home_office"
+  ],
+  "width_m": 0.551,
+  "depth_m": 0.163,
+  "height_m": 0.237,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.0,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "body": [
+    "original"
+   ],
+   "fill": [
+    "original"
+   ]
+  },
+  "default_materials": {
+   "body": "original",
+   "fill": "original"
+  },
+  "price_tier": "economy",
+  "price_sar": 180,
+  "price_estimated": true,
+  "spec_en": "Row of decorative hardback volumes with tooled spines, 551 x 163 x 237 mm, for shelf styling.",
+  "spec_ar": "صف من المجلدات المجلدة للزينة بكعوب منقوشة، 551 × 163 × 237 مم، لتنسيق الرفوف.",
+  "source": "Poly Haven: Book Encyclopedia Set 01 (book_encyclopedia_set_01)",
+  "source_url": "https://polyhaven.com/a/book_encyclopedia_set_01",
+  "author": "John Malcolm",
+  "licence": "CC0 1.0 Universal (public domain dedication)",
+  "licence_url": "https://polyhaven.com/license",
+  "files": {
+   "blend": "library/decor/BKS/BKS-SET-STR-055/BKS-SET-STR-055.blend",
+   "glb": "library/decor/BKS/BKS-SET-STR-055/BKS-SET-STR-055.glb",
+   "web_glb": "library/decor/BKS/BKS-SET-STR-055/BKS-SET-STR-055_web.glb",
+   "plan_svg": "library/decor/BKS/BKS-SET-STR-055/BKS-SET-STR-055_plan.svg",
+   "ifc": "library/decor/BKS/BKS-SET-STR-055/BKS-SET-STR-055.ifc",
+   "thumb": "library/decor/BKS/BKS-SET-STR-055/BKS-SET-STR-055_thumb.png",
+   "textures": "library/decor/BKS/BKS-SET-STR-055/textures/"
+  },
+  "web_glb_bytes": 662416,
+  "tris_full": 67263,
+  "tris_web": 67263,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Scanned/pro-modelled (Poly Haven). Encyclopedia set, leather-look spines. Photo-real; spines show an English title.",
+  "status": "approved"
  }
 ]

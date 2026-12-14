@@ -1,0 +1,13 @@
+/home/user/asset-library/tools/render_room.py:26: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  paint = bpy.data.materials.new("wall_paint"); paint.use_nodes = True
+/home/user/asset-library/tools/render_room.py:33: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  skirting = bpy.data.materials.new("skirting"); skirting.use_nodes = True
+/home/user/asset-library/tools/render_room.py:51: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  glass = bpy.data.materials.new("glass"); glass.use_nodes = True
+/home/user/asset-library/tools/render_room.py:54: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  frame = bpy.data.materials.new("window_frame"); frame.use_nodes = True
+/home/user/asset-library/tools/render_room.py:66: DeprecationWarning: 'World.use_nodes' is expected to be removed in Blender 6.0
+  w = bpy.data.worlds.new("sky"); sc.world = w; w.use_nodes = True
+12:34.549  render           | Saved: 'reports/batch_01/room_living_sample.png'
+Info: Saved as "room_living_sample.blend"
+saved reports/batch_01/room_living_sample.png

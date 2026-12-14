@@ -238,7 +238,8 @@ def pbr_material(name, maps, repeat_m=None, uv="uv_world", tint=None):
     src = uvn.outputs["UV"]
     if repeat_m:
         mp = N.new("ShaderNodeMapping"); mp.vector_type = "POINT"
-        s = 1.0 / repeat_m; mp.inputs["Scale"].default_value = (s, s, 1)
+        rx, ry = (repeat_m, repeat_m) if not isinstance(repeat_m, (list, tuple)) else repeat_m
+        mp.inputs["Scale"].default_value = (1.0 / rx, 1.0 / ry, 1)
         L.new(uvn.outputs["UV"], mp.inputs["Vector"]); src = mp.outputs["Vector"]
 
     def tex(path, non_color):

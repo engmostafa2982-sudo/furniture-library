@@ -1,0 +1,50 @@
+{
+ "code": "SCU-HRS-CRV-016",
+ "dims_m": [
+  0.163,
+  0.1078,
+  0.22
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "body",
+  "base"
+ ],
+ "full_tris": 22388,
+ "web_tris": 22388,
+ "web_bytes": 807608,
+ "web_tex_px": 1024,
+ "web_draco": true,
+ "textures": [
+  "SCU-HRS-CRV-016_horse_statue_01_arm_2k.jpg",
+  "SCU-HRS-CRV-016_horse_statue_01_diff_2k.jpg",
+  "SCU-HRS-CRV-016_horse_statue_01_nor_gl_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Poly Haven: Horse Statue 01 (horse_statue_01)",
+  "licence": "CC0 1.0 Universal (public domain dedication)",
+  "licence_url": "https://polyhaven.com/license",
+  "source_url": "https://polyhaven.com/a/horse_statue_01",
+  "author": "Rico Cilliers"
+ },
+ "files": {
+  "blend": "library/decor/SCU/SCU-HRS-CRV-016/SCU-HRS-CRV-016.blend",
+  "glb": "library/decor/SCU/SCU-HRS-CRV-016/SCU-HRS-CRV-016.glb",
+  "web_glb": "library/decor/SCU/SCU-HRS-CRV-016/SCU-HRS-CRV-016_web.glb",
+  "plan_svg": "library/decor/SCU/SCU-HRS-CRV-016/SCU-HRS-CRV-016_plan.svg",
+  "ifc": "library/decor/SCU/SCU-HRS-CRV-016/SCU-HRS-CRV-016.ifc",
+  "thumb": "library/decor/SCU/SCU-HRS-CRV-016/SCU-HRS-CRV-016_thumb.png",
+  "textures": "library/decor/SCU/SCU-HRS-CRV-016/textures/"
+ },
+ "build_log": [
+  "normals recalculated outward",
+  "   0.4s geometry ok dims=[0.163, 0.1078, 0.22] faces=22388 slots=['body', 'base']",
+  "   0.4s seat height None",
+  "   1.2s blend + full glb ok, textures=3",
+  "   7.6s plan svg ok",
+  "   7.8s ifc ok",
+  "  66.3s thumbnail ok",
+  "  68.4s web glb 0.81 MB, tex 1024px q80, tris 22388, draco=True"
+ ]
+}

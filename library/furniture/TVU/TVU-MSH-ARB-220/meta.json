@@ -1,0 +1,54 @@
+{
+ "code": "TVU-MSH-ARB-220",
+ "dims_m": [
+  2.2,
+  0.463,
+  0.52
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "body",
+  "door",
+  "handle",
+  "drawer"
+ ],
+ "full_tris": 11192,
+ "web_tris": 11192,
+ "web_bytes": 556496,
+ "web_tex_px": 1024,
+ "web_draco": true,
+ "textures": [
+  "TVU-MSH-ARB-220_Metal007Aged_Color_2k.jpg",
+  "TVU-MSH-ARB-220_Metal007Aged_Metalness_2k.jpg",
+  "TVU-MSH-ARB-220_Metal007Aged_NormalGL_2k.jpg",
+  "TVU-MSH-ARB-220_Metal007Aged_Roughness_2k.jpg",
+  "TVU-MSH-ARB-220_Wood066_Color_2k.jpg",
+  "TVU-MSH-ARB-220_Wood066_NormalGL_2k.jpg",
+  "TVU-MSH-ARB-220_Wood066_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/arabic.py, tv_lattice)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/TVU/TVU-MSH-ARB-220/TVU-MSH-ARB-220.blend",
+  "glb": "library/furniture/TVU/TVU-MSH-ARB-220/TVU-MSH-ARB-220.glb",
+  "web_glb": "library/furniture/TVU/TVU-MSH-ARB-220/TVU-MSH-ARB-220_web.glb",
+  "plan_svg": "library/furniture/TVU/TVU-MSH-ARB-220/TVU-MSH-ARB-220_plan.svg",
+  "ifc": "library/furniture/TVU/TVU-MSH-ARB-220/TVU-MSH-ARB-220.ifc",
+  "thumb": "library/furniture/TVU/TVU-MSH-ARB-220/TVU-MSH-ARB-220_thumb.png",
+  "textures": "library/furniture/TVU/TVU-MSH-ARB-220/textures/"
+ },
+ "build_log": [
+  "   0.2s geometry ok dims=[2.2, 0.463, 0.52] faces=7864 slots=['body', 'door', 'handle', 'drawer']",
+  "   0.2s seat height None",
+  "   1.7s blend + full glb ok, textures=7",
+  "   4.1s plan svg ok",
+  "   4.3s ifc ok",
+  "  71.2s thumbnail ok",
+  "  77.2s web glb 0.56 MB, tex 1024px q80, tris 11192, draco=True"
+ ]
+}

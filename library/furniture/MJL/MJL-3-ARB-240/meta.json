@@ -1,0 +1,56 @@
+{
+ "code": "MJL-3-ARB-240",
+ "dims_m": [
+  2.412,
+  0.8395,
+  0.7382
+ ],
+ "seat_height_m": 0.313,
+ "slots": [
+  "base",
+  "fabric",
+  "cushion"
+ ],
+ "full_tris": 56724,
+ "web_tris": 56724,
+ "web_bytes": 437108,
+ "web_tex_px": 512,
+ "web_draco": true,
+ "textures": [
+  "MJL-3-ARB-240_Fabric066_Color_2k.jpg",
+  "MJL-3-ARB-240_Fabric066_NormalGL_2k.jpg",
+  "MJL-3-ARB-240_Fabric066_Roughness_2k.jpg",
+  "MJL-3-ARB-240_Fabric085Terracotta_Color_2k.jpg",
+  "MJL-3-ARB-240_Fabric085Terracotta_NormalGL_2k.jpg",
+  "MJL-3-ARB-240_Fabric085Terracotta_Roughness_2k.jpg",
+  "MJL-3-ARB-240_Wood066_Color_2k.jpg",
+  "MJL-3-ARB-240_Wood066_NormalGL_2k.jpg",
+  "MJL-3-ARB-240_Wood066_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/arabic.py, majlis)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/MJL/MJL-3-ARB-240/MJL-3-ARB-240.blend",
+  "glb": "library/furniture/MJL/MJL-3-ARB-240/MJL-3-ARB-240.glb",
+  "web_glb": "library/furniture/MJL/MJL-3-ARB-240/MJL-3-ARB-240_web.glb",
+  "plan_svg": "library/furniture/MJL/MJL-3-ARB-240/MJL-3-ARB-240_plan.svg",
+  "ifc": "library/furniture/MJL/MJL-3-ARB-240/MJL-3-ARB-240.ifc",
+  "thumb": "library/furniture/MJL/MJL-3-ARB-240/MJL-3-ARB-240_thumb.png",
+  "textures": "library/furniture/MJL/MJL-3-ARB-240/textures/"
+ },
+ "build_log": [
+  "   0.4s geometry ok dims=[2.412, 0.8395, 0.7382] faces=29458 slots=['base', 'fabric', 'cushion']",
+  "   0.4s seat height 0.313",
+  "full glb re-exported with JPEG q95 (40.7 MB)",
+  "   2.4s blend + full glb ok, textures=9",
+  "   9.8s plan svg ok",
+  "  10.1s ifc ok",
+  "  78.5s thumbnail ok",
+  "  86.5s web glb 0.44 MB, tex 512px q75, tris 56724, draco=True"
+ ]
+}

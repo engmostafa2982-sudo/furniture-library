@@ -14,14 +14,23 @@ pipeline. Conventions (codes, folders, slots, UV maps) are in `docs/CONVENTIONS.
 ```
 python3 -I tools/fetch_polyhaven.py <id> 2k _sources/polyhaven      # CC0 source models
 python3 -I tools/fetch_ambientcg.py <id> 4K _sources/ambientcg       # CC0 materials
+python3 tools/make_owned_textures.py                                 # owned textures (Sadu rug, glass, bulb)
+python3 tools/derive_textures.py                                     # adjusted CC0 sets (brass, travertine, ...)
+(cd tools/node && npm install)                                       # Draco compression for web GLBs (Node 22)
 python3 tools/build_item.py catalogue/specs/<batch>.json <CODE>       # all deliverables
 python3 tools/qa_check.py catalogue/specs/<batch>.json <CODE>         # acceptance check
 python3 tools/slot_map.py out.png <blend>...                          # slot review sheet
 python3 tools/render_room.py <layout.json> out.png [samples] [res]    # room render
 python3 -I tools/make_catalogue.py catalogue/specs/*.json             # catalogue
+python3 -I tools/make_licences.py .                                   # licence register
 SUPABASE_URL=.. SUPABASE_KEY=.. python3 -I tools/upload_supabase.py . <batch> catalogue/files_manifest.json
 python3 -I tools/make_viewer.py .                                     # index.html (run after every batch)
 ```
+
+## Batches
+
+* Batch 01: living room, modern (10 items). Report: `reports/batch_01/REPORT.md`
+* Batch 02: living room, Modern Arabic (40 items). Report: `reports/batch_02/REPORT.md`
 
 ## Where the files are
 

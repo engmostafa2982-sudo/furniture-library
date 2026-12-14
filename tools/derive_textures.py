@@ -1,0 +1,58 @@
+"""Make adjusted copies of CC0 texture sets (colour / roughness corrections that must survive
+glTF export, where shader tints are lost). Output keeps ambientCG file naming:
+_sources/derived/<Name>/2K/<Name>_2K-JPG_<Map>.jpg + source.json (licence of the original,
+CC0 permits modification; the adjustment is recorded).
+Usage: python3 -I tools/derive_textures.py <asset-library root>"""
+import os, sys, json, glob, shutil
+import numpy as np
+from PIL import Image
+
+ROOT = sys.argv[1] if len(sys.argv) > 1 else "."
+SETS = {
+    # aged brass: warm, lower-saturation brass colour; satin (not mirror) finish
+    "Metal007Aged": {"src": "Metal007", "color_target": (186, 146, 88), "color_contrast": 0.8,
+                     "rough_target": 0.34, "rough_contrast": 1.0,
+                     "note": "colour re-centred to aged brass sRGB (186,146,88), contrast x0.8; roughness mean 0.34"},
+    # honed (matt) travertine instead of polished
+    "Travertine009Honed": {"src": "Travertine009", "rough_target": 0.46, "rough_contrast": 2.5,
+                           "note": "roughness mean raised from 0.04 (polished) to 0.46 (honed)"},
+    # tan / cognac leather: remove the pink cast
+    "Leather029Cognac": {"src": "Leather029", "color_mul": (1.02, 1.0, 0.66),
+                         "note": "colour multiplied (1.02, 1.0, 0.66) to remove the pink cast (cognac tan)"},
+    # terracotta: browner, less salmon
+    "Fabric085Terracotta": {"src": "Fabric085", "color_mul": (0.86, 0.90, 0.76),
+                            "note": "colour multiplied (0.86, 0.90, 0.76): browner, less saturated terracotta"},
+}
+
+
+def load(p): return np.asarray(Image.open(p).convert("RGB"), dtype=np.float64)
+
+
+def save(a, p): Image.fromarray(np.clip(a, 0, 255).astype(np.uint8)).save(p, quality=95)
+
+
+for name, cfg in SETS.items():
+    sdir = os.path.join(ROOT, "_sources", "ambientcg", cfg["src"], "2K")
+    odir = os.path.join(ROOT, "_sources", "derived", name, "2K"); os.makedirs(odir, exist_ok=True)
+    for f in glob.glob(os.path.join(sdir, f"{cfg['src']}_2K-JPG_*.jpg")):
+        mapname = f.rsplit("_", 1)[1][:-4]
+        if mapname == "NormalDX": continue
+        out = os.path.join(odir, f"{name}_2K-JPG_{mapname}.jpg")
+        if mapname == "Color" and ("color_target" in cfg or "color_mul" in cfg):
+            a = load(f)
+            if "color_mul" in cfg:
+                a = a * np.array(cfg["color_mul"])
+            else:
+                m = a.reshape(-1, 3).mean(0)
+                a = (a - m) * cfg.get("color_contrast", 1.0) + np.array(cfg["color_target"])
+            save(a, out)
+        elif mapname == "Roughness" and "rough_target" in cfg:
+            a = load(f); m = a.mean()
+            a = (a - m) * cfg.get("rough_contrast", 1.0) + cfg["rough_target"] * 255
+            save(a, out)
+        else:
+            shutil.copyfile(f, out)
+    src = json.load(open(os.path.join(ROOT, "_sources", "ambientcg", cfg["src"], "source.json")))
+    src.update({"id": name, "derived_from": cfg["src"], "adjustment": cfg["note"], "generator": "tools/derive_textures.py"})
+    json.dump(src, open(os.path.join(ROOT, "_sources", "derived", name, "source.json"), "w"), indent=1)
+    print("ok", name)

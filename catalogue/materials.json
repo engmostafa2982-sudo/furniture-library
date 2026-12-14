@@ -92,5 +92,356 @@
   "licence": "CC0 1.0",
   "licence_url": "https://docs.ambientcg.com/license/",
   "status": "approved"
+ },
+ {
+  "code": "MAT-MET-BLK-046",
+  "type": "metal",
+  "subtype": "black powder-coated steel",
+  "name_en": "Black powder-coated steel",
+  "name_ar": "حديد مطلي بالبودرة أسود",
+  "base_colour_hex": "#5c5c5e",
+  "tintable": true,
+  "repeat_m": 0.5,
+  "texture_res": "2K",
+  "texture_files": [
+   "_sources/ambientcg/Metal046A/2K/Metal046A_2K-JPG_Color.jpg",
+   "_sources/ambientcg/Metal046A/2K/Metal046A_2K-JPG_Displacement.jpg",
+   "_sources/ambientcg/Metal046A/2K/Metal046A_2K-JPG_Metalness.jpg",
+   "_sources/ambientcg/Metal046A/2K/Metal046A_2K-JPG_NormalDX.jpg",
+   "_sources/ambientcg/Metal046A/2K/Metal046A_2K-JPG_NormalGL.jpg",
+   "_sources/ambientcg/Metal046A/2K/Metal046A_2K-JPG_Roughness.jpg"
+  ],
+  "applies_to": [
+   "legs",
+   "frame",
+   "metal",
+   "base"
+  ],
+  "price_sar_m2": 380,
+  "price_estimated": true,
+  "source": "ambientCG Metal046A",
+  "source_url": "https://ambientcg.com/view?id=Metal046A",
+  "licence": "CC0 1.0",
+  "licence_url": "https://docs.ambientcg.com/license/",
+  "status": "needs_review"
+ },
+ {
+  "code": "MAT-WOD-WAL-066",
+  "type": "wood",
+  "subtype": "walnut, satin lacquer",
+  "name_en": "Walnut, satin lacquer",
+  "name_ar": "خشب الجوز بورنيش ساتان",
+  "base_colour_hex": "#593413",
+  "tintable": true,
+  "repeat_m": 0.4,
+  "texture_res": "2K",
+  "texture_files": [
+   "_sources/ambientcg/Wood066/2K/Wood066_2K-JPG_Color.jpg",
+   "_sources/ambientcg/Wood066/2K/Wood066_2K-JPG_Displacement.jpg",
+   "_sources/ambientcg/Wood066/2K/Wood066_2K-JPG_NormalDX.jpg",
+   "_sources/ambientcg/Wood066/2K/Wood066_2K-JPG_NormalGL.jpg",
+   "_sources/ambientcg/Wood066/2K/Wood066_2K-JPG_Roughness.jpg"
+  ],
+  "applies_to": [
+   "body",
+   "frame",
+   "door",
+   "drawer",
+   "panel",
+   "base",
+   "legs",
+   "top",
+   "wood"
+  ],
+  "price_sar_m2": 520,
+  "price_estimated": true,
+  "source": "ambientCG Wood066",
+  "source_url": "https://ambientcg.com/view?id=Wood066",
+  "licence": "CC0 1.0",
+  "licence_url": "https://docs.ambientcg.com/license/",
+  "status": "approved"
+ },
+ {
+  "code": "MAT-STN-TRV-009",
+  "type": "stone",
+  "subtype": "travertine, honed, filled",
+  "name_en": "Beige travertine, honed and filled",
+  "name_ar": "حجر ترافرتين بيج مصقول ومعبأ",
+  "base_colour_hex": "#dfcbac",
+  "tintable": true,
+  "repeat_m": 1.2,
+  "texture_res": "2K",
+  "texture_files": [
+   "_sources/derived/Travertine009Honed/2K/Travertine009Honed_2K-JPG_AmbientOcclusion.jpg",
+   "_sources/derived/Travertine009Honed/2K/Travertine009Honed_2K-JPG_Color.jpg",
+   "_sources/derived/Travertine009Honed/2K/Travertine009Honed_2K-JPG_Displacement.jpg",
+   "_sources/derived/Travertine009Honed/2K/Travertine009Honed_2K-JPG_NormalGL.jpg",
+   "_sources/derived/Travertine009Honed/2K/Travertine009Honed_2K-JPG_Roughness.jpg"
+  ],
+  "applies_to": [
+   "top",
+   "stone",
+   "base"
+  ],
+  "price_sar_m2": 650,
+  "price_estimated": true,
+  "source": "ambientCG Travertine009 (adjusted: roughness mean raised from 0.04 (polished) to 0.46 (honed))",
+  "source_url": "https://ambientcg.com/view?id=Travertine009",
+  "licence": "CC0 1.0",
+  "licence_url": "https://docs.ambientcg.com/license/",
+  "status": "approved"
+ },
+ {
+  "code": "MAT-LEA-TAN-029",
+  "type": "leather",
+  "subtype": "full-grain leather, cognac tan",
+  "name_en": "Full-grain leather, tan",
+  "name_ar": "جلد طبيعي كامل الحبيبات، لون عسلي",
+  "base_colour_hex": "#966034",
+  "tintable": true,
+  "repeat_m": 0.45,
+  "texture_res": "2K",
+  "texture_files": [
+   "_sources/derived/Leather029Cognac/2K/Leather029Cognac_2K-JPG_Color.jpg",
+   "_sources/derived/Leather029Cognac/2K/Leather029Cognac_2K-JPG_Displacement.jpg",
+   "_sources/derived/Leather029Cognac/2K/Leather029Cognac_2K-JPG_NormalGL.jpg",
+   "_sources/derived/Leather029Cognac/2K/Leather029Cognac_2K-JPG_Roughness.jpg"
+  ],
+  "applies_to": [
+   "leather",
+   "fabric",
+   "cushion"
+  ],
+  "price_sar_m2": 420,
+  "price_estimated": true,
+  "source": "ambientCG Leather029 (adjusted: colour multiplied (1.02, 1.0, 0.66) to remove the pink cast (cognac tan))",
+  "source_url": "https://ambientcg.com/view?id=Leather029",
+  "licence": "CC0 1.0",
+  "licence_url": "https://docs.ambientcg.com/license/",
+  "status": "approved"
+ },
+ {
+  "code": "MAT-FAB-TER-085",
+  "type": "fabric",
+  "subtype": "woven upholstery, terracotta",
+  "name_en": "Woven upholstery fabric, terracotta",
+  "name_ar": "قماش تنجيد منسوج، لون طيني",
+  "base_colour_hex": "#884828",
+  "tintable": true,
+  "repeat_m": 0.3,
+  "texture_res": "2K",
+  "texture_files": [
+   "_sources/derived/Fabric085Terracotta/2K/Fabric085Terracotta_2K-JPG_AmbientOcclusion.jpg",
+   "_sources/derived/Fabric085Terracotta/2K/Fabric085Terracotta_2K-JPG_Color.jpg",
+   "_sources/derived/Fabric085Terracotta/2K/Fabric085Terracotta_2K-JPG_Displacement.jpg",
+   "_sources/derived/Fabric085Terracotta/2K/Fabric085Terracotta_2K-JPG_NormalGL.jpg",
+   "_sources/derived/Fabric085Terracotta/2K/Fabric085Terracotta_2K-JPG_Roughness.jpg"
+  ],
+  "applies_to": [
+   "fabric",
+   "cushion",
+   "shade"
+  ],
+  "price_sar_m2": 120,
+  "price_estimated": true,
+  "source": "ambientCG Fabric085 (adjusted: colour multiplied (0.86, 0.90, 0.76): browner, less saturated terracotta)",
+  "source_url": "https://ambientcg.com/view?id=Fabric085",
+  "licence": "CC0 1.0",
+  "licence_url": "https://docs.ambientcg.com/license/",
+  "status": "approved"
+ },
+ {
+  "code": "MAT-CER-WHT-001",
+  "type": "ceramic",
+  "subtype": "glazed ceramic, white",
+  "name_en": "Glazed ceramic, gloss white",
+  "name_ar": "سيراميك مزجج أبيض لامع",
+  "base_colour_hex": "#f9f9f9",
+  "tintable": true,
+  "repeat_m": 0.5,
+  "texture_res": "2K",
+  "texture_files": [
+   "_sources/ambientcg/Porcelain001/2K/Porcelain001_2K-JPG_Color.jpg",
+   "_sources/ambientcg/Porcelain001/2K/Porcelain001_2K-JPG_Displacement.jpg",
+   "_sources/ambientcg/Porcelain001/2K/Porcelain001_2K-JPG_NormalDX.jpg",
+   "_sources/ambientcg/Porcelain001/2K/Porcelain001_2K-JPG_NormalGL.jpg",
+   "_sources/ambientcg/Porcelain001/2K/Porcelain001_2K-JPG_Roughness.jpg"
+  ],
+  "applies_to": [
+   "base",
+   "body",
+   "pot"
+  ],
+  "price_sar_m2": 300,
+  "price_estimated": true,
+  "source": "ambientCG Porcelain001",
+  "source_url": "https://ambientcg.com/view?id=Porcelain001",
+  "licence": "CC0 1.0",
+  "licence_url": "https://docs.ambientcg.com/license/",
+  "status": "needs_review"
+ },
+ {
+  "code": "MAT-PLS-LIM-001",
+  "type": "plaster",
+  "subtype": "lime plaster, smooth",
+  "name_en": "Smooth lime plaster, off-white",
+  "name_ar": "لياسة جيرية ناعمة، أبيض مكسور",
+  "base_colour_hex": "#d7d3cf",
+  "tintable": true,
+  "repeat_m": 1.0,
+  "texture_res": "2K",
+  "texture_files": [
+   "_sources/ambientcg/Plaster001/2K/Plaster001_2K-JPG_Color.jpg",
+   "_sources/ambientcg/Plaster001/2K/Plaster001_2K-JPG_Displacement.jpg",
+   "_sources/ambientcg/Plaster001/2K/Plaster001_2K-JPG_NormalDX.jpg",
+   "_sources/ambientcg/Plaster001/2K/Plaster001_2K-JPG_NormalGL.jpg",
+   "_sources/ambientcg/Plaster001/2K/Plaster001_2K-JPG_Roughness.jpg"
+  ],
+  "applies_to": [
+   "panel"
+  ],
+  "price_sar_m2": 140,
+  "price_estimated": true,
+  "source": "ambientCG Plaster001",
+  "source_url": "https://ambientcg.com/view?id=Plaster001",
+  "licence": "CC0 1.0",
+  "licence_url": "https://docs.ambientcg.com/license/",
+  "status": "needs_review"
+ },
+ {
+  "code": "MAT-GLS-CLR-001",
+  "type": "glass",
+  "subtype": "clear float glass",
+  "name_en": "Clear glass",
+  "name_ar": "زجاج شفاف",
+  "base_colour_hex": "#f2f4f3",
+  "tintable": false,
+  "repeat_m": 0.5,
+  "texture_res": "2K",
+  "texture_files": [
+   "_sources/owned/GlassClear001/2K/GlassClear001_2K-JPG_Color.jpg",
+   "_sources/owned/GlassClear001/2K/GlassClear001_2K-JPG_NormalGL.jpg",
+   "_sources/owned/GlassClear001/2K/GlassClear001_2K-JPG_Roughness.jpg"
+  ],
+  "applies_to": [
+   "glass"
+  ],
+  "price_sar_m2": 260,
+  "price_estimated": true,
+  "source": "Made for this library (tools/make_owned_textures.py, GlassClear001)",
+  "source_url": null,
+  "licence": "Owned (made for this library)",
+  "licence_url": null,
+  "status": "approved"
+ },
+ {
+  "code": "MAT-GLS-OPL-001",
+  "type": "glass",
+  "subtype": "opal glass",
+  "name_en": "Opal (frosted white) glass",
+  "name_ar": "زجاج أوبال أبيض مصنفر",
+  "base_colour_hex": "#ebeae5",
+  "tintable": false,
+  "repeat_m": 0.5,
+  "texture_res": "2K",
+  "texture_files": [
+   "_sources/owned/GlassOpal001/2K/GlassOpal001_2K-JPG_Color.jpg",
+   "_sources/owned/GlassOpal001/2K/GlassOpal001_2K-JPG_NormalGL.jpg",
+   "_sources/owned/GlassOpal001/2K/GlassOpal001_2K-JPG_Roughness.jpg"
+  ],
+  "applies_to": [
+   "glass",
+   "shade"
+  ],
+  "price_sar_m2": 320,
+  "price_estimated": true,
+  "source": "Made for this library (tools/make_owned_textures.py, GlassOpal001)",
+  "source_url": null,
+  "licence": "Owned (made for this library)",
+  "licence_url": null,
+  "status": "approved"
+ },
+ {
+  "code": "MAT-LGT-BLB-001",
+  "type": "light",
+  "subtype": "lamp bulb, warm white 2700 K",
+  "name_en": "Lamp bulb, warm white (2700 K)",
+  "name_ar": "مصباح أبيض دافئ 2700 كلفن",
+  "base_colour_hex": "#fee2b2",
+  "tintable": false,
+  "repeat_m": 0.5,
+  "texture_res": "2K",
+  "texture_files": [
+   "_sources/owned/BulbWarm001/2K/BulbWarm001_2K-JPG_Color.jpg",
+   "_sources/owned/BulbWarm001/2K/BulbWarm001_2K-JPG_NormalGL.jpg",
+   "_sources/owned/BulbWarm001/2K/BulbWarm001_2K-JPG_Roughness.jpg"
+  ],
+  "applies_to": [
+   "bulb"
+  ],
+  "price_sar_m2": 0,
+  "price_estimated": true,
+  "source": "Made for this library (tools/make_owned_textures.py, BulbWarm001)",
+  "source_url": null,
+  "licence": "Owned (made for this library)",
+  "licence_url": null,
+  "status": "approved"
+ },
+ {
+  "code": "MAT-TEX-SAD-001",
+  "type": "textile",
+  "subtype": "Sadu-style flat-weave wool rug design",
+  "name_en": "Sadu-style flat-weave rug design (2.0 x 3.0 m)",
+  "name_ar": "تصميم سجاد سدو منسوج مسطح (2.0 × 3.0 م)",
+  "base_colour_hex": "#855e46",
+  "tintable": false,
+  "repeat_m": 3.0,
+  "texture_res": "2K",
+  "texture_files": [
+   "_sources/owned/SaduRug001/2K/SaduRug001_2K-JPG_Color.jpg",
+   "_sources/owned/SaduRug001/2K/SaduRug001_2K-JPG_NormalGL.jpg",
+   "_sources/owned/SaduRug001/2K/SaduRug001_2K-JPG_Roughness.jpg"
+  ],
+  "applies_to": [
+   "fabric"
+  ],
+  "price_sar_m2": 0,
+  "price_estimated": true,
+  "source": "Made for this library (tools/make_owned_textures.py, SaduRug001)",
+  "source_url": null,
+  "licence": "Owned (made for this library)",
+  "licence_url": null,
+  "status": "approved"
+ },
+ {
+  "code": "MAT-MET-BRS-007",
+  "type": "metal",
+  "subtype": "aged brass, satin, lightly hammered",
+  "name_en": "Aged brass, satin finish",
+  "name_ar": "نحاس أصفر معتّق بلمسة ساتان",
+  "base_colour_hex": "#b99258",
+  "tintable": true,
+  "repeat_m": 0.5,
+  "texture_res": "2K",
+  "texture_files": [
+   "_sources/derived/Metal007Aged/2K/Metal007Aged_2K-JPG_Color.jpg",
+   "_sources/derived/Metal007Aged/2K/Metal007Aged_2K-JPG_Displacement.jpg",
+   "_sources/derived/Metal007Aged/2K/Metal007Aged_2K-JPG_Metalness.jpg",
+   "_sources/derived/Metal007Aged/2K/Metal007Aged_2K-JPG_NormalGL.jpg",
+   "_sources/derived/Metal007Aged/2K/Metal007Aged_2K-JPG_Roughness.jpg"
+  ],
+  "applies_to": [
+   "metal",
+   "handle",
+   "legs",
+   "frame"
+  ],
+  "price_sar_m2": 900,
+  "price_estimated": true,
+  "source": "ambientCG Metal007 (adjusted: colour re-centred to aged brass sRGB (186,146,88), contrast x0.8; roughness mean 0.34)",
+  "source_url": "https://ambientcg.com/view?id=Metal007",
+  "licence": "CC0 1.0",
+  "licence_url": "https://docs.ambientcg.com/license/",
+  "status": "needs_review"
  }
 ]

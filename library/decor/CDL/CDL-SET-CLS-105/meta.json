@@ -1,0 +1,61 @@
+{
+ "code": "CDL-SET-CLS-105",
+ "dims_m": [
+  1.0529,
+  0.3647,
+  0.8095
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "metal",
+  "fill"
+ ],
+ "full_tris": 41848,
+ "web_tris": 41848,
+ "web_bytes": 902080,
+ "web_tex_px": 1024,
+ "web_draco": true,
+ "textures": [
+  "CDL-SET-CLS-105_brass_candleholders_01_arm_2k.jpg",
+  "CDL-SET-CLS-105_brass_candleholders_01_diff_2k.jpg",
+  "CDL-SET-CLS-105_brass_candleholders_01_nor_gl_2k.jpg",
+  "CDL-SET-CLS-105_brass_candleholders_02_arm_2k.jpg",
+  "CDL-SET-CLS-105_brass_candleholders_02_diff_2k.jpg",
+  "CDL-SET-CLS-105_brass_candleholders_02_nor_gl_2k.jpg",
+  "CDL-SET-CLS-105_brass_candleholders_03_arm_2k.jpg",
+  "CDL-SET-CLS-105_brass_candleholders_03_diff_2k.jpg",
+  "CDL-SET-CLS-105_brass_candleholders_03_nor_gl_2k.jpg",
+  "CDL-SET-CLS-105_brass_candleholders_candles_arm_2k.jpg",
+  "CDL-SET-CLS-105_brass_candleholders_candles_diff_2k.jpg",
+  "CDL-SET-CLS-105_brass_candleholders_candles_nor_gl_2k.jpg",
+  "CDL-SET-CLS-105_brass_candleholders_flame_diff_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Poly Haven: Brass Candleholders (brass_candleholders)",
+  "licence": "CC0 1.0 Universal (public domain dedication)",
+  "licence_url": "https://polyhaven.com/license",
+  "source_url": "https://polyhaven.com/a/brass_candleholders",
+  "author": "Tina"
+ },
+ "files": {
+  "blend": "library/decor/CDL/CDL-SET-CLS-105/CDL-SET-CLS-105.blend",
+  "glb": "library/decor/CDL/CDL-SET-CLS-105/CDL-SET-CLS-105.glb",
+  "web_glb": "library/decor/CDL/CDL-SET-CLS-105/CDL-SET-CLS-105_web.glb",
+  "plan_svg": "library/decor/CDL/CDL-SET-CLS-105/CDL-SET-CLS-105_plan.svg",
+  "ifc": "library/decor/CDL/CDL-SET-CLS-105/CDL-SET-CLS-105.ifc",
+  "thumb": "library/decor/CDL/CDL-SET-CLS-105/CDL-SET-CLS-105_thumb.png",
+  "textures": "library/decor/CDL/CDL-SET-CLS-105/textures/"
+ },
+ "build_log": [
+  "cleanup: 8 degenerate faces dissolved",
+  "dropped 88 faces (non-product parts)",
+  "   0.3s geometry ok dims=[1.0529, 0.3647, 0.8095] faces=41840 slots=['metal', 'fill']",
+  "   0.3s seat height None",
+  "   1.0s blend + full glb ok, textures=13",
+  "   7.8s plan svg ok",
+  "   8.1s ifc ok",
+  "  56.2s thumbnail ok",
+  "  59.4s web glb 0.90 MB, tex 1024px q80, tris 41848, draco=True"
+ ]
+}

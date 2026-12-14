@@ -1,0 +1,52 @@
+{
+ "code": "PND-LNT-ARB-030",
+ "dims_m": [
+  0.2859,
+  0.2859,
+  1.12
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "metal",
+  "bulb"
+ ],
+ "full_tris": 19432,
+ "web_tris": 19432,
+ "web_bytes": 335540,
+ "web_tex_px": 1024,
+ "web_draco": true,
+ "textures": [
+  "PND-LNT-ARB-030_BulbWarm001_Color_2k.jpg",
+  "PND-LNT-ARB-030_BulbWarm001_NormalGL_2k.jpg",
+  "PND-LNT-ARB-030_BulbWarm001_Roughness_2k.jpg",
+  "PND-LNT-ARB-030_Metal007Aged_Color_2k.jpg",
+  "PND-LNT-ARB-030_Metal007Aged_Metalness_2k.jpg",
+  "PND-LNT-ARB-030_Metal007Aged_NormalGL_2k.jpg",
+  "PND-LNT-ARB-030_Metal007Aged_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/arabic.py, pendant_lantern)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/lighting/PND/PND-LNT-ARB-030/PND-LNT-ARB-030.blend",
+  "glb": "library/lighting/PND/PND-LNT-ARB-030/PND-LNT-ARB-030.glb",
+  "web_glb": "library/lighting/PND/PND-LNT-ARB-030/PND-LNT-ARB-030_web.glb",
+  "plan_svg": "library/lighting/PND/PND-LNT-ARB-030/PND-LNT-ARB-030_plan.svg",
+  "ifc": "library/lighting/PND/PND-LNT-ARB-030/PND-LNT-ARB-030.ifc",
+  "thumb": "library/lighting/PND/PND-LNT-ARB-030/PND-LNT-ARB-030_thumb.png",
+  "textures": "library/lighting/PND/PND-LNT-ARB-030/textures/"
+ },
+ "build_log": [
+  "   0.3s geometry ok dims=[0.2859, 0.2859, 1.12] faces=14284 slots=['metal', 'bulb']",
+  "   0.3s seat height None",
+  "   1.0s blend + full glb ok, textures=7",
+  "   4.7s plan svg ok",
+  "   4.9s ifc ok",
+  "  55.9s thumbnail ok",
+  "  57.8s web glb 0.34 MB, tex 1024px q80, tris 19432, draco=True"
+ ]
+}

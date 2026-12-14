@@ -1,0 +1,52 @@
+{
+ "code": "STB-TRY-ARB-070",
+ "dims_m": [
+  0.7,
+  0.7,
+  0.499
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "metal",
+  "frame"
+ ],
+ "full_tris": 12884,
+ "web_tris": 12884,
+ "web_bytes": 905424,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "STB-TRY-ARB-070_Metal007Aged_Color_2k.jpg",
+  "STB-TRY-ARB-070_Metal007Aged_Metalness_2k.jpg",
+  "STB-TRY-ARB-070_Metal007Aged_NormalGL_2k.jpg",
+  "STB-TRY-ARB-070_Metal007Aged_Roughness_2k.jpg",
+  "STB-TRY-ARB-070_Wood066_Color_2k.jpg",
+  "STB-TRY-ARB-070_Wood066_NormalGL_2k.jpg",
+  "STB-TRY-ARB-070_Wood066_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/arabic.py, tray_table)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/STB/STB-TRY-ARB-070/STB-TRY-ARB-070.blend",
+  "glb": "library/furniture/STB/STB-TRY-ARB-070/STB-TRY-ARB-070.glb",
+  "web_glb": "library/furniture/STB/STB-TRY-ARB-070/STB-TRY-ARB-070_web.glb",
+  "plan_svg": "library/furniture/STB/STB-TRY-ARB-070/STB-TRY-ARB-070_plan.svg",
+  "ifc": "library/furniture/STB/STB-TRY-ARB-070/STB-TRY-ARB-070.ifc",
+  "thumb": "library/furniture/STB/STB-TRY-ARB-070/STB-TRY-ARB-070_thumb.png",
+  "textures": "library/furniture/STB/STB-TRY-ARB-070/textures/"
+ },
+ "build_log": [
+  "   0.1s geometry ok dims=[0.7, 0.7, 0.499] faces=7038 slots=['metal', 'frame']",
+  "   0.1s seat height None",
+  "   1.1s blend + full glb ok, textures=7",
+  "   4.0s plan svg ok",
+  "   4.2s ifc ok",
+  "  72.7s thumbnail ok",
+  "  74.3s web glb 0.91 MB, tex 1024px q82, tris 12884, draco=False"
+ ]
+}

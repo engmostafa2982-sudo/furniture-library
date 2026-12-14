@@ -1,0 +1,51 @@
+{
+ "code": "RUG-SAD-ARB-200",
+ "dims_m": [
+  2.0044,
+  3.1541,
+  0.009
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "fabric",
+  "fill"
+ ],
+ "full_tris": 12604,
+ "web_tris": 12604,
+ "web_bytes": 900624,
+ "web_tex_px": 512,
+ "web_draco": false,
+ "textures": [
+  "RUG-SAD-ARB-200_Fabric066_Color_2k.jpg",
+  "RUG-SAD-ARB-200_Fabric066_NormalGL_2k.jpg",
+  "RUG-SAD-ARB-200_Fabric066_Roughness_2k.jpg",
+  "RUG-SAD-ARB-200_SaduRug001_Color_2k.jpg",
+  "RUG-SAD-ARB-200_SaduRug001_NormalGL_2k.jpg",
+  "RUG-SAD-ARB-200_SaduRug001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/arabic.py, rug)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/textiles/RUG/RUG-SAD-ARB-200/RUG-SAD-ARB-200.blend",
+  "glb": "library/textiles/RUG/RUG-SAD-ARB-200/RUG-SAD-ARB-200.glb",
+  "web_glb": "library/textiles/RUG/RUG-SAD-ARB-200/RUG-SAD-ARB-200_web.glb",
+  "plan_svg": "library/textiles/RUG/RUG-SAD-ARB-200/RUG-SAD-ARB-200_plan.svg",
+  "ifc": "library/textiles/RUG/RUG-SAD-ARB-200/RUG-SAD-ARB-200.ifc",
+  "thumb": "library/textiles/RUG/RUG-SAD-ARB-200/RUG-SAD-ARB-200_thumb.png",
+  "textures": "library/textiles/RUG/RUG-SAD-ARB-200/textures/"
+ },
+ "build_log": [
+  "   0.3s geometry ok dims=[2.0044, 3.1541, 0.009] faces=5734 slots=['fabric', 'fill']",
+  "   0.3s seat height None",
+  "   1.6s blend + full glb ok, textures=6",
+  " 136.3s plan svg ok",
+  " 136.5s ifc ok",
+  " 178.9s thumbnail ok",
+  " 183.4s web glb 0.90 MB, tex 512px q75, tris 12604, draco=False"
+ ]
+}

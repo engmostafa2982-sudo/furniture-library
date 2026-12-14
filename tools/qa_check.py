@@ -83,7 +83,12 @@ RANGES = {"SOF": ((1.2, 3.8), (0.6, 1.8), (0.6, 1.1), (0.36, 0.50)),
           "CTB": ((0.50, 1.80), (0.40, 1.40), (0.28, 0.50), None),
           "STB": ((0.30, 0.70), (0.30, 0.70), (0.40, 0.70), None),
           "TVU": ((1.20, 3.00), (0.30, 0.60), (0.35, 0.80), None),
-          "BKC": ((0.40, 2.40), (0.25, 0.50), (0.70, 2.40), None)}
+          "BKC": ((0.40, 2.40), (0.25, 0.50), (0.70, 2.40), None),
+          "MJL": ((1.20, 4.00), (0.60, 1.10), (0.50, 0.90), (0.25, 0.40)),
+          "CNS": ((0.80, 2.00), (0.25, 0.50), (0.70, 0.95), None),
+          "SCR": ((0.90, 2.40), (0.05, 0.60), (1.50, 2.10), None),
+          "RUG": ((0.60, 4.00), (0.90, 5.00), (0.004, 0.03), None),
+          "CUR": ((0.60, 3.00), (0.03, 0.25), (2.00, 3.50), None)}
 R["review_flags"] = []
 if TYPE in RANGES:
     rg = RANGES[TYPE]; d3 = mx - mn
@@ -95,7 +100,8 @@ if TYPE in RANGES:
 ctr = (mn + mx) / 2
 check("origin_footprint_centre_on_floor", abs(ctr[0]) < 0.003 and abs(ctr[1]) < 0.003 and abs(mn[2]) < 0.002,
       f"centre_xy={np.round(ctr[:2],4)} min_z={mn[2]:.4f}")
-check("z_up_positive", mn[2] > -0.002 and mx[2] > 0.05, f"z range {mn[2]:.3f}..{mx[2]:.3f}")
+check("z_up_positive", mn[2] > -0.002 and mx[2] > (0.003 if TYPE == "RUG" else 0.02),  # rugs and plates are flat
+      f"z range {mn[2]:.3f}..{mx[2]:.3f}")
 if TYPE in BACKED:
     top = v[v[:, 2] > mn[2] + 0.75 * (mx[2] - mn[2])]
     check("front_faces_minus_y", top[:, 1].mean() > 0, f"mean y of top quarter = {top[:,1].mean():.3f} (back must be +Y)")
@@ -187,7 +193,15 @@ check("gltf_round_trip", len(ms2) == 1 and ms2[0].name == CODE and mats2 == mats
 
 web_bytes = os.path.getsize(f["web"])
 check("web_glb_under_1MB", web_bytes < 1_000_000, f"{web_bytes/1e6:.3f} MB")
-ms = import_glb(f["web"])
+web_path = f["web"]
+if "KHR_draco_mesh_compression" in gltf_json(web_path).get("extensionsUsed", []):
+    # Blender's pip build cannot read Draco: decode with glTF-Transform for the comparison
+    import subprocess
+    web_path = os.path.join(tempfile.mkdtemp(), "web_decoded.glb")
+    subprocess.check_call(["node", os.path.join(HERE, "node", "gltf_draco.mjs"), "decode", f["web"], web_path],
+                          stdout=subprocess.DEVNULL)
+    R["web_draco"] = True
+ms = import_glb(web_path)
 vw, mnw, mxw, triw, matsw = stats(ms[0])
 check("web_same_name_slots", len(ms) == 1 and ms[0].name == CODE and matsw == want_slots, f"{[o.name for o in ms]} {matsw}")
 check("web_same_silhouette_origin", np.allclose(mnw, mn, atol=0.01) and np.allclose(mxw, mx, atol=0.01),

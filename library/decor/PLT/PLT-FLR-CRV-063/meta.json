@@ -1,0 +1,55 @@
+{
+ "code": "PLT-FLR-CRV-063",
+ "dims_m": [
+  0.5874,
+  0.6336,
+  1.3365
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "foliage",
+  "pot",
+  "soil"
+ ],
+ "full_tris": 176094,
+ "web_tris": 23999,
+ "web_bytes": 764180,
+ "web_tex_px": 512,
+ "web_draco": true,
+ "textures": [
+  "PLT-FLR-CRV-063_potted_plant_01_leaves_diff_2k.jpg",
+  "PLT-FLR-CRV-063_potted_plant_01_leaves_nor_gl_2k.jpg",
+  "PLT-FLR-CRV-063_potted_plant_01_leaves_rough_2k.jpg",
+  "PLT-FLR-CRV-063_potted_plant_01_pot_diff_2k.jpg",
+  "PLT-FLR-CRV-063_potted_plant_01_pot_nor_gl_2k.jpg",
+  "PLT-FLR-CRV-063_potted_plant_01_pot_rough_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Poly Haven: Potted Plant 01 (potted_plant_01)",
+  "licence": "CC0 1.0 Universal (public domain dedication)",
+  "licence_url": "https://polyhaven.com/license",
+  "source_url": "https://polyhaven.com/a/potted_plant_01",
+  "author": "Rico Cilliers"
+ },
+ "files": {
+  "blend": "library/decor/PLT/PLT-FLR-CRV-063/PLT-FLR-CRV-063.blend",
+  "glb": "library/decor/PLT/PLT-FLR-CRV-063/PLT-FLR-CRV-063.glb",
+  "web_glb": "library/decor/PLT/PLT-FLR-CRV-063/PLT-FLR-CRV-063_web.glb",
+  "plan_svg": "library/decor/PLT/PLT-FLR-CRV-063/PLT-FLR-CRV-063_plan.svg",
+  "ifc": "library/decor/PLT/PLT-FLR-CRV-063/PLT-FLR-CRV-063.ifc",
+  "thumb": "library/decor/PLT/PLT-FLR-CRV-063/PLT-FLR-CRV-063_thumb.png",
+  "textures": "library/decor/PLT/PLT-FLR-CRV-063/textures/"
+ },
+ "build_log": [
+  "cleanup: 132 degenerate/duplicate faces removed (0 duplicates)",
+  "cleanup: 1 loose vertices removed",
+  "   2.9s geometry ok dims=[0.5874, 0.6336, 1.3365] faces=176094 slots=['foliage', 'pot', 'soil']",
+  "   2.9s seat height None",
+  "   4.3s blend + full glb ok, textures=6",
+  "  21.7s plan svg ok",
+  "  21.9s ifc ok",
+  "  84.0s thumbnail ok",
+  "  96.5s web glb 0.76 MB, tex 512px q70, tris 23999, draco=True"
+ ]
+}
