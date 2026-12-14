@@ -1,0 +1,49 @@
+{
+ "code": "SOF-2-CLS-157",
+ "dims_m": [
+  1.5715,
+  0.658,
+  0.7965
+ ],
+ "seat_height_m": 0.379,
+ "slots": [
+  "fabric",
+  "frame"
+ ],
+ "full_tris": 4101,
+ "web_tris": 4101,
+ "web_bytes": 465028,
+ "web_tex_px": 1024,
+ "textures": [
+  "SOF-2-CLS-157_Sofa_01_arm_4k.jpg",
+  "SOF-2-CLS-157_Sofa_01_diff_4k.jpg",
+  "SOF-2-CLS-157_Sofa_01_nor_gl_4k.jpg"
+ ],
+ "texture_res": "4k",
+ "licence": {
+  "source": "Poly Haven: Sofa 01 (Sofa_01)",
+  "licence": "CC0 1.0 Universal (public domain dedication)",
+  "licence_url": "https://polyhaven.com/license",
+  "source_url": "https://polyhaven.com/a/Sofa_01",
+  "author": "Kirill Sannikov"
+ },
+ "files": {
+  "blend": "library/furniture/SOF/SOF-2-CLS-157/SOF-2-CLS-157.blend",
+  "glb": "library/furniture/SOF/SOF-2-CLS-157/SOF-2-CLS-157.glb",
+  "web_glb": "library/furniture/SOF/SOF-2-CLS-157/SOF-2-CLS-157_web.glb",
+  "plan_svg": "library/furniture/SOF/SOF-2-CLS-157/SOF-2-CLS-157_plan.svg",
+  "ifc": "library/furniture/SOF/SOF-2-CLS-157/SOF-2-CLS-157.ifc",
+  "thumb": "library/furniture/SOF/SOF-2-CLS-157/SOF-2-CLS-157_thumb.png",
+  "textures": "library/furniture/SOF/SOF-2-CLS-157/textures/"
+ },
+ "build_log": [
+  "   0.5s geometry ok dims=[1.5715, 0.658, 0.7965] faces=4101 slots=['fabric', 'frame']",
+  "   0.5s seat height 0.36",
+  "   1.0s blend + full glb ok, textures=3",
+  "   2.7s plan svg ok",
+  "   2.9s ifc ok",
+  "  75.6s thumbnail ok",
+  "  78.1s web glb 0.47 MB, tex 1024px q82, tris 4101",
+  "seat height re-measured with grid method"
+ ]
+}

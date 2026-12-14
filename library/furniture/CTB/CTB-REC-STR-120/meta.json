@@ -1,0 +1,49 @@
+{
+ "code": "CTB-REC-STR-120",
+ "dims_m": [
+  1.2018,
+  0.6,
+  0.39
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "frame",
+  "top"
+ ],
+ "full_tris": 4504,
+ "web_tris": 4504,
+ "web_bytes": 413820,
+ "web_tex_px": 1024,
+ "textures": [
+  "CTB-REC-STR-120_modern_coffee_table_01_diff_4k.jpg",
+  "CTB-REC-STR-120_modern_coffee_table_01_nor_gl_4k.jpg",
+  "CTB-REC-STR-120_modern_coffee_table_01_rough_4k.jpg"
+ ],
+ "texture_res": "4k",
+ "licence": {
+  "source": "Poly Haven: Modern Coffee Table 01 (modern_coffee_table_01)",
+  "licence": "CC0 1.0 Universal (public domain dedication)",
+  "licence_url": "https://polyhaven.com/license",
+  "source_url": "https://polyhaven.com/a/modern_coffee_table_01",
+  "author": "Amin"
+ },
+ "files": {
+  "blend": "library/furniture/CTB/CTB-REC-STR-120/CTB-REC-STR-120.blend",
+  "glb": "library/furniture/CTB/CTB-REC-STR-120/CTB-REC-STR-120.glb",
+  "web_glb": "library/furniture/CTB/CTB-REC-STR-120/CTB-REC-STR-120_web.glb",
+  "plan_svg": "library/furniture/CTB/CTB-REC-STR-120/CTB-REC-STR-120_plan.svg",
+  "ifc": "library/furniture/CTB/CTB-REC-STR-120/CTB-REC-STR-120.ifc",
+  "thumb": "library/furniture/CTB/CTB-REC-STR-120/CTB-REC-STR-120_thumb.png",
+  "textures": "library/furniture/CTB/CTB-REC-STR-120/textures/"
+ },
+ "build_log": [
+  "cleanup: 12 degenerate faces dissolved",
+  "   0.5s geometry ok dims=[1.2018, 0.6, 0.39] faces=4492 slots=['frame', 'top']",
+  "   0.5s seat height None",
+  "   2.8s blend + full glb ok, textures=3",
+  "   4.2s plan svg ok",
+  "   4.5s ifc ok",
+  "  77.8s thumbnail ok",
+  "  79.6s web glb 0.41 MB, tex 1024px q82, tris 4504"
+ ]
+}

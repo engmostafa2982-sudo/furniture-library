@@ -1,0 +1,49 @@
+{
+ "code": "ARM-STD-CLS-085",
+ "dims_m": [
+  0.8484,
+  0.7658,
+  1.0651
+ ],
+ "seat_height_m": 0.492,
+ "slots": [
+  "fabric",
+  "frame"
+ ],
+ "full_tris": 5626,
+ "web_tris": 5626,
+ "web_bytes": 696980,
+ "web_tex_px": 1024,
+ "textures": [
+  "ARM-STD-CLS-085_Armchair_01_arm_2k.jpg",
+  "ARM-STD-CLS-085_Armchair_01_diff_2k.jpg",
+  "ARM-STD-CLS-085_Armchair_01_nor_gl_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Poly Haven: Arm Chair 01 (ArmChair_01)",
+  "licence": "CC0 1.0 Universal (public domain dedication)",
+  "licence_url": "https://polyhaven.com/license",
+  "source_url": "https://polyhaven.com/a/ArmChair_01",
+  "author": "Kirill Sannikov"
+ },
+ "files": {
+  "blend": "library/furniture/ARM/ARM-STD-CLS-085/ARM-STD-CLS-085.blend",
+  "glb": "library/furniture/ARM/ARM-STD-CLS-085/ARM-STD-CLS-085.glb",
+  "web_glb": "library/furniture/ARM/ARM-STD-CLS-085/ARM-STD-CLS-085_web.glb",
+  "plan_svg": "library/furniture/ARM/ARM-STD-CLS-085/ARM-STD-CLS-085_plan.svg",
+  "ifc": "library/furniture/ARM/ARM-STD-CLS-085/ARM-STD-CLS-085.ifc",
+  "thumb": "library/furniture/ARM/ARM-STD-CLS-085/ARM-STD-CLS-085_thumb.png",
+  "textures": "library/furniture/ARM/ARM-STD-CLS-085/textures/"
+ },
+ "build_log": [
+  "   0.2s geometry ok dims=[0.8484, 0.7658, 1.0651] faces=5626 slots=['fabric', 'frame']",
+  "   0.2s seat height 0.497",
+  "   0.4s blend + full glb ok, textures=3",
+  "   3.4s plan svg ok",
+  "   3.5s ifc ok",
+  "  78.0s thumbnail ok",
+  "  79.0s web glb 0.70 MB, tex 1024px q82, tris 5626",
+  "seat height re-measured with grid method"
+ ]
+}

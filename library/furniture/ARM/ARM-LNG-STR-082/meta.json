@@ -1,0 +1,52 @@
+{
+ "code": "ARM-LNG-STR-082",
+ "dims_m": [
+  0.8203,
+  0.9866,
+  1.0229
+ ],
+ "seat_height_m": 0.551,
+ "slots": [
+  "cushion",
+  "frame"
+ ],
+ "full_tris": 8916,
+ "web_tris": 8916,
+ "web_bytes": 802784,
+ "web_tex_px": 1024,
+ "textures": [
+  "ARM-LNG-STR-082_modern_arm_chair_01_legs_arm_2k.jpg",
+  "ARM-LNG-STR-082_modern_arm_chair_01_legs_diff_2k.jpg",
+  "ARM-LNG-STR-082_modern_arm_chair_01_legs_nor_gl_2k.jpg",
+  "ARM-LNG-STR-082_modern_arm_chair_01_pillow_arm_2k.jpg",
+  "ARM-LNG-STR-082_modern_arm_chair_01_pillow_diff_2k.jpg",
+  "ARM-LNG-STR-082_modern_arm_chair_01_pillow_nor_gl_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Poly Haven: Modern Arm Chair 01 (modern_arm_chair_01)",
+  "licence": "CC0 1.0 Universal (public domain dedication)",
+  "licence_url": "https://polyhaven.com/license",
+  "source_url": "https://polyhaven.com/a/modern_arm_chair_01",
+  "author": "Vibrant Nordic"
+ },
+ "files": {
+  "blend": "library/furniture/ARM/ARM-LNG-STR-082/ARM-LNG-STR-082.blend",
+  "glb": "library/furniture/ARM/ARM-LNG-STR-082/ARM-LNG-STR-082.glb",
+  "web_glb": "library/furniture/ARM/ARM-LNG-STR-082/ARM-LNG-STR-082_web.glb",
+  "plan_svg": "library/furniture/ARM/ARM-LNG-STR-082/ARM-LNG-STR-082_plan.svg",
+  "ifc": "library/furniture/ARM/ARM-LNG-STR-082/ARM-LNG-STR-082.ifc",
+  "thumb": "library/furniture/ARM/ARM-LNG-STR-082/ARM-LNG-STR-082_thumb.png",
+  "textures": "library/furniture/ARM/ARM-LNG-STR-082/textures/"
+ },
+ "build_log": [
+  "   0.1s geometry ok dims=[0.8203, 0.9866, 1.0229] faces=8916 slots=['cushion', 'frame']",
+  "   0.1s seat height 0.541",
+  "   0.4s blend + full glb ok, textures=6",
+  "   3.1s plan svg ok",
+  "   3.3s ifc ok",
+  "  80.8s thumbnail ok",
+  "  82.2s web glb 0.80 MB, tex 1024px q82, tris 8916",
+  "seat height re-measured with grid method"
+ ]
+}

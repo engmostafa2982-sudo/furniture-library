@@ -1,0 +1,8 @@
+# Heavy full-quality files live in Supabase Storage (bucket library-full), not in git
+*.blend
+*.blend1
+textures/
+_sources/
+__pycache__/
+library/**/*.glb
+!library/**/*_web.glb

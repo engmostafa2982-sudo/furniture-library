@@ -1,0 +1,691 @@
+[
+ {
+  "code": "SOF-3-STR-230",
+  "type": "sofa",
+  "section": "furniture",
+  "form_family": "STR",
+  "name_en": "Modern 3-seat sofa, straight arms, loose cushions",
+  "name_ar": "كنبة ثلاثية مودرن بذراعين مستقيمين ووسائد منفصلة",
+  "styles": [
+   "modern",
+   "warm_contemporary",
+   "scandinavian",
+   "modern_arabic"
+  ],
+  "rooms": [
+   "living",
+   "majlis"
+  ],
+  "width_m": 2.3,
+  "depth_m": 0.951,
+  "height_m": 0.782,
+  "seat_height_m": 0.43,
+  "seats": 3,
+  "clearance_m": {
+   "front": 0.9,
+   "back": 0.0,
+   "left": 0.1,
+   "right": 0.1
+  },
+  "parts": {
+   "fabric": [
+    "MAT-FAB-LIN-066"
+   ],
+   "cushion": [
+    "MAT-FAB-LIN-066"
+   ],
+   "legs": [
+    "MAT-WOD-OAK-049"
+   ]
+  },
+  "default_materials": {
+   "fabric": "MAT-FAB-LIN-066",
+   "cushion": "MAT-FAB-LIN-066",
+   "legs": "MAT-WOD-OAK-049"
+  },
+  "price_tier": "mid",
+  "price_sar": 5800,
+  "price_estimated": true,
+  "spec_en": "Three-seat sofa, kiln-dried hardwood and plywood frame, sinuous-spring deck, high-resilience foam seat cushions wrapped in fibre, removable linen-look woven covers with welted seams, solid oak tapered legs. Overall 2300 W x 950 D x 780 H mm, seat height 430 mm.",
+  "spec_ar": "كنبة ثلاثية المقاعد، هيكل من الخشب الصلب المجفف والأبلكاش، قاعدة بنوابض متعرجة، وسائد جلوس من إسفنج عالي المرونة مغلف بالألياف، أغطية قماش منسوج بمظهر الكتان قابلة للفك مع حواف بارزة، أرجل مخروطية من خشب البلوط الصلب. الأبعاد الكلية 2300 عرض × 950 عمق × 780 ارتفاع مم، ارتفاع المقعد 430 مم.",
+  "source": "Procedural (this library, tools/procedural/sofa_straight.py)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/furniture/SOF/SOF-3-STR-230/SOF-3-STR-230.blend",
+   "glb": "library/furniture/SOF/SOF-3-STR-230/SOF-3-STR-230.glb",
+   "web_glb": "library/furniture/SOF/SOF-3-STR-230/SOF-3-STR-230_web.glb",
+   "plan_svg": "library/furniture/SOF/SOF-3-STR-230/SOF-3-STR-230_plan.svg",
+   "ifc": "library/furniture/SOF/SOF-3-STR-230/SOF-3-STR-230.ifc",
+   "thumb": "library/furniture/SOF/SOF-3-STR-230/SOF-3-STR-230_thumb.png",
+   "textures": "library/furniture/SOF/SOF-3-STR-230/textures/"
+  },
+  "web_glb_bytes": 752560,
+  "tris_full": 68172,
+  "tris_web": 15998,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Procedural. Correct proportions, crisp welted box cushions, true-scale linen texture. Reads as a high-quality CG catalogue render rather than a photo: upholstery is too taut (no fabric slack, seam puckering or seat creasing). Upgrade path: hand-sculpted wrinkle pass or a purchased scanned sofa.",
+  "status": "needs_review"
+ },
+ {
+  "code": "SOF-2-CLS-157",
+  "type": "sofa",
+  "section": "furniture",
+  "form_family": "CLS",
+  "name_en": "Classic 2-seat settee, carved wood frame",
+  "name_ar": "كنبة ثنائية كلاسيكية بإطار خشبي محفور",
+  "styles": [
+   "modern_classic"
+  ],
+  "rooms": [
+   "living",
+   "majlis",
+   "entrance"
+  ],
+  "width_m": 1.571,
+  "depth_m": 0.658,
+  "height_m": 0.796,
+  "seat_height_m": 0.379,
+  "seats": 2,
+  "clearance_m": {
+   "front": 0.8,
+   "back": 0.0,
+   "left": 0.1,
+   "right": 0.1
+  },
+  "parts": {
+   "frame": [
+    "original"
+   ],
+   "fabric": [
+    "original",
+    "MAT-FAB-LIN-066"
+   ]
+  },
+  "default_materials": {
+   "frame": "original",
+   "fabric": "original"
+  },
+  "price_tier": "premium",
+  "price_sar": 6500,
+  "price_estimated": true,
+  "spec_en": "Two-seat classic settee, carved beech frame in dark stained finish, upholstered seat and back in woven fabric, cabriole legs.",
+  "spec_ar": "كنبة ثنائية كلاسيكية، إطار من خشب الزان المحفور بتشطيب داكن، مقعد وظهر منجدان بقماش منسوج، أرجل منحنية على الطراز الكلاسيكي.",
+  "source": "Poly Haven: Sofa 01 (Sofa_01)",
+  "source_url": "https://polyhaven.com/a/Sofa_01",
+  "author": "Kirill Sannikov",
+  "licence": "CC0 1.0 Universal (public domain dedication)",
+  "licence_url": "https://polyhaven.com/license",
+  "files": {
+   "blend": "library/furniture/SOF/SOF-2-CLS-157/SOF-2-CLS-157.blend",
+   "glb": "library/furniture/SOF/SOF-2-CLS-157/SOF-2-CLS-157.glb",
+   "web_glb": "library/furniture/SOF/SOF-2-CLS-157/SOF-2-CLS-157_web.glb",
+   "plan_svg": "library/furniture/SOF/SOF-2-CLS-157/SOF-2-CLS-157_plan.svg",
+   "ifc": "library/furniture/SOF/SOF-2-CLS-157/SOF-2-CLS-157.ifc",
+   "thumb": "library/furniture/SOF/SOF-2-CLS-157/SOF-2-CLS-157_thumb.png",
+   "textures": "library/furniture/SOF/SOF-2-CLS-157/textures/"
+  },
+  "web_glb_bytes": 465028,
+  "tris_full": 4101,
+  "tris_web": 4101,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Scanned/pro-modelled (Poly Haven). Carved frame and fabric wear read as a product photo.",
+  "status": "approved"
+ },
+ {
+  "code": "ARM-STD-CLS-085",
+  "type": "armchair",
+  "section": "furniture",
+  "form_family": "CLS",
+  "name_en": "Classic upholstered armchair, carved frame",
+  "name_ar": "كرسي مفرد كلاسيكي منجد بإطار محفور",
+  "styles": [
+   "modern_classic"
+  ],
+  "rooms": [
+   "living",
+   "majlis",
+   "master_bedroom"
+  ],
+  "width_m": 0.848,
+  "depth_m": 0.766,
+  "height_m": 1.065,
+  "seat_height_m": 0.492,
+  "seats": 1,
+  "clearance_m": {
+   "front": 0.6,
+   "back": 0.0,
+   "left": 0.1,
+   "right": 0.1
+  },
+  "parts": {
+   "frame": [
+    "original"
+   ],
+   "fabric": [
+    "original",
+    "MAT-FAB-LIN-066"
+   ]
+  },
+  "default_materials": {
+   "frame": "original",
+   "fabric": "original"
+  },
+  "price_tier": "premium",
+  "price_sar": 3200,
+  "price_estimated": true,
+  "spec_en": "Classic armchair, carved beech frame with dark stained finish, upholstered seat, back and arms in woven fabric.",
+  "spec_ar": "كرسي مفرد كلاسيكي، إطار من خشب الزان المحفور بتشطيب داكن، مقعد وظهر وذراعان منجدة بقماش منسوج.",
+  "source": "Poly Haven: Arm Chair 01 (ArmChair_01)",
+  "source_url": "https://polyhaven.com/a/ArmChair_01",
+  "author": "Kirill Sannikov",
+  "licence": "CC0 1.0 Universal (public domain dedication)",
+  "licence_url": "https://polyhaven.com/license",
+  "files": {
+   "blend": "library/furniture/ARM/ARM-STD-CLS-085/ARM-STD-CLS-085.blend",
+   "glb": "library/furniture/ARM/ARM-STD-CLS-085/ARM-STD-CLS-085.glb",
+   "web_glb": "library/furniture/ARM/ARM-STD-CLS-085/ARM-STD-CLS-085_web.glb",
+   "plan_svg": "library/furniture/ARM/ARM-STD-CLS-085/ARM-STD-CLS-085_plan.svg",
+   "ifc": "library/furniture/ARM/ARM-STD-CLS-085/ARM-STD-CLS-085.ifc",
+   "thumb": "library/furniture/ARM/ARM-STD-CLS-085/ARM-STD-CLS-085_thumb.png",
+   "textures": "library/furniture/ARM/ARM-STD-CLS-085/textures/"
+  },
+  "web_glb_bytes": 696980,
+  "tris_full": 5626,
+  "tris_web": 5626,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Scanned/pro-modelled (Poly Haven). Photo-real; matches SOF-2-CLS-157 as a set.",
+  "status": "approved"
+ },
+ {
+  "code": "ARM-LNG-STR-082",
+  "type": "armchair",
+  "section": "furniture",
+  "form_family": "STR",
+  "name_en": "Mid-century lounge armchair, solid wood frame, leather cushions",
+  "name_ar": "كرسي استرخاء بإطار خشبي صلب ووسائد جلد",
+  "styles": [
+   "warm_contemporary",
+   "scandinavian",
+   "modern",
+   "bohemian"
+  ],
+  "rooms": [
+   "living",
+   "master_bedroom",
+   "home_office"
+  ],
+  "width_m": 0.82,
+  "depth_m": 0.987,
+  "height_m": 1.023,
+  "seat_height_m": 0.551,
+  "seats": 1,
+  "clearance_m": {
+   "front": 0.6,
+   "back": 0.1,
+   "left": 0.1,
+   "right": 0.1
+  },
+  "parts": {
+   "frame": [
+    "original",
+    "MAT-WOD-OAK-049"
+   ],
+   "cushion": [
+    "original"
+   ]
+  },
+  "default_materials": {
+   "frame": "original",
+   "cushion": "original"
+  },
+  "price_tier": "mid",
+  "price_sar": 2400,
+  "price_estimated": true,
+  "spec_en": "Lounge armchair, solid wood frame with open arms, loose seat and back cushions upholstered in black leather.",
+  "spec_ar": "كرسي استرخاء، إطار من الخشب الصلب بذراعين مفتوحين، وسائد جلوس وظهر منفصلة مكسوة بالجلد الأسود.",
+  "source": "Poly Haven: Modern Arm Chair 01 (modern_arm_chair_01)",
+  "source_url": "https://polyhaven.com/a/modern_arm_chair_01",
+  "author": "Vibrant Nordic",
+  "licence": "CC0 1.0 Universal (public domain dedication)",
+  "licence_url": "https://polyhaven.com/license",
+  "files": {
+   "blend": "library/furniture/ARM/ARM-LNG-STR-082/ARM-LNG-STR-082.blend",
+   "glb": "library/furniture/ARM/ARM-LNG-STR-082/ARM-LNG-STR-082.glb",
+   "web_glb": "library/furniture/ARM/ARM-LNG-STR-082/ARM-LNG-STR-082_web.glb",
+   "plan_svg": "library/furniture/ARM/ARM-LNG-STR-082/ARM-LNG-STR-082_plan.svg",
+   "ifc": "library/furniture/ARM/ARM-LNG-STR-082/ARM-LNG-STR-082.ifc",
+   "thumb": "library/furniture/ARM/ARM-LNG-STR-082/ARM-LNG-STR-082_thumb.png",
+   "textures": "library/furniture/ARM/ARM-LNG-STR-082/textures/"
+  },
+  "web_glb_bytes": 802784,
+  "tris_full": 8916,
+  "tris_web": 8916,
+  "qa_pass": true,
+  "qa_review_flags": [
+   "seat height 0.551 m outside typical 0.36-0.5 m (possible source scale error)"
+  ],
+  "qa_failed_checks": [],
+  "photoreal_review": "Pro-modelled (Poly Haven), 8K source. Leather creasing and wood grain read as a photo. SCALE QUERY: seat top measures 0.55 m (real lounge chairs 0.40-0.45 m); the source model may be ~20% oversize. Needs checking against a real product, then a uniform rescale.",
+  "status": "needs_review"
+ },
+ {
+  "code": "POF-REC-STR-088",
+  "type": "pouf",
+  "section": "furniture",
+  "form_family": "STR",
+  "name_en": "Rectangular leather ottoman",
+  "name_ar": "بوف مستطيل من الجلد",
+  "styles": [
+   "modern_classic",
+   "warm_contemporary",
+   "modern"
+  ],
+  "rooms": [
+   "living",
+   "majlis",
+   "master_bedroom"
+  ],
+  "width_m": 0.885,
+  "depth_m": 0.621,
+  "height_m": 0.624,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.45,
+   "back": 0.45,
+   "left": 0.45,
+   "right": 0.45
+  },
+  "parts": {
+   "leather": [
+    "original"
+   ]
+  },
+  "default_materials": {
+   "leather": "original"
+  },
+  "price_tier": "mid",
+  "price_sar": 1400,
+  "price_estimated": true,
+  "spec_en": "Rectangular ottoman, timber frame, foam-filled top with welted edge, upholstered in dark brown leather, short turned feet.",
+  "spec_ar": "بوف مستطيل، هيكل خشبي، سطح محشو بالإسفنج بحافة بارزة، مكسو بالجلد البني الداكن، أرجل قصيرة مخروطة.",
+  "source": "Poly Haven: Ottoman 01 (Ottoman_01)",
+  "source_url": "https://polyhaven.com/a/Ottoman_01",
+  "author": "Caspian Fortune",
+  "licence": "CC0 1.0 Universal (public domain dedication)",
+  "licence_url": "https://polyhaven.com/license",
+  "files": {
+   "blend": "library/furniture/POF/POF-REC-STR-088/POF-REC-STR-088.blend",
+   "glb": "library/furniture/POF/POF-REC-STR-088/POF-REC-STR-088.glb",
+   "web_glb": "library/furniture/POF/POF-REC-STR-088/POF-REC-STR-088_web.glb",
+   "plan_svg": "library/furniture/POF/POF-REC-STR-088/POF-REC-STR-088_plan.svg",
+   "ifc": "library/furniture/POF/POF-REC-STR-088/POF-REC-STR-088.ifc",
+   "thumb": "library/furniture/POF/POF-REC-STR-088/POF-REC-STR-088_thumb.png",
+   "textures": "library/furniture/POF/POF-REC-STR-088/textures/"
+  },
+  "web_glb_bytes": 509436,
+  "tris_full": 4240,
+  "tris_web": 4240,
+  "qa_pass": true,
+  "qa_review_flags": [
+   "height 0.624 m outside typical 0.3-0.5 m"
+  ],
+  "qa_failed_checks": [],
+  "photoreal_review": "Photo-real leather with natural creasing. SCALE QUERY: 0.62 m high (real ottomans 0.40-0.48 m); the source may be oversize, or this is a tall storage ottoman. Needs a decision.",
+  "status": "needs_review"
+ },
+ {
+  "code": "CTB-RND-CRV-130",
+  "type": "coffee_table",
+  "section": "furniture",
+  "form_family": "CRV",
+  "name_en": "Round marble coffee table, curved metal base, 130 cm",
+  "name_ar": "طاولة قهوة دائرية رخام بقاعدة معدنية منحنية 130 سم",
+  "styles": [
+   "modern",
+   "modern_classic",
+   "modern_arabic"
+  ],
+  "rooms": [
+   "living",
+   "majlis"
+  ],
+  "width_m": 1.301,
+  "depth_m": 1.301,
+  "height_m": 0.491,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.45,
+   "back": 0.45,
+   "left": 0.45,
+   "right": 0.45
+  },
+  "parts": {
+   "top": [
+    "original"
+   ],
+   "base": [
+    "original"
+   ]
+  },
+  "default_materials": {
+   "top": "original",
+   "base": "original"
+  },
+  "price_tier": "premium",
+  "price_sar": 4200,
+  "price_estimated": true,
+  "spec_en": "Round coffee table, 1300 mm diameter natural marble top, polished edge, curved powder-coated steel base.",
+  "spec_ar": "طاولة قهوة دائرية، سطح من الرخام الطبيعي بقطر 1300 مم بحافة مصقولة، قاعدة منحنية من الحديد المطلي بالبودرة.",
+  "source": "Poly Haven: Coffee Table Round 01 (coffee_table_round_01)",
+  "source_url": "https://polyhaven.com/a/coffee_table_round_01",
+  "author": "Ulan Cabanilla",
+  "licence": "CC0 1.0 Universal (public domain dedication)",
+  "licence_url": "https://polyhaven.com/license",
+  "files": {
+   "blend": "library/furniture/CTB/CTB-RND-CRV-130/CTB-RND-CRV-130.blend",
+   "glb": "library/furniture/CTB/CTB-RND-CRV-130/CTB-RND-CRV-130.glb",
+   "web_glb": "library/furniture/CTB/CTB-RND-CRV-130/CTB-RND-CRV-130_web.glb",
+   "plan_svg": "library/furniture/CTB/CTB-RND-CRV-130/CTB-RND-CRV-130_plan.svg",
+   "ifc": "library/furniture/CTB/CTB-RND-CRV-130/CTB-RND-CRV-130.ifc",
+   "thumb": "library/furniture/CTB/CTB-RND-CRV-130/CTB-RND-CRV-130_thumb.png",
+   "textures": "library/furniture/CTB/CTB-RND-CRV-130/textures/"
+  },
+  "web_glb_bytes": 426504,
+  "tris_full": 4044,
+  "tris_web": 4044,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Photo-real at thumbnail scale; the marble is fairly plain and cool-toned, so a warmer marble from the materials library would suit Saudi interiors better.",
+  "status": "approved"
+ },
+ {
+  "code": "CTB-REC-STR-120",
+  "type": "coffee_table",
+  "section": "furniture",
+  "form_family": "STR",
+  "name_en": "Rectangular coffee table, stone-look top, wood sled frame, 120 cm",
+  "name_ar": "طاولة قهوة مستطيلة بسطح بمظهر الحجر وإطار خشبي 120 سم",
+  "styles": [
+   "modern",
+   "warm_contemporary",
+   "scandinavian"
+  ],
+  "rooms": [
+   "living",
+   "majlis"
+  ],
+  "width_m": 1.202,
+  "depth_m": 0.6,
+  "height_m": 0.39,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.45,
+   "back": 0.45,
+   "left": 0.45,
+   "right": 0.45
+  },
+  "parts": {
+   "top": [
+    "original"
+   ],
+   "frame": [
+    "original",
+    "MAT-WOD-OAK-049"
+   ]
+  },
+  "default_materials": {
+   "top": "original",
+   "frame": "original"
+  },
+  "price_tier": "mid",
+  "price_sar": 1900,
+  "price_estimated": true,
+  "spec_en": "Rectangular coffee table 1200 x 600 mm, stone-effect top with inlaid wood detail, solid wood sled frame.",
+  "spec_ar": "طاولة قهوة مستطيلة 1200 × 600 مم، سطح بمظهر الحجر مع تطعيم خشبي، إطار من الخشب الصلب على شكل زلاجة.",
+  "source": "Poly Haven: Modern Coffee Table 01 (modern_coffee_table_01)",
+  "source_url": "https://polyhaven.com/a/modern_coffee_table_01",
+  "author": "Amin",
+  "licence": "CC0 1.0 Universal (public domain dedication)",
+  "licence_url": "https://polyhaven.com/license",
+  "files": {
+   "blend": "library/furniture/CTB/CTB-REC-STR-120/CTB-REC-STR-120.blend",
+   "glb": "library/furniture/CTB/CTB-REC-STR-120/CTB-REC-STR-120.glb",
+   "web_glb": "library/furniture/CTB/CTB-REC-STR-120/CTB-REC-STR-120_web.glb",
+   "plan_svg": "library/furniture/CTB/CTB-REC-STR-120/CTB-REC-STR-120_plan.svg",
+   "ifc": "library/furniture/CTB/CTB-REC-STR-120/CTB-REC-STR-120.ifc",
+   "thumb": "library/furniture/CTB/CTB-REC-STR-120/CTB-REC-STR-120_thumb.png",
+   "textures": "library/furniture/CTB/CTB-REC-STR-120/textures/"
+  },
+  "web_glb_bytes": 413820,
+  "tris_full": 4504,
+  "tris_web": 4504,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Photo-real stone-effect top and wood sled frame. The style leans rustic/industrial.",
+  "status": "approved"
+ },
+ {
+  "code": "STB-REC-STR-055",
+  "type": "side_table",
+  "section": "furniture",
+  "form_family": "STR",
+  "name_en": "Solid wood side table with two shelves",
+  "name_ar": "طاولة جانبية من الخشب الصلب برفين",
+  "styles": [
+   "scandinavian",
+   "warm_contemporary",
+   "bohemian"
+  ],
+  "rooms": [
+   "living",
+   "master_bedroom",
+   "majlis"
+  ],
+  "width_m": 0.55,
+  "depth_m": 0.45,
+  "height_m": 0.551,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.3,
+   "back": 0.0,
+   "left": 0.05,
+   "right": 0.05
+  },
+  "parts": {
+   "body": [
+    "original",
+    "MAT-WOD-OAK-049"
+   ]
+  },
+  "default_materials": {
+   "body": "original"
+  },
+  "price_tier": "economy",
+  "price_sar": 650,
+  "price_estimated": true,
+  "spec_en": "Side table 550 x 450 x 550 mm, solid wood with two lower shelves, natural lacquer.",
+  "spec_ar": "طاولة جانبية 550 × 450 × 550 مم، خشب صلب مع رفين سفليين، ورنيش طبيعي.",
+  "source": "Poly Haven: Side Table 01 (side_table_01)",
+  "source_url": "https://polyhaven.com/a/side_table_01",
+  "author": "James Ray Cock",
+  "licence": "CC0 1.0 Universal (public domain dedication)",
+  "licence_url": "https://polyhaven.com/license",
+  "files": {
+   "blend": "library/furniture/STB/STB-REC-STR-055/STB-REC-STR-055.blend",
+   "glb": "library/furniture/STB/STB-REC-STR-055/STB-REC-STR-055.glb",
+   "web_glb": "library/furniture/STB/STB-REC-STR-055/STB-REC-STR-055_web.glb",
+   "plan_svg": "library/furniture/STB/STB-REC-STR-055/STB-REC-STR-055_plan.svg",
+   "ifc": "library/furniture/STB/STB-REC-STR-055/STB-REC-STR-055.ifc",
+   "thumb": "library/furniture/STB/STB-REC-STR-055/STB-REC-STR-055_thumb.png",
+   "textures": "library/furniture/STB/STB-REC-STR-055/textures/"
+  },
+  "web_glb_bytes": 420736,
+  "tris_full": 2756,
+  "tris_web": 2756,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Photo-real solid wood. 2% thin-shell faces flagged (warning only, not visible).",
+  "status": "approved"
+ },
+ {
+  "code": "TVU-LOW-STR-244",
+  "type": "tv_unit",
+  "section": "furniture",
+  "form_family": "STR",
+  "name_en": "Low TV unit, slatted doors, metal legs, 244 cm",
+  "name_ar": "وحدة تلفزيون منخفضة بأبواب شرائح خشبية وأرجل معدنية 244 سم",
+  "styles": [
+   "modern",
+   "warm_contemporary",
+   "modern_arabic",
+   "scandinavian"
+  ],
+  "rooms": [
+   "living",
+   "majlis",
+   "master_bedroom"
+  ],
+  "width_m": 2.44,
+  "depth_m": 0.52,
+  "height_m": 0.68,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.9,
+   "back": 0.0,
+   "left": 0.05,
+   "right": 0.05
+  },
+  "parts": {
+   "body": [
+    "original",
+    "MAT-WOD-OAK-049"
+   ],
+   "door": [
+    "original",
+    "MAT-WOD-OAK-049"
+   ],
+   "legs": [
+    "original"
+   ]
+  },
+  "default_materials": {
+   "body": "original",
+   "door": "original",
+   "legs": "original"
+  },
+  "price_tier": "mid",
+  "price_sar": 3900,
+  "price_estimated": true,
+  "spec_en": "Low TV unit 2440 x 520 x 680 mm, walnut-veneered carcass, two hinged doors with vertical solid-wood slats, open centre compartment, black steel legs.",
+  "spec_ar": "وحدة تلفزيون منخفضة 2440 × 520 × 680 مم، هيكل بقشرة خشب الجوز، بابان مفصليان بشرائح خشبية عمودية، تجويف مفتوح في المنتصف، أرجل من الحديد الأسود.",
+  "source": "Poly Haven: Modern Wooden Cabinet (modern_wooden_cabinet)",
+  "source_url": "https://polyhaven.com/a/modern_wooden_cabinet",
+  "author": "Patrik Pangerl",
+  "licence": "CC0 1.0 Universal (public domain dedication)",
+  "licence_url": "https://polyhaven.com/license",
+  "files": {
+   "blend": "library/furniture/TVU/TVU-LOW-STR-244/TVU-LOW-STR-244.blend",
+   "glb": "library/furniture/TVU/TVU-LOW-STR-244/TVU-LOW-STR-244.glb",
+   "web_glb": "library/furniture/TVU/TVU-LOW-STR-244/TVU-LOW-STR-244_web.glb",
+   "plan_svg": "library/furniture/TVU/TVU-LOW-STR-244/TVU-LOW-STR-244_plan.svg",
+   "ifc": "library/furniture/TVU/TVU-LOW-STR-244/TVU-LOW-STR-244.ifc",
+   "thumb": "library/furniture/TVU/TVU-LOW-STR-244/TVU-LOW-STR-244_thumb.png",
+   "textures": "library/furniture/TVU/TVU-LOW-STR-244/textures/"
+  },
+  "web_glb_bytes": 891736,
+  "tris_full": 24976,
+  "tris_web": 10000,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Photo-real walnut and slatted doors; steel legs separated into their own slot.",
+  "status": "approved"
+ },
+ {
+  "code": "BKC-CUB-STR-108",
+  "type": "bookcase",
+  "section": "furniture",
+  "form_family": "STR",
+  "name_en": "Cube bookcase 3x4 with fabric bins",
+  "name_ar": "مكتبة مكعبات 3×4 مع صناديق قماش",
+  "styles": [
+   "scandinavian",
+   "warm_contemporary",
+   "bohemian"
+  ],
+  "rooms": [
+   "living",
+   "children_bedroom",
+   "home_office"
+  ],
+  "width_m": 1.078,
+  "depth_m": 0.371,
+  "height_m": 1.556,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.9,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "frame": [
+    "original",
+    "MAT-WOD-OAK-049"
+   ],
+   "bin": [
+    "original",
+    "MAT-FAB-LIN-066"
+   ]
+  },
+  "default_materials": {
+   "frame": "original",
+   "bin": "original"
+  },
+  "price_tier": "economy",
+  "price_sar": 850,
+  "price_estimated": true,
+  "spec_en": "Cube bookcase 1080 x 370 x 1560 mm, wood-veneered board, 12 compartments, three removable fabric storage bins. Wall fixing required.",
+  "spec_ar": "مكتبة مكعبات 1080 × 370 × 1560 مم، ألواح بقشرة خشبية، 12 تجويفاً، ثلاثة صناديق تخزين قماشية قابلة للإزالة. يلزم التثبيت بالجدار.",
+  "source": "Poly Haven: Wooden Display Shelves 01 (wooden_display_shelves_01)",
+  "source_url": "https://polyhaven.com/a/wooden_display_shelves_01",
+  "author": "James Ray Cock",
+  "licence": "CC0 1.0 Universal (public domain dedication)",
+  "licence_url": "https://polyhaven.com/license",
+  "files": {
+   "blend": "library/furniture/BKC/BKC-CUB-STR-108/BKC-CUB-STR-108.blend",
+   "glb": "library/furniture/BKC/BKC-CUB-STR-108/BKC-CUB-STR-108.glb",
+   "web_glb": "library/furniture/BKC/BKC-CUB-STR-108/BKC-CUB-STR-108_web.glb",
+   "plan_svg": "library/furniture/BKC/BKC-CUB-STR-108/BKC-CUB-STR-108_plan.svg",
+   "ifc": "library/furniture/BKC/BKC-CUB-STR-108/BKC-CUB-STR-108.ifc",
+   "thumb": "library/furniture/BKC/BKC-CUB-STR-108/BKC-CUB-STR-108_thumb.png",
+   "textures": "library/furniture/BKC/BKC-CUB-STR-108/textures/"
+  },
+  "web_glb_bytes": 389432,
+  "tris_full": 3174,
+  "tris_web": 3174,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Wood frame is photo-real, but the three fabric bins render as flat white panels with no fabric texture or handle cut-out detail. Needs remodelled bins (planned with the textiles batch).",
+  "status": "needs_review"
+ }
+]

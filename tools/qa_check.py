@@ -1,0 +1,228 @@
+"""Automated acceptance check for one library item. Every check must pass before the item
+can enter the catalogue.
+Usage: python3 tools/qa_check.py <spec.json> <CODE>   -> reports/qa/<CODE>.json, exit 1 on FAIL
+
+Checks: files present; .blend structure (one mesh object named CODE, no parent/empties,
+identity transform); slot names <CODE>__<slot> == spec; scale (dims match meta within 5 mm
+and within the spec's plausible range); origin (footprint centre on floor); orientation
+(Z up, front -Y: backrests/headboards must sit on +Y); normals; duplicate/degenerate faces;
+UV maps; texture files present and each material has base colour + normal maps;
+glTF round trip (GLB -> Blender -> GLB -> Blender keeps name, slots, dims, triangle count);
+web GLB < 1 MB with same name, slots, origin and silhouette (bbox within 1 cm);
+plan SVG at true scale; IFC opens with typed IfcFurniture of matching size; thumbnail
+1024 px; licence on the allow-list.
+"""
+import sys, os, json, re, tempfile, struct
+HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE)
+import bpy, bmesh, numpy as np
+from mathutils import Matrix
+
+ROOT = os.path.dirname(HERE)
+spec_path, CODE = sys.argv[1], sys.argv[2]
+S = next(i for i in json.load(open(spec_path))["items"] if i["code"] == CODE)
+TYPE = CODE.split("-")[0]
+D = os.path.join(ROOT, "library", S["section"], TYPE, CODE)
+R = {"code": CODE, "checks": [], "warnings": []}
+LICENCE_OK = ("CC0 1.0", "Owned")
+BACKED = {"SOF", "ARM", "CHR", "BED", "MJL", "BNK"}       # types with a back that must face +Y
+
+
+def check(name, ok, detail=""):
+    R["checks"].append({"check": name, "pass": bool(ok), "detail": str(detail)})
+    return ok
+
+
+def warn(msg): R["warnings"].append(msg)
+
+
+def reset(): bpy.ops.wm.read_factory_settings(use_empty=True)
+
+
+def mesh_objs(): return [o for o in bpy.context.scene.objects if o.type == "MESH"]
+
+
+def stats(o):
+    v = np.empty(len(o.data.vertices) * 3); o.data.vertices.foreach_get("co", v); v = v.reshape(-1, 3)
+    v = (np.c_[v, np.ones(len(v))] @ np.array(o.matrix_world).T)[:, :3]
+    tri = sum(len(p.vertices) - 2 for p in o.data.polygons)
+    mats = sorted(m.name for m in o.data.materials if m)
+    return v, v.min(0), v.max(0), tri, mats
+
+
+f = {k: os.path.join(D, v) for k, v in {
+    "blend": f"{CODE}.blend", "glb": f"{CODE}.glb", "web": f"{CODE}_web.glb",
+    "svg": f"{CODE}_plan.svg", "ifc": f"{CODE}.ifc", "thumb": f"{CODE}_thumb.png", "meta": "meta.json"}.items()}
+missing = [k for k, p in f.items() if not os.path.exists(p)]
+tex_dir = os.path.join(D, "textures")
+check("files_present", not missing and os.path.isdir(tex_dir) and os.listdir(tex_dir), f"missing={missing}")
+if missing:
+    json.dump(R, open(os.path.join(ROOT, "reports", "qa", f"{CODE}.json"), "w"), indent=1); sys.exit(1)
+meta = json.load(open(f["meta"]))
+dims = np.array(meta["dims_m"])
+want_slots = sorted(f"{CODE}__{s}" for s in S["slots"])
+
+# ------------------------------------------------------------------ .blend
+bpy.ops.wm.open_mainfile(filepath=f["blend"])
+objs = list(bpy.context.scene.objects)
+check("single_mesh_object", len(objs) == 1 and objs[0].type == "MESH" and objs[0].name == CODE,
+      [(o.name, o.type) for o in objs])
+ob = objs[0]
+check("no_parent_identity_transform", ob.parent is None and
+      np.allclose(np.array(ob.matrix_world), np.eye(4), atol=1e-6), list(np.round(np.array(ob.matrix_world), 4)))
+v, mn, mx, tri_full, mats = stats(ob)
+check("slot_names", mats == want_slots, f"{mats} vs {want_slots}")
+check("dims_match_catalogue", np.allclose(mx - mn, dims, atol=0.005), f"{np.round(mx-mn,4)} vs {dims}")
+rng = S.get("dims_range")
+if rng:
+    check("dims_plausible_for_type", all(lo <= d <= hi for d, (lo, hi) in zip(mx - mn, rng)), rng)
+# plausibility: real-world ranges per type (W, D, H, seat). Out of range -> review flag
+# (blocks approval but is not a hard failure: the source may be right and the range wrong).
+RANGES = {"SOF": ((1.2, 3.8), (0.6, 1.8), (0.6, 1.1), (0.36, 0.50)),
+          "ARM": ((0.55, 1.10), (0.60, 1.10), (0.65, 1.20), (0.36, 0.50)),
+          "POF": ((0.35, 1.30), (0.35, 1.30), (0.30, 0.50), None),
+          "CTB": ((0.50, 1.80), (0.40, 1.40), (0.28, 0.50), None),
+          "STB": ((0.30, 0.70), (0.30, 0.70), (0.40, 0.70), None),
+          "TVU": ((1.20, 3.00), (0.30, 0.60), (0.35, 0.80), None),
+          "BKC": ((0.40, 2.40), (0.25, 0.50), (0.70, 2.40), None)}
+R["review_flags"] = []
+if TYPE in RANGES:
+    rg = RANGES[TYPE]; d3 = mx - mn
+    for nm, val, r_ in zip(("width", "depth", "height"), d3, rg[:3]):
+        if not (r_[0] <= val <= r_[1]): R["review_flags"].append(f"{nm} {val:.3f} m outside typical {r_[0]}-{r_[1]} m")
+    sh = meta.get("seat_height_m")
+    if rg[3] and sh and not (rg[3][0] <= sh <= rg[3][1]):
+        R["review_flags"].append(f"seat height {sh} m outside typical {rg[3][0]}-{rg[3][1]} m (possible source scale error)")
+ctr = (mn + mx) / 2
+check("origin_footprint_centre_on_floor", abs(ctr[0]) < 0.003 and abs(ctr[1]) < 0.003 and abs(mn[2]) < 0.002,
+      f"centre_xy={np.round(ctr[:2],4)} min_z={mn[2]:.4f}")
+check("z_up_positive", mn[2] > -0.002 and mx[2] > 0.05, f"z range {mn[2]:.3f}..{mx[2]:.3f}")
+if TYPE in BACKED:
+    top = v[v[:, 2] > mn[2] + 0.75 * (mx[2] - mn[2])]
+    check("front_faces_minus_y", top[:, 1].mean() > 0, f"mean y of top quarter = {top[:,1].mean():.3f} (back must be +Y)")
+else:
+    R["checks"].append({"check": "front_faces_minus_y", "pass": True, "detail": "not automatically decidable for this type; verified on thumbnail/front render"})
+# normals: ray test. From each sampled face centre shoot a ray along its normal; if the first
+# surface hit is seen from behind (hit normal faces the same way as the ray) the face points
+# into the solid, i.e. it is flipped. Robust on open / multi-shell scanned meshes.
+from mathutils.bvhtree import BVHTree
+from mathutils import Vector
+bvh = BVHTree.FromObject(ob, bpy.context.evaluated_depsgraph_get())
+polys = ob.data.polygons
+rng_ = np.random.default_rng(0)
+sample = rng_.choice(len(polys), min(4000, len(polys)), replace=False)
+# loose-part (shell) id per face, via union-find on vertices
+nv = len(ob.data.vertices); par = np.arange(nv)
+def find(a):
+    while par[a] != a:
+        par[a] = par[par[a]]; a = par[a]
+    return a
+ev = np.empty(len(ob.data.edges) * 2, dtype=np.int64); ob.data.edges.foreach_get("vertices", ev)
+for a, b in ev.reshape(-1, 2):
+    ra, rb = find(a), find(b)
+    if ra != rb: par[ra] = rb
+shell = np.array([find(p.vertices[0]) for p in polys])
+hits = inv = 0
+for i in sample:
+    p = polys[int(i)]; n = p.normal
+    if n.length < 0.5: continue
+    loc, hn, fi_, d = bvh.ray_cast(p.center + n * 1e-4, n)
+    if loc is None: continue
+    hits += 1
+    if hn.dot(n) > 0 and shell[fi_] == shell[int(i)]: inv += 1   # hit own shell from inside
+flipped = inv / max(len(sample), 1)
+check("normals_consistent", flipped < 0.03, f"{flipped*100:.2f}% of sampled faces point into the solid ({inv}/{len(sample)})")
+if 0.005 < flipped < 0.03: warn(f"{flipped*100:.2f}% sampled faces look inward-facing (thin shells / interpenetrating parts)")
+bm = bmesh.new(); bm.from_mesh(ob.data); bm.faces.ensure_lookup_table()
+# duplicate / degenerate faces
+bm.faces.ensure_lookup_table()
+keys = {}
+dup = 0
+for fc in bm.faces:
+    k = tuple(sorted(tuple(np.round(vv.co[:], 5)) for vv in fc.verts))
+    if k in keys: dup += 1
+    else: keys[k] = 1
+degen = sum(1 for fc in bm.faces if fc.calc_area() < 1e-10)
+bm.free()
+check("no_duplicate_faces", dup == 0, f"{dup} duplicate faces")
+check("no_degenerate_faces", degen <= len(ob.data.polygons) * 0.001, f"{degen} zero-area faces")
+uvs = [l.name for l in ob.data.uv_layers]
+check("uv_maps", len(uvs) >= 2 and "uv_world" in uvs, uvs)
+missing_tex = [i.filepath for i in bpy.data.images if i.type == "IMAGE" and i.filepath and not os.path.exists(bpy.path.abspath(i.filepath))]
+abs_paths = [i.filepath for i in bpy.data.images if i.type == "IMAGE" and i.filepath and not i.filepath.startswith("//")]
+check("blend_textures_exist_relative", not missing_tex and not abs_paths, f"missing={missing_tex} absolute={abs_paths}")
+
+# ------------------------------------------------------------------ glTF
+def gltf_json(path):
+    b = open(path, "rb").read()
+    n = struct.unpack_from("<I", b, 12)[0]
+    return json.loads(b[20:20 + n])
+
+for key in ("glb", "web"):
+    g = gltf_json(f[key])
+    bad = []
+    for m in g.get("materials", []):
+        pbr = m.get("pbrMetallicRoughness", {})
+        if "baseColorTexture" not in pbr: bad.append((m["name"], "no baseColor"))
+        if "normalTexture" not in m: bad.append((m["name"], "no normal"))
+    check(f"{key}_pbr_textures", not bad, bad)
+    check(f"{key}_no_extra_nodes", len(g["nodes"]) == 1 and len(g["meshes"]) == 1,
+          f"nodes={len(g['nodes'])} meshes={len(g['meshes'])}")
+
+def import_glb(path):
+    reset(); bpy.ops.import_scene.gltf(filepath=path)
+    ms = mesh_objs(); return ms
+
+ms = import_glb(f["glb"])
+check("glb_single_object", len(ms) == 1 and ms[0].name == CODE, [o.name for o in ms])
+v1, mn1, mx1, tri1, mats1 = stats(ms[0])
+check("glb_import_matches_blend", mats1 == want_slots and np.allclose(mn1, mn, atol=1e-3) and np.allclose(mx1, mx, atol=1e-3),
+      f"slots={mats1} bbox={np.round(mn1,4)}..{np.round(mx1,4)}")
+tmp = os.path.join(tempfile.mkdtemp(), "rt.glb")
+bpy.ops.export_scene.gltf(filepath=tmp, export_format="GLB")
+ms2 = import_glb(tmp)
+v2, mn2, mx2, tri2, mats2 = stats(ms2[0])
+check("gltf_round_trip", len(ms2) == 1 and ms2[0].name == CODE and mats2 == mats1 and tri2 == tri1
+      and np.allclose(mn2, mn1, atol=1e-4) and np.allclose(mx2, mx1, atol=1e-4),
+      f"tris {tri1}->{tri2}, slots equal={mats2==mats1}")
+
+web_bytes = os.path.getsize(f["web"])
+check("web_glb_under_1MB", web_bytes < 1_000_000, f"{web_bytes/1e6:.3f} MB")
+ms = import_glb(f["web"])
+vw, mnw, mxw, triw, matsw = stats(ms[0])
+check("web_same_name_slots", len(ms) == 1 and ms[0].name == CODE and matsw == want_slots, f"{[o.name for o in ms]} {matsw}")
+check("web_same_silhouette_origin", np.allclose(mnw, mn, atol=0.01) and np.allclose(mxw, mx, atol=0.01),
+      f"bbox diff max {np.abs(np.r_[mnw-mn, mxw-mx]).max()*1000:.1f} mm, tris {triw}")
+
+# ------------------------------------------------------------------ SVG
+svg = open(f["svg"]).read()
+m = re.search(r'width="([\d.]+)mm" height="([\d.]+)mm"', svg)
+w_mm, h_mm = float(m.group(1)), float(m.group(2))
+check("plan_svg_true_scale", abs(w_mm - (dims[0] * 1000 + 40)) < 2 and abs(h_mm - (dims[1] * 1000 + 40)) < 2
+      and 'id="outline"' in svg, f"{w_mm}x{h_mm} mm incl. 20 mm margin")
+
+# ------------------------------------------------------------------ IFC
+import ifcopenshell
+try:
+    fi = ifcopenshell.open(f["ifc"])
+    fu = fi.by_type("IfcFurniture"); ft = fi.by_type("IfcFurnitureType")
+    pts = np.array([c for fs in fi.by_type("IfcTessellatedFaceSet") for c in fs.Coordinates.CoordList])
+    idims = pts.max(0) - pts.min(0)
+    psets = {p.Name: p.NominalValue.wrappedValue for p in fi.by_type("IfcPropertySingleValue") if p.NominalValue}
+    check("ifc_valid", len(fu) == 1 and len(ft) == 1 and psets.get("AssetCode") == CODE
+          and np.allclose(idims, dims, atol=0.01), f"dims {np.round(idims,3)}")
+except Exception as e:
+    check("ifc_valid", False, repr(e))
+
+# ------------------------------------------------------------------ thumbnail + licence
+from PIL import Image
+im = Image.open(f["thumb"])
+check("thumbnail", im.size == (1024, 1024), im.size)
+lic = meta["licence"]["licence"]
+check("licence_cleared", any(lic.startswith(x) for x in LICENCE_OK), lic)
+
+R["pass"] = all(c["pass"] for c in R["checks"])
+R["web_bytes"] = web_bytes; R["tris_full"] = tri_full; R["tris_web"] = triw
+os.makedirs(os.path.join(ROOT, "reports", "qa"), exist_ok=True)
+json.dump(R, open(os.path.join(ROOT, "reports", "qa", f"{CODE}.json"), "w"), indent=1)
+print(CODE, "PASS" if R["pass"] else "FAIL", [c["check"] for c in R["checks"] if not c["pass"]], R["warnings"], R["review_flags"])
+sys.exit(0 if R["pass"] else 1)

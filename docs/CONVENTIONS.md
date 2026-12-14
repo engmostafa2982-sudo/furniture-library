@@ -1,0 +1,72 @@
+# Asset library conventions
+
+These rules are enforced by `tools/qa_check.py`; an item that breaks any of them cannot enter the catalogue.
+
+## Item codes
+
+`TYPE-VARIANT-FAMILY-WIDTH`, e.g. `SOF-3-STR-230`
+
+| Part | Meaning | Examples |
+|---|---|---|
+| TYPE | 3 letters, item type | SOF sofa, ARM armchair, POF pouf/ottoman, CTB coffee table, STB side table, TVU TV unit, BKC bookcase, CNS console, MJL majlis seating, BED bed, NST nightstand, WRD wardrobe, DRS dresser, DTB dining table, DCH dining chair, SBD sideboard, DSK desk, TCH task chair |
+| VARIANT | seats, shape or sub-type | 2 / 3 / L (corner), RND / REC / SQR, STD / LNG (lounge), LOW, CUB (cube) |
+| FAMILY | form family | STR straight-lined, CRV curved & soft, CLS classic with detail, ARB low Arabic |
+| WIDTH | overall width in cm (X) | 230 |
+
+Codes are stable: once published, a code never changes meaning. A changed product gets a new code.
+
+## Folder layout
+
+```
+library/<section>/<TYPE>/<CODE>/
+  <CODE>.blend          full quality, textures linked relatively from textures/
+  <CODE>.glb            full quality glTF binary (textures embedded)
+  <CODE>_web.glb        web version: < 1 MB, <= ~24k triangles, 1K (or 512) JPEG textures
+  <CODE>_plan.svg       top-view symbol, 1 unit = 1 mm, front (-Y) at the bottom
+  <CODE>.ifc            IFC4: IfcFurniture typed by IfcFurnitureType, tessellated body per slot
+  <CODE>_thumb.png      1024 px studio thumbnail (same camera/lights for every item)
+  textures/             <CODE>_<map>_<res>.jpg
+  meta.json             measured dims, slots, licence, file list, build log
+catalogue/items.json|csv, catalogue/materials.json|csv
+reports/qa/<CODE>.json  every check with pass/fail and detail
+```
+
+## Geometry
+
+* Metres, Z up, front faces -Y. Origin at the centre of the footprint, on the floor (min Z = 0).
+* One mesh object per item, named exactly `<CODE>`, with no parent, no empties and an identity transform.
+  In glTF this is one node with one mesh, and one primitive per material slot.
+
+## Material slots
+
+* Material names are `<CODE>__<slot>`, e.g. `SOF-3-STR-230__cushion`. To find the slot, split on `__`.
+* Slot vocabulary: `fabric, cushion, leather, frame, legs, top, body, door, drawer, base, metal, glass, marble, stone, wood, panel, handle, bin, shade, bulb, rattan, fill, foliage, pot, soil`.
+* Each item's slots, and the materials allowed on each, are listed in `catalogue/items.json` under `parts`.
+  The value `original` means the item's own scanned textures, which can be tinted through baseColorFactor.
+
+## UV maps (important for material swapping)
+
+* `TEXCOORD_0` (`UVMap`) holds the authoring UVs that the item's own textures use.
+* `TEXCOORD_1` (`uv_world`) is a box projection in metres, where 1 UV unit = 1 m. To put a library
+  material (e.g. `MAT-FAB-LIN-066`) on a slot, sample its textures with `uv_world` and scale by
+  `1 / repeat_m` from `materials.json`:
+  * three.js: `tex.channel = 1; tex.repeat.set(1/repeat_m, 1/repeat_m); tex.wrapS = tex.wrapT = RepeatWrapping`
+  * Blender: UV Map node `uv_world` → Mapping node with scale `1/repeat_m`. This is exported as KHR_texture_transform.
+* Procedural items use `uv_world` for both maps.
+
+## Textures
+
+PBR metallic-roughness: base colour, normal (OpenGL convention), roughness, and metallic where present.
+glTF packs roughness and metallic into one texture (G = roughness, B = metallic). Full models use 2K
+textures, 4K for large surfaces; web models use 1K. Tiling materials state their real-world repeat
+size in `materials.json` (`repeat_m`).
+
+## Status
+
+`approved` = passed every automated check and my visual review says it reaches the photoreal bar.
+`needs_review` = passed every check, but the visual review found a shortfall (stated in `photoreal_review`).
+`rejected` = failed at least one automated check.
+
+## Prices
+
+Every price is an estimate (`price_estimated: true`) until replaced with a supplier quote.

@@ -1,0 +1,28 @@
+# Interior asset library
+
+Furniture, lighting, textiles, decor, architectural elements and materials for the AI interior-design
+pipeline. Conventions (codes, folders, slots, UV maps) are in `docs/CONVENTIONS.md`.
+
+* `catalogue/items.json|csv` holds one row per item (dimensions, parts and allowed materials, price, BoQ text in Arabic and English, licence, files, status).
+* `catalogue/materials.json|csv` is the materials catalogue. `catalogue/LICENCES.md` is the licence register.
+* `library/` contains the deliverables per item. `reports/` holds the batch reports, check results and sample renders.
+
+## Pipeline (Python 3.13 with `pip install bpy==5.3.1 ifcopenshell shapely pillow`)
+
+```
+python3 -I tools/fetch_polyhaven.py <id> 2k _sources/polyhaven      # CC0 source models
+python3 -I tools/fetch_ambientcg.py <id> 4K _sources/ambientcg       # CC0 materials
+python3 tools/build_item.py catalogue/specs/<batch>.json <CODE>       # all deliverables
+python3 tools/qa_check.py catalogue/specs/<batch>.json <CODE>         # acceptance check
+python3 tools/slot_map.py out.png <blend>...                          # slot review sheet
+python3 tools/render_room.py <layout.json> out.png [samples] [res]    # room render
+python3 -I tools/make_catalogue.py catalogue/specs/*.json             # catalogue
+```
+
+## Where the files are
+
+* **This repo** holds the code, catalogue, docs, reports, and per item the web GLB, plan SVG, IFC, thumbnail and meta.json.
+* **Supabase project "furniture library"**:
+  * tables `items` and `materials`, holding the catalogue the AI designer queries
+  * bucket `library-web` (public): web GLBs, thumbnails and plan SVGs, at the same paths as in this repo
+  * bucket `library-full` (private): .blend files, full GLBs and textures, at the same paths
