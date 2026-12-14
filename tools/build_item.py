@@ -130,14 +130,19 @@ if S.get("seats") and not seat_h:
 step(f"seat height {seat_h}")
 
 # ------------------------------------------------------------------ textures + blend + full glb
-res_tag = src.get("res", "4k").lower()
+res_tag = src.get("res") or max(MATLIB[m]["res"] for m in S["default_materials"].values() if m in MATLIB)
+res_tag = res_tag.lower()
 tex_files = lp.localise_textures(CODE, TEX, res_tag)
 for o in list(bpy.data.objects):
     if o is not ob: bpy.data.objects.remove(o, do_unlink=True)
 ob["asset_code"] = CODE; ob["units"] = "m"; ob["front"] = "-Y"
 bpy.ops.outliner.orphans_purge(do_recursive=True)
 bpy.ops.wm.save_as_mainfile(filepath=os.path.join(OUT, f"{CODE}.blend"), relative_remap=True, compress=True)
-lp.export_glb(os.path.join(OUT, f"{CODE}.glb"), ob, image_format="AUTO")
+full_glb = os.path.join(OUT, f"{CODE}.glb")
+lp.export_glb(full_glb, ob, image_format="AUTO")
+if os.path.getsize(full_glb) > 45_000_000:      # storage limit 50 MB/file: re-encode maps as JPEG q95
+    lp.export_glb(full_glb, ob, image_format="JPEG", jpeg_quality=95)
+    log["steps"].append(f"full glb re-exported with JPEG q95 ({os.path.getsize(full_glb)/1e6:.1f} MB)")
 step(f"blend + full glb ok, textures={len(tex_files)}")
 
 # ------------------------------------------------------------------ mesh arrays for svg / ifc

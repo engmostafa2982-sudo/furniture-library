@@ -9,7 +9,7 @@ reviews = {}
 for p in glob.glob(os.path.join(ROOT, "catalogue", "reviews", "*.json")):
     reviews.update(json.load(open(p)))
 rows = []
-for sp in sys.argv[1:]:
+for sp in (sys.argv[1:] or sorted(glob.glob(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'catalogue', 'specs', '*.json')))):
     for S in json.load(open(sp))["items"]:
         code = S["code"]; TYPE = code.split("-")[0]
         d = os.path.join(ROOT, "library", S["section"], TYPE, code)

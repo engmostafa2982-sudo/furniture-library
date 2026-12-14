@@ -1,5 +1,7 @@
 # Interior asset library
 
+**Browse the models: open `index.html`** (every item with a 3D viewer, filters, specs, BoQ text and plan symbol). It is regenerated and committed with every batch.
+
 Furniture, lighting, textiles, decor, architectural elements and materials for the AI interior-design
 pipeline. Conventions (codes, folders, slots, UV maps) are in `docs/CONVENTIONS.md`.
 
@@ -17,6 +19,8 @@ python3 tools/qa_check.py catalogue/specs/<batch>.json <CODE>         # acceptan
 python3 tools/slot_map.py out.png <blend>...                          # slot review sheet
 python3 tools/render_room.py <layout.json> out.png [samples] [res]    # room render
 python3 -I tools/make_catalogue.py catalogue/specs/*.json             # catalogue
+SUPABASE_URL=.. SUPABASE_KEY=.. python3 -I tools/upload_supabase.py . <batch> catalogue/files_manifest.json
+python3 -I tools/make_viewer.py .                                     # index.html (run after every batch)
 ```
 
 ## Where the files are
@@ -26,3 +30,5 @@ python3 -I tools/make_catalogue.py catalogue/specs/*.json             # catalogu
   * tables `items` and `materials`, holding the catalogue the AI designer queries
   * bucket `library-web` (public): web GLBs, thumbnails and plan SVGs, at the same paths as in this repo
   * bucket `library-full` (private): .blend files, full GLBs and textures, at the same paths
+
+* `catalogue/files_manifest.json` lists every stored file with its bucket, size and SHA-256.
