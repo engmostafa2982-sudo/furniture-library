@@ -91,6 +91,10 @@ elif src["kind"] == "polyhaven":
     if len(ob.data.polygons) != nf0: log["steps"].append(f"cleanup: {nf0 - len(ob.data.polygons)} degenerate/duplicate faces removed ({len(dupf)} duplicates)")
     if loose: log["steps"].append(f"cleanup: {len(loose)} loose vertices removed")
     if src.get("recalc_normals"): log["steps"].append("normals recalculated outward")
+    if src.get("scale"):                     # source modelled at the wrong size: uniform rescale to catalogue size
+        k = float(src["scale"]); co = np.empty(len(ob.data.vertices) * 3); ob.data.vertices.foreach_get("co", co)
+        ob.data.vertices.foreach_set("co", co * k); ob.data.update()
+        log["steps"].append(f"source scaled uniformly x{k} (source size corrected to catalogue size)")
     dims = lp.normalise(ob, 0)
     nf = len(ob.data.polygons)
     if seg["method"] == "single":

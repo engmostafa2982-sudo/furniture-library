@@ -24,7 +24,7 @@
   {
    "check": "dims_match_catalogue",
    "pass": true,
-   "detail": "[1.0086 1.1903 1.1691] vs [1.0086 1.1903 1.1691]"
+   "detail": "[0.7565 0.8927 0.8768] vs [0.7565 0.8927 0.8768]"
   },
   {
    "check": "origin_footprint_centre_on_floor",
@@ -34,12 +34,12 @@
   {
    "check": "z_up_positive",
    "pass": true,
-   "detail": "z range 0.000..1.169"
+   "detail": "z range 0.000..0.877"
   },
   {
    "check": "front_faces_minus_y",
    "pass": true,
-   "detail": "mean y of top quarter = 0.453 (back must be +Y)"
+   "detail": "mean y of top quarter = 0.339 (back must be +Y)"
   },
   {
    "check": "normals_consistent",
@@ -94,7 +94,7 @@
   {
    "check": "glb_import_matches_blend",
    "pass": true,
-   "detail": "slots=['ARM-LNG-CRV-101__frame', 'ARM-LNG-CRV-101__leather', 'ARM-LNG-CRV-101__metal'] bbox=[-0.5043 -0.5952  0.    ]..[0.5043 0.5952 1.1691]"
+   "detail": "slots=['ARM-LNG-CRV-101__frame', 'ARM-LNG-CRV-101__leather', 'ARM-LNG-CRV-101__metal'] bbox=[-0.3782 -0.4464  0.    ]..[0.3782 0.4464 0.8768]"
   },
   {
    "check": "gltf_round_trip",
@@ -119,12 +119,12 @@
   {
    "check": "plan_svg_true_scale",
    "pass": true,
-   "detail": "1048.6x1230.3 mm incl. 20 mm margin"
+   "detail": "796.5x932.7 mm incl. 20 mm margin"
   },
   {
    "check": "ifc_valid",
    "pass": true,
-   "detail": "dims [1.009 1.19  1.169]"
+   "detail": "dims [0.756 0.893 0.877]"
   },
   {
    "check": "thumbnail",
@@ -138,11 +138,9 @@
   }
  ],
  "warnings": [],
- "review_flags": [
-  "depth 1.190 m outside typical 0.6-1.1 m"
- ],
+ "review_flags": [],
  "pass": true,
- "web_bytes": 566628,
+ "web_bytes": 566588,
  "tris_full": 6148,
  "tris_web": 6148
 }

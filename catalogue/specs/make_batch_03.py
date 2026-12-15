@@ -169,8 +169,8 @@ ph("ARM-LNG-CRV-101", "armchair", "furniture", "CRV", "Mid-century swivel lounge
    "كرسي استرخاء دوار من منتصف القرن، جلد", "mid_century_lounge_chair",
    {"method": "cluster", "k": 4, "labels": ["frame", "leather", "frame", "metal"]},
    {"metal": O, "leather": O + [LEA], "frame": O + [WAL, OAK]}, WC + ["modern"], BED + ["living", "home_office"], "premium", 3900, C(0.6),
-   "Swivel lounge chair: moulded walnut-veneer shell, buttoned brown leather seat and back cushions, four-star swivel-recline base.",
-   "كرسي استرخاء دوار: هيكل مقولب بقشرة الجوز، وسائد جلوس وظهر من الجلد البني بأزرار، وقاعدة دوارة رباعية قابلة للإمالة.", seats=1)
+   "Swivel lounge chair, overall 760 x 890 x 880 mm, seat height 370 mm: moulded walnut-veneer shell, buttoned brown leather seat and back cushions, four-star swivel-recline base. Model rescaled x0.75 from the source, which was modelled oversize.",
+   "كرسي استرخاء دوار، المقاس الكلي 760 × 890 × 880 مم، ارتفاع المقعد 370 مم: هيكل مقولب بقشرة الجوز، وسائد جلوس وظهر من الجلد البني بأزرار، وقاعدة دوارة رباعية قابلة للإمالة.", seats=1)
 ph("PND-GLB-STR-043", "pendant", "lighting", "STR", "Opal globe pendant, 43 cm", "إضاءة معلقة كروية من الزجاج الحليبي 43 سم", "modern_ceiling_lamp_01",
    {"method": "materials", "map": {"modern_ceiling_lamp_01_glass": "glass", "modern_ceiling_lamp_01": "metal", "modern_ceiling_globe": "bulb"}},
    {"metal": O, "glass": O, "bulb": O}, WC + ["modern", "scandinavian"], BED + ["living", "dining"], "mid", 750, C(),
@@ -238,6 +238,10 @@ ph("VAS-BRS-STR-008", "vase", "decor", "STR", "Small brass bud vase, 17 cm", "م
    single("metal"), {"metal": O}, WC + ["modern_arabic"], BED + ["living", "dining"], "economy", 140, C(),
    "Brass bud vase 82 x 61 x 170 mm.", "مزهرية نحاسية صغيرة 82 × 61 × 170 مم.")
 
+
+# lounge chair: the source is modelled about 1.4x oversize (1.01 x 1.19 x 1.17 m); scaled to catalogue size
+for it in items:
+    if it["code"] == "ARM-LNG-CRV-101": it["source"]["scale"] = 0.75
 
 # frames: the source glass imports opaque -> clear library glass; prints without a normal map -> linen mount board
 for it in items:

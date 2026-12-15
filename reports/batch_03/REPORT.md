@@ -6,10 +6,12 @@ Sample room (18 placements from this batch, appended unchanged from their .blend
 
 ![room](room_bedroom_warm_sample.png)
 
+(The render predates the lounge-chair rescale, so the chair appears about 1.33x too large there.)
+
 ## Result
 
 * Automated check: **40/40 passed** (see `reports/qa/<CODE>.json`).
-* Status: **34 approved, 6 needs review, 0 rejected**.
+* Status: **35 approved, 5 needs review, 0 rejected**.
 * Sections: decor 17, furniture 14, lighting 5, textiles 4. Sources: 22 procedural (owned geometry), 18 Poly Haven (CC0).
 * Every price is an **estimate** (SAR, Saudi retail, `price_estimated: true`); no supplier quotes yet. Bed prices are for the frame only: mattress and bedding are shown but not included.
 
@@ -37,7 +39,7 @@ Sample room (18 placements from this batch, appended unchanged from their .blend
 | MIR-ARC-CRV-060 | Arched full-length floor mirror, oak frame, 60 x 180 | 0.60 x 0.28 x 1.79 | 0.28 MB | 1,350 (est.) | approved | Procedural (owned geometry). Arched oak floor mirror, leaning. Photo-real. |
 | MIR-RND-CRV-080 | Round wall mirror, slim brass frame, 80 cm | 0.80 x 0.03 x 0.80 | 0.36 MB | 950 (est.) | approved | Procedural (owned geometry). Round mirror in a slim brass ring. Photo-real. |
 | ART-CNV-STR-087 | Abstract painting on canvas, oak floater frame, 80 x 100 | 0.87 x 0.04 x 1.07 | 0.52 MB | 1,400 (est.) | approved | Procedural (owned geometry). Original abstract canvas in earth tones (owned texture) in an oak float frame. Photo-real. |
-| ARM-LNG-CRV-101 | Mid-century swivel lounge chair, leather | 1.01 x 1.19 x 1.17 | 0.57 MB | 3,900 (est.) | needs_review | Scanned/pro-modelled (Poly Haven). Mid-century lounge chair (leather cushions, plywood shell, chrome base), segmentation verified on the slot map. Photo-real, BUT the source scale looks too large: 1.01 x 1.19 x 1.17 m, against about 0.84 x 0.85 x 0.84 m for this kind of chair. Needs a scale decision before use. |
+| ARM-LNG-CRV-101 | Mid-century swivel lounge chair, leather | 0.76 x 0.89 x 0.88 | 0.57 MB | 3,900 (est.) | approved | Scanned/pro-modelled (Poly Haven). Mid-century lounge chair (leather cushions, plywood shell, chrome base), segmentation verified on the slot map. Photo-real. The source was modelled about 1.33x oversize (1.01 x 1.19 x 1.17 m); scaled uniformly x0.75 at your request to 0.76 x 0.89 x 0.88 m, seat height 0.37 m. |
 | PND-GLB-STR-043 | Opal globe pendant, 43 cm | 0.43 x 0.43 x 0.95 | 0.42 MB | 750 (est.) | approved | Scanned/pro-modelled (Poly Haven). Opal globe pendant with metal canopy; glass and bulb slots verified on the slot map. Photo-real. |
 | DCH-UPH-CLS-043 | Buttoned leather side chair (vanity / desk) | 0.43 x 0.58 x 0.97 | 0.36 MB | 950 (est.) | approved | Scanned/pro-modelled (Poly Haven). Button-tufted dark leather dining/vanity chair. Photo-real. |
 | STB-PED-CLS-038 | Tall pedestal plant stand, dark wood | 0.38 x 0.38 x 0.76 | 0.49 MB | 420 (est.) | needs_review | Scanned/pro-modelled (Poly Haven). Tall round pedestal / plant stand in dark wood. Photo-real; it is 0.76 m tall, so it is a plant stand rather than a bedside table (flagged for that). |
@@ -79,7 +81,7 @@ Sample room (18 placements from this batch, appended unchanged from their .blend
 
 1. **BED-KNG-STR-192 and BED-QEN-CRV-170 (bedding):** the frames are good, but the made-up bedding reads as CG: hem folds too even, duvet too taut. Same root cause as the procedural sofas and curtains. Options: cloth-simulated bedding, purchased scanned bedding, or listing the frames bare.
 2. **CUR-BLK-STR-140 (curtain)** and **CUS-SET-STR-065 (cushion set):** too regular or too smooth, as in batch 02.
-3. **ARM-LNG-CRV-101 (lounge chair): scale decision.** The source is 1.01 x 1.19 x 1.17 m; this kind of chair is normally about 0.84 x 0.85 x 0.84 m. Shall I scale it down to catalogue size (about 0.72x), or keep the source size?
+3. **ARM-LNG-CRV-101 (lounge chair): resolved.** The source was modelled about 1.33x oversize. At your request it is scaled uniformly x0.75 to 0.76 x 0.89 x 0.88 m (seat 0.37 m) and is now approved.
 4. **STB-PED-CLS-038:** 0.76 m tall, so it is listed as a plant stand, not a bedside table.
 5. **Still open from earlier batches:** purchased scanned upholstery, splitting the batch-02 candelabra set, and enabling GitHub Pages for the viewer.
 

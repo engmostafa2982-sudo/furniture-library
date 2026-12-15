@@ -78,7 +78,7 @@ Every asset below is cleared for commercial use in client deliverables (rendered
 | MIR-ARC-CRV-060 | approved | Procedural (this library, tools/procedural/bedroom.py, mirror_floor) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
 | MIR-RND-CRV-080 | approved | Procedural (this library, tools/procedural/bedroom.py, mirror_round) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
 | ART-CNV-STR-087 | approved | Procedural (this library, tools/procedural/bedroom.py, canvas_framed) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
-| ARM-LNG-CRV-101 | needs_review | Poly Haven: Mid Century Lounge Chair (mid_century_lounge_chair) | Kuutti Siitonen | CC0 1.0 Universal (public domain dedication) | https://polyhaven.com/a/mid_century_lounge_chair |
+| ARM-LNG-CRV-101 | approved | Poly Haven: Mid Century Lounge Chair (mid_century_lounge_chair) | Kuutti Siitonen | CC0 1.0 Universal (public domain dedication) | https://polyhaven.com/a/mid_century_lounge_chair |
 | PND-GLB-STR-043 | approved | Poly Haven: Modern Ceiling Lamp 01 (modern_ceiling_lamp_01) | James Ray Cock | CC0 1.0 Universal (public domain dedication) | https://polyhaven.com/a/modern_ceiling_lamp_01 |
 | DCH-UPH-CLS-043 | approved | Poly Haven: Dining Chair 02 (dining_chair_02) | James Ray Cock | CC0 1.0 Universal (public domain dedication) | https://polyhaven.com/a/dining_chair_02 |
 | STB-PED-CLS-038 | needs_review | Poly Haven: Side Table Tall 01 (side_table_tall_01) | James Ray Cock | CC0 1.0 Universal (public domain dedication) | https://polyhaven.com/a/side_table_tall_01 |

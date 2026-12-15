@@ -5012,10 +5012,10 @@
    "living",
    "home_office"
   ],
-  "width_m": 1.009,
-  "depth_m": 1.19,
-  "height_m": 1.169,
-  "seat_height_m": 0.496,
+  "width_m": 0.756,
+  "depth_m": 0.893,
+  "height_m": 0.877,
+  "seat_height_m": 0.372,
   "seats": 1,
   "clearance_m": {
    "front": 0.6,
@@ -5045,8 +5045,8 @@
   "price_tier": "premium",
   "price_sar": 3900,
   "price_estimated": true,
-  "spec_en": "Swivel lounge chair: moulded walnut-veneer shell, buttoned brown leather seat and back cushions, four-star swivel-recline base.",
-  "spec_ar": "كرسي استرخاء دوار: هيكل مقولب بقشرة الجوز، وسائد جلوس وظهر من الجلد البني بأزرار، وقاعدة دوارة رباعية قابلة للإمالة.",
+  "spec_en": "Swivel lounge chair, overall 760 x 890 x 880 mm, seat height 370 mm: moulded walnut-veneer shell, buttoned brown leather seat and back cushions, four-star swivel-recline base. Model rescaled x0.75 from the source, which was modelled oversize.",
+  "spec_ar": "كرسي استرخاء دوار، المقاس الكلي 760 × 890 × 880 مم، ارتفاع المقعد 370 مم: هيكل مقولب بقشرة الجوز، وسائد جلوس وظهر من الجلد البني بأزرار، وقاعدة دوارة رباعية قابلة للإمالة.",
   "source": "Poly Haven: Mid Century Lounge Chair (mid_century_lounge_chair)",
   "source_url": "https://polyhaven.com/a/mid_century_lounge_chair",
   "author": "Kuutti Siitonen",
@@ -5061,16 +5061,14 @@
    "thumb": "library/furniture/ARM/ARM-LNG-CRV-101/ARM-LNG-CRV-101_thumb.png",
    "textures": "library/furniture/ARM/ARM-LNG-CRV-101/textures/"
   },
-  "web_glb_bytes": 566628,
+  "web_glb_bytes": 566588,
   "tris_full": 6148,
   "tris_web": 6148,
   "qa_pass": true,
-  "qa_review_flags": [
-   "depth 1.190 m outside typical 0.6-1.1 m"
-  ],
+  "qa_review_flags": [],
   "qa_failed_checks": [],
-  "photoreal_review": "Scanned/pro-modelled (Poly Haven). Mid-century lounge chair (leather cushions, plywood shell, chrome base), segmentation verified on the slot map. Photo-real, BUT the source scale looks too large: 1.01 x 1.19 x 1.17 m, against about 0.84 x 0.85 x 0.84 m for this kind of chair. Needs a scale decision before use.",
-  "status": "needs_review"
+  "photoreal_review": "Scanned/pro-modelled (Poly Haven). Mid-century lounge chair (leather cushions, plywood shell, chrome base), segmentation verified on the slot map. Photo-real. The source was modelled about 1.33x oversize (1.01 x 1.19 x 1.17 m); scaled uniformly x0.75 at your request to 0.76 x 0.89 x 0.88 m, seat height 0.37 m.",
+  "status": "approved"
  },
  {
   "code": "PND-GLB-STR-043",
