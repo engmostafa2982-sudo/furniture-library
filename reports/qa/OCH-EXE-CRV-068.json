@@ -1,0 +1,146 @@
+{
+ "code": "OCH-EXE-CRV-068",
+ "checks": [
+  {
+   "check": "files_present",
+   "pass": true,
+   "detail": "missing=[]"
+  },
+  {
+   "check": "single_mesh_object",
+   "pass": true,
+   "detail": "[('OCH-EXE-CRV-068', 'MESH')]"
+  },
+  {
+   "check": "no_parent_identity_transform",
+   "pass": true,
+   "detail": "[array([1., 0., 0., 0.], dtype=float32), array([0., 1., 0., 0.], dtype=float32), array([0., 0., 1., 0.], dtype=float32), array([0., 0., 0., 1.], dtype=float32)]"
+  },
+  {
+   "check": "slot_names",
+   "pass": true,
+   "detail": "['OCH-EXE-CRV-068__leather', 'OCH-EXE-CRV-068__metal'] vs ['OCH-EXE-CRV-068__leather', 'OCH-EXE-CRV-068__metal']"
+  },
+  {
+   "check": "dims_match_catalogue",
+   "pass": true,
+   "detail": "[0.676  0.7129 1.196 ] vs [0.676  0.7129 1.196 ]"
+  },
+  {
+   "check": "origin_footprint_centre_on_floor",
+   "pass": true,
+   "detail": "centre_xy=[0. 0.] min_z=0.0000"
+  },
+  {
+   "check": "z_up_positive",
+   "pass": true,
+   "detail": "z range 0.000..1.196"
+  },
+  {
+   "check": "front_faces_minus_y",
+   "pass": true,
+   "detail": "mean y of top quarter = 0.277 (back must be +Y)"
+  },
+  {
+   "check": "normals_consistent",
+   "pass": true,
+   "detail": "0.07% of sampled faces point into the solid (3/4000)"
+  },
+  {
+   "check": "no_duplicate_faces",
+   "pass": true,
+   "detail": "0 duplicate faces"
+  },
+  {
+   "check": "no_degenerate_faces",
+   "pass": true,
+   "detail": "0 zero-area faces"
+  },
+  {
+   "check": "uv_maps",
+   "pass": true,
+   "detail": "['UVMap', 'uv_world']"
+  },
+  {
+   "check": "blend_textures_exist_relative",
+   "pass": true,
+   "detail": "missing=[] absolute=[]"
+  },
+  {
+   "check": "glb_pbr_textures",
+   "pass": true,
+   "detail": "[]"
+  },
+  {
+   "check": "glb_no_extra_nodes",
+   "pass": true,
+   "detail": "nodes=1 meshes=1"
+  },
+  {
+   "check": "web_pbr_textures",
+   "pass": true,
+   "detail": "[]"
+  },
+  {
+   "check": "web_no_extra_nodes",
+   "pass": true,
+   "detail": "nodes=1 meshes=1"
+  },
+  {
+   "check": "glb_single_object",
+   "pass": true,
+   "detail": "['OCH-EXE-CRV-068']"
+  },
+  {
+   "check": "glb_import_matches_blend",
+   "pass": true,
+   "detail": "slots=['OCH-EXE-CRV-068__leather', 'OCH-EXE-CRV-068__metal'] bbox=[-0.338  -0.3564  0.    ]..[0.338  0.3564 1.196 ]"
+  },
+  {
+   "check": "gltf_round_trip",
+   "pass": true,
+   "detail": "tris 145324->145324, slots equal=True"
+  },
+  {
+   "check": "web_glb_under_1MB",
+   "pass": true,
+   "detail": "0.907 MB"
+  },
+  {
+   "check": "web_same_name_slots",
+   "pass": true,
+   "detail": "['OCH-EXE-CRV-068'] ['OCH-EXE-CRV-068__leather', 'OCH-EXE-CRV-068__metal']"
+  },
+  {
+   "check": "web_same_silhouette_origin",
+   "pass": true,
+   "detail": "bbox diff max 0.0 mm, tris 23998"
+  },
+  {
+   "check": "plan_svg_true_scale",
+   "pass": true,
+   "detail": "716.0x752.9 mm incl. 20 mm margin"
+  },
+  {
+   "check": "ifc_valid",
+   "pass": true,
+   "detail": "dims [0.676 0.713 1.196]"
+  },
+  {
+   "check": "thumbnail",
+   "pass": true,
+   "detail": "(1024, 1024)"
+  },
+  {
+   "check": "licence_cleared",
+   "pass": true,
+   "detail": "Owned (made for this library); textures CC0 1.0 (ambientCG)"
+  }
+ ],
+ "warnings": [],
+ "review_flags": [],
+ "pass": true,
+ "web_bytes": 906876,
+ "tris_full": 145324,
+ "tris_web": 23998
+}

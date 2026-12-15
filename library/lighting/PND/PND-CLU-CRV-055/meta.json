@@ -1,0 +1,57 @@
+{
+ "code": "PND-CLU-CRV-055",
+ "dims_m": [
+  0.55,
+  0.55,
+  1.15
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "metal",
+  "glass",
+  "base"
+ ],
+ "full_tris": 13364,
+ "web_tris": 13364,
+ "web_bytes": 791500,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "PND-CLU-CRV-055_GlassOpal001_Color_2k.jpg",
+  "PND-CLU-CRV-055_GlassOpal001_NormalGL_2k.jpg",
+  "PND-CLU-CRV-055_GlassOpal001_Roughness_2k.jpg",
+  "PND-CLU-CRV-055_Metal007Aged_Color_2k.jpg",
+  "PND-CLU-CRV-055_Metal007Aged_Metalness_2k.jpg",
+  "PND-CLU-CRV-055_Metal007Aged_NormalGL_2k.jpg",
+  "PND-CLU-CRV-055_Metal007Aged_Roughness_2k.jpg",
+  "PND-CLU-CRV-055_Metal046A_Color_2k.jpg",
+  "PND-CLU-CRV-055_Metal046A_Metalness_2k.jpg",
+  "PND-CLU-CRV-055_Metal046A_NormalGL_2k.jpg",
+  "PND-CLU-CRV-055_Metal046A_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/dining_office.py, pendant_cluster)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/lighting/PND/PND-CLU-CRV-055/PND-CLU-CRV-055.blend",
+  "glb": "library/lighting/PND/PND-CLU-CRV-055/PND-CLU-CRV-055.glb",
+  "web_glb": "library/lighting/PND/PND-CLU-CRV-055/PND-CLU-CRV-055_web.glb",
+  "plan_svg": "library/lighting/PND/PND-CLU-CRV-055/PND-CLU-CRV-055_plan.svg",
+  "ifc": "library/lighting/PND/PND-CLU-CRV-055/PND-CLU-CRV-055.ifc",
+  "thumb": "library/lighting/PND/PND-CLU-CRV-055/PND-CLU-CRV-055_thumb.png",
+  "textures": "library/lighting/PND/PND-CLU-CRV-055/textures/"
+ },
+ "build_log": [
+  "   0.2s geometry ok dims=[0.55, 0.55, 1.15] faces=6742 slots=['metal', 'glass', 'base']",
+  "   0.2s seat height None",
+  "   1.3s blend + full glb ok, textures=11",
+  "   6.6s plan svg ok",
+  "   6.7s ifc ok",
+  "  78.5s thumbnail ok",
+  "  80.2s web glb 0.79 MB, tex 1024px q82, tris 13364, draco=False"
+ ]
+}

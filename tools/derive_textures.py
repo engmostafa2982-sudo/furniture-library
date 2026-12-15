@@ -29,6 +29,11 @@ SETS = {
     "Wood068Oak": {"src": "Wood068", "color_target": (178, 146, 112), "color_contrast": 1.3, "luma_only": True, "note": "re-toned from luminance to natural light oak sRGB (178,146,112), grain contrast x1.3 (smooth veneer grain for casegoods)"},
     "Fabric066White": {"src": "Fabric066", "color_target": (230, 226, 216), "color_contrast": 0.45,
                        "note": "colour re-centred to off-white sRGB (230,226,216), contrast x0.45 (bedding)"},
+    # batch 04: charcoal wool-look upholstery (office/dining chairs), black leather (executive chair)
+    "Fabric066Charcoal": {"src": "Fabric066", "color_target": (74, 72, 70), "color_contrast": 0.9,
+                          "note": "colour re-centred to charcoal sRGB (74,72,70), contrast x0.9"},
+    "Leather029Black": {"src": "Leather029", "color_target": (40, 37, 35), "color_contrast": 1.4, "luma_only": True,
+                        "note": "re-toned from luminance to near-black sRGB (40,37,35), grain contrast x1.4"},
 }
 
 

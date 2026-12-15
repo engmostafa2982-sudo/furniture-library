@@ -1,0 +1,52 @@
+{
+ "code": "OCH-TSK-CRV-066",
+ "dims_m": [
+  0.61,
+  0.6768,
+  0.9139
+ ],
+ "seat_height_m": 0.491,
+ "slots": [
+  "metal",
+  "fabric"
+ ],
+ "full_tris": 43820,
+ "web_tris": 43820,
+ "web_bytes": 897776,
+ "web_tex_px": 1024,
+ "web_draco": true,
+ "textures": [
+  "OCH-TSK-CRV-066_Fabric066Charcoal_Color_2k.jpg",
+  "OCH-TSK-CRV-066_Fabric066Charcoal_NormalGL_2k.jpg",
+  "OCH-TSK-CRV-066_Fabric066Charcoal_Roughness_2k.jpg",
+  "OCH-TSK-CRV-066_Metal046A_Color_2k.jpg",
+  "OCH-TSK-CRV-066_Metal046A_Metalness_2k.jpg",
+  "OCH-TSK-CRV-066_Metal046A_NormalGL_2k.jpg",
+  "OCH-TSK-CRV-066_Metal046A_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/dining_office.py, task_chair)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/OCH/OCH-TSK-CRV-066/OCH-TSK-CRV-066.blend",
+  "glb": "library/furniture/OCH/OCH-TSK-CRV-066/OCH-TSK-CRV-066.glb",
+  "web_glb": "library/furniture/OCH/OCH-TSK-CRV-066/OCH-TSK-CRV-066_web.glb",
+  "plan_svg": "library/furniture/OCH/OCH-TSK-CRV-066/OCH-TSK-CRV-066_plan.svg",
+  "ifc": "library/furniture/OCH/OCH-TSK-CRV-066/OCH-TSK-CRV-066.ifc",
+  "thumb": "library/furniture/OCH/OCH-TSK-CRV-066/OCH-TSK-CRV-066_thumb.png",
+  "textures": "library/furniture/OCH/OCH-TSK-CRV-066/textures/"
+ },
+ "build_log": [
+  "   0.4s geometry ok dims=[0.61, 0.6768, 0.9139] faces=22396 slots=['metal', 'fabric']",
+  "   0.4s seat height 0.491",
+  "   1.5s blend + full glb ok, textures=7",
+  "   9.3s plan svg ok",
+  "   9.5s ifc ok",
+  "  86.6s thumbnail ok",
+  "  90.1s web glb 0.90 MB, tex 1024px q80, tris 43820, draco=True"
+ ]
+}

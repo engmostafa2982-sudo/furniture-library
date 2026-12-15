@@ -218,3 +218,47 @@ hgt = paint * 0.8 + weave * 0.25 * (1 - paint)
 col = col * (1 + 0.04 * (weave[..., None] - 0.5))
 save("Canvas001", {"Color": col, "NormalGL": normal_from(hgt, 1.0), "Roughness": (0.78 - 0.18 * paint) * 255},
      {"dimX_cm": 80, "dimY_cm": 100, "desc": "original abstract painting in warm earth tones on linen canvas, 0.8 x 1.0 m, mapped once"})
+
+# ================================================================ batch 04 (dining, home office)
+# ---------------------------------------------------------------- flat-weave herringbone rug, 2.5 x 3.5 m
+rng = np.random.default_rng(21)
+W, H = 2000, 2800                                   # 1 px = 1.25 mm  -> 2.5 x 3.5 m, mapped once
+yy, xx = np.mgrid[0:H, 0:W]
+mm_x, mm_y = xx * 1.25, yy * 1.25
+# herringbone: 30 mm columns, diagonal twill alternating direction per column
+colw = 30.0
+cidx = np.floor(mm_x / colw); sgn = np.where(cidx % 2 == 0, 1.0, -1.0)
+diag = (mm_y + sgn * (mm_x % colw)) / 6.0           # 6 mm twill pitch
+tw = 0.5 + 0.5 * np.sin(2 * np.pi * diag)
+IVORY, GREY = np.array((214, 208, 196)), np.array((132, 128, 122))
+col = GREY + (IVORY - GREY) * (0.25 + 0.5 * tw[..., None])
+d_edge = np.minimum(np.minimum(mm_x, 2500 - mm_x), np.minimum(mm_y, 3500 - mm_y))
+band = ((d_edge >= 70) & (d_edge < 85)).astype(float)[..., None]           # 15 mm ivory inset line
+edge = (d_edge < 20).astype(float)[..., None]                               # 20 mm charcoal binding
+col = col * (1 - band) + IVORY * 1.04 * band
+col = col * (1 - edge) + np.array((70, 68, 66)) * edge
+pick = (mm_y % 2.0) / 2.0                                                   # weft picks 2 mm
+hgt = 0.6 * tw + 0.4 * np.sin(np.pi * pick)
+fib = rng.normal(0, 1, (H, W))
+yarn = rng.normal(0, 1, (H // 3 + 1, W // 3 + 1))[yy // 3, xx // 3]
+shade = 1 + 0.04 * yarn + 0.03 * fib + 0.10 * (hgt - 0.5)
+save("FlatWeaveRug001", {"Color": col * shade[..., None], "NormalGL": normal_from(hgt + 0.12 * fib, 1.4),
+                         "Roughness": (0.90 + 0.04 * fib.clip(-1, 1)) * 255},
+     {"dimX_cm": 250, "dimY_cm": 350, "desc": "flat-weave wool rug, grey/ivory herringbone with ivory inset line and charcoal binding, 2.5 x 3.5 m, mapped once"})
+
+# ---------------------------------------------------------------- low-pile charcoal wool rug, 1.7 x 2.4 m
+rng = np.random.default_rng(22)
+W, H = 1700, 2400                                   # 1 px = 1 mm
+yy, xx = np.mgrid[0:H, 0:W]
+FIELD, LINE = np.array((84, 82, 80)), np.array((196, 188, 172))
+d_edge = np.minimum(np.minimum(xx, W - 1 - xx), np.minimum(yy, H - 1 - yy))
+line = ((d_edge >= 120) & (d_edge < 132)).astype(float)[..., None]
+col = FIELD * (1 - line) + LINE * line
+tuft = rng.normal(0, 1, (H // 3 + 1, W // 3 + 1))[yy // 3, xx // 3]        # cut-pile tufts 3 mm
+fib = rng.normal(0, 1, (H, W))
+cloud = np.sin(xx / 210.0 + 1.3) * np.sin(yy / 260.0) * 0.5 + np.sin((xx - yy) / 150.0) * 0.3
+hgt = 0.5 + 0.25 * tuft + 0.15 * fib
+shade = 1 + 0.05 * tuft + 0.03 * fib + 0.025 * cloud
+save("WoolRug002", {"Color": col * shade[..., None], "NormalGL": normal_from(hgt, 0.9),
+                    "Roughness": (0.94 + 0.03 * fib.clip(-1, 1)) * 255},
+     {"dimX_cm": 170, "dimY_cm": 240, "desc": "low cut-pile wool rug, charcoal field with ivory inset line, 1.7 x 2.4 m, mapped once"})

@@ -1,0 +1,56 @@
+{
+ "code": "DEC-CHS-STR-055",
+ "dims_m": [
+  0.5532,
+  0.5532,
+  0.1124
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "body",
+  "base"
+ ],
+ "full_tris": 76832,
+ "web_tris": 76832,
+ "web_bytes": 556232,
+ "web_tex_px": 512,
+ "web_draco": true,
+ "textures": [
+  "DEC-CHS-STR-055_chess_set_board_arm_2k.jpg",
+  "DEC-CHS-STR-055_chess_set_board_diff_2k.jpg",
+  "DEC-CHS-STR-055_chess_set_board_nor_gl_2k.jpg",
+  "DEC-CHS-STR-055_chess_set_pieces_black_arm_2k.jpg",
+  "DEC-CHS-STR-055_chess_set_pieces_black_diff_2k.jpg",
+  "DEC-CHS-STR-055_chess_set_pieces_black_nor_gl_2k.jpg",
+  "DEC-CHS-STR-055_chess_set_pieces_white_arm_2k.jpg",
+  "DEC-CHS-STR-055_chess_set_pieces_white_diff_2k.jpg",
+  "DEC-CHS-STR-055_chess_set_pieces_white_nor_gl_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Poly Haven: Chess Set (chess_set)",
+  "licence": "CC0 1.0 Universal (public domain dedication)",
+  "licence_url": "https://polyhaven.com/license",
+  "source_url": "https://polyhaven.com/a/chess_set",
+  "author": "Riley Queen"
+ },
+ "files": {
+  "blend": "library/decor/DEC/DEC-CHS-STR-055/DEC-CHS-STR-055.blend",
+  "glb": "library/decor/DEC/DEC-CHS-STR-055/DEC-CHS-STR-055.glb",
+  "web_glb": "library/decor/DEC/DEC-CHS-STR-055/DEC-CHS-STR-055_web.glb",
+  "plan_svg": "library/decor/DEC/DEC-CHS-STR-055/DEC-CHS-STR-055_plan.svg",
+  "ifc": "library/decor/DEC/DEC-CHS-STR-055/DEC-CHS-STR-055.ifc",
+  "thumb": "library/decor/DEC/DEC-CHS-STR-055/DEC-CHS-STR-055_thumb.png",
+  "textures": "library/decor/DEC/DEC-CHS-STR-055/textures/"
+ },
+ "build_log": [
+  "cleanup: 88 degenerate/duplicate faces removed (0 duplicates)",
+  "   1.5s geometry ok dims=[0.5532, 0.5532, 0.1124] faces=76832 slots=['body', 'base']",
+  "   1.6s seat height None",
+  "   2.6s blend + full glb ok, textures=9",
+  "  11.8s plan svg ok",
+  "  12.1s ifc ok",
+  "  74.0s thumbnail ok",
+  "  78.7s web glb 0.56 MB, tex 512px q75, tris 76832, draco=True"
+ ]
+}

@@ -1,0 +1,47 @@
+{
+ "code": "BEN-DIN-STR-160",
+ "dims_m": [
+  1.6,
+  0.38,
+  0.45
+ ],
+ "seat_height_m": 0.45,
+ "slots": [
+  "wood"
+ ],
+ "full_tris": 512,
+ "web_tris": 512,
+ "web_bytes": 224748,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "BEN-DIN-STR-160_Wood068Oak_Color_2k.jpg",
+  "BEN-DIN-STR-160_Wood068Oak_NormalGL_2k.jpg",
+  "BEN-DIN-STR-160_Wood068Oak_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/dining_office.py, dining_bench)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/BEN/BEN-DIN-STR-160/BEN-DIN-STR-160.blend",
+  "glb": "library/furniture/BEN/BEN-DIN-STR-160/BEN-DIN-STR-160.glb",
+  "web_glb": "library/furniture/BEN/BEN-DIN-STR-160/BEN-DIN-STR-160_web.glb",
+  "plan_svg": "library/furniture/BEN/BEN-DIN-STR-160/BEN-DIN-STR-160_plan.svg",
+  "ifc": "library/furniture/BEN/BEN-DIN-STR-160/BEN-DIN-STR-160.ifc",
+  "thumb": "library/furniture/BEN/BEN-DIN-STR-160/BEN-DIN-STR-160_thumb.png",
+  "textures": "library/furniture/BEN/BEN-DIN-STR-160/textures/"
+ },
+ "build_log": [
+  "   0.1s geometry ok dims=[1.6, 0.38, 0.45] faces=260 slots=['wood']",
+  "   0.1s seat height 0.45",
+  "   0.6s blend + full glb ok, textures=3",
+  "   0.8s plan svg ok",
+  "   0.9s ifc ok",
+  "  67.3s thumbnail ok",
+  "  68.1s web glb 0.22 MB, tex 1024px q82, tris 512, draco=False"
+ ]
+}

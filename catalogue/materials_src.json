@@ -478,5 +478,110 @@
   "price_sar_m2": 360,
   "price_est": true,
   "derived": "Wood068Oak"
+ },
+ "MAT-FAB-CHR-066": {
+  "type": "fabric",
+  "subtype": "wool-look upholstery, charcoal",
+  "name_en": "Wool-look upholstery fabric, charcoal",
+  "name_ar": "قماش تنجيد بمظهر الصوف، لون فحمي",
+  "src_dir": "_sources/derived/Fabric066Charcoal/2K",
+  "acg_id": "Fabric066",
+  "res": "2K",
+  "repeat_m": 0.4,
+  "tintable": true,
+  "bsdf": {
+   "Sheen Weight": 0.35
+  },
+  "applies_to": [
+   "fabric",
+   "cushion",
+   "shade"
+  ],
+  "price_sar_m2": 95,
+  "price_est": true,
+  "derived": "Fabric066Charcoal"
+ },
+ "MAT-LEA-BLK-029": {
+  "type": "leather",
+  "subtype": "full-grain leather, black",
+  "name_en": "Full-grain leather, black",
+  "name_ar": "جلد طبيعي كامل الحبيبات، أسود",
+  "src_dir": "_sources/derived/Leather029Black/2K",
+  "acg_id": "Leather029",
+  "res": "2K",
+  "repeat_m": 0.45,
+  "tintable": true,
+  "bsdf": {},
+  "applies_to": [
+   "leather",
+   "fabric",
+   "cushion"
+  ],
+  "price_sar_m2": 420,
+  "price_est": true,
+  "derived": "Leather029Black"
+ },
+ "MAT-STN-MRB-014": {
+  "type": "stone",
+  "subtype": "crema marble, polished",
+  "name_en": "Crema marble, polished",
+  "name_ar": "رخام كريما مصقول",
+  "src_dir": "_sources/ambientcg/Marble014/2K",
+  "acg_id": "Marble014",
+  "res": "2K",
+  "repeat_m": 1.2,
+  "tintable": false,
+  "bsdf": {},
+  "applies_to": [
+   "top",
+   "stone",
+   "base"
+  ],
+  "price_sar_m2": 900,
+  "price_est": true
+ },
+ "MAT-TEX-HRB-001": {
+  "type": "textile",
+  "subtype": "flat-weave wool rug, grey/ivory herringbone",
+  "name_en": "Flat-weave herringbone wool rug design, grey/ivory (2.5 x 3.5 m)",
+  "name_ar": "تصميم سجاد صوف منسوج مسطح بنقشة عظم السمك، رمادي وعاجي (2.5 × 3.5 م)",
+  "src_dir": "_sources/owned/FlatWeaveRug001/2K",
+  "acg_id": null,
+  "owned_id": "FlatWeaveRug001",
+  "res": "2K",
+  "repeat_m": 3.5,
+  "tintable": false,
+  "bsdf": {},
+  "applies_to": [
+   "fabric"
+  ],
+  "price_sar_m2": 0,
+  "price_est": true,
+  "repeat_xy": [
+   2.5,
+   3.5
+  ]
+ },
+ "MAT-TEX-WRG-002": {
+  "type": "textile",
+  "subtype": "low cut-pile wool rug, charcoal with ivory line",
+  "name_en": "Low cut-pile wool rug design, charcoal (1.7 x 2.4 m)",
+  "name_ar": "تصميم سجاد صوف قصير الوبر، لون فحمي بخط عاجي (1.7 × 2.4 م)",
+  "src_dir": "_sources/owned/WoolRug002/2K",
+  "acg_id": null,
+  "owned_id": "WoolRug002",
+  "res": "2K",
+  "repeat_m": 2.4,
+  "tintable": false,
+  "bsdf": {},
+  "applies_to": [
+   "fabric"
+  ],
+  "price_sar_m2": 0,
+  "price_est": true,
+  "repeat_xy": [
+   1.7,
+   2.4
+  ]
  }
 }

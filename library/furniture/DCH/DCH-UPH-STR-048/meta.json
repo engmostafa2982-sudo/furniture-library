@@ -1,0 +1,51 @@
+{
+ "code": "DCH-UPH-STR-048",
+ "dims_m": [
+  0.49,
+  0.5913,
+  0.8704
+ ],
+ "seat_height_m": 0.482,
+ "slots": [
+  "legs",
+  "fabric"
+ ],
+ "full_tris": 34580,
+ "web_tris": 34580,
+ "web_bytes": 885640,
+ "web_tex_px": 1024,
+ "web_draco": true,
+ "textures": [
+  "DCH-UPH-STR-048_Fabric066Oat_Color_2k.jpg",
+  "DCH-UPH-STR-048_Fabric066Oat_NormalGL_2k.jpg",
+  "DCH-UPH-STR-048_Fabric066Oat_Roughness_2k.jpg",
+  "DCH-UPH-STR-048_Wood068Oak_Color_2k.jpg",
+  "DCH-UPH-STR-048_Wood068Oak_NormalGL_2k.jpg",
+  "DCH-UPH-STR-048_Wood068Oak_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/dining_office.py, dining_chair_upholstered)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/DCH/DCH-UPH-STR-048/DCH-UPH-STR-048.blend",
+  "glb": "library/furniture/DCH/DCH-UPH-STR-048/DCH-UPH-STR-048.glb",
+  "web_glb": "library/furniture/DCH/DCH-UPH-STR-048/DCH-UPH-STR-048_web.glb",
+  "plan_svg": "library/furniture/DCH/DCH-UPH-STR-048/DCH-UPH-STR-048_plan.svg",
+  "ifc": "library/furniture/DCH/DCH-UPH-STR-048/DCH-UPH-STR-048.ifc",
+  "thumb": "library/furniture/DCH/DCH-UPH-STR-048/DCH-UPH-STR-048_thumb.png",
+  "textures": "library/furniture/DCH/DCH-UPH-STR-048/textures/"
+ },
+ "build_log": [
+  "   0.3s geometry ok dims=[0.49, 0.5913, 0.8704] faces=17938 slots=['legs', 'fabric']",
+  "   0.3s seat height 0.482",
+  "   1.4s blend + full glb ok, textures=6",
+  "   9.2s plan svg ok",
+  "   9.4s ifc ok",
+  "  82.2s thumbnail ok",
+  "  85.5s web glb 0.89 MB, tex 1024px q80, tris 34580, draco=True"
+ ]
+}

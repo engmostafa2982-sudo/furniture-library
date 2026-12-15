@@ -640,5 +640,146 @@
   "licence": "CC0 1.0",
   "licence_url": "https://docs.ambientcg.com/license/",
   "status": "approved"
+ },
+ {
+  "code": "MAT-FAB-CHR-066",
+  "type": "fabric",
+  "subtype": "wool-look upholstery, charcoal",
+  "name_en": "Wool-look upholstery fabric, charcoal",
+  "name_ar": "قماش تنجيد بمظهر الصوف، لون فحمي",
+  "base_colour_hex": "#494845",
+  "tintable": true,
+  "repeat_m": 0.4,
+  "texture_res": "2K",
+  "texture_files": [
+   "_sources/derived/Fabric066Charcoal/2K/Fabric066Charcoal_2K-JPG_AmbientOcclusion.jpg",
+   "_sources/derived/Fabric066Charcoal/2K/Fabric066Charcoal_2K-JPG_Color.jpg",
+   "_sources/derived/Fabric066Charcoal/2K/Fabric066Charcoal_2K-JPG_Displacement.jpg",
+   "_sources/derived/Fabric066Charcoal/2K/Fabric066Charcoal_2K-JPG_NormalGL.jpg",
+   "_sources/derived/Fabric066Charcoal/2K/Fabric066Charcoal_2K-JPG_Roughness.jpg"
+  ],
+  "applies_to": [
+   "fabric",
+   "cushion",
+   "shade"
+  ],
+  "price_sar_m2": 95,
+  "price_estimated": true,
+  "source": "ambientCG Fabric066 (adjusted: colour re-centred to charcoal sRGB (74,72,70), contrast x0.9)",
+  "source_url": "https://ambientcg.com/view?id=Fabric066",
+  "licence": "CC0 1.0",
+  "licence_url": "https://docs.ambientcg.com/license/",
+  "status": "approved"
+ },
+ {
+  "code": "MAT-LEA-BLK-029",
+  "type": "leather",
+  "subtype": "full-grain leather, black",
+  "name_en": "Full-grain leather, black",
+  "name_ar": "جلد طبيعي كامل الحبيبات، أسود",
+  "base_colour_hex": "#272422",
+  "tintable": true,
+  "repeat_m": 0.45,
+  "texture_res": "2K",
+  "texture_files": [
+   "_sources/derived/Leather029Black/2K/Leather029Black_2K-JPG_Color.jpg",
+   "_sources/derived/Leather029Black/2K/Leather029Black_2K-JPG_Displacement.jpg",
+   "_sources/derived/Leather029Black/2K/Leather029Black_2K-JPG_NormalGL.jpg",
+   "_sources/derived/Leather029Black/2K/Leather029Black_2K-JPG_Roughness.jpg"
+  ],
+  "applies_to": [
+   "leather",
+   "fabric",
+   "cushion"
+  ],
+  "price_sar_m2": 420,
+  "price_estimated": true,
+  "source": "ambientCG Leather029 (adjusted: re-toned from luminance to near-black sRGB (40,37,35), grain contrast x1.4)",
+  "source_url": "https://ambientcg.com/view?id=Leather029",
+  "licence": "CC0 1.0",
+  "licence_url": "https://docs.ambientcg.com/license/",
+  "status": "approved"
+ },
+ {
+  "code": "MAT-STN-MRB-014",
+  "type": "stone",
+  "subtype": "crema marble, polished",
+  "name_en": "Crema marble, polished",
+  "name_ar": "رخام كريما مصقول",
+  "base_colour_hex": "#d1c4b1",
+  "tintable": false,
+  "repeat_m": 1.2,
+  "texture_res": "2K",
+  "texture_files": [
+   "_sources/ambientcg/Marble014/2K/Marble014_2K-JPG_Color.jpg",
+   "_sources/ambientcg/Marble014/2K/Marble014_2K-JPG_Displacement.jpg",
+   "_sources/ambientcg/Marble014/2K/Marble014_2K-JPG_NormalDX.jpg",
+   "_sources/ambientcg/Marble014/2K/Marble014_2K-JPG_NormalGL.jpg",
+   "_sources/ambientcg/Marble014/2K/Marble014_2K-JPG_Roughness.jpg"
+  ],
+  "applies_to": [
+   "top",
+   "stone",
+   "base"
+  ],
+  "price_sar_m2": 900,
+  "price_estimated": true,
+  "source": "ambientCG Marble014",
+  "source_url": "https://ambientcg.com/view?id=Marble014",
+  "licence": "CC0 1.0",
+  "licence_url": "https://docs.ambientcg.com/license/",
+  "status": "needs_review"
+ },
+ {
+  "code": "MAT-TEX-HRB-001",
+  "type": "textile",
+  "subtype": "flat-weave wool rug, grey/ivory herringbone",
+  "name_en": "Flat-weave herringbone wool rug design, grey/ivory (2.5 x 3.5 m)",
+  "name_ar": "تصميم سجاد صوف منسوج مسطح بنقشة عظم السمك، رمادي وعاجي (2.5 × 3.5 م)",
+  "base_colour_hex": "#aca89f",
+  "tintable": false,
+  "repeat_m": 3.5,
+  "texture_res": "2K",
+  "texture_files": [
+   "_sources/owned/FlatWeaveRug001/2K/FlatWeaveRug001_2K-JPG_Color.jpg",
+   "_sources/owned/FlatWeaveRug001/2K/FlatWeaveRug001_2K-JPG_NormalGL.jpg",
+   "_sources/owned/FlatWeaveRug001/2K/FlatWeaveRug001_2K-JPG_Roughness.jpg"
+  ],
+  "applies_to": [
+   "fabric"
+  ],
+  "price_sar_m2": 0,
+  "price_estimated": true,
+  "source": "Made for this library (tools/make_owned_textures.py, FlatWeaveRug001)",
+  "source_url": null,
+  "licence": "Owned (made for this library)",
+  "licence_url": null,
+  "status": "approved"
+ },
+ {
+  "code": "MAT-TEX-WRG-002",
+  "type": "textile",
+  "subtype": "low cut-pile wool rug, charcoal with ivory line",
+  "name_en": "Low cut-pile wool rug design, charcoal (1.7 x 2.4 m)",
+  "name_ar": "تصميم سجاد صوف قصير الوبر، لون فحمي بخط عاجي (1.7 × 2.4 م)",
+  "base_colour_hex": "#555451",
+  "tintable": false,
+  "repeat_m": 2.4,
+  "texture_res": "2K",
+  "texture_files": [
+   "_sources/owned/WoolRug002/2K/WoolRug002_2K-JPG_Color.jpg",
+   "_sources/owned/WoolRug002/2K/WoolRug002_2K-JPG_NormalGL.jpg",
+   "_sources/owned/WoolRug002/2K/WoolRug002_2K-JPG_Roughness.jpg"
+  ],
+  "applies_to": [
+   "fabric"
+  ],
+  "price_sar_m2": 0,
+  "price_estimated": true,
+  "source": "Made for this library (tools/make_owned_textures.py, WoolRug002)",
+  "source_url": null,
+  "licence": "Owned (made for this library)",
+  "licence_url": null,
+  "status": "approved"
  }
 ]

@@ -1,0 +1,146 @@
+{
+ "code": "DEC-CLK-CRV-040",
+ "checks": [
+  {
+   "check": "files_present",
+   "pass": true,
+   "detail": "missing=[]"
+  },
+  {
+   "check": "single_mesh_object",
+   "pass": true,
+   "detail": "[('DEC-CLK-CRV-040', 'MESH')]"
+  },
+  {
+   "check": "no_parent_identity_transform",
+   "pass": true,
+   "detail": "[array([1., 0., 0., 0.], dtype=float32), array([0., 1., 0., 0.], dtype=float32), array([0., 0., 1., 0.], dtype=float32), array([0., 0., 0., 1.], dtype=float32)]"
+  },
+  {
+   "check": "slot_names",
+   "pass": true,
+   "detail": "['DEC-CLK-CRV-040__metal', 'DEC-CLK-CRV-040__panel', 'DEC-CLK-CRV-040__wood'] vs ['DEC-CLK-CRV-040__metal', 'DEC-CLK-CRV-040__panel', 'DEC-CLK-CRV-040__wood']"
+  },
+  {
+   "check": "dims_match_catalogue",
+   "pass": true,
+   "detail": "[0.4   0.046 0.4  ] vs [0.4   0.046 0.4  ]"
+  },
+  {
+   "check": "origin_footprint_centre_on_floor",
+   "pass": true,
+   "detail": "centre_xy=[0. 0.] min_z=0.0000"
+  },
+  {
+   "check": "z_up_positive",
+   "pass": true,
+   "detail": "z range 0.000..0.400"
+  },
+  {
+   "check": "front_faces_minus_y",
+   "pass": true,
+   "detail": "not automatically decidable for this type; verified on thumbnail/front render"
+  },
+  {
+   "check": "normals_consistent",
+   "pass": true,
+   "detail": "0.00% of sampled faces point into the solid (0/1770)"
+  },
+  {
+   "check": "no_duplicate_faces",
+   "pass": true,
+   "detail": "0 duplicate faces"
+  },
+  {
+   "check": "no_degenerate_faces",
+   "pass": true,
+   "detail": "0 zero-area faces"
+  },
+  {
+   "check": "uv_maps",
+   "pass": true,
+   "detail": "['UVMap', 'uv_world']"
+  },
+  {
+   "check": "blend_textures_exist_relative",
+   "pass": true,
+   "detail": "missing=[] absolute=[]"
+  },
+  {
+   "check": "glb_pbr_textures",
+   "pass": true,
+   "detail": "[]"
+  },
+  {
+   "check": "glb_no_extra_nodes",
+   "pass": true,
+   "detail": "nodes=1 meshes=1"
+  },
+  {
+   "check": "web_pbr_textures",
+   "pass": true,
+   "detail": "[]"
+  },
+  {
+   "check": "web_no_extra_nodes",
+   "pass": true,
+   "detail": "nodes=1 meshes=1"
+  },
+  {
+   "check": "glb_single_object",
+   "pass": true,
+   "detail": "['DEC-CLK-CRV-040']"
+  },
+  {
+   "check": "glb_import_matches_blend",
+   "pass": true,
+   "detail": "slots=['DEC-CLK-CRV-040__metal', 'DEC-CLK-CRV-040__panel', 'DEC-CLK-CRV-040__wood'] bbox=[-0.2   -0.023  0.   ]..[0.2   0.023 0.4  ]"
+  },
+  {
+   "check": "gltf_round_trip",
+   "pass": true,
+   "detail": "tris 2816->2816, slots equal=True"
+  },
+  {
+   "check": "web_glb_under_1MB",
+   "pass": true,
+   "detail": "0.574 MB"
+  },
+  {
+   "check": "web_same_name_slots",
+   "pass": true,
+   "detail": "['DEC-CLK-CRV-040'] ['DEC-CLK-CRV-040__metal', 'DEC-CLK-CRV-040__panel', 'DEC-CLK-CRV-040__wood']"
+  },
+  {
+   "check": "web_same_silhouette_origin",
+   "pass": true,
+   "detail": "bbox diff max 0.0 mm, tris 2816"
+  },
+  {
+   "check": "plan_svg_true_scale",
+   "pass": true,
+   "detail": "440.0x86.0 mm incl. 20 mm margin"
+  },
+  {
+   "check": "ifc_valid",
+   "pass": true,
+   "detail": "dims [0.4   0.046 0.4  ]"
+  },
+  {
+   "check": "thumbnail",
+   "pass": true,
+   "detail": "(1024, 1024)"
+  },
+  {
+   "check": "licence_cleared",
+   "pass": true,
+   "detail": "Owned (made for this library); textures CC0 1.0 (ambientCG)"
+  }
+ ],
+ "warnings": [],
+ "review_flags": [],
+ "pass": true,
+ "web_bytes": 573536,
+ "tris_full": 2816,
+ "tris_web": 2816
+}

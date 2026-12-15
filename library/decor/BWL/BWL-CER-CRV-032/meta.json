@@ -1,0 +1,47 @@
+{
+ "code": "BWL-CER-CRV-032",
+ "dims_m": [
+  0.32,
+  0.32,
+  0.122
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "body"
+ ],
+ "full_tris": 5952,
+ "web_tris": 5952,
+ "web_bytes": 248936,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "BWL-CER-CRV-032_Porcelain001_Color_2k.jpg",
+  "BWL-CER-CRV-032_Porcelain001_NormalGL_2k.jpg",
+  "BWL-CER-CRV-032_Porcelain001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/dining_office.py, fruit_bowl_footed)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/decor/BWL/BWL-CER-CRV-032/BWL-CER-CRV-032.blend",
+  "glb": "library/decor/BWL/BWL-CER-CRV-032/BWL-CER-CRV-032.glb",
+  "web_glb": "library/decor/BWL/BWL-CER-CRV-032/BWL-CER-CRV-032_web.glb",
+  "plan_svg": "library/decor/BWL/BWL-CER-CRV-032/BWL-CER-CRV-032_plan.svg",
+  "ifc": "library/decor/BWL/BWL-CER-CRV-032/BWL-CER-CRV-032.ifc",
+  "thumb": "library/decor/BWL/BWL-CER-CRV-032/BWL-CER-CRV-032_thumb.png",
+  "textures": "library/decor/BWL/BWL-CER-CRV-032/textures/"
+ },
+ "build_log": [
+  "   0.1s geometry ok dims=[0.32, 0.32, 0.122] faces=3072 slots=['body']",
+  "   0.1s seat height None",
+  "   0.5s blend + full glb ok, textures=3",
+  "   2.0s plan svg ok",
+  "   2.1s ifc ok",
+  "  81.8s thumbnail ok",
+  "  82.5s web glb 0.25 MB, tex 1024px q82, tris 5952, draco=False"
+ ]
+}

@@ -1,0 +1,54 @@
+{
+ "code": "PED-3DR-STR-040",
+ "dims_m": [
+  0.4,
+  0.532,
+  0.6
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "body",
+  "drawer",
+  "handle",
+  "metal"
+ ],
+ "full_tris": 1700,
+ "web_tris": 1700,
+ "web_bytes": 443680,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "PED-3DR-STR-040_Metal046A_Color_2k.jpg",
+  "PED-3DR-STR-040_Metal046A_Metalness_2k.jpg",
+  "PED-3DR-STR-040_Metal046A_NormalGL_2k.jpg",
+  "PED-3DR-STR-040_Metal046A_Roughness_2k.jpg",
+  "PED-3DR-STR-040_Wood068Oak_Color_2k.jpg",
+  "PED-3DR-STR-040_Wood068Oak_NormalGL_2k.jpg",
+  "PED-3DR-STR-040_Wood068Oak_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/dining_office.py, drawer_pedestal)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/PED/PED-3DR-STR-040/PED-3DR-STR-040.blend",
+  "glb": "library/furniture/PED/PED-3DR-STR-040/PED-3DR-STR-040.glb",
+  "web_glb": "library/furniture/PED/PED-3DR-STR-040/PED-3DR-STR-040_web.glb",
+  "plan_svg": "library/furniture/PED/PED-3DR-STR-040/PED-3DR-STR-040_plan.svg",
+  "ifc": "library/furniture/PED/PED-3DR-STR-040/PED-3DR-STR-040.ifc",
+  "thumb": "library/furniture/PED/PED-3DR-STR-040/PED-3DR-STR-040_thumb.png",
+  "textures": "library/furniture/PED/PED-3DR-STR-040/textures/"
+ },
+ "build_log": [
+  "   0.1s geometry ok dims=[0.4, 0.532, 0.6] faces=786 slots=['body', 'drawer', 'handle', 'metal']",
+  "   0.1s seat height None",
+  "   1.6s blend + full glb ok, textures=7",
+  "   2.2s plan svg ok",
+  "   2.4s ifc ok",
+  "  82.4s thumbnail ok",
+  "  84.8s web glb 0.44 MB, tex 1024px q82, tris 1700, draco=False"
+ ]
+}

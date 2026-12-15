@@ -24,7 +24,7 @@ TYPE = CODE.split("-")[0]
 D = os.path.join(ROOT, "library", S["section"], TYPE, CODE)
 R = {"code": CODE, "checks": [], "warnings": []}
 LICENCE_OK = ("CC0 1.0", "Owned")
-BACKED = {"SOF", "ARM", "CHR", "BED", "MJL", "BNK"}       # types with a back that must face +Y
+BACKED = {"SOF", "ARM", "CHR", "BED", "MJL", "BNK", "DCH", "OCH"}       # types with a back that must face +Y
 
 
 def check(name, ok, detail=""):
@@ -94,7 +94,15 @@ RANGES = {"SOF": ((1.2, 3.8), (0.6, 1.8), (0.6, 1.1), (0.36, 0.50)),
           "DRS": ((0.80, 2.00), (0.40, 0.60), (0.70, 1.30), None),
           "WRD": ((0.80, 3.60), (0.50, 0.75), (1.80, 2.70), None),
           "BEN": ((0.80, 1.80), (0.30, 0.55), (0.40, 0.55), (0.40, 0.52)),
-          "VNT": ((0.80, 1.40), (0.35, 0.60), (0.70, 0.80), None)}
+          "VNT": ((0.80, 1.40), (0.35, 0.60), (0.70, 0.80), None),
+          "DTB": ((0.80, 3.20), (0.80, 1.30), (0.72, 0.78), None),
+          "DCH": ((0.40, 0.70), (0.45, 0.70), (0.72, 1.05), (0.43, 0.50)),
+          "SBD": ((1.20, 2.40), (0.38, 0.55), (0.65, 0.95), None),
+          "CAB": ((0.60, 1.60), (0.35, 0.55), (1.20, 2.20), None),
+          "DSK": ((1.00, 2.20), (0.55, 0.95), (0.72, 0.78), None),
+          "PED": ((0.35, 0.50), (0.45, 0.65), (0.50, 0.75), None),
+          "CRD": ((1.00, 2.20), (0.35, 0.55), (0.55, 0.85), None),
+          "OCH": ((0.55, 0.80), (0.55, 0.80), (0.85, 1.35), (0.42, 0.55))}
 R["review_flags"] = []
 if TYPE in RANGES:
     rg = RANGES[TYPE]; d3 = mx - mn
@@ -106,7 +114,7 @@ if TYPE in RANGES:
 ctr = (mn + mx) / 2
 check("origin_footprint_centre_on_floor", abs(ctr[0]) < 0.003 and abs(ctr[1]) < 0.003 and abs(mn[2]) < 0.002,
       f"centre_xy={np.round(ctr[:2],4)} min_z={mn[2]:.4f}")
-check("z_up_positive", mn[2] > -0.002 and mx[2] > (0.003 if TYPE == "RUG" else 0.02),  # rugs and plates are flat
+check("z_up_positive", mn[2] > -0.002 and mx[2] > (0.003 if TYPE in ("RUG", "TRN") else 0.02),  # rugs and plates are flat
       f"z range {mn[2]:.3f}..{mx[2]:.3f}")
 if TYPE in BACKED:
     top = v[v[:, 2] > mn[2] + 0.75 * (mx[2] - mn[2])]

@@ -96,6 +96,46 @@ Every asset below is cleared for commercial use in client deliverables (rendered
 | DEC-SHL-CRV-014 | approved | Poly Haven: Lambis Shell (lambis_shell) | Kuutti Siitonen | CC0 1.0 Universal (public domain dedication) | https://polyhaven.com/a/lambis_shell |
 | PLT-POT-CRV-027 | approved | Poly Haven: Planter Pot Clay (planter_pot_clay) | Amal Kumar | CC0 1.0 Universal (public domain dedication) | https://polyhaven.com/a/planter_pot_clay |
 | VAS-BRS-STR-008 | approved | Poly Haven: Brass Vase 04 (brass_vase_04) | Rico Cilliers | CC0 1.0 Universal (public domain dedication) | https://polyhaven.com/a/brass_vase_04 |
+| DTB-REC-STR-200 | approved | Procedural (this library, tools/procedural/dining_office.py, dining_table_sled) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| DTB-OVL-CRV-240 | approved | Procedural (this library, tools/procedural/dining_office.py, dining_table_oval) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| DTB-RND-CRV-120 | approved | Procedural (this library, tools/procedural/dining_office.py, dining_table_round) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| DCH-UPH-STR-048 | approved | Procedural (this library, tools/procedural/dining_office.py, dining_chair_upholstered) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| DCH-TUB-CRV-058 | approved | Procedural (this library, tools/procedural/dining_office.py, dining_armchair_tub) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| DCH-WOD-CRV-047 | approved | Procedural (this library, tools/procedural/dining_office.py, dining_chair_wood) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| BEN-DIN-STR-160 | approved | Procedural (this library, tools/procedural/dining_office.py, dining_bench) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| SBD-4DR-STR-200 | approved | Procedural (this library, tools/procedural/dining_office.py, sideboard_doors) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| SBD-FLT-CRV-180 | approved | Procedural (this library, tools/procedural/dining_office.py, sideboard_rounded) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| CAB-DSP-STR-100 | approved | Procedural (this library, tools/procedural/dining_office.py, display_cabinet) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| TRL-SRV-STR-072 | approved | Procedural (this library, tools/procedural/dining_office.py, serving_trolley) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| DSK-WRT-STR-140 | approved | Procedural (this library, tools/procedural/dining_office.py, desk_writing) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| DSK-EXE-STR-180 | approved | Procedural (this library, tools/procedural/dining_office.py, desk_executive) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| PED-3DR-STR-040 | approved | Procedural (this library, tools/procedural/dining_office.py, drawer_pedestal) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| BKC-OPN-STR-090 | approved | Procedural (this library, tools/procedural/dining_office.py, bookcase_open) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| CRD-SLD-STR-160 | approved | Procedural (this library, tools/procedural/dining_office.py, credenza_low) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| SHF-BRK-STR-120 | approved | Procedural (this library, tools/procedural/dining_office.py, wall_shelf_bracket) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| OCH-TSK-CRV-066 | needs_review | Procedural (this library, tools/procedural/dining_office.py, task_chair) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| OCH-EXE-CRV-068 | needs_review | Procedural (this library, tools/procedural/dining_office.py, executive_chair) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| PND-LIN-STR-150 | approved | Procedural (this library, tools/procedural/dining_office.py, pendant_linear) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| PND-DOM-CRV-045 | needs_review | Procedural (this library, tools/procedural/dining_office.py, pendant_dome) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| PND-CLU-CRV-055 | approved | Procedural (this library, tools/procedural/dining_office.py, pendant_cluster) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| CLG-LIN-STR-120 | approved | Procedural (this library, tools/procedural/dining_office.py, ceiling_linear) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| FLP-ARC-CRV-200 | approved | Procedural (this library, tools/procedural/dining_office.py, floor_lamp_arc) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| TLP-DSK-STR-045 | approved | Procedural (this library, tools/procedural/dining_office.py, desk_lamp_minimal) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| RUG-HRB-STR-350 | approved | Procedural (this library, tools/procedural/bedroom.py, rug_plain) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| RUG-WOL-STR-240 | approved | Procedural (this library, tools/procedural/bedroom.py, rug_plain) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| CUR-CHR-STR-140 | needs_review | Procedural (this library, tools/procedural/arabic.py, curtain) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| TRN-LIN-STR-180 | approved | Procedural (this library, tools/procedural/dining_office.py, table_runner) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| DEC-CLK-CRV-040 | approved | Procedural (this library, tools/procedural/dining_office.py, wall_clock_minimal) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| BWL-CER-CRV-032 | approved | Procedural (this library, tools/procedural/dining_office.py, fruit_bowl_footed) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| CDL-GLS-CRV-032 | approved | Procedural (this library, tools/procedural/dining_office.py, hurricane_candle) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| DEC-PIN-STR-090 | approved | Procedural (this library, tools/procedural/dining_office.py, pinboard_felt) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| TLP-ARM-STR-089 | approved | Poly Haven: Desk Lamp Arm 01 (desk_lamp_arm_01) | Yann Kervran, Kuutti Siitonen | CC0 1.0 Universal (public domain dedication) | https://polyhaven.com/a/desk_lamp_arm_01 |
+| CAB-DRW-STR-114 | approved | Poly Haven: Drawer Cabinet (drawer_cabinet) | Ulan Cabanilla | CC0 1.0 Universal (public domain dedication) | https://polyhaven.com/a/drawer_cabinet |
+| DEC-CHS-STR-055 | approved | Poly Haven: Chess Set (chess_set) | Riley Queen | CC0 1.0 Universal (public domain dedication) | https://polyhaven.com/a/chess_set |
+| DEC-JUG-CRV-021 | approved | Poly Haven: Jug 01 (jug_01) | Kuutti Siitonen | CC0 1.0 Universal (public domain dedication) | https://polyhaven.com/a/jug_01 |
+| DEC-TEA-CRV-092 | approved | Poly Haven: Tea Set 01 (tea_set_01) | James Ray Cock, Rico Cilliers, Jurita Burger | CC0 1.0 Universal (public domain dedication) | https://polyhaven.com/a/tea_set_01 |
+| SCU-HRS-CRV-042 | approved | Poly Haven: Horse Head (horse_head) | Tina | CC0 1.0 Universal (public domain dedication) | https://polyhaven.com/a/horse_head |
+| BWL-BRS-CRV-037 | approved | Poly Haven: Brass Pot 02 (brass_pot_02) | Rico Cilliers | CC0 1.0 Universal (public domain dedication) | https://polyhaven.com/a/brass_pot_02 |
 
 ## Materials and textures
 
@@ -123,6 +163,11 @@ Every asset below is cleared for commercial use in client deliverables (rendered
 | MAT-TEX-JUT-001 | Made for this library (tools/make_owned_textures.py, JuteRound001) | Owned (made for this library) | made in this library |
 | MAT-ART-CNV-001 | Made for this library (tools/make_owned_textures.py, Canvas001) | Owned (made for this library) | made in this library |
 | MAT-WOD-OAK-068 | ambientCG Wood068 (adjusted: re-toned from luminance to natural light oak sRGB (178,146,112), grain contrast x1.3 (smooth veneer grain for casegoods)) | CC0 1.0 | https://ambientcg.com/view?id=Wood068 |
+| MAT-FAB-CHR-066 | ambientCG Fabric066 (adjusted: colour re-centred to charcoal sRGB (74,72,70), contrast x0.9) | CC0 1.0 | https://ambientcg.com/view?id=Fabric066 |
+| MAT-LEA-BLK-029 | ambientCG Leather029 (adjusted: re-toned from luminance to near-black sRGB (40,37,35), grain contrast x1.4) | CC0 1.0 | https://ambientcg.com/view?id=Leather029 |
+| MAT-STN-MRB-014 | ambientCG Marble014 | CC0 1.0 | https://ambientcg.com/view?id=Marble014 |
+| MAT-TEX-HRB-001 | Made for this library (tools/make_owned_textures.py, FlatWeaveRug001) | Owned (made for this library) | made in this library |
+| MAT-TEX-WRG-002 | Made for this library (tools/make_owned_textures.py, WoolRug002) | Owned (made for this library) | made in this library |
 | (room renders only) | Poly Haven HDRI kloofendal_48d_partly_cloudy_puresky | CC0 1.0 | https://polyhaven.com/a/kloofendal_48d_partly_cloudy_puresky |
 
 ## Licence texts

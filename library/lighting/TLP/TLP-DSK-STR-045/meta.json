@@ -1,0 +1,52 @@
+{
+ "code": "TLP-DSK-STR-045",
+ "dims_m": [
+  0.16,
+  0.292,
+  0.438
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "metal",
+  "bulb"
+ ],
+ "full_tris": 1368,
+ "web_tris": 1368,
+ "web_bytes": 234228,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "TLP-DSK-STR-045_BulbWarm001_Color_2k.jpg",
+  "TLP-DSK-STR-045_BulbWarm001_NormalGL_2k.jpg",
+  "TLP-DSK-STR-045_BulbWarm001_Roughness_2k.jpg",
+  "TLP-DSK-STR-045_Metal046A_Color_2k.jpg",
+  "TLP-DSK-STR-045_Metal046A_Metalness_2k.jpg",
+  "TLP-DSK-STR-045_Metal046A_NormalGL_2k.jpg",
+  "TLP-DSK-STR-045_Metal046A_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/dining_office.py, desk_lamp_minimal)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/lighting/TLP/TLP-DSK-STR-045/TLP-DSK-STR-045.blend",
+  "glb": "library/lighting/TLP/TLP-DSK-STR-045/TLP-DSK-STR-045.glb",
+  "web_glb": "library/lighting/TLP/TLP-DSK-STR-045/TLP-DSK-STR-045_web.glb",
+  "plan_svg": "library/lighting/TLP/TLP-DSK-STR-045/TLP-DSK-STR-045_plan.svg",
+  "ifc": "library/lighting/TLP/TLP-DSK-STR-045/TLP-DSK-STR-045.ifc",
+  "thumb": "library/lighting/TLP/TLP-DSK-STR-045/TLP-DSK-STR-045_thumb.png",
+  "textures": "library/lighting/TLP/TLP-DSK-STR-045/textures/"
+ },
+ "build_log": [
+  "   0.1s geometry ok dims=[0.16, 0.292, 0.438] faces=756 slots=['metal', 'bulb']",
+  "   0.1s seat height None",
+  "   0.7s blend + full glb ok, textures=7",
+  "   1.1s plan svg ok",
+  "   1.3s ifc ok",
+  "  54.0s thumbnail ok",
+  "  55.0s web glb 0.23 MB, tex 1024px q82, tris 1368, draco=False"
+ ]
+}

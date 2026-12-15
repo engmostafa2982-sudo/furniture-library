@@ -1,0 +1,52 @@
+{
+ "code": "SBD-FLT-CRV-180",
+ "dims_m": [
+  1.81,
+  0.48,
+  0.8
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "body",
+  "top",
+  "door"
+ ],
+ "full_tris": 2708,
+ "web_tris": 2708,
+ "web_bytes": 525048,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "SBD-FLT-CRV-180_Travertine009Honed_Color_2k.jpg",
+  "SBD-FLT-CRV-180_Travertine009Honed_NormalGL_2k.jpg",
+  "SBD-FLT-CRV-180_Travertine009Honed_Roughness_2k.jpg",
+  "SBD-FLT-CRV-180_Wood068Oak_Color_2k.jpg",
+  "SBD-FLT-CRV-180_Wood068Oak_NormalGL_2k.jpg",
+  "SBD-FLT-CRV-180_Wood068Oak_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/dining_office.py, sideboard_rounded)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/SBD/SBD-FLT-CRV-180/SBD-FLT-CRV-180.blend",
+  "glb": "library/furniture/SBD/SBD-FLT-CRV-180/SBD-FLT-CRV-180.glb",
+  "web_glb": "library/furniture/SBD/SBD-FLT-CRV-180/SBD-FLT-CRV-180_web.glb",
+  "plan_svg": "library/furniture/SBD/SBD-FLT-CRV-180/SBD-FLT-CRV-180_plan.svg",
+  "ifc": "library/furniture/SBD/SBD-FLT-CRV-180/SBD-FLT-CRV-180.ifc",
+  "thumb": "library/furniture/SBD/SBD-FLT-CRV-180/SBD-FLT-CRV-180_thumb.png",
+  "textures": "library/furniture/SBD/SBD-FLT-CRV-180/textures/"
+ },
+ "build_log": [
+  "   0.1s geometry ok dims=[1.81, 0.48, 0.8] faces=1025 slots=['body', 'top', 'door']",
+  "   0.1s seat height None",
+  "   1.3s blend + full glb ok, textures=6",
+  "   2.1s plan svg ok",
+  "   2.3s ifc ok",
+  "  83.0s thumbnail ok",
+  "  85.0s web glb 0.53 MB, tex 1024px q82, tris 2708, draco=False"
+ ]
+}

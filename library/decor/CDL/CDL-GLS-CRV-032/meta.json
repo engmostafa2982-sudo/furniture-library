@@ -1,0 +1,55 @@
+{
+ "code": "CDL-GLS-CRV-032",
+ "dims_m": [
+  0.184,
+  0.184,
+  0.32
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "wood",
+  "glass",
+  "bulb"
+ ],
+ "full_tris": 2108,
+ "web_tris": 2108,
+ "web_bytes": 347080,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "CDL-GLS-CRV-032_GlassClear001_Color_2k.jpg",
+  "CDL-GLS-CRV-032_GlassClear001_NormalGL_2k.jpg",
+  "CDL-GLS-CRV-032_GlassClear001_Roughness_2k.jpg",
+  "CDL-GLS-CRV-032_Porcelain001_Color_2k.jpg",
+  "CDL-GLS-CRV-032_Porcelain001_NormalGL_2k.jpg",
+  "CDL-GLS-CRV-032_Porcelain001_Roughness_2k.jpg",
+  "CDL-GLS-CRV-032_Wood068Oak_Color_2k.jpg",
+  "CDL-GLS-CRV-032_Wood068Oak_NormalGL_2k.jpg",
+  "CDL-GLS-CRV-032_Wood068Oak_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/dining_office.py, hurricane_candle)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/decor/CDL/CDL-GLS-CRV-032/CDL-GLS-CRV-032.blend",
+  "glb": "library/decor/CDL/CDL-GLS-CRV-032/CDL-GLS-CRV-032.glb",
+  "web_glb": "library/decor/CDL/CDL-GLS-CRV-032/CDL-GLS-CRV-032_web.glb",
+  "plan_svg": "library/decor/CDL/CDL-GLS-CRV-032/CDL-GLS-CRV-032_plan.svg",
+  "ifc": "library/decor/CDL/CDL-GLS-CRV-032/CDL-GLS-CRV-032.ifc",
+  "thumb": "library/decor/CDL/CDL-GLS-CRV-032/CDL-GLS-CRV-032_thumb.png",
+  "textures": "library/decor/CDL/CDL-GLS-CRV-032/textures/"
+ },
+ "build_log": [
+  "   0.1s geometry ok dims=[0.184, 0.184, 0.32] faces=1074 slots=['wood', 'glass', 'bulb']",
+  "   0.1s seat height None",
+  "   1.0s blend + full glb ok, textures=9",
+  "   1.7s plan svg ok",
+  "   1.8s ifc ok",
+  " 137.3s thumbnail ok",
+  " 138.8s web glb 0.35 MB, tex 1024px q82, tris 2108, draco=False"
+ ]
+}
