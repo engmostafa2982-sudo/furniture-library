@@ -12,9 +12,10 @@
   "door"
  ],
  "full_tris": 24976,
- "web_tris": 10000,
- "web_bytes": 891736,
- "web_tex_px": 512,
+ "web_tris": 24976,
+ "web_bytes": 415252,
+ "web_tex_px": 1024,
+ "web_draco": true,
  "textures": [
   "TVU-LOW-STR-244_modern_wooden_cabinet_arm_4k.jpg",
   "TVU-LOW-STR-244_modern_wooden_cabinet_diff_4k.jpg",
@@ -38,12 +39,12 @@
   "textures": "library/furniture/TVU/TVU-LOW-STR-244/textures/"
  },
  "build_log": [
-  "   1.3s geometry ok dims=[2.44, 0.52, 0.6801] faces=24976 slots=['legs', 'body', 'door']",
-  "   1.3s seat height None",
-  "   5.4s blend + full glb ok, textures=3",
-  "  13.6s plan svg ok",
-  "  14.2s ifc ok",
-  "  80.4s thumbnail ok",
-  "  91.1s web glb 0.89 MB, tex 512px q70, tris 10000"
+  "   4.2s geometry ok dims=[2.44, 0.52, 0.6801] faces=24976 slots=['legs', 'body', 'door']",
+  "   4.2s seat height None",
+  "   8.7s blend + full glb ok, textures=3",
+  "  18.2s plan svg ok",
+  "  18.8s ifc ok",
+  " 114.4s thumbnail ok",
+  " 122.2s web glb 0.42 MB, tex 1024px q80, tris 24976, draco=True"
  ]
 }

@@ -191,6 +191,8 @@ tex_files = lp.localise_textures(CODE, TEX, res_tag)
 for o in list(bpy.data.objects):
     if o is not ob: bpy.data.objects.remove(o, do_unlink=True)
 ob["asset_code"] = CODE; ob["units"] = "m"; ob["front"] = "-Y"
+ob.animation_data_clear()                          # source scenes may carry actions that would override placement
+for a in list(bpy.data.actions): bpy.data.actions.remove(a)
 bpy.ops.outliner.orphans_purge(do_recursive=True)
 bpy.ops.wm.save_as_mainfile(filepath=os.path.join(OUT, f"{CODE}.blend"), relative_remap=True, compress=True)
 full_glb = os.path.join(OUT, f"{CODE}.glb")
