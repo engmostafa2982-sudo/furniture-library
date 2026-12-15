@@ -323,5 +323,160 @@
   "price_est": true,
   "repeat_estimated": true,
   "derived": "Metal007Aged"
+ },
+ "MAT-FAB-OAT-066": {
+  "type": "fabric",
+  "subtype": "linen-look upholstery, warm oat",
+  "name_en": "Linen-look upholstery fabric, warm oat",
+  "name_ar": "قماش تنجيد بمظهر الكتان، لون الشوفان الدافئ",
+  "src_dir": "_sources/derived/Fabric066Oat/2K",
+  "acg_id": "Fabric066",
+  "res": "2K",
+  "repeat_m": 0.4,
+  "tintable": true,
+  "bsdf": {
+   "Sheen Weight": 0.35
+  },
+  "applies_to": [
+   "fabric",
+   "cushion",
+   "shade"
+  ],
+  "price_sar_m2": 95,
+  "price_est": true,
+  "derived": "Fabric066Oat"
+ },
+ "MAT-FAB-WHT-066": {
+  "type": "fabric",
+  "subtype": "cotton-linen bedding, off-white",
+  "name_en": "Cotton-linen bedding fabric, off-white",
+  "name_ar": "قماش مفارش قطن وكتان، أبيض مائل للعاجي",
+  "src_dir": "_sources/derived/Fabric066White/2K",
+  "acg_id": "Fabric066",
+  "res": "2K",
+  "repeat_m": 0.4,
+  "tintable": true,
+  "bsdf": {
+   "Sheen Weight": 0.35
+  },
+  "applies_to": [
+   "bedding",
+   "fabric",
+   "cushion",
+   "shade"
+  ],
+  "price_sar_m2": 70,
+  "price_est": true,
+  "derived": "Fabric066White"
+ },
+ "MAT-GLS-MIR-001": {
+  "type": "glass",
+  "subtype": "silvered mirror glass",
+  "name_en": "Mirror glass",
+  "name_ar": "زجاج مرآة",
+  "src_dir": "_sources/owned/Mirror001/2K",
+  "acg_id": null,
+  "owned_id": "Mirror001",
+  "res": "2K",
+  "repeat_m": 0.5,
+  "tintable": false,
+  "bsdf": {
+   "Metallic": 1.0,
+   "Roughness": 0.02
+  },
+  "applies_to": [
+   "glass"
+  ],
+  "price_sar_m2": 180,
+  "price_est": true
+ },
+ "MAT-TEX-WRG-001": {
+  "type": "textile",
+  "subtype": "loop-pile wool rug, oatmeal with taupe border",
+  "name_en": "Loop-pile wool rug design, oatmeal (2.0 x 3.0 m)",
+  "name_ar": "تصميم سجاد صوف بعقد حلقية، لون الشوفان (2.0 × 3.0 م)",
+  "src_dir": "_sources/owned/WoolRug001/2K",
+  "acg_id": null,
+  "owned_id": "WoolRug001",
+  "res": "2K",
+  "repeat_m": 3.0,
+  "tintable": false,
+  "bsdf": {},
+  "applies_to": [
+   "fabric"
+  ],
+  "price_sar_m2": 0,
+  "price_est": true,
+  "repeat_xy": [
+   2.0,
+   3.0
+  ]
+ },
+ "MAT-TEX-JUT-001": {
+  "type": "textile",
+  "subtype": "braided jute, round",
+  "name_en": "Braided jute round rug design (diameter 1.5 m)",
+  "name_ar": "تصميم سجادة جوت مضفّرة دائرية (قطر 1.5 م)",
+  "src_dir": "_sources/owned/JuteRound001/2K",
+  "acg_id": null,
+  "owned_id": "JuteRound001",
+  "res": "2K",
+  "repeat_m": 1.5,
+  "tintable": false,
+  "bsdf": {},
+  "applies_to": [
+   "fabric"
+  ],
+  "price_sar_m2": 0,
+  "price_est": true,
+  "repeat_xy": [
+   1.5,
+   1.5
+  ]
+ },
+ "MAT-ART-CNV-001": {
+  "type": "artwork",
+  "subtype": "original abstract painting on linen canvas",
+  "name_en": "Abstract painting, warm earth tones (0.8 x 1.0 m)",
+  "name_ar": "لوحة تجريدية بألوان ترابية دافئة (0.8 × 1.0 م)",
+  "src_dir": "_sources/owned/Canvas001/2K",
+  "acg_id": null,
+  "owned_id": "Canvas001",
+  "res": "2K",
+  "repeat_m": 1.0,
+  "tintable": false,
+  "bsdf": {},
+  "applies_to": [
+   "panel"
+  ],
+  "price_sar_m2": 0,
+  "price_est": true,
+  "repeat_xy": [
+   0.8,
+   1.0
+  ]
+ },
+ "MAT-WOD-OAK-068": {
+  "type": "wood",
+  "subtype": "oak veneer, natural matt lacquer (smooth)",
+  "name_en": "Oak veneer, natural matt lacquer",
+  "name_ar": "قشرة خشب بلوط بورنيش مطفي طبيعي",
+  "src_dir": "_sources/derived/Wood068Oak/2K",
+  "acg_id": "Wood068",
+  "res": "2K",
+  "repeat_m": 0.8,
+  "tintable": true,
+  "bsdf": {},
+  "applies_to": [
+   "legs",
+   "frame",
+   "body",
+   "door",
+   "top",
+   "wood"
+  ],
+  "price_sar_m2": 360,
+  "price_est": true,
+  "derived": "Wood068Oak"
  }
 }

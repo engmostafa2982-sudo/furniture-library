@@ -3432,5 +3432,2769 @@
   "qa_failed_checks": [],
   "photoreal_review": "Scanned/pro-modelled (Poly Haven). Encyclopedia set, leather-look spines. Photo-real; spines show an English title.",
   "status": "approved"
+ },
+ {
+  "code": "BED-KNG-STR-192",
+  "type": "bed",
+  "section": "furniture",
+  "form_family": "STR",
+  "name_en": "Upholstered king bed, panel headboard, 180 x 200",
+  "name_ar": "سرير كينج منجد بلوح رأس مستقيم، 180 × 200",
+  "styles": [
+   "warm_contemporary",
+   "modern"
+  ],
+  "rooms": [
+   "master_bedroom"
+  ],
+  "width_m": 2.202,
+  "depth_m": 2.331,
+  "height_m": 1.228,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.8,
+   "back": 0,
+   "left": 0.6,
+   "right": 0.6
+  },
+  "parts": {
+   "fabric": [
+    "MAT-FAB-OAT-066",
+    "MAT-FAB-LIN-066",
+    "MAT-FAB-TER-085"
+   ],
+   "bedding": [
+    "MAT-FAB-WHT-066"
+   ],
+   "cushion": [
+    "MAT-FAB-TER-085",
+    "MAT-FAB-OAT-066",
+    "MAT-LEA-TAN-029"
+   ],
+   "legs": [
+    "MAT-WOD-OAK-068",
+    "MAT-WOD-WAL-066"
+   ]
+  },
+  "default_materials": {
+   "fabric": "MAT-FAB-OAT-066",
+   "bedding": "MAT-FAB-WHT-066",
+   "cushion": "MAT-FAB-TER-085",
+   "legs": "MAT-WOD-OAK-068"
+  },
+  "price_tier": "premium",
+  "price_sar": 6500,
+  "price_estimated": true,
+  "spec_en": "King bed frame for a 1800 x 2000 mm mattress, frame overall 1930 x 2190 x 1100 mm (2200 x 2330 mm with the bedding shown): fully upholstered side and foot rails 300 mm high with welted seams, 100 mm deep panel headboard 1100 mm high, recessed solid-oak plinth 60 mm, slatted base. Mattress and bedding are shown for presentation and are not included in the price.",
+  "spec_ar": "هيكل سرير كينج لمرتبة 1800 × 2000 مم، المقاس الكلي 1930 × 2190 × 1100 مم (2200 × 2330 مم مع المفارش المعروضة): جوانب ومقدمة منجدة بالكامل بارتفاع 300 مم بحواف بارزة، لوح رأس منجد بسماكة 100 مم وارتفاع 1100 مم، قاعدة غائرة من خشب البلوط الصلب 60 مم، وقاعدة شرائح. المرتبة والمفارش معروضة للعرض فقط وغير مشمولة في السعر.",
+  "source": "Procedural (this library, tools/procedural/bedroom.py, bed_panel)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/furniture/BED/BED-KNG-STR-192/BED-KNG-STR-192.blend",
+   "glb": "library/furniture/BED/BED-KNG-STR-192/BED-KNG-STR-192.glb",
+   "web_glb": "library/furniture/BED/BED-KNG-STR-192/BED-KNG-STR-192_web.glb",
+   "plan_svg": "library/furniture/BED/BED-KNG-STR-192/BED-KNG-STR-192_plan.svg",
+   "ifc": "library/furniture/BED/BED-KNG-STR-192/BED-KNG-STR-192.ifc",
+   "thumb": "library/furniture/BED/BED-KNG-STR-192/BED-KNG-STR-192_thumb.png",
+   "textures": "library/furniture/BED/BED-KNG-STR-192/textures/"
+  },
+  "web_glb_bytes": 760232,
+  "tris_full": 318264,
+  "tris_web": 100000,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Procedural (owned geometry). Upholstered king frame (180x200 mattress) with panel headboard reads well. The made-up bedding does not: the duvet hem folds are too even (they read as ribs) and the cover is too smooth and taut, so the bed as shown reads as CG. Frame-only use is fine; upgrade path is a cloth-simulated or scanned bedding set. Overall 2.20 x 2.33 m includes the bedding overhang (frame 1.93 x 2.19 m).",
+  "status": "needs_review"
+ },
+ {
+  "code": "BED-QEN-CRV-170",
+  "type": "bed",
+  "section": "furniture",
+  "form_family": "CRV",
+  "name_en": "Queen bed, curved channel-tufted headboard, walnut frame, 160 x 200",
+  "name_ar": "سرير كوين بلوح رأس منحني بخياطة طولية وإطار من الجوز، 160 × 200",
+  "styles": [
+   "warm_contemporary"
+  ],
+  "rooms": [
+   "master_bedroom"
+  ],
+  "width_m": 1.964,
+  "depth_m": 2.314,
+  "height_m": 1.268,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.8,
+   "back": 0,
+   "left": 0.6,
+   "right": 0.6
+  },
+  "parts": {
+   "fabric": [
+    "MAT-FAB-OAT-066",
+    "MAT-FAB-LIN-066",
+    "MAT-FAB-TER-085"
+   ],
+   "bedding": [
+    "MAT-FAB-WHT-066"
+   ],
+   "cushion": [
+    "MAT-FAB-TER-085",
+    "MAT-FAB-OAT-066",
+    "MAT-LEA-TAN-029"
+   ],
+   "wood": [
+    "MAT-WOD-WAL-066",
+    "MAT-WOD-OAK-068"
+   ]
+  },
+  "default_materials": {
+   "fabric": "MAT-FAB-OAT-066",
+   "bedding": "MAT-FAB-WHT-066",
+   "cushion": "MAT-FAB-TER-085",
+   "wood": "MAT-WOD-WAL-066"
+  },
+  "price_tier": "premium",
+  "price_sar": 5800,
+  "price_estimated": true,
+  "spec_en": "Queen bed frame for a 1600 x 2000 mm mattress, frame overall 1710 x 2180 x 1210 mm (1960 x 2310 mm with the bedding shown): curved-corner headboard with vertical channel tufting, solid-walnut side and foot rails on tapered square legs, slatted base, centre support leg. Mattress and bedding are shown for presentation and are not included in the price.",
+  "spec_ar": "هيكل سرير كوين لمرتبة 1600 × 2000 مم، المقاس الكلي 1710 × 2180 × 1210 مم (1960 × 2310 مم مع المفارش المعروضة): لوح رأس بزوايا منحنية وخياطة طولية منجدة، جوانب ومقدمة من خشب الجوز الصلب على أرجل مربعة مستدقة، قاعدة شرائح، ورجل دعم وسطية. المرتبة والمفارش معروضة للعرض فقط وغير مشمولة في السعر.",
+  "source": "Procedural (this library, tools/procedural/bedroom.py, bed_channel)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/furniture/BED/BED-QEN-CRV-170/BED-QEN-CRV-170.blend",
+   "glb": "library/furniture/BED/BED-QEN-CRV-170/BED-QEN-CRV-170.glb",
+   "web_glb": "library/furniture/BED/BED-QEN-CRV-170/BED-QEN-CRV-170_web.glb",
+   "plan_svg": "library/furniture/BED/BED-QEN-CRV-170/BED-QEN-CRV-170_plan.svg",
+   "ifc": "library/furniture/BED/BED-QEN-CRV-170/BED-QEN-CRV-170.ifc",
+   "thumb": "library/furniture/BED/BED-QEN-CRV-170/BED-QEN-CRV-170_thumb.png",
+   "textures": "library/furniture/BED/BED-QEN-CRV-170/textures/"
+  },
+  "web_glb_bytes": 806900,
+  "tris_full": 461100,
+  "tris_web": 100000,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Procedural (owned geometry). Queen frame (160x200) with curved channel-tufted headboard and walnut rail frame. Same bedding shortfall as BED-KNG-STR-192 (regular hem folds, taut duvet). Overall 1.96 x 2.31 m includes the bedding overhang.",
+  "status": "needs_review"
+ },
+ {
+  "code": "NST-2DR-STR-050",
+  "type": "nightstand",
+  "section": "furniture",
+  "form_family": "STR",
+  "name_en": "Two-drawer oak nightstand, 50 cm",
+  "name_ar": "كومودينو من البلوط بدرجين 50 سم",
+  "styles": [
+   "warm_contemporary",
+   "scandinavian",
+   "modern"
+  ],
+  "rooms": [
+   "master_bedroom",
+   "children_bedroom"
+  ],
+  "width_m": 0.51,
+  "depth_m": 0.446,
+  "height_m": 0.56,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.5,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "body": [
+    "MAT-WOD-OAK-068",
+    "MAT-WOD-WAL-066"
+   ],
+   "drawer": [
+    "MAT-WOD-OAK-068",
+    "MAT-WOD-WAL-066"
+   ],
+   "handle": [
+    "MAT-MET-BRS-007",
+    "MAT-MET-BLK-046"
+   ],
+   "legs": [
+    "MAT-WOD-OAK-068",
+    "MAT-WOD-WAL-066"
+   ]
+  },
+  "default_materials": {
+   "body": "MAT-WOD-OAK-068",
+   "drawer": "MAT-WOD-OAK-068",
+   "handle": "MAT-MET-BRS-007",
+   "legs": "MAT-WOD-OAK-068"
+  },
+  "price_tier": "mid",
+  "price_sar": 1400,
+  "price_estimated": true,
+  "spec_en": "Nightstand 500 x 400 x 560 mm: solid oak and oak veneer, two soft-close drawers, aged-brass knobs, tapered square legs 160 mm.",
+  "spec_ar": "كومودينو 500 × 400 × 560 مم: خشب بلوط صلب وقشرة بلوط، درجان بإغلاق هادئ، مقابض من النحاس المعتق، وأرجل مربعة مستدقة بارتفاع 160 مم.",
+  "source": "Procedural (this library, tools/procedural/bedroom.py, nightstand_2dr)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/furniture/NST/NST-2DR-STR-050/NST-2DR-STR-050.blend",
+   "glb": "library/furniture/NST/NST-2DR-STR-050/NST-2DR-STR-050.glb",
+   "web_glb": "library/furniture/NST/NST-2DR-STR-050/NST-2DR-STR-050_web.glb",
+   "plan_svg": "library/furniture/NST/NST-2DR-STR-050/NST-2DR-STR-050_plan.svg",
+   "ifc": "library/furniture/NST/NST-2DR-STR-050/NST-2DR-STR-050.ifc",
+   "thumb": "library/furniture/NST/NST-2DR-STR-050/NST-2DR-STR-050_thumb.png",
+   "textures": "library/furniture/NST/NST-2DR-STR-050/textures/"
+  },
+  "web_glb_bytes": 474244,
+  "tris_full": 1376,
+  "tris_web": 1376,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Procedural (owned geometry). Two-drawer oak nightstand with brass knobs on tapered legs. Smooth oak veneer (new MAT-WOD-OAK-068). Photo-real at catalogue scale.",
+  "status": "approved"
+ },
+ {
+  "code": "NST-RND-CRV-045",
+  "type": "nightstand",
+  "section": "furniture",
+  "form_family": "CRV",
+  "name_en": "Rounded walnut nightstand with niche, travertine top, 45 cm",
+  "name_ar": "كومودينو من الجوز بزوايا دائرية وفتحة مفتوحة وسطح ترافرتين 45 سم",
+  "styles": [
+   "warm_contemporary"
+  ],
+  "rooms": [
+   "master_bedroom"
+  ],
+  "width_m": 0.456,
+  "depth_m": 0.417,
+  "height_m": 0.5,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.5,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "body": [
+    "MAT-WOD-WAL-066",
+    "MAT-WOD-OAK-068"
+   ],
+   "drawer": [
+    "MAT-WOD-WAL-066",
+    "MAT-WOD-OAK-068"
+   ],
+   "top": [
+    "MAT-STN-TRV-009",
+    "MAT-WOD-WAL-066"
+   ]
+  },
+  "default_materials": {
+   "body": "MAT-WOD-WAL-066",
+   "drawer": "MAT-WOD-WAL-066",
+   "top": "MAT-STN-TRV-009"
+  },
+  "price_tier": "mid",
+  "price_sar": 1600,
+  "price_estimated": true,
+  "spec_en": "Nightstand 450 x 400 x 500 mm: walnut veneer case with 70 mm radius corners, push-open drawer over an open niche, recessed plinth, 30 mm honed travertine top.",
+  "spec_ar": "كومودينو 450 × 400 × 500 مم: جسم بقشرة الجوز بزوايا دائرية نصف قطرها 70 مم، درج يفتح بالضغط فوق فتحة مفتوحة، قاعدة غائرة، وسطح ترافرتين مطفي بسماكة 30 مم.",
+  "source": "Procedural (this library, tools/procedural/bedroom.py, nightstand_round)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/furniture/NST/NST-RND-CRV-045/NST-RND-CRV-045.blend",
+   "glb": "library/furniture/NST/NST-RND-CRV-045/NST-RND-CRV-045.glb",
+   "web_glb": "library/furniture/NST/NST-RND-CRV-045/NST-RND-CRV-045_web.glb",
+   "plan_svg": "library/furniture/NST/NST-RND-CRV-045/NST-RND-CRV-045_plan.svg",
+   "ifc": "library/furniture/NST/NST-RND-CRV-045/NST-RND-CRV-045.ifc",
+   "thumb": "library/furniture/NST/NST-RND-CRV-045/NST-RND-CRV-045_thumb.png",
+   "textures": "library/furniture/NST/NST-RND-CRV-045/textures/"
+  },
+  "web_glb_bytes": 515352,
+  "tris_full": 1024,
+  "tris_web": 1024,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Procedural (owned geometry). Rounded walnut nightstand with open niche and honed travertine top. Photo-real.",
+  "status": "approved"
+ },
+ {
+  "code": "DRS-6DR-STR-160",
+  "type": "dresser",
+  "section": "furniture",
+  "form_family": "STR",
+  "name_en": "Six-drawer fluted oak dresser, 160 cm",
+  "name_ar": "تسريحة أدراج من البلوط بستة أدراج مضلعة 160 سم",
+  "styles": [
+   "warm_contemporary"
+  ],
+  "rooms": [
+   "master_bedroom"
+  ],
+  "width_m": 1.612,
+  "depth_m": 0.531,
+  "height_m": 0.8,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.9,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "body": [
+    "MAT-WOD-OAK-068",
+    "MAT-WOD-WAL-066"
+   ],
+   "drawer": [
+    "MAT-WOD-OAK-068",
+    "MAT-WOD-WAL-066"
+   ],
+   "handle": [
+    "MAT-MET-BRS-007",
+    "MAT-MET-BLK-046"
+   ],
+   "legs": [
+    "MAT-WOD-OAK-068",
+    "MAT-WOD-WAL-066"
+   ]
+  },
+  "default_materials": {
+   "body": "MAT-WOD-OAK-068",
+   "drawer": "MAT-WOD-OAK-068",
+   "handle": "MAT-MET-BRS-007",
+   "legs": "MAT-WOD-OAK-068"
+  },
+  "price_tier": "premium",
+  "price_sar": 4800,
+  "price_estimated": true,
+  "spec_en": "Dresser 1600 x 480 x 800 mm: oak veneer case, six soft-close drawers with vertically fluted solid-oak fronts, aged-brass knobs, tapered legs 140 mm.",
+  "spec_ar": "خزانة أدراج 1600 × 480 × 800 مم: جسم بقشرة البلوط، ستة أدراج بإغلاق هادئ بواجهات من البلوط الصلب مضلعة طوليًا، مقابض من النحاس المعتق، وأرجل مستدقة بارتفاع 140 مم.",
+  "source": "Procedural (this library, tools/procedural/bedroom.py, dresser_fluted)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/furniture/DRS/DRS-6DR-STR-160/DRS-6DR-STR-160.blend",
+   "glb": "library/furniture/DRS/DRS-6DR-STR-160/DRS-6DR-STR-160.glb",
+   "web_glb": "library/furniture/DRS/DRS-6DR-STR-160/DRS-6DR-STR-160_web.glb",
+   "plan_svg": "library/furniture/DRS/DRS-6DR-STR-160/DRS-6DR-STR-160_plan.svg",
+   "ifc": "library/furniture/DRS/DRS-6DR-STR-160/DRS-6DR-STR-160.ifc",
+   "thumb": "library/furniture/DRS/DRS-6DR-STR-160/DRS-6DR-STR-160_thumb.png",
+   "textures": "library/furniture/DRS/DRS-6DR-STR-160/textures/"
+  },
+  "web_glb_bytes": 879856,
+  "tris_full": 8952,
+  "tris_web": 8952,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Procedural (owned geometry). Six-drawer oak dresser with fluted fronts (real cut geometry) and brass knobs. Photo-real.",
+  "status": "approved"
+ },
+ {
+  "code": "WRD-3DR-STR-150",
+  "type": "wardrobe",
+  "section": "furniture",
+  "form_family": "STR",
+  "name_en": "Three-door oak wardrobe, 150 x 240 cm",
+  "name_ar": "دولاب ملابس من البلوط بثلاثة أبواب 150 × 240 سم",
+  "styles": [
+   "warm_contemporary",
+   "modern"
+  ],
+  "rooms": [
+   "master_bedroom"
+  ],
+  "width_m": 1.5,
+  "depth_m": 0.652,
+  "height_m": 2.4,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.9,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "body": [
+    "MAT-WOD-OAK-068",
+    "MAT-WOD-WAL-066"
+   ],
+   "door": [
+    "MAT-WOD-OAK-068",
+    "MAT-WOD-WAL-066"
+   ],
+   "handle": [
+    "MAT-MET-BRS-007",
+    "MAT-MET-BLK-046"
+   ]
+  },
+  "default_materials": {
+   "body": "MAT-WOD-OAK-068",
+   "door": "MAT-WOD-OAK-068",
+   "handle": "MAT-MET-BRS-007"
+  },
+  "price_tier": "premium",
+  "price_sar": 6900,
+  "price_estimated": true,
+  "spec_en": "Hinged wardrobe 1500 x 600 x 2400 mm: oak veneer carcass and three full-height doors on soft-close hinges, 600 mm aged-brass bar pulls, hanging rail and shelves inside, recessed plinth 80 mm.",
+  "spec_ar": "دولاب ملابس بأبواب مفصلية 1500 × 600 × 2400 مم: هيكل وثلاثة أبواب بطول كامل بقشرة البلوط على مفصلات بإغلاق هادئ، مقابض طويلة من النحاس المعتق 600 مم، قضيب تعليق ورفوف داخلية، وقاعدة غائرة 80 مم.",
+  "source": "Procedural (this library, tools/procedural/bedroom.py, wardrobe_hinged)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/furniture/WRD/WRD-3DR-STR-150/WRD-3DR-STR-150.blend",
+   "glb": "library/furniture/WRD/WRD-3DR-STR-150/WRD-3DR-STR-150.glb",
+   "web_glb": "library/furniture/WRD/WRD-3DR-STR-150/WRD-3DR-STR-150_web.glb",
+   "plan_svg": "library/furniture/WRD/WRD-3DR-STR-150/WRD-3DR-STR-150_plan.svg",
+   "ifc": "library/furniture/WRD/WRD-3DR-STR-150/WRD-3DR-STR-150.ifc",
+   "thumb": "library/furniture/WRD/WRD-3DR-STR-150/WRD-3DR-STR-150_thumb.png",
+   "textures": "library/furniture/WRD/WRD-3DR-STR-150/textures/"
+  },
+  "web_glb_bytes": 483564,
+  "tris_full": 1872,
+  "tris_web": 1872,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Procedural (owned geometry). Three-door oak wardrobe with brass bar pulls and recessed plinth. Photo-real; plain slab doors by design.",
+  "status": "approved"
+ },
+ {
+  "code": "WRD-SLD-STR-240",
+  "type": "wardrobe",
+  "section": "furniture",
+  "form_family": "STR",
+  "name_en": "Sliding-door wardrobe, fluted oak doors, 240 x 240 cm",
+  "name_ar": "دولاب ملابس بأبواب منزلقة من البلوط المضلع 240 × 240 سم",
+  "styles": [
+   "warm_contemporary",
+   "modern"
+  ],
+  "rooms": [
+   "master_bedroom"
+  ],
+  "width_m": 2.4,
+  "depth_m": 0.718,
+  "height_m": 2.4,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.7,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "body": [
+    "MAT-WOD-OAK-068",
+    "MAT-WOD-WAL-066"
+   ],
+   "door": [
+    "MAT-WOD-OAK-068",
+    "MAT-WOD-WAL-066"
+   ],
+   "handle": [
+    "MAT-MET-BLK-046",
+    "MAT-MET-BRS-007"
+   ],
+   "metal": [
+    "MAT-MET-BLK-046",
+    "MAT-MET-BRS-007"
+   ]
+  },
+  "default_materials": {
+   "body": "MAT-WOD-OAK-068",
+   "door": "MAT-WOD-OAK-068",
+   "handle": "MAT-MET-BLK-046",
+   "metal": "MAT-MET-BLK-046"
+  },
+  "price_tier": "luxury",
+  "price_sar": 9800,
+  "price_estimated": true,
+  "spec_en": "Sliding wardrobe 2400 x 650 x 2400 mm: oak veneer carcass, two sliding doors with vertically fluted oak faces on a black top track, recessed black finger pulls, interior rails and shelving, recessed plinth.",
+  "spec_ar": "دولاب ملابس بأبواب منزلقة 2400 × 650 × 2400 مم: هيكل بقشرة البلوط، بابان منزلقان بواجهات بلوط مضلعة طوليًا على مسار علوي أسود، مقابض غائرة سوداء، قضبان تعليق ورفوف داخلية، وقاعدة غائرة.",
+  "source": "Procedural (this library, tools/procedural/bedroom.py, wardrobe_sliding)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/furniture/WRD/WRD-SLD-STR-240/WRD-SLD-STR-240.blend",
+   "glb": "library/furniture/WRD/WRD-SLD-STR-240/WRD-SLD-STR-240.glb",
+   "web_glb": "library/furniture/WRD/WRD-SLD-STR-240/WRD-SLD-STR-240_web.glb",
+   "plan_svg": "library/furniture/WRD/WRD-SLD-STR-240/WRD-SLD-STR-240_plan.svg",
+   "ifc": "library/furniture/WRD/WRD-SLD-STR-240/WRD-SLD-STR-240.ifc",
+   "thumb": "library/furniture/WRD/WRD-SLD-STR-240/WRD-SLD-STR-240_thumb.png",
+   "textures": "library/furniture/WRD/WRD-SLD-STR-240/textures/"
+  },
+  "web_glb_bytes": 542480,
+  "tris_full": 3180,
+  "tris_web": 3180,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Procedural (owned geometry). Sliding-door wardrobe, fluted oak doors on a black top track. Photo-real. Depth 0.72 m includes the track (carcass 0.65 m).",
+  "status": "approved"
+ },
+ {
+  "code": "BEN-UPH-STR-140",
+  "type": "bench",
+  "section": "furniture",
+  "form_family": "STR",
+  "name_en": "Upholstered bed-end bench, oak frame, 140 cm",
+  "name_ar": "مقعد طرف السرير منجد بإطار من البلوط 140 سم",
+  "styles": [
+   "warm_contemporary",
+   "scandinavian"
+  ],
+  "rooms": [
+   "master_bedroom",
+   "entrance"
+  ],
+  "width_m": 1.41,
+  "depth_m": 0.43,
+  "height_m": 0.467,
+  "seat_height_m": 0.466,
+  "seats": 2,
+  "clearance_m": {
+   "front": 0.5,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "fabric": [
+    "MAT-FAB-OAT-066",
+    "MAT-FAB-LIN-066",
+    "MAT-FAB-TER-085",
+    "MAT-LEA-TAN-029"
+   ],
+   "frame": [
+    "MAT-WOD-OAK-068",
+    "MAT-WOD-WAL-066"
+   ]
+  },
+  "default_materials": {
+   "fabric": "MAT-FAB-OAT-066",
+   "frame": "MAT-WOD-OAK-068"
+  },
+  "price_tier": "mid",
+  "price_sar": 1900,
+  "price_estimated": true,
+  "spec_en": "Bench 1400 x 420 x 460 mm, seat height 460 mm: solid-oak frame with tapered legs, rails and a low stretcher; welted foam seat cushion with removable cover.",
+  "spec_ar": "مقعد 1400 × 420 × 460 مم بارتفاع جلوس 460 مم: إطار من البلوط الصلب بأرجل مستدقة وروابط جانبية ورابط سفلي، ووسادة جلوس إسفنجية بحواف بارزة وغطاء قابل للفك.",
+  "source": "Procedural (this library, tools/procedural/bedroom.py, bench_upholstered)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/furniture/BEN/BEN-UPH-STR-140/BEN-UPH-STR-140.blend",
+   "glb": "library/furniture/BEN/BEN-UPH-STR-140/BEN-UPH-STR-140.glb",
+   "web_glb": "library/furniture/BEN/BEN-UPH-STR-140/BEN-UPH-STR-140_web.glb",
+   "plan_svg": "library/furniture/BEN/BEN-UPH-STR-140/BEN-UPH-STR-140_plan.svg",
+   "ifc": "library/furniture/BEN/BEN-UPH-STR-140/BEN-UPH-STR-140.ifc",
+   "thumb": "library/furniture/BEN/BEN-UPH-STR-140/BEN-UPH-STR-140_thumb.png",
+   "textures": "library/furniture/BEN/BEN-UPH-STR-140/textures/"
+  },
+  "web_glb_bytes": 852252,
+  "tris_full": 25128,
+  "tris_web": 25128,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Procedural (owned geometry). Bed-end bench, oak frame with welted oat cushion. A firm box cushion is realistic here; reads as a product photo.",
+  "status": "approved"
+ },
+ {
+  "code": "VNT-2DR-STR-110",
+  "type": "dressing_table",
+  "section": "furniture",
+  "form_family": "STR",
+  "name_en": "Oak dressing table with two drawers, 110 cm",
+  "name_ar": "طاولة زينة من البلوط بدرجين 110 سم",
+  "styles": [
+   "warm_contemporary",
+   "scandinavian"
+  ],
+  "rooms": [
+   "master_bedroom"
+  ],
+  "width_m": 1.1,
+  "depth_m": 0.461,
+  "height_m": 0.76,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.8,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "body": [
+    "MAT-WOD-OAK-068",
+    "MAT-WOD-WAL-066"
+   ],
+   "drawer": [
+    "MAT-WOD-OAK-068",
+    "MAT-WOD-WAL-066"
+   ],
+   "handle": [
+    "MAT-MET-BRS-007",
+    "MAT-MET-BLK-046"
+   ],
+   "legs": [
+    "MAT-WOD-OAK-068",
+    "MAT-WOD-WAL-066"
+   ]
+  },
+  "default_materials": {
+   "body": "MAT-WOD-OAK-068",
+   "drawer": "MAT-WOD-OAK-068",
+   "handle": "MAT-MET-BRS-007",
+   "legs": "MAT-WOD-OAK-068"
+  },
+  "price_tier": "mid",
+  "price_sar": 2600,
+  "price_estimated": true,
+  "spec_en": "Dressing table / desk 1100 x 450 x 760 mm: solid-oak top 25 mm, apron with two drawers, aged-brass knobs, tapered square legs. Pair with MIR-RND-CRV-080 above.",
+  "spec_ar": "طاولة زينة / مكتب 1100 × 450 × 760 مم: سطح من البلوط الصلب 25 مم، حزام بدرجين، مقابض من النحاس المعتق، وأرجل مربعة مستدقة. تُنسق مع المرآة MIR-RND-CRV-080 فوقها.",
+  "source": "Procedural (this library, tools/procedural/bedroom.py, dressing_table)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/furniture/VNT/VNT-2DR-STR-110/VNT-2DR-STR-110.blend",
+   "glb": "library/furniture/VNT/VNT-2DR-STR-110/VNT-2DR-STR-110.glb",
+   "web_glb": "library/furniture/VNT/VNT-2DR-STR-110/VNT-2DR-STR-110_web.glb",
+   "plan_svg": "library/furniture/VNT/VNT-2DR-STR-110/VNT-2DR-STR-110_plan.svg",
+   "ifc": "library/furniture/VNT/VNT-2DR-STR-110/VNT-2DR-STR-110.ifc",
+   "thumb": "library/furniture/VNT/VNT-2DR-STR-110/VNT-2DR-STR-110_thumb.png",
+   "textures": "library/furniture/VNT/VNT-2DR-STR-110/textures/"
+  },
+  "web_glb_bytes": 475648,
+  "tris_full": 1376,
+  "tris_web": 1376,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Procedural (owned geometry). Oak dressing table with two drawers and brass knobs. Photo-real.",
+  "status": "approved"
+ },
+ {
+  "code": "POF-CUB-STR-045",
+  "type": "pouf",
+  "section": "furniture",
+  "form_family": "STR",
+  "name_en": "Upholstered cube pouf, 45 cm",
+  "name_ar": "بوف مكعب منجد 45 سم",
+  "styles": [
+   "warm_contemporary",
+   "modern",
+   "scandinavian"
+  ],
+  "rooms": [
+   "master_bedroom",
+   "living"
+  ],
+  "width_m": 0.47,
+  "depth_m": 0.47,
+  "height_m": 0.44,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.3,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "fabric": [
+    "MAT-FAB-OAT-066",
+    "MAT-FAB-LIN-066",
+    "MAT-FAB-TER-085",
+    "MAT-LEA-TAN-029"
+   ]
+  },
+  "default_materials": {
+   "fabric": "MAT-FAB-OAT-066"
+  },
+  "price_tier": "economy",
+  "price_sar": 750,
+  "price_estimated": true,
+  "spec_en": "Cube pouf 450 x 450 x 420 mm: high-density foam on a timber base, welted upholstery with removable cover.",
+  "spec_ar": "بوف مكعب 450 × 450 × 420 مم: إسفنج عالي الكثافة على قاعدة خشبية، تنجيد بحواف بارزة وغطاء قابل للفك.",
+  "source": "Procedural (this library, tools/procedural/bedroom.py, pouf_cube)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/furniture/POF/POF-CUB-STR-045/POF-CUB-STR-045.blend",
+   "glb": "library/furniture/POF/POF-CUB-STR-045/POF-CUB-STR-045.glb",
+   "web_glb": "library/furniture/POF/POF-CUB-STR-045/POF-CUB-STR-045_web.glb",
+   "plan_svg": "library/furniture/POF/POF-CUB-STR-045/POF-CUB-STR-045_plan.svg",
+   "ifc": "library/furniture/POF/POF-CUB-STR-045/POF-CUB-STR-045.ifc",
+   "thumb": "library/furniture/POF/POF-CUB-STR-045/POF-CUB-STR-045_thumb.png",
+   "textures": "library/furniture/POF/POF-CUB-STR-045/textures/"
+  },
+  "web_glb_bytes": 656224,
+  "tris_full": 25052,
+  "tris_web": 25052,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Procedural (owned geometry). Cube pouf in oat linen-look fabric with soft puffing. Photo-real at room scale.",
+  "status": "approved"
+ },
+ {
+  "code": "SHF-FLT-STR-090",
+  "type": "wall_shelf",
+  "section": "furniture",
+  "form_family": "STR",
+  "name_en": "Floating oak wall shelf, 90 cm",
+  "name_ar": "رف جداري عائم من البلوط 90 سم",
+  "styles": [
+   "warm_contemporary",
+   "scandinavian",
+   "modern"
+  ],
+  "rooms": [
+   "master_bedroom",
+   "living",
+   "home_office",
+   "children_bedroom"
+  ],
+  "width_m": 0.9,
+  "depth_m": 0.22,
+  "height_m": 0.04,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.0,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "wood": [
+    "MAT-WOD-OAK-068",
+    "MAT-WOD-WAL-066"
+   ]
+  },
+  "default_materials": {
+   "wood": "MAT-WOD-OAK-068"
+  },
+  "price_tier": "economy",
+  "price_sar": 290,
+  "price_estimated": true,
+  "spec_en": "Floating shelf 900 x 220 x 40 mm, solid oak, concealed steel bracket rated 20 kg (fixing to masonry).",
+  "spec_ar": "رف عائم 900 × 220 × 40 مم من البلوط الصلب، مع دعامة فولاذية مخفية لحمل 20 كجم (تثبيت على جدار بناء).",
+  "source": "Procedural (this library, tools/procedural/bedroom.py, shelf_floating)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/furniture/SHF/SHF-FLT-STR-090/SHF-FLT-STR-090.blend",
+   "glb": "library/furniture/SHF/SHF-FLT-STR-090/SHF-FLT-STR-090.glb",
+   "web_glb": "library/furniture/SHF/SHF-FLT-STR-090/SHF-FLT-STR-090_web.glb",
+   "plan_svg": "library/furniture/SHF/SHF-FLT-STR-090/SHF-FLT-STR-090_plan.svg",
+   "ifc": "library/furniture/SHF/SHF-FLT-STR-090/SHF-FLT-STR-090.ifc",
+   "thumb": "library/furniture/SHF/SHF-FLT-STR-090/SHF-FLT-STR-090_thumb.png",
+   "textures": "library/furniture/SHF/SHF-FLT-STR-090/textures/"
+  },
+  "web_glb_bytes": 207920,
+  "tris_full": 108,
+  "tris_web": 108,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Procedural (owned geometry). Floating oak shelf (concealed bracket not modelled). Photo-real.",
+  "status": "approved"
+ },
+ {
+  "code": "TLP-SPH-CRV-038",
+  "type": "table_lamp",
+  "section": "lighting",
+  "form_family": "CRV",
+  "name_en": "Bedside lamp, travertine sphere base, linen shade",
+  "name_ar": "أباجورة بقاعدة كروية من الترافرتين وغطاء كتان",
+  "styles": [
+   "warm_contemporary"
+  ],
+  "rooms": [
+   "master_bedroom",
+   "living"
+  ],
+  "width_m": 0.38,
+  "depth_m": 0.38,
+  "height_m": 0.562,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.0,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "base": [
+    "MAT-STN-TRV-009",
+    "MAT-CER-WHT-001"
+   ],
+   "metal": [
+    "MAT-MET-BRS-007",
+    "MAT-MET-BLK-046"
+   ],
+   "shade": [
+    "MAT-FAB-WHT-066",
+    "MAT-FAB-OAT-066"
+   ],
+   "bulb": [
+    "MAT-LGT-BLB-001"
+   ]
+  },
+  "default_materials": {
+   "base": "MAT-STN-TRV-009",
+   "metal": "MAT-MET-BRS-007",
+   "shade": "MAT-FAB-WHT-066",
+   "bulb": "MAT-LGT-BLB-001"
+  },
+  "price_tier": "mid",
+  "price_sar": 850,
+  "price_estimated": true,
+  "spec_en": "Table lamp, height 560 mm: honed travertine sphere base 200 mm, aged-brass stem and fittings, tapered off-white linen drum shade 380 mm, E27 LED 8 W 2700 K, inline switch.",
+  "spec_ar": "أباجورة بارتفاع 560 مم: قاعدة كروية من الترافرتين المطفي بقطر 200 مم، ساق وتجهيزات من النحاس المعتق، غطاء كتان أبيض مائل للعاجي مستدق بقطر 380 مم، مصباح LED E27 بقدرة 8 واط 2700 كلفن، ومفتاح على السلك.",
+  "source": "Procedural (this library, tools/procedural/bedroom.py, table_lamp_sphere)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/lighting/TLP/TLP-SPH-CRV-038/TLP-SPH-CRV-038.blend",
+   "glb": "library/lighting/TLP/TLP-SPH-CRV-038/TLP-SPH-CRV-038.glb",
+   "web_glb": "library/lighting/TLP/TLP-SPH-CRV-038/TLP-SPH-CRV-038_web.glb",
+   "plan_svg": "library/lighting/TLP/TLP-SPH-CRV-038/TLP-SPH-CRV-038_plan.svg",
+   "ifc": "library/lighting/TLP/TLP-SPH-CRV-038/TLP-SPH-CRV-038.ifc",
+   "thumb": "library/lighting/TLP/TLP-SPH-CRV-038/TLP-SPH-CRV-038_thumb.png",
+   "textures": "library/lighting/TLP/TLP-SPH-CRV-038/textures/"
+  },
+  "web_glb_bytes": 932960,
+  "tris_full": 4200,
+  "tris_web": 4200,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Procedural (owned geometry). Travertine sphere table lamp with brass stem and linen shade. Photo-real.",
+  "status": "approved"
+ },
+ {
+  "code": "WSC-RDG-STR-011",
+  "type": "wall_sconce",
+  "section": "lighting",
+  "form_family": "STR",
+  "name_en": "Brass wall reading lamp, swing arm",
+  "name_ar": "مصباح قراءة جداري نحاسي بذراع",
+  "styles": [
+   "warm_contemporary",
+   "modern"
+  ],
+  "rooms": [
+   "master_bedroom"
+  ],
+  "width_m": 0.17,
+  "depth_m": 0.481,
+  "height_m": 0.195,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.0,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "metal": [
+    "MAT-MET-BRS-007",
+    "MAT-MET-BLK-046"
+   ],
+   "glass": [
+    "MAT-GLS-OPL-001"
+   ]
+  },
+  "default_materials": {
+   "metal": "MAT-MET-BRS-007",
+   "glass": "MAT-GLS-OPL-001"
+  },
+  "price_tier": "mid",
+  "price_sar": 650,
+  "price_estimated": true,
+  "spec_en": "Bedside wall reading lamp: 110 mm round wall plate, 380 mm arm, aged-brass dome shade with opal diffuser, LED 6 W 2700 K, hard-wired with switch.",
+  "spec_ar": "مصباح قراءة جداري بجانب السرير: قاعدة جدارية دائرية 110 مم، ذراع 380 مم، غطاء قبة من النحاس المعتق مع ناشر ضوء أبيض حليبي، LED بقدرة 6 واط 2700 كلفن، توصيل مباشر مع مفتاح.",
+  "source": "Procedural (this library, tools/procedural/bedroom.py, wall_reading_lamp)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/lighting/WSC/WSC-RDG-STR-011/WSC-RDG-STR-011.blend",
+   "glb": "library/lighting/WSC/WSC-RDG-STR-011/WSC-RDG-STR-011.glb",
+   "web_glb": "library/lighting/WSC/WSC-RDG-STR-011/WSC-RDG-STR-011_web.glb",
+   "plan_svg": "library/lighting/WSC/WSC-RDG-STR-011/WSC-RDG-STR-011_plan.svg",
+   "ifc": "library/lighting/WSC/WSC-RDG-STR-011/WSC-RDG-STR-011.ifc",
+   "thumb": "library/lighting/WSC/WSC-RDG-STR-011/WSC-RDG-STR-011_thumb.png",
+   "textures": "library/lighting/WSC/WSC-RDG-STR-011/textures/"
+  },
+  "web_glb_bytes": 308108,
+  "tris_full": 2268,
+  "tris_web": 2268,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Procedural (owned geometry). Brass swing-arm reading wall light with dome shade. Photo-real.",
+  "status": "approved"
+ },
+ {
+  "code": "FLP-TRP-STR-050",
+  "type": "floor_lamp",
+  "section": "lighting",
+  "form_family": "STR",
+  "name_en": "Tripod floor lamp, oak legs, linen shade",
+  "name_ar": "أباجورة أرضية بثلاث أرجل من البلوط وغطاء كتان",
+  "styles": [
+   "warm_contemporary",
+   "scandinavian"
+  ],
+  "rooms": [
+   "master_bedroom",
+   "living"
+  ],
+  "width_m": 0.5,
+  "depth_m": 0.511,
+  "height_m": 1.603,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.0,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "legs": [
+    "MAT-WOD-OAK-068",
+    "MAT-WOD-WAL-066"
+   ],
+   "metal": [
+    "MAT-MET-BRS-007",
+    "MAT-MET-BLK-046"
+   ],
+   "shade": [
+    "MAT-FAB-WHT-066",
+    "MAT-FAB-OAT-066"
+   ],
+   "bulb": [
+    "MAT-LGT-BLB-001"
+   ]
+  },
+  "default_materials": {
+   "legs": "MAT-WOD-OAK-068",
+   "metal": "MAT-MET-BRS-007",
+   "shade": "MAT-FAB-WHT-066",
+   "bulb": "MAT-LGT-BLB-001"
+  },
+  "price_tier": "mid",
+  "price_sar": 1200,
+  "price_estimated": true,
+  "spec_en": "Floor lamp, height 1620 mm: three solid-oak legs on a 500 mm spread, aged-brass hub and stem, off-white linen drum shade 500 mm, E27 LED 10 W 2700 K, foot switch.",
+  "spec_ar": "أباجورة أرضية بارتفاع 1620 مم: ثلاث أرجل من البلوط الصلب بانفراج 500 مم، وصلة وساق من النحاس المعتق، غطاء كتان أبيض مائل للعاجي بقطر 500 مم، مصباح LED E27 بقدرة 10 واط 2700 كلفن، ومفتاح قدم.",
+  "source": "Procedural (this library, tools/procedural/bedroom.py, floor_lamp_tripod)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/lighting/FLP/FLP-TRP-STR-050/FLP-TRP-STR-050.blend",
+   "glb": "library/lighting/FLP/FLP-TRP-STR-050/FLP-TRP-STR-050.glb",
+   "web_glb": "library/lighting/FLP/FLP-TRP-STR-050/FLP-TRP-STR-050_web.glb",
+   "plan_svg": "library/lighting/FLP/FLP-TRP-STR-050/FLP-TRP-STR-050_plan.svg",
+   "ifc": "library/lighting/FLP/FLP-TRP-STR-050/FLP-TRP-STR-050.ifc",
+   "thumb": "library/lighting/FLP/FLP-TRP-STR-050/FLP-TRP-STR-050_thumb.png",
+   "textures": "library/lighting/FLP/FLP-TRP-STR-050/textures/"
+  },
+  "web_glb_bytes": 946740,
+  "tris_full": 2076,
+  "tris_web": 2076,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Procedural (owned geometry). Oak tripod floor lamp with brass fittings and linen drum shade. Photo-real.",
+  "status": "approved"
+ },
+ {
+  "code": "CLG-FLS-CRV-045",
+  "type": "ceiling_light",
+  "section": "lighting",
+  "form_family": "CRV",
+  "name_en": "Flush ceiling light, opal dome, brass ring, 45 cm",
+  "name_ar": "إضاءة سقف ملاصقة بقبة زجاج حليبي وحلقة نحاسية 45 سم",
+  "styles": [
+   "warm_contemporary",
+   "modern"
+  ],
+  "rooms": [
+   "master_bedroom",
+   "living",
+   "children_bedroom",
+   "entrance"
+  ],
+  "width_m": 0.45,
+  "depth_m": 0.45,
+  "height_m": 0.155,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.0,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "metal": [
+    "MAT-MET-BRS-007",
+    "MAT-MET-BLK-046"
+   ],
+   "glass": [
+    "MAT-GLS-OPL-001"
+   ]
+  },
+  "default_materials": {
+   "metal": "MAT-MET-BRS-007",
+   "glass": "MAT-GLS-OPL-001"
+  },
+  "price_tier": "mid",
+  "price_sar": 900,
+  "price_estimated": true,
+  "spec_en": "Flush ceiling light, diameter 450 mm, projection 160 mm: aged-brass canopy and ring, hand-blown opal glass dome, 3 x E27 LED 8 W 2700 K, dimmable.",
+  "spec_ar": "إضاءة سقف ملاصقة بقطر 450 مم وبروز 160 مم: قاعدة وحلقة من النحاس المعتق، قبة زجاج حليبي منفوخ يدويًا، 3 مصابيح LED E27 بقدرة 8 واط 2700 كلفن، قابلة للتعتيم.",
+  "source": "Procedural (this library, tools/procedural/bedroom.py, ceiling_flush)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/lighting/CLG/CLG-FLS-CRV-045/CLG-FLS-CRV-045.blend",
+   "glb": "library/lighting/CLG/CLG-FLS-CRV-045/CLG-FLS-CRV-045.glb",
+   "web_glb": "library/lighting/CLG/CLG-FLS-CRV-045/CLG-FLS-CRV-045_web.glb",
+   "plan_svg": "library/lighting/CLG/CLG-FLS-CRV-045/CLG-FLS-CRV-045_plan.svg",
+   "ifc": "library/lighting/CLG/CLG-FLS-CRV-045/CLG-FLS-CRV-045.ifc",
+   "thumb": "library/lighting/CLG/CLG-FLS-CRV-045/CLG-FLS-CRV-045_thumb.png",
+   "textures": "library/lighting/CLG/CLG-FLS-CRV-045/textures/"
+  },
+  "web_glb_bytes": 418836,
+  "tris_full": 6228,
+  "tris_web": 6228,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Procedural (owned geometry). Flush ceiling light: opal glass bowl in a brass ring. Photo-real.",
+  "status": "approved"
+ },
+ {
+  "code": "RUG-WOL-STR-200",
+  "type": "rug",
+  "section": "textiles",
+  "form_family": "STR",
+  "name_en": "Loop-pile wool rug, oatmeal with taupe border, 200 x 300",
+  "name_ar": "سجادة صوف بعقد حلقية بلون الشوفان وإطار رمادي بني 200 × 300",
+  "styles": [
+   "warm_contemporary",
+   "scandinavian",
+   "modern"
+  ],
+  "rooms": [
+   "master_bedroom",
+   "living"
+  ],
+  "width_m": 2.0,
+  "depth_m": 3.0,
+  "height_m": 0.012,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.0,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "fabric": [
+    "MAT-TEX-WRG-001"
+   ]
+  },
+  "default_materials": {
+   "fabric": "MAT-TEX-WRG-001"
+  },
+  "price_tier": "premium",
+  "price_sar": 3900,
+  "price_estimated": true,
+  "spec_en": "Rug 2000 x 3000 mm, 12 mm: hand-loomed loop-pile New Zealand wool, oatmeal field with a 40 mm tonal taupe border band, cotton backing, bound edges.",
+  "spec_ar": "سجادة 2000 × 3000 مم بسماكة 12 مم: صوف نيوزيلندي بعقد حلقية منسوج يدويًا، أرضية بلون الشوفان مع شريط إطار رمادي بني بعرض 40 مم، بطانة قطنية، وحواف مخيطة.",
+  "source": "Procedural (this library, tools/procedural/bedroom.py, rug_plain)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/textiles/RUG/RUG-WOL-STR-200/RUG-WOL-STR-200.blend",
+   "glb": "library/textiles/RUG/RUG-WOL-STR-200/RUG-WOL-STR-200.glb",
+   "web_glb": "library/textiles/RUG/RUG-WOL-STR-200/RUG-WOL-STR-200_web.glb",
+   "plan_svg": "library/textiles/RUG/RUG-WOL-STR-200/RUG-WOL-STR-200_plan.svg",
+   "ifc": "library/textiles/RUG/RUG-WOL-STR-200/RUG-WOL-STR-200.ifc",
+   "thumb": "library/textiles/RUG/RUG-WOL-STR-200/RUG-WOL-STR-200_thumb.png",
+   "textures": "library/textiles/RUG/RUG-WOL-STR-200/textures/"
+  },
+  "web_glb_bytes": 637728,
+  "tris_full": 188,
+  "tris_web": 188,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Procedural (owned geometry). Plain oatmeal wool loop-pile rug with taupe border band (owned texture). Reads as real at room scale; pile is in the normal map, not geometry.",
+  "status": "approved"
+ },
+ {
+  "code": "RUG-RND-CRV-150",
+  "type": "rug",
+  "section": "textiles",
+  "form_family": "CRV",
+  "name_en": "Round braided jute rug, 150 cm",
+  "name_ar": "سجادة جوت مضفرة دائرية 150 سم",
+  "styles": [
+   "warm_contemporary",
+   "bohemian",
+   "scandinavian"
+  ],
+  "rooms": [
+   "master_bedroom",
+   "living",
+   "children_bedroom"
+  ],
+  "width_m": 1.5,
+  "depth_m": 1.5,
+  "height_m": 0.012,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.0,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "fabric": [
+    "MAT-TEX-JUT-001"
+   ]
+  },
+  "default_materials": {
+   "fabric": "MAT-TEX-JUT-001"
+  },
+  "price_tier": "economy",
+  "price_sar": 1100,
+  "price_estimated": true,
+  "spec_en": "Round rug, diameter 1500 mm, 12 mm: hand-braided natural jute coil, stitched, non-slip underlay recommended.",
+  "spec_ar": "سجادة دائرية بقطر 1500 مم وسماكة 12 مم: جوت طبيعي مضفّر يدويًا بشكل حلزوني ومخيط، يوصى بطبقة سفلية مانعة للانزلاق.",
+  "source": "Procedural (this library, tools/procedural/bedroom.py, rug_round)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/textiles/RUG/RUG-RND-CRV-150/RUG-RND-CRV-150.blend",
+   "glb": "library/textiles/RUG/RUG-RND-CRV-150/RUG-RND-CRV-150.glb",
+   "web_glb": "library/textiles/RUG/RUG-RND-CRV-150/RUG-RND-CRV-150_web.glb",
+   "plan_svg": "library/textiles/RUG/RUG-RND-CRV-150/RUG-RND-CRV-150_plan.svg",
+   "ifc": "library/textiles/RUG/RUG-RND-CRV-150/RUG-RND-CRV-150.ifc",
+   "thumb": "library/textiles/RUG/RUG-RND-CRV-150/RUG-RND-CRV-150_thumb.png",
+   "textures": "library/textiles/RUG/RUG-RND-CRV-150/textures/"
+  },
+  "web_glb_bytes": 453328,
+  "tris_full": 1024,
+  "tris_web": 1024,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Procedural (owned geometry). Round braided jute rug (owned spiral texture). Photo-real at room scale.",
+  "status": "approved"
+ },
+ {
+  "code": "CUR-BLK-STR-140",
+  "type": "curtain",
+  "section": "textiles",
+  "form_family": "STR",
+  "name_en": "Blackout linen-look curtain, ripple fold, 140 x 260",
+  "name_ar": "ستارة معتمة بمظهر الكتان بطيات متموجة 140 × 260",
+  "styles": [
+   "warm_contemporary",
+   "modern"
+  ],
+  "rooms": [
+   "master_bedroom",
+   "living"
+  ],
+  "width_m": 1.411,
+  "depth_m": 0.18,
+  "height_m": 2.608,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.0,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "fabric": [
+    "MAT-FAB-OAT-066",
+    "MAT-FAB-LIN-066",
+    "MAT-FAB-WHT-066"
+   ]
+  },
+  "default_materials": {
+   "fabric": "MAT-FAB-OAT-066"
+  },
+  "price_tier": "mid",
+  "price_sar": 650,
+  "price_estimated": true,
+  "spec_en": "Curtain panel, finished 1400 x 2600 mm: linen-look polyester with blackout lining, ripple-fold header on track carriers, weighted hem. Price per panel.",
+  "spec_ar": "ستارة بمقاس نهائي 1400 × 2600 مم: قماش بوليستر بمظهر الكتان مع بطانة معتمة، رأس بطيات متموجة على حاملات المسار، وحاشية مثقلة. السعر للقطعة.",
+  "source": "Procedural (this library, tools/procedural/bedroom.py, curtain)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/textiles/CUR/CUR-BLK-STR-140/CUR-BLK-STR-140.blend",
+   "glb": "library/textiles/CUR/CUR-BLK-STR-140/CUR-BLK-STR-140.glb",
+   "web_glb": "library/textiles/CUR/CUR-BLK-STR-140/CUR-BLK-STR-140_web.glb",
+   "plan_svg": "library/textiles/CUR/CUR-BLK-STR-140/CUR-BLK-STR-140_plan.svg",
+   "ifc": "library/textiles/CUR/CUR-BLK-STR-140/CUR-BLK-STR-140.ifc",
+   "thumb": "library/textiles/CUR/CUR-BLK-STR-140/CUR-BLK-STR-140_thumb.png",
+   "textures": "library/textiles/CUR/CUR-BLK-STR-140/textures/"
+  },
+  "web_glb_bytes": 866600,
+  "tris_full": 177588,
+  "tris_web": 100000,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Procedural (owned geometry). Blackout ripple-fold curtain. Same shortfall as CUR-WAV-STR-140: fold rhythm too regular and hem too clean.",
+  "status": "needs_review"
+ },
+ {
+  "code": "CUS-SET-STR-065",
+  "type": "throw_cushion",
+  "section": "textiles",
+  "form_family": "STR",
+  "name_en": "Bed cushion set: two euro shams and a lumbar",
+  "name_ar": "طقم وسائد سرير: وسادتان كبيرتان ووسادة مستطيلة",
+  "styles": [
+   "warm_contemporary"
+  ],
+  "rooms": [
+   "master_bedroom",
+   "living"
+  ],
+  "width_m": 1.355,
+  "depth_m": 0.48,
+  "height_m": 0.665,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.0,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "cushion": [
+    "MAT-FAB-OAT-066",
+    "MAT-FAB-LIN-066",
+    "MAT-FAB-WHT-066"
+   ],
+   "fabric": [
+    "MAT-FAB-TER-085",
+    "MAT-FAB-OAT-066",
+    "MAT-LEA-TAN-029"
+   ]
+  },
+  "default_materials": {
+   "cushion": "MAT-FAB-OAT-066",
+   "fabric": "MAT-FAB-TER-085"
+  },
+  "price_tier": "economy",
+  "price_sar": 520,
+  "price_estimated": true,
+  "spec_en": "Cushion set: two 650 x 650 mm euro shams and one 550 x 320 mm lumbar cushion, feather-fibre inners, zipped removable covers.",
+  "spec_ar": "طقم وسائد: وسادتان مربعتان 650 × 650 مم ووسادة مستطيلة 550 × 320 مم، حشوة ريش وألياف، وأغطية بسحاب قابلة للفك.",
+  "source": "Procedural (this library, tools/procedural/bedroom.py, cushion_set)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/textiles/CUS/CUS-SET-STR-065/CUS-SET-STR-065.blend",
+   "glb": "library/textiles/CUS/CUS-SET-STR-065/CUS-SET-STR-065.glb",
+   "web_glb": "library/textiles/CUS/CUS-SET-STR-065/CUS-SET-STR-065_web.glb",
+   "plan_svg": "library/textiles/CUS/CUS-SET-STR-065/CUS-SET-STR-065_plan.svg",
+   "ifc": "library/textiles/CUS/CUS-SET-STR-065/CUS-SET-STR-065.ifc",
+   "thumb": "library/textiles/CUS/CUS-SET-STR-065/CUS-SET-STR-065_thumb.png",
+   "textures": "library/textiles/CUS/CUS-SET-STR-065/textures/"
+  },
+  "web_glb_bytes": 924428,
+  "tris_full": 95316,
+  "tris_web": 24000,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Procedural (owned geometry). Two euro shams and a lumbar cushion. Shapes and fabrics are right but the covers are too smooth (no creasing or corner slack), so they read as CG close up.",
+  "status": "needs_review"
+ },
+ {
+  "code": "MIR-ARC-CRV-060",
+  "type": "mirror",
+  "section": "decor",
+  "form_family": "CRV",
+  "name_en": "Arched full-length floor mirror, oak frame, 60 x 180",
+  "name_ar": "مرآة أرضية طويلة مقوسة بإطار من البلوط 60 × 180",
+  "styles": [
+   "warm_contemporary",
+   "scandinavian",
+   "modern_arabic"
+  ],
+  "rooms": [
+   "master_bedroom",
+   "entrance"
+  ],
+  "width_m": 0.6,
+  "depth_m": 0.284,
+  "height_m": 1.787,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.6,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "frame": [
+    "MAT-WOD-OAK-068",
+    "MAT-WOD-WAL-066"
+   ],
+   "glass": [
+    "MAT-GLS-MIR-001"
+   ]
+  },
+  "default_materials": {
+   "frame": "MAT-WOD-OAK-068",
+   "glass": "MAT-GLS-MIR-001"
+  },
+  "price_tier": "mid",
+  "price_sar": 1350,
+  "price_estimated": true,
+  "spec_en": "Floor mirror 600 x 1800 mm, arched top: 45 mm solid-oak frame, 4 mm silvered glass on MDF backing, leans at 8 degrees with anti-tip wall strap.",
+  "spec_ar": "مرآة أرضية 600 × 1800 مم بقمة مقوسة: إطار من البلوط الصلب 45 مم، زجاج فضي 4 مم على ظهر MDF، تستند بزاوية 8 درجات مع حزام تثبيت جداري.",
+  "source": "Procedural (this library, tools/procedural/bedroom.py, mirror_floor)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/decor/MIR/MIR-ARC-CRV-060/MIR-ARC-CRV-060.blend",
+   "glb": "library/decor/MIR/MIR-ARC-CRV-060/MIR-ARC-CRV-060.glb",
+   "web_glb": "library/decor/MIR/MIR-ARC-CRV-060/MIR-ARC-CRV-060_web.glb",
+   "plan_svg": "library/decor/MIR/MIR-ARC-CRV-060/MIR-ARC-CRV-060_plan.svg",
+   "ifc": "library/decor/MIR/MIR-ARC-CRV-060/MIR-ARC-CRV-060.ifc",
+   "thumb": "library/decor/MIR/MIR-ARC-CRV-060/MIR-ARC-CRV-060_thumb.png",
+   "textures": "library/decor/MIR/MIR-ARC-CRV-060/textures/"
+  },
+  "web_glb_bytes": 276124,
+  "tris_full": 1352,
+  "tris_web": 1352,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Procedural (owned geometry). Arched oak floor mirror, leaning. Photo-real.",
+  "status": "approved"
+ },
+ {
+  "code": "MIR-RND-CRV-080",
+  "type": "mirror",
+  "section": "decor",
+  "form_family": "CRV",
+  "name_en": "Round wall mirror, slim brass frame, 80 cm",
+  "name_ar": "مرآة جدارية دائرية بإطار نحاسي رفيع 80 سم",
+  "styles": [
+   "warm_contemporary",
+   "modern",
+   "modern_arabic"
+  ],
+  "rooms": [
+   "master_bedroom",
+   "entrance",
+   "living"
+  ],
+  "width_m": 0.8,
+  "depth_m": 0.03,
+  "height_m": 0.8,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.0,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "metal": [
+    "MAT-MET-BRS-007",
+    "MAT-MET-BLK-046"
+   ],
+   "glass": [
+    "MAT-GLS-MIR-001"
+   ]
+  },
+  "default_materials": {
+   "metal": "MAT-MET-BRS-007",
+   "glass": "MAT-GLS-MIR-001"
+  },
+  "price_tier": "mid",
+  "price_sar": 950,
+  "price_estimated": true,
+  "spec_en": "Round wall mirror, diameter 800 mm: 18 mm aged-brass metal frame, 4 mm silvered glass, French-cleat fixing.",
+  "spec_ar": "مرآة جدارية دائرية بقطر 800 مم: إطار معدني رفيع بتشطيب نحاسي معتق 18 مم، زجاج فضي 4 مم، وتثبيت بحامل جداري مائل.",
+  "source": "Procedural (this library, tools/procedural/bedroom.py, mirror_round)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/decor/MIR/MIR-RND-CRV-080/MIR-RND-CRV-080.blend",
+   "glb": "library/decor/MIR/MIR-RND-CRV-080/MIR-RND-CRV-080.glb",
+   "web_glb": "library/decor/MIR/MIR-RND-CRV-080/MIR-RND-CRV-080_web.glb",
+   "plan_svg": "library/decor/MIR/MIR-RND-CRV-080/MIR-RND-CRV-080_plan.svg",
+   "ifc": "library/decor/MIR/MIR-RND-CRV-080/MIR-RND-CRV-080.ifc",
+   "thumb": "library/decor/MIR/MIR-RND-CRV-080/MIR-RND-CRV-080_thumb.png",
+   "textures": "library/decor/MIR/MIR-RND-CRV-080/textures/"
+  },
+  "web_glb_bytes": 358852,
+  "tris_full": 3064,
+  "tris_web": 3064,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Procedural (owned geometry). Round mirror in a slim brass ring. Photo-real.",
+  "status": "approved"
+ },
+ {
+  "code": "ART-CNV-STR-087",
+  "type": "wall_art",
+  "section": "decor",
+  "form_family": "STR",
+  "name_en": "Abstract painting on canvas, oak floater frame, 80 x 100",
+  "name_ar": "لوحة تجريدية على قماش بإطار عائم من البلوط 80 × 100",
+  "styles": [
+   "warm_contemporary",
+   "modern"
+  ],
+  "rooms": [
+   "master_bedroom",
+   "living",
+   "entrance"
+  ],
+  "width_m": 0.866,
+  "depth_m": 0.045,
+  "height_m": 1.066,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.0,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "panel": [
+    "MAT-ART-CNV-001"
+   ],
+   "wood": [
+    "MAT-WOD-OAK-068",
+    "MAT-WOD-WAL-066",
+    "MAT-MET-BLK-046"
+   ]
+  },
+  "default_materials": {
+   "panel": "MAT-ART-CNV-001",
+   "wood": "MAT-WOD-OAK-068"
+  },
+  "price_tier": "mid",
+  "price_sar": 1400,
+  "price_estimated": true,
+  "spec_en": "Original abstract painting in warm earth tones (library artwork), printed and hand-textured on 800 x 1000 mm linen canvas, in a 25 mm oak floater frame, overall 866 x 1066 x 45 mm.",
+  "spec_ar": "لوحة تجريدية أصلية بألوان ترابية دافئة (من تصميم المكتبة)، مطبوعة ومعالجة يدويًا على قماش كتان 800 × 1000 مم، في إطار عائم من البلوط 25 مم، المقاس الكلي 866 × 1066 × 45 مم.",
+  "source": "Procedural (this library, tools/procedural/bedroom.py, canvas_framed)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/decor/ART/ART-CNV-STR-087/ART-CNV-STR-087.blend",
+   "glb": "library/decor/ART/ART-CNV-STR-087/ART-CNV-STR-087.glb",
+   "web_glb": "library/decor/ART/ART-CNV-STR-087/ART-CNV-STR-087_web.glb",
+   "plan_svg": "library/decor/ART/ART-CNV-STR-087/ART-CNV-STR-087_plan.svg",
+   "ifc": "library/decor/ART/ART-CNV-STR-087/ART-CNV-STR-087.ifc",
+   "thumb": "library/decor/ART/ART-CNV-STR-087/ART-CNV-STR-087_thumb.png",
+   "textures": "library/decor/ART/ART-CNV-STR-087/textures/"
+  },
+  "web_glb_bytes": 516548,
+  "tris_full": 184,
+  "tris_web": 184,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Procedural (owned geometry). Original abstract canvas in earth tones (owned texture) in an oak float frame. Photo-real.",
+  "status": "approved"
+ },
+ {
+  "code": "ARM-LNG-CRV-101",
+  "type": "armchair",
+  "section": "furniture",
+  "form_family": "CRV",
+  "name_en": "Mid-century swivel lounge chair, leather",
+  "name_ar": "كرسي استرخاء دوار من منتصف القرن، جلد",
+  "styles": [
+   "warm_contemporary",
+   "modern"
+  ],
+  "rooms": [
+   "master_bedroom",
+   "living",
+   "home_office"
+  ],
+  "width_m": 1.009,
+  "depth_m": 1.19,
+  "height_m": 1.169,
+  "seat_height_m": 0.496,
+  "seats": 1,
+  "clearance_m": {
+   "front": 0.6,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "metal": [
+    "original"
+   ],
+   "leather": [
+    "original",
+    "MAT-LEA-TAN-029"
+   ],
+   "frame": [
+    "original",
+    "MAT-WOD-WAL-066",
+    "MAT-WOD-OAK-068"
+   ]
+  },
+  "default_materials": {
+   "metal": "original",
+   "leather": "original",
+   "frame": "original"
+  },
+  "price_tier": "premium",
+  "price_sar": 3900,
+  "price_estimated": true,
+  "spec_en": "Swivel lounge chair: moulded walnut-veneer shell, buttoned brown leather seat and back cushions, four-star swivel-recline base.",
+  "spec_ar": "كرسي استرخاء دوار: هيكل مقولب بقشرة الجوز، وسائد جلوس وظهر من الجلد البني بأزرار، وقاعدة دوارة رباعية قابلة للإمالة.",
+  "source": "Poly Haven: Mid Century Lounge Chair (mid_century_lounge_chair)",
+  "source_url": "https://polyhaven.com/a/mid_century_lounge_chair",
+  "author": "Kuutti Siitonen",
+  "licence": "CC0 1.0 Universal (public domain dedication)",
+  "licence_url": "https://polyhaven.com/license",
+  "files": {
+   "blend": "library/furniture/ARM/ARM-LNG-CRV-101/ARM-LNG-CRV-101.blend",
+   "glb": "library/furniture/ARM/ARM-LNG-CRV-101/ARM-LNG-CRV-101.glb",
+   "web_glb": "library/furniture/ARM/ARM-LNG-CRV-101/ARM-LNG-CRV-101_web.glb",
+   "plan_svg": "library/furniture/ARM/ARM-LNG-CRV-101/ARM-LNG-CRV-101_plan.svg",
+   "ifc": "library/furniture/ARM/ARM-LNG-CRV-101/ARM-LNG-CRV-101.ifc",
+   "thumb": "library/furniture/ARM/ARM-LNG-CRV-101/ARM-LNG-CRV-101_thumb.png",
+   "textures": "library/furniture/ARM/ARM-LNG-CRV-101/textures/"
+  },
+  "web_glb_bytes": 566628,
+  "tris_full": 6148,
+  "tris_web": 6148,
+  "qa_pass": true,
+  "qa_review_flags": [
+   "depth 1.190 m outside typical 0.6-1.1 m"
+  ],
+  "qa_failed_checks": [],
+  "photoreal_review": "Scanned/pro-modelled (Poly Haven). Mid-century lounge chair (leather cushions, plywood shell, chrome base), segmentation verified on the slot map. Photo-real, BUT the source scale looks too large: 1.01 x 1.19 x 1.17 m, against about 0.84 x 0.85 x 0.84 m for this kind of chair. Needs a scale decision before use.",
+  "status": "needs_review"
+ },
+ {
+  "code": "PND-GLB-STR-043",
+  "type": "pendant",
+  "section": "lighting",
+  "form_family": "STR",
+  "name_en": "Opal globe pendant, 43 cm",
+  "name_ar": "إضاءة معلقة كروية من الزجاج الحليبي 43 سم",
+  "styles": [
+   "warm_contemporary",
+   "modern",
+   "scandinavian"
+  ],
+  "rooms": [
+   "master_bedroom",
+   "living",
+   "dining"
+  ],
+  "width_m": 0.432,
+  "depth_m": 0.432,
+  "height_m": 0.952,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.0,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "metal": [
+    "original"
+   ],
+   "glass": [
+    "original"
+   ],
+   "bulb": [
+    "original"
+   ]
+  },
+  "default_materials": {
+   "metal": "original",
+   "glass": "original",
+   "bulb": "original"
+  },
+  "price_tier": "mid",
+  "price_sar": 750,
+  "price_estimated": true,
+  "spec_en": "Pendant, opal glass globe 430 mm on a satin-nickel ceiling cup, cable drop adjustable to 950 mm, E27 LED 10 W 2700 K.",
+  "spec_ar": "إضاءة معلقة بكرة زجاج حليبي بقطر 430 مم وقاعدة سقف بلون النيكل المطفي، سلك قابل للضبط حتى 950 مم، مصباح LED E27 بقدرة 10 واط 2700 كلفن.",
+  "source": "Poly Haven: Modern Ceiling Lamp 01 (modern_ceiling_lamp_01)",
+  "source_url": "https://polyhaven.com/a/modern_ceiling_lamp_01",
+  "author": "James Ray Cock",
+  "licence": "CC0 1.0 Universal (public domain dedication)",
+  "licence_url": "https://polyhaven.com/license",
+  "files": {
+   "blend": "library/lighting/PND/PND-GLB-STR-043/PND-GLB-STR-043.blend",
+   "glb": "library/lighting/PND/PND-GLB-STR-043/PND-GLB-STR-043.glb",
+   "web_glb": "library/lighting/PND/PND-GLB-STR-043/PND-GLB-STR-043_web.glb",
+   "plan_svg": "library/lighting/PND/PND-GLB-STR-043/PND-GLB-STR-043_plan.svg",
+   "ifc": "library/lighting/PND/PND-GLB-STR-043/PND-GLB-STR-043.ifc",
+   "thumb": "library/lighting/PND/PND-GLB-STR-043/PND-GLB-STR-043_thumb.png",
+   "textures": "library/lighting/PND/PND-GLB-STR-043/textures/"
+  },
+  "web_glb_bytes": 415100,
+  "tris_full": 5602,
+  "tris_web": 5602,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Scanned/pro-modelled (Poly Haven). Opal globe pendant with metal canopy; glass and bulb slots verified on the slot map. Photo-real.",
+  "status": "approved"
+ },
+ {
+  "code": "DCH-UPH-CLS-043",
+  "type": "chair",
+  "section": "furniture",
+  "form_family": "CLS",
+  "name_en": "Buttoned leather side chair (vanity / desk)",
+  "name_ar": "كرسي جانبي جلدي بأزرار (للتسريحة أو المكتب)",
+  "styles": [
+   "warm_contemporary",
+   "modern_classic"
+  ],
+  "rooms": [
+   "master_bedroom",
+   "dining",
+   "home_office"
+  ],
+  "width_m": 0.434,
+  "depth_m": 0.576,
+  "height_m": 0.973,
+  "seat_height_m": 0.449,
+  "seats": 1,
+  "clearance_m": {
+   "front": 0.6,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "legs": [
+    "original"
+   ],
+   "leather": [
+    "original",
+    "MAT-LEA-TAN-029"
+   ]
+  },
+  "default_materials": {
+   "legs": "original",
+   "leather": "original"
+  },
+  "price_tier": "mid",
+  "price_sar": 950,
+  "price_estimated": true,
+  "spec_en": "Side chair 434 x 576 x 973 mm: buttoned dark-brown leather-look upholstery, black wooden legs.",
+  "spec_ar": "كرسي جانبي 434 × 576 × 973 مم: تنجيد بمظهر الجلد البني الداكن بأزرار، وأرجل خشبية سوداء.",
+  "source": "Poly Haven: Dining Chair 02 (dining_chair_02)",
+  "source_url": "https://polyhaven.com/a/dining_chair_02",
+  "author": "James Ray Cock",
+  "licence": "CC0 1.0 Universal (public domain dedication)",
+  "licence_url": "https://polyhaven.com/license",
+  "files": {
+   "blend": "library/furniture/DCH/DCH-UPH-CLS-043/DCH-UPH-CLS-043.blend",
+   "glb": "library/furniture/DCH/DCH-UPH-CLS-043/DCH-UPH-CLS-043.glb",
+   "web_glb": "library/furniture/DCH/DCH-UPH-CLS-043/DCH-UPH-CLS-043_web.glb",
+   "plan_svg": "library/furniture/DCH/DCH-UPH-CLS-043/DCH-UPH-CLS-043_plan.svg",
+   "ifc": "library/furniture/DCH/DCH-UPH-CLS-043/DCH-UPH-CLS-043.ifc",
+   "thumb": "library/furniture/DCH/DCH-UPH-CLS-043/DCH-UPH-CLS-043_thumb.png",
+   "textures": "library/furniture/DCH/DCH-UPH-CLS-043/textures/"
+  },
+  "web_glb_bytes": 359936,
+  "tris_full": 22013,
+  "tris_web": 22013,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Scanned/pro-modelled (Poly Haven). Button-tufted dark leather dining/vanity chair. Photo-real.",
+  "status": "approved"
+ },
+ {
+  "code": "STB-PED-CLS-038",
+  "type": "side_table",
+  "section": "furniture",
+  "form_family": "CLS",
+  "name_en": "Tall pedestal plant stand, dark wood",
+  "name_ar": "حامل نباتات طويل من الخشب الداكن",
+  "styles": [
+   "modern_classic",
+   "warm_contemporary"
+  ],
+  "rooms": [
+   "master_bedroom",
+   "living",
+   "entrance"
+  ],
+  "width_m": 0.384,
+  "depth_m": 0.384,
+  "height_m": 0.761,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.0,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "wood": [
+    "original"
+   ]
+  },
+  "default_materials": {
+   "wood": "original"
+  },
+  "price_tier": "economy",
+  "price_sar": 420,
+  "price_estimated": true,
+  "spec_en": "Pedestal stand diameter 384 mm, height 761 mm: dark-stained solid wood, round top, splayed legs with lower shelf.",
+  "spec_ar": "حامل بقطر 384 مم وارتفاع 761 مم: خشب صلب مصبوغ داكن، سطح دائري، أرجل مائلة ورف سفلي.",
+  "source": "Poly Haven: Side Table Tall 01 (side_table_tall_01)",
+  "source_url": "https://polyhaven.com/a/side_table_tall_01",
+  "author": "James Ray Cock",
+  "licence": "CC0 1.0 Universal (public domain dedication)",
+  "licence_url": "https://polyhaven.com/license",
+  "files": {
+   "blend": "library/furniture/STB/STB-PED-CLS-038/STB-PED-CLS-038.blend",
+   "glb": "library/furniture/STB/STB-PED-CLS-038/STB-PED-CLS-038.glb",
+   "web_glb": "library/furniture/STB/STB-PED-CLS-038/STB-PED-CLS-038_web.glb",
+   "plan_svg": "library/furniture/STB/STB-PED-CLS-038/STB-PED-CLS-038_plan.svg",
+   "ifc": "library/furniture/STB/STB-PED-CLS-038/STB-PED-CLS-038.ifc",
+   "thumb": "library/furniture/STB/STB-PED-CLS-038/STB-PED-CLS-038_thumb.png",
+   "textures": "library/furniture/STB/STB-PED-CLS-038/textures/"
+  },
+  "web_glb_bytes": 492904,
+  "tris_full": 6408,
+  "tris_web": 6408,
+  "qa_pass": true,
+  "qa_review_flags": [
+   "height 0.761 m outside typical 0.4-0.7 m"
+  ],
+  "qa_failed_checks": [],
+  "photoreal_review": "Scanned/pro-modelled (Poly Haven). Tall round pedestal / plant stand in dark wood. Photo-real; it is 0.76 m tall, so it is a plant stand rather than a bedside table (flagged for that).",
+  "status": "needs_review"
+ },
+ {
+  "code": "VAS-CER-STR-011",
+  "type": "vase",
+  "section": "decor",
+  "form_family": "STR",
+  "name_en": "Tall square stoneware vase, 41 cm",
+  "name_ar": "مزهرية خزفية مربعة طويلة 41 سم",
+  "styles": [
+   "warm_contemporary",
+   "modern",
+   "scandinavian"
+  ],
+  "rooms": [
+   "master_bedroom",
+   "living",
+   "entrance"
+  ],
+  "width_m": 0.112,
+  "depth_m": 0.112,
+  "height_m": 0.414,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.0,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "body": [
+    "original"
+   ]
+  },
+  "default_materials": {
+   "body": "original"
+  },
+  "price_tier": "economy",
+  "price_sar": 180,
+  "price_estimated": true,
+  "spec_en": "Tapered square vase 112 x 112 x 414 mm, matt white stoneware.",
+  "spec_ar": "مزهرية مربعة مستدقة 112 × 112 × 414 مم من الخزف الأبيض المطفي.",
+  "source": "Poly Haven: Ceramic Vase 03 (ceramic_vase_03)",
+  "source_url": "https://polyhaven.com/a/ceramic_vase_03",
+  "author": "James Ray Cock",
+  "licence": "CC0 1.0 Universal (public domain dedication)",
+  "licence_url": "https://polyhaven.com/license",
+  "files": {
+   "blend": "library/decor/VAS/VAS-CER-STR-011/VAS-CER-STR-011.blend",
+   "glb": "library/decor/VAS/VAS-CER-STR-011/VAS-CER-STR-011.glb",
+   "web_glb": "library/decor/VAS/VAS-CER-STR-011/VAS-CER-STR-011_web.glb",
+   "plan_svg": "library/decor/VAS/VAS-CER-STR-011/VAS-CER-STR-011_plan.svg",
+   "ifc": "library/decor/VAS/VAS-CER-STR-011/VAS-CER-STR-011.ifc",
+   "thumb": "library/decor/VAS/VAS-CER-STR-011/VAS-CER-STR-011_thumb.png",
+   "textures": "library/decor/VAS/VAS-CER-STR-011/textures/"
+  },
+  "web_glb_bytes": 678900,
+  "tris_full": 11136,
+  "tris_web": 11136,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Scanned/pro-modelled (Poly Haven). Tall square white ceramic vase. Photo-real.",
+  "status": "approved"
+ },
+ {
+  "code": "VAS-CER-CRV-018",
+  "type": "vase",
+  "section": "decor",
+  "form_family": "CRV",
+  "name_en": "White jug vase with handle, 34 cm",
+  "name_ar": "مزهرية بيضاء على شكل إبريق بمقبض 34 سم",
+  "styles": [
+   "warm_contemporary",
+   "scandinavian",
+   "bohemian"
+  ],
+  "rooms": [
+   "master_bedroom",
+   "living",
+   "dining"
+  ],
+  "width_m": 0.181,
+  "depth_m": 0.181,
+  "height_m": 0.342,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.0,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "body": [
+    "original"
+   ]
+  },
+  "default_materials": {
+   "body": "original"
+  },
+  "price_tier": "economy",
+  "price_sar": 210,
+  "price_estimated": true,
+  "spec_en": "Jug vase 181 mm diameter, height 342 mm, textured white glaze.",
+  "spec_ar": "مزهرية إبريق بقطر 181 مم وارتفاع 342 مم، طلاء زجاجي أبيض بملمس.",
+  "source": "Poly Haven: Ceramic Vase 04 (ceramic_vase_04)",
+  "source_url": "https://polyhaven.com/a/ceramic_vase_04",
+  "author": "James Ray Cock",
+  "licence": "CC0 1.0 Universal (public domain dedication)",
+  "licence_url": "https://polyhaven.com/license",
+  "files": {
+   "blend": "library/decor/VAS/VAS-CER-CRV-018/VAS-CER-CRV-018.blend",
+   "glb": "library/decor/VAS/VAS-CER-CRV-018/VAS-CER-CRV-018.glb",
+   "web_glb": "library/decor/VAS/VAS-CER-CRV-018/VAS-CER-CRV-018_web.glb",
+   "plan_svg": "library/decor/VAS/VAS-CER-CRV-018/VAS-CER-CRV-018_plan.svg",
+   "ifc": "library/decor/VAS/VAS-CER-CRV-018/VAS-CER-CRV-018.ifc",
+   "thumb": "library/decor/VAS/VAS-CER-CRV-018/VAS-CER-CRV-018_thumb.png",
+   "textures": "library/decor/VAS/VAS-CER-CRV-018/textures/"
+  },
+  "web_glb_bytes": 540132,
+  "tris_full": 9000,
+  "tris_web": 9000,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Scanned/pro-modelled (Poly Haven). White ceramic jug vase. Photo-real.",
+  "status": "approved"
+ },
+ {
+  "code": "BWL-WOD-CRV-013",
+  "type": "bowl",
+  "section": "decor",
+  "form_family": "CRV",
+  "name_en": "Small rustic wooden bowl, 13 cm",
+  "name_ar": "وعاء خشبي صغير ريفي 13 سم",
+  "styles": [
+   "warm_contemporary",
+   "bohemian"
+  ],
+  "rooms": [
+   "master_bedroom",
+   "living",
+   "entrance"
+  ],
+  "width_m": 0.131,
+  "depth_m": 0.124,
+  "height_m": 0.073,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.0,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "wood": [
+    "original"
+   ]
+  },
+  "default_materials": {
+   "wood": "original"
+  },
+  "price_tier": "economy",
+  "price_sar": 85,
+  "price_estimated": true,
+  "spec_en": "Hand-carved wooden catch-all bowl 131 x 125 x 73 mm, oiled finish.",
+  "spec_ar": "وعاء خشبي محفور يدويًا 131 × 125 × 73 مم بتشطيب زيتي.",
+  "source": "Poly Haven: Wooden Bowl 02 (wooden_bowl_02)",
+  "source_url": "https://polyhaven.com/a/wooden_bowl_02",
+  "author": "Kuutti Siitonen",
+  "licence": "CC0 1.0 Universal (public domain dedication)",
+  "licence_url": "https://polyhaven.com/license",
+  "files": {
+   "blend": "library/decor/BWL/BWL-WOD-CRV-013/BWL-WOD-CRV-013.blend",
+   "glb": "library/decor/BWL/BWL-WOD-CRV-013/BWL-WOD-CRV-013.glb",
+   "web_glb": "library/decor/BWL/BWL-WOD-CRV-013/BWL-WOD-CRV-013_web.glb",
+   "plan_svg": "library/decor/BWL/BWL-WOD-CRV-013/BWL-WOD-CRV-013_plan.svg",
+   "ifc": "library/decor/BWL/BWL-WOD-CRV-013/BWL-WOD-CRV-013.ifc",
+   "thumb": "library/decor/BWL/BWL-WOD-CRV-013/BWL-WOD-CRV-013_thumb.png",
+   "textures": "library/decor/BWL/BWL-WOD-CRV-013/textures/"
+  },
+  "web_glb_bytes": 632956,
+  "tris_full": 4666,
+  "tris_web": 4666,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Scanned/pro-modelled (Poly Haven). Small turned wooden bowl. Photo-real.",
+  "status": "approved"
+ },
+ {
+  "code": "BSK-WCK-STR-038",
+  "type": "basket",
+  "section": "decor",
+  "form_family": "STR",
+  "name_en": "Rectangular woven wicker tray basket, 38 cm",
+  "name_ar": "سلة خوص منسوجة مستطيلة 38 سم",
+  "styles": [
+   "warm_contemporary",
+   "bohemian",
+   "scandinavian"
+  ],
+  "rooms": [
+   "master_bedroom",
+   "living",
+   "children_bedroom"
+  ],
+  "width_m": 0.383,
+  "depth_m": 0.295,
+  "height_m": 0.117,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.0,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "rattan": [
+    "original"
+   ]
+  },
+  "default_materials": {
+   "rattan": "original"
+  },
+  "price_tier": "economy",
+  "price_sar": 120,
+  "price_estimated": true,
+  "spec_en": "Woven wicker basket 383 x 295 x 117 mm, natural.",
+  "spec_ar": "سلة خوص منسوجة 383 × 295 × 117 مم بلون طبيعي.",
+  "source": "Poly Haven: Wicker Basket 01 (wicker_basket_01)",
+  "source_url": "https://polyhaven.com/a/wicker_basket_01",
+  "author": "Kuutti Siitonen",
+  "licence": "CC0 1.0 Universal (public domain dedication)",
+  "licence_url": "https://polyhaven.com/license",
+  "files": {
+   "blend": "library/decor/BSK/BSK-WCK-STR-038/BSK-WCK-STR-038.blend",
+   "glb": "library/decor/BSK/BSK-WCK-STR-038/BSK-WCK-STR-038.glb",
+   "web_glb": "library/decor/BSK/BSK-WCK-STR-038/BSK-WCK-STR-038_web.glb",
+   "plan_svg": "library/decor/BSK/BSK-WCK-STR-038/BSK-WCK-STR-038_plan.svg",
+   "ifc": "library/decor/BSK/BSK-WCK-STR-038/BSK-WCK-STR-038.ifc",
+   "thumb": "library/decor/BSK/BSK-WCK-STR-038/BSK-WCK-STR-038_thumb.png",
+   "textures": "library/decor/BSK/BSK-WCK-STR-038/textures/"
+  },
+  "web_glb_bytes": 531872,
+  "tris_full": 22276,
+  "tris_web": 22276,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Scanned/pro-modelled (Poly Haven). Rectangular wicker basket. Photo-real.",
+  "status": "approved"
+ },
+ {
+  "code": "CDL-WOD-CLS-010",
+  "type": "candleholder",
+  "section": "decor",
+  "form_family": "CLS",
+  "name_en": "Turned wooden candlestick with candle, 22 cm",
+  "name_ar": "شمعدان خشبي مخروط مع شمعة 22 سم",
+  "styles": [
+   "warm_contemporary",
+   "bohemian"
+  ],
+  "rooms": [
+   "master_bedroom",
+   "living",
+   "dining"
+  ],
+  "width_m": 0.097,
+  "depth_m": 0.099,
+  "height_m": 0.22,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.0,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "wood": [
+    "original"
+   ]
+  },
+  "default_materials": {
+   "wood": "original"
+  },
+  "price_tier": "economy",
+  "price_sar": 95,
+  "price_estimated": true,
+  "spec_en": "Turned wooden candlestick, base 97 mm, height 220 mm including pillar candle.",
+  "spec_ar": "شمعدان خشبي مخروط بقاعدة 97 مم وارتفاع 220 مم مع شمعة عمودية.",
+  "source": "Poly Haven: Wooden Candlestick (wooden_candlestick)",
+  "source_url": "https://polyhaven.com/a/wooden_candlestick",
+  "author": "Josh Dean",
+  "licence": "CC0 1.0 Universal (public domain dedication)",
+  "licence_url": "https://polyhaven.com/license",
+  "files": {
+   "blend": "library/decor/CDL/CDL-WOD-CLS-010/CDL-WOD-CLS-010.blend",
+   "glb": "library/decor/CDL/CDL-WOD-CLS-010/CDL-WOD-CLS-010.glb",
+   "web_glb": "library/decor/CDL/CDL-WOD-CLS-010/CDL-WOD-CLS-010_web.glb",
+   "plan_svg": "library/decor/CDL/CDL-WOD-CLS-010/CDL-WOD-CLS-010_plan.svg",
+   "ifc": "library/decor/CDL/CDL-WOD-CLS-010/CDL-WOD-CLS-010.ifc",
+   "thumb": "library/decor/CDL/CDL-WOD-CLS-010/CDL-WOD-CLS-010_thumb.png",
+   "textures": "library/decor/CDL/CDL-WOD-CLS-010/textures/"
+  },
+  "web_glb_bytes": 731740,
+  "tris_full": 212992,
+  "tris_web": 99999,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Scanned/pro-modelled (Poly Haven). Turned wooden candlestick with pillar candle. Photo-real.",
+  "status": "approved"
+ },
+ {
+  "code": "FRM-STD-STR-020",
+  "type": "photo_frame",
+  "section": "decor",
+  "form_family": "STR",
+  "name_en": "Black standing photo frame, A5",
+  "name_ar": "برواز صور قائم أسود مقاس A5",
+  "styles": [
+   "warm_contemporary",
+   "modern",
+   "scandinavian"
+  ],
+  "rooms": [
+   "master_bedroom",
+   "living",
+   "home_office"
+  ],
+  "width_m": 0.201,
+  "depth_m": 0.1,
+  "height_m": 0.25,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.0,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "frame": [
+    "original"
+   ],
+   "glass": [
+    "original"
+   ],
+   "panel": [
+    "original"
+   ]
+  },
+  "default_materials": {
+   "frame": "original",
+   "glass": "original",
+   "panel": "original"
+  },
+  "price_tier": "economy",
+  "price_sar": 75,
+  "price_estimated": true,
+  "spec_en": "Standing photo frame 201 x 250 mm, black wood moulding, white mount, glass front, easel back. Print shown is a placeholder.",
+  "spec_ar": "برواز صور قائم 201 × 250 مم، إطار خشبي أسود، حافة بيضاء، زجاج أمامي، وحامل خلفي. الصورة المعروضة مثال فقط.",
+  "source": "Poly Haven: Standing Picture Frame 01 (standing_picture_frame_01)",
+  "source_url": "https://polyhaven.com/a/standing_picture_frame_01",
+  "author": "James Ray Cock",
+  "licence": "CC0 1.0 Universal (public domain dedication)",
+  "licence_url": "https://polyhaven.com/license",
+  "files": {
+   "blend": "library/decor/FRM/FRM-STD-STR-020/FRM-STD-STR-020.blend",
+   "glb": "library/decor/FRM/FRM-STD-STR-020/FRM-STD-STR-020.glb",
+   "web_glb": "library/decor/FRM/FRM-STD-STR-020/FRM-STD-STR-020_web.glb",
+   "plan_svg": "library/decor/FRM/FRM-STD-STR-020/FRM-STD-STR-020_plan.svg",
+   "ifc": "library/decor/FRM/FRM-STD-STR-020/FRM-STD-STR-020.ifc",
+   "thumb": "library/decor/FRM/FRM-STD-STR-020/FRM-STD-STR-020_thumb.png",
+   "textures": "library/decor/FRM/FRM-STD-STR-020/textures/"
+  },
+  "web_glb_bytes": 382844,
+  "tris_full": 1634,
+  "tris_web": 1634,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Scanned/pro-modelled (Poly Haven). Black standing photo frame with mount; glass replaced with library clear glass (source glass imported opaque). Photo-real; the photo is a placeholder.",
+  "status": "approved"
+ },
+ {
+  "code": "FRM-STD-STR-022",
+  "type": "photo_frame",
+  "section": "decor",
+  "form_family": "STR",
+  "name_en": "White-washed standing photo frame, A5",
+  "name_ar": "برواز صور قائم بلون أبيض مطفي مقاس A5",
+  "styles": [
+   "warm_contemporary",
+   "scandinavian"
+  ],
+  "rooms": [
+   "master_bedroom",
+   "living"
+  ],
+  "width_m": 0.217,
+  "depth_m": 0.102,
+  "height_m": 0.266,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.0,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "frame": [
+    "original"
+   ],
+   "glass": [
+    "original"
+   ],
+   "panel": [
+    "original"
+   ]
+  },
+  "default_materials": {
+   "frame": "original",
+   "glass": "original",
+   "panel": "original"
+  },
+  "price_tier": "economy",
+  "price_sar": 75,
+  "price_estimated": true,
+  "spec_en": "Standing photo frame 217 x 266 mm, white-washed wood moulding, glass front, easel back, off-white linen mount board. Photo not included.",
+  "spec_ar": "برواز صور قائم 217 × 266 مم، إطار خشبي أبيض مطفي، زجاج أمامي، وحامل خلفي، ولوح خلفي من الكتان الأبيض. الصورة غير مشمولة.",
+  "source": "Poly Haven: Standing Picture Frame 02 (standing_picture_frame_02)",
+  "source_url": "https://polyhaven.com/a/standing_picture_frame_02",
+  "author": "James Ray Cock",
+  "licence": "CC0 1.0 Universal (public domain dedication)",
+  "licence_url": "https://polyhaven.com/license",
+  "files": {
+   "blend": "library/decor/FRM/FRM-STD-STR-022/FRM-STD-STR-022.blend",
+   "glb": "library/decor/FRM/FRM-STD-STR-022/FRM-STD-STR-022.glb",
+   "web_glb": "library/decor/FRM/FRM-STD-STR-022/FRM-STD-STR-022_web.glb",
+   "plan_svg": "library/decor/FRM/FRM-STD-STR-022/FRM-STD-STR-022_plan.svg",
+   "ifc": "library/decor/FRM/FRM-STD-STR-022/FRM-STD-STR-022.ifc",
+   "thumb": "library/decor/FRM/FRM-STD-STR-022/FRM-STD-STR-022_thumb.png",
+   "textures": "library/decor/FRM/FRM-STD-STR-022/textures/"
+  },
+  "web_glb_bytes": 889712,
+  "tris_full": 2986,
+  "tris_web": 2986,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Scanned/pro-modelled (Poly Haven). White-washed standing frame; clear library glass and an off-white linen mount board (the source print had no normal map). Photo-real; sold empty.",
+  "status": "approved"
+ },
+ {
+  "code": "FRM-HNG-STR-059",
+  "type": "wall_art",
+  "section": "decor",
+  "form_family": "STR",
+  "name_en": "Wall frame, black, 59 x 84 (A1)",
+  "name_ar": "إطار جداري أسود 59 × 84 (A1)",
+  "styles": [
+   "warm_contemporary",
+   "modern"
+  ],
+  "rooms": [
+   "master_bedroom",
+   "living",
+   "home_office"
+  ],
+  "width_m": 0.594,
+  "depth_m": 0.016,
+  "height_m": 0.841,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.0,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "frame": [
+    "original"
+   ],
+   "glass": [
+    "original"
+   ],
+   "panel": [
+    "original"
+   ]
+  },
+  "default_materials": {
+   "frame": "original",
+   "glass": "original",
+   "panel": "original"
+  },
+  "price_tier": "economy",
+  "price_sar": 280,
+  "price_estimated": true,
+  "spec_en": "Wall frame 594 x 841 mm (A1), slim black moulding, glazed, off-white linen mount board. Artwork not included.",
+  "spec_ar": "إطار جداري 594 × 841 مم (A1)، إطار أسود رفيع مع زجاج ولوح خلفي من الكتان الأبيض. العمل الفني غير مشمول.",
+  "source": "Poly Haven: Hanging Picture Frame 01 (hanging_picture_frame_01)",
+  "source_url": "https://polyhaven.com/a/hanging_picture_frame_01",
+  "author": "James Ray Cock",
+  "licence": "CC0 1.0 Universal (public domain dedication)",
+  "licence_url": "https://polyhaven.com/license",
+  "files": {
+   "blend": "library/decor/FRM/FRM-HNG-STR-059/FRM-HNG-STR-059.blend",
+   "glb": "library/decor/FRM/FRM-HNG-STR-059/FRM-HNG-STR-059.glb",
+   "web_glb": "library/decor/FRM/FRM-HNG-STR-059/FRM-HNG-STR-059_web.glb",
+   "plan_svg": "library/decor/FRM/FRM-HNG-STR-059/FRM-HNG-STR-059_plan.svg",
+   "ifc": "library/decor/FRM/FRM-HNG-STR-059/FRM-HNG-STR-059.ifc",
+   "thumb": "library/decor/FRM/FRM-HNG-STR-059/FRM-HNG-STR-059_thumb.png",
+   "textures": "library/decor/FRM/FRM-HNG-STR-059/textures/"
+  },
+  "web_glb_bytes": 823328,
+  "tris_full": 2586,
+  "tris_web": 2586,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Scanned/pro-modelled (Poly Haven). A1 slim black wall frame; clear library glass and linen mount board. Photo-real; sold empty.",
+  "status": "approved"
+ },
+ {
+  "code": "FRM-HNG-STR-075",
+  "type": "wall_art",
+  "section": "decor",
+  "form_family": "STR",
+  "name_en": "Framed photograph, white frame, 75 x 50",
+  "name_ar": "صورة فوتوغرافية مؤطرة بإطار أبيض 75 × 50",
+  "styles": [
+   "warm_contemporary",
+   "scandinavian"
+  ],
+  "rooms": [
+   "master_bedroom",
+   "living"
+  ],
+  "width_m": 0.752,
+  "depth_m": 0.033,
+  "height_m": 0.5,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.0,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "frame": [
+    "original"
+   ],
+   "glass": [
+    "original"
+   ],
+   "panel": [
+    "original"
+   ]
+  },
+  "default_materials": {
+   "frame": "original",
+   "glass": "original",
+   "panel": "original"
+  },
+  "price_tier": "economy",
+  "price_sar": 260,
+  "price_estimated": true,
+  "spec_en": "Wall frame 752 x 500 mm, white wood moulding, glazed. Print shown is a placeholder.",
+  "spec_ar": "إطار جداري 752 × 500 مم، إطار خشبي أبيض مع زجاج. الصورة المعروضة مثال فقط.",
+  "source": "Poly Haven: Hanging Picture Frame 02 (hanging_picture_frame_02)",
+  "source_url": "https://polyhaven.com/a/hanging_picture_frame_02",
+  "author": "James Ray Cock",
+  "licence": "CC0 1.0 Universal (public domain dedication)",
+  "licence_url": "https://polyhaven.com/license",
+  "files": {
+   "blend": "library/decor/FRM/FRM-HNG-STR-075/FRM-HNG-STR-075.blend",
+   "glb": "library/decor/FRM/FRM-HNG-STR-075/FRM-HNG-STR-075.glb",
+   "web_glb": "library/decor/FRM/FRM-HNG-STR-075/FRM-HNG-STR-075_web.glb",
+   "plan_svg": "library/decor/FRM/FRM-HNG-STR-075/FRM-HNG-STR-075_plan.svg",
+   "ifc": "library/decor/FRM/FRM-HNG-STR-075/FRM-HNG-STR-075.ifc",
+   "thumb": "library/decor/FRM/FRM-HNG-STR-075/FRM-HNG-STR-075_thumb.png",
+   "textures": "library/decor/FRM/FRM-HNG-STR-075/textures/"
+  },
+  "web_glb_bytes": 595460,
+  "tris_full": 3678,
+  "tris_web": 3678,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Scanned/pro-modelled (Poly Haven). White wall frame with photograph; clear library glass. Photo-real; the photo is a placeholder.",
+  "status": "approved"
+ },
+ {
+  "code": "DEC-CLK-CLS-013",
+  "type": "clock",
+  "section": "decor",
+  "form_family": "CLS",
+  "name_en": "Twin-bell alarm clock, sage green",
+  "name_ar": "ساعة منبه بجرسين، أخضر مريمي",
+  "styles": [
+   "warm_contemporary",
+   "scandinavian"
+  ],
+  "rooms": [
+   "master_bedroom",
+   "children_bedroom"
+  ],
+  "width_m": 0.132,
+  "depth_m": 0.067,
+  "height_m": 0.174,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.0,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "metal": [
+    "original"
+   ],
+   "glass": [
+    "original"
+   ]
+  },
+  "default_materials": {
+   "metal": "original",
+   "glass": "original"
+  },
+  "price_tier": "economy",
+  "price_sar": 110,
+  "price_estimated": true,
+  "spec_en": "Twin-bell alarm clock 132 x 67 x 174 mm, sage-green enamel case, chrome bells, quartz movement.",
+  "spec_ar": "ساعة منبه بجرسين 132 × 67 × 174 مم، جسم مطلي بالمينا بلون أخضر مريمي، أجراس كروم، وحركة كوارتز.",
+  "source": "Poly Haven: Alarm Clock 01 (alarm_clock_01)",
+  "source_url": "https://polyhaven.com/a/alarm_clock_01",
+  "author": "Yann Kervran, James Ray Cock",
+  "licence": "CC0 1.0 Universal (public domain dedication)",
+  "licence_url": "https://polyhaven.com/license",
+  "files": {
+   "blend": "library/decor/DEC/DEC-CLK-CLS-013/DEC-CLK-CLS-013.blend",
+   "glb": "library/decor/DEC/DEC-CLK-CLS-013/DEC-CLK-CLS-013.glb",
+   "web_glb": "library/decor/DEC/DEC-CLK-CLS-013/DEC-CLK-CLS-013_web.glb",
+   "plan_svg": "library/decor/DEC/DEC-CLK-CLS-013/DEC-CLK-CLS-013_plan.svg",
+   "ifc": "library/decor/DEC/DEC-CLK-CLS-013/DEC-CLK-CLS-013.ifc",
+   "thumb": "library/decor/DEC/DEC-CLK-CLS-013/DEC-CLK-CLS-013_thumb.png",
+   "textures": "library/decor/DEC/DEC-CLK-CLS-013/textures/"
+  },
+  "web_glb_bytes": 767888,
+  "tris_full": 8985,
+  "tris_web": 8985,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Scanned/pro-modelled (Poly Haven). Sage twin-bell alarm clock. Photo-real.",
+  "status": "approved"
+ },
+ {
+  "code": "SCU-ELP-CRV-011",
+  "type": "sculpture",
+  "section": "decor",
+  "form_family": "CRV",
+  "name_en": "Carved wooden elephant, small",
+  "name_ar": "فيل خشبي منحوت صغير",
+  "styles": [
+   "warm_contemporary",
+   "bohemian"
+  ],
+  "rooms": [
+   "master_bedroom",
+   "living",
+   "children_bedroom"
+  ],
+  "width_m": 0.109,
+  "depth_m": 0.058,
+  "height_m": 0.096,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.0,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "wood": [
+    "original"
+   ]
+  },
+  "default_materials": {
+   "wood": "original"
+  },
+  "price_tier": "economy",
+  "price_sar": 90,
+  "price_estimated": true,
+  "spec_en": "Hand-carved wooden elephant figure 109 x 58 x 96 mm.",
+  "spec_ar": "مجسم فيل خشبي منحوت يدويًا 109 × 58 × 96 مم.",
+  "source": "Poly Haven: Carved Wooden Elephant (carved_wooden_elephant)",
+  "source_url": "https://polyhaven.com/a/carved_wooden_elephant",
+  "author": "Greg Zaal",
+  "licence": "CC0 1.0 Universal (public domain dedication)",
+  "licence_url": "https://polyhaven.com/license",
+  "files": {
+   "blend": "library/decor/SCU/SCU-ELP-CRV-011/SCU-ELP-CRV-011.blend",
+   "glb": "library/decor/SCU/SCU-ELP-CRV-011/SCU-ELP-CRV-011.glb",
+   "web_glb": "library/decor/SCU/SCU-ELP-CRV-011/SCU-ELP-CRV-011_web.glb",
+   "plan_svg": "library/decor/SCU/SCU-ELP-CRV-011/SCU-ELP-CRV-011_plan.svg",
+   "ifc": "library/decor/SCU/SCU-ELP-CRV-011/SCU-ELP-CRV-011.ifc",
+   "thumb": "library/decor/SCU/SCU-ELP-CRV-011/SCU-ELP-CRV-011_thumb.png",
+   "textures": "library/decor/SCU/SCU-ELP-CRV-011/textures/"
+  },
+  "web_glb_bytes": 450944,
+  "tris_full": 2752,
+  "tris_web": 2752,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Scanned/pro-modelled (Poly Haven). Carved wooden elephant. Photo-real.",
+  "status": "approved"
+ },
+ {
+  "code": "DEC-SHL-CRV-014",
+  "type": "decor_object",
+  "section": "decor",
+  "form_family": "CRV",
+  "name_en": "Natural conch shell (lambis)",
+  "name_ar": "صدفة بحرية طبيعية (لامبيس)",
+  "styles": [
+   "warm_contemporary",
+   "bohemian"
+  ],
+  "rooms": [
+   "master_bedroom",
+   "living",
+   "entrance"
+  ],
+  "width_m": 0.14,
+  "depth_m": 0.074,
+  "height_m": 0.046,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.0,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "body": [
+    "original"
+   ]
+  },
+  "default_materials": {
+   "body": "original"
+  },
+  "price_tier": "economy",
+  "price_sar": 120,
+  "price_estimated": true,
+  "spec_en": "Spider-conch shell 139 x 75 x 47 mm, decorative object.",
+  "spec_ar": "صدفة بحرية 139 × 75 × 47 مم، قطعة ديكور.",
+  "source": "Poly Haven: Lambis Shell (lambis_shell)",
+  "source_url": "https://polyhaven.com/a/lambis_shell",
+  "author": "Kuutti Siitonen",
+  "licence": "CC0 1.0 Universal (public domain dedication)",
+  "licence_url": "https://polyhaven.com/license",
+  "files": {
+   "blend": "library/decor/DEC/DEC-SHL-CRV-014/DEC-SHL-CRV-014.blend",
+   "glb": "library/decor/DEC/DEC-SHL-CRV-014/DEC-SHL-CRV-014.glb",
+   "web_glb": "library/decor/DEC/DEC-SHL-CRV-014/DEC-SHL-CRV-014_web.glb",
+   "plan_svg": "library/decor/DEC/DEC-SHL-CRV-014/DEC-SHL-CRV-014_plan.svg",
+   "ifc": "library/decor/DEC/DEC-SHL-CRV-014/DEC-SHL-CRV-014.ifc",
+   "thumb": "library/decor/DEC/DEC-SHL-CRV-014/DEC-SHL-CRV-014_thumb.png",
+   "textures": "library/decor/DEC/DEC-SHL-CRV-014/textures/"
+  },
+  "web_glb_bytes": 889364,
+  "tris_full": 12498,
+  "tris_web": 12498,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Scanned/pro-modelled (Poly Haven). Spider conch shell. Photo-real.",
+  "status": "approved"
+ },
+ {
+  "code": "PLT-POT-CRV-027",
+  "type": "planter",
+  "section": "decor",
+  "form_family": "CRV",
+  "name_en": "Terracotta clay planter, 27 cm",
+  "name_ar": "أصيص من الفخار 27 سم",
+  "styles": [
+   "warm_contemporary",
+   "bohemian",
+   "scandinavian"
+  ],
+  "rooms": [
+   "master_bedroom",
+   "living",
+   "entrance"
+  ],
+  "width_m": 0.266,
+  "depth_m": 0.264,
+  "height_m": 0.222,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.0,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "pot": [
+    "original"
+   ]
+  },
+  "default_materials": {
+   "pot": "original"
+  },
+  "price_tier": "economy",
+  "price_sar": 95,
+  "price_estimated": true,
+  "spec_en": "Unglazed terracotta planter, diameter 266 mm, height 222 mm, drainage hole.",
+  "spec_ar": "أصيص فخار غير مطلي بقطر 266 مم وارتفاع 222 مم مع فتحة تصريف.",
+  "source": "Poly Haven: Planter Pot Clay (planter_pot_clay)",
+  "source_url": "https://polyhaven.com/a/planter_pot_clay",
+  "author": "Amal Kumar",
+  "licence": "CC0 1.0 Universal (public domain dedication)",
+  "licence_url": "https://polyhaven.com/license",
+  "files": {
+   "blend": "library/decor/PLT/PLT-POT-CRV-027/PLT-POT-CRV-027.blend",
+   "glb": "library/decor/PLT/PLT-POT-CRV-027/PLT-POT-CRV-027.glb",
+   "web_glb": "library/decor/PLT/PLT-POT-CRV-027/PLT-POT-CRV-027_web.glb",
+   "plan_svg": "library/decor/PLT/PLT-POT-CRV-027/PLT-POT-CRV-027_plan.svg",
+   "ifc": "library/decor/PLT/PLT-POT-CRV-027/PLT-POT-CRV-027.ifc",
+   "thumb": "library/decor/PLT/PLT-POT-CRV-027/PLT-POT-CRV-027_thumb.png",
+   "textures": "library/decor/PLT/PLT-POT-CRV-027/textures/"
+  },
+  "web_glb_bytes": 383540,
+  "tris_full": 3080,
+  "tris_web": 3080,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Scanned/pro-modelled (Poly Haven). Aged terracotta planter (empty). Photo-real.",
+  "status": "approved"
+ },
+ {
+  "code": "VAS-BRS-STR-008",
+  "type": "vase",
+  "section": "decor",
+  "form_family": "STR",
+  "name_en": "Small brass bud vase, 17 cm",
+  "name_ar": "مزهرية نحاسية صغيرة 17 سم",
+  "styles": [
+   "warm_contemporary",
+   "modern_arabic"
+  ],
+  "rooms": [
+   "master_bedroom",
+   "living",
+   "dining"
+  ],
+  "width_m": 0.082,
+  "depth_m": 0.061,
+  "height_m": 0.17,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.0,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "metal": [
+    "original"
+   ]
+  },
+  "default_materials": {
+   "metal": "original"
+  },
+  "price_tier": "economy",
+  "price_sar": 140,
+  "price_estimated": true,
+  "spec_en": "Brass bud vase 82 x 61 x 170 mm.",
+  "spec_ar": "مزهرية نحاسية صغيرة 82 × 61 × 170 مم.",
+  "source": "Poly Haven: Brass Vase 04 (brass_vase_04)",
+  "source_url": "https://polyhaven.com/a/brass_vase_04",
+  "author": "Rico Cilliers",
+  "licence": "CC0 1.0 Universal (public domain dedication)",
+  "licence_url": "https://polyhaven.com/license",
+  "files": {
+   "blend": "library/decor/VAS/VAS-BRS-STR-008/VAS-BRS-STR-008.blend",
+   "glb": "library/decor/VAS/VAS-BRS-STR-008/VAS-BRS-STR-008.glb",
+   "web_glb": "library/decor/VAS/VAS-BRS-STR-008/VAS-BRS-STR-008_web.glb",
+   "plan_svg": "library/decor/VAS/VAS-BRS-STR-008/VAS-BRS-STR-008_plan.svg",
+   "ifc": "library/decor/VAS/VAS-BRS-STR-008/VAS-BRS-STR-008.ifc",
+   "thumb": "library/decor/VAS/VAS-BRS-STR-008/VAS-BRS-STR-008_thumb.png",
+   "textures": "library/decor/VAS/VAS-BRS-STR-008/textures/"
+  },
+  "web_glb_bytes": 328144,
+  "tris_full": 2760,
+  "tris_web": 2760,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Scanned/pro-modelled (Poly Haven). Small brass bud vase with handle. Photo-real.",
+  "status": "approved"
  }
 ]

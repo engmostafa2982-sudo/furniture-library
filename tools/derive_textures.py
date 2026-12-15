@@ -22,6 +22,13 @@ SETS = {
     # terracotta: browner, less salmon
     "Fabric085Terracotta": {"src": "Fabric085", "color_mul": (0.86, 0.90, 0.76),
                             "note": "colour multiplied (0.86, 0.90, 0.76): browner, less saturated terracotta"},
+    # warm oat upholstery linen (bedroom headboards, benches)
+    "Fabric066Oat": {"src": "Fabric066", "color_target": (196, 180, 152), "color_contrast": 0.8,
+                     "note": "colour re-centred to warm oat sRGB (196,180,152), contrast x0.8"},
+    # white cotton-linen bedding
+    "Wood068Oak": {"src": "Wood068", "color_target": (178, 146, 112), "color_contrast": 1.3, "luma_only": True, "note": "re-toned from luminance to natural light oak sRGB (178,146,112), grain contrast x1.3 (smooth veneer grain for casegoods)"},
+    "Fabric066White": {"src": "Fabric066", "color_target": (230, 226, 216), "color_contrast": 0.45,
+                       "note": "colour re-centred to off-white sRGB (230,226,216), contrast x0.45 (bedding)"},
 }
 
 
@@ -44,7 +51,12 @@ for name, cfg in SETS.items():
                 a = a * np.array(cfg["color_mul"])
             else:
                 m = a.reshape(-1, 3).mean(0)
-                a = (a - m) * cfg.get("color_contrast", 1.0) + np.array(cfg["color_target"])
+                if cfg.get("luma_only"):   # keep the grain's light/dark detail, take hue from the target
+                    l = a @ np.array([0.299, 0.587, 0.114]); l = (l - l.mean())[..., None]
+                    t = np.array(cfg["color_target"], dtype=np.float64)
+                    a = t + l * cfg.get("color_contrast", 1.0) * (t / t.mean())
+                else:
+                    a = (a - m) * cfg.get("color_contrast", 1.0) + np.array(cfg["color_target"])
             save(a, out)
         elif mapname == "Roughness" and "rough_target" in cfg:
             a = load(f); m = a.mean()

@@ -1,0 +1,50 @@
+{
+ "code": "ARM-LNG-CRV-101",
+ "dims_m": [
+  1.0086,
+  1.1903,
+  1.1691
+ ],
+ "seat_height_m": 0.496,
+ "slots": [
+  "leather",
+  "frame",
+  "metal"
+ ],
+ "full_tris": 6148,
+ "web_tris": 6148,
+ "web_bytes": 566628,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "ARM-LNG-CRV-101_mid_century_lounge_chair_arm_2k.jpg",
+  "ARM-LNG-CRV-101_mid_century_lounge_chair_diff_2k.jpg",
+  "ARM-LNG-CRV-101_mid_century_lounge_chair_nor_gl_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Poly Haven: Mid Century Lounge Chair (mid_century_lounge_chair)",
+  "licence": "CC0 1.0 Universal (public domain dedication)",
+  "licence_url": "https://polyhaven.com/license",
+  "source_url": "https://polyhaven.com/a/mid_century_lounge_chair",
+  "author": "Kuutti Siitonen"
+ },
+ "files": {
+  "blend": "library/furniture/ARM/ARM-LNG-CRV-101/ARM-LNG-CRV-101.blend",
+  "glb": "library/furniture/ARM/ARM-LNG-CRV-101/ARM-LNG-CRV-101.glb",
+  "web_glb": "library/furniture/ARM/ARM-LNG-CRV-101/ARM-LNG-CRV-101_web.glb",
+  "plan_svg": "library/furniture/ARM/ARM-LNG-CRV-101/ARM-LNG-CRV-101_plan.svg",
+  "ifc": "library/furniture/ARM/ARM-LNG-CRV-101/ARM-LNG-CRV-101.ifc",
+  "thumb": "library/furniture/ARM/ARM-LNG-CRV-101/ARM-LNG-CRV-101_thumb.png",
+  "textures": "library/furniture/ARM/ARM-LNG-CRV-101/textures/"
+ },
+ "build_log": [
+  "   0.3s geometry ok dims=[1.0086, 1.1903, 1.1691] faces=6148 slots=['leather', 'frame', 'metal']",
+  "   0.4s seat height 0.496",
+  "   0.6s blend + full glb ok, textures=3",
+  "   2.3s plan svg ok",
+  "   2.5s ifc ok",
+  "  67.5s thumbnail ok",
+  "  69.0s web glb 0.57 MB, tex 1024px q82, tris 6148, draco=False"
+ ]
+}

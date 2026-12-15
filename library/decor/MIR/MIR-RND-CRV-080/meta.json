@@ -1,0 +1,52 @@
+{
+ "code": "MIR-RND-CRV-080",
+ "dims_m": [
+  0.8,
+  0.03,
+  0.8
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "metal",
+  "glass"
+ ],
+ "full_tris": 3064,
+ "web_tris": 3064,
+ "web_bytes": 358852,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "MIR-RND-CRV-080_Metal007Aged_Color_2k.jpg",
+  "MIR-RND-CRV-080_Metal007Aged_Metalness_2k.jpg",
+  "MIR-RND-CRV-080_Metal007Aged_NormalGL_2k.jpg",
+  "MIR-RND-CRV-080_Metal007Aged_Roughness_2k.jpg",
+  "MIR-RND-CRV-080_Mirror001_Color_2k.jpg",
+  "MIR-RND-CRV-080_Mirror001_NormalGL_2k.jpg",
+  "MIR-RND-CRV-080_Mirror001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/bedroom.py, mirror_round)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/decor/MIR/MIR-RND-CRV-080/MIR-RND-CRV-080.blend",
+  "glb": "library/decor/MIR/MIR-RND-CRV-080/MIR-RND-CRV-080.glb",
+  "web_glb": "library/decor/MIR/MIR-RND-CRV-080/MIR-RND-CRV-080_web.glb",
+  "plan_svg": "library/decor/MIR/MIR-RND-CRV-080/MIR-RND-CRV-080_plan.svg",
+  "ifc": "library/decor/MIR/MIR-RND-CRV-080/MIR-RND-CRV-080.ifc",
+  "thumb": "library/decor/MIR/MIR-RND-CRV-080/MIR-RND-CRV-080_thumb.png",
+  "textures": "library/decor/MIR/MIR-RND-CRV-080/textures/"
+ },
+ "build_log": [
+  "   0.1s geometry ok dims=[0.8, 0.03, 0.8] faces=2040 slots=['metal', 'glass']",
+  "   0.1s seat height None",
+  "   0.6s blend + full glb ok, textures=7",
+  "   1.1s plan svg ok",
+  "   1.3s ifc ok",
+  "  65.8s thumbnail ok",
+  "  66.7s web glb 0.36 MB, tex 1024px q82, tris 3064, draco=False"
+ ]
+}

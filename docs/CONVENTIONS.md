@@ -8,7 +8,7 @@ These rules are enforced by `tools/qa_check.py`; an item that breaks any of them
 
 | Part | Meaning | Examples |
 |---|---|---|
-| TYPE | 3 letters, item type | SOF sofa, ARM armchair, POF pouf/ottoman, CTB coffee table, STB side table, TVU TV unit, BKC bookcase, CNS console, MJL majlis seating, BED bed, NST nightstand, WRD wardrobe, DRS dresser, DTB dining table, DCH dining chair, SBD sideboard, DSK desk, TCH task chair, SCR folding screen; lighting PND pendant, FLP floor lamp, TLP table lamp, WSC wall sconce, LNT lantern; textiles RUG rug, CUS cushion, CUR curtain; decor VAS vase, BWL bowl/plate, BSK basket, MIR mirror, PLT plant, SCU sculpture, BKS books, CDL candleholder, ART wall art, DEC other decor (mabkhara, dallah, jar) |
+| TYPE | 3 letters, item type | SOF sofa, ARM armchair, POF pouf/ottoman, CTB coffee table, STB side table, TVU TV unit, BKC bookcase, CNS console, MJL majlis seating, BED bed, NST nightstand, WRD wardrobe, DRS dresser, DTB dining table, DCH dining chair, SBD sideboard, DSK desk, TCH task chair, SCR folding screen, BEN bench, VNT vanity/dressing table, SHF wall shelf; lighting PND pendant, FLP floor lamp, TLP table lamp, WSC wall sconce, LNT lantern, CLG ceiling flush light; textiles RUG rug, CUS cushion, CUR curtain; decor VAS vase, BWL bowl/plate, BSK basket, MIR mirror, PLT plant, SCU sculpture, BKS books, CDL candleholder, ART wall art, FRM picture frame, DEC other decor (mabkhara, dallah, jar) |
 | VARIANT | seats, shape or sub-type | 2 / 3 / L (corner), RND / REC / SQR, STD / LNG (lounge), LOW, CUB (cube), ARC arched, MSH mashrabiya lattice, OCT octagonal, TRY tray, LNT lantern, SAD Sadu, FLR floor, TBL tabletop, GEO geometric |
 | FAMILY | form family | STR straight-lined, CRV curved & soft, CLS classic with detail, ARB low Arabic |
 | WIDTH | overall width in cm (X) | 230 |
@@ -42,7 +42,7 @@ reports/qa/<CODE>.json  every check with pass/fail and detail
 ## Material slots
 
 * Material names are `<CODE>__<slot>`, e.g. `SOF-3-STR-230__cushion`. To find the slot, split on `__`.
-* Slot vocabulary: `fabric, cushion, leather, frame, legs, top, body, door, drawer, base, metal, glass, marble, stone, wood, panel, handle, bin, shade, bulb, rattan, fill, foliage, pot, soil`.
+* Slot vocabulary: `fabric, cushion, leather, frame, legs, top, body, door, drawer, base, metal, glass, marble, stone, wood, panel, handle, bin, shade, bulb, rattan, fill, foliage, pot, soil, bedding`.
   A builder may tag faces `_drop` (e.g. scanned candle flames); they are deleted before export.
 * Each item's slots, and the materials allowed on each, are listed in `catalogue/items.json` under `parts`.
   The value `original` means the item's own scanned textures, which can be tinted through baseColorFactor.

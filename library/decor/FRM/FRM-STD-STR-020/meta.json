@@ -1,0 +1,57 @@
+{
+ "code": "FRM-STD-STR-020",
+ "dims_m": [
+  0.2008,
+  0.1003,
+  0.2497
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "frame",
+  "glass",
+  "panel"
+ ],
+ "full_tris": 1634,
+ "web_tris": 1634,
+ "web_bytes": 382844,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "FRM-STD-STR-020_GlassClear001_Color_2k.jpg",
+  "FRM-STD-STR-020_GlassClear001_NormalGL_2k.jpg",
+  "FRM-STD-STR-020_GlassClear001_Roughness_2k.jpg",
+  "FRM-STD-STR-020_standing_picture_frame_01_arm_2k.jpg",
+  "FRM-STD-STR-020_standing_picture_frame_01_artwork_diff_2k.jpg",
+  "FRM-STD-STR-020_standing_picture_frame_01_artwork_nor_gl_2k.jpg",
+  "FRM-STD-STR-020_standing_picture_frame_01_artwork_rough_2k.jpg",
+  "FRM-STD-STR-020_standing_picture_frame_01_diff_2k.jpg",
+  "FRM-STD-STR-020_standing_picture_frame_01_nor_gl_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Poly Haven: Standing Picture Frame 01 (standing_picture_frame_01)",
+  "licence": "CC0 1.0 Universal (public domain dedication)",
+  "licence_url": "https://polyhaven.com/license",
+  "source_url": "https://polyhaven.com/a/standing_picture_frame_01",
+  "author": "James Ray Cock"
+ },
+ "files": {
+  "blend": "library/decor/FRM/FRM-STD-STR-020/FRM-STD-STR-020.blend",
+  "glb": "library/decor/FRM/FRM-STD-STR-020/FRM-STD-STR-020.glb",
+  "web_glb": "library/decor/FRM/FRM-STD-STR-020/FRM-STD-STR-020_web.glb",
+  "plan_svg": "library/decor/FRM/FRM-STD-STR-020/FRM-STD-STR-020_plan.svg",
+  "ifc": "library/decor/FRM/FRM-STD-STR-020/FRM-STD-STR-020.ifc",
+  "thumb": "library/decor/FRM/FRM-STD-STR-020/FRM-STD-STR-020_thumb.png",
+  "textures": "library/decor/FRM/FRM-STD-STR-020/textures/"
+ },
+ "build_log": [
+  "slot glass: library material MAT-GLS-CLR-001",
+  "   0.1s geometry ok dims=[0.2008, 0.1003, 0.2497] faces=1634 slots=['frame', 'glass', 'panel']",
+  "   0.1s seat height None",
+  "   0.5s blend + full glb ok, textures=9",
+  "   1.1s plan svg ok",
+  "   1.2s ifc ok",
+  " 189.2s thumbnail ok",
+  " 190.4s web glb 0.38 MB, tex 1024px q82, tris 1634, draco=False"
+ ]
+}

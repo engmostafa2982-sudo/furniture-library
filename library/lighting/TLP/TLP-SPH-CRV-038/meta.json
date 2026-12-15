@@ -1,0 +1,60 @@
+{
+ "code": "TLP-SPH-CRV-038",
+ "dims_m": [
+  0.38,
+  0.38,
+  0.562
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "base",
+  "metal",
+  "shade",
+  "bulb"
+ ],
+ "full_tris": 4200,
+ "web_tris": 4200,
+ "web_bytes": 932960,
+ "web_tex_px": 1024,
+ "web_draco": true,
+ "textures": [
+  "TLP-SPH-CRV-038_BulbWarm001_Color_2k.jpg",
+  "TLP-SPH-CRV-038_BulbWarm001_NormalGL_2k.jpg",
+  "TLP-SPH-CRV-038_BulbWarm001_Roughness_2k.jpg",
+  "TLP-SPH-CRV-038_Fabric066White_Color_2k.jpg",
+  "TLP-SPH-CRV-038_Fabric066White_NormalGL_2k.jpg",
+  "TLP-SPH-CRV-038_Fabric066White_Roughness_2k.jpg",
+  "TLP-SPH-CRV-038_Metal007Aged_Color_2k.jpg",
+  "TLP-SPH-CRV-038_Metal007Aged_Metalness_2k.jpg",
+  "TLP-SPH-CRV-038_Metal007Aged_NormalGL_2k.jpg",
+  "TLP-SPH-CRV-038_Metal007Aged_Roughness_2k.jpg",
+  "TLP-SPH-CRV-038_Travertine009Honed_Color_2k.jpg",
+  "TLP-SPH-CRV-038_Travertine009Honed_NormalGL_2k.jpg",
+  "TLP-SPH-CRV-038_Travertine009Honed_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/bedroom.py, table_lamp_sphere)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/lighting/TLP/TLP-SPH-CRV-038/TLP-SPH-CRV-038.blend",
+  "glb": "library/lighting/TLP/TLP-SPH-CRV-038/TLP-SPH-CRV-038.glb",
+  "web_glb": "library/lighting/TLP/TLP-SPH-CRV-038/TLP-SPH-CRV-038_web.glb",
+  "plan_svg": "library/lighting/TLP/TLP-SPH-CRV-038/TLP-SPH-CRV-038_plan.svg",
+  "ifc": "library/lighting/TLP/TLP-SPH-CRV-038/TLP-SPH-CRV-038.ifc",
+  "thumb": "library/lighting/TLP/TLP-SPH-CRV-038/TLP-SPH-CRV-038_thumb.png",
+  "textures": "library/lighting/TLP/TLP-SPH-CRV-038/textures/"
+ },
+ "build_log": [
+  "   0.1s geometry ok dims=[0.38, 0.38, 0.562] faces=2132 slots=['base', 'metal', 'shade', 'bulb']",
+  "   0.1s seat height None",
+  "   1.4s blend + full glb ok, textures=13",
+  "   2.8s plan svg ok",
+  "   3.0s ifc ok",
+  "  72.8s thumbnail ok",
+  "  77.3s web glb 0.93 MB, tex 1024px q80, tris 4200, draco=True"
+ ]
+}

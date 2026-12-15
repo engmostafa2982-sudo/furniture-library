@@ -1,0 +1,53 @@
+{
+ "code": "WRD-3DR-STR-150",
+ "dims_m": [
+  1.5,
+  0.652,
+  2.4
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "body",
+  "door",
+  "handle"
+ ],
+ "full_tris": 1872,
+ "web_tris": 1872,
+ "web_bytes": 483564,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "WRD-3DR-STR-150_Metal007Aged_Color_2k.jpg",
+  "WRD-3DR-STR-150_Metal007Aged_Metalness_2k.jpg",
+  "WRD-3DR-STR-150_Metal007Aged_NormalGL_2k.jpg",
+  "WRD-3DR-STR-150_Metal007Aged_Roughness_2k.jpg",
+  "WRD-3DR-STR-150_Wood068Oak_Color_2k.jpg",
+  "WRD-3DR-STR-150_Wood068Oak_NormalGL_2k.jpg",
+  "WRD-3DR-STR-150_Wood068Oak_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/bedroom.py, wardrobe_hinged)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/WRD/WRD-3DR-STR-150/WRD-3DR-STR-150.blend",
+  "glb": "library/furniture/WRD/WRD-3DR-STR-150/WRD-3DR-STR-150.glb",
+  "web_glb": "library/furniture/WRD/WRD-3DR-STR-150/WRD-3DR-STR-150_web.glb",
+  "plan_svg": "library/furniture/WRD/WRD-3DR-STR-150/WRD-3DR-STR-150_plan.svg",
+  "ifc": "library/furniture/WRD/WRD-3DR-STR-150/WRD-3DR-STR-150.ifc",
+  "thumb": "library/furniture/WRD/WRD-3DR-STR-150/WRD-3DR-STR-150_thumb.png",
+  "textures": "library/furniture/WRD/WRD-3DR-STR-150/textures/"
+ },
+ "build_log": [
+  "   0.1s geometry ok dims=[1.5, 0.652, 2.4] faces=900 slots=['body', 'door', 'handle']",
+  "   0.1s seat height None",
+  "   1.6s blend + full glb ok, textures=7",
+  "   2.6s plan svg ok",
+  "   2.8s ifc ok",
+  " 140.1s thumbnail ok",
+  " 142.0s web glb 0.48 MB, tex 1024px q82, tris 1872, draco=False"
+ ]
+}

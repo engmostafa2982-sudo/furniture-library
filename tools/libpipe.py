@@ -14,7 +14,7 @@ from bpy_extras import mesh_utils
 
 SLOTS = ["fabric", "cushion", "leather", "frame", "legs", "top", "body", "door", "drawer",
          "base", "metal", "glass", "marble", "stone", "wood", "panel", "handle", "bin",
-         "shade", "bulb", "rattan", "fill", "foliage", "pot", "soil"]
+         "shade", "bulb", "rattan", "fill", "foliage", "pot", "soil", "bedding"]
 SLOT_RE = re.compile(r"^(?P<code>[A-Z0-9\-]+)__(?P<slot>[a-z_]+)$")
 
 
@@ -302,3 +302,32 @@ def seat_height(ob, dims):
             ok, loc, *_ = ob.ray_cast(V((float(x), -D / 2 + D * f, 5.0)), V((0, 0, -1)))
             if ok: hs.append(loc.z)
     return round(float(np.median(hs)), 3) if hs else None
+
+
+def recompress_glb_images(path, quality=88):
+    """Re-encode every embedded JPEG/PNG image of a .glb as JPEG at `quality` (same pixel size)
+    and rewrite the binary chunk. Used only when a full GLB exceeds the storage file limit:
+    Blender passes source JPEGs through unchanged, so its own quality setting does not apply."""
+    import struct, io, json as _j
+    from PIL import Image
+    b = open(path, "rb").read()
+    jl = struct.unpack_from("<I", b, 12)[0]; g = _j.loads(b[20:20 + jl])
+    bo = 20 + jl; bl = struct.unpack_from("<I", b, bo)[0]; binb = b[bo + 8:bo + 8 + bl]
+    img_views = {im["bufferView"]: i for i, im in enumerate(g.get("images", [])) if "bufferView" in im}
+    out = bytearray(); views = g["bufferViews"]
+    for vi, v in enumerate(views):
+        data = binb[v.get("byteOffset", 0):v.get("byteOffset", 0) + v["byteLength"]]
+        if vi in img_views:
+            im = Image.open(io.BytesIO(data)); buf = io.BytesIO()
+            im.convert("RGB").save(buf, "JPEG", quality=quality, optimize=True); data = buf.getvalue()
+            g["images"][img_views[vi]]["mimeType"] = "image/jpeg"
+        while len(out) % 4: out.append(0)
+        v["byteOffset"] = len(out); v["byteLength"] = len(data); out += data
+    while len(out) % 4: out.append(0)
+    g["buffers"][0]["byteLength"] = len(out)
+    js = _j.dumps(g, separators=(",", ":")).encode()
+    js += b" " * ((4 - len(js) % 4) % 4)
+    total = 12 + 8 + len(js) + 8 + len(out)
+    with open(path, "wb") as f:
+        f.write(struct.pack("<III", 0x46546C67, 2, total)); f.write(struct.pack("<II", len(js), 0x4E4F534A)); f.write(js)
+        f.write(struct.pack("<II", len(out), 0x004E4942)); f.write(out)

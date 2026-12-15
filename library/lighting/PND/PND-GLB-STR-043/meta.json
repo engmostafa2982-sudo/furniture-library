@@ -1,0 +1,50 @@
+{
+ "code": "PND-GLB-STR-043",
+ "dims_m": [
+  0.4316,
+  0.4317,
+  0.9516
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "metal",
+  "glass",
+  "bulb"
+ ],
+ "full_tris": 5602,
+ "web_tris": 5602,
+ "web_bytes": 415100,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "PND-GLB-STR-043_modern_ceiling_lamp_01_arm_2k.jpg",
+  "PND-GLB-STR-043_modern_ceiling_lamp_01_diff_2k.jpg",
+  "PND-GLB-STR-043_modern_ceiling_lamp_01_nor_gl_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Poly Haven: Modern Ceiling Lamp 01 (modern_ceiling_lamp_01)",
+  "licence": "CC0 1.0 Universal (public domain dedication)",
+  "licence_url": "https://polyhaven.com/license",
+  "source_url": "https://polyhaven.com/a/modern_ceiling_lamp_01",
+  "author": "James Ray Cock"
+ },
+ "files": {
+  "blend": "library/lighting/PND/PND-GLB-STR-043/PND-GLB-STR-043.blend",
+  "glb": "library/lighting/PND/PND-GLB-STR-043/PND-GLB-STR-043.glb",
+  "web_glb": "library/lighting/PND/PND-GLB-STR-043/PND-GLB-STR-043_web.glb",
+  "plan_svg": "library/lighting/PND/PND-GLB-STR-043/PND-GLB-STR-043_plan.svg",
+  "ifc": "library/lighting/PND/PND-GLB-STR-043/PND-GLB-STR-043.ifc",
+  "thumb": "library/lighting/PND/PND-GLB-STR-043/PND-GLB-STR-043_thumb.png",
+  "textures": "library/lighting/PND/PND-GLB-STR-043/textures/"
+ },
+ "build_log": [
+  "   0.1s geometry ok dims=[0.4316, 0.4317, 0.9516] faces=5602 slots=['metal', 'glass', 'bulb']",
+  "   0.1s seat height None",
+  "   0.3s blend + full glb ok, textures=3",
+  "   1.8s plan svg ok",
+  "   1.9s ifc ok",
+  "  51.9s thumbnail ok",
+  "  53.7s web glb 0.42 MB, tex 1024px q82, tris 5602, draco=False"
+ ]
+}

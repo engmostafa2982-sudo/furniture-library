@@ -191,9 +191,10 @@ bpy.ops.outliner.orphans_purge(do_recursive=True)
 bpy.ops.wm.save_as_mainfile(filepath=os.path.join(OUT, f"{CODE}.blend"), relative_remap=True, compress=True)
 full_glb = os.path.join(OUT, f"{CODE}.glb")
 lp.export_glb(full_glb, ob, image_format="AUTO")
-if os.path.getsize(full_glb) > 45_000_000:      # storage limit 50 MB/file: re-encode maps as JPEG q95
-    lp.export_glb(full_glb, ob, image_format="JPEG", jpeg_quality=95)
-    log["steps"].append(f"full glb re-exported with JPEG q95 ({os.path.getsize(full_glb)/1e6:.1f} MB)")
+for q in (92, 88, 84):                           # storage limit 50 MiB/file: re-encode maps as JPEG (2K kept)
+    if os.path.getsize(full_glb) <= 45_000_000: break
+    lp.export_glb(full_glb, ob, image_format="AUTO"); lp.recompress_glb_images(full_glb, q)
+    log["steps"].append(f"full glb textures re-encoded JPEG q{q} ({os.path.getsize(full_glb)/1e6:.1f} MB)")
 step(f"blend + full glb ok, textures={len(tex_files)}")
 
 # ------------------------------------------------------------------ mesh arrays for svg / ifc

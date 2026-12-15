@@ -1,0 +1,52 @@
+{
+ "code": "WSC-RDG-STR-011",
+ "dims_m": [
+  0.17,
+  0.481,
+  0.195
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "metal",
+  "glass"
+ ],
+ "full_tris": 2268,
+ "web_tris": 2268,
+ "web_bytes": 308108,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "WSC-RDG-STR-011_GlassOpal001_Color_2k.jpg",
+  "WSC-RDG-STR-011_GlassOpal001_NormalGL_2k.jpg",
+  "WSC-RDG-STR-011_GlassOpal001_Roughness_2k.jpg",
+  "WSC-RDG-STR-011_Metal007Aged_Color_2k.jpg",
+  "WSC-RDG-STR-011_Metal007Aged_Metalness_2k.jpg",
+  "WSC-RDG-STR-011_Metal007Aged_NormalGL_2k.jpg",
+  "WSC-RDG-STR-011_Metal007Aged_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/bedroom.py, wall_reading_lamp)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/lighting/WSC/WSC-RDG-STR-011/WSC-RDG-STR-011.blend",
+  "glb": "library/lighting/WSC/WSC-RDG-STR-011/WSC-RDG-STR-011.glb",
+  "web_glb": "library/lighting/WSC/WSC-RDG-STR-011/WSC-RDG-STR-011_web.glb",
+  "plan_svg": "library/lighting/WSC/WSC-RDG-STR-011/WSC-RDG-STR-011_plan.svg",
+  "ifc": "library/lighting/WSC/WSC-RDG-STR-011/WSC-RDG-STR-011.ifc",
+  "thumb": "library/lighting/WSC/WSC-RDG-STR-011/WSC-RDG-STR-011_thumb.png",
+  "textures": "library/lighting/WSC/WSC-RDG-STR-011/textures/"
+ },
+ "build_log": [
+  "   0.1s geometry ok dims=[0.17, 0.481, 0.195] faces=1150 slots=['metal', 'glass']",
+  "   0.1s seat height None",
+  "   0.5s blend + full glb ok, textures=7",
+  "   1.2s plan svg ok",
+  "   1.3s ifc ok",
+  "  51.7s thumbnail ok",
+  "  52.6s web glb 0.31 MB, tex 1024px q82, tris 2268, draco=False"
+ ]
+}

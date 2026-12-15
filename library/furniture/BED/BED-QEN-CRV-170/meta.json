@@ -1,0 +1,60 @@
+{
+ "code": "BED-QEN-CRV-170",
+ "dims_m": [
+  1.9642,
+  2.3142,
+  1.2683
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "fabric",
+  "wood",
+  "bedding",
+  "cushion"
+ ],
+ "full_tris": 461100,
+ "web_tris": 100000,
+ "web_bytes": 806900,
+ "web_tex_px": 512,
+ "web_draco": true,
+ "textures": [
+  "BED-QEN-CRV-170_Fabric066Oat_Color_2k.jpg",
+  "BED-QEN-CRV-170_Fabric066Oat_NormalGL_2k.jpg",
+  "BED-QEN-CRV-170_Fabric066Oat_Roughness_2k.jpg",
+  "BED-QEN-CRV-170_Fabric066White_Color_2k.jpg",
+  "BED-QEN-CRV-170_Fabric066White_NormalGL_2k.jpg",
+  "BED-QEN-CRV-170_Fabric066White_Roughness_2k.jpg",
+  "BED-QEN-CRV-170_Fabric085Terracotta_Color_2k.jpg",
+  "BED-QEN-CRV-170_Fabric085Terracotta_NormalGL_2k.jpg",
+  "BED-QEN-CRV-170_Fabric085Terracotta_Roughness_2k.jpg",
+  "BED-QEN-CRV-170_Wood066_Color_2k.jpg",
+  "BED-QEN-CRV-170_Wood066_NormalGL_2k.jpg",
+  "BED-QEN-CRV-170_Wood066_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/bedroom.py, bed_channel)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/BED/BED-QEN-CRV-170/BED-QEN-CRV-170.blend",
+  "glb": "library/furniture/BED/BED-QEN-CRV-170/BED-QEN-CRV-170.glb",
+  "web_glb": "library/furniture/BED/BED-QEN-CRV-170/BED-QEN-CRV-170_web.glb",
+  "plan_svg": "library/furniture/BED/BED-QEN-CRV-170/BED-QEN-CRV-170_plan.svg",
+  "ifc": "library/furniture/BED/BED-QEN-CRV-170/BED-QEN-CRV-170.ifc",
+  "thumb": "library/furniture/BED/BED-QEN-CRV-170/BED-QEN-CRV-170_thumb.png",
+  "textures": "library/furniture/BED/BED-QEN-CRV-170/textures/"
+ },
+ "build_log": [
+  "   1.7s geometry ok dims=[1.9642, 2.3142, 1.2683] faces=238160 slots=['fabric', 'wood', 'bedding', 'cushion']",
+  "   1.7s seat height None",
+  "full glb textures re-encoded JPEG q92 (32.8 MB)",
+  "   6.7s blend + full glb ok, textures=12",
+  "  18.8s plan svg ok",
+  "  19.0s ifc ok",
+  "  88.8s thumbnail ok",
+  " 108.6s web glb 0.81 MB, tex 512px q75, tris 100000, draco=True"
+ ]
+}

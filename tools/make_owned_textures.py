@@ -136,3 +136,85 @@ rough = (0.86 + 0.06 * fuzz.clip(-1, 1) - 0.04 * (height - 0.5)) * 255
 save("SaduRug001", {"Color": col, "NormalGL": nrm, "Roughness": rough},
      {"dimX_cm": 200, "dimY_cm": 300,
       "desc": "original Sadu-style flat-weave rug design, 2.0 x 3.0 m, mapped once (not tiling)"})
+
+
+# ================================================================ batch 03 (bedroom)
+save("Mirror001", flat(256, (232, 234, 233), 0.02), {"dimX_cm": 50, "dimY_cm": 50, "desc": "silvered mirror glass"})
+
+
+def normal_from(hgt, s):
+    gx = np.zeros_like(hgt); gy = np.zeros_like(hgt)
+    gx[:, 1:-1] = (hgt[:, 2:] - hgt[:, :-2]) / 2; gy[1:-1, :] = (hgt[2:, :] - hgt[:-2, :]) / 2
+    n = np.dstack([-gx * s, gy * s, np.ones_like(hgt)]); n /= np.linalg.norm(n, axis=2, keepdims=True)
+    return (n * 0.5 + 0.5) * 255
+
+
+# ---------------------------------------------------------------- wool loop-pile rug, tonal border
+rng = np.random.default_rng(11)
+W, H = 2000, 3000
+yy, xx = np.mgrid[0:H, 0:W]
+FIELD, BORDER = np.array((214, 202, 182)), np.array((158, 138, 114))
+d_edge = np.minimum(np.minimum(xx, W - 1 - xx), np.minimum(yy, H - 1 - yy))
+border = ((d_edge >= 110) & (d_edge < 150)).astype(float)
+col = FIELD * (1 - border[..., None]) + BORDER * border[..., None]
+# loops: rows of 4 mm, loops 3.5 mm along the row, offset every other row
+row = yy % 4; loop = (xx + 2 * ((yy // 4) % 2)) % 4
+hgt = np.sin(np.pi * (row + 0.5) / 4) * np.sin(np.pi * (loop + 0.5) / 4)
+yarn = rng.normal(0, 1, (H // 4 + 1, W // 4 + 1))[yy // 4, xx // 4]      # heathered yarn, per loop
+fuzz = rng.normal(0, 1, (H, W))
+cloud = np.sin(xx / 260.0 + 0.7) * np.sin(yy / 310.0) * 0.5 + np.sin((xx + yy) / 170.0) * 0.3
+shade = 1 + 0.05 * yarn + 0.02 * fuzz + 0.02 * cloud + 0.12 * (hgt - 0.5)
+save("WoolRug001", {"Color": col * shade[..., None], "NormalGL": normal_from(hgt + 0.15 * fuzz, 1.2),
+                    "Roughness": (0.92 + 0.04 * fuzz.clip(-1, 1)) * 255 + 0 * hgt},
+     {"dimX_cm": 200, "dimY_cm": 300, "desc": "loop-pile wool rug, oatmeal field with tonal taupe border, 2.0 x 3.0 m, mapped once"})
+
+# ---------------------------------------------------------------- braided jute round rug
+rng = np.random.default_rng(12)
+N = 1500
+yy, xx = np.mgrid[0:N, 0:N]
+r = np.hypot(xx - N / 2, yy - N / 2); th = np.arctan2(yy - N / 2, xx - N / 2)
+ring_w = 24.0                                               # mm per braid ring (spiral)
+t = (r + ring_w * th / (2 * np.pi)) / ring_w                # spiral coordinate
+ring = np.floor(t); u = t - ring                            # across the braid 0..1
+# strands: an integer count per coil so the pattern is continuous across the spiral seam
+K = np.round(2 * np.pi * np.maximum(ring, 1) * ring_w / 9.0)
+phase = K * (th + np.pi) / (2 * np.pi)
+strand = (phase + (u > 0.5) * 0.5 + np.where(u > 0.5, -1, 1) * u * 1.2) % 1.0   # chevron strands
+hgt = np.sin(np.pi * u) ** 0.7 * (0.6 + 0.4 * np.sin(np.pi * strand))
+JUTE = np.array((176, 142, 96))
+knots = rng.normal(0, 1, int(r.max() / ring_w) + 3)              # coil-to-coil tone, smooth in radius
+tone = np.interp(r / ring_w, np.arange(len(knots)), knots)
+fib = rng.normal(0, 1, (N, N))
+shade = 1 + 0.05 * tone + 0.06 * fib + 0.22 * (hgt - 0.5)
+col = JUTE * shade[..., None]
+save("JuteRound001", {"Color": col, "NormalGL": normal_from(hgt + 0.1 * fib, 2.0),
+                      "Roughness": (0.88 + 0.05 * fib.clip(-1, 1)) * 255},
+     {"dimX_cm": 150, "dimY_cm": 150, "desc": "braided jute round rug, spiral braid 24 mm, diameter 1.5 m, mapped once"})
+
+# ---------------------------------------------------------------- abstract canvas (original artwork)
+rng = np.random.default_rng(13)
+W, H = 800, 1000                                            # mm = px
+yy, xx = np.mgrid[0:H, 0:W].astype(float)
+col = np.zeros((H, W, 3)); col[:] = (226, 214, 194)         # primed linen ground
+paint = np.zeros((H, W))
+shapes = [((300, 330), (230, 170), (176, 108, 72), 0.3), ((520, 620), (250, 210), (122, 84, 60), -0.4),
+          ((250, 740), (170, 140), (196, 160, 112), 0.1), ((560, 260), (120, 110), (92, 72, 58), 0.6),
+          ((420, 470), (330, 60), (210, 186, 150), -0.15)]
+for (cx, cy), (ax, ay), c, rot in shapes:
+    dx, dy = xx - cx, yy - cy
+    X = dx * np.cos(rot) + dy * np.sin(rot); Y = -dx * np.sin(rot) + dy * np.cos(rot)
+    ang = np.arctan2(Y, X)
+    wob = 1 + 0.06 * np.sin(3 * ang + rng.uniform(0, 6)) + 0.03 * np.sin(7 * ang + rng.uniform(0, 6))
+    m = np.clip(((1 - np.hypot(X / ax, Y / ay) / wob) * 25), 0, 1)
+    # brush drag: noise stretched along the stroke direction (not periodic)
+    nz = rng.normal(0, 1, (30, 260)).astype(np.float32)           # long along x, narrow across
+    big = np.asarray(Image.fromarray(nz, mode="F").resize((2400, 2400), Image.BICUBIC))
+    drag = big[np.clip(Y + 1200, 0, 2399).astype(int), np.clip(X + 1200, 0, 2399).astype(int)]
+    streak = 1 + 0.025 * drag + 0.015 * rng.normal(0, 1, (H, W))
+    col = col * (1 - m[..., None]) + np.array(c) * streak[..., None] * m[..., None]
+    paint = np.maximum(paint, m * (0.6 + 0.25 * drag))
+weave = (np.sin(xx * np.pi / 0.9) * np.sin(yy * np.pi / 0.9)) * 0.5 + 0.5
+hgt = paint * 0.8 + weave * 0.25 * (1 - paint)
+col = col * (1 + 0.04 * (weave[..., None] - 0.5))
+save("Canvas001", {"Color": col, "NormalGL": normal_from(hgt, 1.0), "Roughness": (0.78 - 0.18 * paint) * 255},
+     {"dimX_cm": 80, "dimY_cm": 100, "desc": "original abstract painting in warm earth tones on linen canvas, 0.8 x 1.0 m, mapped once"})

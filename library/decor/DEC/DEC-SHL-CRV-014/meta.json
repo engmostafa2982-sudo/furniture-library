@@ -1,0 +1,48 @@
+{
+ "code": "DEC-SHL-CRV-014",
+ "dims_m": [
+  0.1395,
+  0.0745,
+  0.0465
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "body"
+ ],
+ "full_tris": 12498,
+ "web_tris": 12498,
+ "web_bytes": 889364,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "DEC-SHL-CRV-014_lambis_shell_arm_2k.jpg",
+  "DEC-SHL-CRV-014_lambis_shell_diff_2k.jpg",
+  "DEC-SHL-CRV-014_lambis_shell_nor_gl_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Poly Haven: Lambis Shell (lambis_shell)",
+  "licence": "CC0 1.0 Universal (public domain dedication)",
+  "licence_url": "https://polyhaven.com/license",
+  "source_url": "https://polyhaven.com/a/lambis_shell",
+  "author": "Kuutti Siitonen"
+ },
+ "files": {
+  "blend": "library/decor/DEC/DEC-SHL-CRV-014/DEC-SHL-CRV-014.blend",
+  "glb": "library/decor/DEC/DEC-SHL-CRV-014/DEC-SHL-CRV-014.glb",
+  "web_glb": "library/decor/DEC/DEC-SHL-CRV-014/DEC-SHL-CRV-014_web.glb",
+  "plan_svg": "library/decor/DEC/DEC-SHL-CRV-014/DEC-SHL-CRV-014_plan.svg",
+  "ifc": "library/decor/DEC/DEC-SHL-CRV-014/DEC-SHL-CRV-014.ifc",
+  "thumb": "library/decor/DEC/DEC-SHL-CRV-014/DEC-SHL-CRV-014_thumb.png",
+  "textures": "library/decor/DEC/DEC-SHL-CRV-014/textures/"
+ },
+ "build_log": [
+  "   0.3s geometry ok dims=[0.1395, 0.0745, 0.0465] faces=12498 slots=['body']",
+  "   0.3s seat height None",
+  "   0.6s blend + full glb ok, textures=3",
+  "   4.7s plan svg ok",
+  "   4.8s ifc ok",
+  " 120.7s thumbnail ok",
+  " 121.5s web glb 0.89 MB, tex 1024px q82, tris 12498, draco=False"
+ ]
+}

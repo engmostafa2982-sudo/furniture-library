@@ -56,6 +56,46 @@ Every asset below is cleared for commercial use in client deliverables (rendered
 | PLT-TBL-CRV-018 | approved | Poly Haven: Potted Plant 04 (potted_plant_04) | James Ray Cock | CC0 1.0 Universal (public domain dedication) | https://polyhaven.com/a/potted_plant_04 |
 | SCU-HRS-CRV-016 | rejected | Poly Haven: Horse Statue 01 (horse_statue_01) | Rico Cilliers | CC0 1.0 Universal (public domain dedication) | https://polyhaven.com/a/horse_statue_01 |
 | BKS-SET-STR-055 | approved | Poly Haven: Book Encyclopedia Set 01 (book_encyclopedia_set_01) | John Malcolm | CC0 1.0 Universal (public domain dedication) | https://polyhaven.com/a/book_encyclopedia_set_01 |
+| BED-KNG-STR-192 | needs_review | Procedural (this library, tools/procedural/bedroom.py, bed_panel) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| BED-QEN-CRV-170 | needs_review | Procedural (this library, tools/procedural/bedroom.py, bed_channel) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| NST-2DR-STR-050 | approved | Procedural (this library, tools/procedural/bedroom.py, nightstand_2dr) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| NST-RND-CRV-045 | approved | Procedural (this library, tools/procedural/bedroom.py, nightstand_round) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| DRS-6DR-STR-160 | approved | Procedural (this library, tools/procedural/bedroom.py, dresser_fluted) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| WRD-3DR-STR-150 | approved | Procedural (this library, tools/procedural/bedroom.py, wardrobe_hinged) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| WRD-SLD-STR-240 | approved | Procedural (this library, tools/procedural/bedroom.py, wardrobe_sliding) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| BEN-UPH-STR-140 | approved | Procedural (this library, tools/procedural/bedroom.py, bench_upholstered) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| VNT-2DR-STR-110 | approved | Procedural (this library, tools/procedural/bedroom.py, dressing_table) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| POF-CUB-STR-045 | approved | Procedural (this library, tools/procedural/bedroom.py, pouf_cube) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| SHF-FLT-STR-090 | approved | Procedural (this library, tools/procedural/bedroom.py, shelf_floating) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| TLP-SPH-CRV-038 | approved | Procedural (this library, tools/procedural/bedroom.py, table_lamp_sphere) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| WSC-RDG-STR-011 | approved | Procedural (this library, tools/procedural/bedroom.py, wall_reading_lamp) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| FLP-TRP-STR-050 | approved | Procedural (this library, tools/procedural/bedroom.py, floor_lamp_tripod) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| CLG-FLS-CRV-045 | approved | Procedural (this library, tools/procedural/bedroom.py, ceiling_flush) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| RUG-WOL-STR-200 | approved | Procedural (this library, tools/procedural/bedroom.py, rug_plain) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| RUG-RND-CRV-150 | approved | Procedural (this library, tools/procedural/bedroom.py, rug_round) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| CUR-BLK-STR-140 | needs_review | Procedural (this library, tools/procedural/bedroom.py, curtain) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| CUS-SET-STR-065 | needs_review | Procedural (this library, tools/procedural/bedroom.py, cushion_set) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| MIR-ARC-CRV-060 | approved | Procedural (this library, tools/procedural/bedroom.py, mirror_floor) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| MIR-RND-CRV-080 | approved | Procedural (this library, tools/procedural/bedroom.py, mirror_round) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| ART-CNV-STR-087 | approved | Procedural (this library, tools/procedural/bedroom.py, canvas_framed) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| ARM-LNG-CRV-101 | needs_review | Poly Haven: Mid Century Lounge Chair (mid_century_lounge_chair) | Kuutti Siitonen | CC0 1.0 Universal (public domain dedication) | https://polyhaven.com/a/mid_century_lounge_chair |
+| PND-GLB-STR-043 | approved | Poly Haven: Modern Ceiling Lamp 01 (modern_ceiling_lamp_01) | James Ray Cock | CC0 1.0 Universal (public domain dedication) | https://polyhaven.com/a/modern_ceiling_lamp_01 |
+| DCH-UPH-CLS-043 | approved | Poly Haven: Dining Chair 02 (dining_chair_02) | James Ray Cock | CC0 1.0 Universal (public domain dedication) | https://polyhaven.com/a/dining_chair_02 |
+| STB-PED-CLS-038 | needs_review | Poly Haven: Side Table Tall 01 (side_table_tall_01) | James Ray Cock | CC0 1.0 Universal (public domain dedication) | https://polyhaven.com/a/side_table_tall_01 |
+| VAS-CER-STR-011 | approved | Poly Haven: Ceramic Vase 03 (ceramic_vase_03) | James Ray Cock | CC0 1.0 Universal (public domain dedication) | https://polyhaven.com/a/ceramic_vase_03 |
+| VAS-CER-CRV-018 | approved | Poly Haven: Ceramic Vase 04 (ceramic_vase_04) | James Ray Cock | CC0 1.0 Universal (public domain dedication) | https://polyhaven.com/a/ceramic_vase_04 |
+| BWL-WOD-CRV-013 | approved | Poly Haven: Wooden Bowl 02 (wooden_bowl_02) | Kuutti Siitonen | CC0 1.0 Universal (public domain dedication) | https://polyhaven.com/a/wooden_bowl_02 |
+| BSK-WCK-STR-038 | approved | Poly Haven: Wicker Basket 01 (wicker_basket_01) | Kuutti Siitonen | CC0 1.0 Universal (public domain dedication) | https://polyhaven.com/a/wicker_basket_01 |
+| CDL-WOD-CLS-010 | approved | Poly Haven: Wooden Candlestick (wooden_candlestick) | Josh Dean | CC0 1.0 Universal (public domain dedication) | https://polyhaven.com/a/wooden_candlestick |
+| FRM-STD-STR-020 | approved | Poly Haven: Standing Picture Frame 01 (standing_picture_frame_01) | James Ray Cock | CC0 1.0 Universal (public domain dedication) | https://polyhaven.com/a/standing_picture_frame_01 |
+| FRM-STD-STR-022 | approved | Poly Haven: Standing Picture Frame 02 (standing_picture_frame_02) | James Ray Cock | CC0 1.0 Universal (public domain dedication) | https://polyhaven.com/a/standing_picture_frame_02 |
+| FRM-HNG-STR-059 | approved | Poly Haven: Hanging Picture Frame 01 (hanging_picture_frame_01) | James Ray Cock | CC0 1.0 Universal (public domain dedication) | https://polyhaven.com/a/hanging_picture_frame_01 |
+| FRM-HNG-STR-075 | approved | Poly Haven: Hanging Picture Frame 02 (hanging_picture_frame_02) | James Ray Cock | CC0 1.0 Universal (public domain dedication) | https://polyhaven.com/a/hanging_picture_frame_02 |
+| DEC-CLK-CLS-013 | approved | Poly Haven: Alarm Clock 01 (alarm_clock_01) | Yann Kervran, James Ray Cock | CC0 1.0 Universal (public domain dedication) | https://polyhaven.com/a/alarm_clock_01 |
+| SCU-ELP-CRV-011 | approved | Poly Haven: Carved Wooden Elephant (carved_wooden_elephant) | Greg Zaal | CC0 1.0 Universal (public domain dedication) | https://polyhaven.com/a/carved_wooden_elephant |
+| DEC-SHL-CRV-014 | approved | Poly Haven: Lambis Shell (lambis_shell) | Kuutti Siitonen | CC0 1.0 Universal (public domain dedication) | https://polyhaven.com/a/lambis_shell |
+| PLT-POT-CRV-027 | approved | Poly Haven: Planter Pot Clay (planter_pot_clay) | Amal Kumar | CC0 1.0 Universal (public domain dedication) | https://polyhaven.com/a/planter_pot_clay |
+| VAS-BRS-STR-008 | approved | Poly Haven: Brass Vase 04 (brass_vase_04) | Rico Cilliers | CC0 1.0 Universal (public domain dedication) | https://polyhaven.com/a/brass_vase_04 |
 
 ## Materials and textures
 
@@ -76,6 +116,13 @@ Every asset below is cleared for commercial use in client deliverables (rendered
 | MAT-LGT-BLB-001 | Made for this library (tools/make_owned_textures.py, BulbWarm001) | Owned (made for this library) | made in this library |
 | MAT-TEX-SAD-001 | Made for this library (tools/make_owned_textures.py, SaduRug001) | Owned (made for this library) | made in this library |
 | MAT-MET-BRS-007 | ambientCG Metal007 (adjusted: colour re-centred to aged brass sRGB (186,146,88), contrast x0.8; roughness mean 0.34) | CC0 1.0 | https://ambientcg.com/view?id=Metal007 |
+| MAT-FAB-OAT-066 | ambientCG Fabric066 (adjusted: colour re-centred to warm oat sRGB (196,180,152), contrast x0.8) | CC0 1.0 | https://ambientcg.com/view?id=Fabric066 |
+| MAT-FAB-WHT-066 | ambientCG Fabric066 (adjusted: colour re-centred to off-white sRGB (230,226,216), contrast x0.45 (bedding)) | CC0 1.0 | https://ambientcg.com/view?id=Fabric066 |
+| MAT-GLS-MIR-001 | Made for this library (tools/make_owned_textures.py, Mirror001) | Owned (made for this library) | made in this library |
+| MAT-TEX-WRG-001 | Made for this library (tools/make_owned_textures.py, WoolRug001) | Owned (made for this library) | made in this library |
+| MAT-TEX-JUT-001 | Made for this library (tools/make_owned_textures.py, JuteRound001) | Owned (made for this library) | made in this library |
+| MAT-ART-CNV-001 | Made for this library (tools/make_owned_textures.py, Canvas001) | Owned (made for this library) | made in this library |
+| MAT-WOD-OAK-068 | ambientCG Wood068 (adjusted: re-toned from luminance to natural light oak sRGB (178,146,112), grain contrast x1.3 (smooth veneer grain for casegoods)) | CC0 1.0 | https://ambientcg.com/view?id=Wood068 |
 | (room renders only) | Poly Haven HDRI kloofendal_48d_partly_cloudy_puresky | CC0 1.0 | https://polyhaven.com/a/kloofendal_48d_partly_cloudy_puresky |
 
 ## Licence texts

@@ -443,5 +443,202 @@
   "licence": "CC0 1.0",
   "licence_url": "https://docs.ambientcg.com/license/",
   "status": "needs_review"
+ },
+ {
+  "code": "MAT-FAB-OAT-066",
+  "type": "fabric",
+  "subtype": "linen-look upholstery, warm oat",
+  "name_en": "Linen-look upholstery fabric, warm oat",
+  "name_ar": "قماش تنجيد بمظهر الكتان، لون الشوفان الدافئ",
+  "base_colour_hex": "#c4b397",
+  "tintable": true,
+  "repeat_m": 0.4,
+  "texture_res": "2K",
+  "texture_files": [
+   "_sources/derived/Fabric066Oat/2K/Fabric066Oat_2K-JPG_AmbientOcclusion.jpg",
+   "_sources/derived/Fabric066Oat/2K/Fabric066Oat_2K-JPG_Color.jpg",
+   "_sources/derived/Fabric066Oat/2K/Fabric066Oat_2K-JPG_Displacement.jpg",
+   "_sources/derived/Fabric066Oat/2K/Fabric066Oat_2K-JPG_NormalGL.jpg",
+   "_sources/derived/Fabric066Oat/2K/Fabric066Oat_2K-JPG_Roughness.jpg"
+  ],
+  "applies_to": [
+   "fabric",
+   "cushion",
+   "shade"
+  ],
+  "price_sar_m2": 95,
+  "price_estimated": true,
+  "source": "ambientCG Fabric066 (adjusted: colour re-centred to warm oat sRGB (196,180,152), contrast x0.8)",
+  "source_url": "https://ambientcg.com/view?id=Fabric066",
+  "licence": "CC0 1.0",
+  "licence_url": "https://docs.ambientcg.com/license/",
+  "status": "approved"
+ },
+ {
+  "code": "MAT-FAB-WHT-066",
+  "type": "fabric",
+  "subtype": "cotton-linen bedding, off-white",
+  "name_en": "Cotton-linen bedding fabric, off-white",
+  "name_ar": "قماش مفارش قطن وكتان، أبيض مائل للعاجي",
+  "base_colour_hex": "#e5e2d6",
+  "tintable": true,
+  "repeat_m": 0.4,
+  "texture_res": "2K",
+  "texture_files": [
+   "_sources/derived/Fabric066White/2K/Fabric066White_2K-JPG_AmbientOcclusion.jpg",
+   "_sources/derived/Fabric066White/2K/Fabric066White_2K-JPG_Color.jpg",
+   "_sources/derived/Fabric066White/2K/Fabric066White_2K-JPG_Displacement.jpg",
+   "_sources/derived/Fabric066White/2K/Fabric066White_2K-JPG_NormalGL.jpg",
+   "_sources/derived/Fabric066White/2K/Fabric066White_2K-JPG_Roughness.jpg"
+  ],
+  "applies_to": [
+   "bedding",
+   "fabric",
+   "cushion",
+   "shade"
+  ],
+  "price_sar_m2": 70,
+  "price_estimated": true,
+  "source": "ambientCG Fabric066 (adjusted: colour re-centred to off-white sRGB (230,226,216), contrast x0.45 (bedding))",
+  "source_url": "https://ambientcg.com/view?id=Fabric066",
+  "licence": "CC0 1.0",
+  "licence_url": "https://docs.ambientcg.com/license/",
+  "status": "approved"
+ },
+ {
+  "code": "MAT-GLS-MIR-001",
+  "type": "glass",
+  "subtype": "silvered mirror glass",
+  "name_en": "Mirror glass",
+  "name_ar": "زجاج مرآة",
+  "base_colour_hex": "#e8eae9",
+  "tintable": false,
+  "repeat_m": 0.5,
+  "texture_res": "2K",
+  "texture_files": [
+   "_sources/owned/Mirror001/2K/Mirror001_2K-JPG_Color.jpg",
+   "_sources/owned/Mirror001/2K/Mirror001_2K-JPG_NormalGL.jpg",
+   "_sources/owned/Mirror001/2K/Mirror001_2K-JPG_Roughness.jpg"
+  ],
+  "applies_to": [
+   "glass"
+  ],
+  "price_sar_m2": 180,
+  "price_estimated": true,
+  "source": "Made for this library (tools/make_owned_textures.py, Mirror001)",
+  "source_url": null,
+  "licence": "Owned (made for this library)",
+  "licence_url": null,
+  "status": "approved"
+ },
+ {
+  "code": "MAT-TEX-WRG-001",
+  "type": "textile",
+  "subtype": "loop-pile wool rug, oatmeal with taupe border",
+  "name_en": "Loop-pile wool rug design, oatmeal (2.0 x 3.0 m)",
+  "name_ar": "تصميم سجاد صوف بعقد حلقية، لون الشوفان (2.0 × 3.0 م)",
+  "base_colour_hex": "#d1c4b1",
+  "tintable": false,
+  "repeat_m": 3.0,
+  "texture_res": "2K",
+  "texture_files": [
+   "_sources/owned/WoolRug001/2K/WoolRug001_2K-JPG_Color.jpg",
+   "_sources/owned/WoolRug001/2K/WoolRug001_2K-JPG_NormalGL.jpg",
+   "_sources/owned/WoolRug001/2K/WoolRug001_2K-JPG_Roughness.jpg"
+  ],
+  "applies_to": [
+   "fabric"
+  ],
+  "price_sar_m2": 0,
+  "price_estimated": true,
+  "source": "Made for this library (tools/make_owned_textures.py, WoolRug001)",
+  "source_url": null,
+  "licence": "Owned (made for this library)",
+  "licence_url": null,
+  "status": "approved"
+ },
+ {
+  "code": "MAT-TEX-JUT-001",
+  "type": "textile",
+  "subtype": "braided jute, round",
+  "name_en": "Braided jute round rug design (diameter 1.5 m)",
+  "name_ar": "تصميم سجادة جوت مضفّرة دائرية (قطر 1.5 م)",
+  "base_colour_hex": "#b29061",
+  "tintable": false,
+  "repeat_m": 1.5,
+  "texture_res": "2K",
+  "texture_files": [
+   "_sources/owned/JuteRound001/2K/JuteRound001_2K-JPG_Color.jpg",
+   "_sources/owned/JuteRound001/2K/JuteRound001_2K-JPG_NormalGL.jpg",
+   "_sources/owned/JuteRound001/2K/JuteRound001_2K-JPG_Roughness.jpg"
+  ],
+  "applies_to": [
+   "fabric"
+  ],
+  "price_sar_m2": 0,
+  "price_estimated": true,
+  "source": "Made for this library (tools/make_owned_textures.py, JuteRound001)",
+  "source_url": null,
+  "licence": "Owned (made for this library)",
+  "licence_url": null,
+  "status": "approved"
+ },
+ {
+  "code": "MAT-ART-CNV-001",
+  "type": "artwork",
+  "subtype": "original abstract painting on linen canvas",
+  "name_en": "Abstract painting, warm earth tones (0.8 x 1.0 m)",
+  "name_ar": "لوحة تجريدية بألوان ترابية دافئة (0.8 × 1.0 م)",
+  "base_colour_hex": "#bea187",
+  "tintable": false,
+  "repeat_m": 1.0,
+  "texture_res": "2K",
+  "texture_files": [
+   "_sources/owned/Canvas001/2K/Canvas001_2K-JPG_Color.jpg",
+   "_sources/owned/Canvas001/2K/Canvas001_2K-JPG_NormalGL.jpg",
+   "_sources/owned/Canvas001/2K/Canvas001_2K-JPG_Roughness.jpg"
+  ],
+  "applies_to": [
+   "panel"
+  ],
+  "price_sar_m2": 0,
+  "price_estimated": true,
+  "source": "Made for this library (tools/make_owned_textures.py, Canvas001)",
+  "source_url": null,
+  "licence": "Owned (made for this library)",
+  "licence_url": null,
+  "status": "approved"
+ },
+ {
+  "code": "MAT-WOD-OAK-068",
+  "type": "wood",
+  "subtype": "oak veneer, natural matt lacquer (smooth)",
+  "name_en": "Oak veneer, natural matt lacquer",
+  "name_ar": "قشرة خشب بلوط بورنيش مطفي طبيعي",
+  "base_colour_hex": "#b29170",
+  "tintable": true,
+  "repeat_m": 0.8,
+  "texture_res": "2K",
+  "texture_files": [
+   "_sources/derived/Wood068Oak/2K/Wood068Oak_2K-JPG_Color.jpg",
+   "_sources/derived/Wood068Oak/2K/Wood068Oak_2K-JPG_Displacement.jpg",
+   "_sources/derived/Wood068Oak/2K/Wood068Oak_2K-JPG_NormalGL.jpg",
+   "_sources/derived/Wood068Oak/2K/Wood068Oak_2K-JPG_Roughness.jpg"
+  ],
+  "applies_to": [
+   "legs",
+   "frame",
+   "body",
+   "door",
+   "top",
+   "wood"
+  ],
+  "price_sar_m2": 360,
+  "price_estimated": true,
+  "source": "ambientCG Wood068 (adjusted: re-toned from luminance to natural light oak sRGB (178,146,112), grain contrast x1.3 (smooth veneer grain for casegoods))",
+  "source_url": "https://ambientcg.com/view?id=Wood068",
+  "licence": "CC0 1.0",
+  "licence_url": "https://docs.ambientcg.com/license/",
+  "status": "approved"
  }
 ]

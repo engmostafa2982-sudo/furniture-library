@@ -1,0 +1,54 @@
+{
+ "code": "DRS-6DR-STR-160",
+ "dims_m": [
+  1.612,
+  0.531,
+  0.8
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "body",
+  "drawer",
+  "handle",
+  "legs"
+ ],
+ "full_tris": 8952,
+ "web_tris": 8952,
+ "web_bytes": 879856,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "DRS-6DR-STR-160_Metal007Aged_Color_2k.jpg",
+  "DRS-6DR-STR-160_Metal007Aged_Metalness_2k.jpg",
+  "DRS-6DR-STR-160_Metal007Aged_NormalGL_2k.jpg",
+  "DRS-6DR-STR-160_Metal007Aged_Roughness_2k.jpg",
+  "DRS-6DR-STR-160_Wood068Oak_Color_2k.jpg",
+  "DRS-6DR-STR-160_Wood068Oak_NormalGL_2k.jpg",
+  "DRS-6DR-STR-160_Wood068Oak_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/bedroom.py, dresser_fluted)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/DRS/DRS-6DR-STR-160/DRS-6DR-STR-160.blend",
+  "glb": "library/furniture/DRS/DRS-6DR-STR-160/DRS-6DR-STR-160.glb",
+  "web_glb": "library/furniture/DRS/DRS-6DR-STR-160/DRS-6DR-STR-160_web.glb",
+  "plan_svg": "library/furniture/DRS/DRS-6DR-STR-160/DRS-6DR-STR-160_plan.svg",
+  "ifc": "library/furniture/DRS/DRS-6DR-STR-160/DRS-6DR-STR-160.ifc",
+  "thumb": "library/furniture/DRS/DRS-6DR-STR-160/DRS-6DR-STR-160_thumb.png",
+  "textures": "library/furniture/DRS/DRS-6DR-STR-160/textures/"
+ },
+ "build_log": [
+  "   0.1s geometry ok dims=[1.612, 0.531, 0.8] faces=2994 slots=['body', 'drawer', 'handle', 'legs']",
+  "   0.1s seat height None",
+  "   1.5s blend + full glb ok, textures=7",
+  "   4.0s plan svg ok",
+  "   4.2s ifc ok",
+  " 150.3s thumbnail ok",
+  " 152.6s web glb 0.88 MB, tex 1024px q82, tris 8952, draco=False"
+ ]
+}

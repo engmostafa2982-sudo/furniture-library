@@ -1,0 +1,57 @@
+{
+ "code": "FRM-HNG-STR-075",
+ "dims_m": [
+  0.7518,
+  0.0331,
+  0.5
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "frame",
+  "glass",
+  "panel"
+ ],
+ "full_tris": 3678,
+ "web_tris": 3678,
+ "web_bytes": 595460,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "FRM-HNG-STR-075_GlassClear001_Color_2k.jpg",
+  "FRM-HNG-STR-075_GlassClear001_NormalGL_2k.jpg",
+  "FRM-HNG-STR-075_GlassClear001_Roughness_2k.jpg",
+  "FRM-HNG-STR-075_hanging_picture_frame_02_arm_2k.jpg",
+  "FRM-HNG-STR-075_hanging_picture_frame_02_artwork_diff_2k.jpg",
+  "FRM-HNG-STR-075_hanging_picture_frame_02_artwork_nor_gl_2k.jpg",
+  "FRM-HNG-STR-075_hanging_picture_frame_02_artwork_roughness_2k.jpg",
+  "FRM-HNG-STR-075_hanging_picture_frame_02_diff_2k.jpg",
+  "FRM-HNG-STR-075_hanging_picture_frame_02_nor_gl_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Poly Haven: Hanging Picture Frame 02 (hanging_picture_frame_02)",
+  "licence": "CC0 1.0 Universal (public domain dedication)",
+  "licence_url": "https://polyhaven.com/license",
+  "source_url": "https://polyhaven.com/a/hanging_picture_frame_02",
+  "author": "James Ray Cock"
+ },
+ "files": {
+  "blend": "library/decor/FRM/FRM-HNG-STR-075/FRM-HNG-STR-075.blend",
+  "glb": "library/decor/FRM/FRM-HNG-STR-075/FRM-HNG-STR-075.glb",
+  "web_glb": "library/decor/FRM/FRM-HNG-STR-075/FRM-HNG-STR-075_web.glb",
+  "plan_svg": "library/decor/FRM/FRM-HNG-STR-075/FRM-HNG-STR-075_plan.svg",
+  "ifc": "library/decor/FRM/FRM-HNG-STR-075/FRM-HNG-STR-075.ifc",
+  "thumb": "library/decor/FRM/FRM-HNG-STR-075/FRM-HNG-STR-075_thumb.png",
+  "textures": "library/decor/FRM/FRM-HNG-STR-075/textures/"
+ },
+ "build_log": [
+  "slot glass: library material MAT-GLS-CLR-001",
+  "   0.1s geometry ok dims=[0.7518, 0.0331, 0.5] faces=3678 slots=['frame', 'glass', 'panel']",
+  "   0.1s seat height None",
+  "   0.6s blend + full glb ok, textures=9",
+  "   1.4s plan svg ok",
+  "   1.5s ifc ok",
+  "  88.5s thumbnail ok",
+  "  89.8s web glb 0.60 MB, tex 1024px q82, tris 3678, draco=False"
+ ]
+}

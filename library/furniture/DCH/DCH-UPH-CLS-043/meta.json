@@ -1,0 +1,49 @@
+{
+ "code": "DCH-UPH-CLS-043",
+ "dims_m": [
+  0.4336,
+  0.5764,
+  0.9734
+ ],
+ "seat_height_m": 0.449,
+ "slots": [
+  "leather",
+  "legs"
+ ],
+ "full_tris": 22013,
+ "web_tris": 22013,
+ "web_bytes": 359936,
+ "web_tex_px": 1024,
+ "web_draco": true,
+ "textures": [
+  "DCH-UPH-CLS-043_dining_chair_02_arm_2k.jpg",
+  "DCH-UPH-CLS-043_dining_chair_02_diff_2k.jpg",
+  "DCH-UPH-CLS-043_dining_chair_02_nor_gl_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Poly Haven: Dining Chair 02 (dining_chair_02)",
+  "licence": "CC0 1.0 Universal (public domain dedication)",
+  "licence_url": "https://polyhaven.com/license",
+  "source_url": "https://polyhaven.com/a/dining_chair_02",
+  "author": "James Ray Cock"
+ },
+ "files": {
+  "blend": "library/furniture/DCH/DCH-UPH-CLS-043/DCH-UPH-CLS-043.blend",
+  "glb": "library/furniture/DCH/DCH-UPH-CLS-043/DCH-UPH-CLS-043.glb",
+  "web_glb": "library/furniture/DCH/DCH-UPH-CLS-043/DCH-UPH-CLS-043_web.glb",
+  "plan_svg": "library/furniture/DCH/DCH-UPH-CLS-043/DCH-UPH-CLS-043_plan.svg",
+  "ifc": "library/furniture/DCH/DCH-UPH-CLS-043/DCH-UPH-CLS-043.ifc",
+  "thumb": "library/furniture/DCH/DCH-UPH-CLS-043/DCH-UPH-CLS-043_thumb.png",
+  "textures": "library/furniture/DCH/DCH-UPH-CLS-043/textures/"
+ },
+ "build_log": [
+  "   0.9s geometry ok dims=[0.4336, 0.5764, 0.9734] faces=22013 slots=['leather', 'legs']",
+  "   1.0s seat height 0.449",
+  "   1.2s blend + full glb ok, textures=3",
+  "   9.3s plan svg ok",
+  "   9.6s ifc ok",
+  "  68.4s thumbnail ok",
+  "  71.7s web glb 0.36 MB, tex 1024px q80, tris 22013, draco=True"
+ ]
+}
