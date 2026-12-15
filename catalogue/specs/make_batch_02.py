@@ -240,6 +240,10 @@ for it in items:
     if it["code"] == "PND-LNT-CLS-058":    # source bulb is an untextured emissive: use the library bulb
         it["source"]["slot_materials"] = {"bulb": BLB}
         it["default_materials"]["bulb"] = BLB; it["slots"]["bulb"] = [BLB]
+# upgrade: the linen curtain is now cloth-simulated (tools/procedural/drape.py)
+for _it in items:
+    if _it["code"] == "CUR-WAV-STR-140": _it["source"]["builder"] = "drape.curtain"
+
 json.dump({"batch": "02-living-modern-arabic",
            "notes": "Prices are ESTIMATES (est=true) from typical Saudi retail ranges for comparable products (Home Centre, Pan Home, IKEA KSA, Saudi majlis workshops and souq brassware), Dec 2026; not sourced quotes.",
            "items": items},

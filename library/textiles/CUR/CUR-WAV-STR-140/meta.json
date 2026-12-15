@@ -1,17 +1,17 @@
 {
  "code": "CUR-WAV-STR-140",
  "dims_m": [
-  1.4106,
-  0.1735,
-  2.608
+  1.3976,
+  0.1887,
+  2.5765
  ],
  "seat_height_m": null,
  "slots": [
   "fabric"
  ],
- "full_tris": 177588,
- "web_tris": 100000,
- "web_bytes": 903476,
+ "full_tris": 61348,
+ "web_tris": 61348,
+ "web_bytes": 811616,
  "web_tex_px": 1024,
  "web_draco": true,
  "textures": [
@@ -21,7 +21,7 @@
  ],
  "texture_res": "2k",
  "licence": {
-  "source": "Procedural (this library, tools/procedural/arabic.py, curtain)",
+  "source": "Procedural (this library, tools/procedural/drape.py, curtain)",
   "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
   "source_url": null,
   "author": "asset-library pipeline"
@@ -36,12 +36,12 @@
   "textures": "library/textiles/CUR/CUR-WAV-STR-140/textures/"
  },
  "build_log": [
-  "   0.8s geometry ok dims=[1.4106, 0.1735, 2.608] faces=88786 slots=['fabric']",
-  "   0.8s seat height None",
-  "   1.5s blend + full glb ok, textures=3",
-  "  11.8s plan svg ok",
-  "  12.0s ifc ok",
-  "  95.1s thumbnail ok",
-  "  97.9s web glb 0.90 MB, tex 1024px q80, tris 100000, draco=True"
+  "  21.9s geometry ok dims=[1.3976, 0.1887, 2.5765] faces=58788 slots=['fabric']",
+  "  21.9s seat height None",
+  "  22.6s blend + full glb ok, textures=3",
+  "  36.6s plan svg ok",
+  "  36.8s ifc ok",
+  " 137.1s thumbnail ok",
+  " 139.0s web glb 0.81 MB, tex 1024px q80, tris 61348, draco=True"
  ]
 }

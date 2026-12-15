@@ -18,7 +18,7 @@
   ],
   "width_m": 2.3,
   "depth_m": 0.951,
-  "height_m": 0.782,
+  "height_m": 0.77,
   "seat_height_m": 0.43,
   "seats": 3,
   "clearance_m": {
@@ -48,7 +48,7 @@
   "price_estimated": true,
   "spec_en": "Three-seat sofa, kiln-dried hardwood and plywood frame, sinuous-spring deck, high-resilience foam seat cushions wrapped in fibre, removable linen-look woven covers with welted seams, solid oak tapered legs. Overall 2300 W x 950 D x 780 H mm, seat height 430 mm.",
   "spec_ar": "كنبة ثلاثية المقاعد، هيكل من الخشب الصلب المجفف والأبلكاش، قاعدة بنوابض متعرجة، وسائد جلوس من إسفنج عالي المرونة مغلف بالألياف، أغطية قماش منسوج بمظهر الكتان قابلة للفك مع حواف بارزة، أرجل مخروطية من خشب البلوط الصلب. الأبعاد الكلية 2300 عرض × 950 عمق × 780 ارتفاع مم، ارتفاع المقعد 430 مم.",
-  "source": "Procedural (this library, tools/procedural/sofa_straight.py)",
+  "source": "Procedural (this library, tools/procedural/sofa_straight.py, build)",
   "source_url": null,
   "author": "asset-library pipeline",
   "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
@@ -62,13 +62,13 @@
    "thumb": "library/furniture/SOF/SOF-3-STR-230/SOF-3-STR-230_thumb.png",
    "textures": "library/furniture/SOF/SOF-3-STR-230/textures/"
   },
-  "web_glb_bytes": 752888,
-  "tris_full": 68172,
-  "tris_web": 15998,
+  "web_glb_bytes": 964784,
+  "tris_full": 840204,
+  "tris_web": 24000,
   "qa_pass": true,
   "qa_review_flags": [],
   "qa_failed_checks": [],
-  "photoreal_review": "Procedural. Correct proportions, crisp welted box cushions, true-scale linen texture. Reads as a high-quality CG catalogue render rather than a photo: upholstery is too taut (no fabric slack, seam puckering or seat creasing). Upgrade path: hand-sculpted wrinkle pass or a purchased scanned sofa.",
+  "photoreal_review": "Procedural. Upgraded Dec 2026 with a used-upholstery pass: seat-compression dips (outer seats deeper), soft creases running in from the seams, uneven filling, and back cushions that slump and sit at slightly different angles. Visible in close-ups; at room scale the gain is modest. Still missing seam puckering and cover slack at the boxing, so it still reads as a very clean CG sofa. Remaining path: a purchased scanned sofa, or a full cloth-simulated cover.",
   "status": "needs_review"
  },
  {
@@ -609,9 +609,9 @@
    "thumb": "library/furniture/TVU/TVU-LOW-STR-244/TVU-LOW-STR-244_thumb.png",
    "textures": "library/furniture/TVU/TVU-LOW-STR-244/textures/"
   },
-  "web_glb_bytes": 891736,
+  "web_glb_bytes": 415252,
   "tris_full": 24976,
-  "tris_web": 10000,
+  "tris_web": 24976,
   "qa_pass": true,
   "qa_review_flags": [],
   "qa_failed_checks": [],
@@ -1847,9 +1847,9 @@
    "master_bedroom",
    "dining"
   ],
-  "width_m": 1.411,
-  "depth_m": 0.173,
-  "height_m": 2.608,
+  "width_m": 1.398,
+  "depth_m": 0.189,
+  "height_m": 2.576,
   "seat_height_m": null,
   "seats": null,
   "clearance_m": {
@@ -1872,7 +1872,7 @@
   "price_estimated": true,
   "spec_en": "Curtain panel, finished width 1400 mm, drop 2600 mm: natural linen-look woven fabric, ripple-fold heading tape (100% fullness), weighted hem 40 mm. Price per panel, made to measure; track and installation excluded.",
   "spec_ar": "ستارة بعرض نهائي 1400 مم وطول 2600 مم: قماش منسوج بمظهر الكتان الطبيعي، شريط علوي بطيات موجية (امتلاء 100%)، حاشية سفلية مثقلة 40 مم. السعر للوح الواحد حسب المقاس، لا يشمل المجرى والتركيب.",
-  "source": "Procedural (this library, tools/procedural/arabic.py, curtain)",
+  "source": "Procedural (this library, tools/procedural/drape.py, curtain)",
   "source_url": null,
   "author": "asset-library pipeline",
   "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
@@ -1886,14 +1886,14 @@
    "thumb": "library/textiles/CUR/CUR-WAV-STR-140/CUR-WAV-STR-140_thumb.png",
    "textures": "library/textiles/CUR/CUR-WAV-STR-140/textures/"
   },
-  "web_glb_bytes": 903476,
-  "tris_full": 177588,
-  "tris_web": 100000,
+  "web_glb_bytes": 811616,
+  "tris_full": 61348,
+  "tris_web": 61348,
   "qa_pass": true,
   "qa_review_flags": [],
   "qa_failed_checks": [],
-  "photoreal_review": "Procedural (owned geometry). Ripple-fold curtain with randomised folds. The fold rhythm is still too regular and the hem too clean, so it reads as CG. Needs a cloth-simulated drape.",
-  "status": "needs_review"
+  "photoreal_review": "Procedural (owned geometry), cloth-simulated drape (Blender cloth solver, pinned heading tape, gravity). Folds vary in width and depth, fan out toward the hem, and the panel swings slightly; hem rolls unevenly. Reads as a real hung linen curtain at room scale. Upgraded Dec 2026 (was: fold rhythm too regular).",
+  "status": "approved"
  },
  {
   "code": "DEC-MBK-ARB-015",
