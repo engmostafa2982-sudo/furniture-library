@@ -1,0 +1,51 @@
+{
+ "code": "CLG-CLD-CRV-056",
+ "dims_m": [
+  0.56,
+  0.3,
+  0.09
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "glass",
+  "base"
+ ],
+ "full_tris": 1912,
+ "web_tris": 1912,
+ "web_bytes": 355640,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "CLG-CLD-CRV-056_GlassOpal001_Color_2k.jpg",
+  "CLG-CLD-CRV-056_GlassOpal001_NormalGL_2k.jpg",
+  "CLG-CLD-CRV-056_GlassOpal001_Roughness_2k.jpg",
+  "CLG-CLD-CRV-056_PaintWhite001_Color_2k.jpg",
+  "CLG-CLD-CRV-056_PaintWhite001_NormalGL_2k.jpg",
+  "CLG-CLD-CRV-056_PaintWhite001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/kids.py, ceiling_cloud)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/lighting/CLG/CLG-CLD-CRV-056/CLG-CLD-CRV-056.blend",
+  "glb": "library/lighting/CLG/CLG-CLD-CRV-056/CLG-CLD-CRV-056.glb",
+  "web_glb": "library/lighting/CLG/CLG-CLD-CRV-056/CLG-CLD-CRV-056_web.glb",
+  "plan_svg": "library/lighting/CLG/CLG-CLD-CRV-056/CLG-CLD-CRV-056_plan.svg",
+  "ifc": "library/lighting/CLG/CLG-CLD-CRV-056/CLG-CLD-CRV-056.ifc",
+  "thumb": "library/lighting/CLG/CLG-CLD-CRV-056/CLG-CLD-CRV-056_thumb.png",
+  "textures": "library/lighting/CLG/CLG-CLD-CRV-056/textures/"
+ },
+ "build_log": [
+  "   0.1s geometry ok dims=[0.56, 0.3, 0.09] faces=1249 slots=['glass', 'base']",
+  "   0.1s seat height None",
+  "   0.3s blend + full glb ok, textures=6",
+  "   1.0s plan svg ok",
+  "   1.1s ifc ok",
+  " 106.4s thumbnail ok",
+  " 106.5s web glb 0.36 MB, tex 1024px q82, tris 1912, draco=False"
+ ]
+}

@@ -1,0 +1,51 @@
+{
+ "code": "CNP-WAL-CRV-150",
+ "dims_m": [
+  1.524,
+  0.5066,
+  2.199
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "fabric",
+  "wood"
+ ],
+ "full_tris": 87280,
+ "web_tris": 87280,
+ "web_bytes": 972168,
+ "web_tex_px": 1024,
+ "web_draco": true,
+ "textures": [
+  "CNP-WAL-CRV-150_Fabric066White_Color_2k.jpg",
+  "CNP-WAL-CRV-150_Fabric066White_NormalGL_2k.jpg",
+  "CNP-WAL-CRV-150_Fabric066White_Roughness_2k.jpg",
+  "CNP-WAL-CRV-150_Wood068Oak_Color_2k.jpg",
+  "CNP-WAL-CRV-150_Wood068Oak_NormalGL_2k.jpg",
+  "CNP-WAL-CRV-150_Wood068Oak_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/kids.py, bed_canopy)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/textiles/CNP/CNP-WAL-CRV-150/CNP-WAL-CRV-150.blend",
+  "glb": "library/textiles/CNP/CNP-WAL-CRV-150/CNP-WAL-CRV-150.glb",
+  "web_glb": "library/textiles/CNP/CNP-WAL-CRV-150/CNP-WAL-CRV-150_web.glb",
+  "plan_svg": "library/textiles/CNP/CNP-WAL-CRV-150/CNP-WAL-CRV-150_plan.svg",
+  "ifc": "library/textiles/CNP/CNP-WAL-CRV-150/CNP-WAL-CRV-150.ifc",
+  "thumb": "library/textiles/CNP/CNP-WAL-CRV-150/CNP-WAL-CRV-150_thumb.png",
+  "textures": "library/textiles/CNP/CNP-WAL-CRV-150/textures/"
+ },
+ "build_log": [
+  "   0.5s geometry ok dims=[1.524, 0.5066, 2.199] faces=43736 slots=['fabric', 'wood']",
+  "   0.5s seat height None",
+  "   1.7s blend + full glb ok, textures=6",
+  "  12.2s plan svg ok",
+  "  12.5s ifc ok",
+  " 104.0s thumbnail ok",
+  " 107.2s web glb 0.97 MB, tex 1024px q80, tris 87280, draco=True"
+ ]
+}

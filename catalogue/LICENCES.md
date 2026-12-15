@@ -136,6 +136,46 @@ Every asset below is cleared for commercial use in client deliverables (rendered
 | DEC-TEA-CRV-092 | approved | Poly Haven: Tea Set 01 (tea_set_01) | James Ray Cock, Rico Cilliers, Jurita Burger | CC0 1.0 Universal (public domain dedication) | https://polyhaven.com/a/tea_set_01 |
 | SCU-HRS-CRV-042 | approved | Poly Haven: Horse Head (horse_head) | Tina | CC0 1.0 Universal (public domain dedication) | https://polyhaven.com/a/horse_head |
 | BWL-BRS-CRV-037 | approved | Poly Haven: Brass Pot 02 (brass_pot_02) | Rico Cilliers | CC0 1.0 Universal (public domain dedication) | https://polyhaven.com/a/brass_pot_02 |
+| BED-SGL-STR-090 | approved | Procedural (this library, tools/procedural/kids.py, bed_single) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| BED-HSE-STR-090 | approved | Procedural (this library, tools/procedural/kids.py, bed_house) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| BED-BNK-STR-090 | approved | Procedural (this library, tools/procedural/kids.py, bed_bunk) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| CRB-SLT-STR-060 | approved | Procedural (this library, tools/procedural/kids.py, cot) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| NST-KID-CRV-040 | approved | Procedural (this library, tools/procedural/kids.py, nightstand_kid) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| WRD-ARC-CRV-100 | approved | Procedural (this library, tools/procedural/kids.py, wardrobe_arch) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| DRS-CHG-STR-090 | approved | Procedural (this library, tools/procedural/kids.py, dresser_changing) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| BKC-LDG-STR-080 | approved | Procedural (this library, tools/procedural/kids.py, bookcase_ledge) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| STG-CUB-STR-106 | approved | Procedural (this library, tools/procedural/kids.py, cube_storage) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| BEN-TOY-STR-090 | approved | Procedural (this library, tools/procedural/kids.py, toy_chest_bench) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| SHF-CLD-CRV-062 | approved | Procedural (this library, tools/procedural/kids.py, shelf_cloud) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| SHF-HSE-STR-040 | approved | Procedural (this library, tools/procedural/kids.py, shelf_house) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| HKR-PEG-STR-060 | approved | Procedural (this library, tools/procedural/kids.py, peg_rail) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| DSK-KID-STR-100 | approved | Procedural (this library, tools/procedural/kids.py, desk_kid) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| KCH-WOD-CRV-036 | approved | Procedural (this library, tools/procedural/kids.py, chair_kid) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| PTB-RND-CRV-060 | approved | Procedural (this library, tools/procedural/kids.py, play_table_round) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| STL-KID-CRV-028 | approved | Procedural (this library, tools/procedural/kids.py, stool_kid) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| STL-STP-STR-040 | approved | Procedural (this library, tools/procedural/kids.py, step_stool) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| KAR-TUB-CRV-050 | approved | Procedural (this library, tools/procedural/kids.py, armchair_kid) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| TNT-PLY-STR-110 | approved | Procedural (this library, tools/procedural/kids.py, play_tent) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| POF-RND-CRV-050 | approved | Procedural (this library, tools/procedural/kids.py, pouf_round) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| PND-LAN-CRV-050 | approved | Procedural (this library, tools/procedural/kids.py, pendant_paper) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| TLP-MSH-CRV-024 | approved | Procedural (this library, tools/procedural/kids.py, lamp_mushroom) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| WSC-MOO-CRV-030 | approved | Procedural (this library, tools/procedural/kids.py, wall_moon) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| CLG-CLD-CRV-056 | approved | Procedural (this library, tools/procedural/kids.py, ceiling_cloud) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| TLP-NGT-CRV-012 | approved | Procedural (this library, tools/procedural/kids.py, night_light) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| RUG-RBW-STR-200 | approved | Procedural (this library, tools/procedural/kids.py, rug_plain) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| CUR-SGE-STR-140 | needs_review | Procedural (this library, tools/procedural/kids.py, curtain) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| CUS-CLD-CRV-048 | approved | Procedural (this library, tools/procedural/kids.py, cushion_cloud) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| CUS-STR-CRV-044 | approved | Procedural (this library, tools/procedural/kids.py, cushion_star) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| CNP-WAL-CRV-150 | needs_review | Procedural (this library, tools/procedural/kids.py, bed_canopy) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| BSK-FAB-CRV-036 | approved | Procedural (this library, tools/procedural/kids.py, fabric_basket) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| ART-SUN-STR-040 | approved | Procedural (this library, tools/procedural/kids.py, print_framed) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| ART-RBW-STR-040 | approved | Procedural (this library, tools/procedural/kids.py, print_framed) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| ART-MNT-STR-040 | approved | Procedural (this library, tools/procedural/kids.py, print_framed) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| MIR-WAV-CRV-060 | approved | Procedural (this library, tools/procedural/kids.py, mirror_wavy) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| DEC-GRW-STR-150 | approved | Procedural (this library, tools/procedural/kids.py, growth_chart) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| DEC-BLK-STR-035 | approved | Procedural (this library, tools/procedural/kids.py, stacking_blocks) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| DEC-RNB-CRV-034 | approved | Procedural (this library, tools/procedural/kids.py, stacking_rainbow) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| DEC-DUK-CRV-030 | approved | Poly Haven: Rubber Duck Toy (rubber_duck_toy) | Plat251 | CC0 1.0 Universal (public domain dedication) | https://polyhaven.com/a/rubber_duck_toy |
 
 ## Materials and textures
 
@@ -168,6 +208,17 @@ Every asset below is cleared for commercial use in client deliverables (rendered
 | MAT-STN-MRB-014 | ambientCG Marble014 | CC0 1.0 | https://ambientcg.com/view?id=Marble014 |
 | MAT-TEX-HRB-001 | Made for this library (tools/make_owned_textures.py, FlatWeaveRug001) | Owned (made for this library) | made in this library |
 | MAT-TEX-WRG-002 | Made for this library (tools/make_owned_textures.py, WoolRug002) | Owned (made for this library) | made in this library |
+| MAT-FAB-SGE-066 | ambientCG Fabric066 (adjusted: colour re-centred to sage green sRGB (152,164,136), contrast x0.8) | CC0 1.0 | https://ambientcg.com/view?id=Fabric066 |
+| MAT-FAB-BLS-066 | ambientCG Fabric066 (adjusted: colour re-centred to dusty blush sRGB (214,178,166), contrast x0.8) | CC0 1.0 | https://ambientcg.com/view?id=Fabric066 |
+| MAT-FAB-SKY-066 | ambientCG Fabric066 (adjusted: colour re-centred to soft sky blue sRGB (160,180,196), contrast x0.8) | CC0 1.0 | https://ambientcg.com/view?id=Fabric066 |
+| MAT-FAB-MUS-066 | ambientCG Fabric066 (adjusted: colour re-centred to mustard sRGB (204,160,82), contrast x0.8) | CC0 1.0 | https://ambientcg.com/view?id=Fabric066 |
+| MAT-PNT-WHT-001 | Made for this library (tools/make_owned_textures.py, PaintWhite001) | Owned (made for this library) | made in this library |
+| MAT-PNT-SGE-001 | Made for this library (tools/make_owned_textures.py, PaintSage001) | Owned (made for this library) | made in this library |
+| MAT-PNT-BLS-001 | Made for this library (tools/make_owned_textures.py, PaintBlush001) | Owned (made for this library) | made in this library |
+| MAT-TEX-KID-001 | Made for this library (tools/make_owned_textures.py, KidsRug001) | Owned (made for this library) | made in this library |
+| MAT-ART-KID-001 | Made for this library (tools/make_owned_textures.py, KidsPrint001) | Owned (made for this library) | made in this library |
+| MAT-ART-KID-002 | Made for this library (tools/make_owned_textures.py, KidsPrint002) | Owned (made for this library) | made in this library |
+| MAT-ART-KID-003 | Made for this library (tools/make_owned_textures.py, KidsPrint003) | Owned (made for this library) | made in this library |
 | (room renders only) | Poly Haven HDRI kloofendal_48d_partly_cloudy_puresky | CC0 1.0 | https://polyhaven.com/a/kloofendal_48d_partly_cloudy_puresky |
 
 ## Licence texts

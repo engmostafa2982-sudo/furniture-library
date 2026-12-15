@@ -34,6 +34,15 @@ SETS = {
                           "note": "colour re-centred to charcoal sRGB (74,72,70), contrast x0.9"},
     "Leather029Black": {"src": "Leather029", "color_target": (40, 37, 35), "color_contrast": 1.4, "luma_only": True,
                         "note": "re-toned from luminance to near-black sRGB (40,37,35), grain contrast x1.4"},
+    # batch 05: children's room pastels (wool-look upholstery / bedding weave)
+    "Fabric066Sage": {"src": "Fabric066", "color_target": (152, 164, 136), "color_contrast": 0.8,
+                      "note": "colour re-centred to sage green sRGB (152,164,136), contrast x0.8"},
+    "Fabric066Blush": {"src": "Fabric066", "color_target": (214, 178, 166), "color_contrast": 0.8,
+                       "note": "colour re-centred to dusty blush sRGB (214,178,166), contrast x0.8"},
+    "Fabric066Sky": {"src": "Fabric066", "color_target": (160, 180, 196), "color_contrast": 0.8,
+                     "note": "colour re-centred to soft sky blue sRGB (160,180,196), contrast x0.8"},
+    "Fabric066Mustard": {"src": "Fabric066", "color_target": (204, 160, 82), "color_contrast": 0.8,
+                         "note": "colour re-centred to mustard sRGB (204,160,82), contrast x0.8"},
 }
 
 

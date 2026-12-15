@@ -1,0 +1,55 @@
+{
+ "code": "PND-LAN-CRV-050",
+ "dims_m": [
+  0.5,
+  0.5,
+  1.082
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "shade",
+  "bulb",
+  "metal"
+ ],
+ "full_tris": 16920,
+ "web_tris": 16920,
+ "web_bytes": 843168,
+ "web_tex_px": 1024,
+ "web_draco": true,
+ "textures": [
+  "PND-LAN-CRV-050_BulbWarm001_Color_2k.jpg",
+  "PND-LAN-CRV-050_BulbWarm001_NormalGL_2k.jpg",
+  "PND-LAN-CRV-050_BulbWarm001_Roughness_2k.jpg",
+  "PND-LAN-CRV-050_Fabric066White_Color_2k.jpg",
+  "PND-LAN-CRV-050_Fabric066White_NormalGL_2k.jpg",
+  "PND-LAN-CRV-050_Fabric066White_Roughness_2k.jpg",
+  "PND-LAN-CRV-050_PaintWhite001_Color_2k.jpg",
+  "PND-LAN-CRV-050_PaintWhite001_NormalGL_2k.jpg",
+  "PND-LAN-CRV-050_PaintWhite001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/kids.py, pendant_paper)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/lighting/PND/PND-LAN-CRV-050/PND-LAN-CRV-050.blend",
+  "glb": "library/lighting/PND/PND-LAN-CRV-050/PND-LAN-CRV-050.glb",
+  "web_glb": "library/lighting/PND/PND-LAN-CRV-050/PND-LAN-CRV-050_web.glb",
+  "plan_svg": "library/lighting/PND/PND-LAN-CRV-050/PND-LAN-CRV-050_plan.svg",
+  "ifc": "library/lighting/PND/PND-LAN-CRV-050/PND-LAN-CRV-050.ifc",
+  "thumb": "library/lighting/PND/PND-LAN-CRV-050/PND-LAN-CRV-050_thumb.png",
+  "textures": "library/lighting/PND/PND-LAN-CRV-050/textures/"
+ },
+ "build_log": [
+  "   0.3s geometry ok dims=[0.5, 0.5, 1.082] faces=8516 slots=['shade', 'bulb', 'metal']",
+  "   0.3s seat height None",
+  "   1.0s blend + full glb ok, textures=9",
+  "   7.6s plan svg ok",
+  "   7.8s ifc ok",
+  "  81.4s thumbnail ok",
+  "  83.4s web glb 0.84 MB, tex 1024px q80, tris 16920, draco=True"
+ ]
+}

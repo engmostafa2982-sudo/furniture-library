@@ -1,0 +1,51 @@
+{
+ "code": "TLP-NGT-CRV-012",
+ "dims_m": [
+  0.12,
+  0.12,
+  0.154
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "wood",
+  "glass"
+ ],
+ "full_tris": 4608,
+ "web_tris": 4608,
+ "web_bytes": 349812,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "TLP-NGT-CRV-012_GlassOpal001_Color_2k.jpg",
+  "TLP-NGT-CRV-012_GlassOpal001_NormalGL_2k.jpg",
+  "TLP-NGT-CRV-012_GlassOpal001_Roughness_2k.jpg",
+  "TLP-NGT-CRV-012_Wood068Oak_Color_2k.jpg",
+  "TLP-NGT-CRV-012_Wood068Oak_NormalGL_2k.jpg",
+  "TLP-NGT-CRV-012_Wood068Oak_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/kids.py, night_light)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/lighting/TLP/TLP-NGT-CRV-012/TLP-NGT-CRV-012.blend",
+  "glb": "library/lighting/TLP/TLP-NGT-CRV-012/TLP-NGT-CRV-012.glb",
+  "web_glb": "library/lighting/TLP/TLP-NGT-CRV-012/TLP-NGT-CRV-012_web.glb",
+  "plan_svg": "library/lighting/TLP/TLP-NGT-CRV-012/TLP-NGT-CRV-012_plan.svg",
+  "ifc": "library/lighting/TLP/TLP-NGT-CRV-012/TLP-NGT-CRV-012.ifc",
+  "thumb": "library/lighting/TLP/TLP-NGT-CRV-012/TLP-NGT-CRV-012_thumb.png",
+  "textures": "library/lighting/TLP/TLP-NGT-CRV-012/textures/"
+ },
+ "build_log": [
+  "   0.1s geometry ok dims=[0.12, 0.12, 0.154] faces=2432 slots=['wood', 'glass']",
+  "   0.1s seat height None",
+  "   0.7s blend + full glb ok, textures=6",
+  "   3.1s plan svg ok",
+  "   3.2s ifc ok",
+  " 136.7s thumbnail ok",
+  " 137.6s web glb 0.35 MB, tex 1024px q82, tris 4608, draco=False"
+ ]
+}

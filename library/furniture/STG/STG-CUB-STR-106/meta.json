@@ -1,0 +1,51 @@
+{
+ "code": "STG-CUB-STR-106",
+ "dims_m": [
+  1.062,
+  0.3678,
+  0.754
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "wood",
+  "fabric"
+ ],
+ "full_tris": 29756,
+ "web_tris": 29756,
+ "web_bytes": 870492,
+ "web_tex_px": 1024,
+ "web_draco": true,
+ "textures": [
+  "STG-CUB-STR-106_Fabric066Sage_Color_2k.jpg",
+  "STG-CUB-STR-106_Fabric066Sage_NormalGL_2k.jpg",
+  "STG-CUB-STR-106_Fabric066Sage_Roughness_2k.jpg",
+  "STG-CUB-STR-106_Wood068Oak_Color_2k.jpg",
+  "STG-CUB-STR-106_Wood068Oak_NormalGL_2k.jpg",
+  "STG-CUB-STR-106_Wood068Oak_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/kids.py, cube_storage)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/STG/STG-CUB-STR-106/STG-CUB-STR-106.blend",
+  "glb": "library/furniture/STG/STG-CUB-STR-106/STG-CUB-STR-106.glb",
+  "web_glb": "library/furniture/STG/STG-CUB-STR-106/STG-CUB-STR-106_web.glb",
+  "plan_svg": "library/furniture/STG/STG-CUB-STR-106/STG-CUB-STR-106_plan.svg",
+  "ifc": "library/furniture/STG/STG-CUB-STR-106/STG-CUB-STR-106.ifc",
+  "thumb": "library/furniture/STG/STG-CUB-STR-106/STG-CUB-STR-106_thumb.png",
+  "textures": "library/furniture/STG/STG-CUB-STR-106/textures/"
+ },
+ "build_log": [
+  "   0.2s geometry ok dims=[1.062, 0.3678, 0.754] faces=15368 slots=['wood', 'fabric']",
+  "   0.2s seat height None",
+  "   1.5s blend + full glb ok, textures=6",
+  "  11.3s plan svg ok",
+  "  11.6s ifc ok",
+  " 128.8s thumbnail ok",
+  " 132.3s web glb 0.87 MB, tex 1024px q80, tris 29756, draco=True"
+ ]
+}

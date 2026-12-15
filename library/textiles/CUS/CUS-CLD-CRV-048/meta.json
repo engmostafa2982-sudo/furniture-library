@@ -1,0 +1,47 @@
+{
+ "code": "CUS-CLD-CRV-048",
+ "dims_m": [
+  0.4877,
+  0.1616,
+  0.2997
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "fabric"
+ ],
+ "full_tris": 33376,
+ "web_tris": 33376,
+ "web_bytes": 620484,
+ "web_tex_px": 1024,
+ "web_draco": true,
+ "textures": [
+  "CUS-CLD-CRV-048_Fabric066White_Color_2k.jpg",
+  "CUS-CLD-CRV-048_Fabric066White_NormalGL_2k.jpg",
+  "CUS-CLD-CRV-048_Fabric066White_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/kids.py, cushion_cloud)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/textiles/CUS/CUS-CLD-CRV-048/CUS-CLD-CRV-048.blend",
+  "glb": "library/textiles/CUS/CUS-CLD-CRV-048/CUS-CLD-CRV-048.glb",
+  "web_glb": "library/textiles/CUS/CUS-CLD-CRV-048/CUS-CLD-CRV-048_web.glb",
+  "plan_svg": "library/textiles/CUS/CUS-CLD-CRV-048/CUS-CLD-CRV-048_plan.svg",
+  "ifc": "library/textiles/CUS/CUS-CLD-CRV-048/CUS-CLD-CRV-048.ifc",
+  "thumb": "library/textiles/CUS/CUS-CLD-CRV-048/CUS-CLD-CRV-048_thumb.png",
+  "textures": "library/textiles/CUS/CUS-CLD-CRV-048/textures/"
+ },
+ "build_log": [
+  "   0.3s geometry ok dims=[0.4877, 0.1616, 0.2997] faces=16688 slots=['fabric']",
+  "   0.3s seat height None",
+  "   1.0s blend + full glb ok, textures=3",
+  "   9.1s plan svg ok",
+  "   9.4s ifc ok",
+  " 113.4s thumbnail ok",
+  " 115.2s web glb 0.62 MB, tex 1024px q80, tris 33376, draco=True"
+ ]
+}

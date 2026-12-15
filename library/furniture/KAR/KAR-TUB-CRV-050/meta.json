@@ -1,0 +1,51 @@
+{
+ "code": "KAR-TUB-CRV-050",
+ "dims_m": [
+  0.5,
+  0.45,
+  0.5596
+ ],
+ "seat_height_m": 0.279,
+ "slots": [
+  "legs",
+  "fabric"
+ ],
+ "full_tris": 21180,
+ "web_tris": 21180,
+ "web_bytes": 861292,
+ "web_tex_px": 1024,
+ "web_draco": true,
+ "textures": [
+  "KAR-TUB-CRV-050_Fabric066Mustard_Color_2k.jpg",
+  "KAR-TUB-CRV-050_Fabric066Mustard_NormalGL_2k.jpg",
+  "KAR-TUB-CRV-050_Fabric066Mustard_Roughness_2k.jpg",
+  "KAR-TUB-CRV-050_Wood068Oak_Color_2k.jpg",
+  "KAR-TUB-CRV-050_Wood068Oak_NormalGL_2k.jpg",
+  "KAR-TUB-CRV-050_Wood068Oak_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/kids.py, armchair_kid)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/KAR/KAR-TUB-CRV-050/KAR-TUB-CRV-050.blend",
+  "glb": "library/furniture/KAR/KAR-TUB-CRV-050/KAR-TUB-CRV-050.glb",
+  "web_glb": "library/furniture/KAR/KAR-TUB-CRV-050/KAR-TUB-CRV-050_web.glb",
+  "plan_svg": "library/furniture/KAR/KAR-TUB-CRV-050/KAR-TUB-CRV-050_plan.svg",
+  "ifc": "library/furniture/KAR/KAR-TUB-CRV-050/KAR-TUB-CRV-050.ifc",
+  "thumb": "library/furniture/KAR/KAR-TUB-CRV-050/KAR-TUB-CRV-050_thumb.png",
+  "textures": "library/furniture/KAR/KAR-TUB-CRV-050/textures/"
+ },
+ "build_log": [
+  "   0.2s geometry ok dims=[0.5, 0.45, 0.5596] faces=11073 slots=['legs', 'fabric']",
+  "   0.2s seat height 0.279",
+  "   1.5s blend + full glb ok, textures=6",
+  "  10.7s plan svg ok",
+  "  11.0s ifc ok",
+  " 125.6s thumbnail ok",
+  " 128.8s web glb 0.86 MB, tex 1024px q80, tris 21180, draco=True"
+ ]
+}

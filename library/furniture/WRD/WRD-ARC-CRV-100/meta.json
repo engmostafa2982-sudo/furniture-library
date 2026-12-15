@@ -1,0 +1,56 @@
+{
+ "code": "WRD-ARC-CRV-100",
+ "dims_m": [
+  0.996,
+  0.584,
+  1.803
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "body",
+  "door",
+  "handle",
+  "legs"
+ ],
+ "full_tris": 1916,
+ "web_tris": 1916,
+ "web_bytes": 793052,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "WRD-ARC-CRV-100_PaintBlush001_Color_2k.jpg",
+  "WRD-ARC-CRV-100_PaintBlush001_NormalGL_2k.jpg",
+  "WRD-ARC-CRV-100_PaintBlush001_Roughness_2k.jpg",
+  "WRD-ARC-CRV-100_PaintWhite001_Color_2k.jpg",
+  "WRD-ARC-CRV-100_PaintWhite001_NormalGL_2k.jpg",
+  "WRD-ARC-CRV-100_PaintWhite001_Roughness_2k.jpg",
+  "WRD-ARC-CRV-100_Wood068Oak_Color_2k.jpg",
+  "WRD-ARC-CRV-100_Wood068Oak_NormalGL_2k.jpg",
+  "WRD-ARC-CRV-100_Wood068Oak_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/kids.py, wardrobe_arch)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/WRD/WRD-ARC-CRV-100/WRD-ARC-CRV-100.blend",
+  "glb": "library/furniture/WRD/WRD-ARC-CRV-100/WRD-ARC-CRV-100.glb",
+  "web_glb": "library/furniture/WRD/WRD-ARC-CRV-100/WRD-ARC-CRV-100_web.glb",
+  "plan_svg": "library/furniture/WRD/WRD-ARC-CRV-100/WRD-ARC-CRV-100_plan.svg",
+  "ifc": "library/furniture/WRD/WRD-ARC-CRV-100/WRD-ARC-CRV-100.ifc",
+  "thumb": "library/furniture/WRD/WRD-ARC-CRV-100/WRD-ARC-CRV-100_thumb.png",
+  "textures": "library/furniture/WRD/WRD-ARC-CRV-100/textures/"
+ },
+ "build_log": [
+  "   0.1s geometry ok dims=[0.996, 0.584, 1.803] faces=1217 slots=['body', 'door', 'handle', 'legs']",
+  "   0.1s seat height None",
+  "   1.2s blend + full glb ok, textures=9",
+  "   2.1s plan svg ok",
+  "   2.2s ifc ok",
+  " 101.6s thumbnail ok",
+  " 102.9s web glb 0.79 MB, tex 1024px q82, tris 1916, draco=False"
+ ]
+}

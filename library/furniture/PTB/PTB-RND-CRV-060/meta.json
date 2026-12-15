@@ -1,0 +1,51 @@
+{
+ "code": "PTB-RND-CRV-060",
+ "dims_m": [
+  0.6,
+  0.6,
+  0.4611
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "top",
+  "legs"
+ ],
+ "full_tris": 1344,
+ "web_tris": 1344,
+ "web_bytes": 520112,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "PTB-RND-CRV-060_PaintWhite001_Color_2k.jpg",
+  "PTB-RND-CRV-060_PaintWhite001_NormalGL_2k.jpg",
+  "PTB-RND-CRV-060_PaintWhite001_Roughness_2k.jpg",
+  "PTB-RND-CRV-060_Wood068Oak_Color_2k.jpg",
+  "PTB-RND-CRV-060_Wood068Oak_NormalGL_2k.jpg",
+  "PTB-RND-CRV-060_Wood068Oak_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/kids.py, play_table_round)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/PTB/PTB-RND-CRV-060/PTB-RND-CRV-060.blend",
+  "glb": "library/furniture/PTB/PTB-RND-CRV-060/PTB-RND-CRV-060.glb",
+  "web_glb": "library/furniture/PTB/PTB-RND-CRV-060/PTB-RND-CRV-060_web.glb",
+  "plan_svg": "library/furniture/PTB/PTB-RND-CRV-060/PTB-RND-CRV-060_plan.svg",
+  "ifc": "library/furniture/PTB/PTB-RND-CRV-060/PTB-RND-CRV-060.ifc",
+  "thumb": "library/furniture/PTB/PTB-RND-CRV-060/PTB-RND-CRV-060_thumb.png",
+  "textures": "library/furniture/PTB/PTB-RND-CRV-060/textures/"
+ },
+ "build_log": [
+  "   0.1s geometry ok dims=[0.6, 0.6, 0.4611] faces=864 slots=['top', 'legs']",
+  "   0.1s seat height None",
+  "   0.7s blend + full glb ok, textures=6",
+  "   1.4s plan svg ok",
+  "   1.6s ifc ok",
+  " 100.7s thumbnail ok",
+  " 101.6s web glb 0.52 MB, tex 1024px q82, tris 1344, draco=False"
+ ]
+}

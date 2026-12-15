@@ -1,0 +1,53 @@
+{
+ "code": "DSK-KID-STR-100",
+ "dims_m": [
+  1.0,
+  0.55,
+  0.6415
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "top",
+  "drawer",
+  "handle",
+  "legs"
+ ],
+ "full_tris": 1288,
+ "web_tris": 1288,
+ "web_bytes": 521504,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "DSK-KID-STR-100_PaintWhite001_Color_2k.jpg",
+  "DSK-KID-STR-100_PaintWhite001_NormalGL_2k.jpg",
+  "DSK-KID-STR-100_PaintWhite001_Roughness_2k.jpg",
+  "DSK-KID-STR-100_Wood068Oak_Color_2k.jpg",
+  "DSK-KID-STR-100_Wood068Oak_NormalGL_2k.jpg",
+  "DSK-KID-STR-100_Wood068Oak_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/kids.py, desk_kid)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/DSK/DSK-KID-STR-100/DSK-KID-STR-100.blend",
+  "glb": "library/furniture/DSK/DSK-KID-STR-100/DSK-KID-STR-100.glb",
+  "web_glb": "library/furniture/DSK/DSK-KID-STR-100/DSK-KID-STR-100_web.glb",
+  "plan_svg": "library/furniture/DSK/DSK-KID-STR-100/DSK-KID-STR-100_plan.svg",
+  "ifc": "library/furniture/DSK/DSK-KID-STR-100/DSK-KID-STR-100.ifc",
+  "thumb": "library/furniture/DSK/DSK-KID-STR-100/DSK-KID-STR-100_thumb.png",
+  "textures": "library/furniture/DSK/DSK-KID-STR-100/textures/"
+ },
+ "build_log": [
+  "   0.1s geometry ok dims=[1.0, 0.55, 0.6415] faces=814 slots=['top', 'drawer', 'handle', 'legs']",
+  "   0.1s seat height None",
+  "   1.7s blend + full glb ok, textures=6",
+  "   2.3s plan svg ok",
+  "   2.5s ifc ok",
+  " 113.6s thumbnail ok",
+  " 115.8s web glb 0.52 MB, tex 1024px q82, tris 1288, draco=False"
+ ]
+}

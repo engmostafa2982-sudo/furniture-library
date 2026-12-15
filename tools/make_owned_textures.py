@@ -262,3 +262,82 @@ shade = 1 + 0.05 * tuft + 0.03 * fib + 0.025 * cloud
 save("WoolRug002", {"Color": col * shade[..., None], "NormalGL": normal_from(hgt, 0.9),
                     "Roughness": (0.94 + 0.03 * fib.clip(-1, 1)) * 255},
      {"dimX_cm": 170, "dimY_cm": 240, "desc": "low cut-pile wool rug, charcoal field with ivory inset line, 1.7 x 2.4 m, mapped once"})
+
+# ================================================================ batch 05 (children's bedroom)
+# ---------------------------------------------------------------- satin painted finishes (lacquered MDF / birch)
+def paint(name, rgb, seed, desc):
+    r_ = np.random.default_rng(seed); n = 1024
+    peel = r_.normal(0, 1, (n // 8 + 1, n // 8 + 1))
+    peel = np.asarray(Image.fromarray(peel.astype(np.float32), mode="F").resize((n, n), Image.BICUBIC))
+    fine = r_.normal(0, 1, (n, n))
+    col = np.zeros((n, n, 3)) + np.array(rgb) * (1 + 0.006 * peel[..., None] + 0.004 * fine[..., None])
+    save(name, {"Color": col, "NormalGL": normal_from(0.3 * peel + 0.02 * fine, 0.12),
+                "Roughness": (0.42 + 0.03 * peel.clip(-2, 2)) * 255},
+         {"dimX_cm": 50, "dimY_cm": 50, "desc": desc})
+
+
+paint("PaintWhite001", (236, 233, 226), 51, "white satin lacquer, slight orange-peel, 0.5 m tile")
+paint("PaintSage001", (160, 172, 146), 52, "sage green satin lacquer, slight orange-peel, 0.5 m tile")
+paint("PaintBlush001", (222, 190, 178), 53, "dusty blush satin lacquer, slight orange-peel, 0.5 m tile")
+
+# ---------------------------------------------------------------- rainbow arc rug, 1.4 x 2.0 m (low-pile wool)
+rng = np.random.default_rng(54)
+W, H = 1400, 2000
+yy, xx = np.mgrid[0:H, 0:W]
+FIELD = np.array((226, 216, 198))
+col = np.zeros((H, W, 3)) + FIELD
+cx, cy = W / 2, H * 0.66                              # arcs centred, opening towards the near end
+r = np.hypot(xx - cx, yy - cy)
+bands = [(560, 470, (196, 142, 112)), (470, 380, (214, 176, 120)), (380, 290, (168, 172, 140)), (290, 200, (166, 182, 192)), (200, 110, (214, 186, 176))]
+upper = yy <= cy
+for ro, ri, c in bands:
+    m = (r <= ro) & (r > ri) & upper
+    col[m] = c
+base = (yy > cy) & (yy < cy + 30) & (np.abs(xx - cx) <= 560)  # flat foot line under the arcs
+col[base] = (150, 128, 108)
+d_edge = np.minimum(np.minimum(xx, W - 1 - xx), np.minimum(yy, H - 1 - yy))
+col[d_edge < 14] = (196, 184, 164)
+tuft = rng.normal(0, 1, (H // 3 + 1, W // 3 + 1))[yy // 3, xx // 3]
+fib = rng.normal(0, 1, (H, W))
+hgt = 0.5 + 0.25 * tuft + 0.15 * fib
+shade = 1 + 0.045 * tuft + 0.03 * fib
+save("KidsRug001", {"Color": col * shade[..., None], "NormalGL": normal_from(hgt, 0.9),
+                    "Roughness": (0.94 + 0.03 * fib.clip(-1, 1)) * 255},
+     {"dimX_cm": 140, "dimY_cm": 200, "desc": "low-pile wool rug, five muted rainbow arcs on an ivory field, 1.4 x 2.0 m, mapped once"})
+
+# ---------------------------------------------------------------- three children's prints, 300 x 400 mm, 2 px/mm
+def paper(H, W, seed):
+    r_ = np.random.default_rng(seed); g = r_.normal(0, 1, (H, W))
+    return g
+
+
+def save_print(name, col, g, desc):
+    save(name, {"Color": col * (1 + 0.012 * g[..., None]), "NormalGL": normal_from(0.08 * g, 1.0),
+                "Roughness": (0.86 + 0.02 * g.clip(-1, 1)) * 255},
+         {"dimX_cm": 30, "dimY_cm": 40, "desc": desc})
+
+
+W, H = 600, 800
+yy, xx = np.mgrid[0:H, 0:W]; yy = H - 1 - yy        # y up
+PAPER = np.array((240, 234, 222))
+# 1: sun over rolling hills
+col = np.zeros((H, W, 3)) + PAPER
+for k, (amp, base_, c) in enumerate(((40, 300, (196, 186, 150)), (55, 220, (168, 172, 140)), (35, 140, (130, 146, 122)))):
+    hill = base_ + amp * np.sin(xx / W * np.pi * (1.4 + 0.5 * k) + k)
+    col[yy < hill] = c
+sun = np.hypot(xx - W * 0.62, yy - H * 0.62) < 95
+col[sun] = (222, 150, 96)
+save_print("KidsPrint001", col, paper(H, W, 61), "original print: sun over three rolling hills, muted palette, 300 x 400 mm")
+# 2: stacked rainbow
+col = np.zeros((H, W, 3)) + PAPER
+r = np.hypot(xx - W / 2, yy - 250)
+for ro, ri, c in ((240, 195, (196, 142, 112)), (195, 150, (214, 176, 120)), (150, 105, (168, 172, 140)), (105, 60, (166, 182, 192))):
+    col[(r <= ro) & (r > ri) & (yy >= 250)] = c
+save_print("KidsPrint002", col, paper(H, W, 62), "original print: four-band rainbow, muted palette, 300 x 400 mm")
+# 3: mountains and moon
+col = np.zeros((H, W, 3)) + np.array((214, 222, 226))
+for k, (cxm, hgt_, c) in enumerate(((180, 420, (150, 160, 170)), (420, 360, (120, 132, 146)), (300, 260, (96, 108, 122)))):
+    col[(yy < hgt_ - np.abs(xx - cxm) * 1.1) & (yy < 600)] = c
+moon = (np.hypot(xx - 430, yy - 640) < 55) & ~(np.hypot(xx - 452, yy - 655) < 50)
+col[moon] = (238, 224, 186)
+save_print("KidsPrint003", col, paper(H, W, 63), "original print: three mountains under a crescent moon, muted palette, 300 x 400 mm")

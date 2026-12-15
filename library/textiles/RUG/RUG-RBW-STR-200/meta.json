@@ -1,0 +1,47 @@
+{
+ "code": "RUG-RBW-STR-200",
+ "dims_m": [
+  1.4,
+  2.0,
+  0.012
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "fabric"
+ ],
+ "full_tris": 188,
+ "web_tris": 188,
+ "web_bytes": 560544,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "RUG-RBW-STR-200_KidsRug001_Color_2k.jpg",
+  "RUG-RBW-STR-200_KidsRug001_NormalGL_2k.jpg",
+  "RUG-RBW-STR-200_KidsRug001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/kids.py, rug_plain)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/textiles/RUG/RUG-RBW-STR-200/RUG-RBW-STR-200.blend",
+  "glb": "library/textiles/RUG/RUG-RBW-STR-200/RUG-RBW-STR-200.glb",
+  "web_glb": "library/textiles/RUG/RUG-RBW-STR-200/RUG-RBW-STR-200_web.glb",
+  "plan_svg": "library/textiles/RUG/RUG-RBW-STR-200/RUG-RBW-STR-200_plan.svg",
+  "ifc": "library/textiles/RUG/RUG-RBW-STR-200/RUG-RBW-STR-200.ifc",
+  "thumb": "library/textiles/RUG/RUG-RBW-STR-200/RUG-RBW-STR-200_thumb.png",
+  "textures": "library/textiles/RUG/RUG-RBW-STR-200/textures/"
+ },
+ "build_log": [
+  "   0.1s geometry ok dims=[1.4, 2.0, 0.012] faces=98 slots=['fabric']",
+  "   0.1s seat height None",
+  "   0.6s blend + full glb ok, textures=3",
+  "   0.7s plan svg ok",
+  "   0.8s ifc ok",
+  "  67.4s thumbnail ok",
+  "  68.3s web glb 0.56 MB, tex 1024px q82, tris 188, draco=False"
+ ]
+}
