@@ -20134,5 +20134,4045 @@
   "qa_failed_checks": [],
   "photoreal_review": "Flush leaf, concealed frame and lever read correctly.",
   "status": "approved"
+ },
+ {
+  "code": "DOR-GRH-STR-090",
+  "type": "door",
+  "section": "architectural",
+  "form_family": "STR",
+  "name_en": "Flush door with horizontal V-grooves, charcoal, concealed frame, 90 x 240",
+  "name_ar": "باب مسطح بحزوز أفقية، فحمي، بحلق مخفي، 90 × 240",
+  "styles": [
+   "modern"
+  ],
+  "rooms": [
+   "living",
+   "majlis",
+   "master_bedroom",
+   "dining",
+   "home_office",
+   "entrance",
+   "children_bedroom"
+  ],
+  "width_m": 0.946,
+  "depth_m": 0.18,
+  "height_m": 2.431,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.9,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "door": [
+    "MAT-PNT-CHR-001",
+    "MAT-WOD-OAK-049",
+    "MAT-WOD-OAK-068",
+    "MAT-WOD-WAL-066",
+    "MAT-WOD-SMK-068",
+    "MAT-PNT-WHT-001",
+    "MAT-PNT-GRG-001",
+    "MAT-PNT-SGE-001",
+    "MAT-PNT-BLS-001",
+    "MAT-PNT-SKY-001",
+    "MAT-PNT-TEA-001",
+    "MAT-PNT-TER-001"
+   ],
+   "frame": [
+    "MAT-PNT-CHR-001",
+    "MAT-WOD-OAK-049",
+    "MAT-WOD-OAK-068",
+    "MAT-WOD-WAL-066",
+    "MAT-WOD-SMK-068",
+    "MAT-PNT-WHT-001",
+    "MAT-PNT-GRG-001",
+    "MAT-PNT-SGE-001",
+    "MAT-PNT-BLS-001",
+    "MAT-PNT-SKY-001",
+    "MAT-PNT-TEA-001",
+    "MAT-PNT-TER-001",
+    "MAT-PNT-BLK-001",
+    "MAT-MET-BLK-046"
+   ],
+   "handle": [
+    "MAT-MET-BLK-046",
+    "MAT-MET-BRS-007"
+   ]
+  },
+  "default_materials": {
+   "door": "MAT-PNT-CHR-001",
+   "frame": "MAT-PNT-CHR-001",
+   "handle": "MAT-MET-BLK-046"
+  },
+  "price_tier": "premium",
+  "price_sar": 3400,
+  "price_estimated": true,
+  "spec_en": "Solid-core flush leaf in charcoal matt lacquer with V-grooves every 300 mm on both faces, flush-finish concealed aluminium frame (no architrave), black lever on a slim rose. Door set, hinged: leaf 900 x 2400 x 45 mm, for a 150 mm wall; structural opening about 946 x 2431 mm. Hardware shown; lock, hinges or pivots and seals to the joiner's schedule.",
+  "spec_ar": "ضلفة مصمتة بلاكيه فحمي مطفي مع حزوز على شكل V كل 300 مم على الوجهين، حلق ألمنيوم مخفي مستوٍ مع الجدار (بدون إطار زخرفي)، ومقبض أسود على قاعدة رفيعة. طقم باب مفصلي: ضلفة 900 × 2400 × 45 مم، لجدار 150 مم؛ الفتحة الإنشائية حوالي 946 × 2431 مم. المقابض موضحة؛ القفل والمفصلات أو المحاور والعوازل حسب جدول النجار.",
+  "source": "Procedural (this library, tools/procedural/doors.py, door_set)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/architectural/DOR/DOR-GRH-STR-090/DOR-GRH-STR-090.blend",
+   "glb": "library/architectural/DOR/DOR-GRH-STR-090/DOR-GRH-STR-090.glb",
+   "web_glb": "library/architectural/DOR/DOR-GRH-STR-090/DOR-GRH-STR-090_web.glb",
+   "plan_svg": "library/architectural/DOR/DOR-GRH-STR-090/DOR-GRH-STR-090_plan.svg",
+   "ifc": "library/architectural/DOR/DOR-GRH-STR-090/DOR-GRH-STR-090.ifc",
+   "thumb": "library/architectural/DOR/DOR-GRH-STR-090/DOR-GRH-STR-090_thumb.png",
+   "textures": "library/architectural/DOR/DOR-GRH-STR-090/textures/"
+  },
+  "web_glb_bytes": 452920,
+  "tris_full": 1752,
+  "tris_web": 1752,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Charcoal matt lacquer and crisp horizontal V-grooves read as a real flush door; the concealed frame shows only a shadow line. Hinges are not modelled (leaf shown closed).",
+  "status": "approved"
+ },
+ {
+  "code": "DOR-GRV-STR-090",
+  "type": "door",
+  "section": "architectural",
+  "form_family": "STR",
+  "name_en": "Flush door with vertical V-grooves, greige, concealed frame, 90 x 240",
+  "name_ar": "باب مسطح بحزوز عمودية، جريج، بحلق مخفي، 90 × 240",
+  "styles": [
+   "modern"
+  ],
+  "rooms": [
+   "living",
+   "majlis",
+   "master_bedroom",
+   "dining",
+   "home_office",
+   "entrance"
+  ],
+  "width_m": 0.946,
+  "depth_m": 0.18,
+  "height_m": 2.431,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.9,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "door": [
+    "MAT-PNT-GRG-001",
+    "MAT-WOD-OAK-049",
+    "MAT-WOD-OAK-068",
+    "MAT-WOD-WAL-066",
+    "MAT-WOD-SMK-068",
+    "MAT-PNT-WHT-001",
+    "MAT-PNT-CHR-001",
+    "MAT-PNT-SGE-001",
+    "MAT-PNT-BLS-001",
+    "MAT-PNT-SKY-001",
+    "MAT-PNT-TEA-001",
+    "MAT-PNT-TER-001"
+   ],
+   "frame": [
+    "MAT-PNT-GRG-001",
+    "MAT-WOD-OAK-049",
+    "MAT-WOD-OAK-068",
+    "MAT-WOD-WAL-066",
+    "MAT-WOD-SMK-068",
+    "MAT-PNT-WHT-001",
+    "MAT-PNT-CHR-001",
+    "MAT-PNT-SGE-001",
+    "MAT-PNT-BLS-001",
+    "MAT-PNT-SKY-001",
+    "MAT-PNT-TEA-001",
+    "MAT-PNT-TER-001",
+    "MAT-PNT-BLK-001",
+    "MAT-MET-BLK-046"
+   ],
+   "handle": [
+    "MAT-MET-BLK-046",
+    "MAT-MET-BRS-007"
+   ]
+  },
+  "default_materials": {
+   "door": "MAT-PNT-GRG-001",
+   "frame": "MAT-PNT-GRG-001",
+   "handle": "MAT-MET-BLK-046"
+  },
+  "price_tier": "premium",
+  "price_sar": 3400,
+  "price_estimated": true,
+  "spec_en": "Solid-core flush leaf in greige satin lacquer with vertical V-grooves at 100 mm on both faces, concealed aluminium frame, black lever. Door set, hinged: leaf 900 x 2400 x 45 mm, for a 150 mm wall; structural opening about 946 x 2431 mm. Hardware shown; lock, hinges or pivots and seals to the joiner's schedule.",
+  "spec_ar": "ضلفة مصمتة بلاكيه جريج نصف لامع مع حزوز عمودية كل 100 مم على الوجهين، حلق ألمنيوم مخفي، ومقبض أسود. طقم باب مفصلي: ضلفة 900 × 2400 × 45 مم، لجدار 150 مم؛ الفتحة الإنشائية حوالي 946 × 2431 مم. المقابض موضحة؛ القفل والمفصلات أو المحاور والعوازل حسب جدول النجار.",
+  "source": "Procedural (this library, tools/procedural/doors.py, door_set)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/architectural/DOR/DOR-GRV-STR-090/DOR-GRV-STR-090.blend",
+   "glb": "library/architectural/DOR/DOR-GRV-STR-090/DOR-GRV-STR-090.glb",
+   "web_glb": "library/architectural/DOR/DOR-GRV-STR-090/DOR-GRV-STR-090_web.glb",
+   "plan_svg": "library/architectural/DOR/DOR-GRV-STR-090/DOR-GRV-STR-090_plan.svg",
+   "ifc": "library/architectural/DOR/DOR-GRV-STR-090/DOR-GRV-STR-090.ifc",
+   "thumb": "library/architectural/DOR/DOR-GRV-STR-090/DOR-GRV-STR-090_thumb.png",
+   "textures": "library/architectural/DOR/DOR-GRV-STR-090/textures/"
+  },
+  "web_glb_bytes": 509336,
+  "tris_full": 1808,
+  "tris_web": 1808,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Vertical grooves and greige satin finish read correctly.",
+  "status": "approved"
+ },
+ {
+  "code": "DOR-PVT-STR-120",
+  "type": "door",
+  "section": "architectural",
+  "form_family": "STR",
+  "name_en": "Oversized pivot door, smoked oak, long black pull, 120 x 270",
+  "name_ar": "باب محوري كبير، بلوط مدخن، مقبض سحب أسود طويل، 120 × 270",
+  "styles": [
+   "modern",
+   "warm_contemporary"
+  ],
+  "rooms": [
+   "living",
+   "majlis",
+   "master_bedroom",
+   "entrance"
+  ],
+  "width_m": 1.238,
+  "depth_m": 0.209,
+  "height_m": 2.729,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.8999999999999999,
+   "back": 0.8999999999999999,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "door": [
+    "MAT-WOD-SMK-068",
+    "MAT-WOD-OAK-049",
+    "MAT-WOD-OAK-068",
+    "MAT-WOD-WAL-066",
+    "MAT-PNT-WHT-001",
+    "MAT-PNT-GRG-001",
+    "MAT-PNT-CHR-001",
+    "MAT-PNT-SGE-001",
+    "MAT-PNT-BLS-001",
+    "MAT-PNT-SKY-001",
+    "MAT-PNT-TEA-001",
+    "MAT-PNT-TER-001"
+   ],
+   "frame": [
+    "MAT-PNT-BLK-001",
+    "MAT-WOD-OAK-049",
+    "MAT-WOD-OAK-068",
+    "MAT-WOD-WAL-066",
+    "MAT-WOD-SMK-068",
+    "MAT-PNT-WHT-001",
+    "MAT-PNT-GRG-001",
+    "MAT-PNT-CHR-001",
+    "MAT-PNT-SGE-001",
+    "MAT-PNT-BLS-001",
+    "MAT-PNT-SKY-001",
+    "MAT-PNT-TEA-001",
+    "MAT-PNT-TER-001",
+    "MAT-MET-BLK-046"
+   ],
+   "handle": [
+    "MAT-MET-BLK-046",
+    "MAT-MET-BRS-007"
+   ]
+  },
+  "default_materials": {
+   "door": "MAT-WOD-SMK-068",
+   "frame": "MAT-PNT-BLK-001",
+   "handle": "MAT-MET-BLK-046"
+  },
+  "price_tier": "luxury",
+  "price_sar": 16500,
+  "price_estimated": true,
+  "spec_en": "Engineered 55 mm leaf in smoked-oak veneer, offset centre pivot with hydraulic floor spring (90-degree hold-open), slim black aluminium frame, 1200 mm round black pull bar on both faces. Door set, centre-pivot (floor spring and top pivot): leaf 1200 x 2700 x 55 mm, for a 150 mm wall; structural opening about 1236 x 2726 mm. Hardware shown; lock, hinges or pivots and seals to the joiner's schedule.",
+  "spec_ar": "ضلفة هندسية 55 مم بقشرة البلوط المدخن، محور مركزي مزاح مع زنبرك أرضي هيدروليكي (تثبيت عند 90 درجة)، حلق ألمنيوم أسود رفيع، ومقبض سحب دائري أسود بطول 1200 مم على الوجهين. طقم باب محوري (زنبرك أرضي ومحور علوي): ضلفة 1200 × 2700 × 55 مم، لجدار 150 مم؛ الفتحة الإنشائية حوالي 1236 × 2726 مم. المقابض موضحة؛ القفل والمفصلات أو المحاور والعوازل حسب جدول النجار.",
+  "source": "Procedural (this library, tools/procedural/doors.py, door_set)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/architectural/DOR/DOR-PVT-STR-120/DOR-PVT-STR-120.blend",
+   "glb": "library/architectural/DOR/DOR-PVT-STR-120/DOR-PVT-STR-120.glb",
+   "web_glb": "library/architectural/DOR/DOR-PVT-STR-120/DOR-PVT-STR-120_web.glb",
+   "plan_svg": "library/architectural/DOR/DOR-PVT-STR-120/DOR-PVT-STR-120_plan.svg",
+   "ifc": "library/architectural/DOR/DOR-PVT-STR-120/DOR-PVT-STR-120.ifc",
+   "thumb": "library/architectural/DOR/DOR-PVT-STR-120/DOR-PVT-STR-120_thumb.png",
+   "textures": "library/architectural/DOR/DOR-PVT-STR-120/textures/"
+  },
+  "web_glb_bytes": 597128,
+  "tris_full": 1008,
+  "tris_web": 1008,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Oversized smoked-oak leaf, black frame and long pull read as a pivot door. The pivot hardware itself is hidden, as in reality.",
+  "status": "approved"
+ },
+ {
+  "code": "DOR-STL-STR-090",
+  "type": "door",
+  "section": "architectural",
+  "form_family": "STR",
+  "name_en": "Black steel-framed glass door, 8 panes, 90 x 240",
+  "name_ar": "باب زجاج بإطار فولاذي أسود، 8 ألواح، 90 × 240",
+  "styles": [
+   "modern"
+  ],
+  "rooms": [
+   "living",
+   "dining",
+   "home_office",
+   "master_bedroom"
+  ],
+  "width_m": 0.986,
+  "depth_m": 0.18,
+  "height_m": 2.451,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.9,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "door": [
+    "MAT-PNT-BLK-001",
+    "MAT-MET-BLK-046",
+    "MAT-PNT-CHR-001",
+    "MAT-MET-BRS-007"
+   ],
+   "frame": [
+    "MAT-PNT-BLK-001",
+    "MAT-MET-BLK-046",
+    "MAT-PNT-CHR-001"
+   ],
+   "handle": [
+    "MAT-MET-BLK-046",
+    "MAT-MET-BRS-007"
+   ],
+   "glass": [
+    "MAT-GLS-CLR-001",
+    "MAT-GLS-OPL-001",
+    "MAT-GLS-BRZ-001"
+   ]
+  },
+  "default_materials": {
+   "door": "MAT-PNT-BLK-001",
+   "frame": "MAT-PNT-BLK-001",
+   "handle": "MAT-MET-BLK-046",
+   "glass": "MAT-GLS-CLR-001"
+  },
+  "price_tier": "luxury",
+  "price_sar": 7800,
+  "price_estimated": true,
+  "spec_en": "Slim-profile black powder-coated steel leaf (50 mm stiles, 22 mm glazing bars) with eight panes of 6 mm toughened clear glass, matching steel frame, black lever. Door set, hinged: leaf 900 x 2400 x 40 mm, for a 150 mm wall; structural opening about 986 x 2451 mm. Hardware shown; lock, hinges or pivots and seals to the joiner's schedule.",
+  "spec_ar": "ضلفة من الفولاذ بمقاطع رفيعة مطلية بالبودرة الأسود (قوائم 50 مم وفواصل 22 مم) مع ثمانية ألواح زجاج شفاف مقسّى 6 مم، حلق فولاذي مطابق، ومقبض أسود. طقم باب مفصلي: ضلفة 900 × 2400 × 40 مم، لجدار 150 مم؛ الفتحة الإنشائية حوالي 986 × 2451 مم. المقابض موضحة؛ القفل والمفصلات أو المحاور والعوازل حسب جدول النجار.",
+  "source": "Procedural (this library, tools/procedural/doors.py, door_set)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/architectural/DOR/DOR-STL-STR-090/DOR-STL-STR-090.blend",
+   "glb": "library/architectural/DOR/DOR-STL-STR-090/DOR-STL-STR-090.glb",
+   "web_glb": "library/architectural/DOR/DOR-STL-STR-090/DOR-STL-STR-090_web.glb",
+   "plan_svg": "library/architectural/DOR/DOR-STL-STR-090/DOR-STL-STR-090_plan.svg",
+   "ifc": "library/architectural/DOR/DOR-STL-STR-090/DOR-STL-STR-090.ifc",
+   "thumb": "library/architectural/DOR/DOR-STL-STR-090/DOR-STL-STR-090_thumb.png",
+   "textures": "library/architectural/DOR/DOR-STL-STR-090/textures/"
+  },
+  "web_glb_bytes": 449376,
+  "tris_full": 1704,
+  "tris_web": 1704,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Slim black steel sections and clear panes read correctly; the new smooth matt powder-coat material avoids the mottled look of the shared black metal.",
+  "status": "approved"
+ },
+ {
+  "code": "DOR-STL-STR-160",
+  "type": "door",
+  "section": "architectural",
+  "form_family": "STR",
+  "name_en": "Black steel-framed glass double doors, 160 x 240",
+  "name_ar": "باب مزدوج زجاج بإطار فولاذي أسود، 160 × 240",
+  "styles": [
+   "modern"
+  ],
+  "rooms": [
+   "living",
+   "dining",
+   "home_office",
+   "majlis"
+  ],
+  "width_m": 1.686,
+  "depth_m": 0.18,
+  "height_m": 2.451,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.8,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "door": [
+    "MAT-PNT-BLK-001",
+    "MAT-MET-BLK-046",
+    "MAT-PNT-CHR-001",
+    "MAT-MET-BRS-007"
+   ],
+   "frame": [
+    "MAT-PNT-BLK-001",
+    "MAT-MET-BLK-046",
+    "MAT-PNT-CHR-001"
+   ],
+   "handle": [
+    "MAT-MET-BLK-046",
+    "MAT-MET-BRS-007"
+   ],
+   "glass": [
+    "MAT-GLS-CLR-001",
+    "MAT-GLS-OPL-001",
+    "MAT-GLS-BRZ-001"
+   ]
+  },
+  "default_materials": {
+   "door": "MAT-PNT-BLK-001",
+   "frame": "MAT-PNT-BLK-001",
+   "handle": "MAT-MET-BLK-046",
+   "glass": "MAT-GLS-CLR-001"
+  },
+  "price_tier": "luxury",
+  "price_sar": 13900,
+  "price_estimated": true,
+  "spec_en": "Pair of slim black steel leaves with eight 6 mm toughened clear panes each, flush bolts on the fixed leaf, steel frame, black levers on both leaves. Door set, hinged: two leaves 800 x 2400 x 40 mm, for a 150 mm wall; structural opening about 1686 x 2451 mm. Hardware shown; lock, hinges or pivots and seals to the joiner's schedule.",
+  "spec_ar": "ضلفتان من الفولاذ الأسود بمقاطع رفيعة، في كل منهما ثمانية ألواح زجاج شفاف مقسّى 6 مم، مزلاج مخفي في الضلفة الثابتة، حلق فولاذي، ومقابض سوداء على الضلفتين. طقم باب مفصلي: ضلفتان 800 × 2400 × 40 مم، لجدار 150 مم؛ الفتحة الإنشائية حوالي 1686 × 2451 مم. المقابض موضحة؛ القفل والمفصلات أو المحاور والعوازل حسب جدول النجار.",
+  "source": "Procedural (this library, tools/procedural/doors.py, door_set)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/architectural/DOR/DOR-STL-STR-160/DOR-STL-STR-160.blend",
+   "glb": "library/architectural/DOR/DOR-STL-STR-160/DOR-STL-STR-160.glb",
+   "web_glb": "library/architectural/DOR/DOR-STL-STR-160/DOR-STL-STR-160_web.glb",
+   "plan_svg": "library/architectural/DOR/DOR-STL-STR-160/DOR-STL-STR-160_plan.svg",
+   "ifc": "library/architectural/DOR/DOR-STL-STR-160/DOR-STL-STR-160.ifc",
+   "thumb": "library/architectural/DOR/DOR-STL-STR-160/DOR-STL-STR-160_thumb.png",
+   "textures": "library/architectural/DOR/DOR-STL-STR-160/textures/"
+  },
+  "web_glb_bytes": 523220,
+  "tris_full": 3316,
+  "tris_web": 3316,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Pair of steel-framed glass leaves with matching bars; reads correctly.",
+  "status": "approved"
+ },
+ {
+  "code": "DOR-PKT-STR-090",
+  "type": "door",
+  "section": "architectural",
+  "form_family": "STR",
+  "name_en": "Flush pocket sliding door, white, 90 x 240",
+  "name_ar": "باب منزلق داخل الجدار، مسطح، أبيض، 90 × 240",
+  "styles": [
+   "modern",
+   "scandinavian"
+  ],
+  "rooms": [
+   "living",
+   "majlis",
+   "master_bedroom",
+   "dining",
+   "home_office",
+   "entrance",
+   "children_bedroom"
+  ],
+  "width_m": 1.086,
+  "depth_m": 0.183,
+  "height_m": 2.501,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.3,
+   "back": 0.3,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "door": [
+    "MAT-PNT-WHT-001",
+    "MAT-WOD-OAK-049",
+    "MAT-WOD-OAK-068",
+    "MAT-WOD-WAL-066",
+    "MAT-WOD-SMK-068",
+    "MAT-PNT-GRG-001",
+    "MAT-PNT-CHR-001",
+    "MAT-PNT-SGE-001",
+    "MAT-PNT-BLS-001",
+    "MAT-PNT-SKY-001",
+    "MAT-PNT-TEA-001",
+    "MAT-PNT-TER-001"
+   ],
+   "frame": [
+    "MAT-PNT-WHT-001",
+    "MAT-WOD-OAK-049",
+    "MAT-WOD-OAK-068",
+    "MAT-WOD-WAL-066",
+    "MAT-WOD-SMK-068",
+    "MAT-PNT-GRG-001",
+    "MAT-PNT-CHR-001",
+    "MAT-PNT-SGE-001",
+    "MAT-PNT-BLS-001",
+    "MAT-PNT-SKY-001",
+    "MAT-PNT-TEA-001",
+    "MAT-PNT-TER-001",
+    "MAT-PNT-BLK-001",
+    "MAT-MET-BLK-046"
+   ],
+   "handle": [
+    "MAT-MET-BLK-046",
+    "MAT-MET-BRS-007"
+   ]
+  },
+  "default_materials": {
+   "door": "MAT-PNT-WHT-001",
+   "frame": "MAT-PNT-WHT-001",
+   "handle": "MAT-MET-BLK-046"
+  },
+  "price_tier": "premium",
+  "price_sar": 3900,
+  "price_estimated": true,
+  "spec_en": "Flush white satin-lacquered leaf sliding into a galvanised steel pocket cassette (soft-close both ways), flat 60 mm architraves, recessed flush pulls on both faces. Door set, sliding pocket (in a steel pocket cassette inside the wall): leaf 900 x 2400 x 45 mm, for a 150 mm wall; structural opening about 966 x 2441 mm. Hardware shown; lock, hinges or pivots and seals to the joiner's schedule.",
+  "spec_ar": "ضلفة مسطحة بلاكيه أبيض نصف لامع تنزلق داخل صندوق جيب فولاذي مجلفن (إغلاق هادئ في الاتجاهين)، إطارات مسطحة 60 مم، ومقابض غائرة على الوجهين. طقم باب منزلق داخل الجدار (في صندوق جيب فولاذي): ضلفة 900 × 2400 × 45 مم، لجدار 150 مم؛ الفتحة الإنشائية حوالي 966 × 2441 مم. المقابض موضحة؛ القفل والمفصلات أو المحاور والعوازل حسب جدول النجار.",
+  "source": "Procedural (this library, tools/procedural/doors.py, door_set)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/architectural/DOR/DOR-PKT-STR-090/DOR-PKT-STR-090.blend",
+   "glb": "library/architectural/DOR/DOR-PKT-STR-090/DOR-PKT-STR-090.glb",
+   "web_glb": "library/architectural/DOR/DOR-PKT-STR-090/DOR-PKT-STR-090_web.glb",
+   "plan_svg": "library/architectural/DOR/DOR-PKT-STR-090/DOR-PKT-STR-090_plan.svg",
+   "ifc": "library/architectural/DOR/DOR-PKT-STR-090/DOR-PKT-STR-090.ifc",
+   "thumb": "library/architectural/DOR/DOR-PKT-STR-090/DOR-PKT-STR-090_thumb.png",
+   "textures": "library/architectural/DOR/DOR-PKT-STR-090/textures/"
+  },
+  "web_glb_bytes": 457708,
+  "tris_full": 456,
+  "tris_web": 456,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "White flush pocket leaf with a recessed finger pull; the pocket (the cavity in the wall) is not modelled, only the opening.",
+  "status": "approved"
+ },
+ {
+  "code": "DOR-RED-STR-090",
+  "type": "door",
+  "section": "architectural",
+  "form_family": "STR",
+  "name_en": "Reeded-glass door in a black aluminium frame, 90 x 240",
+  "name_ar": "باب زجاج مضلّع بإطار ألمنيوم أسود، 90 × 240",
+  "styles": [
+   "modern"
+  ],
+  "rooms": [
+   "living",
+   "master_bedroom",
+   "home_office",
+   "dining"
+  ],
+  "width_m": 0.946,
+  "depth_m": 0.18,
+  "height_m": 2.431,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.9,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "door": [
+    "MAT-PNT-BLK-001",
+    "MAT-MET-BLK-046",
+    "MAT-PNT-CHR-001",
+    "MAT-MET-BRS-007"
+   ],
+   "frame": [
+    "MAT-PNT-BLK-001",
+    "MAT-MET-BLK-046",
+    "MAT-PNT-CHR-001",
+    "MAT-PNT-WHT-001"
+   ],
+   "handle": [
+    "MAT-MET-BLK-046",
+    "MAT-MET-BRS-007"
+   ],
+   "glass": [
+    "MAT-GLS-CLR-001",
+    "MAT-GLS-OPL-001",
+    "MAT-GLS-BRZ-001"
+   ]
+  },
+  "default_materials": {
+   "door": "MAT-PNT-BLK-001",
+   "frame": "MAT-PNT-BLK-001",
+   "handle": "MAT-MET-BLK-046",
+   "glass": "MAT-GLS-CLR-001"
+  },
+  "price_tier": "premium",
+  "price_sar": 5600,
+  "price_estimated": true,
+  "spec_en": "Black anodised aluminium leaf frame (70 mm stiles) glazed full height with 8 mm toughened reeded (fluted) glass for privacy with light, concealed frame, black lever. Door set, hinged: leaf 900 x 2400 x 45 mm, for a 150 mm wall; structural opening about 946 x 2431 mm. Hardware shown; lock, hinges or pivots and seals to the joiner's schedule.",
+  "spec_ar": "إطار ضلفة من الألمنيوم الأسود المؤكسد (قوائم 70 مم) بزجاج مضلّع مقسّى 8 مم بكامل الارتفاع يمنح الخصوصية مع مرور الضوء، حلق مخفي، ومقبض أسود. طقم باب مفصلي: ضلفة 900 × 2400 × 45 مم، لجدار 150 مم؛ الفتحة الإنشائية حوالي 946 × 2431 مم. المقابض موضحة؛ القفل والمفصلات أو المحاور والعوازل حسب جدول النجار.",
+  "source": "Procedural (this library, tools/procedural/doors.py, door_set)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/architectural/DOR/DOR-RED-STR-090/DOR-RED-STR-090.blend",
+   "glb": "library/architectural/DOR/DOR-RED-STR-090/DOR-RED-STR-090.glb",
+   "web_glb": "library/architectural/DOR/DOR-RED-STR-090/DOR-RED-STR-090_web.glb",
+   "plan_svg": "library/architectural/DOR/DOR-RED-STR-090/DOR-RED-STR-090_plan.svg",
+   "ifc": "library/architectural/DOR/DOR-RED-STR-090/DOR-RED-STR-090.ifc",
+   "thumb": "library/architectural/DOR/DOR-RED-STR-090/DOR-RED-STR-090_thumb.png",
+   "textures": "library/architectural/DOR/DOR-RED-STR-090/textures/"
+  },
+  "web_glb_bytes": 537308,
+  "tris_full": 3664,
+  "tris_web": 3664,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Reeded glass shows clear vertical flutes and distortion; black aluminium frame is smooth. The glass was rebuilt after the first QA run (zero-area faces).",
+  "status": "approved"
+ },
+ {
+  "code": "DOR-SHK-STR-090",
+  "type": "door",
+  "section": "architectural",
+  "form_family": "STR",
+  "name_en": "Oak shaker door, one panel, 90 x 220",
+  "name_ar": "باب شيكر من البلوط بحشوة واحدة، 90 × 220",
+  "styles": [
+   "warm_contemporary",
+   "scandinavian"
+  ],
+  "rooms": [
+   "living",
+   "majlis",
+   "master_bedroom",
+   "dining",
+   "home_office",
+   "entrance",
+   "children_bedroom"
+  ],
+  "width_m": 1.106,
+  "depth_m": 0.197,
+  "height_m": 2.311,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.9,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "door": [
+    "MAT-WOD-OAK-049",
+    "MAT-WOD-OAK-068",
+    "MAT-WOD-WAL-066",
+    "MAT-WOD-SMK-068",
+    "MAT-PNT-WHT-001",
+    "MAT-PNT-GRG-001",
+    "MAT-PNT-CHR-001",
+    "MAT-PNT-SGE-001",
+    "MAT-PNT-BLS-001",
+    "MAT-PNT-SKY-001",
+    "MAT-PNT-TEA-001",
+    "MAT-PNT-TER-001"
+   ],
+   "frame": [
+    "MAT-WOD-OAK-049",
+    "MAT-WOD-OAK-068",
+    "MAT-WOD-WAL-066",
+    "MAT-WOD-SMK-068",
+    "MAT-PNT-WHT-001",
+    "MAT-PNT-GRG-001",
+    "MAT-PNT-CHR-001",
+    "MAT-PNT-SGE-001",
+    "MAT-PNT-BLS-001",
+    "MAT-PNT-SKY-001",
+    "MAT-PNT-TEA-001",
+    "MAT-PNT-TER-001",
+    "MAT-PNT-BLK-001",
+    "MAT-MET-BLK-046"
+   ],
+   "handle": [
+    "MAT-MET-BRS-007",
+    "MAT-MET-BLK-046"
+   ]
+  },
+  "default_materials": {
+   "door": "MAT-WOD-OAK-049",
+   "frame": "MAT-WOD-OAK-049",
+   "handle": "MAT-MET-BRS-007"
+  },
+  "price_tier": "premium",
+  "price_sar": 2700,
+  "price_estimated": true,
+  "spec_en": "Solid oak stiles and rails with one flat recessed panel (shaker), natural matt lacquer, oak lining and flat 70 mm architraves, brushed-brass lever. Door set, hinged: leaf 900 x 2200 x 45 mm, for a 150 mm wall; structural opening about 966 x 2241 mm. Hardware shown; lock, hinges or pivots and seals to the joiner's schedule.",
+  "spec_ar": "قوائم وعوارض من البلوط الصلب مع حشوة مسطحة غائرة واحدة (طراز شيكر)، ورنيش مطفي طبيعي، حلق بلوط وإطارات مسطحة 70 مم، ومقبض نحاسي مصقول. طقم باب مفصلي: ضلفة 900 × 2200 × 45 مم، لجدار 150 مم؛ الفتحة الإنشائية حوالي 966 × 2241 مم. المقابض موضحة؛ القفل والمفصلات أو المحاور والعوازل حسب جدول النجار.",
+  "source": "Procedural (this library, tools/procedural/doors.py, door_set)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/architectural/DOR/DOR-SHK-STR-090/DOR-SHK-STR-090.blend",
+   "glb": "library/architectural/DOR/DOR-SHK-STR-090/DOR-SHK-STR-090.glb",
+   "web_glb": "library/architectural/DOR/DOR-SHK-STR-090/DOR-SHK-STR-090_web.glb",
+   "plan_svg": "library/architectural/DOR/DOR-SHK-STR-090/DOR-SHK-STR-090_plan.svg",
+   "ifc": "library/architectural/DOR/DOR-SHK-STR-090/DOR-SHK-STR-090.ifc",
+   "thumb": "library/architectural/DOR/DOR-SHK-STR-090/DOR-SHK-STR-090_thumb.png",
+   "textures": "library/architectural/DOR/DOR-SHK-STR-090/textures/"
+  },
+  "web_glb_bytes": 717124,
+  "tris_full": 1488,
+  "tris_web": 1488,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Oak shaker leaf and architraves read correctly. The oak grain is bold at this scale, a little stronger than typical rift-sawn veneer.",
+  "status": "approved"
+ },
+ {
+  "code": "DOR-FLT-STR-090",
+  "type": "door",
+  "section": "architectural",
+  "form_family": "STR",
+  "name_en": "Fluted walnut door, 90 x 240",
+  "name_ar": "باب جوز مضلّع، 90 × 240",
+  "styles": [
+   "warm_contemporary",
+   "modern"
+  ],
+  "rooms": [
+   "living",
+   "majlis",
+   "master_bedroom",
+   "dining"
+  ],
+  "width_m": 1.106,
+  "depth_m": 0.197,
+  "height_m": 2.511,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.9,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "door": [
+    "MAT-WOD-WAL-066",
+    "MAT-WOD-OAK-049",
+    "MAT-WOD-OAK-068",
+    "MAT-WOD-SMK-068",
+    "MAT-PNT-WHT-001",
+    "MAT-PNT-GRG-001",
+    "MAT-PNT-CHR-001",
+    "MAT-PNT-SGE-001",
+    "MAT-PNT-BLS-001",
+    "MAT-PNT-SKY-001",
+    "MAT-PNT-TEA-001",
+    "MAT-PNT-TER-001"
+   ],
+   "frame": [
+    "MAT-WOD-WAL-066",
+    "MAT-WOD-OAK-049",
+    "MAT-WOD-OAK-068",
+    "MAT-WOD-SMK-068",
+    "MAT-PNT-WHT-001",
+    "MAT-PNT-GRG-001",
+    "MAT-PNT-CHR-001",
+    "MAT-PNT-SGE-001",
+    "MAT-PNT-BLS-001",
+    "MAT-PNT-SKY-001",
+    "MAT-PNT-TEA-001",
+    "MAT-PNT-TER-001",
+    "MAT-PNT-BLK-001",
+    "MAT-MET-BLK-046"
+   ],
+   "handle": [
+    "MAT-MET-BRS-007",
+    "MAT-MET-BLK-046"
+   ]
+  },
+  "default_materials": {
+   "door": "MAT-WOD-WAL-066",
+   "frame": "MAT-WOD-WAL-066",
+   "handle": "MAT-MET-BRS-007"
+  },
+  "price_tier": "luxury",
+  "price_sar": 4600,
+  "price_estimated": true,
+  "spec_en": "Solid-core leaf faced on both sides with walnut-veneered half-round flutes at 16 mm pitch, walnut lining and flat architraves, brushed-brass lever. Door set, hinged: leaf 900 x 2400 x 45 mm, for a 150 mm wall; structural opening about 966 x 2441 mm. Hardware shown; lock, hinges or pivots and seals to the joiner's schedule.",
+  "spec_ar": "ضلفة مصمتة مكسوة على الوجهين بتضليع نصف دائري بقشرة الجوز كل 16 مم، حلق وإطارات مسطحة من الجوز، ومقبض نحاسي مصقول. طقم باب مفصلي: ضلفة 900 × 2400 × 45 مم، لجدار 150 مم؛ الفتحة الإنشائية حوالي 966 × 2441 مم. المقابض موضحة؛ القفل والمفصلات أو المحاور والعوازل حسب جدول النجار.",
+  "source": "Procedural (this library, tools/procedural/doors.py, door_set)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/architectural/DOR/DOR-FLT-STR-090/DOR-FLT-STR-090.blend",
+   "glb": "library/architectural/DOR/DOR-FLT-STR-090/DOR-FLT-STR-090.glb",
+   "web_glb": "library/architectural/DOR/DOR-FLT-STR-090/DOR-FLT-STR-090_web.glb",
+   "plan_svg": "library/architectural/DOR/DOR-FLT-STR-090/DOR-FLT-STR-090_plan.svg",
+   "ifc": "library/architectural/DOR/DOR-FLT-STR-090/DOR-FLT-STR-090.ifc",
+   "thumb": "library/architectural/DOR/DOR-FLT-STR-090/DOR-FLT-STR-090_thumb.png",
+   "textures": "library/architectural/DOR/DOR-FLT-STR-090/textures/"
+  },
+  "web_glb_bytes": 888356,
+  "tris_full": 8616,
+  "tris_web": 8616,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Fine walnut flutes catch the light well. The flutes were rebuilt after the first QA run (zero-area faces, some inward normals).",
+  "status": "approved"
+ },
+ {
+  "code": "DOR-CHN-STR-100",
+  "type": "door",
+  "section": "architectural",
+  "form_family": "STR",
+  "name_en": "Smoked oak door with brass pull channel, 100 x 240",
+  "name_ar": "باب بلوط مدخن بمجرى سحب نحاسي، 100 × 240",
+  "styles": [
+   "warm_contemporary",
+   "modern"
+  ],
+  "rooms": [
+   "living",
+   "majlis",
+   "master_bedroom",
+   "home_office"
+  ],
+  "width_m": 1.046,
+  "depth_m": 0.15,
+  "height_m": 2.431,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 1.0,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "door": [
+    "MAT-WOD-SMK-068",
+    "MAT-WOD-OAK-049",
+    "MAT-WOD-OAK-068",
+    "MAT-WOD-WAL-066",
+    "MAT-PNT-WHT-001",
+    "MAT-PNT-GRG-001",
+    "MAT-PNT-CHR-001",
+    "MAT-PNT-SGE-001",
+    "MAT-PNT-BLS-001",
+    "MAT-PNT-SKY-001",
+    "MAT-PNT-TEA-001",
+    "MAT-PNT-TER-001"
+   ],
+   "frame": [
+    "MAT-WOD-SMK-068",
+    "MAT-WOD-OAK-049",
+    "MAT-WOD-OAK-068",
+    "MAT-WOD-WAL-066",
+    "MAT-PNT-WHT-001",
+    "MAT-PNT-GRG-001",
+    "MAT-PNT-CHR-001",
+    "MAT-PNT-SGE-001",
+    "MAT-PNT-BLS-001",
+    "MAT-PNT-SKY-001",
+    "MAT-PNT-TEA-001",
+    "MAT-PNT-TER-001",
+    "MAT-PNT-BLK-001",
+    "MAT-MET-BLK-046"
+   ],
+   "handle": [
+    "MAT-MET-BRS-007",
+    "MAT-MET-BLK-046"
+   ]
+  },
+  "default_materials": {
+   "door": "MAT-WOD-SMK-068",
+   "frame": "MAT-WOD-SMK-068",
+   "handle": "MAT-MET-BRS-007"
+  },
+  "price_tier": "premium",
+  "price_sar": 4900,
+  "price_estimated": true,
+  "spec_en": "Flush leaf in smoked-oak veneer with a full-depth 35 x 1100 mm finger-pull channel lined in brushed brass near the lock edge (magnetic latch), concealed frame. Door set, hinged: leaf 1000 x 2400 x 45 mm, for a 150 mm wall; structural opening about 1046 x 2431 mm. Hardware shown; lock, hinges or pivots and seals to the joiner's schedule.",
+  "spec_ar": "ضلفة مسطحة بقشرة البلوط المدخن مع مجرى سحب للأصابع 35 × 1100 مم مبطن بالنحاس المصقول قرب حافة القفل (لسان مغناطيسي)، حلق مخفي. طقم باب مفصلي: ضلفة 1000 × 2400 × 45 مم، لجدار 150 مم؛ الفتحة الإنشائية حوالي 1046 × 2431 مم. المقابض موضحة؛ القفل والمفصلات أو المحاور والعوازل حسب جدول النجار.",
+  "source": "Procedural (this library, tools/procedural/doors.py, door_set)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/architectural/DOR/DOR-CHN-STR-100/DOR-CHN-STR-100.blend",
+   "glb": "library/architectural/DOR/DOR-CHN-STR-100/DOR-CHN-STR-100.glb",
+   "web_glb": "library/architectural/DOR/DOR-CHN-STR-100/DOR-CHN-STR-100_web.glb",
+   "plan_svg": "library/architectural/DOR/DOR-CHN-STR-100/DOR-CHN-STR-100_plan.svg",
+   "ifc": "library/architectural/DOR/DOR-CHN-STR-100/DOR-CHN-STR-100.ifc",
+   "thumb": "library/architectural/DOR/DOR-CHN-STR-100/DOR-CHN-STR-100_thumb.png",
+   "textures": "library/architectural/DOR/DOR-CHN-STR-100/textures/"
+  },
+  "web_glb_bytes": 418740,
+  "tris_full": 168,
+  "tris_web": 168,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Smoked oak leaf with a full-height brass channel pull reads correctly.",
+  "status": "approved"
+ },
+ {
+  "code": "DOR-BRN-STR-100",
+  "type": "door",
+  "section": "architectural",
+  "form_family": "STR",
+  "name_en": "Oak plank barn door on a black steel track, 100 x 220",
+  "name_ar": "باب حظيرة من ألواح البلوط على مجرى فولاذي أسود، 100 × 220",
+  "styles": [
+   "warm_contemporary",
+   "bohemian"
+  ],
+  "rooms": [
+   "living",
+   "master_bedroom",
+   "home_office",
+   "dining"
+  ],
+  "width_m": 2.25,
+  "depth_m": 0.292,
+  "height_m": 2.424,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.3,
+   "back": 0.3,
+   "left": 0.0,
+   "right": 1.0
+  },
+  "parts": {
+   "door": [
+    "MAT-WOD-OAK-049",
+    "MAT-WOD-OAK-068",
+    "MAT-WOD-WAL-066",
+    "MAT-WOD-SMK-068",
+    "MAT-PNT-WHT-001",
+    "MAT-PNT-GRG-001",
+    "MAT-PNT-CHR-001",
+    "MAT-PNT-SGE-001",
+    "MAT-PNT-BLS-001",
+    "MAT-PNT-SKY-001",
+    "MAT-PNT-TEA-001",
+    "MAT-PNT-TER-001"
+   ],
+   "frame": [
+    "MAT-WOD-OAK-049",
+    "MAT-WOD-OAK-068",
+    "MAT-WOD-WAL-066",
+    "MAT-WOD-SMK-068",
+    "MAT-PNT-WHT-001",
+    "MAT-PNT-GRG-001",
+    "MAT-PNT-CHR-001",
+    "MAT-PNT-SGE-001",
+    "MAT-PNT-BLS-001",
+    "MAT-PNT-SKY-001",
+    "MAT-PNT-TEA-001",
+    "MAT-PNT-TER-001",
+    "MAT-PNT-BLK-001",
+    "MAT-MET-BLK-046"
+   ],
+   "handle": [
+    "MAT-MET-BLK-046",
+    "MAT-MET-BRS-007"
+   ],
+   "track": [
+    "MAT-MET-BLK-046"
+   ]
+  },
+  "default_materials": {
+   "door": "MAT-WOD-OAK-049",
+   "frame": "MAT-WOD-OAK-049",
+   "handle": "MAT-MET-BLK-046",
+   "track": "MAT-MET-BLK-046"
+  },
+  "price_tier": "premium",
+  "price_sar": 4200,
+  "price_estimated": true,
+  "spec_en": "Vertical tongue-and-groove oak planks on a stable core, hung on a 2.25 m flat black steel track with two wheel hangers and soft-close stops, black pull bar; covers a 900 mm opening with oak lining and architrave. Door set, sliding on an exposed black steel track: leaf 1000 x 2200 x 40 mm, for a 150 mm wall; structural opening about 900 x 2160 mm. Hardware shown; lock, hinges or pivots and seals to the joiner's schedule.",
+  "spec_ar": "ألواح بلوط عمودية معشقة على قلب ثابت، معلقة على مجرى فولاذي أسود مسطح بطول 2.25 م بعجلتين ومصدات إغلاق هادئ، ومقبض سحب أسود؛ يغطي فتحة 900 مم مع حلق وإطار من البلوط. طقم باب منزلق على مجرى فولاذي أسود ظاهر: ضلفة 1000 × 2200 × 40 مم، لجدار 150 مم؛ الفتحة الإنشائية حوالي 900 × 2160 مم. المقابض موضحة؛ القفل والمفصلات أو المحاور والعوازل حسب جدول النجار.",
+  "source": "Procedural (this library, tools/procedural/doors.py, door_set)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/architectural/DOR/DOR-BRN-STR-100/DOR-BRN-STR-100.blend",
+   "glb": "library/architectural/DOR/DOR-BRN-STR-100/DOR-BRN-STR-100.glb",
+   "web_glb": "library/architectural/DOR/DOR-BRN-STR-100/DOR-BRN-STR-100_web.glb",
+   "plan_svg": "library/architectural/DOR/DOR-BRN-STR-100/DOR-BRN-STR-100_plan.svg",
+   "ifc": "library/architectural/DOR/DOR-BRN-STR-100/DOR-BRN-STR-100.ifc",
+   "thumb": "library/architectural/DOR/DOR-BRN-STR-100/DOR-BRN-STR-100_thumb.png",
+   "textures": "library/architectural/DOR/DOR-BRN-STR-100/textures/"
+  },
+  "web_glb_bytes": 778108,
+  "tris_full": 3696,
+  "tris_web": 3696,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Plank leaf, black flat-bar track, hangers and wheels read as a real barn door set. The track is shown at the length needed for the leaf to open fully.",
+  "status": "approved"
+ },
+ {
+  "code": "DOR-FRN-STR-140",
+  "type": "door",
+  "section": "architectural",
+  "form_family": "STR",
+  "name_en": "Oak French doors, three panes each, 140 x 240",
+  "name_ar": "باب فرنسي مزدوج من البلوط بثلاثة ألواح زجاج لكل ضلفة، 140 × 240",
+  "styles": [
+   "warm_contemporary"
+  ],
+  "rooms": [
+   "living",
+   "dining",
+   "majlis",
+   "home_office"
+  ],
+  "width_m": 1.606,
+  "depth_m": 0.197,
+  "height_m": 2.511,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.7,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "door": [
+    "MAT-WOD-OAK-049",
+    "MAT-WOD-OAK-068",
+    "MAT-WOD-WAL-066",
+    "MAT-WOD-SMK-068",
+    "MAT-PNT-WHT-001",
+    "MAT-PNT-GRG-001",
+    "MAT-PNT-CHR-001",
+    "MAT-PNT-SGE-001",
+    "MAT-PNT-BLS-001",
+    "MAT-PNT-SKY-001",
+    "MAT-PNT-TEA-001",
+    "MAT-PNT-TER-001"
+   ],
+   "frame": [
+    "MAT-WOD-OAK-049",
+    "MAT-WOD-OAK-068",
+    "MAT-WOD-WAL-066",
+    "MAT-WOD-SMK-068",
+    "MAT-PNT-WHT-001",
+    "MAT-PNT-GRG-001",
+    "MAT-PNT-CHR-001",
+    "MAT-PNT-SGE-001",
+    "MAT-PNT-BLS-001",
+    "MAT-PNT-SKY-001",
+    "MAT-PNT-TEA-001",
+    "MAT-PNT-TER-001",
+    "MAT-PNT-BLK-001",
+    "MAT-MET-BLK-046"
+   ],
+   "handle": [
+    "MAT-MET-BRS-007",
+    "MAT-MET-BLK-046"
+   ],
+   "glass": [
+    "MAT-GLS-CLR-001",
+    "MAT-GLS-OPL-001",
+    "MAT-GLS-BRZ-001"
+   ]
+  },
+  "default_materials": {
+   "door": "MAT-WOD-OAK-049",
+   "frame": "MAT-WOD-OAK-049",
+   "handle": "MAT-MET-BRS-007",
+   "glass": "MAT-GLS-CLR-001"
+  },
+  "price_tier": "premium",
+  "price_sar": 7200,
+  "price_estimated": true,
+  "spec_en": "Pair of solid oak glazed leaves, three 6 mm toughened clear panes each with oak beads, oak lining and flat architraves, brushed-brass levers. Door set, hinged: two leaves 700 x 2400 x 45 mm, for a 150 mm wall; structural opening about 1466 x 2441 mm. Hardware shown; lock, hinges or pivots and seals to the joiner's schedule.",
+  "spec_ar": "ضلفتان من البلوط الصلب بزجاج، ثلاثة ألواح شفافة مقسّاة 6 مم لكل ضلفة مع حواف بلوط، حلق وإطارات مسطحة من البلوط، ومقابض نحاسية مصقولة. طقم باب مفصلي: ضلفتان 700 × 2400 × 45 مم، لجدار 150 مم؛ الفتحة الإنشائية حوالي 1466 × 2441 مم. المقابض موضحة؛ القفل والمفصلات أو المحاور والعوازل حسب جدول النجار.",
+  "source": "Procedural (this library, tools/procedural/doors.py, door_set)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/architectural/DOR/DOR-FRN-STR-140/DOR-FRN-STR-140.blend",
+   "glb": "library/architectural/DOR/DOR-FRN-STR-140/DOR-FRN-STR-140.glb",
+   "web_glb": "library/architectural/DOR/DOR-FRN-STR-140/DOR-FRN-STR-140_web.glb",
+   "plan_svg": "library/architectural/DOR/DOR-FRN-STR-140/DOR-FRN-STR-140_plan.svg",
+   "ifc": "library/architectural/DOR/DOR-FRN-STR-140/DOR-FRN-STR-140.ifc",
+   "thumb": "library/architectural/DOR/DOR-FRN-STR-140/DOR-FRN-STR-140_thumb.png",
+   "textures": "library/architectural/DOR/DOR-FRN-STR-140/textures/"
+  },
+  "web_glb_bytes": 813268,
+  "tris_full": 3340,
+  "tris_web": 3340,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Oak French doors with beaded panes read correctly; oak grain is slightly bold.",
+  "status": "approved"
+ },
+ {
+  "code": "DOR-PKT-STR-160",
+  "type": "door",
+  "section": "architectural",
+  "form_family": "STR",
+  "name_en": "Double pocket doors with reeded glass, smoked oak, 160 x 240",
+  "name_ar": "باب مزدوج منزلق داخل الجدار بزجاج مضلّع، بلوط مدخن، 160 × 240",
+  "styles": [
+   "warm_contemporary",
+   "modern"
+  ],
+  "rooms": [
+   "living",
+   "dining",
+   "majlis"
+  ],
+  "width_m": 1.806,
+  "depth_m": 0.183,
+  "height_m": 2.511,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.3,
+   "back": 0.3,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "door": [
+    "MAT-WOD-SMK-068",
+    "MAT-WOD-OAK-049",
+    "MAT-WOD-OAK-068",
+    "MAT-WOD-WAL-066",
+    "MAT-PNT-WHT-001",
+    "MAT-PNT-GRG-001",
+    "MAT-PNT-CHR-001",
+    "MAT-PNT-SGE-001",
+    "MAT-PNT-BLS-001",
+    "MAT-PNT-SKY-001",
+    "MAT-PNT-TEA-001",
+    "MAT-PNT-TER-001"
+   ],
+   "frame": [
+    "MAT-WOD-SMK-068",
+    "MAT-WOD-OAK-049",
+    "MAT-WOD-OAK-068",
+    "MAT-WOD-WAL-066",
+    "MAT-PNT-WHT-001",
+    "MAT-PNT-GRG-001",
+    "MAT-PNT-CHR-001",
+    "MAT-PNT-SGE-001",
+    "MAT-PNT-BLS-001",
+    "MAT-PNT-SKY-001",
+    "MAT-PNT-TEA-001",
+    "MAT-PNT-TER-001",
+    "MAT-PNT-BLK-001",
+    "MAT-MET-BLK-046"
+   ],
+   "handle": [
+    "MAT-MET-BRS-007",
+    "MAT-MET-BLK-046"
+   ],
+   "glass": [
+    "MAT-GLS-CLR-001",
+    "MAT-GLS-OPL-001",
+    "MAT-GLS-BRZ-001"
+   ]
+  },
+  "default_materials": {
+   "door": "MAT-WOD-SMK-068",
+   "frame": "MAT-WOD-SMK-068",
+   "handle": "MAT-MET-BRS-007",
+   "glass": "MAT-GLS-CLR-001"
+  },
+  "price_tier": "luxury",
+  "price_sar": 9800,
+  "price_estimated": true,
+  "spec_en": "Two smoked-oak framed leaves with 8 mm reeded glass sliding into twin pocket cassettes, soft-close and synchronised, flat architraves, recessed brass flush pulls. Door set, sliding pocket (in a steel pocket cassette inside the wall): two leaves 800 x 2400 x 45 mm, for a 150 mm wall; structural opening about 1666 x 2441 mm. Hardware shown; lock, hinges or pivots and seals to the joiner's schedule.",
+  "spec_ar": "ضلفتان بإطار من البلوط المدخن وزجاج مضلّع 8 مم تنزلقان داخل صندوقي جيب، بإغلاق هادئ وحركة متزامنة، إطارات مسطحة، ومقابض نحاسية غائرة. طقم باب منزلق داخل الجدار (في صندوق جيب فولاذي): ضلفتان 800 × 2400 × 45 مم، لجدار 150 مم؛ الفتحة الإنشائية حوالي 1666 × 2441 مم. المقابض موضحة؛ القفل والمفصلات أو المحاور والعوازل حسب جدول النجار.",
+  "source": "Procedural (this library, tools/procedural/doors.py, door_set)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/architectural/DOR/DOR-PKT-STR-160/DOR-PKT-STR-160.blend",
+   "glb": "library/architectural/DOR/DOR-PKT-STR-160/DOR-PKT-STR-160.glb",
+   "web_glb": "library/architectural/DOR/DOR-PKT-STR-160/DOR-PKT-STR-160_web.glb",
+   "plan_svg": "library/architectural/DOR/DOR-PKT-STR-160/DOR-PKT-STR-160_plan.svg",
+   "ifc": "library/architectural/DOR/DOR-PKT-STR-160/DOR-PKT-STR-160.ifc",
+   "thumb": "library/architectural/DOR/DOR-PKT-STR-160/DOR-PKT-STR-160_thumb.png",
+   "textures": "library/architectural/DOR/DOR-PKT-STR-160/textures/"
+  },
+  "web_glb_bytes": 640936,
+  "tris_full": 4492,
+  "tris_web": 4492,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Double pocket leaves with reeded glass read correctly; the wall pockets are not modelled.",
+  "status": "approved"
+ },
+ {
+  "code": "DOR-ARC-CRV-090",
+  "type": "door",
+  "section": "architectural",
+  "form_family": "CRV",
+  "name_en": "Arched oak door with arched panel, 90 x 240",
+  "name_ar": "باب بلوط مقوس بحشوة مقوسة، 90 × 240",
+  "styles": [
+   "warm_contemporary",
+   "bohemian"
+  ],
+  "rooms": [
+   "living",
+   "majlis",
+   "master_bedroom",
+   "dining",
+   "home_office",
+   "entrance"
+  ],
+  "width_m": 1.106,
+  "depth_m": 0.197,
+  "height_m": 2.511,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.9,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "door": [
+    "MAT-WOD-OAK-049",
+    "MAT-WOD-OAK-068",
+    "MAT-WOD-WAL-066",
+    "MAT-WOD-SMK-068",
+    "MAT-PNT-WHT-001",
+    "MAT-PNT-GRG-001",
+    "MAT-PNT-CHR-001",
+    "MAT-PNT-SGE-001",
+    "MAT-PNT-BLS-001",
+    "MAT-PNT-SKY-001",
+    "MAT-PNT-TEA-001",
+    "MAT-PNT-TER-001"
+   ],
+   "frame": [
+    "MAT-WOD-OAK-049",
+    "MAT-WOD-OAK-068",
+    "MAT-WOD-WAL-066",
+    "MAT-WOD-SMK-068",
+    "MAT-PNT-WHT-001",
+    "MAT-PNT-GRG-001",
+    "MAT-PNT-CHR-001",
+    "MAT-PNT-SGE-001",
+    "MAT-PNT-BLS-001",
+    "MAT-PNT-SKY-001",
+    "MAT-PNT-TEA-001",
+    "MAT-PNT-TER-001",
+    "MAT-PNT-BLK-001",
+    "MAT-MET-BLK-046"
+   ],
+   "handle": [
+    "MAT-MET-BRS-007",
+    "MAT-MET-BLK-046"
+   ]
+  },
+  "default_materials": {
+   "door": "MAT-WOD-OAK-049",
+   "frame": "MAT-WOD-OAK-049",
+   "handle": "MAT-MET-BRS-007"
+  },
+  "price_tier": "premium",
+  "price_sar": 3900,
+  "price_estimated": true,
+  "spec_en": "Round-headed solid oak leaf with one arched recessed panel, arched oak lining and flat architrave, brushed-brass lever. Door set, hinged: leaf 900 x 2400 x 45 mm, for a 150 mm wall; structural opening about 966 x 2441 mm (arched head). Hardware shown; lock, hinges or pivots and seals to the joiner's schedule.",
+  "spec_ar": "ضلفة من البلوط الصلب برأس نصف دائري وحشوة غائرة مقوسة، حلق وإطار مسطح مقوسان من البلوط، ومقبض نحاسي مصقول. طقم باب مفصلي: ضلفة 900 × 2400 × 45 مم، لجدار 150 مم؛ الفتحة الإنشائية حوالي 966 × 2441 مم (رأس مقوس). المقابض موضحة؛ القفل والمفصلات أو المحاور والعوازل حسب جدول النجار.",
+  "source": "Procedural (this library, tools/procedural/doors.py, door_set)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/architectural/DOR/DOR-ARC-CRV-090/DOR-ARC-CRV-090.blend",
+   "glb": "library/architectural/DOR/DOR-ARC-CRV-090/DOR-ARC-CRV-090.glb",
+   "web_glb": "library/architectural/DOR/DOR-ARC-CRV-090/DOR-ARC-CRV-090_web.glb",
+   "plan_svg": "library/architectural/DOR/DOR-ARC-CRV-090/DOR-ARC-CRV-090_plan.svg",
+   "ifc": "library/architectural/DOR/DOR-ARC-CRV-090/DOR-ARC-CRV-090.ifc",
+   "thumb": "library/architectural/DOR/DOR-ARC-CRV-090/DOR-ARC-CRV-090_thumb.png",
+   "textures": "library/architectural/DOR/DOR-ARC-CRV-090/textures/"
+  },
+  "web_glb_bytes": 862244,
+  "tris_full": 4684,
+  "tris_web": 4684,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Round-headed oak leaf, matching arched panel and arched architraves read correctly; grain slightly bold.",
+  "status": "approved"
+ },
+ {
+  "code": "DOR-2PN-CLS-090",
+  "type": "door",
+  "section": "architectural",
+  "form_family": "CLS",
+  "name_en": "Two-panel raised-moulded door, white, 90 x 220",
+  "name_ar": "باب بحشوتين بارزتين بإطارات، أبيض، 90 × 220",
+  "styles": [
+   "modern_classic"
+  ],
+  "rooms": [
+   "living",
+   "majlis",
+   "master_bedroom",
+   "dining",
+   "home_office",
+   "entrance"
+  ],
+  "width_m": 1.166,
+  "depth_m": 0.232,
+  "height_m": 2.357,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.9,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "door": [
+    "MAT-PNT-WHT-001",
+    "MAT-WOD-OAK-049",
+    "MAT-WOD-OAK-068",
+    "MAT-WOD-WAL-066",
+    "MAT-WOD-SMK-068",
+    "MAT-PNT-GRG-001",
+    "MAT-PNT-CHR-001",
+    "MAT-PNT-SGE-001",
+    "MAT-PNT-BLS-001",
+    "MAT-PNT-SKY-001",
+    "MAT-PNT-TEA-001",
+    "MAT-PNT-TER-001"
+   ],
+   "frame": [
+    "MAT-PNT-WHT-001",
+    "MAT-WOD-OAK-049",
+    "MAT-WOD-OAK-068",
+    "MAT-WOD-WAL-066",
+    "MAT-WOD-SMK-068",
+    "MAT-PNT-GRG-001",
+    "MAT-PNT-CHR-001",
+    "MAT-PNT-SGE-001",
+    "MAT-PNT-BLS-001",
+    "MAT-PNT-SKY-001",
+    "MAT-PNT-TEA-001",
+    "MAT-PNT-TER-001",
+    "MAT-PNT-BLK-001",
+    "MAT-MET-BLK-046"
+   ],
+   "handle": [
+    "MAT-MET-BRS-007",
+    "MAT-MET-BLK-046"
+   ]
+  },
+  "default_materials": {
+   "door": "MAT-PNT-WHT-001",
+   "frame": "MAT-PNT-WHT-001",
+   "handle": "MAT-MET-BRS-007"
+  },
+  "price_tier": "premium",
+  "price_sar": 2900,
+  "price_estimated": true,
+  "spec_en": "Solid-core leaf with two raised and fielded panels framed by bolection mouldings on both faces, white satin lacquer, moulded architraves with a cornice cap, aged-brass curved lever. Door set, hinged: leaf 900 x 2200 x 45 mm, for a 150 mm wall; structural opening about 966 x 2241 mm. Hardware shown; lock, hinges or pivots and seals to the joiner's schedule.",
+  "spec_ar": "ضلفة مصمتة بحشوتين بارزتين بإطارات زخرفية على الوجهين، لاكيه أبيض نصف لامع، إطارات زخرفية مع تاج كورنيش، ومقبض نحاسي معتّق منحنٍ. طقم باب مفصلي: ضلفة 900 × 2200 × 45 مم، لجدار 150 مم؛ الفتحة الإنشائية حوالي 966 × 2241 مم. المقابض موضحة؛ القفل والمفصلات أو المحاور والعوازل حسب جدول النجار.",
+  "source": "Procedural (this library, tools/procedural/doors.py, door_set)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/architectural/DOR/DOR-2PN-CLS-090/DOR-2PN-CLS-090.blend",
+   "glb": "library/architectural/DOR/DOR-2PN-CLS-090/DOR-2PN-CLS-090.glb",
+   "web_glb": "library/architectural/DOR/DOR-2PN-CLS-090/DOR-2PN-CLS-090_web.glb",
+   "plan_svg": "library/architectural/DOR/DOR-2PN-CLS-090/DOR-2PN-CLS-090_plan.svg",
+   "ifc": "library/architectural/DOR/DOR-2PN-CLS-090/DOR-2PN-CLS-090.ifc",
+   "thumb": "library/architectural/DOR/DOR-2PN-CLS-090/DOR-2PN-CLS-090_thumb.png",
+   "textures": "library/architectural/DOR/DOR-2PN-CLS-090/textures/"
+  },
+  "web_glb_bytes": 595708,
+  "tris_full": 2392,
+  "tris_web": 2392,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Raised and moulded panels, moulded architraves and cap read as a real classic door.",
+  "status": "approved"
+ },
+ {
+  "code": "DOR-4PN-CLS-090",
+  "type": "door",
+  "section": "architectural",
+  "form_family": "CLS",
+  "name_en": "Four-panel raised-moulded door, white, 90 x 220",
+  "name_ar": "باب بأربع حشوات بارزة، أبيض، 90 × 220",
+  "styles": [
+   "modern_classic"
+  ],
+  "rooms": [
+   "living",
+   "majlis",
+   "master_bedroom",
+   "dining",
+   "home_office",
+   "entrance"
+  ],
+  "width_m": 1.166,
+  "depth_m": 0.232,
+  "height_m": 2.357,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.9,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "door": [
+    "MAT-PNT-WHT-001",
+    "MAT-WOD-OAK-049",
+    "MAT-WOD-OAK-068",
+    "MAT-WOD-WAL-066",
+    "MAT-WOD-SMK-068",
+    "MAT-PNT-GRG-001",
+    "MAT-PNT-CHR-001",
+    "MAT-PNT-SGE-001",
+    "MAT-PNT-BLS-001",
+    "MAT-PNT-SKY-001",
+    "MAT-PNT-TEA-001",
+    "MAT-PNT-TER-001"
+   ],
+   "frame": [
+    "MAT-PNT-WHT-001",
+    "MAT-WOD-OAK-049",
+    "MAT-WOD-OAK-068",
+    "MAT-WOD-WAL-066",
+    "MAT-WOD-SMK-068",
+    "MAT-PNT-GRG-001",
+    "MAT-PNT-CHR-001",
+    "MAT-PNT-SGE-001",
+    "MAT-PNT-BLS-001",
+    "MAT-PNT-SKY-001",
+    "MAT-PNT-TEA-001",
+    "MAT-PNT-TER-001",
+    "MAT-PNT-BLK-001",
+    "MAT-MET-BLK-046"
+   ],
+   "handle": [
+    "MAT-MET-BRS-007",
+    "MAT-MET-BLK-046"
+   ]
+  },
+  "default_materials": {
+   "door": "MAT-PNT-WHT-001",
+   "frame": "MAT-PNT-WHT-001",
+   "handle": "MAT-MET-BRS-007"
+  },
+  "price_tier": "premium",
+  "price_sar": 3100,
+  "price_estimated": true,
+  "spec_en": "Four raised and fielded panels with bolection mouldings on both faces, white satin lacquer, moulded architraves with cornice cap, aged-brass lever. Door set, hinged: leaf 900 x 2200 x 45 mm, for a 150 mm wall; structural opening about 966 x 2241 mm. Hardware shown; lock, hinges or pivots and seals to the joiner's schedule.",
+  "spec_ar": "أربع حشوات بارزة بإطارات زخرفية على الوجهين، لاكيه أبيض نصف لامع، إطارات زخرفية مع تاج كورنيش، ومقبض نحاسي معتّق. طقم باب مفصلي: ضلفة 900 × 2200 × 45 مم، لجدار 150 مم؛ الفتحة الإنشائية حوالي 966 × 2241 مم. المقابض موضحة؛ القفل والمفصلات أو المحاور والعوازل حسب جدول النجار.",
+  "source": "Procedural (this library, tools/procedural/doors.py, door_set)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/architectural/DOR/DOR-4PN-CLS-090/DOR-4PN-CLS-090.blend",
+   "glb": "library/architectural/DOR/DOR-4PN-CLS-090/DOR-4PN-CLS-090.glb",
+   "web_glb": "library/architectural/DOR/DOR-4PN-CLS-090/DOR-4PN-CLS-090_web.glb",
+   "plan_svg": "library/architectural/DOR/DOR-4PN-CLS-090/DOR-4PN-CLS-090_plan.svg",
+   "ifc": "library/architectural/DOR/DOR-4PN-CLS-090/DOR-4PN-CLS-090.ifc",
+   "thumb": "library/architectural/DOR/DOR-4PN-CLS-090/DOR-4PN-CLS-090_thumb.png",
+   "textures": "library/architectural/DOR/DOR-4PN-CLS-090/textures/"
+  },
+  "web_glb_bytes": 631780,
+  "tris_full": 2856,
+  "tris_web": 2856,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Four raised-moulded panels read correctly.",
+  "status": "approved"
+ },
+ {
+  "code": "DOR-5PN-CLS-090",
+  "type": "door",
+  "section": "architectural",
+  "form_family": "CLS",
+  "name_en": "Five-panel door, greige, 90 x 220",
+  "name_ar": "باب بخمس حشوات أفقية، جريج، 90 × 220",
+  "styles": [
+   "modern_classic",
+   "warm_contemporary"
+  ],
+  "rooms": [
+   "living",
+   "majlis",
+   "master_bedroom",
+   "dining",
+   "home_office",
+   "entrance"
+  ],
+  "width_m": 1.108,
+  "depth_m": 0.218,
+  "height_m": 2.312,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.9,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "door": [
+    "MAT-PNT-GRG-001",
+    "MAT-WOD-OAK-049",
+    "MAT-WOD-OAK-068",
+    "MAT-WOD-WAL-066",
+    "MAT-WOD-SMK-068",
+    "MAT-PNT-WHT-001",
+    "MAT-PNT-CHR-001",
+    "MAT-PNT-SGE-001",
+    "MAT-PNT-BLS-001",
+    "MAT-PNT-SKY-001",
+    "MAT-PNT-TEA-001",
+    "MAT-PNT-TER-001"
+   ],
+   "frame": [
+    "MAT-PNT-GRG-001",
+    "MAT-WOD-OAK-049",
+    "MAT-WOD-OAK-068",
+    "MAT-WOD-WAL-066",
+    "MAT-WOD-SMK-068",
+    "MAT-PNT-WHT-001",
+    "MAT-PNT-CHR-001",
+    "MAT-PNT-SGE-001",
+    "MAT-PNT-BLS-001",
+    "MAT-PNT-SKY-001",
+    "MAT-PNT-TEA-001",
+    "MAT-PNT-TER-001",
+    "MAT-PNT-BLK-001",
+    "MAT-MET-BLK-046"
+   ],
+   "handle": [
+    "MAT-MET-BRS-007",
+    "MAT-MET-BLK-046"
+   ]
+  },
+  "default_materials": {
+   "door": "MAT-PNT-GRG-001",
+   "frame": "MAT-PNT-GRG-001",
+   "handle": "MAT-MET-BRS-007"
+  },
+  "price_tier": "premium",
+  "price_sar": 2800,
+  "price_estimated": true,
+  "spec_en": "Five equal flat recessed horizontal panels, greige satin lacquer, moulded architraves, aged-brass lever. Door set, hinged: leaf 900 x 2200 x 45 mm, for a 150 mm wall; structural opening about 966 x 2241 mm. Hardware shown; lock, hinges or pivots and seals to the joiner's schedule.",
+  "spec_ar": "خمس حشوات أفقية غائرة متساوية، لاكيه جريج نصف لامع، إطارات زخرفية، ومقبض نحاسي معتّق. طقم باب مفصلي: ضلفة 900 × 2200 × 45 مم، لجدار 150 مم؛ الفتحة الإنشائية حوالي 966 × 2241 مم. المقابض موضحة؛ القفل والمفصلات أو المحاور والعوازل حسب جدول النجار.",
+  "source": "Procedural (this library, tools/procedural/doors.py, door_set)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/architectural/DOR/DOR-5PN-CLS-090/DOR-5PN-CLS-090.blend",
+   "glb": "library/architectural/DOR/DOR-5PN-CLS-090/DOR-5PN-CLS-090.glb",
+   "web_glb": "library/architectural/DOR/DOR-5PN-CLS-090/DOR-5PN-CLS-090_web.glb",
+   "plan_svg": "library/architectural/DOR/DOR-5PN-CLS-090/DOR-5PN-CLS-090_plan.svg",
+   "ifc": "library/architectural/DOR/DOR-5PN-CLS-090/DOR-5PN-CLS-090.ifc",
+   "thumb": "library/architectural/DOR/DOR-5PN-CLS-090/DOR-5PN-CLS-090_thumb.png",
+   "textures": "library/architectural/DOR/DOR-5PN-CLS-090/textures/"
+  },
+  "web_glb_bytes": 546160,
+  "tris_full": 1792,
+  "tris_web": 1792,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Five flat panels in greige read correctly.",
+  "status": "approved"
+ },
+ {
+  "code": "DOR-FRN-CLS-140",
+  "type": "door",
+  "section": "architectural",
+  "form_family": "CLS",
+  "name_en": "Classic French doors with glazing bars and raised base panels, 140 x 240",
+  "name_ar": "باب فرنسي كلاسيكي مزدوج بفواصل زجاج وحشوات سفلية بارزة، 140 × 240",
+  "styles": [
+   "modern_classic"
+  ],
+  "rooms": [
+   "living",
+   "dining",
+   "majlis",
+   "entrance"
+  ],
+  "width_m": 1.666,
+  "depth_m": 0.232,
+  "height_m": 2.557,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.7,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "door": [
+    "MAT-PNT-WHT-001",
+    "MAT-WOD-OAK-049",
+    "MAT-WOD-OAK-068",
+    "MAT-WOD-WAL-066",
+    "MAT-WOD-SMK-068",
+    "MAT-PNT-GRG-001",
+    "MAT-PNT-CHR-001",
+    "MAT-PNT-SGE-001",
+    "MAT-PNT-BLS-001",
+    "MAT-PNT-SKY-001",
+    "MAT-PNT-TEA-001",
+    "MAT-PNT-TER-001"
+   ],
+   "frame": [
+    "MAT-PNT-WHT-001",
+    "MAT-WOD-OAK-049",
+    "MAT-WOD-OAK-068",
+    "MAT-WOD-WAL-066",
+    "MAT-WOD-SMK-068",
+    "MAT-PNT-GRG-001",
+    "MAT-PNT-CHR-001",
+    "MAT-PNT-SGE-001",
+    "MAT-PNT-BLS-001",
+    "MAT-PNT-SKY-001",
+    "MAT-PNT-TEA-001",
+    "MAT-PNT-TER-001",
+    "MAT-PNT-BLK-001",
+    "MAT-MET-BLK-046"
+   ],
+   "handle": [
+    "MAT-MET-BRS-007",
+    "MAT-MET-BLK-046"
+   ],
+   "glass": [
+    "MAT-GLS-CLR-001",
+    "MAT-GLS-OPL-001",
+    "MAT-GLS-BRZ-001"
+   ]
+  },
+  "default_materials": {
+   "door": "MAT-PNT-WHT-001",
+   "frame": "MAT-PNT-WHT-001",
+   "handle": "MAT-MET-BRS-007",
+   "glass": "MAT-GLS-CLR-001"
+  },
+  "price_tier": "luxury",
+  "price_sar": 8400,
+  "price_estimated": true,
+  "spec_en": "Pair of white lacquered leaves, each with eight 6 mm toughened clear panes between moulded glazing bars over a raised and fielded base panel, moulded architraves with cornice, aged-brass levers. Door set, hinged: two leaves 700 x 2400 x 45 mm, for a 150 mm wall; structural opening about 1466 x 2441 mm. Hardware shown; lock, hinges or pivots and seals to the joiner's schedule.",
+  "spec_ar": "ضلفتان بلاكيه أبيض، في كل منهما ثمانية ألواح زجاج شفاف مقسّى 6 مم بين فواصل زخرفية فوق حشوة سفلية بارزة، إطارات زخرفية مع كورنيش، ومقابض نحاسية معتّقة. طقم باب مفصلي: ضلفتان 700 × 2400 × 45 مم، لجدار 150 مم؛ الفتحة الإنشائية حوالي 1466 × 2441 مم. المقابض موضحة؛ القفل والمفصلات أو المحاور والعوازل حسب جدول النجار.",
+  "source": "Procedural (this library, tools/procedural/doors.py, door_set)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/architectural/DOR/DOR-FRN-CLS-140/DOR-FRN-CLS-140.blend",
+   "glb": "library/architectural/DOR/DOR-FRN-CLS-140/DOR-FRN-CLS-140.glb",
+   "web_glb": "library/architectural/DOR/DOR-FRN-CLS-140/DOR-FRN-CLS-140_web.glb",
+   "plan_svg": "library/architectural/DOR/DOR-FRN-CLS-140/DOR-FRN-CLS-140_plan.svg",
+   "ifc": "library/architectural/DOR/DOR-FRN-CLS-140/DOR-FRN-CLS-140.ifc",
+   "thumb": "library/architectural/DOR/DOR-FRN-CLS-140/DOR-FRN-CLS-140_thumb.png",
+   "textures": "library/architectural/DOR/DOR-FRN-CLS-140/textures/"
+  },
+  "web_glb_bytes": 924144,
+  "tris_full": 7332,
+  "tris_web": 7332,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Glazing bars, raised base panels and moulded casings read correctly.",
+  "status": "approved"
+ },
+ {
+  "code": "DOR-DBL-CLS-140",
+  "type": "door",
+  "section": "architectural",
+  "form_family": "CLS",
+  "name_en": "Double interior raised-panel doors, white, 140 x 260",
+  "name_ar": "باب داخلي مزدوج بحشوات بارزة، أبيض، 140 × 260",
+  "styles": [
+   "modern_classic"
+  ],
+  "rooms": [
+   "majlis",
+   "living",
+   "dining",
+   "master_bedroom"
+  ],
+  "width_m": 1.686,
+  "depth_m": 0.232,
+  "height_m": 2.767,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.7,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "door": [
+    "MAT-PNT-WHT-001",
+    "MAT-WOD-OAK-049",
+    "MAT-WOD-OAK-068",
+    "MAT-WOD-WAL-066",
+    "MAT-WOD-SMK-068",
+    "MAT-PNT-GRG-001",
+    "MAT-PNT-CHR-001",
+    "MAT-PNT-SGE-001",
+    "MAT-PNT-BLS-001",
+    "MAT-PNT-SKY-001",
+    "MAT-PNT-TEA-001",
+    "MAT-PNT-TER-001"
+   ],
+   "frame": [
+    "MAT-PNT-WHT-001",
+    "MAT-WOD-OAK-049",
+    "MAT-WOD-OAK-068",
+    "MAT-WOD-WAL-066",
+    "MAT-WOD-SMK-068",
+    "MAT-PNT-GRG-001",
+    "MAT-PNT-CHR-001",
+    "MAT-PNT-SGE-001",
+    "MAT-PNT-BLS-001",
+    "MAT-PNT-SKY-001",
+    "MAT-PNT-TEA-001",
+    "MAT-PNT-TER-001",
+    "MAT-PNT-BLK-001",
+    "MAT-MET-BLK-046"
+   ],
+   "handle": [
+    "MAT-MET-BRS-007",
+    "MAT-MET-BLK-046"
+   ]
+  },
+  "default_materials": {
+   "door": "MAT-PNT-WHT-001",
+   "frame": "MAT-PNT-WHT-001",
+   "handle": "MAT-MET-BRS-007"
+  },
+  "price_tier": "luxury",
+  "price_sar": 9500,
+  "price_estimated": true,
+  "spec_en": "Pair of tall solid-core leaves, two raised and fielded panels each with bolection mouldings on both faces, white satin lacquer, 90 mm moulded architraves with cornice cap, aged-brass levers. Door set, hinged: two leaves 700 x 2600 x 45 mm, for a 150 mm wall; structural opening about 1466 x 2641 mm. Hardware shown; lock, hinges or pivots and seals to the joiner's schedule.",
+  "spec_ar": "ضلفتان طويلتان مصمتتان بحشوتين بارزتين لكل منهما بإطارات زخرفية على الوجهين، لاكيه أبيض نصف لامع، إطارات زخرفية 90 مم مع تاج كورنيش، ومقابض نحاسية معتّقة. طقم باب مفصلي: ضلفتان 700 × 2600 × 45 مم، لجدار 150 مم؛ الفتحة الإنشائية حوالي 1466 × 2641 مم. المقابض موضحة؛ القفل والمفصلات أو المحاور والعوازل حسب جدول النجار.",
+  "source": "Procedural (this library, tools/procedural/doors.py, door_set)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/architectural/DOR/DOR-DBL-CLS-140/DOR-DBL-CLS-140.blend",
+   "glb": "library/architectural/DOR/DOR-DBL-CLS-140/DOR-DBL-CLS-140.glb",
+   "web_glb": "library/architectural/DOR/DOR-DBL-CLS-140/DOR-DBL-CLS-140_web.glb",
+   "plan_svg": "library/architectural/DOR/DOR-DBL-CLS-140/DOR-DBL-CLS-140_plan.svg",
+   "ifc": "library/architectural/DOR/DOR-DBL-CLS-140/DOR-DBL-CLS-140.ifc",
+   "thumb": "library/architectural/DOR/DOR-DBL-CLS-140/DOR-DBL-CLS-140_thumb.png",
+   "textures": "library/architectural/DOR/DOR-DBL-CLS-140/textures/"
+  },
+  "web_glb_bytes": 673748,
+  "tris_full": 3956,
+  "tris_web": 3956,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Tall double raised-panel doors with cap read correctly.",
+  "status": "approved"
+ },
+ {
+  "code": "DOR-ARP-CLS-090",
+  "type": "door",
+  "section": "architectural",
+  "form_family": "CLS",
+  "name_en": "Door with arched-top raised panels, white, 90 x 240",
+  "name_ar": "باب بحشوات بارزة ذات رؤوس مقوسة، أبيض، 90 × 240",
+  "styles": [
+   "modern_classic",
+   "modern_arabic"
+  ],
+  "rooms": [
+   "living",
+   "majlis",
+   "master_bedroom",
+   "dining",
+   "home_office",
+   "entrance"
+  ],
+  "width_m": 1.166,
+  "depth_m": 0.232,
+  "height_m": 2.557,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.9,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "door": [
+    "MAT-PNT-WHT-001",
+    "MAT-WOD-OAK-049",
+    "MAT-WOD-OAK-068",
+    "MAT-WOD-WAL-066",
+    "MAT-WOD-SMK-068",
+    "MAT-PNT-GRG-001",
+    "MAT-PNT-CHR-001",
+    "MAT-PNT-SGE-001",
+    "MAT-PNT-BLS-001",
+    "MAT-PNT-SKY-001",
+    "MAT-PNT-TEA-001",
+    "MAT-PNT-TER-001"
+   ],
+   "frame": [
+    "MAT-PNT-WHT-001",
+    "MAT-WOD-OAK-049",
+    "MAT-WOD-OAK-068",
+    "MAT-WOD-WAL-066",
+    "MAT-WOD-SMK-068",
+    "MAT-PNT-GRG-001",
+    "MAT-PNT-CHR-001",
+    "MAT-PNT-SGE-001",
+    "MAT-PNT-BLS-001",
+    "MAT-PNT-SKY-001",
+    "MAT-PNT-TEA-001",
+    "MAT-PNT-TER-001",
+    "MAT-PNT-BLK-001",
+    "MAT-MET-BLK-046"
+   ],
+   "handle": [
+    "MAT-MET-BRS-007",
+    "MAT-MET-BLK-046"
+   ]
+  },
+  "default_materials": {
+   "door": "MAT-PNT-WHT-001",
+   "frame": "MAT-PNT-WHT-001",
+   "handle": "MAT-MET-BRS-007"
+  },
+  "price_tier": "premium",
+  "price_sar": 3400,
+  "price_estimated": true,
+  "spec_en": "Two round-topped raised and fielded panels with bolection mouldings on both faces, white satin lacquer, moulded architraves with cornice cap, aged-brass lever. Door set, hinged: leaf 900 x 2400 x 45 mm, for a 150 mm wall; structural opening about 966 x 2441 mm. Hardware shown; lock, hinges or pivots and seals to the joiner's schedule.",
+  "spec_ar": "حشوتان بارزتان برؤوس نصف دائرية بإطارات زخرفية على الوجهين، لاكيه أبيض نصف لامع، إطارات زخرفية مع تاج كورنيش، ومقبض نحاسي معتّق. طقم باب مفصلي: ضلفة 900 × 2400 × 45 مم، لجدار 150 مم؛ الفتحة الإنشائية حوالي 966 × 2441 مم. المقابض موضحة؛ القفل والمفصلات أو المحاور والعوازل حسب جدول النجار.",
+  "source": "Procedural (this library, tools/procedural/doors.py, door_set)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/architectural/DOR/DOR-ARP-CLS-090/DOR-ARP-CLS-090.blend",
+   "glb": "library/architectural/DOR/DOR-ARP-CLS-090/DOR-ARP-CLS-090.glb",
+   "web_glb": "library/architectural/DOR/DOR-ARP-CLS-090/DOR-ARP-CLS-090_web.glb",
+   "plan_svg": "library/architectural/DOR/DOR-ARP-CLS-090/DOR-ARP-CLS-090_plan.svg",
+   "ifc": "library/architectural/DOR/DOR-ARP-CLS-090/DOR-ARP-CLS-090.ifc",
+   "thumb": "library/architectural/DOR/DOR-ARP-CLS-090/DOR-ARP-CLS-090_thumb.png",
+   "textures": "library/architectural/DOR/DOR-ARP-CLS-090/textures/"
+  },
+  "web_glb_bytes": 851316,
+  "tris_full": 8032,
+  "tris_web": 8032,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Arched-top raised panels read correctly.",
+  "status": "approved"
+ },
+ {
+  "code": "DOR-BOI-CLS-100",
+  "type": "door",
+  "section": "architectural",
+  "form_family": "CLS",
+  "name_en": "Tall boiserie-style door, greige, 100 x 260",
+  "name_ar": "باب طويل بطراز البواسري، جريج، 100 × 260",
+  "styles": [
+   "modern_classic"
+  ],
+  "rooms": [
+   "majlis",
+   "living",
+   "master_bedroom",
+   "entrance"
+  ],
+  "width_m": 1.286,
+  "depth_m": 0.232,
+  "height_m": 2.767,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 1.0,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "door": [
+    "MAT-PNT-GRG-001",
+    "MAT-WOD-OAK-049",
+    "MAT-WOD-OAK-068",
+    "MAT-WOD-WAL-066",
+    "MAT-WOD-SMK-068",
+    "MAT-PNT-WHT-001",
+    "MAT-PNT-CHR-001",
+    "MAT-PNT-SGE-001",
+    "MAT-PNT-BLS-001",
+    "MAT-PNT-SKY-001",
+    "MAT-PNT-TEA-001",
+    "MAT-PNT-TER-001"
+   ],
+   "frame": [
+    "MAT-PNT-GRG-001",
+    "MAT-WOD-OAK-049",
+    "MAT-WOD-OAK-068",
+    "MAT-WOD-WAL-066",
+    "MAT-WOD-SMK-068",
+    "MAT-PNT-WHT-001",
+    "MAT-PNT-CHR-001",
+    "MAT-PNT-SGE-001",
+    "MAT-PNT-BLS-001",
+    "MAT-PNT-SKY-001",
+    "MAT-PNT-TEA-001",
+    "MAT-PNT-TER-001",
+    "MAT-PNT-BLK-001",
+    "MAT-MET-BLK-046"
+   ],
+   "handle": [
+    "MAT-MET-BRS-007",
+    "MAT-MET-BLK-046"
+   ]
+  },
+  "default_materials": {
+   "door": "MAT-PNT-GRG-001",
+   "frame": "MAT-PNT-GRG-001",
+   "handle": "MAT-MET-BRS-007"
+  },
+  "price_tier": "luxury",
+  "price_sar": 3900,
+  "price_estimated": true,
+  "spec_en": "Tall solid-core leaf with a long upper and a short lower raised panel in boiserie proportions, bolection mouldings both faces, greige satin lacquer, 90 mm moulded architraves with cornice, aged-brass lever. Door set, hinged: leaf 1000 x 2600 x 45 mm, for a 150 mm wall; structural opening about 1066 x 2641 mm. Hardware shown; lock, hinges or pivots and seals to the joiner's schedule.",
+  "spec_ar": "ضلفة طويلة مصمتة بحشوة علوية طويلة وأخرى سفلية قصيرة بنِسب البواسري، إطارات زخرفية على الوجهين، لاكيه جريج نصف لامع، إطارات 90 مم مع كورنيش، ومقبض نحاسي معتّق. طقم باب مفصلي: ضلفة 1000 × 2600 × 45 مم، لجدار 150 مم؛ الفتحة الإنشائية حوالي 1066 × 2641 مم. المقابض موضحة؛ القفل والمفصلات أو المحاور والعوازل حسب جدول النجار.",
+  "source": "Procedural (this library, tools/procedural/doors.py, door_set)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/architectural/DOR/DOR-BOI-CLS-100/DOR-BOI-CLS-100.blend",
+   "glb": "library/architectural/DOR/DOR-BOI-CLS-100/DOR-BOI-CLS-100.glb",
+   "web_glb": "library/architectural/DOR/DOR-BOI-CLS-100/DOR-BOI-CLS-100_web.glb",
+   "plan_svg": "library/architectural/DOR/DOR-BOI-CLS-100/DOR-BOI-CLS-100_plan.svg",
+   "ifc": "library/architectural/DOR/DOR-BOI-CLS-100/DOR-BOI-CLS-100.ifc",
+   "thumb": "library/architectural/DOR/DOR-BOI-CLS-100/DOR-BOI-CLS-100_thumb.png",
+   "textures": "library/architectural/DOR/DOR-BOI-CLS-100/textures/"
+  },
+  "web_glb_bytes": 580508,
+  "tris_full": 2392,
+  "tris_web": 2392,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Tall boiserie-style door with moulded panels reads correctly.",
+  "status": "approved"
+ },
+ {
+  "code": "DOR-MJL-CRV-180",
+  "type": "door",
+  "section": "architectural",
+  "form_family": "CRV",
+  "name_en": "Arched majlis double doors with geometric star relief, walnut, 180 x 270",
+  "name_ar": "باب مجلس مزدوج مقوس بزخرفة نجمية هندسية، جوز، 180 × 270",
+  "styles": [
+   "modern_arabic"
+  ],
+  "rooms": [
+   "majlis",
+   "living",
+   "entrance"
+  ],
+  "width_m": 2.148,
+  "depth_m": 0.257,
+  "height_m": 2.882,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.9,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "door": [
+    "MAT-WOD-WAL-066",
+    "MAT-WOD-OAK-049",
+    "MAT-WOD-OAK-068",
+    "MAT-WOD-SMK-068",
+    "MAT-PNT-WHT-001",
+    "MAT-PNT-GRG-001",
+    "MAT-PNT-CHR-001",
+    "MAT-PNT-SGE-001",
+    "MAT-PNT-BLS-001",
+    "MAT-PNT-SKY-001",
+    "MAT-PNT-TEA-001",
+    "MAT-PNT-TER-001"
+   ],
+   "frame": [
+    "MAT-WOD-WAL-066",
+    "MAT-WOD-OAK-049",
+    "MAT-WOD-OAK-068",
+    "MAT-WOD-SMK-068",
+    "MAT-PNT-WHT-001",
+    "MAT-PNT-GRG-001",
+    "MAT-PNT-CHR-001",
+    "MAT-PNT-SGE-001",
+    "MAT-PNT-BLS-001",
+    "MAT-PNT-SKY-001",
+    "MAT-PNT-TEA-001",
+    "MAT-PNT-TER-001",
+    "MAT-PNT-BLK-001",
+    "MAT-MET-BLK-046"
+   ],
+   "handle": [
+    "MAT-MET-BRS-007",
+    "MAT-MET-BLK-046"
+   ],
+   "insert": [
+    "MAT-WOD-SMK-068",
+    "MAT-WOD-OAK-049",
+    "MAT-WOD-OAK-068",
+    "MAT-WOD-WAL-066",
+    "MAT-PNT-WHT-001",
+    "MAT-PNT-GRG-001",
+    "MAT-PNT-CHR-001",
+    "MAT-PNT-SGE-001",
+    "MAT-PNT-BLS-001",
+    "MAT-PNT-SKY-001",
+    "MAT-PNT-TEA-001",
+    "MAT-PNT-TER-001",
+    "MAT-MET-BRS-007",
+    "MAT-MET-BLK-046"
+   ]
+  },
+  "default_materials": {
+   "door": "MAT-WOD-WAL-066",
+   "frame": "MAT-WOD-WAL-066",
+   "handle": "MAT-MET-BRS-007",
+   "insert": "MAT-WOD-SMK-068"
+  },
+  "price_tier": "luxury",
+  "price_sar": 26000,
+  "price_estimated": true,
+  "spec_en": "Pair of solid walnut leaves under a round arch, panels with an applied eight-point-star geometric relief in smoked oak on both faces, wide stepped walnut architrave, aged-brass ring pulls on round backplates. Door set, hinged: two leaves 900 x 2700 x 55 mm, for a 200 mm wall; structural opening about 1866 x 2741 mm (arched head). Hardware shown; lock, hinges or pivots and seals to the joiner's schedule.",
+  "spec_ar": "ضلفتان من الجوز الصلب تحت قوس نصف دائري، حشوات بزخرفة هندسية بارزة من النجوم الثمانية من البلوط المدخن على الوجهين، إطار جوز عريض متدرج، ومقابض حلقية نحاسية معتّقة على قواعد دائرية. طقم باب مفصلي: ضلفتان 900 × 2700 × 55 مم، لجدار 200 مم؛ الفتحة الإنشائية حوالي 1866 × 2741 مم (رأس مقوس). المقابض موضحة؛ القفل والمفصلات أو المحاور والعوازل حسب جدول النجار.",
+  "source": "Procedural (this library, tools/procedural/doors.py, door_set)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/architectural/DOR/DOR-MJL-CRV-180/DOR-MJL-CRV-180.blend",
+   "glb": "library/architectural/DOR/DOR-MJL-CRV-180/DOR-MJL-CRV-180.glb",
+   "web_glb": "library/architectural/DOR/DOR-MJL-CRV-180/DOR-MJL-CRV-180_web.glb",
+   "plan_svg": "library/architectural/DOR/DOR-MJL-CRV-180/DOR-MJL-CRV-180_plan.svg",
+   "ifc": "library/architectural/DOR/DOR-MJL-CRV-180/DOR-MJL-CRV-180.ifc",
+   "thumb": "library/architectural/DOR/DOR-MJL-CRV-180/DOR-MJL-CRV-180_thumb.png",
+   "textures": "library/architectural/DOR/DOR-MJL-CRV-180/textures/"
+  },
+  "web_glb_bytes": 902532,
+  "tris_full": 126020,
+  "tris_web": 100000,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Arched walnut majlis doors with star relief and ring pulls read correctly; the relief is CNC-style, crisper than hand carving.",
+  "status": "approved"
+ },
+ {
+  "code": "DOR-GEO-STR-090",
+  "type": "door",
+  "section": "architectural",
+  "form_family": "STR",
+  "name_en": "Door with geometric star relief panel, oak and walnut, 90 x 240",
+  "name_ar": "باب بحشوة زخرفية هندسية نجمية، بلوط وجوز، 90 × 240",
+  "styles": [
+   "modern_arabic"
+  ],
+  "rooms": [
+   "living",
+   "majlis",
+   "master_bedroom",
+   "dining",
+   "home_office",
+   "entrance"
+  ],
+  "width_m": 1.168,
+  "depth_m": 0.208,
+  "height_m": 2.542,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.9,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "door": [
+    "MAT-WOD-OAK-049",
+    "MAT-WOD-OAK-068",
+    "MAT-WOD-WAL-066",
+    "MAT-WOD-SMK-068",
+    "MAT-PNT-WHT-001",
+    "MAT-PNT-GRG-001",
+    "MAT-PNT-CHR-001",
+    "MAT-PNT-SGE-001",
+    "MAT-PNT-BLS-001",
+    "MAT-PNT-SKY-001",
+    "MAT-PNT-TEA-001",
+    "MAT-PNT-TER-001"
+   ],
+   "frame": [
+    "MAT-WOD-OAK-049",
+    "MAT-WOD-OAK-068",
+    "MAT-WOD-WAL-066",
+    "MAT-WOD-SMK-068",
+    "MAT-PNT-WHT-001",
+    "MAT-PNT-GRG-001",
+    "MAT-PNT-CHR-001",
+    "MAT-PNT-SGE-001",
+    "MAT-PNT-BLS-001",
+    "MAT-PNT-SKY-001",
+    "MAT-PNT-TEA-001",
+    "MAT-PNT-TER-001",
+    "MAT-PNT-BLK-001",
+    "MAT-MET-BLK-046"
+   ],
+   "handle": [
+    "MAT-MET-BRS-007",
+    "MAT-MET-BLK-046"
+   ],
+   "insert": [
+    "MAT-WOD-WAL-066",
+    "MAT-WOD-OAK-049",
+    "MAT-WOD-OAK-068",
+    "MAT-WOD-SMK-068",
+    "MAT-PNT-WHT-001",
+    "MAT-PNT-GRG-001",
+    "MAT-PNT-CHR-001",
+    "MAT-PNT-SGE-001",
+    "MAT-PNT-BLS-001",
+    "MAT-PNT-SKY-001",
+    "MAT-PNT-TEA-001",
+    "MAT-PNT-TER-001",
+    "MAT-MET-BRS-007",
+    "MAT-MET-BLK-046"
+   ]
+  },
+  "default_materials": {
+   "door": "MAT-WOD-OAK-049",
+   "frame": "MAT-WOD-OAK-049",
+   "handle": "MAT-MET-BRS-007",
+   "insert": "MAT-WOD-WAL-066"
+  },
+  "price_tier": "premium",
+  "price_sar": 5400,
+  "price_estimated": true,
+  "spec_en": "Solid oak frame with one full-height panel carrying an applied eight-point-star relief in walnut on both faces, wide stepped oak architrave, brushed-brass lever. Door set, hinged: leaf 900 x 2400 x 45 mm, for a 150 mm wall; structural opening about 966 x 2441 mm. Hardware shown; lock, hinges or pivots and seals to the joiner's schedule.",
+  "spec_ar": "إطار من البلوط الصلب بحشوة بكامل الارتفاع عليها زخرفة نجمية ثمانية بارزة من الجوز على الوجهين، إطار بلوط عريض متدرج، ومقبض نحاسي مصقول. طقم باب مفصلي: ضلفة 900 × 2400 × 45 مم، لجدار 150 مم؛ الفتحة الإنشائية حوالي 966 × 2441 مم. المقابض موضحة؛ القفل والمفصلات أو المحاور والعوازل حسب جدول النجار.",
+  "source": "Procedural (this library, tools/procedural/doors.py, door_set)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/architectural/DOR/DOR-GEO-STR-090/DOR-GEO-STR-090.blend",
+   "glb": "library/architectural/DOR/DOR-GEO-STR-090/DOR-GEO-STR-090.glb",
+   "web_glb": "library/architectural/DOR/DOR-GEO-STR-090/DOR-GEO-STR-090_web.glb",
+   "plan_svg": "library/architectural/DOR/DOR-GEO-STR-090/DOR-GEO-STR-090_plan.svg",
+   "ifc": "library/architectural/DOR/DOR-GEO-STR-090/DOR-GEO-STR-090.ifc",
+   "thumb": "library/architectural/DOR/DOR-GEO-STR-090/DOR-GEO-STR-090_thumb.png",
+   "textures": "library/architectural/DOR/DOR-GEO-STR-090/textures/"
+  },
+  "web_glb_bytes": 570404,
+  "tris_full": 68040,
+  "tris_web": 68040,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Geometric star relief in walnut on an oak leaf reads correctly.",
+  "status": "approved"
+ },
+ {
+  "code": "DOR-MSH-STR-090",
+  "type": "door",
+  "section": "architectural",
+  "form_family": "STR",
+  "name_en": "Mashrabiya lattice door with opal glass, walnut, 90 x 240",
+  "name_ar": "باب مشربية بزجاج أوبال، جوز، 90 × 240",
+  "styles": [
+   "modern_arabic"
+  ],
+  "rooms": [
+   "majlis",
+   "living",
+   "dining",
+   "entrance"
+  ],
+  "width_m": 1.168,
+  "depth_m": 0.218,
+  "height_m": 2.542,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.9,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "door": [
+    "MAT-WOD-WAL-066",
+    "MAT-WOD-OAK-049",
+    "MAT-WOD-OAK-068",
+    "MAT-WOD-SMK-068",
+    "MAT-PNT-WHT-001",
+    "MAT-PNT-GRG-001",
+    "MAT-PNT-CHR-001",
+    "MAT-PNT-SGE-001",
+    "MAT-PNT-BLS-001",
+    "MAT-PNT-SKY-001",
+    "MAT-PNT-TEA-001",
+    "MAT-PNT-TER-001"
+   ],
+   "frame": [
+    "MAT-WOD-WAL-066",
+    "MAT-WOD-OAK-049",
+    "MAT-WOD-OAK-068",
+    "MAT-WOD-SMK-068",
+    "MAT-PNT-WHT-001",
+    "MAT-PNT-GRG-001",
+    "MAT-PNT-CHR-001",
+    "MAT-PNT-SGE-001",
+    "MAT-PNT-BLS-001",
+    "MAT-PNT-SKY-001",
+    "MAT-PNT-TEA-001",
+    "MAT-PNT-TER-001",
+    "MAT-PNT-BLK-001",
+    "MAT-MET-BLK-046"
+   ],
+   "handle": [
+    "MAT-MET-BRS-007",
+    "MAT-MET-BLK-046"
+   ],
+   "glass": [
+    "MAT-GLS-OPL-001",
+    "MAT-GLS-CLR-001",
+    "MAT-GLS-BRZ-001"
+   ],
+   "insert": [
+    "MAT-WOD-WAL-066",
+    "MAT-WOD-OAK-049",
+    "MAT-WOD-OAK-068",
+    "MAT-WOD-SMK-068",
+    "MAT-PNT-WHT-001",
+    "MAT-PNT-GRG-001",
+    "MAT-PNT-CHR-001",
+    "MAT-PNT-SGE-001",
+    "MAT-PNT-BLS-001",
+    "MAT-PNT-SKY-001",
+    "MAT-PNT-TEA-001",
+    "MAT-PNT-TER-001",
+    "MAT-MET-BRS-007",
+    "MAT-MET-BLK-046"
+   ]
+  },
+  "default_materials": {
+   "door": "MAT-WOD-WAL-066",
+   "frame": "MAT-WOD-WAL-066",
+   "handle": "MAT-MET-BRS-007",
+   "insert": "MAT-WOD-WAL-066",
+   "glass": "MAT-GLS-OPL-001"
+  },
+  "price_tier": "luxury",
+  "price_sar": 6200,
+  "price_estimated": true,
+  "spec_en": "Solid walnut frame with a CNC-cut eight-point-star mashrabiya lattice panel backed by 5 mm opal glass (light through, no view), wide stepped architrave, aged-brass lever. Door set, hinged: leaf 900 x 2400 x 45 mm, for a 150 mm wall; structural opening about 966 x 2441 mm. Hardware shown; lock, hinges or pivots and seals to the joiner's schedule.",
+  "spec_ar": "إطار من الجوز الصلب بحشوة مشربية من النجوم الثمانية مقطوعة آليًا ومدعومة بزجاج أوبال 5 مم (يمرر الضوء ويحجب الرؤية)، إطار عريض متدرج، ومقبض نحاسي معتّق. طقم باب مفصلي: ضلفة 900 × 2400 × 45 مم، لجدار 150 مم؛ الفتحة الإنشائية حوالي 966 × 2441 مم. المقابض موضحة؛ القفل والمفصلات أو المحاور والعوازل حسب جدول النجار.",
+  "source": "Procedural (this library, tools/procedural/doors.py, door_set)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/architectural/DOR/DOR-MSH-STR-090/DOR-MSH-STR-090.blend",
+   "glb": "library/architectural/DOR/DOR-MSH-STR-090/DOR-MSH-STR-090.glb",
+   "web_glb": "library/architectural/DOR/DOR-MSH-STR-090/DOR-MSH-STR-090_web.glb",
+   "plan_svg": "library/architectural/DOR/DOR-MSH-STR-090/DOR-MSH-STR-090_plan.svg",
+   "ifc": "library/architectural/DOR/DOR-MSH-STR-090/DOR-MSH-STR-090.ifc",
+   "thumb": "library/architectural/DOR/DOR-MSH-STR-090/DOR-MSH-STR-090_thumb.png",
+   "textures": "library/architectural/DOR/DOR-MSH-STR-090/textures/"
+  },
+  "web_glb_bytes": 602344,
+  "tris_full": 19252,
+  "tris_web": 19252,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Mashrabiya lattice over opal glass reads correctly; the lattice is CNC-cut, not turned-spindle mashrabiya.",
+  "status": "approved"
+ },
+ {
+  "code": "DOR-MSH-CRV-160",
+  "type": "door",
+  "section": "architectural",
+  "form_family": "CRV",
+  "name_en": "Arched double mashrabiya doors, walnut, 160 x 260",
+  "name_ar": "باب مشربية مزدوج مقوس، جوز، 160 × 260",
+  "styles": [
+   "modern_arabic"
+  ],
+  "rooms": [
+   "majlis",
+   "living",
+   "dining"
+  ],
+  "width_m": 1.908,
+  "depth_m": 0.207,
+  "height_m": 2.762,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.8,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "door": [
+    "MAT-WOD-WAL-066",
+    "MAT-WOD-OAK-049",
+    "MAT-WOD-OAK-068",
+    "MAT-WOD-SMK-068",
+    "MAT-PNT-WHT-001",
+    "MAT-PNT-GRG-001",
+    "MAT-PNT-CHR-001",
+    "MAT-PNT-SGE-001",
+    "MAT-PNT-BLS-001",
+    "MAT-PNT-SKY-001",
+    "MAT-PNT-TEA-001",
+    "MAT-PNT-TER-001"
+   ],
+   "frame": [
+    "MAT-WOD-WAL-066",
+    "MAT-WOD-OAK-049",
+    "MAT-WOD-OAK-068",
+    "MAT-WOD-SMK-068",
+    "MAT-PNT-WHT-001",
+    "MAT-PNT-GRG-001",
+    "MAT-PNT-CHR-001",
+    "MAT-PNT-SGE-001",
+    "MAT-PNT-BLS-001",
+    "MAT-PNT-SKY-001",
+    "MAT-PNT-TEA-001",
+    "MAT-PNT-TER-001",
+    "MAT-PNT-BLK-001",
+    "MAT-MET-BLK-046"
+   ],
+   "handle": [
+    "MAT-MET-BRS-007",
+    "MAT-MET-BLK-046"
+   ],
+   "glass": [
+    "MAT-GLS-OPL-001",
+    "MAT-GLS-CLR-001",
+    "MAT-GLS-BRZ-001"
+   ],
+   "insert": [
+    "MAT-WOD-WAL-066",
+    "MAT-WOD-OAK-049",
+    "MAT-WOD-OAK-068",
+    "MAT-WOD-SMK-068",
+    "MAT-PNT-WHT-001",
+    "MAT-PNT-GRG-001",
+    "MAT-PNT-CHR-001",
+    "MAT-PNT-SGE-001",
+    "MAT-PNT-BLS-001",
+    "MAT-PNT-SKY-001",
+    "MAT-PNT-TEA-001",
+    "MAT-PNT-TER-001",
+    "MAT-MET-BRS-007",
+    "MAT-MET-BLK-046"
+   ]
+  },
+  "default_materials": {
+   "door": "MAT-WOD-WAL-066",
+   "frame": "MAT-WOD-WAL-066",
+   "handle": "MAT-MET-BRS-007",
+   "insert": "MAT-WOD-WAL-066",
+   "glass": "MAT-GLS-OPL-001"
+  },
+  "price_tier": "luxury",
+  "price_sar": 16500,
+  "price_estimated": true,
+  "spec_en": "Pair of solid walnut leaves under a round arch: arched upper mashrabiya lattice panels over opal glass, flat lower panels, wide stepped architrave, aged-brass ring pulls. Door set, hinged: two leaves 800 x 2600 x 45 mm, for a 150 mm wall; structural opening about 1666 x 2641 mm (arched head). Hardware shown; lock, hinges or pivots and seals to the joiner's schedule.",
+  "spec_ar": "ضلفتان من الجوز الصلب تحت قوس نصف دائري: حشوات علوية مقوسة من المشربية فوق زجاج أوبال وحشوات سفلية مسطحة، إطار عريض متدرج، ومقابض حلقية نحاسية معتّقة. طقم باب مفصلي: ضلفتان 800 × 2600 × 45 مم، لجدار 150 مم؛ الفتحة الإنشائية حوالي 1666 × 2641 مم (رأس مقوس). المقابض موضحة؛ القفل والمفصلات أو المحاور والعوازل حسب جدول النجار.",
+  "source": "Procedural (this library, tools/procedural/doors.py, door_set)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/architectural/DOR/DOR-MSH-CRV-160/DOR-MSH-CRV-160.blend",
+   "glb": "library/architectural/DOR/DOR-MSH-CRV-160/DOR-MSH-CRV-160.glb",
+   "web_glb": "library/architectural/DOR/DOR-MSH-CRV-160/DOR-MSH-CRV-160_web.glb",
+   "plan_svg": "library/architectural/DOR/DOR-MSH-CRV-160/DOR-MSH-CRV-160_plan.svg",
+   "ifc": "library/architectural/DOR/DOR-MSH-CRV-160/DOR-MSH-CRV-160.ifc",
+   "thumb": "library/architectural/DOR/DOR-MSH-CRV-160/DOR-MSH-CRV-160_thumb.png",
+   "textures": "library/architectural/DOR/DOR-MSH-CRV-160/textures/"
+  },
+  "web_glb_bytes": 661084,
+  "tris_full": 33452,
+  "tris_web": 33452,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Arched double mashrabiya doors with wide arched architraves read correctly.",
+  "status": "approved"
+ },
+ {
+  "code": "DOR-ENT-CRV-200",
+  "type": "door",
+  "section": "architectural",
+  "form_family": "CRV",
+  "name_en": "Arched main entrance double door with brass studs, walnut, 200 x 290",
+  "name_ar": "باب مدخل رئيسي مزدوج مقوس بمسامير نحاسية، جوز، 200 × 290",
+  "styles": [
+   "modern_arabic",
+   "modern_classic"
+  ],
+  "rooms": [
+   "entrance"
+  ],
+  "width_m": 2.348,
+  "depth_m": 0.307,
+  "height_m": 3.102,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 1.0,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "door": [
+    "MAT-WOD-WAL-066",
+    "MAT-WOD-OAK-049",
+    "MAT-WOD-OAK-068",
+    "MAT-WOD-SMK-068",
+    "MAT-PNT-WHT-001",
+    "MAT-PNT-GRG-001",
+    "MAT-PNT-CHR-001",
+    "MAT-PNT-SGE-001",
+    "MAT-PNT-BLS-001",
+    "MAT-PNT-SKY-001",
+    "MAT-PNT-TEA-001",
+    "MAT-PNT-TER-001"
+   ],
+   "frame": [
+    "MAT-WOD-WAL-066",
+    "MAT-WOD-OAK-049",
+    "MAT-WOD-OAK-068",
+    "MAT-WOD-SMK-068",
+    "MAT-PNT-WHT-001",
+    "MAT-PNT-GRG-001",
+    "MAT-PNT-CHR-001",
+    "MAT-PNT-SGE-001",
+    "MAT-PNT-BLS-001",
+    "MAT-PNT-SKY-001",
+    "MAT-PNT-TEA-001",
+    "MAT-PNT-TER-001",
+    "MAT-PNT-BLK-001",
+    "MAT-MET-BLK-046"
+   ],
+   "handle": [
+    "MAT-MET-BRS-007",
+    "MAT-MET-BLK-046"
+   ],
+   "threshold": [
+    "MAT-STN-BLK-016",
+    "MAT-STN-WHT-021",
+    "MAT-STN-TRV-009",
+    "MAT-STN-MRB-014"
+   ]
+  },
+  "default_materials": {
+   "door": "MAT-WOD-WAL-066",
+   "frame": "MAT-WOD-WAL-066",
+   "handle": "MAT-MET-BRS-007",
+   "threshold": "MAT-STN-BLK-016"
+  },
+  "price_tier": "luxury",
+  "price_sar": 38000,
+  "price_estimated": true,
+  "spec_en": "Pair of 65 mm solid walnut leaves on a steel-reinforced core under a round arch, aged-brass dome studs at 180 mm, large ring knockers, black marble threshold, wide stepped walnut frame; multipoint lock and security hinges by the supplier. Door set, hinged: two leaves 1000 x 2900 x 65 mm, for a 250 mm wall; structural opening about 2066 x 2961 mm (arched head). Hardware shown; lock, hinges or pivots and seals to the joiner's schedule.",
+  "spec_ar": "ضلفتان من الجوز الصلب 65 مم على قلب مقوّى بالفولاذ تحت قوس نصف دائري، مسامير قبابية نحاسية معتّقة كل 180 مم، مطارق حلقية كبيرة، عتبة رخام أسود، وإطار جوز عريض متدرج؛ قفل متعدد النقاط ومفصلات أمان من المورد. طقم باب مفصلي: ضلفتان 1000 × 2900 × 65 مم، لجدار 250 مم؛ الفتحة الإنشائية حوالي 2066 × 2961 مم (رأس مقوس). المقابض موضحة؛ القفل والمفصلات أو المحاور والعوازل حسب جدول النجار.",
+  "source": "Procedural (this library, tools/procedural/doors.py, door_set)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/architectural/DOR/DOR-ENT-CRV-200/DOR-ENT-CRV-200.blend",
+   "glb": "library/architectural/DOR/DOR-ENT-CRV-200/DOR-ENT-CRV-200.glb",
+   "web_glb": "library/architectural/DOR/DOR-ENT-CRV-200/DOR-ENT-CRV-200_web.glb",
+   "plan_svg": "library/architectural/DOR/DOR-ENT-CRV-200/DOR-ENT-CRV-200_plan.svg",
+   "ifc": "library/architectural/DOR/DOR-ENT-CRV-200/DOR-ENT-CRV-200.ifc",
+   "thumb": "library/architectural/DOR/DOR-ENT-CRV-200/DOR-ENT-CRV-200_thumb.png",
+   "textures": "library/architectural/DOR/DOR-ENT-CRV-200/textures/"
+  },
+  "web_glb_bytes": 885852,
+  "tris_full": 28384,
+  "tris_web": 28384,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Arched walnut entrance doors, ring knockers, marble threshold read correctly. The brass studs are small and read subtly at full-door distance.",
+  "status": "approved"
+ },
+ {
+  "code": "DOR-NJD-STR-090",
+  "type": "door",
+  "section": "architectural",
+  "form_family": "STR",
+  "name_en": "Najdi-inspired painted door with triangle relief, teal, 90 x 220",
+  "name_ar": "باب ملوّن مستوحى من الأبواب النجدية بزخرفة مثلثات، أزرق مخضر، 90 × 220",
+  "styles": [
+   "modern_arabic",
+   "bohemian"
+  ],
+  "rooms": [
+   "majlis",
+   "living",
+   "entrance",
+   "children_bedroom"
+  ],
+  "width_m": 1.106,
+  "depth_m": 0.183,
+  "height_m": 2.311,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.9,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "door": [
+    "MAT-PNT-TEA-001",
+    "MAT-WOD-OAK-049",
+    "MAT-WOD-OAK-068",
+    "MAT-WOD-WAL-066",
+    "MAT-WOD-SMK-068",
+    "MAT-PNT-WHT-001",
+    "MAT-PNT-GRG-001",
+    "MAT-PNT-CHR-001",
+    "MAT-PNT-SGE-001",
+    "MAT-PNT-BLS-001",
+    "MAT-PNT-SKY-001",
+    "MAT-PNT-TER-001"
+   ],
+   "frame": [
+    "MAT-PNT-TEA-001",
+    "MAT-WOD-OAK-049",
+    "MAT-WOD-OAK-068",
+    "MAT-WOD-WAL-066",
+    "MAT-WOD-SMK-068",
+    "MAT-PNT-WHT-001",
+    "MAT-PNT-GRG-001",
+    "MAT-PNT-CHR-001",
+    "MAT-PNT-SGE-001",
+    "MAT-PNT-BLS-001",
+    "MAT-PNT-SKY-001",
+    "MAT-PNT-TER-001",
+    "MAT-PNT-BLK-001",
+    "MAT-MET-BLK-046"
+   ],
+   "handle": [
+    "MAT-MET-BRS-007",
+    "MAT-MET-BLK-046"
+   ],
+   "insert": [
+    "MAT-PNT-WHT-001",
+    "MAT-WOD-OAK-049",
+    "MAT-WOD-OAK-068",
+    "MAT-WOD-WAL-066",
+    "MAT-WOD-SMK-068",
+    "MAT-PNT-GRG-001",
+    "MAT-PNT-CHR-001",
+    "MAT-PNT-SGE-001",
+    "MAT-PNT-BLS-001",
+    "MAT-PNT-SKY-001",
+    "MAT-PNT-TEA-001",
+    "MAT-PNT-TER-001",
+    "MAT-MET-BRS-007",
+    "MAT-MET-BLK-046"
+   ]
+  },
+  "default_materials": {
+   "door": "MAT-PNT-TEA-001",
+   "frame": "MAT-PNT-TEA-001",
+   "handle": "MAT-MET-BRS-007",
+   "insert": "MAT-PNT-WHT-001"
+  },
+  "price_tier": "premium",
+  "price_sar": 4800,
+  "price_estimated": true,
+  "spec_en": "Painted solid wood leaf in deep teal with two panels carrying rows of raised triangles in off-white (inspired by the geometry of traditional Najdi doors; original design), aged-brass ring pull, flat architraves. Door set, hinged: leaf 900 x 2200 x 45 mm, for a 150 mm wall; structural opening about 966 x 2241 mm. Hardware shown; lock, hinges or pivots and seals to the joiner's schedule.",
+  "spec_ar": "ضلفة خشب صلب مطلية بالأزرق المخضر الداكن بحشوتين عليهما صفوف من المثلثات البارزة بالأبيض العاجي (مستوحاة من هندسة الأبواب النجدية التقليدية؛ تصميم أصلي)، مقبض حلقي نحاسي معتّق، وإطارات مسطحة. طقم باب مفصلي: ضلفة 900 × 2200 × 45 مم، لجدار 150 مم؛ الفتحة الإنشائية حوالي 966 × 2241 مم. المقابض موضحة؛ القفل والمفصلات أو المحاور والعوازل حسب جدول النجار.",
+  "source": "Procedural (this library, tools/procedural/doors.py, door_set)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/architectural/DOR/DOR-NJD-STR-090/DOR-NJD-STR-090.blend",
+   "glb": "library/architectural/DOR/DOR-NJD-STR-090/DOR-NJD-STR-090.glb",
+   "web_glb": "library/architectural/DOR/DOR-NJD-STR-090/DOR-NJD-STR-090_web.glb",
+   "plan_svg": "library/architectural/DOR/DOR-NJD-STR-090/DOR-NJD-STR-090_plan.svg",
+   "ifc": "library/architectural/DOR/DOR-NJD-STR-090/DOR-NJD-STR-090.ifc",
+   "thumb": "library/architectural/DOR/DOR-NJD-STR-090/DOR-NJD-STR-090_thumb.png",
+   "textures": "library/architectural/DOR/DOR-NJD-STR-090/textures/"
+  },
+  "web_glb_bytes": 701920,
+  "tris_full": 6984,
+  "tris_web": 6984,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Teal painted leaf with white triangle relief, inspired by Najdi doors, reads correctly; it is a modern interpretation, not a reproduction.",
+  "status": "approved"
+ },
+ {
+  "code": "DOR-PNT-CRV-100",
+  "type": "door",
+  "section": "architectural",
+  "form_family": "CRV",
+  "name_en": "Pointed-arch door with geometric relief, smoked oak, 100 x 250",
+  "name_ar": "باب بقوس مدبب وزخرفة هندسية، بلوط مدخن، 100 × 250",
+  "styles": [
+   "modern_arabic"
+  ],
+  "rooms": [
+   "majlis",
+   "living",
+   "entrance"
+  ],
+  "width_m": 1.288,
+  "depth_m": 0.218,
+  "height_m": 2.663,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 1.0,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "door": [
+    "MAT-WOD-SMK-068",
+    "MAT-WOD-OAK-049",
+    "MAT-WOD-OAK-068",
+    "MAT-WOD-WAL-066",
+    "MAT-PNT-WHT-001",
+    "MAT-PNT-GRG-001",
+    "MAT-PNT-CHR-001",
+    "MAT-PNT-SGE-001",
+    "MAT-PNT-BLS-001",
+    "MAT-PNT-SKY-001",
+    "MAT-PNT-TEA-001",
+    "MAT-PNT-TER-001"
+   ],
+   "frame": [
+    "MAT-WOD-SMK-068",
+    "MAT-WOD-OAK-049",
+    "MAT-WOD-OAK-068",
+    "MAT-WOD-WAL-066",
+    "MAT-PNT-WHT-001",
+    "MAT-PNT-GRG-001",
+    "MAT-PNT-CHR-001",
+    "MAT-PNT-SGE-001",
+    "MAT-PNT-BLS-001",
+    "MAT-PNT-SKY-001",
+    "MAT-PNT-TEA-001",
+    "MAT-PNT-TER-001",
+    "MAT-PNT-BLK-001",
+    "MAT-MET-BLK-046"
+   ],
+   "handle": [
+    "MAT-MET-BRS-007",
+    "MAT-MET-BLK-046"
+   ],
+   "insert": [
+    "MAT-MET-BRS-007",
+    "MAT-WOD-OAK-049",
+    "MAT-WOD-OAK-068",
+    "MAT-WOD-WAL-066",
+    "MAT-WOD-SMK-068",
+    "MAT-PNT-WHT-001",
+    "MAT-PNT-GRG-001",
+    "MAT-PNT-CHR-001",
+    "MAT-PNT-SGE-001",
+    "MAT-PNT-BLS-001",
+    "MAT-PNT-SKY-001",
+    "MAT-PNT-TEA-001",
+    "MAT-PNT-TER-001",
+    "MAT-MET-BLK-046"
+   ]
+  },
+  "default_materials": {
+   "door": "MAT-WOD-SMK-068",
+   "frame": "MAT-WOD-SMK-068",
+   "handle": "MAT-MET-BRS-007",
+   "insert": "MAT-MET-BRS-007"
+  },
+  "price_tier": "luxury",
+  "price_sar": 6900,
+  "price_estimated": true,
+  "spec_en": "Pointed-arch solid smoked-oak leaf with two panels carrying an applied eight-point-star relief in brushed brass on both faces, wide stepped pointed-arch architrave, aged-brass lever. Door set, hinged: leaf 1000 x 2500 x 45 mm, for a 150 mm wall; structural opening about 1066 x 2541 mm (arched head). Hardware shown; lock, hinges or pivots and seals to the joiner's schedule.",
+  "spec_ar": "ضلفة من البلوط المدخن الصلب بقوس مدبب وحشوتين عليهما زخرفة نجمية ثمانية بارزة من النحاس المصقول على الوجهين، إطار عريض متدرج بقوس مدبب، ومقبض نحاسي معتّق. طقم باب مفصلي: ضلفة 1000 × 2500 × 45 مم، لجدار 150 مم؛ الفتحة الإنشائية حوالي 1066 × 2541 مم (رأس مقوس). المقابض موضحة؛ القفل والمفصلات أو المحاور والعوازل حسب جدول النجار.",
+  "source": "Procedural (this library, tools/procedural/doors.py, door_set)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/architectural/DOR/DOR-PNT-CRV-100/DOR-PNT-CRV-100.blend",
+   "glb": "library/architectural/DOR/DOR-PNT-CRV-100/DOR-PNT-CRV-100.glb",
+   "web_glb": "library/architectural/DOR/DOR-PNT-CRV-100/DOR-PNT-CRV-100_web.glb",
+   "plan_svg": "library/architectural/DOR/DOR-PNT-CRV-100/DOR-PNT-CRV-100_plan.svg",
+   "ifc": "library/architectural/DOR/DOR-PNT-CRV-100/DOR-PNT-CRV-100.ifc",
+   "thumb": "library/architectural/DOR/DOR-PNT-CRV-100/DOR-PNT-CRV-100_thumb.png",
+   "textures": "library/architectural/DOR/DOR-PNT-CRV-100/textures/"
+  },
+  "web_glb_bytes": 823180,
+  "tris_full": 82220,
+  "tris_web": 82220,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Pointed-arch leaf with brass lattice relief reads correctly.",
+  "status": "approved"
+ },
+ {
+  "code": "DOR-PVT-STR-140",
+  "type": "door",
+  "section": "architectural",
+  "form_family": "STR",
+  "name_en": "Pivot entrance door with brass mashrabiya strip, 140 x 300",
+  "name_ar": "باب مدخل محوري بشريط مشربية نحاسي، 140 × 300",
+  "styles": [
+   "modern_arabic",
+   "modern"
+  ],
+  "rooms": [
+   "entrance"
+  ],
+  "width_m": 1.478,
+  "depth_m": 0.28,
+  "height_m": 3.029,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 1.0499999999999998,
+   "back": 1.0499999999999998,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "door": [
+    "MAT-WOD-SMK-068",
+    "MAT-WOD-OAK-049",
+    "MAT-WOD-OAK-068",
+    "MAT-WOD-WAL-066",
+    "MAT-PNT-WHT-001",
+    "MAT-PNT-GRG-001",
+    "MAT-PNT-CHR-001",
+    "MAT-PNT-SGE-001",
+    "MAT-PNT-BLS-001",
+    "MAT-PNT-SKY-001",
+    "MAT-PNT-TEA-001",
+    "MAT-PNT-TER-001"
+   ],
+   "frame": [
+    "MAT-PNT-BLK-001",
+    "MAT-WOD-OAK-049",
+    "MAT-WOD-OAK-068",
+    "MAT-WOD-WAL-066",
+    "MAT-WOD-SMK-068",
+    "MAT-PNT-WHT-001",
+    "MAT-PNT-GRG-001",
+    "MAT-PNT-CHR-001",
+    "MAT-PNT-SGE-001",
+    "MAT-PNT-BLS-001",
+    "MAT-PNT-SKY-001",
+    "MAT-PNT-TEA-001",
+    "MAT-PNT-TER-001",
+    "MAT-MET-BLK-046"
+   ],
+   "handle": [
+    "MAT-MET-BRS-007",
+    "MAT-MET-BLK-046"
+   ],
+   "glass": [
+    "MAT-GLS-BRZ-001",
+    "MAT-GLS-CLR-001",
+    "MAT-GLS-OPL-001"
+   ],
+   "insert": [
+    "MAT-MET-BRS-007",
+    "MAT-WOD-OAK-049",
+    "MAT-WOD-OAK-068",
+    "MAT-WOD-WAL-066",
+    "MAT-WOD-SMK-068",
+    "MAT-PNT-WHT-001",
+    "MAT-PNT-GRG-001",
+    "MAT-PNT-CHR-001",
+    "MAT-PNT-SGE-001",
+    "MAT-PNT-BLS-001",
+    "MAT-PNT-SKY-001",
+    "MAT-PNT-TEA-001",
+    "MAT-PNT-TER-001",
+    "MAT-MET-BLK-046"
+   ],
+   "threshold": [
+    "MAT-STN-BLK-016",
+    "MAT-STN-WHT-021",
+    "MAT-STN-TRV-009",
+    "MAT-STN-MRB-014"
+   ]
+  },
+  "default_materials": {
+   "door": "MAT-WOD-SMK-068",
+   "frame": "MAT-PNT-BLK-001",
+   "handle": "MAT-MET-BRS-007",
+   "insert": "MAT-MET-BRS-007",
+   "glass": "MAT-GLS-BRZ-001",
+   "threshold": "MAT-STN-BLK-016"
+  },
+  "price_tier": "luxury",
+  "price_sar": 42000,
+  "price_estimated": true,
+  "spec_en": "65 mm insulated pivot leaf in smoked-oak veneer with a full-height 240 mm strip of brushed-brass mashrabiya lattice over bronze glass, 1400 mm brass pull bar both faces, black marble threshold, concealed frame; multipoint lock by the supplier. Door set, centre-pivot (floor spring and top pivot): leaf 1400 x 3000 x 65 mm, for a 250 mm wall; structural opening about 1436 x 3046 mm. Hardware shown; lock, hinges or pivots and seals to the joiner's schedule.",
+  "spec_ar": "ضلفة محورية معزولة 65 مم بقشرة البلوط المدخن مع شريط مشربية من النحاس المصقول بعرض 240 مم وبكامل الارتفاع فوق زجاج برونزي، مقبض سحب نحاسي 1400 مم على الوجهين، عتبة رخام أسود، وحلق مخفي؛ قفل متعدد النقاط من المورد. طقم باب محوري (زنبرك أرضي ومحور علوي): ضلفة 1400 × 3000 × 65 مم، لجدار 250 مم؛ الفتحة الإنشائية حوالي 1436 × 3046 مم. المقابض موضحة؛ القفل والمفصلات أو المحاور والعوازل حسب جدول النجار.",
+  "source": "Procedural (this library, tools/procedural/doors.py, door_set)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/architectural/DOR/DOR-PVT-STR-140/DOR-PVT-STR-140.blend",
+   "glb": "library/architectural/DOR/DOR-PVT-STR-140/DOR-PVT-STR-140.glb",
+   "web_glb": "library/architectural/DOR/DOR-PVT-STR-140/DOR-PVT-STR-140_web.glb",
+   "plan_svg": "library/architectural/DOR/DOR-PVT-STR-140/DOR-PVT-STR-140_plan.svg",
+   "ifc": "library/architectural/DOR/DOR-PVT-STR-140/DOR-PVT-STR-140.ifc",
+   "thumb": "library/architectural/DOR/DOR-PVT-STR-140/DOR-PVT-STR-140_thumb.png",
+   "textures": "library/architectural/DOR/DOR-PVT-STR-140/textures/"
+  },
+  "web_glb_bytes": 925456,
+  "tris_full": 8768,
+  "tris_web": 8768,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "3 m pivot entrance door with brass mashrabiya strip, black frame and marble threshold reads correctly.",
+  "status": "approved"
+ },
+ {
+  "code": "DOR-CAN-STR-090",
+  "type": "door",
+  "section": "architectural",
+  "form_family": "STR",
+  "name_en": "Cane-panel door, oak, 90 x 220",
+  "name_ar": "باب بحشوات من شبك الخيزران، بلوط، 90 × 220",
+  "styles": [
+   "bohemian",
+   "scandinavian"
+  ],
+  "rooms": [
+   "living",
+   "master_bedroom",
+   "dining",
+   "home_office"
+  ],
+  "width_m": 1.106,
+  "depth_m": 0.198,
+  "height_m": 2.311,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.9,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "door": [
+    "MAT-WOD-OAK-049",
+    "MAT-WOD-OAK-068",
+    "MAT-WOD-WAL-066",
+    "MAT-WOD-SMK-068",
+    "MAT-PNT-WHT-001",
+    "MAT-PNT-GRG-001",
+    "MAT-PNT-CHR-001",
+    "MAT-PNT-SGE-001",
+    "MAT-PNT-BLS-001",
+    "MAT-PNT-SKY-001",
+    "MAT-PNT-TEA-001",
+    "MAT-PNT-TER-001"
+   ],
+   "frame": [
+    "MAT-WOD-OAK-049",
+    "MAT-WOD-OAK-068",
+    "MAT-WOD-WAL-066",
+    "MAT-WOD-SMK-068",
+    "MAT-PNT-WHT-001",
+    "MAT-PNT-GRG-001",
+    "MAT-PNT-CHR-001",
+    "MAT-PNT-SGE-001",
+    "MAT-PNT-BLS-001",
+    "MAT-PNT-SKY-001",
+    "MAT-PNT-TEA-001",
+    "MAT-PNT-TER-001",
+    "MAT-PNT-BLK-001",
+    "MAT-MET-BLK-046"
+   ],
+   "handle": [
+    "MAT-MET-BRS-007",
+    "MAT-MET-BLK-046"
+   ],
+   "insert": [
+    "MAT-CAN-WEB-001"
+   ]
+  },
+  "default_materials": {
+   "door": "MAT-WOD-OAK-049",
+   "frame": "MAT-WOD-OAK-049",
+   "handle": "MAT-MET-BRS-007",
+   "insert": "MAT-CAN-WEB-001"
+  },
+  "price_tier": "premium",
+  "price_sar": 3600,
+  "price_estimated": true,
+  "spec_en": "Solid oak frame with two open Vienna-cane webbing panels held by oak beads (sees through; for wardrobes, studies and room dividers rather than private rooms), oak architraves, brass knob. Door set, hinged: leaf 900 x 2200 x 45 mm, for a 150 mm wall; structural opening about 966 x 2241 mm. Hardware shown; lock, hinges or pivots and seals to the joiner's schedule.",
+  "spec_ar": "إطار من البلوط الصلب بحشوتين من شبك الخيزران الفييني المفتوح مثبتتين بحواف بلوط (شفافة جزئيًا؛ للخزائن والمكاتب والفواصل لا للغرف الخاصة)، إطارات بلوط، ومقبض نحاسي دائري. طقم باب مفصلي: ضلفة 900 × 2200 × 45 مم، لجدار 150 مم؛ الفتحة الإنشائية حوالي 966 × 2241 مم. المقابض موضحة؛ القفل والمفصلات أو المحاور والعوازل حسب جدول النجار.",
+  "source": "Procedural (this library, tools/procedural/doors.py, door_set)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/architectural/DOR/DOR-CAN-STR-090/DOR-CAN-STR-090.blend",
+   "glb": "library/architectural/DOR/DOR-CAN-STR-090/DOR-CAN-STR-090.glb",
+   "web_glb": "library/architectural/DOR/DOR-CAN-STR-090/DOR-CAN-STR-090_web.glb",
+   "plan_svg": "library/architectural/DOR/DOR-CAN-STR-090/DOR-CAN-STR-090_plan.svg",
+   "ifc": "library/architectural/DOR/DOR-CAN-STR-090/DOR-CAN-STR-090.ifc",
+   "thumb": "library/architectural/DOR/DOR-CAN-STR-090/DOR-CAN-STR-090_thumb.png",
+   "textures": "library/architectural/DOR/DOR-CAN-STR-090/textures/"
+  },
+  "web_glb_bytes": 817916,
+  "tris_full": 1360,
+  "tris_web": 1360,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "The cane panels read as flat beige panels from normal viewing distance: the woven texture shows only close up, and real cane is see-through, which this is not. A cut-out (alpha) cane texture would fix it.",
+  "status": "needs_review"
+ },
+ {
+  "code": "DOR-LVR-STR-080",
+  "type": "door",
+  "section": "architectural",
+  "form_family": "STR",
+  "name_en": "Louvred door, sage, 80 x 220",
+  "name_ar": "باب بشرائح مائلة، أخضر مريمي، 80 × 220",
+  "styles": [
+   "bohemian",
+   "scandinavian"
+  ],
+  "rooms": [
+   "master_bedroom",
+   "children_bedroom",
+   "living",
+   "home_office"
+  ],
+  "width_m": 1.006,
+  "depth_m": 0.198,
+  "height_m": 2.311,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.8,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "door": [
+    "MAT-PNT-SGE-001",
+    "MAT-WOD-OAK-049",
+    "MAT-WOD-OAK-068",
+    "MAT-WOD-WAL-066",
+    "MAT-WOD-SMK-068",
+    "MAT-PNT-WHT-001",
+    "MAT-PNT-GRG-001",
+    "MAT-PNT-CHR-001",
+    "MAT-PNT-BLS-001",
+    "MAT-PNT-SKY-001",
+    "MAT-PNT-TEA-001",
+    "MAT-PNT-TER-001"
+   ],
+   "frame": [
+    "MAT-PNT-SGE-001",
+    "MAT-WOD-OAK-049",
+    "MAT-WOD-OAK-068",
+    "MAT-WOD-WAL-066",
+    "MAT-WOD-SMK-068",
+    "MAT-PNT-WHT-001",
+    "MAT-PNT-GRG-001",
+    "MAT-PNT-CHR-001",
+    "MAT-PNT-BLS-001",
+    "MAT-PNT-SKY-001",
+    "MAT-PNT-TEA-001",
+    "MAT-PNT-TER-001",
+    "MAT-PNT-BLK-001",
+    "MAT-MET-BLK-046"
+   ],
+   "handle": [
+    "MAT-MET-BRS-007",
+    "MAT-MET-BLK-046"
+   ]
+  },
+  "default_materials": {
+   "door": "MAT-PNT-SGE-001",
+   "frame": "MAT-PNT-SGE-001",
+   "handle": "MAT-MET-BRS-007"
+  },
+  "price_tier": "mid",
+  "price_sar": 2900,
+  "price_estimated": true,
+  "spec_en": "Painted solid wood leaf with two panels of fixed 40-degree louvres (ventilating), sage satin finish, flat architraves, brass knob. Door set, hinged: leaf 800 x 2200 x 45 mm, for a 150 mm wall; structural opening about 866 x 2241 mm. Hardware shown; lock, hinges or pivots and seals to the joiner's schedule.",
+  "spec_ar": "ضلفة خشب صلب مطلية بحشوتين من شرائح ثابتة مائلة 40 درجة (للتهوية)، طلاء أخضر مريمي نصف لامع، إطارات مسطحة، ومقبض نحاسي دائري. طقم باب مفصلي: ضلفة 800 × 2200 × 45 مم، لجدار 150 مم؛ الفتحة الإنشائية حوالي 866 × 2241 مم. المقابض موضحة؛ القفل والمفصلات أو المحاور والعوازل حسب جدول النجار.",
+  "source": "Procedural (this library, tools/procedural/doors.py, door_set)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/architectural/DOR/DOR-LVR-STR-080/DOR-LVR-STR-080.blend",
+   "glb": "library/architectural/DOR/DOR-LVR-STR-080/DOR-LVR-STR-080.glb",
+   "web_glb": "library/architectural/DOR/DOR-LVR-STR-080/DOR-LVR-STR-080_web.glb",
+   "plan_svg": "library/architectural/DOR/DOR-LVR-STR-080/DOR-LVR-STR-080_plan.svg",
+   "ifc": "library/architectural/DOR/DOR-LVR-STR-080/DOR-LVR-STR-080.ifc",
+   "thumb": "library/architectural/DOR/DOR-LVR-STR-080/DOR-LVR-STR-080_thumb.png",
+   "textures": "library/architectural/DOR/DOR-LVR-STR-080/textures/"
+  },
+  "web_glb_bytes": 739412,
+  "tris_full": 6176,
+  "tris_web": 6176,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Sage louvred leaf with angled slats reads correctly.",
+  "status": "approved"
+ },
+ {
+  "code": "DOR-BRC-STR-100",
+  "type": "door",
+  "section": "architectural",
+  "form_family": "STR",
+  "name_en": "Ledged and braced plank barn door, oak, 100 x 220",
+  "name_ar": "باب حظيرة من ألواح البلوط بعوارض وقطري، 100 × 220",
+  "styles": [
+   "bohemian",
+   "warm_contemporary"
+  ],
+  "rooms": [
+   "living",
+   "master_bedroom",
+   "dining",
+   "home_office"
+  ],
+  "width_m": 2.25,
+  "depth_m": 0.292,
+  "height_m": 2.424,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.3,
+   "back": 0.3,
+   "left": 0.0,
+   "right": 1.0
+  },
+  "parts": {
+   "door": [
+    "MAT-WOD-OAK-049",
+    "MAT-WOD-OAK-068",
+    "MAT-WOD-WAL-066",
+    "MAT-WOD-SMK-068",
+    "MAT-PNT-WHT-001",
+    "MAT-PNT-GRG-001",
+    "MAT-PNT-CHR-001",
+    "MAT-PNT-SGE-001",
+    "MAT-PNT-BLS-001",
+    "MAT-PNT-SKY-001",
+    "MAT-PNT-TEA-001",
+    "MAT-PNT-TER-001"
+   ],
+   "frame": [
+    "MAT-WOD-OAK-049",
+    "MAT-WOD-OAK-068",
+    "MAT-WOD-WAL-066",
+    "MAT-WOD-SMK-068",
+    "MAT-PNT-WHT-001",
+    "MAT-PNT-GRG-001",
+    "MAT-PNT-CHR-001",
+    "MAT-PNT-SGE-001",
+    "MAT-PNT-BLS-001",
+    "MAT-PNT-SKY-001",
+    "MAT-PNT-TEA-001",
+    "MAT-PNT-TER-001",
+    "MAT-PNT-BLK-001",
+    "MAT-MET-BLK-046"
+   ],
+   "handle": [
+    "MAT-MET-BLK-046",
+    "MAT-MET-BRS-007"
+   ],
+   "track": [
+    "MAT-MET-BLK-046"
+   ]
+  },
+  "default_materials": {
+   "door": "MAT-WOD-OAK-049",
+   "frame": "MAT-WOD-OAK-049",
+   "handle": "MAT-MET-BLK-046",
+   "track": "MAT-MET-BLK-046"
+  },
+  "price_tier": "premium",
+  "price_sar": 4500,
+  "price_estimated": true,
+  "spec_en": "Rustic oak planks with two ledges and a diagonal brace on the room face, hung on a 2.25 m black steel track with wheel hangers and soft-close stops, black pull; covers a 900 mm opening. Door set, sliding on an exposed black steel track: leaf 1000 x 2200 x 40 mm, for a 150 mm wall; structural opening about 900 x 2160 mm. Hardware shown; lock, hinges or pivots and seals to the joiner's schedule.",
+  "spec_ar": "ألواح بلوط ريفية بعارضتين وقطري على وجه الغرفة، معلقة على مجرى فولاذي أسود بطول 2.25 م بعجلات ومصدات إغلاق هادئ، ومقبض سحب أسود؛ يغطي فتحة 900 مم. طقم باب منزلق على مجرى فولاذي أسود ظاهر: ضلفة 1000 × 2200 × 40 مم، لجدار 150 مم؛ الفتحة الإنشائية حوالي 900 × 2160 مم. المقابض موضحة؛ القفل والمفصلات أو المحاور والعوازل حسب جدول النجار.",
+  "source": "Procedural (this library, tools/procedural/doors.py, door_set)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/architectural/DOR/DOR-BRC-STR-100/DOR-BRC-STR-100.blend",
+   "glb": "library/architectural/DOR/DOR-BRC-STR-100/DOR-BRC-STR-100.glb",
+   "web_glb": "library/architectural/DOR/DOR-BRC-STR-100/DOR-BRC-STR-100_web.glb",
+   "plan_svg": "library/architectural/DOR/DOR-BRC-STR-100/DOR-BRC-STR-100_plan.svg",
+   "ifc": "library/architectural/DOR/DOR-BRC-STR-100/DOR-BRC-STR-100.ifc",
+   "thumb": "library/architectural/DOR/DOR-BRC-STR-100/DOR-BRC-STR-100_thumb.png",
+   "textures": "library/architectural/DOR/DOR-BRC-STR-100/textures/"
+  },
+  "web_glb_bytes": 787204,
+  "tris_full": 3812,
+  "tris_web": 3812,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Ledged and braced plank leaf on a black track reads correctly.",
+  "status": "approved"
+ },
+ {
+  "code": "DOR-TER-CRV-090",
+  "type": "door",
+  "section": "architectural",
+  "form_family": "CRV",
+  "name_en": "Arched plank door with strap hinges, terracotta, 90 x 230",
+  "name_ar": "باب مقوس من الألواح بمفصلات شريطية، تيراكوتا، 90 × 230",
+  "styles": [
+   "bohemian"
+  ],
+  "rooms": [
+   "living",
+   "master_bedroom",
+   "majlis",
+   "children_bedroom"
+  ],
+  "width_m": 1.106,
+  "depth_m": 0.183,
+  "height_m": 2.411,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.9,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "door": [
+    "MAT-PNT-TER-001",
+    "MAT-WOD-OAK-049",
+    "MAT-WOD-OAK-068",
+    "MAT-WOD-WAL-066",
+    "MAT-WOD-SMK-068",
+    "MAT-PNT-WHT-001",
+    "MAT-PNT-GRG-001",
+    "MAT-PNT-CHR-001",
+    "MAT-PNT-SGE-001",
+    "MAT-PNT-BLS-001",
+    "MAT-PNT-SKY-001",
+    "MAT-PNT-TEA-001"
+   ],
+   "frame": [
+    "MAT-PNT-TER-001",
+    "MAT-WOD-OAK-049",
+    "MAT-WOD-OAK-068",
+    "MAT-WOD-WAL-066",
+    "MAT-WOD-SMK-068",
+    "MAT-PNT-WHT-001",
+    "MAT-PNT-GRG-001",
+    "MAT-PNT-CHR-001",
+    "MAT-PNT-SGE-001",
+    "MAT-PNT-BLS-001",
+    "MAT-PNT-SKY-001",
+    "MAT-PNT-TEA-001",
+    "MAT-PNT-BLK-001",
+    "MAT-MET-BLK-046"
+   ],
+   "handle": [
+    "MAT-MET-BLK-046",
+    "MAT-MET-BRS-007"
+   ]
+  },
+  "default_materials": {
+   "door": "MAT-PNT-TER-001",
+   "frame": "MAT-PNT-TER-001",
+   "handle": "MAT-MET-BLK-046"
+  },
+  "price_tier": "premium",
+  "price_sar": 4300,
+  "price_estimated": true,
+  "spec_en": "Round-headed painted plank leaf in terracotta chalky paint, black forged strap hinges with bolt heads, black ring pull, arched lining and flat architrave. Door set, hinged: leaf 900 x 2300 x 45 mm, for a 150 mm wall; structural opening about 966 x 2341 mm (arched head). Hardware shown; lock, hinges or pivots and seals to the joiner's schedule.",
+  "spec_ar": "ضلفة من الألواح برأس نصف دائري مطلية بالتيراكوتا الطباشيري، مفصلات شريطية سوداء مطروقة برؤوس مسامير، مقبض حلقي أسود، وحلق وإطار مسطح مقوسان. طقم باب مفصلي: ضلفة 900 × 2300 × 45 مم، لجدار 150 مم؛ الفتحة الإنشائية حوالي 966 × 2341 مم (رأس مقوس). المقابض موضحة؛ القفل والمفصلات أو المحاور والعوازل حسب جدول النجار.",
+  "source": "Procedural (this library, tools/procedural/doors.py, door_set)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/architectural/DOR/DOR-TER-CRV-090/DOR-TER-CRV-090.blend",
+   "glb": "library/architectural/DOR/DOR-TER-CRV-090/DOR-TER-CRV-090.glb",
+   "web_glb": "library/architectural/DOR/DOR-TER-CRV-090/DOR-TER-CRV-090_web.glb",
+   "plan_svg": "library/architectural/DOR/DOR-TER-CRV-090/DOR-TER-CRV-090_plan.svg",
+   "ifc": "library/architectural/DOR/DOR-TER-CRV-090/DOR-TER-CRV-090.ifc",
+   "thumb": "library/architectural/DOR/DOR-TER-CRV-090/DOR-TER-CRV-090_thumb.png",
+   "textures": "library/architectural/DOR/DOR-TER-CRV-090/textures/"
+  },
+  "web_glb_bytes": 711808,
+  "tris_full": 7020,
+  "tris_web": 7020,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Terracotta arched plank leaf with black strap hinges and ring pull reads correctly.",
+  "status": "approved"
+ },
+ {
+  "code": "DOR-FRN-CRV-140",
+  "type": "door",
+  "section": "architectural",
+  "form_family": "CRV",
+  "name_en": "Arched glazed double doors, teal, 140 x 250",
+  "name_ar": "باب مزدوج مقوس بزجاج، أزرق مخضر، 140 × 250",
+  "styles": [
+   "bohemian",
+   "modern_arabic"
+  ],
+  "rooms": [
+   "living",
+   "dining",
+   "majlis"
+  ],
+  "width_m": 1.606,
+  "depth_m": 0.206,
+  "height_m": 2.611,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.7,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "door": [
+    "MAT-PNT-TEA-001",
+    "MAT-WOD-OAK-049",
+    "MAT-WOD-OAK-068",
+    "MAT-WOD-WAL-066",
+    "MAT-WOD-SMK-068",
+    "MAT-PNT-WHT-001",
+    "MAT-PNT-GRG-001",
+    "MAT-PNT-CHR-001",
+    "MAT-PNT-SGE-001",
+    "MAT-PNT-BLS-001",
+    "MAT-PNT-SKY-001",
+    "MAT-PNT-TER-001"
+   ],
+   "frame": [
+    "MAT-PNT-TEA-001",
+    "MAT-WOD-OAK-049",
+    "MAT-WOD-OAK-068",
+    "MAT-WOD-WAL-066",
+    "MAT-WOD-SMK-068",
+    "MAT-PNT-WHT-001",
+    "MAT-PNT-GRG-001",
+    "MAT-PNT-CHR-001",
+    "MAT-PNT-SGE-001",
+    "MAT-PNT-BLS-001",
+    "MAT-PNT-SKY-001",
+    "MAT-PNT-TER-001",
+    "MAT-PNT-BLK-001",
+    "MAT-MET-BLK-046"
+   ],
+   "handle": [
+    "MAT-MET-BRS-007",
+    "MAT-MET-BLK-046"
+   ],
+   "glass": [
+    "MAT-GLS-CLR-001",
+    "MAT-GLS-OPL-001",
+    "MAT-GLS-BRZ-001"
+   ]
+  },
+  "default_materials": {
+   "door": "MAT-PNT-TEA-001",
+   "frame": "MAT-PNT-TEA-001",
+   "handle": "MAT-MET-BRS-007",
+   "glass": "MAT-GLS-CLR-001"
+  },
+  "price_tier": "luxury",
+  "price_sar": 8900,
+  "price_estimated": true,
+  "spec_en": "Pair of painted leaves under a round arch with small panes between glazing bars over a flat base panel, deep teal enamel, arched lining and flat architrave, aged-brass levers. Door set, hinged: two leaves 700 x 2500 x 45 mm, for a 150 mm wall; structural opening about 1466 x 2541 mm (arched head). Hardware shown; lock, hinges or pivots and seals to the joiner's schedule.",
+  "spec_ar": "ضلفتان مطليتان تحت قوس نصف دائري بألواح زجاج صغيرة بين فواصل فوق حشوة سفلية مسطحة، طلاء مينا أزرق مخضر داكن، حلق وإطار مسطح مقوسان، ومقابض نحاسية معتّقة. طقم باب مفصلي: ضلفتان 700 × 2500 × 45 مم، لجدار 150 مم؛ الفتحة الإنشائية حوالي 1466 × 2541 مم (رأس مقوس). المقابض موضحة؛ القفل والمفصلات أو المحاور والعوازل حسب جدول النجار.",
+  "source": "Procedural (this library, tools/procedural/doors.py, door_set)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/architectural/DOR/DOR-FRN-CRV-140/DOR-FRN-CRV-140.blend",
+   "glb": "library/architectural/DOR/DOR-FRN-CRV-140/DOR-FRN-CRV-140.glb",
+   "web_glb": "library/architectural/DOR/DOR-FRN-CRV-140/DOR-FRN-CRV-140_web.glb",
+   "plan_svg": "library/architectural/DOR/DOR-FRN-CRV-140/DOR-FRN-CRV-140_plan.svg",
+   "ifc": "library/architectural/DOR/DOR-FRN-CRV-140/DOR-FRN-CRV-140.ifc",
+   "thumb": "library/architectural/DOR/DOR-FRN-CRV-140/DOR-FRN-CRV-140_thumb.png",
+   "textures": "library/architectural/DOR/DOR-FRN-CRV-140/textures/"
+  },
+  "web_glb_bytes": 838468,
+  "tris_full": 8404,
+  "tris_web": 8404,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Teal arched glazed doors with glazing bars read correctly.",
+  "status": "approved"
+ },
+ {
+  "code": "DOR-OAK-STR-080",
+  "type": "door",
+  "section": "architectural",
+  "form_family": "STR",
+  "name_en": "Light oak flush door, 80 x 220",
+  "name_ar": "باب مسطح من البلوط الفاتح، 80 × 220",
+  "styles": [
+   "scandinavian",
+   "modern"
+  ],
+  "rooms": [
+   "living",
+   "majlis",
+   "master_bedroom",
+   "dining",
+   "home_office",
+   "entrance",
+   "children_bedroom"
+  ],
+  "width_m": 1.006,
+  "depth_m": 0.197,
+  "height_m": 2.311,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.8,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "door": [
+    "MAT-WOD-OAK-068",
+    "MAT-WOD-OAK-049",
+    "MAT-WOD-WAL-066",
+    "MAT-WOD-SMK-068",
+    "MAT-PNT-WHT-001",
+    "MAT-PNT-GRG-001",
+    "MAT-PNT-CHR-001",
+    "MAT-PNT-SGE-001",
+    "MAT-PNT-BLS-001",
+    "MAT-PNT-SKY-001",
+    "MAT-PNT-TEA-001",
+    "MAT-PNT-TER-001"
+   ],
+   "frame": [
+    "MAT-PNT-WHT-001",
+    "MAT-WOD-OAK-049",
+    "MAT-WOD-OAK-068",
+    "MAT-WOD-WAL-066",
+    "MAT-WOD-SMK-068",
+    "MAT-PNT-GRG-001",
+    "MAT-PNT-CHR-001",
+    "MAT-PNT-SGE-001",
+    "MAT-PNT-BLS-001",
+    "MAT-PNT-SKY-001",
+    "MAT-PNT-TEA-001",
+    "MAT-PNT-TER-001",
+    "MAT-PNT-BLK-001",
+    "MAT-MET-BLK-046"
+   ],
+   "handle": [
+    "MAT-MET-BLK-046",
+    "MAT-MET-BRS-007"
+   ]
+  },
+  "default_materials": {
+   "door": "MAT-WOD-OAK-068",
+   "frame": "MAT-PNT-WHT-001",
+   "handle": "MAT-MET-BLK-046"
+  },
+  "price_tier": "mid",
+  "price_sar": 2300,
+  "price_estimated": true,
+  "spec_en": "Solid-core flush leaf in light oak veneer, white lining and flat architraves, black lever on a slim rose. Door set, hinged: leaf 800 x 2200 x 45 mm, for a 150 mm wall; structural opening about 866 x 2241 mm. Hardware shown; lock, hinges or pivots and seals to the joiner's schedule.",
+  "spec_ar": "ضلفة مصمتة مسطحة بقشرة البلوط الفاتح، حلق وإطارات مسطحة بيضاء، ومقبض أسود على قاعدة رفيعة. طقم باب مفصلي: ضلفة 800 × 2200 × 45 مم، لجدار 150 مم؛ الفتحة الإنشائية حوالي 866 × 2241 مم. المقابض موضحة؛ القفل والمفصلات أو المحاور والعوازل حسب جدول النجار.",
+  "source": "Procedural (this library, tools/procedural/doors.py, door_set)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/architectural/DOR/DOR-OAK-STR-080/DOR-OAK-STR-080.blend",
+   "glb": "library/architectural/DOR/DOR-OAK-STR-080/DOR-OAK-STR-080.glb",
+   "web_glb": "library/architectural/DOR/DOR-OAK-STR-080/DOR-OAK-STR-080_web.glb",
+   "plan_svg": "library/architectural/DOR/DOR-OAK-STR-080/DOR-OAK-STR-080_plan.svg",
+   "ifc": "library/architectural/DOR/DOR-OAK-STR-080/DOR-OAK-STR-080.ifc",
+   "thumb": "library/architectural/DOR/DOR-OAK-STR-080/DOR-OAK-STR-080_thumb.png",
+   "textures": "library/architectural/DOR/DOR-OAK-STR-080/textures/"
+  },
+  "web_glb_bytes": 693732,
+  "tris_full": 1440,
+  "tris_web": 1440,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Light oak flush leaf with white lining reads correctly.",
+  "status": "approved"
+ },
+ {
+  "code": "DOR-PLK-STR-090",
+  "type": "door",
+  "section": "architectural",
+  "form_family": "STR",
+  "name_en": "Vertical plank door, light oak, 90 x 220",
+  "name_ar": "باب ألواح عمودية، بلوط فاتح، 90 × 220",
+  "styles": [
+   "scandinavian"
+  ],
+  "rooms": [
+   "living",
+   "majlis",
+   "master_bedroom",
+   "dining",
+   "home_office",
+   "entrance",
+   "children_bedroom"
+  ],
+  "width_m": 1.106,
+  "depth_m": 0.197,
+  "height_m": 2.311,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.9,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "door": [
+    "MAT-WOD-OAK-068",
+    "MAT-WOD-OAK-049",
+    "MAT-WOD-WAL-066",
+    "MAT-WOD-SMK-068",
+    "MAT-PNT-WHT-001",
+    "MAT-PNT-GRG-001",
+    "MAT-PNT-CHR-001",
+    "MAT-PNT-SGE-001",
+    "MAT-PNT-BLS-001",
+    "MAT-PNT-SKY-001",
+    "MAT-PNT-TEA-001",
+    "MAT-PNT-TER-001"
+   ],
+   "frame": [
+    "MAT-PNT-WHT-001",
+    "MAT-WOD-OAK-049",
+    "MAT-WOD-OAK-068",
+    "MAT-WOD-WAL-066",
+    "MAT-WOD-SMK-068",
+    "MAT-PNT-GRG-001",
+    "MAT-PNT-CHR-001",
+    "MAT-PNT-SGE-001",
+    "MAT-PNT-BLS-001",
+    "MAT-PNT-SKY-001",
+    "MAT-PNT-TEA-001",
+    "MAT-PNT-TER-001",
+    "MAT-PNT-BLK-001",
+    "MAT-MET-BLK-046"
+   ],
+   "handle": [
+    "MAT-MET-BLK-046",
+    "MAT-MET-BRS-007"
+   ]
+  },
+  "default_materials": {
+   "door": "MAT-WOD-OAK-068",
+   "frame": "MAT-PNT-WHT-001",
+   "handle": "MAT-MET-BLK-046"
+  },
+  "price_tier": "mid",
+  "price_sar": 2900,
+  "price_estimated": true,
+  "spec_en": "Solid-core leaf faced with 120 mm light oak boards with V-joints on both faces, white lining and architraves, black lever. Door set, hinged: leaf 900 x 2200 x 45 mm, for a 150 mm wall; structural opening about 966 x 2241 mm. Hardware shown; lock, hinges or pivots and seals to the joiner's schedule.",
+  "spec_ar": "ضلفة مصمتة مكسوة بألواح بلوط فاتح بعرض 120 مم بوصلات V على الوجهين، حلق وإطارات بيضاء، ومقبض أسود. طقم باب مفصلي: ضلفة 900 × 2200 × 45 مم، لجدار 150 مم؛ الفتحة الإنشائية حوالي 966 × 2241 مم. المقابض موضحة؛ القفل والمفصلات أو المحاور والعوازل حسب جدول النجار.",
+  "source": "Procedural (this library, tools/procedural/doors.py, door_set)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/architectural/DOR/DOR-PLK-STR-090/DOR-PLK-STR-090.blend",
+   "glb": "library/architectural/DOR/DOR-PLK-STR-090/DOR-PLK-STR-090.glb",
+   "web_glb": "library/architectural/DOR/DOR-PLK-STR-090/DOR-PLK-STR-090_web.glb",
+   "plan_svg": "library/architectural/DOR/DOR-PLK-STR-090/DOR-PLK-STR-090_plan.svg",
+   "ifc": "library/architectural/DOR/DOR-PLK-STR-090/DOR-PLK-STR-090.ifc",
+   "thumb": "library/architectural/DOR/DOR-PLK-STR-090/DOR-PLK-STR-090_thumb.png",
+   "textures": "library/architectural/DOR/DOR-PLK-STR-090/textures/"
+  },
+  "web_glb_bytes": 730904,
+  "tris_full": 1872,
+  "tris_web": 1872,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Vertical light-oak planks read correctly.",
+  "status": "approved"
+ },
+ {
+  "code": "DOR-GLZ-STR-090",
+  "type": "door",
+  "section": "architectural",
+  "form_family": "STR",
+  "name_en": "White door with three frosted glass slots, 90 x 220",
+  "name_ar": "باب أبيض بثلاث فتحات زجاج مصنفر، 90 × 220",
+  "styles": [
+   "scandinavian",
+   "modern"
+  ],
+  "rooms": [
+   "living",
+   "home_office",
+   "dining",
+   "entrance"
+  ],
+  "width_m": 1.106,
+  "depth_m": 0.197,
+  "height_m": 2.311,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.9,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "door": [
+    "MAT-PNT-WHT-001",
+    "MAT-WOD-OAK-049",
+    "MAT-WOD-OAK-068",
+    "MAT-WOD-WAL-066",
+    "MAT-WOD-SMK-068",
+    "MAT-PNT-GRG-001",
+    "MAT-PNT-CHR-001",
+    "MAT-PNT-SGE-001",
+    "MAT-PNT-BLS-001",
+    "MAT-PNT-SKY-001",
+    "MAT-PNT-TEA-001",
+    "MAT-PNT-TER-001"
+   ],
+   "frame": [
+    "MAT-PNT-WHT-001",
+    "MAT-WOD-OAK-049",
+    "MAT-WOD-OAK-068",
+    "MAT-WOD-WAL-066",
+    "MAT-WOD-SMK-068",
+    "MAT-PNT-GRG-001",
+    "MAT-PNT-CHR-001",
+    "MAT-PNT-SGE-001",
+    "MAT-PNT-BLS-001",
+    "MAT-PNT-SKY-001",
+    "MAT-PNT-TEA-001",
+    "MAT-PNT-TER-001",
+    "MAT-PNT-BLK-001",
+    "MAT-MET-BLK-046"
+   ],
+   "handle": [
+    "MAT-MET-BLK-046",
+    "MAT-MET-BRS-007"
+   ],
+   "glass": [
+    "MAT-GLS-OPL-001",
+    "MAT-GLS-CLR-001",
+    "MAT-GLS-BRZ-001"
+   ]
+  },
+  "default_materials": {
+   "door": "MAT-PNT-WHT-001",
+   "frame": "MAT-PNT-WHT-001",
+   "handle": "MAT-MET-BLK-046",
+   "glass": "MAT-GLS-OPL-001"
+  },
+  "price_tier": "mid",
+  "price_sar": 3200,
+  "price_estimated": true,
+  "spec_en": "White satin-lacquered solid-core leaf with three horizontal 600 x 120 mm slots of frosted (opal) toughened glass in beads, white lining and architraves, black lever. Door set, hinged: leaf 900 x 2200 x 45 mm, for a 150 mm wall; structural opening about 966 x 2241 mm. Hardware shown; lock, hinges or pivots and seals to the joiner's schedule.",
+  "spec_ar": "ضلفة مصمتة بلاكيه أبيض نصف لامع بثلاث فتحات أفقية 600 × 120 مم من زجاج مصنفر (أوبال) مقسّى بحواف، حلق وإطارات بيضاء، ومقبض أسود. طقم باب مفصلي: ضلفة 900 × 2200 × 45 مم، لجدار 150 مم؛ الفتحة الإنشائية حوالي 966 × 2241 مم. المقابض موضحة؛ القفل والمفصلات أو المحاور والعوازل حسب جدول النجار.",
+  "source": "Procedural (this library, tools/procedural/doors.py, door_set)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/architectural/DOR/DOR-GLZ-STR-090/DOR-GLZ-STR-090.blend",
+   "glb": "library/architectural/DOR/DOR-GLZ-STR-090/DOR-GLZ-STR-090.glb",
+   "web_glb": "library/architectural/DOR/DOR-GLZ-STR-090/DOR-GLZ-STR-090_web.glb",
+   "plan_svg": "library/architectural/DOR/DOR-GLZ-STR-090/DOR-GLZ-STR-090_plan.svg",
+   "ifc": "library/architectural/DOR/DOR-GLZ-STR-090/DOR-GLZ-STR-090.ifc",
+   "thumb": "library/architectural/DOR/DOR-GLZ-STR-090/DOR-GLZ-STR-090_thumb.png",
+   "textures": "library/architectural/DOR/DOR-GLZ-STR-090/textures/"
+  },
+  "web_glb_bytes": 522804,
+  "tris_full": 1776,
+  "tris_web": 1776,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "White leaf with three frosted glass slots reads correctly.",
+  "status": "approved"
+ },
+ {
+  "code": "DOR-SHK-STR-080",
+  "type": "door",
+  "section": "architectural",
+  "form_family": "STR",
+  "name_en": "White two-panel shaker door, 80 x 220",
+  "name_ar": "باب شيكر أبيض بحشوتين، 80 × 220",
+  "styles": [
+   "scandinavian",
+   "warm_contemporary"
+  ],
+  "rooms": [
+   "living",
+   "majlis",
+   "master_bedroom",
+   "dining",
+   "home_office",
+   "entrance",
+   "children_bedroom"
+  ],
+  "width_m": 1.006,
+  "depth_m": 0.197,
+  "height_m": 2.311,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.8,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "door": [
+    "MAT-PNT-WHT-001",
+    "MAT-WOD-OAK-049",
+    "MAT-WOD-OAK-068",
+    "MAT-WOD-WAL-066",
+    "MAT-WOD-SMK-068",
+    "MAT-PNT-GRG-001",
+    "MAT-PNT-CHR-001",
+    "MAT-PNT-SGE-001",
+    "MAT-PNT-BLS-001",
+    "MAT-PNT-SKY-001",
+    "MAT-PNT-TEA-001",
+    "MAT-PNT-TER-001"
+   ],
+   "frame": [
+    "MAT-PNT-WHT-001",
+    "MAT-WOD-OAK-049",
+    "MAT-WOD-OAK-068",
+    "MAT-WOD-WAL-066",
+    "MAT-WOD-SMK-068",
+    "MAT-PNT-GRG-001",
+    "MAT-PNT-CHR-001",
+    "MAT-PNT-SGE-001",
+    "MAT-PNT-BLS-001",
+    "MAT-PNT-SKY-001",
+    "MAT-PNT-TEA-001",
+    "MAT-PNT-TER-001",
+    "MAT-PNT-BLK-001",
+    "MAT-MET-BLK-046"
+   ],
+   "handle": [
+    "MAT-MET-BLK-046",
+    "MAT-MET-BRS-007"
+   ]
+  },
+  "default_materials": {
+   "door": "MAT-PNT-WHT-001",
+   "frame": "MAT-PNT-WHT-001",
+   "handle": "MAT-MET-BLK-046"
+  },
+  "price_tier": "mid",
+  "price_sar": 2500,
+  "price_estimated": true,
+  "spec_en": "Two flat recessed panels (shaker) on a white satin-lacquered frame, white lining and flat architraves, black lever. Door set, hinged: leaf 800 x 2200 x 45 mm, for a 150 mm wall; structural opening about 866 x 2241 mm. Hardware shown; lock, hinges or pivots and seals to the joiner's schedule.",
+  "spec_ar": "حشوتان مسطحتان غائرتان (طراز شيكر) على إطار بلاكيه أبيض نصف لامع، حلق وإطارات مسطحة بيضاء، ومقبض أسود. طقم باب مفصلي: ضلفة 800 × 2200 × 45 مم، لجدار 150 مم؛ الفتحة الإنشائية حوالي 866 × 2241 مم. المقابض موضحة؛ القفل والمفصلات أو المحاور والعوازل حسب جدول النجار.",
+  "source": "Procedural (this library, tools/procedural/doors.py, door_set)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/architectural/DOR/DOR-SHK-STR-080/DOR-SHK-STR-080.blend",
+   "glb": "library/architectural/DOR/DOR-SHK-STR-080/DOR-SHK-STR-080.glb",
+   "web_glb": "library/architectural/DOR/DOR-SHK-STR-080/DOR-SHK-STR-080_web.glb",
+   "plan_svg": "library/architectural/DOR/DOR-SHK-STR-080/DOR-SHK-STR-080_plan.svg",
+   "ifc": "library/architectural/DOR/DOR-SHK-STR-080/DOR-SHK-STR-080.ifc",
+   "thumb": "library/architectural/DOR/DOR-SHK-STR-080/DOR-SHK-STR-080_thumb.png",
+   "textures": "library/architectural/DOR/DOR-SHK-STR-080/textures/"
+  },
+  "web_glb_bytes": 499212,
+  "tris_full": 1536,
+  "tris_web": 1536,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "White two-panel shaker leaf reads correctly.",
+  "status": "approved"
+ },
+ {
+  "code": "DOR-KID-CRV-090",
+  "type": "door",
+  "section": "architectural",
+  "form_family": "CRV",
+  "name_en": "Children's door with rounded top corners and porthole, sky blue, 90 x 220",
+  "name_ar": "باب أطفال بزوايا علوية مستديرة ونافذة دائرية، أزرق سماوي، 90 × 220",
+  "styles": [
+   "scandinavian"
+  ],
+  "rooms": [
+   "children_bedroom"
+  ],
+  "width_m": 1.106,
+  "depth_m": 0.198,
+  "height_m": 2.311,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.9,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "door": [
+    "MAT-PNT-SKY-001",
+    "MAT-WOD-OAK-049",
+    "MAT-WOD-OAK-068",
+    "MAT-WOD-WAL-066",
+    "MAT-WOD-SMK-068",
+    "MAT-PNT-WHT-001",
+    "MAT-PNT-GRG-001",
+    "MAT-PNT-CHR-001",
+    "MAT-PNT-SGE-001",
+    "MAT-PNT-BLS-001",
+    "MAT-PNT-TEA-001",
+    "MAT-PNT-TER-001"
+   ],
+   "frame": [
+    "MAT-PNT-WHT-001",
+    "MAT-WOD-OAK-049",
+    "MAT-WOD-OAK-068",
+    "MAT-WOD-WAL-066",
+    "MAT-WOD-SMK-068",
+    "MAT-PNT-GRG-001",
+    "MAT-PNT-CHR-001",
+    "MAT-PNT-SGE-001",
+    "MAT-PNT-BLS-001",
+    "MAT-PNT-SKY-001",
+    "MAT-PNT-TEA-001",
+    "MAT-PNT-TER-001",
+    "MAT-PNT-BLK-001",
+    "MAT-MET-BLK-046"
+   ],
+   "handle": [
+    "MAT-MET-BRS-007",
+    "MAT-MET-BLK-046"
+   ],
+   "glass": [
+    "MAT-GLS-OPL-001",
+    "MAT-GLS-CLR-001",
+    "MAT-GLS-BRZ-001"
+   ]
+  },
+  "default_materials": {
+   "door": "MAT-PNT-SKY-001",
+   "frame": "MAT-PNT-WHT-001",
+   "handle": "MAT-MET-BRS-007",
+   "glass": "MAT-GLS-OPL-001"
+  },
+  "price_tier": "mid",
+  "price_sar": 3100,
+  "price_estimated": true,
+  "spec_en": "Solid-core leaf with rounded top corners in pale sky-blue lacquer, 260 mm round porthole of opal safety glass with a brass trim ring (no view through), white lining and architraves, brass knob; finger-safe hinge guard recommended. Door set, hinged: leaf 900 x 2200 x 45 mm, for a 150 mm wall; structural opening about 966 x 2241 mm. Hardware shown; lock, hinges or pivots and seals to the joiner's schedule.",
+  "spec_ar": "ضلفة مصمتة بزوايا علوية مستديرة بلاكيه أزرق سماوي فاتح، نافذة دائرية 260 مم من زجاج أمان أوبال بحلقة نحاسية (لا تكشف الداخل)، حلق وإطارات بيضاء، ومقبض نحاسي دائري؛ يُنصح بواقي أصابع للمفصلات. طقم باب مفصلي: ضلفة 900 × 2200 × 45 مم، لجدار 150 مم؛ الفتحة الإنشائية حوالي 966 × 2241 مم. المقابض موضحة؛ القفل والمفصلات أو المحاور والعوازل حسب جدول النجار.",
+  "source": "Procedural (this library, tools/procedural/doors.py, door_set)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/architectural/DOR/DOR-KID-CRV-090/DOR-KID-CRV-090.blend",
+   "glb": "library/architectural/DOR/DOR-KID-CRV-090/DOR-KID-CRV-090.glb",
+   "web_glb": "library/architectural/DOR/DOR-KID-CRV-090/DOR-KID-CRV-090_web.glb",
+   "plan_svg": "library/architectural/DOR/DOR-KID-CRV-090/DOR-KID-CRV-090_plan.svg",
+   "ifc": "library/architectural/DOR/DOR-KID-CRV-090/DOR-KID-CRV-090.ifc",
+   "thumb": "library/architectural/DOR/DOR-KID-CRV-090/DOR-KID-CRV-090_thumb.png",
+   "textures": "library/architectural/DOR/DOR-KID-CRV-090/textures/"
+  },
+  "web_glb_bytes": 765332,
+  "tris_full": 11328,
+  "tris_web": 11328,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Sky-blue leaf with rounded top corners and brass-trimmed porthole reads correctly.",
+  "status": "approved"
+ },
+ {
+  "code": "DOR-CHK-STR-090",
+  "type": "door",
+  "section": "architectural",
+  "form_family": "STR",
+  "name_en": "Children's door with chalkboard panel, blush, 90 x 220",
+  "name_ar": "باب أطفال بحشوة سبورة طباشير، وردي هادئ، 90 × 220",
+  "styles": [
+   "scandinavian"
+  ],
+  "rooms": [
+   "children_bedroom"
+  ],
+  "width_m": 1.106,
+  "depth_m": 0.197,
+  "height_m": 2.311,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.9,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "door": [
+    "MAT-PNT-BLS-001",
+    "MAT-WOD-OAK-049",
+    "MAT-WOD-OAK-068",
+    "MAT-WOD-WAL-066",
+    "MAT-WOD-SMK-068",
+    "MAT-PNT-WHT-001",
+    "MAT-PNT-GRG-001",
+    "MAT-PNT-CHR-001",
+    "MAT-PNT-SGE-001",
+    "MAT-PNT-SKY-001",
+    "MAT-PNT-TEA-001",
+    "MAT-PNT-TER-001"
+   ],
+   "frame": [
+    "MAT-PNT-WHT-001",
+    "MAT-WOD-OAK-049",
+    "MAT-WOD-OAK-068",
+    "MAT-WOD-WAL-066",
+    "MAT-WOD-SMK-068",
+    "MAT-PNT-GRG-001",
+    "MAT-PNT-CHR-001",
+    "MAT-PNT-SGE-001",
+    "MAT-PNT-BLS-001",
+    "MAT-PNT-SKY-001",
+    "MAT-PNT-TEA-001",
+    "MAT-PNT-TER-001",
+    "MAT-PNT-BLK-001",
+    "MAT-MET-BLK-046"
+   ],
+   "handle": [
+    "MAT-MET-BLK-046",
+    "MAT-MET-BRS-007"
+   ],
+   "insert": [
+    "MAT-PNT-CHK-001"
+   ]
+  },
+  "default_materials": {
+   "door": "MAT-PNT-BLS-001",
+   "frame": "MAT-PNT-WHT-001",
+   "handle": "MAT-MET-BLK-046",
+   "insert": "MAT-PNT-CHK-001"
+  },
+  "price_tier": "mid",
+  "price_sar": 2900,
+  "price_estimated": true,
+  "spec_en": "Dusty-blush lacquered frame with a flat lower panel and a tall upper chalkboard panel (washable chalk paint), white lining and architraves, black lever. Door set, hinged: leaf 900 x 2200 x 45 mm, for a 150 mm wall; structural opening about 966 x 2241 mm. Hardware shown; lock, hinges or pivots and seals to the joiner's schedule.",
+  "spec_ar": "إطار بلاكيه وردي هادئ بحشوة سفلية مسطحة وحشوة علوية طويلة بطلاء سبورة قابل للمسح، حلق وإطارات بيضاء، ومقبض أسود. طقم باب مفصلي: ضلفة 900 × 2200 × 45 مم، لجدار 150 مم؛ الفتحة الإنشائية حوالي 966 × 2241 مم. المقابض موضحة؛ القفل والمفصلات أو المحاور والعوازل حسب جدول النجار.",
+  "source": "Procedural (this library, tools/procedural/doors.py, door_set)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/architectural/DOR/DOR-CHK-STR-090/DOR-CHK-STR-090.blend",
+   "glb": "library/architectural/DOR/DOR-CHK-STR-090/DOR-CHK-STR-090.glb",
+   "web_glb": "library/architectural/DOR/DOR-CHK-STR-090/DOR-CHK-STR-090_web.glb",
+   "plan_svg": "library/architectural/DOR/DOR-CHK-STR-090/DOR-CHK-STR-090_plan.svg",
+   "ifc": "library/architectural/DOR/DOR-CHK-STR-090/DOR-CHK-STR-090.ifc",
+   "thumb": "library/architectural/DOR/DOR-CHK-STR-090/DOR-CHK-STR-090_thumb.png",
+   "textures": "library/architectural/DOR/DOR-CHK-STR-090/textures/"
+  },
+  "web_glb_bytes": 875172,
+  "tris_full": 1536,
+  "tris_web": 1536,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Blush leaf with a matt chalkboard panel reads correctly.",
+  "status": "approved"
  }
 ]

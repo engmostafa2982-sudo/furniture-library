@@ -1,0 +1,53 @@
+{
+ "code": "DOR-TER-CRV-090",
+ "dims_m": [
+  1.106,
+  0.183,
+  2.4111
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "frame",
+  "door",
+  "handle"
+ ],
+ "full_tris": 7020,
+ "web_tris": 7020,
+ "web_bytes": 711808,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "DOR-TER-CRV-090_Metal046A_Color_2k.jpg",
+  "DOR-TER-CRV-090_Metal046A_Metalness_2k.jpg",
+  "DOR-TER-CRV-090_Metal046A_NormalGL_2k.jpg",
+  "DOR-TER-CRV-090_Metal046A_Roughness_2k.jpg",
+  "DOR-TER-CRV-090_PaintTerracotta001_Color_2k.jpg",
+  "DOR-TER-CRV-090_PaintTerracotta001_NormalGL_2k.jpg",
+  "DOR-TER-CRV-090_PaintTerracotta001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/doors.py, door_set)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/architectural/DOR/DOR-TER-CRV-090/DOR-TER-CRV-090.blend",
+  "glb": "library/architectural/DOR/DOR-TER-CRV-090/DOR-TER-CRV-090.glb",
+  "web_glb": "library/architectural/DOR/DOR-TER-CRV-090/DOR-TER-CRV-090_web.glb",
+  "plan_svg": "library/architectural/DOR/DOR-TER-CRV-090/DOR-TER-CRV-090_plan.svg",
+  "ifc": "library/architectural/DOR/DOR-TER-CRV-090/DOR-TER-CRV-090.ifc",
+  "thumb": "library/architectural/DOR/DOR-TER-CRV-090/DOR-TER-CRV-090_thumb.png",
+  "textures": "library/architectural/DOR/DOR-TER-CRV-090/textures/"
+ },
+ "build_log": [
+  "   0.2s geometry ok dims=[1.106, 0.183, 2.4111] faces=3989 slots=['frame', 'door', 'handle']",
+  "   0.2s seat height None",
+  "   1.1s blend + full glb ok, textures=7",
+  "   2.8s plan svg ok",
+  "   3.0s ifc ok",
+  " 224.0s thumbnail ok",
+  " 225.1s web glb 0.71 MB, tex 1024px q82, tris 7020, draco=False"
+ ]
+}

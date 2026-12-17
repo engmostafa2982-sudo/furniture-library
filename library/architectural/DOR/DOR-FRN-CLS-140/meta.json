@@ -1,0 +1,57 @@
+{
+ "code": "DOR-FRN-CLS-140",
+ "dims_m": [
+  1.666,
+  0.232,
+  2.5565
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "frame",
+  "door",
+  "glass",
+  "handle"
+ ],
+ "full_tris": 7332,
+ "web_tris": 7332,
+ "web_bytes": 924144,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "DOR-FRN-CLS-140_GlassClear001_Color_2k.jpg",
+  "DOR-FRN-CLS-140_GlassClear001_NormalGL_2k.jpg",
+  "DOR-FRN-CLS-140_GlassClear001_Roughness_2k.jpg",
+  "DOR-FRN-CLS-140_Metal007Aged_Color_2k.jpg",
+  "DOR-FRN-CLS-140_Metal007Aged_Metalness_2k.jpg",
+  "DOR-FRN-CLS-140_Metal007Aged_NormalGL_2k.jpg",
+  "DOR-FRN-CLS-140_Metal007Aged_Roughness_2k.jpg",
+  "DOR-FRN-CLS-140_PaintWhite001_Color_2k.jpg",
+  "DOR-FRN-CLS-140_PaintWhite001_NormalGL_2k.jpg",
+  "DOR-FRN-CLS-140_PaintWhite001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/doors.py, door_set)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/architectural/DOR/DOR-FRN-CLS-140/DOR-FRN-CLS-140.blend",
+  "glb": "library/architectural/DOR/DOR-FRN-CLS-140/DOR-FRN-CLS-140.glb",
+  "web_glb": "library/architectural/DOR/DOR-FRN-CLS-140/DOR-FRN-CLS-140_web.glb",
+  "plan_svg": "library/architectural/DOR/DOR-FRN-CLS-140/DOR-FRN-CLS-140_plan.svg",
+  "ifc": "library/architectural/DOR/DOR-FRN-CLS-140/DOR-FRN-CLS-140.ifc",
+  "thumb": "library/architectural/DOR/DOR-FRN-CLS-140/DOR-FRN-CLS-140_thumb.png",
+  "textures": "library/architectural/DOR/DOR-FRN-CLS-140/textures/"
+ },
+ "build_log": [
+  "   0.7s geometry ok dims=[1.666, 0.232, 2.5565] faces=4260 slots=['frame', 'door', 'glass', 'handle']",
+  "   0.7s seat height None",
+  "   1.6s blend + full glb ok, textures=10",
+  "   3.7s plan svg ok",
+  "   3.8s ifc ok",
+  " 198.5s thumbnail ok",
+  " 199.5s web glb 0.92 MB, tex 1024px q82, tris 7332, draco=False"
+ ]
+}

@@ -296,6 +296,46 @@ Every asset below is cleared for commercial use in client deliverables (rendered
 | CLK-MIN-CRV-040 | approved | Procedural (this library, tools/procedural/dining_office.py, wall_clock_minimal) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
 | WPN-SLT-STR-060 | approved | Procedural (this library, tools/procedural/modern_bed.py, wall_slat) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
 | DOR-FLS-STR-090 | approved | Procedural (this library, tools/procedural/modern_bed.py, door_flush) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| DOR-GRH-STR-090 | approved | Procedural (this library, tools/procedural/doors.py, door_set) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| DOR-GRV-STR-090 | approved | Procedural (this library, tools/procedural/doors.py, door_set) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| DOR-PVT-STR-120 | approved | Procedural (this library, tools/procedural/doors.py, door_set) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| DOR-STL-STR-090 | approved | Procedural (this library, tools/procedural/doors.py, door_set) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| DOR-STL-STR-160 | approved | Procedural (this library, tools/procedural/doors.py, door_set) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| DOR-PKT-STR-090 | approved | Procedural (this library, tools/procedural/doors.py, door_set) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| DOR-RED-STR-090 | approved | Procedural (this library, tools/procedural/doors.py, door_set) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| DOR-SHK-STR-090 | approved | Procedural (this library, tools/procedural/doors.py, door_set) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| DOR-FLT-STR-090 | approved | Procedural (this library, tools/procedural/doors.py, door_set) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| DOR-CHN-STR-100 | approved | Procedural (this library, tools/procedural/doors.py, door_set) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| DOR-BRN-STR-100 | approved | Procedural (this library, tools/procedural/doors.py, door_set) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| DOR-FRN-STR-140 | approved | Procedural (this library, tools/procedural/doors.py, door_set) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| DOR-PKT-STR-160 | approved | Procedural (this library, tools/procedural/doors.py, door_set) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| DOR-ARC-CRV-090 | approved | Procedural (this library, tools/procedural/doors.py, door_set) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| DOR-2PN-CLS-090 | approved | Procedural (this library, tools/procedural/doors.py, door_set) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| DOR-4PN-CLS-090 | approved | Procedural (this library, tools/procedural/doors.py, door_set) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| DOR-5PN-CLS-090 | approved | Procedural (this library, tools/procedural/doors.py, door_set) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| DOR-FRN-CLS-140 | approved | Procedural (this library, tools/procedural/doors.py, door_set) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| DOR-DBL-CLS-140 | approved | Procedural (this library, tools/procedural/doors.py, door_set) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| DOR-ARP-CLS-090 | approved | Procedural (this library, tools/procedural/doors.py, door_set) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| DOR-BOI-CLS-100 | approved | Procedural (this library, tools/procedural/doors.py, door_set) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| DOR-MJL-CRV-180 | approved | Procedural (this library, tools/procedural/doors.py, door_set) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| DOR-GEO-STR-090 | approved | Procedural (this library, tools/procedural/doors.py, door_set) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| DOR-MSH-STR-090 | approved | Procedural (this library, tools/procedural/doors.py, door_set) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| DOR-MSH-CRV-160 | approved | Procedural (this library, tools/procedural/doors.py, door_set) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| DOR-ENT-CRV-200 | approved | Procedural (this library, tools/procedural/doors.py, door_set) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| DOR-NJD-STR-090 | approved | Procedural (this library, tools/procedural/doors.py, door_set) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| DOR-PNT-CRV-100 | approved | Procedural (this library, tools/procedural/doors.py, door_set) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| DOR-PVT-STR-140 | approved | Procedural (this library, tools/procedural/doors.py, door_set) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| DOR-CAN-STR-090 | needs_review | Procedural (this library, tools/procedural/doors.py, door_set) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| DOR-LVR-STR-080 | approved | Procedural (this library, tools/procedural/doors.py, door_set) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| DOR-BRC-STR-100 | approved | Procedural (this library, tools/procedural/doors.py, door_set) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| DOR-TER-CRV-090 | approved | Procedural (this library, tools/procedural/doors.py, door_set) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| DOR-FRN-CRV-140 | approved | Procedural (this library, tools/procedural/doors.py, door_set) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| DOR-OAK-STR-080 | approved | Procedural (this library, tools/procedural/doors.py, door_set) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| DOR-PLK-STR-090 | approved | Procedural (this library, tools/procedural/doors.py, door_set) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| DOR-GLZ-STR-090 | approved | Procedural (this library, tools/procedural/doors.py, door_set) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| DOR-SHK-STR-080 | approved | Procedural (this library, tools/procedural/doors.py, door_set) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| DOR-KID-CRV-090 | approved | Procedural (this library, tools/procedural/doors.py, door_set) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| DOR-CHK-STR-090 | approved | Procedural (this library, tools/procedural/doors.py, door_set) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
 
 ## Materials and textures
 
@@ -366,6 +406,11 @@ Every asset below is cleared for commercial use in client deliverables (rendered
 | MAT-TEX-MOD-001 | Made for this library (tools/make_owned_textures.py, ModernRug001) | Owned (made for this library) | made in this library |
 | MAT-ART-LIN-001 | Made for this library (tools/make_owned_textures.py, LineArt001) | Owned (made for this library) | made in this library |
 | MAT-ART-TON-001 | Made for this library (tools/make_owned_textures.py, ToneBlocks001) | Owned (made for this library) | made in this library |
+| MAT-PNT-SKY-001 | Made for this library (tools/make_owned_textures.py, PaintSky001) | Owned (made for this library) | made in this library |
+| MAT-PNT-TEA-001 | Made for this library (tools/make_owned_textures.py, PaintTeal001) | Owned (made for this library) | made in this library |
+| MAT-PNT-TER-001 | Made for this library (tools/make_owned_textures.py, PaintTerracotta001) | Owned (made for this library) | made in this library |
+| MAT-PNT-CHK-001 | Made for this library (tools/make_owned_textures.py, PaintChalk001) | Owned (made for this library) | made in this library |
+| MAT-PNT-BLK-001 | Made for this library (tools/make_owned_textures.py, PaintBlack001) | Owned (made for this library) | made in this library |
 | (room renders only) | Poly Haven HDRI kloofendal_48d_partly_cloudy_puresky | CC0 1.0 | https://polyhaven.com/a/kloofendal_48d_partly_cloudy_puresky |
 
 ## Licence texts

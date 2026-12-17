@@ -34,7 +34,8 @@ skirting = bpy.data.materials.new("skirting"); skirting.use_nodes = True
 skirting.node_tree.nodes["Principled BSDF"].inputs["Base Color"].default_value = (0.85, 0.84, 0.82, 1)
 skirting.node_tree.nodes["Principled BSDF"].inputs["Roughness"].default_value = 0.4
 box("ceiling", (W + 2 * T, D + 2 * T, T), (0, 0, H + T / 2), ceil)
-box("wall_back", (W + 2 * T, T, H), (0, D / 2 + T / 2, H / 2), paint)
+BT = L.get("back_t", T)   # back wall thickness (match a door set's wall to show it in its opening)
+wb = box("wall_back", (W + 2 * T, BT, H + 0.02), (0, D / 2 + BT / 2, H / 2 + 0.01), paint)  # 2 cm into the ceiling: no light leak at the joint
 box("wall_front", (W + 2 * T, T, H), (0, -D / 2 - T / 2, H / 2), paint)
 box("wall_right", (T, D, H), (W / 2 + T / 2, 0, H / 2), paint)
 # left wall with a window opening (1.8 x 1.7 m, sill 0.6 m)
@@ -47,6 +48,27 @@ bpy.data.objects.remove(cut, do_unlink=True)
 for nm, sz, lc in (("sk_back", (W, 0.012, 0.09), (0, D / 2 - 0.006, 0.045)),
                    ("sk_right", (0.012, D, 0.09), (W / 2 - 0.006, 0, 0.045))):
     box(nm, sz, lc, skirting)
+# openings in the back wall for door sets: {"x", "w", "h", "arch": bool}; an arch is a
+# semicircle of diameter w whose top is at h. Cuts the skirting too.
+for k, op in enumerate(L.get("back_cuts", [])):
+    spring = op["h"] - op["w"] / 2 if op.get("arch") else op["h"]
+    cutters = [box(f"bc{k}", (op["w"], BT * 3, spring + 0.01), (op["x"], D / 2 + BT / 2, (spring - 0.01) / 2), paint)]
+    if op.get("arch"):
+        bpy.ops.mesh.primitive_cylinder_add(vertices=96, radius=op["w"] / 2, depth=BT * 3, location=(op["x"], D / 2 + BT / 2, spring),
+                                            rotation=(math.radians(90), 0, 0))
+        cutters.append(bpy.context.active_object)
+    for target in [wb] + [o for o in bpy.data.objects if o.name == "sk_back"]:
+        for cu in cutters:
+            m = target.modifiers.new("door", "BOOLEAN"); m.object = cu; m.operation = "DIFFERENCE"
+            bpy.context.view_layer.objects.active = target; bpy.ops.object.modifier_apply(modifier="door")
+    for cu in cutters: bpy.data.objects.remove(cu, do_unlink=True)
+if L.get("back_cuts"):   # a corridor behind the openings, so glass and lattice show a room, not the sky
+    yc = D / 2 + BT
+    cf = box("corr_floor", (W, 1.6 + BT, 0.02), (0, D / 2 + (1.6 + BT) / 2, -0.01), floor_m); lp.add_world_uv(cf, "UVMap")
+    box("corr_wall", (W + 2 * T, T, H), (0, yc + 1.6 + T / 2, H / 2), paint)
+    box("corr_ceil", (W + 2 * T, 1.6 + BT + T, T), (0, D / 2 + (1.6 + BT + T) / 2, H + T / 2 - 0.002), ceil)
+    corr = bpy.data.lights.new("corr", "AREA"); corr.energy = 150; corr.shape = "RECTANGLE"; corr.size = 3.0; corr.size_y = 1.0
+    lo = bpy.data.objects.new("corr", corr); bpy.context.collection.objects.link(lo); lo.location = (0, yc + 0.8, H - 0.05)
 # sheer-free glass pane for the window (thin, transmissive)
 glass = bpy.data.materials.new("glass"); glass.use_nodes = True
 g = glass.node_tree.nodes["Principled BSDF"]; g.inputs["Transmission Weight"].default_value = 1.0

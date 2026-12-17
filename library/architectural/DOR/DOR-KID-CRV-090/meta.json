@@ -1,0 +1,61 @@
+{
+ "code": "DOR-KID-CRV-090",
+ "dims_m": [
+  1.106,
+  0.198,
+  2.311
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "frame",
+  "door",
+  "glass",
+  "handle"
+ ],
+ "full_tris": 11328,
+ "web_tris": 11328,
+ "web_bytes": 765332,
+ "web_tex_px": 1024,
+ "web_draco": true,
+ "textures": [
+  "DOR-KID-CRV-090_GlassOpal001_Color_2k.jpg",
+  "DOR-KID-CRV-090_GlassOpal001_NormalGL_2k.jpg",
+  "DOR-KID-CRV-090_GlassOpal001_Roughness_2k.jpg",
+  "DOR-KID-CRV-090_Metal007Aged_Color_2k.jpg",
+  "DOR-KID-CRV-090_Metal007Aged_Metalness_2k.jpg",
+  "DOR-KID-CRV-090_Metal007Aged_NormalGL_2k.jpg",
+  "DOR-KID-CRV-090_Metal007Aged_Roughness_2k.jpg",
+  "DOR-KID-CRV-090_PaintSky001_Color_2k.jpg",
+  "DOR-KID-CRV-090_PaintSky001_NormalGL_2k.jpg",
+  "DOR-KID-CRV-090_PaintSky001_Roughness_2k.jpg",
+  "DOR-KID-CRV-090_PaintWhite001_Color_2k.jpg",
+  "DOR-KID-CRV-090_PaintWhite001_NormalGL_2k.jpg",
+  "DOR-KID-CRV-090_PaintWhite001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/doors.py, door_set)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/architectural/DOR/DOR-KID-CRV-090/DOR-KID-CRV-090.blend",
+  "glb": "library/architectural/DOR/DOR-KID-CRV-090/DOR-KID-CRV-090.glb",
+  "web_glb": "library/architectural/DOR/DOR-KID-CRV-090/DOR-KID-CRV-090_web.glb",
+  "plan_svg": "library/architectural/DOR/DOR-KID-CRV-090/DOR-KID-CRV-090_plan.svg",
+  "ifc": "library/architectural/DOR/DOR-KID-CRV-090/DOR-KID-CRV-090.ifc",
+  "thumb": "library/architectural/DOR/DOR-KID-CRV-090/DOR-KID-CRV-090_thumb.png",
+  "textures": "library/architectural/DOR/DOR-KID-CRV-090/textures/"
+ },
+ "build_log": [
+  "cleanup: 2 degenerate faces dissolved",
+  "   0.1s geometry ok dims=[1.106, 0.198, 2.311] faces=7262 slots=['frame', 'door', 'glass', 'handle']",
+  "   0.1s seat height None",
+  "   1.1s blend + full glb ok, textures=13",
+  "   4.1s plan svg ok",
+  "   4.3s ifc ok",
+  " 166.2s thumbnail ok",
+  " 168.3s web glb 0.77 MB, tex 1024px q80, tris 11328, draco=True"
+ ]
+}

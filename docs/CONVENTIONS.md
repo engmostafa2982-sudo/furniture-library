@@ -42,10 +42,23 @@ reports/qa/<CODE>.json  every check with pass/fail and detail
 ## Material slots
 
 * Material names are `<CODE>__<slot>`, e.g. `SOF-3-STR-230__cushion`. To find the slot, split on `__`.
-* Slot vocabulary: `fabric, cushion, leather, frame, legs, top, body, door, drawer, base, metal, glass, marble, stone, wood, panel, handle, bin, shade, bulb, rattan, fill, foliage, pot, soil, bedding, ceramic, art, mirror, candle, front, threshold`.
+* Slot vocabulary: `fabric, cushion, leather, frame, legs, top, body, door, drawer, base, metal, glass, marble, stone, wood, panel, handle, bin, shade, bulb, rattan, fill, foliage, pot, soil, bedding, ceramic, art, mirror, candle, front, threshold, insert, track`.
   A builder may tag faces `_drop` (e.g. scanned candle flames); they are deleted before export.
 * Each item's slots, and the materials allowed on each, are listed in `catalogue/items.json` under `parts`.
   The value `original` means the item's own scanned textures, which can be tinted through baseColorFactor.
+
+## Door sets (DOR)
+
+* One parametric builder, `tools/procedural/doors.py` (`door_set`), with its parameters in the spec's
+  `source.params` (defaults and slot rules in `tools/procedural/door_cfg.py`, which has no bpy import).
+* A door set is the leaf or leaves, the frame (lining plus architraves on both faces; concealed frames have none, barn doors front
+  only) and hardware, as one mesh. Slots: `door, frame`, and as needed `handle, glass, insert, track, threshold`.
+* Dims are the whole set: W = outside of the architraves, D = wall thickness (or more where hardware
+  or a barn track stands proud), H = floor to the top of the architrave or cap.
+* The origin is the centre of the opening on the finished floor; the wall's centre plane is y = 0
+  (pocket and pivot leaves sit on it; a hinged leaf's face is 35 mm in from the front face of the wall). The leaf is
+  drawn closed. The structural opening for each item is written in its spec text.
+* `price_sar` is an estimate for the supplied set with the hardware shown; locks, hinges or pivots, seals and installation follow the joiner's schedule.
 
 ## UV maps (important for material swapping)
 

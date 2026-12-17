@@ -614,3 +614,15 @@ drag = _blur(np.random.default_rng(87).normal(0, 1, (H, W)), 6)
 save("ToneBlocks001", {"Color": col * (1 + 0.03 * drag[..., None] + 0.012 * g[..., None]), "NormalGL": normal_from(0.3 * drag + 0.08 * g, 1.0),
                        "Roughness": (0.80 + 0.04 * drag.clip(-1, 1)) * 255},
      {"dimX_cm": 60, "dimY_cm": 80, "desc": "original painting: overlapping tonal blocks in charcoal, greige, sand and caramel, 600 x 800 mm"})
+
+# ================================================================ batch 09 (doors)
+paint("PaintSky001", (172, 198, 214), 91, "pale sky-blue satin lacquer, slight orange-peel, 0.5 m tile")
+paint("PaintTeal001", (44, 88, 92), 92, "deep teal satin enamel, slight orange-peel, 0.5 m tile")
+paint("PaintTerracotta001", (178, 98, 70), 93, "terracotta chalky satin paint, slight orange-peel, 0.5 m tile")
+# chalkboard paint: near-black green, very matt, faint chalk haze
+r_ = np.random.default_rng(94); n = 1024
+haze = _blur(r_.normal(0, 1, (n, n)), 18); fine_ = r_.normal(0, 1, (n, n))
+col = np.zeros((n, n, 3)) + np.array((44, 50, 48)) * (1 + 0.05 * haze[..., None] + 0.01 * fine_[..., None])
+save("PaintChalk001", {"Color": col, "NormalGL": normal_from(0.05 * fine_, 0.1), "Roughness": (0.9 + 0.03 * haze.clip(-1, 1)) * 255},
+     {"dimX_cm": 50, "dimY_cm": 50, "desc": "chalkboard paint, matt near-black green, 0.5 m tile"})
+paint("PaintBlack001", (30, 30, 32), 95, "black matt powder coat (steel / aluminium), slight orange-peel, 0.5 m tile")

@@ -1,0 +1,57 @@
+{
+ "code": "DOR-ENT-CRV-200",
+ "dims_m": [
+  2.348,
+  0.307,
+  3.1021
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "threshold",
+  "frame",
+  "door",
+  "handle"
+ ],
+ "full_tris": 28384,
+ "web_tris": 28384,
+ "web_bytes": 885852,
+ "web_tex_px": 1024,
+ "web_draco": true,
+ "textures": [
+  "DOR-ENT-CRV-200_Marble016_Color_2k.jpg",
+  "DOR-ENT-CRV-200_Marble016_NormalGL_2k.jpg",
+  "DOR-ENT-CRV-200_Marble016_Roughness_2k.jpg",
+  "DOR-ENT-CRV-200_Metal007Aged_Color_2k.jpg",
+  "DOR-ENT-CRV-200_Metal007Aged_Metalness_2k.jpg",
+  "DOR-ENT-CRV-200_Metal007Aged_NormalGL_2k.jpg",
+  "DOR-ENT-CRV-200_Metal007Aged_Roughness_2k.jpg",
+  "DOR-ENT-CRV-200_Wood066_Color_2k.jpg",
+  "DOR-ENT-CRV-200_Wood066_NormalGL_2k.jpg",
+  "DOR-ENT-CRV-200_Wood066_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/doors.py, door_set)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/architectural/DOR/DOR-ENT-CRV-200/DOR-ENT-CRV-200.blend",
+  "glb": "library/architectural/DOR/DOR-ENT-CRV-200/DOR-ENT-CRV-200.glb",
+  "web_glb": "library/architectural/DOR/DOR-ENT-CRV-200/DOR-ENT-CRV-200_web.glb",
+  "plan_svg": "library/architectural/DOR/DOR-ENT-CRV-200/DOR-ENT-CRV-200_plan.svg",
+  "ifc": "library/architectural/DOR/DOR-ENT-CRV-200/DOR-ENT-CRV-200.ifc",
+  "thumb": "library/architectural/DOR/DOR-ENT-CRV-200/DOR-ENT-CRV-200_thumb.png",
+  "textures": "library/architectural/DOR/DOR-ENT-CRV-200/textures/"
+ },
+ "build_log": [
+  "   1.2s geometry ok dims=[2.348, 0.307, 3.1021] faces=16550 slots=['threshold', 'frame', 'door', 'handle']",
+  "   1.2s seat height None",
+  "   2.9s blend + full glb ok, textures=10",
+  "  14.5s plan svg ok",
+  "  14.7s ifc ok",
+  " 164.5s thumbnail ok",
+  " 171.1s web glb 0.89 MB, tex 1024px q80, tris 28384, draco=True"
+ ]
+}

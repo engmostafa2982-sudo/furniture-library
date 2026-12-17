@@ -1,0 +1,55 @@
+{
+ "code": "DOR-PNT-CRV-100",
+ "dims_m": [
+  1.288,
+  0.2177,
+  2.6627
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "frame",
+  "door",
+  "insert",
+  "handle"
+ ],
+ "full_tris": 82220,
+ "web_tris": 82220,
+ "web_bytes": 823180,
+ "web_tex_px": 1024,
+ "web_draco": true,
+ "textures": [
+  "DOR-PNT-CRV-100_Metal007Aged_Color_2k.jpg",
+  "DOR-PNT-CRV-100_Metal007Aged_Metalness_2k.jpg",
+  "DOR-PNT-CRV-100_Metal007Aged_NormalGL_2k.jpg",
+  "DOR-PNT-CRV-100_Metal007Aged_Roughness_2k.jpg",
+  "DOR-PNT-CRV-100_Wood068Smoked_Color_2k.jpg",
+  "DOR-PNT-CRV-100_Wood068Smoked_NormalGL_2k.jpg",
+  "DOR-PNT-CRV-100_Wood068Smoked_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/doors.py, door_set)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/architectural/DOR/DOR-PNT-CRV-100/DOR-PNT-CRV-100.blend",
+  "glb": "library/architectural/DOR/DOR-PNT-CRV-100/DOR-PNT-CRV-100.glb",
+  "web_glb": "library/architectural/DOR/DOR-PNT-CRV-100/DOR-PNT-CRV-100_web.glb",
+  "plan_svg": "library/architectural/DOR/DOR-PNT-CRV-100/DOR-PNT-CRV-100_plan.svg",
+  "ifc": "library/architectural/DOR/DOR-PNT-CRV-100/DOR-PNT-CRV-100.ifc",
+  "thumb": "library/architectural/DOR/DOR-PNT-CRV-100/DOR-PNT-CRV-100_thumb.png",
+  "textures": "library/architectural/DOR/DOR-PNT-CRV-100/textures/"
+ },
+ "build_log": [
+  "cleanup: 446 degenerate faces dissolved",
+  "   0.8s geometry ok dims=[1.288, 0.2177, 2.6627] faces=50083 slots=['frame', 'door', 'insert', 'handle']",
+  "   0.8s seat height None",
+  "   2.9s blend + full glb ok, textures=7",
+  "  12.6s plan svg ok",
+  "  12.9s ifc ok",
+  " 213.1s thumbnail ok",
+  " 219.3s web glb 0.82 MB, tex 1024px q80, tris 82220, draco=True"
+ ]
+}

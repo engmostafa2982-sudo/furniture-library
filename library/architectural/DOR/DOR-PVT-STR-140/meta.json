@@ -1,0 +1,65 @@
+{
+ "code": "DOR-PVT-STR-140",
+ "dims_m": [
+  1.478,
+  0.28,
+  3.029
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "threshold",
+  "frame",
+  "door",
+  "insert",
+  "glass",
+  "handle"
+ ],
+ "full_tris": 8768,
+ "web_tris": 8768,
+ "web_bytes": 925456,
+ "web_tex_px": 1024,
+ "web_draco": true,
+ "textures": [
+  "DOR-PVT-STR-140_GlassBronze001_Color_2k.jpg",
+  "DOR-PVT-STR-140_GlassBronze001_NormalGL_2k.jpg",
+  "DOR-PVT-STR-140_GlassBronze001_Roughness_2k.jpg",
+  "DOR-PVT-STR-140_Marble016_Color_2k.jpg",
+  "DOR-PVT-STR-140_Marble016_NormalGL_2k.jpg",
+  "DOR-PVT-STR-140_Marble016_Roughness_2k.jpg",
+  "DOR-PVT-STR-140_Metal007Aged_Color_2k.jpg",
+  "DOR-PVT-STR-140_Metal007Aged_Metalness_2k.jpg",
+  "DOR-PVT-STR-140_Metal007Aged_NormalGL_2k.jpg",
+  "DOR-PVT-STR-140_Metal007Aged_Roughness_2k.jpg",
+  "DOR-PVT-STR-140_PaintBlack001_Color_2k.jpg",
+  "DOR-PVT-STR-140_PaintBlack001_NormalGL_2k.jpg",
+  "DOR-PVT-STR-140_PaintBlack001_Roughness_2k.jpg",
+  "DOR-PVT-STR-140_Wood068Smoked_Color_2k.jpg",
+  "DOR-PVT-STR-140_Wood068Smoked_NormalGL_2k.jpg",
+  "DOR-PVT-STR-140_Wood068Smoked_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/doors.py, door_set)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/architectural/DOR/DOR-PVT-STR-140/DOR-PVT-STR-140.blend",
+  "glb": "library/architectural/DOR/DOR-PVT-STR-140/DOR-PVT-STR-140.glb",
+  "web_glb": "library/architectural/DOR/DOR-PVT-STR-140/DOR-PVT-STR-140_web.glb",
+  "plan_svg": "library/architectural/DOR/DOR-PVT-STR-140/DOR-PVT-STR-140_plan.svg",
+  "ifc": "library/architectural/DOR/DOR-PVT-STR-140/DOR-PVT-STR-140.ifc",
+  "thumb": "library/architectural/DOR/DOR-PVT-STR-140/DOR-PVT-STR-140_thumb.png",
+  "textures": "library/architectural/DOR/DOR-PVT-STR-140/textures/"
+ },
+ "build_log": [
+  "   0.2s geometry ok dims=[1.478, 0.28, 3.029] faces=6404 slots=['threshold', 'frame', 'door', 'insert', 'glass', 'handle']",
+  "   0.2s seat height None",
+  "   2.4s blend + full glb ok, textures=16",
+  "   4.1s plan svg ok",
+  "   4.3s ifc ok",
+  " 134.8s thumbnail ok",
+  " 141.0s web glb 0.93 MB, tex 1024px q80, tris 8768, draco=True"
+ ]
+}
