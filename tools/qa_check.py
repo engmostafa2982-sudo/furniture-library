@@ -89,7 +89,7 @@ RANGES = {"SOF": ((1.2, 3.8), (0.6, 1.8), (0.6, 1.1), (0.36, 0.50)),
           "SCR": ((0.90, 2.40), (0.05, 0.60), (1.50, 2.10), None),
           "RUG": ((0.60, 4.00), (0.50, 5.00), (0.004, 0.03), None),
           "CUR": ((0.60, 3.00), (0.03, 0.25), (2.00, 3.50), None),
-          "BED": ((0.95, 2.30), (1.95, 2.40), (0.80, 1.90), None),          # up to 1.9 m for bunk / house-frame kids' beds
+          "BED": ((0.95, 3.20), (1.95, 2.40), (0.80, 1.90), None),          # up to 1.9 m for bunk / house-frame kids' beds; 3.2 m wide with built-in bedside ledges
           "NST": ((0.35, 0.70), (0.30, 0.55), (0.40, 0.75), None),
           "DRS": ((0.80, 2.00), (0.40, 0.60), (0.70, 1.30), None),
           "WRD": ((0.80, 3.60), (0.50, 0.75), (1.80, 2.70), None),
@@ -124,7 +124,9 @@ RANGES = {"SOF": ((1.2, 3.8), (0.6, 1.8), (0.6, 1.1), (0.36, 0.50)),
           # batch 07: bohemian living
           "HCH": ((0.80, 1.20), (0.80, 1.20), (1.80, 2.10), None),          # hanging chair incl. stand
           "DBD": ((1.70, 2.20), (0.75, 1.10), (0.60, 1.20), None),
-          "THR": ((0.35, 0.70), (0.25, 0.50), (0.02, 0.15), None)}
+          "THR": ((0.35, 0.70), (0.25, 0.50), (0.02, 0.15), None),
+          # batch 08: modern master bedroom
+          "NSW": ((0.35, 0.70), (0.25, 0.45), (0.12, 0.30), None)}          # wall-hung bedside unit (geometry only)
 R["review_flags"] = []
 if TYPE in RANGES:
     rg = RANGES[TYPE]; d3 = mx - mn

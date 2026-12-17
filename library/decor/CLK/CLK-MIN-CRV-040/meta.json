@@ -1,0 +1,56 @@
+{
+ "code": "CLK-MIN-CRV-040",
+ "dims_m": [
+  0.4,
+  0.046,
+  0.4
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "wood",
+  "panel",
+  "metal"
+ ],
+ "full_tris": 2816,
+ "web_tris": 2816,
+ "web_bytes": 732384,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "CLK-MIN-CRV-040_Metal007Aged_Color_2k.jpg",
+  "CLK-MIN-CRV-040_Metal007Aged_Metalness_2k.jpg",
+  "CLK-MIN-CRV-040_Metal007Aged_NormalGL_2k.jpg",
+  "CLK-MIN-CRV-040_Metal007Aged_Roughness_2k.jpg",
+  "CLK-MIN-CRV-040_PaintCharcoal001_Color_2k.jpg",
+  "CLK-MIN-CRV-040_PaintCharcoal001_NormalGL_2k.jpg",
+  "CLK-MIN-CRV-040_PaintCharcoal001_Roughness_2k.jpg",
+  "CLK-MIN-CRV-040_Wood068Smoked_Color_2k.jpg",
+  "CLK-MIN-CRV-040_Wood068Smoked_NormalGL_2k.jpg",
+  "CLK-MIN-CRV-040_Wood068Smoked_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/dining_office.py, wall_clock_minimal)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/decor/CLK/CLK-MIN-CRV-040/CLK-MIN-CRV-040.blend",
+  "glb": "library/decor/CLK/CLK-MIN-CRV-040/CLK-MIN-CRV-040.glb",
+  "web_glb": "library/decor/CLK/CLK-MIN-CRV-040/CLK-MIN-CRV-040_web.glb",
+  "plan_svg": "library/decor/CLK/CLK-MIN-CRV-040/CLK-MIN-CRV-040_plan.svg",
+  "ifc": "library/decor/CLK/CLK-MIN-CRV-040/CLK-MIN-CRV-040.ifc",
+  "thumb": "library/decor/CLK/CLK-MIN-CRV-040/CLK-MIN-CRV-040_thumb.png",
+  "textures": "library/decor/CLK/CLK-MIN-CRV-040/textures/"
+ },
+ "build_log": [
+  "   0.1s geometry ok dims=[0.4, 0.046, 0.4] faces=1770 slots=['wood', 'panel', 'metal']",
+  "   0.1s seat height None",
+  "   1.1s blend + full glb ok, textures=10",
+  "   2.2s plan svg ok",
+  "   2.4s ifc ok",
+  " 121.9s thumbnail ok",
+  " 123.4s web glb 0.73 MB, tex 1024px q82, tris 2816, draco=False"
+ ]
+}

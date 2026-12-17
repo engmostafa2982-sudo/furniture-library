@@ -1660,5 +1660,240 @@
   "licence": "Owned (made for this library)",
   "licence_url": null,
   "status": "approved"
+ },
+ {
+  "code": "MAT-WOD-SMK-068",
+  "type": "wood",
+  "subtype": "oak veneer, smoked (fumed), matt lacquer",
+  "name_en": "Smoked oak veneer, matt lacquer",
+  "name_ar": "قشرة بلوط مدخن بورنيش مطفي",
+  "base_colour_hex": "#5f4735",
+  "tintable": true,
+  "repeat_m": 0.8,
+  "texture_res": "2K",
+  "texture_files": [
+   "_sources/derived/Wood068Smoked/2K/Wood068Smoked_2K-JPG_Color.jpg",
+   "_sources/derived/Wood068Smoked/2K/Wood068Smoked_2K-JPG_Displacement.jpg",
+   "_sources/derived/Wood068Smoked/2K/Wood068Smoked_2K-JPG_NormalGL.jpg",
+   "_sources/derived/Wood068Smoked/2K/Wood068Smoked_2K-JPG_Roughness.jpg"
+  ],
+  "applies_to": [
+   "legs",
+   "frame",
+   "body",
+   "door",
+   "drawer",
+   "top",
+   "wood",
+   "panel"
+  ],
+  "price_sar_m2": 420,
+  "price_estimated": true,
+  "source": "ambientCG Wood068 (adjusted: re-toned from luminance to smoked (fumed) oak sRGB (96,72,54), grain contrast x1.2)",
+  "source_url": "https://ambientcg.com/view?id=Wood068",
+  "licence": "CC0 1.0",
+  "licence_url": "https://docs.ambientcg.com/license/",
+  "status": "approved"
+ },
+ {
+  "code": "MAT-FAB-STN-066",
+  "type": "fabric",
+  "subtype": "linen-look woven fabric",
+  "name_en": "Linen-look fabric, stone grey",
+  "name_ar": "قماش بمظهر الكتان، رمادي حجري",
+  "base_colour_hex": "#959189",
+  "tintable": true,
+  "repeat_m": 0.3,
+  "texture_res": "2K",
+  "texture_files": [
+   "_sources/derived/Fabric066Stone/2K/Fabric066Stone_2K-JPG_AmbientOcclusion.jpg",
+   "_sources/derived/Fabric066Stone/2K/Fabric066Stone_2K-JPG_Color.jpg",
+   "_sources/derived/Fabric066Stone/2K/Fabric066Stone_2K-JPG_Displacement.jpg",
+   "_sources/derived/Fabric066Stone/2K/Fabric066Stone_2K-JPG_NormalGL.jpg",
+   "_sources/derived/Fabric066Stone/2K/Fabric066Stone_2K-JPG_Roughness.jpg"
+  ],
+  "applies_to": [
+   "fabric",
+   "cushion",
+   "shade",
+   "bedding"
+  ],
+  "price_sar_m2": 95,
+  "price_estimated": true,
+  "source": "ambientCG Fabric066 (adjusted: colour re-centred to stone grey sRGB (150,146,138), contrast x0.7)",
+  "source_url": "https://ambientcg.com/view?id=Fabric066",
+  "licence": "CC0 1.0",
+  "licence_url": "https://docs.ambientcg.com/license/",
+  "status": "approved"
+ },
+ {
+  "code": "MAT-PNT-CHR-001",
+  "type": "paint",
+  "subtype": "charcoal matt-satin lacquer (MDF)",
+  "name_en": "Charcoal matt lacquer",
+  "name_ar": "طلاء لاكيه فحمي مطفي",
+  "base_colour_hex": "#39393b",
+  "tintable": false,
+  "repeat_m": 0.5,
+  "texture_res": "2K",
+  "texture_files": [
+   "_sources/owned/PaintCharcoal001/2K/PaintCharcoal001_2K-JPG_Color.jpg",
+   "_sources/owned/PaintCharcoal001/2K/PaintCharcoal001_2K-JPG_NormalGL.jpg",
+   "_sources/owned/PaintCharcoal001/2K/PaintCharcoal001_2K-JPG_Roughness.jpg"
+  ],
+  "applies_to": [
+   "body",
+   "door",
+   "drawer",
+   "frame",
+   "legs",
+   "top",
+   "panel",
+   "wood"
+  ],
+  "price_sar_m2": 130,
+  "price_estimated": true,
+  "source": "Made for this library (tools/make_owned_textures.py, PaintCharcoal001)",
+  "source_url": null,
+  "licence": "Owned (made for this library)",
+  "licence_url": null,
+  "status": "approved"
+ },
+ {
+  "code": "MAT-PNT-GRG-001",
+  "type": "paint",
+  "subtype": "greige satin lacquer (MDF)",
+  "name_en": "Greige satin lacquer",
+  "name_ar": "طلاء لاكيه بيج رمادي (جريج) نصف لامع",
+  "base_colour_hex": "#c4beb2",
+  "tintable": false,
+  "repeat_m": 0.5,
+  "texture_res": "2K",
+  "texture_files": [
+   "_sources/owned/PaintGreige001/2K/PaintGreige001_2K-JPG_Color.jpg",
+   "_sources/owned/PaintGreige001/2K/PaintGreige001_2K-JPG_NormalGL.jpg",
+   "_sources/owned/PaintGreige001/2K/PaintGreige001_2K-JPG_Roughness.jpg"
+  ],
+  "applies_to": [
+   "body",
+   "door",
+   "drawer",
+   "frame",
+   "legs",
+   "top",
+   "panel",
+   "wood"
+  ],
+  "price_sar_m2": 130,
+  "price_estimated": true,
+  "source": "Made for this library (tools/make_owned_textures.py, PaintGreige001)",
+  "source_url": null,
+  "licence": "Owned (made for this library)",
+  "licence_url": null,
+  "status": "approved"
+ },
+ {
+  "code": "MAT-GLS-BRZ-001",
+  "type": "glass",
+  "subtype": "bronze-tinted float glass",
+  "name_en": "Bronze (smoked) glass",
+  "name_ar": "زجاج برونزي مدخن",
+  "base_colour_hex": "#968068",
+  "tintable": false,
+  "repeat_m": 0.5,
+  "texture_res": "2K",
+  "texture_files": [
+   "_sources/owned/GlassBronze001/2K/GlassBronze001_2K-JPG_Color.jpg",
+   "_sources/owned/GlassBronze001/2K/GlassBronze001_2K-JPG_NormalGL.jpg",
+   "_sources/owned/GlassBronze001/2K/GlassBronze001_2K-JPG_Roughness.jpg"
+  ],
+  "applies_to": [
+   "glass"
+  ],
+  "price_sar_m2": 340,
+  "price_estimated": true,
+  "source": "Made for this library (tools/make_owned_textures.py, GlassBronze001)",
+  "source_url": null,
+  "licence": "Owned (made for this library)",
+  "licence_url": null,
+  "status": "approved"
+ },
+ {
+  "code": "MAT-TEX-MOD-001",
+  "type": "textile",
+  "subtype": "hand-tufted wool rug, low cut pile",
+  "name_en": "Modern abstract wool rug design, ivory, greige and caramel (2.4 x 3.4 m)",
+  "name_ar": "تصميم سجادة صوف تجريدية حديثة، عاجي وجريج وكراميل (2.4 × 3.4 م)",
+  "base_colour_hex": "#cdc3b5",
+  "tintable": false,
+  "repeat_m": 3.4,
+  "texture_res": "2K",
+  "texture_files": [
+   "_sources/owned/ModernRug001/2K/ModernRug001_2K-JPG_Color.jpg",
+   "_sources/owned/ModernRug001/2K/ModernRug001_2K-JPG_NormalGL.jpg",
+   "_sources/owned/ModernRug001/2K/ModernRug001_2K-JPG_Roughness.jpg"
+  ],
+  "applies_to": [
+   "fabric"
+  ],
+  "price_sar_m2": 0,
+  "price_estimated": true,
+  "source": "Made for this library (tools/make_owned_textures.py, ModernRug001)",
+  "source_url": null,
+  "licence": "Owned (made for this library)",
+  "licence_url": null,
+  "status": "approved"
+ },
+ {
+  "code": "MAT-ART-LIN-001",
+  "type": "art",
+  "subtype": "giclée print on paper",
+  "name_en": "Original print, Single line (60 x 80 cm)",
+  "name_ar": "لوحة أصلية مطبوعة، خط واحد (60 × 80 سم)",
+  "base_colour_hex": "#e9e2d5",
+  "tintable": false,
+  "repeat_m": 0.8,
+  "texture_res": "2K",
+  "texture_files": [
+   "_sources/owned/LineArt001/2K/LineArt001_2K-JPG_Color.jpg",
+   "_sources/owned/LineArt001/2K/LineArt001_2K-JPG_NormalGL.jpg",
+   "_sources/owned/LineArt001/2K/LineArt001_2K-JPG_Roughness.jpg"
+  ],
+  "applies_to": [
+   "panel"
+  ],
+  "price_sar_m2": 0,
+  "price_estimated": true,
+  "source": "Made for this library (tools/make_owned_textures.py, LineArt001)",
+  "source_url": null,
+  "licence": "Owned (made for this library)",
+  "licence_url": null,
+  "status": "approved"
+ },
+ {
+  "code": "MAT-ART-TON-001",
+  "type": "art",
+  "subtype": "giclée print on canvas",
+  "name_en": "Original painting, Tonal blocks (60 x 80 cm)",
+  "name_ar": "لوحة أصلية، كتل لونية (60 × 80 سم)",
+  "base_colour_hex": "#b8ad9f",
+  "tintable": false,
+  "repeat_m": 0.8,
+  "texture_res": "2K",
+  "texture_files": [
+   "_sources/owned/ToneBlocks001/2K/ToneBlocks001_2K-JPG_Color.jpg",
+   "_sources/owned/ToneBlocks001/2K/ToneBlocks001_2K-JPG_NormalGL.jpg",
+   "_sources/owned/ToneBlocks001/2K/ToneBlocks001_2K-JPG_Roughness.jpg"
+  ],
+  "applies_to": [
+   "panel"
+  ],
+  "price_sar_m2": 0,
+  "price_estimated": true,
+  "source": "Made for this library (tools/make_owned_textures.py, ToneBlocks001)",
+  "source_url": null,
+  "licence": "Owned (made for this library)",
+  "licence_url": null,
+  "status": "approved"
  }
 ]

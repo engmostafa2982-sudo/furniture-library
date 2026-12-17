@@ -1,0 +1,53 @@
+{
+ "code": "ARM-BRL-CRV-088",
+ "dims_m": [
+  0.8799,
+  0.8496,
+  0.72
+ ],
+ "seat_height_m": 0.43,
+ "slots": [
+  "fabric",
+  "cushion",
+  "metal"
+ ],
+ "full_tris": 3524,
+ "web_tris": 3524,
+ "web_bytes": 939476,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "ARM-BRL-CRV-088_Fabric066Oat_Color_2k.jpg",
+  "ARM-BRL-CRV-088_Fabric066Oat_NormalGL_2k.jpg",
+  "ARM-BRL-CRV-088_Fabric066Oat_Roughness_2k.jpg",
+  "ARM-BRL-CRV-088_Metal046A_Color_2k.jpg",
+  "ARM-BRL-CRV-088_Metal046A_Metalness_2k.jpg",
+  "ARM-BRL-CRV-088_Metal046A_NormalGL_2k.jpg",
+  "ARM-BRL-CRV-088_Metal046A_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/modern_bed.py, chair_barrel)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/ARM/ARM-BRL-CRV-088/ARM-BRL-CRV-088.blend",
+  "glb": "library/furniture/ARM/ARM-BRL-CRV-088/ARM-BRL-CRV-088.glb",
+  "web_glb": "library/furniture/ARM/ARM-BRL-CRV-088/ARM-BRL-CRV-088_web.glb",
+  "plan_svg": "library/furniture/ARM/ARM-BRL-CRV-088/ARM-BRL-CRV-088_plan.svg",
+  "ifc": "library/furniture/ARM/ARM-BRL-CRV-088/ARM-BRL-CRV-088.ifc",
+  "thumb": "library/furniture/ARM/ARM-BRL-CRV-088/ARM-BRL-CRV-088_thumb.png",
+  "textures": "library/furniture/ARM/ARM-BRL-CRV-088/textures/"
+ },
+ "build_log": [
+  "   0.1s geometry ok dims=[0.8799, 0.8496, 0.72] faces=2182 slots=['fabric', 'cushion', 'metal']",
+  "   0.1s seat height 0.43",
+  "   1.5s blend + full glb ok, textures=7",
+  "   2.8s plan svg ok",
+  "   3.0s ifc ok",
+  " 102.7s thumbnail ok",
+  " 105.5s web glb 0.94 MB, tex 1024px q82, tris 3524, draco=False"
+ ]
+}

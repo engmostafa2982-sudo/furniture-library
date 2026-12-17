@@ -1,5 +1,7 @@
 """Upload library files to Supabase Storage and write a manifest for the files table.
-Usage: SUPABASE_URL=... SUPABASE_KEY=... python3 -I tools/upload_supabase.py <asset-library root> <version> <manifest.json>
+Usage: SUPABASE_URL=... SUPABASE_KEY=... python3 -I tools/upload_supabase.py <asset-library root> <version> <manifest.json> [<batch spec.json>]
+With a batch spec, only that batch's item folders and reports/<version>/ scenes are uploaded (plus any
+material maps not yet in storage), so unreviewed work from another batch is never published.
   library-web  (public):  *_web.glb, *_thumb.png, *_plan.svg
   library-full (private): *.blend, full *.glb, *.ifc, meta.json, textures/*, material maps, room scenes
 Object keys equal the repo-relative paths, so catalogue `files` paths resolve in both buckets.
@@ -9,6 +11,7 @@ import os, sys, json, hashlib, subprocess, glob, mimetypes
 
 URL, KEY = os.environ["SUPABASE_URL"].rstrip("/"), os.environ["SUPABASE_KEY"]
 root, version, manifest_path = sys.argv[1], sys.argv[2], sys.argv[3]
+ONLY = {i["code"] for i in json.load(open(sys.argv[4]))["items"]} if len(sys.argv) > 4 else None
 CT = {".glb": "model/gltf-binary", ".png": "image/png", ".svg": "image/svg+xml", ".jpg": "image/jpeg",
       ".ifc": "application/x-step", ".blend": "application/x-blender", ".json": "application/json"}
 MAT_MAPS = ("_Color.jpg", "_NormalGL.jpg", "_Roughness.jpg", "_AmbientOcclusion.jpg", "_Displacement.jpg", "_Metalness.jpg", "_Opacity.jpg")
@@ -18,6 +21,7 @@ def plan():
     out = []
     for d in sorted(glob.glob(os.path.join(root, "library", "*", "*", "*"))):
         code = os.path.basename(d)
+        if ONLY is not None and code not in ONLY: continue
         for f in sorted(glob.glob(os.path.join(d, "**", "*"), recursive=True)):
             if os.path.isdir(f) or f.endswith(".blend1"): continue
             rel = os.path.relpath(f, root)
@@ -29,7 +33,7 @@ def plan():
                         for f in glob.glob(os.path.join(root, d_, "*.jpg"))):
             if f.endswith(MAT_MAPS):
                 out.append(("library-full", f"materials/{code}/{os.path.basename(f)}", f, code))
-    for f in sorted(glob.glob(os.path.join(root, "reports", "*", "*.blend"))):
+    for f in sorted(glob.glob(os.path.join(root, "reports", version if ONLY is not None else "*", "*.blend"))):
         out.append(("library-full", os.path.relpath(f, root), f, None))
     return out
 

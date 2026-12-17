@@ -19,6 +19,13 @@ S = next(i for i in batch["items"] if i["code"] == CODE)
 TYPE = CODE.split("-")[0]
 OUT = os.path.join(ROOT, "library", S["section"], TYPE, CODE)
 TEX = os.path.join(OUT, "textures")
+# Codes are unique across the whole library: refuse to overwrite an item that
+# another spec file owns (a reused code would silently replace a published item).
+import glob as _glob
+for _f in _glob.glob(os.path.join(ROOT, "catalogue", "specs", "batch_*.json")):
+    if os.path.abspath(_f) == os.path.abspath(spec_path): continue
+    if any(i["code"] == CODE for i in json.load(open(_f))["items"]):
+        sys.exit(f"{CODE} already belongs to {os.path.basename(_f)}: choose a new code")
 if os.path.isdir(OUT): shutil.rmtree(OUT)
 os.makedirs(TEX)
 MATLIB = json.load(open(os.path.join(ROOT, "catalogue", "materials_src.json")))

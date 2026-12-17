@@ -23,7 +23,7 @@ python3 tools/slot_map.py out.png <blend>...                          # slot rev
 python3 tools/render_room.py <layout.json> out.png [samples] [res]    # room render
 python3 -I tools/make_catalogue.py catalogue/specs/*.json             # catalogue
 python3 -I tools/make_licences.py .                                   # licence register
-SUPABASE_URL=.. SUPABASE_KEY=.. python3 -I tools/upload_supabase.py . <batch> catalogue/files_manifest.json
+SUPABASE_URL=.. SUPABASE_KEY=.. python3 -I tools/upload_supabase.py . <batch> <manifest.json> catalogue/specs/<batch spec>.json
 python3 -I tools/make_viewer.py .                                     # index.html (run after every batch)
 ```
 
@@ -36,6 +36,7 @@ python3 -I tools/make_viewer.py .                                     # index.ht
 * Batch 05: children's bedroom, Scandinavian (40 items). Report: `reports/batch_05/REPORT.md`
 * Batch 06: entrance / foyer, modern classic (40 items). Report: `reports/batch_06/REPORT.md`
 * Batch 07: living room, bohemian (40 items). Report: `reports/batch_07/REPORT.md`
+* Batch 08: master bedroom, modern (40 items). Report: `reports/batch_08/REPORT.md`
 
 ## Where the files are
 

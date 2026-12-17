@@ -1,0 +1,61 @@
+{
+ "code": "BED-WRP-CRV-200",
+ "dims_m": [
+  2.3815,
+  2.3238,
+  1.2283
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "fabric",
+  "legs",
+  "bedding",
+  "cushion"
+ ],
+ "full_tris": 294728,
+ "web_tris": 100000,
+ "web_bytes": 744800,
+ "web_tex_px": 512,
+ "web_draco": true,
+ "textures": [
+  "BED-WRP-CRV-200_Fabric066Oat_Color_2k.jpg",
+  "BED-WRP-CRV-200_Fabric066Oat_NormalGL_2k.jpg",
+  "BED-WRP-CRV-200_Fabric066Oat_Roughness_2k.jpg",
+  "BED-WRP-CRV-200_Fabric066Stone_Color_2k.jpg",
+  "BED-WRP-CRV-200_Fabric066Stone_NormalGL_2k.jpg",
+  "BED-WRP-CRV-200_Fabric066Stone_Roughness_2k.jpg",
+  "BED-WRP-CRV-200_Fabric066White_Color_2k.jpg",
+  "BED-WRP-CRV-200_Fabric066White_NormalGL_2k.jpg",
+  "BED-WRP-CRV-200_Fabric066White_Roughness_2k.jpg",
+  "BED-WRP-CRV-200_Metal046A_Color_2k.jpg",
+  "BED-WRP-CRV-200_Metal046A_Metalness_2k.jpg",
+  "BED-WRP-CRV-200_Metal046A_NormalGL_2k.jpg",
+  "BED-WRP-CRV-200_Metal046A_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/modern_bed.py, bed_wrap)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/BED/BED-WRP-CRV-200/BED-WRP-CRV-200.blend",
+  "glb": "library/furniture/BED/BED-WRP-CRV-200/BED-WRP-CRV-200.glb",
+  "web_glb": "library/furniture/BED/BED-WRP-CRV-200/BED-WRP-CRV-200_web.glb",
+  "plan_svg": "library/furniture/BED/BED-WRP-CRV-200/BED-WRP-CRV-200_plan.svg",
+  "ifc": "library/furniture/BED/BED-WRP-CRV-200/BED-WRP-CRV-200.ifc",
+  "thumb": "library/furniture/BED/BED-WRP-CRV-200/BED-WRP-CRV-200_thumb.png",
+  "textures": "library/furniture/BED/BED-WRP-CRV-200/textures/"
+ },
+ "build_log": [
+  "   1.4s geometry ok dims=[2.3815, 2.3238, 1.2283] faces=151484 slots=['fabric', 'legs', 'bedding', 'cushion']",
+  "   1.4s seat height None",
+  "full glb textures re-encoded JPEG q92 (26.7 MB)",
+  "   7.1s blend + full glb ok, textures=13",
+  "  17.8s plan svg ok",
+  "  18.1s ifc ok",
+  " 343.1s thumbnail ok",
+  " 363.1s web glb 0.74 MB, tex 512px q75, tris 100000, draco=True"
+ ]
+}

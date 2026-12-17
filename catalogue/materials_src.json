@@ -1237,5 +1237,189 @@
    0.5,
    0.7
   ]
+ },
+ "MAT-WOD-SMK-068": {
+  "type": "wood",
+  "subtype": "oak veneer, smoked (fumed), matt lacquer",
+  "name_en": "Smoked oak veneer, matt lacquer",
+  "name_ar": "قشرة بلوط مدخن بورنيش مطفي",
+  "src_dir": "_sources/derived/Wood068Smoked/2K",
+  "acg_id": "Wood068",
+  "res": "2K",
+  "repeat_m": 0.8,
+  "tintable": true,
+  "bsdf": {},
+  "applies_to": [
+   "legs",
+   "frame",
+   "body",
+   "door",
+   "drawer",
+   "top",
+   "wood",
+   "panel"
+  ],
+  "price_sar_m2": 420,
+  "price_est": true,
+  "derived": "Wood068Smoked"
+ },
+ "MAT-FAB-STN-066": {
+  "type": "fabric",
+  "subtype": "linen-look woven fabric",
+  "name_en": "Linen-look fabric, stone grey",
+  "name_ar": "قماش بمظهر الكتان، رمادي حجري",
+  "src_dir": "_sources/derived/Fabric066Stone/2K",
+  "acg_id": "Fabric066",
+  "res": "2K",
+  "repeat_m": 0.3,
+  "tintable": true,
+  "bsdf": {},
+  "applies_to": [
+   "fabric",
+   "cushion",
+   "shade",
+   "bedding"
+  ],
+  "price_sar_m2": 95,
+  "price_est": true,
+  "derived": "Fabric066Stone"
+ },
+ "MAT-PNT-CHR-001": {
+  "type": "paint",
+  "subtype": "charcoal matt-satin lacquer (MDF)",
+  "name_en": "Charcoal matt lacquer",
+  "name_ar": "طلاء لاكيه فحمي مطفي",
+  "src_dir": "_sources/owned/PaintCharcoal001/2K",
+  "acg_id": null,
+  "owned_id": "PaintCharcoal001",
+  "res": "2K",
+  "repeat_m": 0.5,
+  "tintable": false,
+  "bsdf": {},
+  "applies_to": [
+   "body",
+   "door",
+   "drawer",
+   "frame",
+   "legs",
+   "top",
+   "panel",
+   "wood"
+  ],
+  "price_sar_m2": 130,
+  "price_est": true
+ },
+ "MAT-PNT-GRG-001": {
+  "type": "paint",
+  "subtype": "greige satin lacquer (MDF)",
+  "name_en": "Greige satin lacquer",
+  "name_ar": "طلاء لاكيه بيج رمادي (جريج) نصف لامع",
+  "src_dir": "_sources/owned/PaintGreige001/2K",
+  "acg_id": null,
+  "owned_id": "PaintGreige001",
+  "res": "2K",
+  "repeat_m": 0.5,
+  "tintable": false,
+  "bsdf": {},
+  "applies_to": [
+   "body",
+   "door",
+   "drawer",
+   "frame",
+   "legs",
+   "top",
+   "panel",
+   "wood"
+  ],
+  "price_sar_m2": 130,
+  "price_est": true
+ },
+ "MAT-GLS-BRZ-001": {
+  "type": "glass",
+  "subtype": "bronze-tinted float glass",
+  "name_en": "Bronze (smoked) glass",
+  "name_ar": "زجاج برونزي مدخن",
+  "src_dir": "_sources/owned/GlassBronze001/2K",
+  "acg_id": null,
+  "owned_id": "GlassBronze001",
+  "res": "2K",
+  "repeat_m": 0.5,
+  "tintable": false,
+  "bsdf": {
+   "Transmission Weight": 0.85,
+   "IOR": 1.5,
+   "Roughness": 0.04
+  },
+  "applies_to": [
+   "glass"
+  ],
+  "price_sar_m2": 340,
+  "price_est": true
+ },
+ "MAT-TEX-MOD-001": {
+  "type": "textile",
+  "subtype": "hand-tufted wool rug, low cut pile",
+  "name_en": "Modern abstract wool rug design, ivory, greige and caramel (2.4 x 3.4 m)",
+  "name_ar": "تصميم سجادة صوف تجريدية حديثة، عاجي وجريج وكراميل (2.4 × 3.4 م)",
+  "src_dir": "_sources/owned/ModernRug001/2K",
+  "acg_id": null,
+  "owned_id": "ModernRug001",
+  "res": "2K",
+  "repeat_m": 3.4,
+  "tintable": false,
+  "bsdf": {},
+  "applies_to": [
+   "fabric"
+  ],
+  "price_sar_m2": 0,
+  "price_est": true,
+  "repeat_xy": [
+   2.4,
+   3.4
+  ]
+ },
+ "MAT-ART-LIN-001": {
+  "type": "art",
+  "subtype": "giclée print on paper",
+  "name_en": "Original print, Single line (60 x 80 cm)",
+  "name_ar": "لوحة أصلية مطبوعة، خط واحد (60 × 80 سم)",
+  "src_dir": "_sources/owned/LineArt001/2K",
+  "acg_id": null,
+  "owned_id": "LineArt001",
+  "res": "2K",
+  "repeat_m": 0.8,
+  "tintable": false,
+  "bsdf": {},
+  "applies_to": [
+   "panel"
+  ],
+  "price_sar_m2": 0,
+  "price_est": true,
+  "repeat_xy": [
+   0.6,
+   0.8
+  ]
+ },
+ "MAT-ART-TON-001": {
+  "type": "art",
+  "subtype": "giclée print on canvas",
+  "name_en": "Original painting, Tonal blocks (60 x 80 cm)",
+  "name_ar": "لوحة أصلية، كتل لونية (60 × 80 سم)",
+  "src_dir": "_sources/owned/ToneBlocks001/2K",
+  "acg_id": null,
+  "owned_id": "ToneBlocks001",
+  "res": "2K",
+  "repeat_m": 0.8,
+  "tintable": false,
+  "bsdf": {},
+  "applies_to": [
+   "panel"
+  ],
+  "price_sar_m2": 0,
+  "price_est": true,
+  "repeat_xy": [
+   0.6,
+   0.8
+  ]
  }
 }

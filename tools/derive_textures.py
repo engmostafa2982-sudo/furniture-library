@@ -46,6 +46,11 @@ SETS = {
     # batch 06: modern classic entrance, velvet-look microfibre (Fabric084 is a soft short-pile microfibre)
     "Fabric084Navy": {"src": "Fabric084", "color_target": (26, 33, 56), "color_contrast": 0.9,
                       "normal_keep": 0.3, "note": "colour re-centred to deep navy sRGB (26,33,56), contrast x0.9; normal map flattened to 30% (smooth velvet pile)"},
+    # batch 08: master bedroom, modern
+    "Wood068Smoked": {"src": "Wood068", "color_target": (96, 72, 54), "color_contrast": 1.2, "luma_only": True,
+                      "note": "re-toned from luminance to smoked (fumed) oak sRGB (96,72,54), grain contrast x1.2"},
+    "Fabric066Stone": {"src": "Fabric066", "color_target": (150, 146, 138), "color_contrast": 0.7,
+                       "note": "colour re-centred to stone grey sRGB (150,146,138), contrast x0.7"},
     # batch 07: bohemian living
     "Rope002Jute": {"src": "Rope002", "color_target": (168, 132, 86), "color_contrast": 1.1, "luma_only": True, "drop": ["Metalness"],
                     "note": "re-toned from luminance to natural jute sRGB (168,132,86), contrast x1.1; metalness map dropped (natural fibre)"},

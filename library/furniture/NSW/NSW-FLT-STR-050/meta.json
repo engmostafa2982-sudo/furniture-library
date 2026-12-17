@@ -1,0 +1,48 @@
+{
+ "code": "NSW-FLT-STR-050",
+ "dims_m": [
+  0.5,
+  0.34,
+  0.17
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "body",
+  "drawer"
+ ],
+ "full_tris": 648,
+ "web_tris": 648,
+ "web_bytes": 224972,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "NSW-FLT-STR-050_Wood068Smoked_Color_2k.jpg",
+  "NSW-FLT-STR-050_Wood068Smoked_NormalGL_2k.jpg",
+  "NSW-FLT-STR-050_Wood068Smoked_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/modern_bed.py, nightstand_floating)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/NSW/NSW-FLT-STR-050/NSW-FLT-STR-050.blend",
+  "glb": "library/furniture/NSW/NSW-FLT-STR-050/NSW-FLT-STR-050.glb",
+  "web_glb": "library/furniture/NSW/NSW-FLT-STR-050/NSW-FLT-STR-050_web.glb",
+  "plan_svg": "library/furniture/NSW/NSW-FLT-STR-050/NSW-FLT-STR-050_plan.svg",
+  "ifc": "library/furniture/NSW/NSW-FLT-STR-050/NSW-FLT-STR-050.ifc",
+  "thumb": "library/furniture/NSW/NSW-FLT-STR-050/NSW-FLT-STR-050_thumb.png",
+  "textures": "library/furniture/NSW/NSW-FLT-STR-050/textures/"
+ },
+ "build_log": [
+  "   0.1s geometry ok dims=[0.5, 0.34, 0.17] faces=324 slots=['body', 'drawer']",
+  "   0.1s seat height None",
+  "   0.9s blend + full glb ok, textures=3",
+  "   1.1s plan svg ok",
+  "   1.2s ifc ok",
+  " 184.6s thumbnail ok",
+  " 185.6s web glb 0.22 MB, tex 1024px q82, tris 648, draco=False"
+ ]
+}

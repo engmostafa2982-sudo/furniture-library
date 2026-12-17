@@ -1,0 +1,52 @@
+{
+ "code": "WRD-GRV-STR-200",
+ "dims_m": [
+  2.0,
+  0.6195,
+  2.6
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "body",
+  "door",
+  "handle"
+ ],
+ "full_tris": 864,
+ "web_tris": 864,
+ "web_bytes": 468220,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "WRD-GRV-STR-200_PaintCharcoal001_Color_2k.jpg",
+  "WRD-GRV-STR-200_PaintCharcoal001_NormalGL_2k.jpg",
+  "WRD-GRV-STR-200_PaintCharcoal001_Roughness_2k.jpg",
+  "WRD-GRV-STR-200_PaintGreige001_Color_2k.jpg",
+  "WRD-GRV-STR-200_PaintGreige001_NormalGL_2k.jpg",
+  "WRD-GRV-STR-200_PaintGreige001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/modern_bed.py, wardrobe_groove)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/WRD/WRD-GRV-STR-200/WRD-GRV-STR-200.blend",
+  "glb": "library/furniture/WRD/WRD-GRV-STR-200/WRD-GRV-STR-200.glb",
+  "web_glb": "library/furniture/WRD/WRD-GRV-STR-200/WRD-GRV-STR-200_web.glb",
+  "plan_svg": "library/furniture/WRD/WRD-GRV-STR-200/WRD-GRV-STR-200_plan.svg",
+  "ifc": "library/furniture/WRD/WRD-GRV-STR-200/WRD-GRV-STR-200.ifc",
+  "thumb": "library/furniture/WRD/WRD-GRV-STR-200/WRD-GRV-STR-200_thumb.png",
+  "textures": "library/furniture/WRD/WRD-GRV-STR-200/textures/"
+ },
+ "build_log": [
+  "   0.1s geometry ok dims=[2.0, 0.6195, 2.6] faces=432 slots=['body', 'door', 'handle']",
+  "   0.1s seat height None",
+  "   0.5s blend + full glb ok, textures=6",
+  "   0.9s plan svg ok",
+  "   1.0s ifc ok",
+  " 152.1s thumbnail ok",
+  " 152.2s web glb 0.47 MB, tex 1024px q82, tris 864, draco=False"
+ ]
+}

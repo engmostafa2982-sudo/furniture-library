@@ -555,3 +555,62 @@ g = paper(H, W, 75)
 save("BohoPrint001", {"Color": col * (1 + 0.015 * g[..., None]), "NormalGL": normal_from(0.08 * g, 1.0),
                       "Roughness": (0.86 + 0.02 * g.clip(-1, 1)) * 255},
      {"dimX_cm": 50, "dimY_cm": 70, "desc": "original print: nested arches in terracotta, ochre and sand under a low sun, 500 x 700 mm"})
+
+# ================================================================ batch 08 (master bedroom, modern)
+paint("PaintCharcoal001", (58, 58, 60), 81, "charcoal matt-satin lacquer, slight orange-peel, 0.5 m tile")
+paint("PaintGreige001", (196, 189, 178), 82, "greige satin lacquer, slight orange-peel, 0.5 m tile")
+save("GlassBronze001", flat(256, (150, 128, 104), 0.04), {"dimX_cm": 50, "dimY_cm": 50, "desc": "bronze-tinted (smoked) float glass"})
+
+# ---------------------------------------------------------------- modern abstract rug, 2.4 x 3.4 m (hand-tufted wool, low cut pile)
+rng = np.random.default_rng(84)
+W, H = 1200, 1700                                     # 1 px = 2 mm
+yy, xx = np.mgrid[0:H, 0:W]
+IVORY, GREIGE, CHAR, CARAMEL = np.array((222, 214, 200)), np.array((178, 168, 154)), np.array((70, 68, 66)), np.array((168, 122, 84))
+col = np.zeros((H, W, 3)) + IVORY
+# two large overlapping soft-edged arcs and a band, slightly hand-drawn
+wob = np.sin(yy / 37.0) * 3 + np.sin(xx / 53.0) * 3
+r1 = np.hypot(xx - 260, yy - 520) + wob
+col[(r1 > 380) & (r1 < 470)] = GREIGE
+r2 = np.hypot(xx - 980, yy - 1260) + wob
+col[(r2 > 300) & (r2 < 345)] = CHAR
+col[(r2 < 220)] = GREIGE
+band = (np.abs((xx * 0.55 + yy) - 1150 + wob) < 42)
+col[band] = CARAMEL
+col[(np.hypot(xx - 300, yy - 1350) + wob) < 90] = CHAR
+tuft = rng.normal(0, 1, (H // 2 + 1, W // 2 + 1))[yy // 2, xx // 2]
+fib = rng.normal(0, 1, (H, W))
+shade = 1 + 0.045 * tuft + 0.03 * fib
+save("ModernRug001", {"Color": col * shade[..., None], "NormalGL": normal_from(0.5 + 0.25 * tuft + 0.15 * fib, 0.9),
+                      "Roughness": (0.94 + 0.03 * fib.clip(-1, 1)) * 255},
+     {"dimX_cm": 240, "dimY_cm": 340, "desc": "original modern rug design: ivory field with greige and charcoal arcs and a caramel diagonal band, low cut pile, 2.4 x 3.4 m, mapped once"})
+
+# ---------------------------------------------------------------- continuous line portrait, 600 x 800 mm
+W, H = 1200, 1600
+yy, xx = np.mgrid[0:H, 0:W]; yy = H - 1 - yy
+col = np.zeros((H, W, 3)) + np.array((238, 232, 220))
+t = np.linspace(0, 1, 6000)
+# one continuous stroke: a profile face and shoulder, drawn as a parametric curve
+px = 600 + 260 * np.sin(2 * np.pi * t) * np.cos(3 * np.pi * t) + 90 * np.sin(7 * np.pi * t)
+py = 820 + 420 * np.cos(2 * np.pi * t) * (0.7 + 0.3 * np.sin(5 * np.pi * t)) - 120 * t
+ink = np.zeros((H, W))
+for x_, y_ in zip(px.astype(int), py.astype(int)):
+    ink[max(y_ - 4, 0):y_ + 4, max(x_ - 4, 0):x_ + 4] = 1
+ink = _blur(ink, 3)
+col = col * (1 - ink[..., None] * 0.92) + np.array((24, 22, 22)) * ink[..., None] * 0.92
+col[(np.hypot(xx - 820, yy - 1180) < 120)] = (196, 140, 98)          # terracotta sun accent
+g = paper(H, W, 85)
+save("LineArt001", {"Color": col * (1 + 0.012 * g[..., None]), "NormalGL": normal_from(0.08 * g, 1.0),
+                    "Roughness": (0.86 + 0.02 * g.clip(-1, 1)) * 255},
+     {"dimX_cm": 60, "dimY_cm": 80, "desc": "original print: single continuous black line on warm white with a terracotta circle, 600 x 800 mm"})
+
+# ---------------------------------------------------------------- tonal blocks abstract, 600 x 800 mm
+col = np.zeros((H, W, 3)) + np.array((226, 218, 204))
+blocks = (((80, 120, 700, 820), (92, 88, 84)), ((520, 600, 1120, 1380), (176, 162, 142)), ((300, 960, 900, 1500), (206, 192, 172)), ((760, 220, 1110, 560), (150, 112, 82)))
+for (x0, y0, x1, y1), c in blocks:
+    m_ = (xx > x0) & (xx < x1) & (yy > y0) & (yy < y1)
+    col[m_] = col[m_] * 0.15 + np.array(c) * 0.85
+g = paper(H, W, 86)
+drag = _blur(np.random.default_rng(87).normal(0, 1, (H, W)), 6)
+save("ToneBlocks001", {"Color": col * (1 + 0.03 * drag[..., None] + 0.012 * g[..., None]), "NormalGL": normal_from(0.3 * drag + 0.08 * g, 1.0),
+                       "Roughness": (0.80 + 0.04 * drag.clip(-1, 1)) * 255},
+     {"dimX_cm": 60, "dimY_cm": 80, "desc": "original painting: overlapping tonal blocks in charcoal, greige, sand and caramel, 600 x 800 mm"})

@@ -1,0 +1,54 @@
+{
+ "code": "NST-CHR-STR-050",
+ "dims_m": [
+  0.51,
+  0.446,
+  0.56
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "body",
+  "drawer",
+  "handle",
+  "legs"
+ ],
+ "full_tris": 1376,
+ "web_tris": 1376,
+ "web_bytes": 424388,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "NST-CHR-STR-050_Metal046A_Color_2k.jpg",
+  "NST-CHR-STR-050_Metal046A_Metalness_2k.jpg",
+  "NST-CHR-STR-050_Metal046A_NormalGL_2k.jpg",
+  "NST-CHR-STR-050_Metal046A_Roughness_2k.jpg",
+  "NST-CHR-STR-050_PaintCharcoal001_Color_2k.jpg",
+  "NST-CHR-STR-050_PaintCharcoal001_NormalGL_2k.jpg",
+  "NST-CHR-STR-050_PaintCharcoal001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/bedroom.py, nightstand_2dr)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/NST/NST-CHR-STR-050/NST-CHR-STR-050.blend",
+  "glb": "library/furniture/NST/NST-CHR-STR-050/NST-CHR-STR-050.glb",
+  "web_glb": "library/furniture/NST/NST-CHR-STR-050/NST-CHR-STR-050_web.glb",
+  "plan_svg": "library/furniture/NST/NST-CHR-STR-050/NST-CHR-STR-050_plan.svg",
+  "ifc": "library/furniture/NST/NST-CHR-STR-050/NST-CHR-STR-050.ifc",
+  "thumb": "library/furniture/NST/NST-CHR-STR-050/NST-CHR-STR-050_thumb.png",
+  "textures": "library/furniture/NST/NST-CHR-STR-050/textures/"
+ },
+ "build_log": [
+  "   0.1s geometry ok dims=[0.51, 0.446, 0.56] faces=752 slots=['body', 'drawer', 'handle', 'legs']",
+  "   0.1s seat height None",
+  "   1.1s blend + full glb ok, textures=7",
+  "   1.7s plan svg ok",
+  "   1.8s ifc ok",
+  " 131.0s thumbnail ok",
+  " 132.4s web glb 0.42 MB, tex 1024px q82, tris 1376, draco=False"
+ ]
+}

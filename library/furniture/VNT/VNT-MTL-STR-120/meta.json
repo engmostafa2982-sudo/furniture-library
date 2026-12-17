@@ -1,0 +1,53 @@
+{
+ "code": "VNT-MTL-STR-120",
+ "dims_m": [
+  1.2,
+  0.45,
+  0.76
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "body",
+  "drawer",
+  "metal"
+ ],
+ "full_tris": 1296,
+ "web_tris": 1296,
+ "web_bytes": 424096,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "VNT-MTL-STR-120_Metal046A_Color_2k.jpg",
+  "VNT-MTL-STR-120_Metal046A_Metalness_2k.jpg",
+  "VNT-MTL-STR-120_Metal046A_NormalGL_2k.jpg",
+  "VNT-MTL-STR-120_Metal046A_Roughness_2k.jpg",
+  "VNT-MTL-STR-120_Wood068Smoked_Color_2k.jpg",
+  "VNT-MTL-STR-120_Wood068Smoked_NormalGL_2k.jpg",
+  "VNT-MTL-STR-120_Wood068Smoked_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/modern_bed.py, vanity_metal)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/VNT/VNT-MTL-STR-120/VNT-MTL-STR-120.blend",
+  "glb": "library/furniture/VNT/VNT-MTL-STR-120/VNT-MTL-STR-120.glb",
+  "web_glb": "library/furniture/VNT/VNT-MTL-STR-120/VNT-MTL-STR-120_web.glb",
+  "plan_svg": "library/furniture/VNT/VNT-MTL-STR-120/VNT-MTL-STR-120_plan.svg",
+  "ifc": "library/furniture/VNT/VNT-MTL-STR-120/VNT-MTL-STR-120.ifc",
+  "thumb": "library/furniture/VNT/VNT-MTL-STR-120/VNT-MTL-STR-120_thumb.png",
+  "textures": "library/furniture/VNT/VNT-MTL-STR-120/textures/"
+ },
+ "build_log": [
+  "   0.1s geometry ok dims=[1.2, 0.45, 0.76] faces=648 slots=['body', 'drawer', 'metal']",
+  "   0.1s seat height None",
+  "   1.5s blend + full glb ok, textures=7",
+  "   1.9s plan svg ok",
+  "   2.1s ifc ok",
+  " 128.9s thumbnail ok",
+  " 130.9s web glb 0.42 MB, tex 1024px q82, tris 1296, draco=False"
+ ]
+}

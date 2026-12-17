@@ -1,0 +1,55 @@
+{
+ "code": "MIR-LED-CRV-080",
+ "dims_m": [
+  0.8,
+  0.046,
+  0.8
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "mirror",
+  "body",
+  "bulb"
+ ],
+ "full_tris": 4216,
+ "web_tris": 4216,
+ "web_bytes": 350412,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "MIR-LED-CRV-080_BulbWarm001_Color_2k.jpg",
+  "MIR-LED-CRV-080_BulbWarm001_NormalGL_2k.jpg",
+  "MIR-LED-CRV-080_BulbWarm001_Roughness_2k.jpg",
+  "MIR-LED-CRV-080_Mirror001_Color_2k.jpg",
+  "MIR-LED-CRV-080_Mirror001_NormalGL_2k.jpg",
+  "MIR-LED-CRV-080_Mirror001_Roughness_2k.jpg",
+  "MIR-LED-CRV-080_PaintCharcoal001_Color_2k.jpg",
+  "MIR-LED-CRV-080_PaintCharcoal001_NormalGL_2k.jpg",
+  "MIR-LED-CRV-080_PaintCharcoal001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/modern_bed.py, mirror_led)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/decor/MIR/MIR-LED-CRV-080/MIR-LED-CRV-080.blend",
+  "glb": "library/decor/MIR/MIR-LED-CRV-080/MIR-LED-CRV-080.glb",
+  "web_glb": "library/decor/MIR/MIR-LED-CRV-080/MIR-LED-CRV-080_web.glb",
+  "plan_svg": "library/decor/MIR/MIR-LED-CRV-080/MIR-LED-CRV-080_plan.svg",
+  "ifc": "library/decor/MIR/MIR-LED-CRV-080/MIR-LED-CRV-080.ifc",
+  "thumb": "library/decor/MIR/MIR-LED-CRV-080/MIR-LED-CRV-080_thumb.png",
+  "textures": "library/decor/MIR/MIR-LED-CRV-080/textures/"
+ },
+ "build_log": [
+  "   0.2s geometry ok dims=[0.8, 0.046, 0.8] faces=1892 slots=['mirror', 'body', 'bulb']",
+  "   0.2s seat height None",
+  "   0.4s blend + full glb ok, textures=9",
+  "   1.8s plan svg ok",
+  "   1.9s ifc ok",
+  " 150.5s thumbnail ok",
+  " 150.5s web glb 0.35 MB, tex 1024px q82, tris 4216, draco=False"
+ ]
+}
