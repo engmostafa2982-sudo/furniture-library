@@ -1,0 +1,52 @@
+{
+ "code": "SOF-2-STR-180",
+ "dims_m": [
+  1.7997,
+  0.9209,
+  0.7681
+ ],
+ "seat_height_m": 0.44,
+ "slots": [
+  "fabric",
+  "cushion",
+  "legs"
+ ],
+ "full_tris": 562844,
+ "web_tris": 24000,
+ "web_bytes": 884792,
+ "web_tex_px": 512,
+ "web_draco": false,
+ "textures": [
+  "SOF-2-STR-180_Fabric066Rust_Color_2k.jpg",
+  "SOF-2-STR-180_Fabric066Rust_NormalGL_2k.jpg",
+  "SOF-2-STR-180_Fabric066Rust_Roughness_2k.jpg",
+  "SOF-2-STR-180_Wood068Oak_Color_2k.jpg",
+  "SOF-2-STR-180_Wood068Oak_NormalGL_2k.jpg",
+  "SOF-2-STR-180_Wood068Oak_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/sofa_straight.py, build)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/SOF/SOF-2-STR-180/SOF-2-STR-180.blend",
+  "glb": "library/furniture/SOF/SOF-2-STR-180/SOF-2-STR-180.glb",
+  "web_glb": "library/furniture/SOF/SOF-2-STR-180/SOF-2-STR-180_web.glb",
+  "plan_svg": "library/furniture/SOF/SOF-2-STR-180/SOF-2-STR-180_plan.svg",
+  "ifc": "library/furniture/SOF/SOF-2-STR-180/SOF-2-STR-180.ifc",
+  "thumb": "library/furniture/SOF/SOF-2-STR-180/SOF-2-STR-180_thumb.png",
+  "textures": "library/furniture/SOF/SOF-2-STR-180/textures/"
+ },
+ "build_log": [
+  "   2.7s geometry ok dims=[1.7997, 0.9209, 0.7681] faces=293006 slots=['fabric', 'cushion', 'legs']",
+  "   2.7s seat height 0.44",
+  "   4.4s blend + full glb ok, textures=6",
+  "  17.3s plan svg ok",
+  "  17.6s ifc ok",
+  " 157.2s thumbnail ok",
+  " 173.1s web glb 0.88 MB, tex 512px q75, tris 24000, draco=False"
+ ]
+}

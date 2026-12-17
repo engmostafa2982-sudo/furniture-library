@@ -1,0 +1,51 @@
+{
+ "code": "MIR-ORG-CRV-090",
+ "dims_m": [
+  0.9,
+  0.03,
+  1.1
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "wood",
+  "glass"
+ ],
+ "full_tris": 3832,
+ "web_tris": 3832,
+ "web_bytes": 388640,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "MIR-ORG-CRV-090_Mirror001_Color_2k.jpg",
+  "MIR-ORG-CRV-090_Mirror001_NormalGL_2k.jpg",
+  "MIR-ORG-CRV-090_Mirror001_Roughness_2k.jpg",
+  "MIR-ORG-CRV-090_Wood068Oak_Color_2k.jpg",
+  "MIR-ORG-CRV-090_Wood068Oak_NormalGL_2k.jpg",
+  "MIR-ORG-CRV-090_Wood068Oak_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/warm_living.py, mirror_organic)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/decor/MIR/MIR-ORG-CRV-090/MIR-ORG-CRV-090.blend",
+  "glb": "library/decor/MIR/MIR-ORG-CRV-090/MIR-ORG-CRV-090.glb",
+  "web_glb": "library/decor/MIR/MIR-ORG-CRV-090/MIR-ORG-CRV-090_web.glb",
+  "plan_svg": "library/decor/MIR/MIR-ORG-CRV-090/MIR-ORG-CRV-090_plan.svg",
+  "ifc": "library/decor/MIR/MIR-ORG-CRV-090/MIR-ORG-CRV-090.ifc",
+  "thumb": "library/decor/MIR/MIR-ORG-CRV-090/MIR-ORG-CRV-090_thumb.png",
+  "textures": "library/decor/MIR/MIR-ORG-CRV-090/textures/"
+ },
+ "build_log": [
+  "   0.1s geometry ok dims=[0.9, 0.03, 1.1] faces=2552 slots=['wood', 'glass']",
+  "   0.1s seat height None",
+  "   0.5s blend + full glb ok, textures=6",
+  "   1.1s plan svg ok",
+  "   1.2s ifc ok",
+  " 123.1s thumbnail ok",
+  " 123.9s web glb 0.39 MB, tex 1024px q82, tris 3832, draco=False"
+ ]
+}

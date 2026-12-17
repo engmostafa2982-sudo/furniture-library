@@ -51,6 +51,9 @@ SETS = {
                       "note": "re-toned from luminance to smoked (fumed) oak sRGB (96,72,54), grain contrast x1.2"},
     "Fabric066Stone": {"src": "Fabric066", "color_target": (150, 146, 138), "color_contrast": 0.7,
                        "note": "colour re-centred to stone grey sRGB (150,146,138), contrast x0.7"},
+    # batch 10: warm contemporary living
+    "Fabric066Camel": {"src": "Fabric066", "color_target": (146, 112, 80), "color_contrast": 0.75,
+                       "note": "colour re-centred to camel sRGB (146,112,80), contrast x0.75"},
     # batch 07: bohemian living
     "Rope002Jute": {"src": "Rope002", "color_target": (168, 132, 86), "color_contrast": 1.1, "luma_only": True, "drop": ["Metalness"],
                     "note": "re-toned from luminance to natural jute sRGB (168,132,86), contrast x1.1; metalness map dropped (natural fibre)"},

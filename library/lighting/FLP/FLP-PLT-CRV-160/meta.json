@@ -1,0 +1,60 @@
+{
+ "code": "FLP-PLT-CRV-160",
+ "dims_m": [
+  0.4728,
+  0.4728,
+  1.602
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "wood",
+  "metal",
+  "shade",
+  "bulb"
+ ],
+ "full_tris": 10692,
+ "web_tris": 10692,
+ "web_bytes": 656852,
+ "web_tex_px": 512,
+ "web_draco": false,
+ "textures": [
+  "FLP-PLT-CRV-160_BulbWarm001_Color_2k.jpg",
+  "FLP-PLT-CRV-160_BulbWarm001_NormalGL_2k.jpg",
+  "FLP-PLT-CRV-160_BulbWarm001_Roughness_2k.jpg",
+  "FLP-PLT-CRV-160_Fabric066Oat_Color_2k.jpg",
+  "FLP-PLT-CRV-160_Fabric066Oat_NormalGL_2k.jpg",
+  "FLP-PLT-CRV-160_Fabric066Oat_Roughness_2k.jpg",
+  "FLP-PLT-CRV-160_Metal007Aged_Color_2k.jpg",
+  "FLP-PLT-CRV-160_Metal007Aged_Metalness_2k.jpg",
+  "FLP-PLT-CRV-160_Metal007Aged_NormalGL_2k.jpg",
+  "FLP-PLT-CRV-160_Metal007Aged_Roughness_2k.jpg",
+  "FLP-PLT-CRV-160_Wood068Oak_Color_2k.jpg",
+  "FLP-PLT-CRV-160_Wood068Oak_NormalGL_2k.jpg",
+  "FLP-PLT-CRV-160_Wood068Oak_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/warm_living.py, floor_lamp_pleated)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/lighting/FLP/FLP-PLT-CRV-160/FLP-PLT-CRV-160.blend",
+  "glb": "library/lighting/FLP/FLP-PLT-CRV-160/FLP-PLT-CRV-160.glb",
+  "web_glb": "library/lighting/FLP/FLP-PLT-CRV-160/FLP-PLT-CRV-160_web.glb",
+  "plan_svg": "library/lighting/FLP/FLP-PLT-CRV-160/FLP-PLT-CRV-160_plan.svg",
+  "ifc": "library/lighting/FLP/FLP-PLT-CRV-160/FLP-PLT-CRV-160.ifc",
+  "thumb": "library/lighting/FLP/FLP-PLT-CRV-160/FLP-PLT-CRV-160_thumb.png",
+  "textures": "library/lighting/FLP/FLP-PLT-CRV-160/textures/"
+ },
+ "build_log": [
+  "   0.1s geometry ok dims=[0.4728, 0.4728, 1.602] faces=5394 slots=['wood', 'metal', 'shade', 'bulb']",
+  "   0.1s seat height None",
+  "   1.5s blend + full glb ok, textures=13",
+  "   5.4s plan svg ok",
+  "   5.5s ifc ok",
+  " 102.5s thumbnail ok",
+  " 107.7s web glb 0.66 MB, tex 512px q75, tris 10692, draco=False"
+ ]
+}

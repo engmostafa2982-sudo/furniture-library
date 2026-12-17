@@ -1,0 +1,52 @@
+{
+ "code": "SOF-MOD-STR-330",
+ "dims_m": [
+  3.32,
+  1.08,
+  0.8136
+ ],
+ "seat_height_m": 0.41,
+ "slots": [
+  "legs",
+  "fabric",
+  "cushion"
+ ],
+ "full_tris": 81788,
+ "web_tris": 81788,
+ "web_bytes": 972096,
+ "web_tex_px": 1024,
+ "web_draco": true,
+ "textures": [
+  "SOF-MOD-STR-330_Fabric066Camel_Color_2k.jpg",
+  "SOF-MOD-STR-330_Fabric066Camel_NormalGL_2k.jpg",
+  "SOF-MOD-STR-330_Fabric066Camel_Roughness_2k.jpg",
+  "SOF-MOD-STR-330_Wood068Oak_Color_2k.jpg",
+  "SOF-MOD-STR-330_Wood068Oak_NormalGL_2k.jpg",
+  "SOF-MOD-STR-330_Wood068Oak_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/warm_living.py, sofa_modular)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/SOF/SOF-MOD-STR-330/SOF-MOD-STR-330.blend",
+  "glb": "library/furniture/SOF/SOF-MOD-STR-330/SOF-MOD-STR-330.glb",
+  "web_glb": "library/furniture/SOF/SOF-MOD-STR-330/SOF-MOD-STR-330_web.glb",
+  "plan_svg": "library/furniture/SOF/SOF-MOD-STR-330/SOF-MOD-STR-330_plan.svg",
+  "ifc": "library/furniture/SOF/SOF-MOD-STR-330/SOF-MOD-STR-330.ifc",
+  "thumb": "library/furniture/SOF/SOF-MOD-STR-330/SOF-MOD-STR-330_thumb.png",
+  "textures": "library/furniture/SOF/SOF-MOD-STR-330/textures/"
+ },
+ "build_log": [
+  "   0.4s geometry ok dims=[3.32, 1.08, 0.8136] faces=42438 slots=['legs', 'fabric', 'cushion']",
+  "   0.4s seat height 0.41",
+  "   1.8s blend + full glb ok, textures=6",
+  "   9.6s plan svg ok",
+  "   9.8s ifc ok",
+  " 135.5s thumbnail ok",
+  " 140.2s web glb 0.97 MB, tex 1024px q80, tris 81788, draco=True"
+ ]
+}

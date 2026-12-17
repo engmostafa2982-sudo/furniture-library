@@ -1,0 +1,47 @@
+{
+ "code": "STL-SPL-CRV-045",
+ "dims_m": [
+  0.4,
+  0.4,
+  0.45
+ ],
+ "seat_height_m": 0.45,
+ "slots": [
+  "wood"
+ ],
+ "full_tris": 3840,
+ "web_tris": 3840,
+ "web_bytes": 336496,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "STL-SPL-CRV-045_Wood068Oak_Color_2k.jpg",
+  "STL-SPL-CRV-045_Wood068Oak_NormalGL_2k.jpg",
+  "STL-SPL-CRV-045_Wood068Oak_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/warm_living.py, stool_spool)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/STL/STL-SPL-CRV-045/STL-SPL-CRV-045.blend",
+  "glb": "library/furniture/STL/STL-SPL-CRV-045/STL-SPL-CRV-045.glb",
+  "web_glb": "library/furniture/STL/STL-SPL-CRV-045/STL-SPL-CRV-045_web.glb",
+  "plan_svg": "library/furniture/STL/STL-SPL-CRV-045/STL-SPL-CRV-045_plan.svg",
+  "ifc": "library/furniture/STL/STL-SPL-CRV-045/STL-SPL-CRV-045.ifc",
+  "thumb": "library/furniture/STL/STL-SPL-CRV-045/STL-SPL-CRV-045_thumb.png",
+  "textures": "library/furniture/STL/STL-SPL-CRV-045/textures/"
+ },
+ "build_log": [
+  "   0.1s geometry ok dims=[0.4, 0.4, 0.45] faces=2016 slots=['wood']",
+  "   0.1s seat height 0.45",
+  "   0.6s blend + full glb ok, textures=3",
+  "   1.9s plan svg ok",
+  "   2.0s ifc ok",
+  " 116.1s thumbnail ok",
+  " 116.9s web glb 0.34 MB, tex 1024px q82, tris 3840, draco=False"
+ ]
+}

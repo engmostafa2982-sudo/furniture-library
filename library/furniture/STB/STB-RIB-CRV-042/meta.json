@@ -1,0 +1,47 @@
+{
+ "code": "STB-RIB-CRV-042",
+ "dims_m": [
+  0.4276,
+  0.4276,
+  0.48
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "ceramic"
+ ],
+ "full_tris": 28672,
+ "web_tris": 28672,
+ "web_bytes": 417184,
+ "web_tex_px": 1024,
+ "web_draco": true,
+ "textures": [
+  "STB-RIB-CRV-042_Clay006Terracotta_Color_2k.jpg",
+  "STB-RIB-CRV-042_Clay006Terracotta_NormalGL_2k.jpg",
+  "STB-RIB-CRV-042_Clay006Terracotta_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/warm_living.py, side_ribbed)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/STB/STB-RIB-CRV-042/STB-RIB-CRV-042.blend",
+  "glb": "library/furniture/STB/STB-RIB-CRV-042/STB-RIB-CRV-042.glb",
+  "web_glb": "library/furniture/STB/STB-RIB-CRV-042/STB-RIB-CRV-042_web.glb",
+  "plan_svg": "library/furniture/STB/STB-RIB-CRV-042/STB-RIB-CRV-042_plan.svg",
+  "ifc": "library/furniture/STB/STB-RIB-CRV-042/STB-RIB-CRV-042.ifc",
+  "thumb": "library/furniture/STB/STB-RIB-CRV-042/STB-RIB-CRV-042_thumb.png",
+  "textures": "library/furniture/STB/STB-RIB-CRV-042/textures/"
+ },
+ "build_log": [
+  "   0.2s geometry ok dims=[0.4276, 0.4276, 0.48] faces=28672 slots=['ceramic']",
+  "   0.2s seat height None",
+  "   0.7s blend + full glb ok, textures=3",
+  "   3.6s plan svg ok",
+  "   3.8s ifc ok",
+  "  73.2s thumbnail ok",
+  "  74.8s web glb 0.42 MB, tex 1024px q80, tris 28672, draco=True"
+ ]
+}

@@ -1,0 +1,51 @@
+{
+ "code": "SCU-PBL-CRV-040",
+ "dims_m": [
+  0.2,
+  0.1625,
+  0.246
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "wood",
+  "stone"
+ ],
+ "full_tris": 3948,
+ "web_tris": 3948,
+ "web_bytes": 500968,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "SCU-PBL-CRV-040_Travertine009Honed_Color_2k.jpg",
+  "SCU-PBL-CRV-040_Travertine009Honed_NormalGL_2k.jpg",
+  "SCU-PBL-CRV-040_Travertine009Honed_Roughness_2k.jpg",
+  "SCU-PBL-CRV-040_Wood068Oak_Color_2k.jpg",
+  "SCU-PBL-CRV-040_Wood068Oak_NormalGL_2k.jpg",
+  "SCU-PBL-CRV-040_Wood068Oak_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/warm_living.py, sculpture_pebbles)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/decor/SCU/SCU-PBL-CRV-040/SCU-PBL-CRV-040.blend",
+  "glb": "library/decor/SCU/SCU-PBL-CRV-040/SCU-PBL-CRV-040.glb",
+  "web_glb": "library/decor/SCU/SCU-PBL-CRV-040/SCU-PBL-CRV-040_web.glb",
+  "plan_svg": "library/decor/SCU/SCU-PBL-CRV-040/SCU-PBL-CRV-040_plan.svg",
+  "ifc": "library/decor/SCU/SCU-PBL-CRV-040/SCU-PBL-CRV-040.ifc",
+  "thumb": "library/decor/SCU/SCU-PBL-CRV-040/SCU-PBL-CRV-040_thumb.png",
+  "textures": "library/decor/SCU/SCU-PBL-CRV-040/textures/"
+ },
+ "build_log": [
+  "   0.1s geometry ok dims=[0.2, 0.1625, 0.246] faces=2102 slots=['wood', 'stone']",
+  "   0.1s seat height None",
+  "   1.0s blend + full glb ok, textures=6",
+  "   2.3s plan svg ok",
+  "   2.5s ifc ok",
+  " 123.4s thumbnail ok",
+  " 124.9s web glb 0.50 MB, tex 1024px q82, tris 3948, draco=False"
+ ]
+}

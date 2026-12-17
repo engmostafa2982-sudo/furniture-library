@@ -626,3 +626,70 @@ col = np.zeros((n, n, 3)) + np.array((44, 50, 48)) * (1 + 0.05 * haze[..., None]
 save("PaintChalk001", {"Color": col, "NormalGL": normal_from(0.05 * fine_, 0.1), "Roughness": (0.9 + 0.03 * haze.clip(-1, 1)) * 255},
      {"dimX_cm": 50, "dimY_cm": 50, "desc": "chalkboard paint, matt near-black green, 0.5 m tile"})
 paint("PaintBlack001", (30, 30, 32), 95, "black matt powder coat (steel / aluminium), slight orange-peel, 0.5 m tile")
+
+# ================================================================ batch 10 (living, warm contemporary)
+def _fft_conv(a, k):
+    """Periodic (tiling) convolution of a with kernel k."""
+    K = np.zeros_like(a); kh, kw = k.shape; K[:kh, :kw] = k
+    K = np.roll(K, (-(kh // 2), -(kw // 2)), axis=(0, 1))
+    return np.real(np.fft.ifft2(np.fft.fft2(a) * np.fft.fft2(K)))
+
+
+# ---------------------------------------------------------------- boucle, ivory, tileable 0.2 m (1 px = 0.2 mm)
+r_ = np.random.default_rng(101); n = 1024
+yk, xk = np.mgrid[-14:15, -14:15]; rk = np.hypot(xk, yk)
+loops = np.zeros((n, n))
+for rad, cnt in ((7.5, 5200), (10.5, 3600), (5.0, 4200)):           # three loop sizes, 1.0 to 2.1 mm
+    pts = np.zeros((n, n)); idx = r_.integers(0, n, (cnt, 2)); pts[idx[:, 0], idx[:, 1]] = r_.uniform(0.6, 1.0, cnt)
+    ring = np.exp(-((rk - rad) / 1.6) ** 2)
+    loops += _fft_conv(pts, ring)
+loops = (loops - loops.mean()) / loops.std()
+base_ = _fft_conv(r_.normal(0, 1, (n, n)), np.ones((9, 9)) / 81)
+hgt = np.tanh(0.8 * loops) + 0.3 * base_ / base_.std()
+col = np.zeros((n, n, 3)) + np.array((228, 220, 204)) * (1 + 0.06 * hgt[..., None])
+save("Boucle001", {"Color": col, "NormalGL": normal_from(hgt, 1.4), "Roughness": (0.93 - 0.03 * np.tanh(hgt)) * 255},
+     {"dimX_cm": 20, "dimY_cm": 20, "desc": "boucle upholstery (looped yarn), ivory, tileable 0.2 m"})
+
+# ---------------------------------------------------------------- warm wool rug 2.0 x 3.0 m: ivory field, sand double border, hand-knotted
+r_ = np.random.default_rng(102)
+W, H = 1000, 1500                                     # 1 px = 2 mm
+yy, xx = np.mgrid[0:H, 0:W]
+IVORY, SAND, CLAY = np.array((226, 216, 198)), np.array((196, 172, 138)), np.array((170, 120, 90))
+wob = np.sin(yy / 41.0) * 1.5 + np.sin(xx / 57.0) * 1.5
+dist = np.minimum(np.minimum(xx, W - 1 - xx), np.minimum(yy, H - 1 - yy)) + wob    # px from the edge
+col = np.zeros((H, W, 3)) + IVORY
+col[(dist > 60) & (dist < 85)] = SAND
+col[(dist > 100) & (dist < 106)] = CLAY
+abrash = _blur(r_.normal(0, 1, (H // 4 + 1, W // 4 + 1)), 6)[yy // 4, xx // 4]          # gentle colour drift of hand-spun wool
+knot = r_.normal(0, 1, (H, W))
+col = col * (1 + 0.012 * abrash[..., None] / abrash.std() + 0.02 * knot[..., None])
+save("WarmRug001", {"Color": col, "NormalGL": normal_from(0.35 * knot + 0.2 * (dist < 4), 0.9), "Roughness": (0.95 + 0.02 * knot.clip(-1, 1)) * 255},
+     {"dimX_cm": 200, "dimY_cm": 300, "desc": "original rug design: ivory hand-knotted wool field with a sand band and a fine clay line inside the border, 2.0 x 3.0 m, mapped once"})
+
+# ---------------------------------------------------------------- abstract arches painting, 900 x 1200 mm
+W, H = 1200, 1600
+yy, xx = np.mgrid[0:H, 0:W]; yy = H - 1 - yy                          # y up
+col = np.zeros((H, W, 3)) + np.array((234, 226, 212))
+drag = _blur(np.random.default_rng(103).normal(0, 1, (H, W)), 5)
+for (cx, r0, top, c) in ((420, 300, 1080, (184, 112, 78)), (760, 230, 900, (210, 180, 140)), (560, 160, 700, (120, 98, 80))):
+    inside = ((np.abs(xx - cx) < r0) & (yy < top - r0)) | (np.hypot(xx - cx, yy - (top - r0)) < r0)
+    inside &= yy > 220
+    col[inside] = col[inside] * 0.12 + np.array(c) * 0.88
+col[(yy > 180) & (yy < 222)] = (150, 112, 82)                          # ground line
+col[np.hypot(xx - 900, yy - 1320) < 90] = (196, 148, 92)              # ochre sun
+g = paper(H, W, 104)
+save("ArchArt001", {"Color": col * (1 + 0.035 * drag[..., None] + 0.01 * g[..., None]), "NormalGL": normal_from(0.35 * drag + 0.08 * g, 1.0),
+                    "Roughness": (0.82 + 0.04 * drag.clip(-1, 1)) * 255},
+     {"dimX_cm": 90, "dimY_cm": 120, "desc": "original painting: overlapping arches in terracotta, sand and umber with an ochre sun on warm white, 900 x 1200 mm"})
+
+# ---------------------------------------------------------------- rice paper (lamp shades), tileable 0.3 m
+r_ = np.random.default_rng(105); n = 1024
+fib = np.zeros((n, n))
+for k in range(900):                                                   # long thin fibres
+    x0, y0 = r_.integers(0, n, 2); ang = r_.uniform(0, np.pi); L_ = r_.integers(40, 160)
+    t_ = np.arange(L_); xs_ = (x0 + t_ * np.cos(ang)).astype(int) % n; ys_ = (y0 + t_ * np.sin(ang)).astype(int) % n
+    fib[ys_, xs_] += 1
+fib = _blur(fib, 1); cloud = _blur(r_.normal(0, 1, (n, n)), 20)
+col = np.zeros((n, n, 3)) + np.array((238, 232, 218)) * (1 + 0.012 * cloud[..., None] / cloud.std() - 0.10 * fib[..., None].clip(0, 1))
+save("RicePaper001", {"Color": col, "NormalGL": normal_from(0.3 * fib, 0.6), "Roughness": np.full((n, n), 0.88 * 255)},
+     {"dimX_cm": 30, "dimY_cm": 30, "desc": "mulberry (rice) paper with long fibres, warm white, tileable 0.3 m"})

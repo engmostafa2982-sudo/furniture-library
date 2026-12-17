@@ -1,0 +1,56 @@
+{
+ "code": "PND-DRM-CRV-060",
+ "dims_m": [
+  0.6,
+  0.6,
+  1.3
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "shade",
+  "glass",
+  "metal"
+ ],
+ "full_tris": 3640,
+ "web_tris": 3640,
+ "web_bytes": 873856,
+ "web_tex_px": 1024,
+ "web_draco": true,
+ "textures": [
+  "PND-DRM-CRV-060_Fabric066_Color_2k.jpg",
+  "PND-DRM-CRV-060_Fabric066_NormalGL_2k.jpg",
+  "PND-DRM-CRV-060_Fabric066_Roughness_2k.jpg",
+  "PND-DRM-CRV-060_GlassOpal001_Color_2k.jpg",
+  "PND-DRM-CRV-060_GlassOpal001_NormalGL_2k.jpg",
+  "PND-DRM-CRV-060_GlassOpal001_Roughness_2k.jpg",
+  "PND-DRM-CRV-060_Metal007Aged_Color_2k.jpg",
+  "PND-DRM-CRV-060_Metal007Aged_Metalness_2k.jpg",
+  "PND-DRM-CRV-060_Metal007Aged_NormalGL_2k.jpg",
+  "PND-DRM-CRV-060_Metal007Aged_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/warm_living.py, pendant_drum)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/lighting/PND/PND-DRM-CRV-060/PND-DRM-CRV-060.blend",
+  "glb": "library/lighting/PND/PND-DRM-CRV-060/PND-DRM-CRV-060.glb",
+  "web_glb": "library/lighting/PND/PND-DRM-CRV-060/PND-DRM-CRV-060_web.glb",
+  "plan_svg": "library/lighting/PND/PND-DRM-CRV-060/PND-DRM-CRV-060_plan.svg",
+  "ifc": "library/lighting/PND/PND-DRM-CRV-060/PND-DRM-CRV-060.ifc",
+  "thumb": "library/lighting/PND/PND-DRM-CRV-060/PND-DRM-CRV-060_thumb.png",
+  "textures": "library/lighting/PND/PND-DRM-CRV-060/textures/"
+ },
+ "build_log": [
+  "   0.1s geometry ok dims=[0.6, 0.6, 1.3] faces=1736 slots=['shade', 'glass', 'metal']",
+  "   0.1s seat height None",
+  "   1.2s blend + full glb ok, textures=10",
+  "   2.0s plan svg ok",
+  "   2.2s ifc ok",
+  " 106.0s thumbnail ok",
+  " 109.5s web glb 0.87 MB, tex 1024px q80, tris 3640, draco=True"
+ ]
+}

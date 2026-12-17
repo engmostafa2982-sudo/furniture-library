@@ -1,0 +1,51 @@
+{
+ "code": "CTB-NST-CRV-090",
+ "dims_m": [
+  1.3,
+  0.91,
+  0.38
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "stone",
+  "wood"
+ ],
+ "full_tris": 3028,
+ "web_tris": 3028,
+ "web_bytes": 513940,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "CTB-NST-CRV-090_Travertine009Honed_Color_2k.jpg",
+  "CTB-NST-CRV-090_Travertine009Honed_NormalGL_2k.jpg",
+  "CTB-NST-CRV-090_Travertine009Honed_Roughness_2k.jpg",
+  "CTB-NST-CRV-090_Wood068Oak_Color_2k.jpg",
+  "CTB-NST-CRV-090_Wood068Oak_NormalGL_2k.jpg",
+  "CTB-NST-CRV-090_Wood068Oak_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/warm_living.py, coffee_nesting)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/CTB/CTB-NST-CRV-090/CTB-NST-CRV-090.blend",
+  "glb": "library/furniture/CTB/CTB-NST-CRV-090/CTB-NST-CRV-090.glb",
+  "web_glb": "library/furniture/CTB/CTB-NST-CRV-090/CTB-NST-CRV-090_web.glb",
+  "plan_svg": "library/furniture/CTB/CTB-NST-CRV-090/CTB-NST-CRV-090_plan.svg",
+  "ifc": "library/furniture/CTB/CTB-NST-CRV-090/CTB-NST-CRV-090.ifc",
+  "thumb": "library/furniture/CTB/CTB-NST-CRV-090/CTB-NST-CRV-090_thumb.png",
+  "textures": "library/furniture/CTB/CTB-NST-CRV-090/textures/"
+ },
+ "build_log": [
+  "   0.1s geometry ok dims=[1.3, 0.91, 0.38] faces=1774 slots=['stone', 'wood']",
+  "   0.1s seat height None",
+  "   1.0s blend + full glb ok, textures=6",
+  "   1.9s plan svg ok",
+  "   2.1s ifc ok",
+  " 123.5s thumbnail ok",
+  " 125.1s web glb 0.51 MB, tex 1024px q82, tris 3028, draco=False"
+ ]
+}

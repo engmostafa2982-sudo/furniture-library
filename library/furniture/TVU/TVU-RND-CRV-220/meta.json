@@ -1,0 +1,50 @@
+{
+ "code": "TVU-RND-CRV-220",
+ "dims_m": [
+  2.208,
+  0.4725,
+  0.5
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "legs",
+  "body",
+  "door"
+ ],
+ "full_tris": 7144,
+ "web_tris": 7144,
+ "web_bytes": 575300,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "TVU-RND-CRV-220_Wood068Oak_Color_2k.jpg",
+  "TVU-RND-CRV-220_Wood068Oak_NormalGL_2k.jpg",
+  "TVU-RND-CRV-220_Wood068Oak_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/warm_living.py, media_rounded)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/TVU/TVU-RND-CRV-220/TVU-RND-CRV-220.blend",
+  "glb": "library/furniture/TVU/TVU-RND-CRV-220/TVU-RND-CRV-220.glb",
+  "web_glb": "library/furniture/TVU/TVU-RND-CRV-220/TVU-RND-CRV-220_web.glb",
+  "plan_svg": "library/furniture/TVU/TVU-RND-CRV-220/TVU-RND-CRV-220_plan.svg",
+  "ifc": "library/furniture/TVU/TVU-RND-CRV-220/TVU-RND-CRV-220.ifc",
+  "thumb": "library/furniture/TVU/TVU-RND-CRV-220/TVU-RND-CRV-220_thumb.png",
+  "textures": "library/furniture/TVU/TVU-RND-CRV-220/textures/"
+ },
+ "build_log": [
+  "cleanup: 4 degenerate faces dissolved",
+  "   0.2s geometry ok dims=[2.208, 0.4725, 0.5] faces=3278 slots=['legs', 'body', 'door']",
+  "   0.2s seat height None",
+  "   1.2s blend + full glb ok, textures=3",
+  "   4.1s plan svg ok",
+  "   4.2s ifc ok",
+  " 118.8s thumbnail ok",
+  " 120.2s web glb 0.58 MB, tex 1024px q82, tris 7144, draco=False"
+ ]
+}

@@ -1,0 +1,47 @@
+{
+ "code": "CTB-SLB-STR-130",
+ "dims_m": [
+  1.3,
+  0.7,
+  0.35
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "stone"
+ ],
+ "full_tris": 324,
+ "web_tris": 324,
+ "web_bytes": 192464,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "CTB-SLB-STR-130_Travertine009Honed_Color_2k.jpg",
+  "CTB-SLB-STR-130_Travertine009Honed_NormalGL_2k.jpg",
+  "CTB-SLB-STR-130_Travertine009Honed_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/warm_living.py, coffee_slab)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/CTB/CTB-SLB-STR-130/CTB-SLB-STR-130.blend",
+  "glb": "library/furniture/CTB/CTB-SLB-STR-130/CTB-SLB-STR-130.glb",
+  "web_glb": "library/furniture/CTB/CTB-SLB-STR-130/CTB-SLB-STR-130_web.glb",
+  "plan_svg": "library/furniture/CTB/CTB-SLB-STR-130/CTB-SLB-STR-130_plan.svg",
+  "ifc": "library/furniture/CTB/CTB-SLB-STR-130/CTB-SLB-STR-130.ifc",
+  "thumb": "library/furniture/CTB/CTB-SLB-STR-130/CTB-SLB-STR-130_thumb.png",
+  "textures": "library/furniture/CTB/CTB-SLB-STR-130/textures/"
+ },
+ "build_log": [
+  "   0.1s geometry ok dims=[1.3, 0.7, 0.35] faces=162 slots=['stone']",
+  "   0.1s seat height None",
+  "   0.5s blend + full glb ok, textures=3",
+  "   0.7s plan svg ok",
+  "   0.8s ifc ok",
+  " 126.4s thumbnail ok",
+  " 127.2s web glb 0.19 MB, tex 1024px q82, tris 324, draco=False"
+ ]
+}

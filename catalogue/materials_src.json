@@ -185,7 +185,9 @@
   "applies_to": [
    "base",
    "body",
-   "pot"
+   "pot",
+   "ceramic",
+   "candle"
   ],
   "price_sar_m2": 300,
   "price_est": true,
@@ -473,7 +475,8 @@
    "body",
    "door",
    "top",
-   "wood"
+   "wood",
+   "base"
   ],
   "price_sar_m2": 360,
   "price_est": true,
@@ -1257,7 +1260,8 @@
    "drawer",
    "top",
    "wood",
-   "panel"
+   "panel",
+   "base"
   ],
   "price_sar_m2": 420,
   "price_est": true,
@@ -1531,6 +1535,113 @@
    "body"
   ],
   "price_sar_m2": 110,
+  "price_est": true
+ },
+ "MAT-FAB-CML-066": {
+  "type": "fabric",
+  "subtype": "linen-look upholstery, camel",
+  "name_en": "Linen-look upholstery fabric, camel",
+  "name_ar": "قماش تنجيد بمظهر الكتان، لون الجمل",
+  "src_dir": "_sources/derived/Fabric066Camel/2K",
+  "acg_id": "Fabric066",
+  "res": "2K",
+  "repeat_m": 0.4,
+  "tintable": true,
+  "bsdf": {
+   "Sheen Weight": 0.35
+  },
+  "applies_to": [
+   "fabric",
+   "cushion",
+   "shade"
+  ],
+  "price_sar_m2": 95,
+  "price_est": true,
+  "derived": "Fabric066Camel"
+ },
+ "MAT-FAB-BCL-001": {
+  "type": "fabric",
+  "subtype": "boucle upholstery (looped yarn)",
+  "name_en": "Boucle upholstery fabric, ivory",
+  "name_ar": "قماش بوكليه للتنجيد، عاجي",
+  "src_dir": "_sources/owned/Boucle001/2K",
+  "acg_id": null,
+  "owned_id": "Boucle001",
+  "res": "2K",
+  "repeat_m": 0.2,
+  "tintable": true,
+  "bsdf": {
+   "Sheen Weight": 0.4
+  },
+  "applies_to": [
+   "fabric",
+   "cushion"
+  ],
+  "price_sar_m2": 160,
+  "price_est": true
+ },
+ "MAT-TEX-WRM-001": {
+  "type": "textile",
+  "subtype": "hand-knotted wool rug, low pile",
+  "name_en": "Warm wool rug design, ivory with sand border (2.0 x 3.0 m)",
+  "name_ar": "تصميم سجادة صوف دافئة، عاجي بإطار رملي (2.0 × 3.0 م)",
+  "src_dir": "_sources/owned/WarmRug001/2K",
+  "acg_id": null,
+  "owned_id": "WarmRug001",
+  "res": "2K",
+  "repeat_m": 3.0,
+  "tintable": false,
+  "bsdf": {},
+  "applies_to": [
+   "fabric"
+  ],
+  "price_sar_m2": 0,
+  "price_est": true,
+  "repeat_xy": [
+   2.0,
+   3.0
+  ]
+ },
+ "MAT-ART-ARC-001": {
+  "type": "art",
+  "subtype": "giclée print on canvas",
+  "name_en": "Original painting, Arches (90 x 120 cm)",
+  "name_ar": "لوحة أصلية، أقواس (90 × 120 سم)",
+  "src_dir": "_sources/owned/ArchArt001/2K",
+  "acg_id": null,
+  "owned_id": "ArchArt001",
+  "res": "2K",
+  "repeat_m": 1.2,
+  "tintable": false,
+  "bsdf": {},
+  "applies_to": [
+   "panel"
+  ],
+  "price_sar_m2": 0,
+  "price_est": true,
+  "repeat_xy": [
+   0.9,
+   1.2
+  ]
+ },
+ "MAT-PAP-RIC-001": {
+  "type": "paper",
+  "subtype": "mulberry (rice) paper on a wire frame",
+  "name_en": "Rice paper lamp shade, warm white",
+  "name_ar": "ورق أرز لغطاء الإضاءة، أبيض دافئ",
+  "src_dir": "_sources/owned/RicePaper001/2K",
+  "acg_id": null,
+  "owned_id": "RicePaper001",
+  "res": "2K",
+  "repeat_m": 0.3,
+  "tintable": false,
+  "bsdf": {
+   "Subsurface Weight": 0.3
+  },
+  "applies_to": [
+   "shade"
+  ],
+  "price_sar_m2": 60,
   "price_est": true
  }
 }

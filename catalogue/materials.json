@@ -270,7 +270,9 @@
   "applies_to": [
    "base",
    "body",
-   "pot"
+   "pot",
+   "ceramic",
+   "candle"
   ],
   "price_sar_m2": 300,
   "price_estimated": true,
@@ -631,7 +633,8 @@
    "body",
    "door",
    "top",
-   "wood"
+   "wood",
+   "base"
   ],
   "price_sar_m2": 360,
   "price_estimated": true,
@@ -1685,7 +1688,8 @@
    "drawer",
    "top",
    "wood",
-   "panel"
+   "panel",
+   "base"
   ],
   "price_sar_m2": 420,
   "price_estimated": true,
@@ -2042,6 +2046,141 @@
   "price_sar_m2": 110,
   "price_estimated": true,
   "source": "Made for this library (tools/make_owned_textures.py, PaintBlack001)",
+  "source_url": null,
+  "licence": "Owned (made for this library)",
+  "licence_url": null,
+  "status": "approved"
+ },
+ {
+  "code": "MAT-FAB-CML-066",
+  "type": "fabric",
+  "subtype": "linen-look upholstery, camel",
+  "name_en": "Linen-look upholstery fabric, camel",
+  "name_ar": "قماش تنجيد بمظهر الكتان، لون الجمل",
+  "base_colour_hex": "#91704f",
+  "tintable": true,
+  "repeat_m": 0.4,
+  "texture_res": "2K",
+  "texture_files": [
+   "_sources/derived/Fabric066Camel/2K/Fabric066Camel_2K-JPG_AmbientOcclusion.jpg",
+   "_sources/derived/Fabric066Camel/2K/Fabric066Camel_2K-JPG_Color.jpg",
+   "_sources/derived/Fabric066Camel/2K/Fabric066Camel_2K-JPG_Displacement.jpg",
+   "_sources/derived/Fabric066Camel/2K/Fabric066Camel_2K-JPG_NormalGL.jpg",
+   "_sources/derived/Fabric066Camel/2K/Fabric066Camel_2K-JPG_Roughness.jpg"
+  ],
+  "applies_to": [
+   "fabric",
+   "cushion",
+   "shade"
+  ],
+  "price_sar_m2": 95,
+  "price_estimated": true,
+  "source": "ambientCG Fabric066 (adjusted: colour re-centred to camel sRGB (146,112,80), contrast x0.75)",
+  "source_url": "https://ambientcg.com/view?id=Fabric066",
+  "licence": "CC0 1.0",
+  "licence_url": "https://docs.ambientcg.com/license/",
+  "status": "approved"
+ },
+ {
+  "code": "MAT-FAB-BCL-001",
+  "type": "fabric",
+  "subtype": "boucle upholstery (looped yarn)",
+  "name_en": "Boucle upholstery fabric, ivory",
+  "name_ar": "قماش بوكليه للتنجيد، عاجي",
+  "base_colour_hex": "#e3dccb",
+  "tintable": true,
+  "repeat_m": 0.2,
+  "texture_res": "2K",
+  "texture_files": [
+   "_sources/owned/Boucle001/2K/Boucle001_2K-JPG_Color.jpg",
+   "_sources/owned/Boucle001/2K/Boucle001_2K-JPG_NormalGL.jpg",
+   "_sources/owned/Boucle001/2K/Boucle001_2K-JPG_Roughness.jpg"
+  ],
+  "applies_to": [
+   "fabric",
+   "cushion"
+  ],
+  "price_sar_m2": 160,
+  "price_estimated": true,
+  "source": "Made for this library (tools/make_owned_textures.py, Boucle001)",
+  "source_url": null,
+  "licence": "Owned (made for this library)",
+  "licence_url": null,
+  "status": "approved"
+ },
+ {
+  "code": "MAT-TEX-WRM-001",
+  "type": "textile",
+  "subtype": "hand-knotted wool rug, low pile",
+  "name_en": "Warm wool rug design, ivory with sand border (2.0 x 3.0 m)",
+  "name_ar": "تصميم سجادة صوف دافئة، عاجي بإطار رملي (2.0 × 3.0 م)",
+  "base_colour_hex": "#ded4c0",
+  "tintable": false,
+  "repeat_m": 3.0,
+  "texture_res": "2K",
+  "texture_files": [
+   "_sources/owned/WarmRug001/2K/WarmRug001_2K-JPG_Color.jpg",
+   "_sources/owned/WarmRug001/2K/WarmRug001_2K-JPG_NormalGL.jpg",
+   "_sources/owned/WarmRug001/2K/WarmRug001_2K-JPG_Roughness.jpg"
+  ],
+  "applies_to": [
+   "fabric"
+  ],
+  "price_sar_m2": 0,
+  "price_estimated": true,
+  "source": "Made for this library (tools/make_owned_textures.py, WarmRug001)",
+  "source_url": null,
+  "licence": "Owned (made for this library)",
+  "licence_url": null,
+  "status": "approved"
+ },
+ {
+  "code": "MAT-ART-ARC-001",
+  "type": "art",
+  "subtype": "giclée print on canvas",
+  "name_en": "Original painting, Arches (90 x 120 cm)",
+  "name_ar": "لوحة أصلية، أقواس (90 × 120 سم)",
+  "base_colour_hex": "#d3bba6",
+  "tintable": false,
+  "repeat_m": 1.2,
+  "texture_res": "2K",
+  "texture_files": [
+   "_sources/owned/ArchArt001/2K/ArchArt001_2K-JPG_Color.jpg",
+   "_sources/owned/ArchArt001/2K/ArchArt001_2K-JPG_NormalGL.jpg",
+   "_sources/owned/ArchArt001/2K/ArchArt001_2K-JPG_Roughness.jpg"
+  ],
+  "applies_to": [
+   "panel"
+  ],
+  "price_sar_m2": 0,
+  "price_estimated": true,
+  "source": "Made for this library (tools/make_owned_textures.py, ArchArt001)",
+  "source_url": null,
+  "licence": "Owned (made for this library)",
+  "licence_url": null,
+  "status": "approved"
+ },
+ {
+  "code": "MAT-PAP-RIC-001",
+  "type": "paper",
+  "subtype": "mulberry (rice) paper on a wire frame",
+  "name_en": "Rice paper lamp shade, warm white",
+  "name_ar": "ورق أرز لغطاء الإضاءة، أبيض دافئ",
+  "base_colour_hex": "#ece6d8",
+  "tintable": false,
+  "repeat_m": 0.3,
+  "texture_res": "2K",
+  "texture_files": [
+   "_sources/owned/RicePaper001/2K/RicePaper001_2K-JPG_Color.jpg",
+   "_sources/owned/RicePaper001/2K/RicePaper001_2K-JPG_NormalGL.jpg",
+   "_sources/owned/RicePaper001/2K/RicePaper001_2K-JPG_Roughness.jpg"
+  ],
+  "applies_to": [
+   "shade"
+  ],
+  "price_sar_m2": 60,
+  "price_estimated": true,
+  "source": "Made for this library (tools/make_owned_textures.py, RicePaper001)",
   "source_url": null,
   "licence": "Owned (made for this library)",
   "licence_url": null,

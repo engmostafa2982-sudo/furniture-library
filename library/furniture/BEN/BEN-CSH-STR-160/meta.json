@@ -1,0 +1,51 @@
+{
+ "code": "BEN-CSH-STR-160",
+ "dims_m": [
+  1.6,
+  0.42,
+  0.473
+ ],
+ "seat_height_m": 0.46,
+ "slots": [
+  "wood",
+  "cushion"
+ ],
+ "full_tris": 17244,
+ "web_tris": 17244,
+ "web_bytes": 841204,
+ "web_tex_px": 1024,
+ "web_draco": true,
+ "textures": [
+  "BEN-CSH-STR-160_Fabric066Oat_Color_2k.jpg",
+  "BEN-CSH-STR-160_Fabric066Oat_NormalGL_2k.jpg",
+  "BEN-CSH-STR-160_Fabric066Oat_Roughness_2k.jpg",
+  "BEN-CSH-STR-160_Wood068Oak_Color_2k.jpg",
+  "BEN-CSH-STR-160_Wood068Oak_NormalGL_2k.jpg",
+  "BEN-CSH-STR-160_Wood068Oak_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/warm_living.py, bench_cushion)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/BEN/BEN-CSH-STR-160/BEN-CSH-STR-160.blend",
+  "glb": "library/furniture/BEN/BEN-CSH-STR-160/BEN-CSH-STR-160.glb",
+  "web_glb": "library/furniture/BEN/BEN-CSH-STR-160/BEN-CSH-STR-160_web.glb",
+  "plan_svg": "library/furniture/BEN/BEN-CSH-STR-160/BEN-CSH-STR-160_plan.svg",
+  "ifc": "library/furniture/BEN/BEN-CSH-STR-160/BEN-CSH-STR-160.ifc",
+  "thumb": "library/furniture/BEN/BEN-CSH-STR-160/BEN-CSH-STR-160_thumb.png",
+  "textures": "library/furniture/BEN/BEN-CSH-STR-160/textures/"
+ },
+ "build_log": [
+  "   0.2s geometry ok dims=[1.6, 0.42, 0.473] faces=8946 slots=['wood', 'cushion']",
+  "   0.2s seat height 0.46",
+  "   1.3s blend + full glb ok, textures=6",
+  "   6.8s plan svg ok",
+  "   7.0s ifc ok",
+  " 163.6s thumbnail ok",
+  " 166.7s web glb 0.84 MB, tex 1024px q80, tris 17244, draco=True"
+ ]
+}

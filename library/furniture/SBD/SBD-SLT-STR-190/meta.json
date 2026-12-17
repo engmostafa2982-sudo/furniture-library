@@ -1,0 +1,53 @@
+{
+ "code": "SBD-SLT-STR-190",
+ "dims_m": [
+  1.9,
+  0.4755,
+  0.76
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "body",
+  "door",
+  "handle",
+  "legs"
+ ],
+ "full_tris": 9780,
+ "web_tris": 9780,
+ "web_bytes": 800176,
+ "web_tex_px": 1024,
+ "web_draco": true,
+ "textures": [
+  "SBD-SLT-STR-190_Leather029Cognac_Color_2k.jpg",
+  "SBD-SLT-STR-190_Leather029Cognac_NormalGL_2k.jpg",
+  "SBD-SLT-STR-190_Leather029Cognac_Roughness_2k.jpg",
+  "SBD-SLT-STR-190_Wood068Oak_Color_2k.jpg",
+  "SBD-SLT-STR-190_Wood068Oak_NormalGL_2k.jpg",
+  "SBD-SLT-STR-190_Wood068Oak_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/warm_living.py, sideboard_slat)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/SBD/SBD-SLT-STR-190/SBD-SLT-STR-190.blend",
+  "glb": "library/furniture/SBD/SBD-SLT-STR-190/SBD-SLT-STR-190.glb",
+  "web_glb": "library/furniture/SBD/SBD-SLT-STR-190/SBD-SLT-STR-190_web.glb",
+  "plan_svg": "library/furniture/SBD/SBD-SLT-STR-190/SBD-SLT-STR-190_plan.svg",
+  "ifc": "library/furniture/SBD/SBD-SLT-STR-190/SBD-SLT-STR-190.ifc",
+  "thumb": "library/furniture/SBD/SBD-SLT-STR-190/SBD-SLT-STR-190_thumb.png",
+  "textures": "library/furniture/SBD/SBD-SLT-STR-190/textures/"
+ },
+ "build_log": [
+  "   0.9s geometry ok dims=[1.9, 0.4755, 0.76] faces=4986 slots=['body', 'door', 'handle', 'legs']",
+  "   0.9s seat height None",
+  "   2.4s blend + full glb ok, textures=6",
+  "   8.0s plan svg ok",
+  "   8.2s ifc ok",
+  " 146.2s thumbnail ok",
+  " 151.3s web glb 0.80 MB, tex 1024px q80, tris 9780, draco=True"
+ ]
+}

@@ -1,0 +1,51 @@
+{
+ "code": "BKC-GRD-STR-160",
+ "dims_m": [
+  1.61,
+  0.35,
+  1.8
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "wood",
+  "stone"
+ ],
+ "full_tris": 1836,
+ "web_tris": 1836,
+ "web_bytes": 458220,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "BKC-GRD-STR-160_Travertine009Honed_Color_2k.jpg",
+  "BKC-GRD-STR-160_Travertine009Honed_NormalGL_2k.jpg",
+  "BKC-GRD-STR-160_Travertine009Honed_Roughness_2k.jpg",
+  "BKC-GRD-STR-160_Wood068Oak_Color_2k.jpg",
+  "BKC-GRD-STR-160_Wood068Oak_NormalGL_2k.jpg",
+  "BKC-GRD-STR-160_Wood068Oak_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/warm_living.py, shelving_grid)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/BKC/BKC-GRD-STR-160/BKC-GRD-STR-160.blend",
+  "glb": "library/furniture/BKC/BKC-GRD-STR-160/BKC-GRD-STR-160.glb",
+  "web_glb": "library/furniture/BKC/BKC-GRD-STR-160/BKC-GRD-STR-160_web.glb",
+  "plan_svg": "library/furniture/BKC/BKC-GRD-STR-160/BKC-GRD-STR-160_plan.svg",
+  "ifc": "library/furniture/BKC/BKC-GRD-STR-160/BKC-GRD-STR-160.ifc",
+  "thumb": "library/furniture/BKC/BKC-GRD-STR-160/BKC-GRD-STR-160_thumb.png",
+  "textures": "library/furniture/BKC/BKC-GRD-STR-160/textures/"
+ },
+ "build_log": [
+  "   0.1s geometry ok dims=[1.61, 0.35, 1.8] faces=918 slots=['wood', 'stone']",
+  "   0.1s seat height None",
+  "   1.0s blend + full glb ok, textures=6",
+  "   1.6s plan svg ok",
+  "   1.7s ifc ok",
+  " 153.7s thumbnail ok",
+  " 155.3s web glb 0.46 MB, tex 1024px q82, tris 1836, draco=False"
+ ]
+}

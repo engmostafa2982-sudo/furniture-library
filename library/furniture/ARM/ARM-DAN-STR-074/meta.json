@@ -1,0 +1,51 @@
+{
+ "code": "ARM-DAN-STR-074",
+ "dims_m": [
+  0.76,
+  0.7809,
+  0.8041
+ ],
+ "seat_height_m": 0.42,
+ "slots": [
+  "wood",
+  "cushion"
+ ],
+ "full_tris": 27172,
+ "web_tris": 27172,
+ "web_bytes": 874280,
+ "web_tex_px": 1024,
+ "web_draco": true,
+ "textures": [
+  "ARM-DAN-STR-074_Fabric066Oat_Color_2k.jpg",
+  "ARM-DAN-STR-074_Fabric066Oat_NormalGL_2k.jpg",
+  "ARM-DAN-STR-074_Fabric066Oat_Roughness_2k.jpg",
+  "ARM-DAN-STR-074_Wood068Oak_Color_2k.jpg",
+  "ARM-DAN-STR-074_Wood068Oak_NormalGL_2k.jpg",
+  "ARM-DAN-STR-074_Wood068Oak_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/warm_living.py, chair_oak_box)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/ARM/ARM-DAN-STR-074/ARM-DAN-STR-074.blend",
+  "glb": "library/furniture/ARM/ARM-DAN-STR-074/ARM-DAN-STR-074.glb",
+  "web_glb": "library/furniture/ARM/ARM-DAN-STR-074/ARM-DAN-STR-074_web.glb",
+  "plan_svg": "library/furniture/ARM/ARM-DAN-STR-074/ARM-DAN-STR-074_plan.svg",
+  "ifc": "library/furniture/ARM/ARM-DAN-STR-074/ARM-DAN-STR-074.ifc",
+  "thumb": "library/furniture/ARM/ARM-DAN-STR-074/ARM-DAN-STR-074_thumb.png",
+  "textures": "library/furniture/ARM/ARM-DAN-STR-074/textures/"
+ },
+ "build_log": [
+  "   0.2s geometry ok dims=[0.76, 0.7809, 0.8041] faces=14100 slots=['wood', 'cushion']",
+  "   0.2s seat height 0.42",
+  "   1.2s blend + full glb ok, textures=6",
+  "   7.8s plan svg ok",
+  "   8.1s ifc ok",
+  " 159.6s thumbnail ok",
+  " 163.0s web glb 0.87 MB, tex 1024px q80, tris 27172, draco=True"
+ ]
+}

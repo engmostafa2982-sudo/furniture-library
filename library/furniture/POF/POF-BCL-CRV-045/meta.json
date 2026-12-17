@@ -1,0 +1,51 @@
+{
+ "code": "POF-BCL-CRV-045",
+ "dims_m": [
+  0.4557,
+  0.4569,
+  0.44
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "fabric",
+  "legs"
+ ],
+ "full_tris": 6700,
+ "web_tris": 6700,
+ "web_bytes": 384488,
+ "web_tex_px": 512,
+ "web_draco": false,
+ "textures": [
+  "POF-BCL-CRV-045_Boucle001_Color_2k.jpg",
+  "POF-BCL-CRV-045_Boucle001_NormalGL_2k.jpg",
+  "POF-BCL-CRV-045_Boucle001_Roughness_2k.jpg",
+  "POF-BCL-CRV-045_Wood068Oak_Color_2k.jpg",
+  "POF-BCL-CRV-045_Wood068Oak_NormalGL_2k.jpg",
+  "POF-BCL-CRV-045_Wood068Oak_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/warm_living.py, pouf_platform)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/POF/POF-BCL-CRV-045/POF-BCL-CRV-045.blend",
+  "glb": "library/furniture/POF/POF-BCL-CRV-045/POF-BCL-CRV-045.glb",
+  "web_glb": "library/furniture/POF/POF-BCL-CRV-045/POF-BCL-CRV-045_web.glb",
+  "plan_svg": "library/furniture/POF/POF-BCL-CRV-045/POF-BCL-CRV-045_plan.svg",
+  "ifc": "library/furniture/POF/POF-BCL-CRV-045/POF-BCL-CRV-045.ifc",
+  "thumb": "library/furniture/POF/POF-BCL-CRV-045/POF-BCL-CRV-045_thumb.png",
+  "textures": "library/furniture/POF/POF-BCL-CRV-045/textures/"
+ },
+ "build_log": [
+  "   0.1s geometry ok dims=[0.4557, 0.4569, 0.44] faces=3386 slots=['fabric', 'legs']",
+  "   0.1s seat height None",
+  "   0.8s blend + full glb ok, textures=6",
+  "   2.4s plan svg ok",
+  "   2.5s ifc ok",
+  " 133.0s thumbnail ok",
+  " 135.3s web glb 0.38 MB, tex 512px q75, tris 6700, draco=False"
+ ]
+}
