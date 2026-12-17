@@ -1,0 +1,47 @@
+{
+ "code": "WPN-BOI-CLS-120",
+ "dims_m": [
+  1.2,
+  0.052,
+  2.6
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "panel"
+ ],
+ "full_tris": 544,
+ "web_tris": 544,
+ "web_bytes": 283364,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "WPN-BOI-CLS-120_PaintWhite001_Color_2k.jpg",
+  "WPN-BOI-CLS-120_PaintWhite001_NormalGL_2k.jpg",
+  "WPN-BOI-CLS-120_PaintWhite001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/entrance.py, boiserie_panel)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/architectural/WPN/WPN-BOI-CLS-120/WPN-BOI-CLS-120.blend",
+  "glb": "library/architectural/WPN/WPN-BOI-CLS-120/WPN-BOI-CLS-120.glb",
+  "web_glb": "library/architectural/WPN/WPN-BOI-CLS-120/WPN-BOI-CLS-120_web.glb",
+  "plan_svg": "library/architectural/WPN/WPN-BOI-CLS-120/WPN-BOI-CLS-120_plan.svg",
+  "ifc": "library/architectural/WPN/WPN-BOI-CLS-120/WPN-BOI-CLS-120.ifc",
+  "thumb": "library/architectural/WPN/WPN-BOI-CLS-120/WPN-BOI-CLS-120_thumb.png",
+  "textures": "library/architectural/WPN/WPN-BOI-CLS-120/textures/"
+ },
+ "build_log": [
+  "   0.1s geometry ok dims=[1.2, 0.052, 2.6] faces=292 slots=['panel']",
+  "   0.1s seat height None",
+  "   0.3s blend + full glb ok, textures=3",
+  "   0.6s plan svg ok",
+  "   0.7s ifc ok",
+  " 152.3s thumbnail ok",
+  " 152.4s web glb 0.28 MB, tex 1024px q82, tris 544, draco=False"
+ ]
+}

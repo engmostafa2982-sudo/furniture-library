@@ -1,0 +1,52 @@
+{
+ "code": "CST-TRN-CLS-045",
+ "dims_m": [
+  0.3573,
+  0.3573,
+  1.7952
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "wood",
+  "metal"
+ ],
+ "full_tris": 3888,
+ "web_tris": 3888,
+ "web_bytes": 648316,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "CST-TRN-CLS-045_Metal007Aged_Color_2k.jpg",
+  "CST-TRN-CLS-045_Metal007Aged_Metalness_2k.jpg",
+  "CST-TRN-CLS-045_Metal007Aged_NormalGL_2k.jpg",
+  "CST-TRN-CLS-045_Metal007Aged_Roughness_2k.jpg",
+  "CST-TRN-CLS-045_Wood066_Color_2k.jpg",
+  "CST-TRN-CLS-045_Wood066_NormalGL_2k.jpg",
+  "CST-TRN-CLS-045_Wood066_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/entrance.py, coat_stand)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/CST/CST-TRN-CLS-045/CST-TRN-CLS-045.blend",
+  "glb": "library/furniture/CST/CST-TRN-CLS-045/CST-TRN-CLS-045.glb",
+  "web_glb": "library/furniture/CST/CST-TRN-CLS-045/CST-TRN-CLS-045_web.glb",
+  "plan_svg": "library/furniture/CST/CST-TRN-CLS-045/CST-TRN-CLS-045_plan.svg",
+  "ifc": "library/furniture/CST/CST-TRN-CLS-045/CST-TRN-CLS-045.ifc",
+  "thumb": "library/furniture/CST/CST-TRN-CLS-045/CST-TRN-CLS-045_thumb.png",
+  "textures": "library/furniture/CST/CST-TRN-CLS-045/textures/"
+ },
+ "build_log": [
+  "   0.1s geometry ok dims=[0.3573, 0.3573, 1.7952] faces=2032 slots=['wood', 'metal']",
+  "   0.1s seat height None",
+  "   1.5s blend + full glb ok, textures=7",
+  "   3.9s plan svg ok",
+  "   4.2s ifc ok",
+  " 132.7s thumbnail ok",
+  " 134.7s web glb 0.65 MB, tex 1024px q82, tris 3888, draco=False"
+ ]
+}

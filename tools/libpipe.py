@@ -14,7 +14,8 @@ from bpy_extras import mesh_utils
 
 SLOTS = ["fabric", "cushion", "leather", "frame", "legs", "top", "body", "door", "drawer",
          "base", "metal", "glass", "marble", "stone", "wood", "panel", "handle", "bin",
-         "shade", "bulb", "rattan", "fill", "foliage", "pot", "soil", "bedding"]
+         "shade", "bulb", "rattan", "fill", "foliage", "pot", "soil", "bedding",
+         "ceramic", "art", "mirror", "candle", "front", "threshold"]
 SLOT_RE = re.compile(r"^(?P<code>[A-Z0-9\-]+)__(?P<slot>[a-z_]+)$")
 
 

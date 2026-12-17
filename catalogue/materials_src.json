@@ -838,5 +838,153 @@
    0.3,
    0.4
   ]
+ },
+ "MAT-STN-WHT-021": {
+  "type": "stone",
+  "subtype": "white marble, polished",
+  "name_en": "White marble, polished",
+  "name_ar": "رخام أبيض مصقول",
+  "src_dir": "_sources/ambientcg/Marble021/2K",
+  "acg_id": "Marble021",
+  "res": "2K",
+  "repeat_m": 1.2,
+  "tintable": false,
+  "bsdf": {},
+  "applies_to": [
+   "top",
+   "stone",
+   "base"
+  ],
+  "price_sar_m2": 1100,
+  "price_est": true
+ },
+ "MAT-STN-BLK-016": {
+  "type": "stone",
+  "subtype": "black marble with white veining, polished",
+  "name_en": "Black marble (Nero type), polished",
+  "name_ar": "رخام أسود بعروق بيضاء (نوع نيرو) مصقول",
+  "src_dir": "_sources/ambientcg/Marble016/2K",
+  "acg_id": "Marble016",
+  "res": "2K",
+  "repeat_m": 1.2,
+  "tintable": false,
+  "bsdf": {},
+  "applies_to": [
+   "top",
+   "stone",
+   "base"
+  ],
+  "price_sar_m2": 1300,
+  "price_est": true
+ },
+ "MAT-FAB-NVY-084": {
+  "type": "fabric",
+  "subtype": "short-pile microfibre (velvet look)",
+  "name_en": "Velvet-look microfibre upholstery, deep navy",
+  "name_ar": "قماش تنجيد ميكروفايبر بمظهر المخمل، كحلي غامق",
+  "src_dir": "_sources/derived/Fabric084Navy/2K",
+  "acg_id": "Fabric084",
+  "res": "2K",
+  "repeat_m": 0.4,
+  "tintable": true,
+  "bsdf": {
+   "Sheen Weight": 0.25
+  },
+  "applies_to": [
+   "fabric",
+   "cushion",
+   "seat"
+  ],
+  "price_sar_m2": 140,
+  "price_est": true,
+  "derived": "Fabric084Navy"
+ },
+ "MAT-FAB-EMR-084": {
+  "type": "fabric",
+  "subtype": "short-pile microfibre (velvet look)",
+  "name_en": "Velvet-look microfibre upholstery, emerald",
+  "name_ar": "قماش تنجيد ميكروفايبر بمظهر المخمل، أخضر زمردي",
+  "src_dir": "_sources/derived/Fabric084Emerald/2K",
+  "acg_id": "Fabric084",
+  "res": "2K",
+  "repeat_m": 0.4,
+  "tintable": true,
+  "bsdf": {
+   "Sheen Weight": 0.25
+  },
+  "applies_to": [
+   "fabric",
+   "cushion",
+   "seat"
+  ],
+  "price_sar_m2": 140,
+  "price_est": true,
+  "derived": "Fabric084Emerald"
+ },
+ "MAT-TEX-RUN-001": {
+  "type": "textile",
+  "subtype": "cut-pile wool runner, classic border",
+  "name_en": "Classic bordered wool runner design, ivory and navy (0.8 x 2.5 m)",
+  "name_ar": "تصميم سجادة ممر صوف بإطار كلاسيكي، عاجي وكحلي (0.8 × 2.5 م)",
+  "src_dir": "_sources/owned/ClassicRunner001/2K",
+  "acg_id": null,
+  "owned_id": "ClassicRunner001",
+  "res": "2K",
+  "repeat_m": 2.5,
+  "tintable": false,
+  "bsdf": {},
+  "applies_to": [
+   "fabric"
+  ],
+  "price_sar_m2": 0,
+  "price_est": true,
+  "repeat_xy": [
+   0.8,
+   2.5
+  ]
+ },
+ "MAT-TEX-MED-001": {
+  "type": "textile",
+  "subtype": "cut-pile wool round rug, medallion",
+  "name_en": "Round medallion wool rug design, navy and ivory (diameter 2.0 m)",
+  "name_ar": "تصميم سجادة صوف دائرية بميدالية وسطية، كحلي وعاجي (قطر 2.0 م)",
+  "src_dir": "_sources/owned/MedallionRound001/2K",
+  "acg_id": null,
+  "owned_id": "MedallionRound001",
+  "res": "2K",
+  "repeat_m": 2.0,
+  "tintable": false,
+  "bsdf": {},
+  "applies_to": [
+   "fabric"
+  ],
+  "price_sar_m2": 0,
+  "price_est": true,
+  "repeat_xy": [
+   2.0,
+   2.0
+  ]
+ },
+ "MAT-TEX-COI-001": {
+  "type": "textile",
+  "subtype": "natural coir bristle door mat",
+  "name_en": "Natural coir door mat design on PVC backing (0.6 x 0.9 m)",
+  "name_ar": "تصميم دواسة باب من ألياف جوز الهند على قاعدة PVC (0.6 × 0.9 م)",
+  "src_dir": "_sources/owned/CoirMat001/2K",
+  "acg_id": null,
+  "owned_id": "CoirMat001",
+  "res": "2K",
+  "repeat_m": 0.9,
+  "tintable": false,
+  "bsdf": {},
+  "applies_to": [
+   "fabric"
+  ],
+  "price_sar_m2": 0,
+  "price_est": true,
+  "repeat_xy": [
+   0.6,
+   0.9
+  ]
  }
 }

@@ -1,0 +1,56 @@
+{
+ "code": "PND-HAL-CLS-045",
+ "dims_m": [
+  0.45,
+  0.45,
+  1.25
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "metal",
+  "glass",
+  "bulb"
+ ],
+ "full_tris": 4372,
+ "web_tris": 4372,
+ "web_bytes": 415740,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "PND-HAL-CLS-045_BulbWarm001_Color_2k.jpg",
+  "PND-HAL-CLS-045_BulbWarm001_NormalGL_2k.jpg",
+  "PND-HAL-CLS-045_BulbWarm001_Roughness_2k.jpg",
+  "PND-HAL-CLS-045_GlassClear001_Color_2k.jpg",
+  "PND-HAL-CLS-045_GlassClear001_NormalGL_2k.jpg",
+  "PND-HAL-CLS-045_GlassClear001_Roughness_2k.jpg",
+  "PND-HAL-CLS-045_Metal007Aged_Color_2k.jpg",
+  "PND-HAL-CLS-045_Metal007Aged_Metalness_2k.jpg",
+  "PND-HAL-CLS-045_Metal007Aged_NormalGL_2k.jpg",
+  "PND-HAL-CLS-045_Metal007Aged_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/entrance.py, lantern_hall)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/lighting/PND/PND-HAL-CLS-045/PND-HAL-CLS-045.blend",
+  "glb": "library/lighting/PND/PND-HAL-CLS-045/PND-HAL-CLS-045.glb",
+  "web_glb": "library/lighting/PND/PND-HAL-CLS-045/PND-HAL-CLS-045_web.glb",
+  "plan_svg": "library/lighting/PND/PND-HAL-CLS-045/PND-HAL-CLS-045_plan.svg",
+  "ifc": "library/lighting/PND/PND-HAL-CLS-045/PND-HAL-CLS-045.ifc",
+  "thumb": "library/lighting/PND/PND-HAL-CLS-045/PND-HAL-CLS-045_thumb.png",
+  "textures": "library/lighting/PND/PND-HAL-CLS-045/textures/"
+ },
+ "build_log": [
+  "   0.6s geometry ok dims=[0.45, 0.45, 1.25] faces=2188 slots=['metal', 'glass', 'bulb']",
+  "   0.6s seat height None",
+  "   2.6s blend + full glb ok, textures=10",
+  "   8.2s plan svg ok",
+  "   8.8s ifc ok",
+  " 444.0s thumbnail ok",
+  " 446.3s web glb 0.42 MB, tex 1024px q82, tris 4372, draco=False"
+ ]
+}

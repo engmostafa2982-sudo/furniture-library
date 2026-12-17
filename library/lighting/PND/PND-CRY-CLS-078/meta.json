@@ -1,0 +1,53 @@
+{
+ "code": "PND-CRY-CLS-078",
+ "dims_m": [
+  0.7804,
+  0.7855,
+  1.0406
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "metal",
+  "glass"
+ ],
+ "full_tris": 29301,
+ "web_tris": 29301,
+ "web_bytes": 549012,
+ "web_tex_px": 1024,
+ "web_draco": true,
+ "textures": [
+  "PND-CRY-CLS-078_Chandelier_03_arm_2k.jpg",
+  "PND-CRY-CLS-078_Chandelier_03_diff_2k.jpg",
+  "PND-CRY-CLS-078_Chandelier_03_nor_gl_2k.jpg",
+  "PND-CRY-CLS-078_GlassClear001_Color_2k.jpg",
+  "PND-CRY-CLS-078_GlassClear001_NormalGL_2k.jpg",
+  "PND-CRY-CLS-078_GlassClear001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Poly Haven: Chandelier 03 (Chandelier_03)",
+  "licence": "CC0 1.0 Universal (public domain dedication)",
+  "licence_url": "https://polyhaven.com/license",
+  "source_url": "https://polyhaven.com/a/Chandelier_03",
+  "author": "Kirill Sannikov"
+ },
+ "files": {
+  "blend": "library/lighting/PND/PND-CRY-CLS-078/PND-CRY-CLS-078.blend",
+  "glb": "library/lighting/PND/PND-CRY-CLS-078/PND-CRY-CLS-078.glb",
+  "web_glb": "library/lighting/PND/PND-CRY-CLS-078/PND-CRY-CLS-078_web.glb",
+  "plan_svg": "library/lighting/PND/PND-CRY-CLS-078/PND-CRY-CLS-078_plan.svg",
+  "ifc": "library/lighting/PND/PND-CRY-CLS-078/PND-CRY-CLS-078.ifc",
+  "thumb": "library/lighting/PND/PND-CRY-CLS-078/PND-CRY-CLS-078_thumb.png",
+  "textures": "library/lighting/PND/PND-CRY-CLS-078/textures/"
+ },
+ "build_log": [
+  "slot glass: library material MAT-GLS-CLR-001",
+  "   2.7s geometry ok dims=[0.7804, 0.7855, 1.0406] faces=29301 slots=['metal', 'glass']",
+  "   2.8s seat height None",
+  "   3.4s blend + full glb ok, textures=6",
+  "  38.3s plan svg ok",
+  "  39.1s ifc ok",
+  " 374.3s thumbnail ok",
+  " 378.0s web glb 0.55 MB, tex 1024px q80, tris 29301, draco=True"
+ ]
+}

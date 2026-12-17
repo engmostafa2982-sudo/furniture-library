@@ -6,7 +6,7 @@ Every asset below is cleared for commercial use in client deliverables (rendered
 
 | Code | Status | Source | Author | Licence | Source URL |
 |---|---|---|---|---|---|
-| SOF-3-STR-230 | needs_review | Procedural (this library, tools/procedural/sofa_straight.py) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| SOF-3-STR-230 | needs_review | Procedural (this library, tools/procedural/sofa_straight.py, build) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
 | SOF-2-CLS-157 | approved | Poly Haven: Sofa 01 (Sofa_01) | Kirill Sannikov | CC0 1.0 Universal (public domain dedication) | https://polyhaven.com/a/Sofa_01 |
 | ARM-STD-CLS-085 | approved | Poly Haven: Arm Chair 01 (ArmChair_01) | Kirill Sannikov | CC0 1.0 Universal (public domain dedication) | https://polyhaven.com/a/ArmChair_01 |
 | ARM-LNG-STR-082 | needs_review | Poly Haven: Modern Arm Chair 01 (modern_arm_chair_01) | Vibrant Nordic | CC0 1.0 Universal (public domain dedication) | https://polyhaven.com/a/modern_arm_chair_01 |
@@ -32,7 +32,7 @@ Every asset below is cleared for commercial use in client deliverables (rendered
 | WSC-ARC-ARB-016 | needs_review | Procedural (this library, tools/procedural/arabic.py, wall_sconce) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
 | RUG-SAD-ARB-200 | approved | Procedural (this library, tools/procedural/arabic.py, rug) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
 | CUS-FLR-ARB-060 | approved | Procedural (this library, tools/procedural/arabic.py, floor_cushion) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
-| CUR-WAV-STR-140 | needs_review | Procedural (this library, tools/procedural/arabic.py, curtain) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| CUR-WAV-STR-140 | approved | Procedural (this library, tools/procedural/drape.py, curtain) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
 | DEC-MBK-ARB-015 | approved | Procedural (this library, tools/procedural/arabic.py, mabkhara) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
 | DEC-DLH-ARB-022 | approved | Procedural (this library, tools/procedural/arabic.py, dallah) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
 | ART-GEO-ARB-090 | approved | Procedural (this library, tools/procedural/arabic.py, wall_art) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
@@ -176,6 +176,46 @@ Every asset below is cleared for commercial use in client deliverables (rendered
 | DEC-BLK-STR-035 | approved | Procedural (this library, tools/procedural/kids.py, stacking_blocks) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
 | DEC-RNB-CRV-034 | approved | Procedural (this library, tools/procedural/kids.py, stacking_rainbow) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
 | DEC-DUK-CRV-030 | approved | Poly Haven: Rubber Duck Toy (rubber_duck_toy) | Plat251 | CC0 1.0 Universal (public domain dedication) | https://polyhaven.com/a/rubber_duck_toy |
+| CNS-FLT-CLS-140 | approved | Procedural (this library, tools/procedural/entrance.py, console_fluted) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| CNW-FLT-CLS-100 | approved | Procedural (this library, tools/procedural/entrance.py, console_floating) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| BEN-TUF-CLS-120 | approved | Procedural (this library, tools/procedural/entrance.py, bench_tufted) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| BEN-SHO-CLS-100 | approved | Procedural (this library, tools/procedural/entrance.py, bench_shoe) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| SHC-PNL-CLS-090 | approved | Procedural (this library, tools/procedural/entrance.py, shoe_cabinet_panel) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| SHC-TLT-CLS-080 | approved | Procedural (this library, tools/procedural/entrance.py, shoe_cabinet_tilt) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| SBD-PNL-CLS-160 | approved | Procedural (this library, tools/procedural/entrance.py, hall_cabinet) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| HTR-BEN-CLS-100 | approved | Procedural (this library, tools/procedural/entrance.py, hall_tree) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| CST-TRN-CLS-045 | approved | Procedural (this library, tools/procedural/entrance.py, coat_stand) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| POF-DRM-CRV-045 | needs_review | Procedural (this library, tools/procedural/entrance.py, pouf_drum) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| PLN-MRB-CLS-032 | approved | Procedural (this library, tools/procedural/entrance.py, pedestal_column) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| CNS-CRV-CLS-154 | needs_review | Poly Haven: Classic Console 01 (ClassicConsole_01) | Kirill Sannikov | CC0 1.0 Universal (public domain dedication) | https://polyhaven.com/a/ClassicConsole_01 |
+| ARM-CRV-CLS-067 | approved | Poly Haven: Green Chair 01 (GreenChair_01) | Kirill Sannikov | CC0 1.0 Universal (public domain dedication) | https://polyhaven.com/a/GreenChair_01 |
+| FTB-RND-CLS-106 | approved | Poly Haven: Round Wooden Table 01 (round_wooden_table_01) | Ulan Cabanilla | CC0 1.0 Universal (public domain dedication) | https://polyhaven.com/a/round_wooden_table_01 |
+| CLK-GRF-CLS-063 | approved | Poly Haven: Vintage Grandfather Clock 01 (vintage_grandfather_clock_01) | Yann Kervran, James Ray Cock | CC0 1.0 Universal (public domain dedication) | https://polyhaven.com/a/vintage_grandfather_clock_01 |
+| PND-CHD-CLS-075 | approved | Poly Haven: Chandelier 01 (Chandelier_01) | Kirill Sannikov | CC0 1.0 Universal (public domain dedication) | https://polyhaven.com/a/Chandelier_01 |
+| PND-CRY-CLS-078 | approved | Poly Haven: Chandelier 03 (Chandelier_03) | Kirill Sannikov | CC0 1.0 Universal (public domain dedication) | https://polyhaven.com/a/Chandelier_03 |
+| PND-HAL-CLS-045 | approved | Procedural (this library, tools/procedural/entrance.py, lantern_hall) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| WSC-SHD-CLS-018 | approved | Procedural (this library, tools/procedural/entrance.py, sconce_shade) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| WSC-CND-CLS-038 | approved | Procedural (this library, tools/procedural/entrance.py, sconce_candle) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| TLP-JAR-CLS-042 | approved | Procedural (this library, tools/procedural/entrance.py, lamp_ginger_jar) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| FLP-COL-CLS-046 | approved | Procedural (this library, tools/procedural/entrance.py, floor_lamp_column) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| MIR-ARC-CLS-090 | approved | Procedural (this library, tools/procedural/entrance.py, mirror_arch) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| MIR-RND-CLS-080 | approved | Procedural (this library, tools/procedural/entrance.py, mirror_round_moulded) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| MIR-FLR-CLS-080 | approved | Procedural (this library, tools/procedural/entrance.py, mirror_leaner) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| VAS-AMP-CRV-034 | approved | Procedural (this library, tools/procedural/entrance.py, vase_amphora) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| VAS-CER-CRV-026 | approved | Poly Haven: Antique Ceramic Vase 01 (antique_ceramic_vase_01) | James Ray Cock | CC0 1.0 Universal (public domain dedication) | https://polyhaven.com/a/antique_ceramic_vase_01 |
+| CDL-BRS-CRV-030 | approved | Procedural (this library, tools/procedural/entrance.py, candlesticks) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| BWL-BRS-CRV-030 | approved | Procedural (this library, tools/procedural/entrance.py, bowl_footed_brass) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| UMB-BRS-CRV-025 | approved | Procedural (this library, tools/procedural/entrance.py, umbrella_stand) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| ART-FRM-CLS-066 | approved | Poly Haven: Fancy Picture Frame 02 (fancy_picture_frame_02) | Rob Tuytel, Rico Cilliers | CC0 1.0 Universal (public domain dedication) | https://polyhaven.com/a/fancy_picture_frame_02 |
+| CLK-MNT-CLS-034 | approved | Poly Haven: Mantel Clock 01 (mantel_clock_01) | Yann Kervran, Rico Cilliers | CC0 1.0 Universal (public domain dedication) | https://polyhaven.com/a/mantel_clock_01 |
+| RUG-RUN-CLS-250 | approved | Procedural (this library, tools/procedural/bedroom.py, rug_plain) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| RUG-MED-CRV-200 | approved | Procedural (this library, tools/procedural/bedroom.py, rug_round) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| RUG-COI-STR-090 | approved | Procedural (this library, tools/procedural/bedroom.py, rug_plain) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| DOR-PNL-CLS-090 | approved | Procedural (this library, tools/procedural/entrance.py, door_panel) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| DOR-DBL-CLS-180 | approved | Procedural (this library, tools/procedural/entrance.py, door_double) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| WPN-BOI-CLS-120 | approved | Procedural (this library, tools/procedural/entrance.py, boiserie_panel) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| CRN-COV-CLS-240 | approved | Procedural (this library, tools/procedural/entrance.py, cornice) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| SKR-TOR-CLS-240 | approved | Procedural (this library, tools/procedural/entrance.py, skirting) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
 
 ## Materials and textures
 
@@ -219,6 +259,13 @@ Every asset below is cleared for commercial use in client deliverables (rendered
 | MAT-ART-KID-001 | Made for this library (tools/make_owned_textures.py, KidsPrint001) | Owned (made for this library) | made in this library |
 | MAT-ART-KID-002 | Made for this library (tools/make_owned_textures.py, KidsPrint002) | Owned (made for this library) | made in this library |
 | MAT-ART-KID-003 | Made for this library (tools/make_owned_textures.py, KidsPrint003) | Owned (made for this library) | made in this library |
+| MAT-STN-WHT-021 | ambientCG Marble021 | CC0 1.0 | https://ambientcg.com/view?id=Marble021 |
+| MAT-STN-BLK-016 | ambientCG Marble016 | CC0 1.0 | https://ambientcg.com/view?id=Marble016 |
+| MAT-FAB-NVY-084 | ambientCG Fabric084 (adjusted: colour re-centred to deep navy sRGB (26,33,56), contrast x0.9; normal map flattened to 30% (smooth velvet pile)) | CC0 1.0 | https://ambientcg.com/view?id=Fabric084 |
+| MAT-FAB-EMR-084 | ambientCG Fabric084 (adjusted: colour re-centred to emerald sRGB (34,82,66), contrast x0.9; normal map flattened to 30% (smooth velvet pile)) | CC0 1.0 | https://ambientcg.com/view?id=Fabric084 |
+| MAT-TEX-RUN-001 | Made for this library (tools/make_owned_textures.py, ClassicRunner001) | Owned (made for this library) | made in this library |
+| MAT-TEX-MED-001 | Made for this library (tools/make_owned_textures.py, MedallionRound001) | Owned (made for this library) | made in this library |
+| MAT-TEX-COI-001 | Made for this library (tools/make_owned_textures.py, CoirMat001) | Owned (made for this library) | made in this library |
 | (room renders only) | Poly Haven HDRI kloofendal_48d_partly_cloudy_puresky | CC0 1.0 | https://polyhaven.com/a/kloofendal_48d_partly_cloudy_puresky |
 
 ## Licence texts

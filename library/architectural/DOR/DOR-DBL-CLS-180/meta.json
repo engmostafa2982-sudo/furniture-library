@@ -1,0 +1,58 @@
+{
+ "code": "DOR-DBL-CLS-180",
+ "dims_m": [
+  2.24,
+  0.32,
+  3.03
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "door",
+  "handle",
+  "threshold",
+  "frame"
+ ],
+ "full_tris": 2840,
+ "web_tris": 2840,
+ "web_bytes": 905480,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "DOR-DBL-CLS-180_Marble016_Color_2k.jpg",
+  "DOR-DBL-CLS-180_Marble016_NormalGL_2k.jpg",
+  "DOR-DBL-CLS-180_Marble016_Roughness_2k.jpg",
+  "DOR-DBL-CLS-180_Metal007Aged_Color_2k.jpg",
+  "DOR-DBL-CLS-180_Metal007Aged_Metalness_2k.jpg",
+  "DOR-DBL-CLS-180_Metal007Aged_NormalGL_2k.jpg",
+  "DOR-DBL-CLS-180_Metal007Aged_Roughness_2k.jpg",
+  "DOR-DBL-CLS-180_Wood066_Color_2k.jpg",
+  "DOR-DBL-CLS-180_Wood066_NormalGL_2k.jpg",
+  "DOR-DBL-CLS-180_Wood066_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/entrance.py, door_double)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/architectural/DOR/DOR-DBL-CLS-180/DOR-DBL-CLS-180.blend",
+  "glb": "library/architectural/DOR/DOR-DBL-CLS-180/DOR-DBL-CLS-180.glb",
+  "web_glb": "library/architectural/DOR/DOR-DBL-CLS-180/DOR-DBL-CLS-180_web.glb",
+  "plan_svg": "library/architectural/DOR/DOR-DBL-CLS-180/DOR-DBL-CLS-180_plan.svg",
+  "ifc": "library/architectural/DOR/DOR-DBL-CLS-180/DOR-DBL-CLS-180.ifc",
+  "thumb": "library/architectural/DOR/DOR-DBL-CLS-180/DOR-DBL-CLS-180_thumb.png",
+  "textures": "library/architectural/DOR/DOR-DBL-CLS-180/textures/"
+ },
+ "build_log": [
+  "cleanup: 48 degenerate faces dissolved",
+  "   0.2s geometry ok dims=[2.24, 0.32, 3.03] faces=1484 slots=['door', 'handle', 'threshold', 'frame']",
+  "   0.2s seat height None",
+  "   2.9s blend + full glb ok, textures=10",
+  "   4.3s plan svg ok",
+  "   4.5s ifc ok",
+  " 167.8s thumbnail ok",
+  " 171.3s web glb 0.91 MB, tex 1024px q82, tris 2840, draco=False"
+ ]
+}

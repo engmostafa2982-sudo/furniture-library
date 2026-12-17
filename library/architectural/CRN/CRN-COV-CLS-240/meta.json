@@ -1,0 +1,47 @@
+{
+ "code": "CRN-COV-CLS-240",
+ "dims_m": [
+  2.4,
+  0.12,
+  0.142
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "panel"
+ ],
+ "full_tris": 64,
+ "web_tris": 64,
+ "web_bytes": 260628,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "CRN-COV-CLS-240_PaintWhite001_Color_2k.jpg",
+  "CRN-COV-CLS-240_PaintWhite001_NormalGL_2k.jpg",
+  "CRN-COV-CLS-240_PaintWhite001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/entrance.py, cornice)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/architectural/CRN/CRN-COV-CLS-240/CRN-COV-CLS-240.blend",
+  "glb": "library/architectural/CRN/CRN-COV-CLS-240/CRN-COV-CLS-240.glb",
+  "web_glb": "library/architectural/CRN/CRN-COV-CLS-240/CRN-COV-CLS-240_web.glb",
+  "plan_svg": "library/architectural/CRN/CRN-COV-CLS-240/CRN-COV-CLS-240_plan.svg",
+  "ifc": "library/architectural/CRN/CRN-COV-CLS-240/CRN-COV-CLS-240.ifc",
+  "thumb": "library/architectural/CRN/CRN-COV-CLS-240/CRN-COV-CLS-240_thumb.png",
+  "textures": "library/architectural/CRN/CRN-COV-CLS-240/textures/"
+ },
+ "build_log": [
+  "   0.1s geometry ok dims=[2.4, 0.12, 0.142] faces=47 slots=['panel']",
+  "   0.1s seat height None",
+  "   0.2s blend + full glb ok, textures=3",
+  "   0.3s plan svg ok",
+  "   0.4s ifc ok",
+  " 122.3s thumbnail ok",
+  " 122.4s web glb 0.26 MB, tex 1024px q82, tris 64, draco=False"
+ ]
+}

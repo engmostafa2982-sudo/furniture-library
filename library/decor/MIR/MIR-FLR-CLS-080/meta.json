@@ -1,0 +1,51 @@
+{
+ "code": "MIR-FLR-CLS-080",
+ "dims_m": [
+  0.8,
+  0.2738,
+  1.8893
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "frame",
+  "mirror"
+ ],
+ "full_tris": 216,
+ "web_tris": 216,
+ "web_bytes": 281308,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "MIR-FLR-CLS-080_Mirror001_Color_2k.jpg",
+  "MIR-FLR-CLS-080_Mirror001_NormalGL_2k.jpg",
+  "MIR-FLR-CLS-080_Mirror001_Roughness_2k.jpg",
+  "MIR-FLR-CLS-080_PaintWhite001_Color_2k.jpg",
+  "MIR-FLR-CLS-080_PaintWhite001_NormalGL_2k.jpg",
+  "MIR-FLR-CLS-080_PaintWhite001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/entrance.py, mirror_leaner)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/decor/MIR/MIR-FLR-CLS-080/MIR-FLR-CLS-080.blend",
+  "glb": "library/decor/MIR/MIR-FLR-CLS-080/MIR-FLR-CLS-080.glb",
+  "web_glb": "library/decor/MIR/MIR-FLR-CLS-080/MIR-FLR-CLS-080_web.glb",
+  "plan_svg": "library/decor/MIR/MIR-FLR-CLS-080/MIR-FLR-CLS-080_plan.svg",
+  "ifc": "library/decor/MIR/MIR-FLR-CLS-080/MIR-FLR-CLS-080.ifc",
+  "thumb": "library/decor/MIR/MIR-FLR-CLS-080/MIR-FLR-CLS-080_thumb.png",
+  "textures": "library/decor/MIR/MIR-FLR-CLS-080/textures/"
+ },
+ "build_log": [
+  "   0.1s geometry ok dims=[0.8, 0.2738, 1.8893] faces=128 slots=['frame', 'mirror']",
+  "   0.1s seat height None",
+  "   0.4s blend + full glb ok, textures=6",
+  "   0.5s plan svg ok",
+  "   0.7s ifc ok",
+  " 154.4s thumbnail ok",
+  " 154.6s web glb 0.28 MB, tex 1024px q82, tris 216, draco=False"
+ ]
+}

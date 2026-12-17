@@ -1,0 +1,52 @@
+{
+ "code": "CDL-BRS-CRV-030",
+ "dims_m": [
+  0.232,
+  0.092,
+  0.515
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "metal",
+  "candle"
+ ],
+ "full_tris": 3320,
+ "web_tris": 3320,
+ "web_bytes": 408724,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "CDL-BRS-CRV-030_Metal007Aged_Color_2k.jpg",
+  "CDL-BRS-CRV-030_Metal007Aged_Metalness_2k.jpg",
+  "CDL-BRS-CRV-030_Metal007Aged_NormalGL_2k.jpg",
+  "CDL-BRS-CRV-030_Metal007Aged_Roughness_2k.jpg",
+  "CDL-BRS-CRV-030_Porcelain001_Color_2k.jpg",
+  "CDL-BRS-CRV-030_Porcelain001_NormalGL_2k.jpg",
+  "CDL-BRS-CRV-030_Porcelain001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/entrance.py, candlesticks)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/decor/CDL/CDL-BRS-CRV-030/CDL-BRS-CRV-030.blend",
+  "glb": "library/decor/CDL/CDL-BRS-CRV-030/CDL-BRS-CRV-030.glb",
+  "web_glb": "library/decor/CDL/CDL-BRS-CRV-030/CDL-BRS-CRV-030_web.glb",
+  "plan_svg": "library/decor/CDL/CDL-BRS-CRV-030/CDL-BRS-CRV-030_plan.svg",
+  "ifc": "library/decor/CDL/CDL-BRS-CRV-030/CDL-BRS-CRV-030.ifc",
+  "thumb": "library/decor/CDL/CDL-BRS-CRV-030/CDL-BRS-CRV-030_thumb.png",
+  "textures": "library/decor/CDL/CDL-BRS-CRV-030/textures/"
+ },
+ "build_log": [
+  "   0.1s geometry ok dims=[0.232, 0.092, 0.515] faces=1812 slots=['metal', 'candle']",
+  "   0.1s seat height None",
+  "   1.6s blend + full glb ok, textures=7",
+  "   3.6s plan svg ok",
+  "   3.8s ifc ok",
+  " 136.3s thumbnail ok",
+  " 137.9s web glb 0.41 MB, tex 1024px q82, tris 3320, draco=False"
+ ]
+}

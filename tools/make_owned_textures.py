@@ -341,3 +341,81 @@ for k, (cxm, hgt_, c) in enumerate(((180, 420, (150, 160, 170)), (420, 360, (120
 moon = (np.hypot(xx - 430, yy - 640) < 55) & ~(np.hypot(xx - 452, yy - 655) < 50)
 col[moon] = (238, 224, 186)
 save_print("KidsPrint003", col, paper(H, W, 63), "original print: three mountains under a crescent moon, muted palette, 300 x 400 mm")
+
+# ================================================================ batch 06 (entrance, modern classic)
+def _pile(H, W, seed, tuft=3):
+    """Cut-pile wool: per-tuft tone + fine fibre noise (not periodic)."""
+    r_ = np.random.default_rng(seed)
+    tuftn = r_.normal(0, 1, (H // tuft + 1, W // tuft + 1))
+    yy_, xx_ = np.mgrid[0:H, 0:W]
+    t = tuftn[yy_ // tuft, xx_ // tuft]; f = r_.normal(0, 1, (H, W))
+    cl = np.asarray(Image.fromarray(r_.normal(0, 1, (H // 120 + 2, W // 120 + 2)).astype(np.float32), mode="F")
+                    .resize((W, H), Image.BICUBIC))
+    return t, f, cl
+
+
+# ---------------------------------------------------------------- classic bordered runner, 0.8 x 2.5 m
+W, H = 800, 2500
+yy, xx = np.mgrid[0:H, 0:W]
+IVORY, NAVY, GOLD, STONE = np.array((222, 212, 190)), np.array((44, 52, 78)), np.array((178, 146, 88)), np.array((204, 192, 168))
+d = np.minimum(np.minimum(xx, W - 1 - xx), np.minimum(yy, H - 1 - yy))
+col = np.zeros((H, W, 3)) + IVORY
+# field trellis: tone-on-tone quatrefoil lattice, 100 mm pitch
+u = ((xx - W / 2) % 100) / 100 - 0.5; v = ((yy - H / 2) % 100) / 100 - 0.5
+quat = np.minimum(np.hypot(np.abs(u) - 0.25, v), np.hypot(u, np.abs(v) - 0.25))
+col[(np.abs(quat - 0.18) < 0.025) & (d > 150)] = STONE
+col[(d >= 30) & (d < 130)] = NAVY                           # main border
+col[((d >= 42) & (d < 48)) | ((d >= 112) & (d < 118))] = GOLD   # guard lines inside the border
+# border motif: small gold diamonds along the border centre line
+along = np.where((xx >= 30) & (xx < W - 30) & ((yy < 130) | (yy >= H - 130)), xx, yy)
+across = d - 80
+dia = (np.abs(((along % 60) - 30)) + np.abs(across) * 1.4) < 16
+col[(d >= 55) & (d < 105) & dia] = GOLD
+col[(d >= 140) & (d < 146)] = NAVY                          # thin inner frame line
+tn, fb, cl = _pile(H, W, 64)
+shade = 1 + 0.035 * tn + 0.03 * fb.clip(-2, 2) + 0.010 * cl
+save("ClassicRunner001", {"Color": col * shade[..., None], "NormalGL": normal_from(0.25 * tn + 0.2 * fb, 0.8),
+                          "Roughness": (0.95 + 0.02 * fb.clip(-1, 1)) * 255},
+     {"dimX_cm": 80, "dimY_cm": 250, "desc": "cut-pile wool runner, ivory field with tone-on-tone quatrefoil trellis, navy border with gold guard lines and diamonds, 0.8 x 2.5 m, mapped once"})
+
+# ---------------------------------------------------------------- round medallion rug, diameter 2.0 m
+N = 2000
+yy, xx = np.mgrid[0:N, 0:N]
+r = np.hypot(xx - N / 2, yy - N / 2); th = np.arctan2(yy - N / 2, xx - N / 2)
+col = np.zeros((N, N, 3)) + NAVY
+rose = 330 * (1 + 0.16 * np.cos(8 * th))                  # eight-lobed central medallion
+col[r < rose] = IVORY
+col[(r < rose) & (r > rose - 14)] = GOLD
+inner = 150 * (1 + 0.22 * np.cos(8 * th + np.pi / 8))
+col[r < inner] = NAVY; col[r < inner * 0.55] = GOLD
+col[(np.abs(r - 560) < 4)] = GOLD                           # field ring line
+for k in range(16):                                         # small ivory leaves around the field ring
+    a = k * np.pi / 8
+    lx, ly = N / 2 + 560 * np.cos(a), N / 2 + 560 * np.sin(a)
+    q = ((xx - lx) * np.cos(a) + (yy - ly) * np.sin(a)) / 46, (-(xx - lx) * np.sin(a) + (yy - ly) * np.cos(a)) / 18
+    col[(q[0] ** 2 + q[1] ** 2) < 1] = IVORY
+col[(r >= 880) & (r < 975)] = IVORY                         # border band
+col[((r >= 892) & (r < 898)) | ((r >= 957) & (r < 963))] = GOLD
+lobe = (np.abs(((th / np.pi * 36) % 2) - 1) + np.abs(r - 927.5) / 22) < 0.75
+col[(r >= 905) & (r < 950) & lobe] = NAVY
+col[r >= 975] = NAVY                                        # binding (outside the rug is trimmed)
+tn, fb, cl = _pile(N, N, 65)
+shade = 1 + 0.035 * tn + 0.03 * fb.clip(-2, 2) + 0.010 * cl
+save("MedallionRound001", {"Color": col * shade[..., None], "NormalGL": normal_from(0.25 * tn + 0.2 * fb, 0.8),
+                           "Roughness": (0.95 + 0.02 * fb.clip(-1, 1)) * 255},
+     {"dimX_cm": 200, "dimY_cm": 200, "desc": "cut-pile wool round rug, navy field, ivory eight-lobed medallion with gold outline, leaf ring, ivory border band, diameter 2.0 m, mapped once"})
+
+# ---------------------------------------------------------------- coir door mat, 0.6 x 0.9 m
+W, H = 600, 900
+rng6 = np.random.default_rng(66)
+yy, xx = np.mgrid[0:H, 0:W]
+fib = rng6.normal(0, 1, (H, W))
+streak = np.asarray(Image.fromarray(rng6.normal(0, 1, (H // 2, W // 18)).astype(np.float32), mode="F").resize((W, H), Image.BICUBIC))
+tuftn = rng6.normal(0, 1, (H // 5 + 1, W // 5 + 1))[yy // 5, xx // 5]
+hgt = 0.5 * tuftn + 0.35 * streak + 0.35 * fib
+COIR = np.array((150, 108, 62))
+col = COIR * (1 + 0.10 * tuftn + 0.08 * streak + 0.10 * fib.clip(-2, 2))[..., None]
+d = np.minimum(np.minimum(xx, W - 1 - xx), np.minimum(yy, H - 1 - yy))
+col[d < 8] = (46, 42, 38)                                   # black PVC backing edge
+save("CoirMat001", {"Color": col, "NormalGL": normal_from(hgt, 2.5), "Roughness": (0.97 + 0.02 * fib.clip(-1, 1)) * 255},
+     {"dimX_cm": 60, "dimY_cm": 90, "desc": "natural coir bristle door mat on black PVC backing, 0.6 x 0.9 m, mapped once"})

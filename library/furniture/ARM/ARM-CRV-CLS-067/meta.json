@@ -1,0 +1,48 @@
+{
+ "code": "ARM-CRV-CLS-067",
+ "dims_m": [
+  0.6731,
+  0.6644,
+  1.0585
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "body"
+ ],
+ "full_tris": 4213,
+ "web_tris": 4213,
+ "web_bytes": 555240,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "ARM-CRV-CLS-067_GreenChair_01_arm_2k.jpg",
+  "ARM-CRV-CLS-067_GreenChair_01_diff_2k.jpg",
+  "ARM-CRV-CLS-067_GreenChair_01_nor_gl_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Poly Haven: Green Chair 01 (GreenChair_01)",
+  "licence": "CC0 1.0 Universal (public domain dedication)",
+  "licence_url": "https://polyhaven.com/license",
+  "source_url": "https://polyhaven.com/a/GreenChair_01",
+  "author": "Kirill Sannikov"
+ },
+ "files": {
+  "blend": "library/furniture/ARM/ARM-CRV-CLS-067/ARM-CRV-CLS-067.blend",
+  "glb": "library/furniture/ARM/ARM-CRV-CLS-067/ARM-CRV-CLS-067.glb",
+  "web_glb": "library/furniture/ARM/ARM-CRV-CLS-067/ARM-CRV-CLS-067_web.glb",
+  "plan_svg": "library/furniture/ARM/ARM-CRV-CLS-067/ARM-CRV-CLS-067_plan.svg",
+  "ifc": "library/furniture/ARM/ARM-CRV-CLS-067/ARM-CRV-CLS-067.ifc",
+  "thumb": "library/furniture/ARM/ARM-CRV-CLS-067/ARM-CRV-CLS-067_thumb.png",
+  "textures": "library/furniture/ARM/ARM-CRV-CLS-067/textures/"
+ },
+ "build_log": [
+  "   0.3s geometry ok dims=[0.6731, 0.6644, 1.0585] faces=4213 slots=['body']",
+  "   0.3s seat height None",
+  "   0.7s blend + full glb ok, textures=3",
+  "   3.4s plan svg ok",
+  "   3.6s ifc ok",
+  " 165.2s thumbnail ok",
+  " 165.9s web glb 0.56 MB, tex 1024px q82, tris 4213, draco=False"
+ ]
+}

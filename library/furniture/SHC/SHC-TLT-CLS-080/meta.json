@@ -1,0 +1,54 @@
+{
+ "code": "SHC-TLT-CLS-080",
+ "dims_m": [
+  0.816,
+  0.29,
+  1.2
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "body",
+  "drawer",
+  "handle"
+ ],
+ "full_tris": 2804,
+ "web_tris": 2804,
+ "web_bytes": 614196,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "SHC-TLT-CLS-080_Metal007Aged_Color_2k.jpg",
+  "SHC-TLT-CLS-080_Metal007Aged_Metalness_2k.jpg",
+  "SHC-TLT-CLS-080_Metal007Aged_NormalGL_2k.jpg",
+  "SHC-TLT-CLS-080_Metal007Aged_Roughness_2k.jpg",
+  "SHC-TLT-CLS-080_Wood066_Color_2k.jpg",
+  "SHC-TLT-CLS-080_Wood066_NormalGL_2k.jpg",
+  "SHC-TLT-CLS-080_Wood066_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/entrance.py, shoe_cabinet_tilt)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/SHC/SHC-TLT-CLS-080/SHC-TLT-CLS-080.blend",
+  "glb": "library/furniture/SHC/SHC-TLT-CLS-080/SHC-TLT-CLS-080.glb",
+  "web_glb": "library/furniture/SHC/SHC-TLT-CLS-080/SHC-TLT-CLS-080_web.glb",
+  "plan_svg": "library/furniture/SHC/SHC-TLT-CLS-080/SHC-TLT-CLS-080_plan.svg",
+  "ifc": "library/furniture/SHC/SHC-TLT-CLS-080/SHC-TLT-CLS-080.ifc",
+  "thumb": "library/furniture/SHC/SHC-TLT-CLS-080/SHC-TLT-CLS-080_thumb.png",
+  "textures": "library/furniture/SHC/SHC-TLT-CLS-080/textures/"
+ },
+ "build_log": [
+  "cleanup: 24 degenerate faces dissolved",
+  "   0.1s geometry ok dims=[0.816, 0.29, 1.2] faces=1502 slots=['body', 'drawer', 'handle']",
+  "   0.1s seat height None",
+  "   1.8s blend + full glb ok, textures=7",
+  "   3.5s plan svg ok",
+  "   3.7s ifc ok",
+  " 190.0s thumbnail ok",
+  " 192.2s web glb 0.61 MB, tex 1024px q82, tris 2804, draco=False"
+ ]
+}

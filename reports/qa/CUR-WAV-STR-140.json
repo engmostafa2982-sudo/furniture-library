@@ -24,7 +24,7 @@
   {
    "check": "dims_match_catalogue",
    "pass": true,
-   "detail": "[1.4106 0.1735 2.608 ] vs [1.4106 0.1735 2.608 ]"
+   "detail": "[1.3976 0.1887 2.5765] vs [1.3976 0.1887 2.5765]"
   },
   {
    "check": "origin_footprint_centre_on_floor",
@@ -34,7 +34,7 @@
   {
    "check": "z_up_positive",
    "pass": true,
-   "detail": "z range 0.000..2.608"
+   "detail": "z range 0.000..2.577"
   },
   {
    "check": "front_faces_minus_y",
@@ -44,7 +44,7 @@
   {
    "check": "normals_consistent",
    "pass": true,
-   "detail": "0.00% of sampled faces point into the solid (0/4000)"
+   "detail": "0.05% of sampled faces point into the solid (2/4000)"
   },
   {
    "check": "no_duplicate_faces",
@@ -94,17 +94,17 @@
   {
    "check": "glb_import_matches_blend",
    "pass": true,
-   "detail": "slots=['CUR-WAV-STR-140__fabric'] bbox=[-0.7053 -0.0868  0.    ]..[0.7053 0.0868 2.608 ]"
+   "detail": "slots=['CUR-WAV-STR-140__fabric'] bbox=[-0.6988 -0.0943  0.    ]..[0.6988 0.0943 2.5765]"
   },
   {
    "check": "gltf_round_trip",
    "pass": true,
-   "detail": "tris 177588->177588, slots equal=True"
+   "detail": "tris 61348->61348, slots equal=True"
   },
   {
    "check": "web_glb_under_1MB",
    "pass": true,
-   "detail": "0.903 MB"
+   "detail": "0.812 MB"
   },
   {
    "check": "web_same_name_slots",
@@ -114,17 +114,17 @@
   {
    "check": "web_same_silhouette_origin",
    "pass": true,
-   "detail": "bbox diff max 0.0 mm, tris 100000"
+   "detail": "bbox diff max 0.1 mm, tris 61348"
   },
   {
    "check": "plan_svg_true_scale",
    "pass": true,
-   "detail": "1450.6x213.5 mm incl. 20 mm margin"
+   "detail": "1437.6x228.7 mm incl. 20 mm margin"
   },
   {
    "check": "ifc_valid",
    "pass": true,
-   "detail": "dims [1.411 0.174 2.608]"
+   "detail": "dims [1.398 0.189 2.577]"
   },
   {
    "check": "thumbnail",
@@ -141,7 +141,7 @@
  "review_flags": [],
  "web_draco": true,
  "pass": true,
- "web_bytes": 903476,
- "tris_full": 177588,
- "tris_web": 100000
+ "web_bytes": 811616,
+ "tris_full": 61348,
+ "tris_web": 61348
 }

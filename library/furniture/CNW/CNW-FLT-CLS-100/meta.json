@@ -1,0 +1,53 @@
+{
+ "code": "CNW-FLT-CLS-100",
+ "dims_m": [
+  1.01,
+  0.389,
+  0.22
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "body",
+  "front",
+  "handle"
+ ],
+ "full_tris": 2224,
+ "web_tris": 2224,
+ "web_bytes": 608000,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "CNW-FLT-CLS-100_Metal007Aged_Color_2k.jpg",
+  "CNW-FLT-CLS-100_Metal007Aged_Metalness_2k.jpg",
+  "CNW-FLT-CLS-100_Metal007Aged_NormalGL_2k.jpg",
+  "CNW-FLT-CLS-100_Metal007Aged_Roughness_2k.jpg",
+  "CNW-FLT-CLS-100_Wood066_Color_2k.jpg",
+  "CNW-FLT-CLS-100_Wood066_NormalGL_2k.jpg",
+  "CNW-FLT-CLS-100_Wood066_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/entrance.py, console_floating)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/CNW/CNW-FLT-CLS-100/CNW-FLT-CLS-100.blend",
+  "glb": "library/furniture/CNW/CNW-FLT-CLS-100/CNW-FLT-CLS-100.glb",
+  "web_glb": "library/furniture/CNW/CNW-FLT-CLS-100/CNW-FLT-CLS-100_web.glb",
+  "plan_svg": "library/furniture/CNW/CNW-FLT-CLS-100/CNW-FLT-CLS-100_plan.svg",
+  "ifc": "library/furniture/CNW/CNW-FLT-CLS-100/CNW-FLT-CLS-100.ifc",
+  "thumb": "library/furniture/CNW/CNW-FLT-CLS-100/CNW-FLT-CLS-100_thumb.png",
+  "textures": "library/furniture/CNW/CNW-FLT-CLS-100/textures/"
+ },
+ "build_log": [
+  "   0.1s geometry ok dims=[1.01, 0.389, 0.22] faces=829 slots=['body', 'front', 'handle']",
+  "   0.1s seat height None",
+  "   1.6s blend + full glb ok, textures=7",
+  "   2.6s plan svg ok",
+  "   2.8s ifc ok",
+  " 163.5s thumbnail ok",
+  " 165.9s web glb 0.61 MB, tex 1024px q82, tris 2224, draco=False"
+ ]
+}

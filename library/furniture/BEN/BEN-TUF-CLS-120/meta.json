@@ -1,0 +1,56 @@
+{
+ "code": "BEN-TUF-CLS-120",
+ "dims_m": [
+  1.212,
+  0.462,
+  0.4925
+ ],
+ "seat_height_m": 0.488,
+ "slots": [
+  "fabric",
+  "wood",
+  "metal"
+ ],
+ "full_tris": 147400,
+ "web_tris": 100000,
+ "web_bytes": 990288,
+ "web_tex_px": 1024,
+ "web_draco": true,
+ "textures": [
+  "BEN-TUF-CLS-120_Fabric084Navy_Color_2k.jpg",
+  "BEN-TUF-CLS-120_Fabric084Navy_NormalGL_2k.jpg",
+  "BEN-TUF-CLS-120_Fabric084Navy_Roughness_2k.jpg",
+  "BEN-TUF-CLS-120_Metal007Aged_Color_2k.jpg",
+  "BEN-TUF-CLS-120_Metal007Aged_Metalness_2k.jpg",
+  "BEN-TUF-CLS-120_Metal007Aged_NormalGL_2k.jpg",
+  "BEN-TUF-CLS-120_Metal007Aged_Roughness_2k.jpg",
+  "BEN-TUF-CLS-120_Wood066_Color_2k.jpg",
+  "BEN-TUF-CLS-120_Wood066_NormalGL_2k.jpg",
+  "BEN-TUF-CLS-120_Wood066_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/entrance.py, bench_tufted)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/BEN/BEN-TUF-CLS-120/BEN-TUF-CLS-120.blend",
+  "glb": "library/furniture/BEN/BEN-TUF-CLS-120/BEN-TUF-CLS-120.glb",
+  "web_glb": "library/furniture/BEN/BEN-TUF-CLS-120/BEN-TUF-CLS-120_web.glb",
+  "plan_svg": "library/furniture/BEN/BEN-TUF-CLS-120/BEN-TUF-CLS-120_plan.svg",
+  "ifc": "library/furniture/BEN/BEN-TUF-CLS-120/BEN-TUF-CLS-120.ifc",
+  "thumb": "library/furniture/BEN/BEN-TUF-CLS-120/BEN-TUF-CLS-120_thumb.png",
+  "textures": "library/furniture/BEN/BEN-TUF-CLS-120/textures/"
+ },
+ "build_log": [
+  "   1.6s geometry ok dims=[1.212, 0.462, 0.4925] faces=77192 slots=['fabric', 'wood', 'metal']",
+  "   1.6s seat height 0.488",
+  "   4.2s blend + full glb ok, textures=10",
+  "  17.7s plan svg ok",
+  "  18.0s ifc ok",
+  " 199.9s thumbnail ok",
+  " 206.6s web glb 0.99 MB, tex 1024px q80, tris 100000, draco=True"
+ ]
+}

@@ -1,0 +1,60 @@
+{
+ "code": "HTR-BEN-CLS-100",
+ "dims_m": [
+  1.05,
+  0.41,
+  1.95
+ ],
+ "seat_height_m": 0.471,
+ "slots": [
+  "wood",
+  "mirror",
+  "metal",
+  "cushion"
+ ],
+ "full_tris": 29596,
+ "web_tris": 29596,
+ "web_bytes": 881848,
+ "web_tex_px": 1024,
+ "web_draco": true,
+ "textures": [
+  "HTR-BEN-CLS-100_Fabric084Navy_Color_2k.jpg",
+  "HTR-BEN-CLS-100_Fabric084Navy_NormalGL_2k.jpg",
+  "HTR-BEN-CLS-100_Fabric084Navy_Roughness_2k.jpg",
+  "HTR-BEN-CLS-100_Metal007Aged_Color_2k.jpg",
+  "HTR-BEN-CLS-100_Metal007Aged_Metalness_2k.jpg",
+  "HTR-BEN-CLS-100_Metal007Aged_NormalGL_2k.jpg",
+  "HTR-BEN-CLS-100_Metal007Aged_Roughness_2k.jpg",
+  "HTR-BEN-CLS-100_Mirror001_Color_2k.jpg",
+  "HTR-BEN-CLS-100_Mirror001_NormalGL_2k.jpg",
+  "HTR-BEN-CLS-100_Mirror001_Roughness_2k.jpg",
+  "HTR-BEN-CLS-100_Wood066_Color_2k.jpg",
+  "HTR-BEN-CLS-100_Wood066_NormalGL_2k.jpg",
+  "HTR-BEN-CLS-100_Wood066_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/entrance.py, hall_tree)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/HTR/HTR-BEN-CLS-100/HTR-BEN-CLS-100.blend",
+  "glb": "library/furniture/HTR/HTR-BEN-CLS-100/HTR-BEN-CLS-100.glb",
+  "web_glb": "library/furniture/HTR/HTR-BEN-CLS-100/HTR-BEN-CLS-100_web.glb",
+  "plan_svg": "library/furniture/HTR/HTR-BEN-CLS-100/HTR-BEN-CLS-100_plan.svg",
+  "ifc": "library/furniture/HTR/HTR-BEN-CLS-100/HTR-BEN-CLS-100.ifc",
+  "thumb": "library/furniture/HTR/HTR-BEN-CLS-100/HTR-BEN-CLS-100_thumb.png",
+  "textures": "library/furniture/HTR/HTR-BEN-CLS-100/textures/"
+ },
+ "build_log": [
+  "   0.4s geometry ok dims=[1.05, 0.41, 1.95] faces=15278 slots=['wood', 'mirror', 'metal', 'cushion']",
+  "   0.4s seat height 0.471",
+  "   2.5s blend + full glb ok, textures=13",
+  "  13.2s plan svg ok",
+  "  13.5s ifc ok",
+  " 208.3s thumbnail ok",
+  " 213.3s web glb 0.88 MB, tex 1024px q80, tris 29596, draco=True"
+ ]
+}

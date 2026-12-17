@@ -1,0 +1,51 @@
+{
+ "code": "BEN-SHO-CLS-100",
+ "dims_m": [
+  1.0,
+  0.38,
+  0.492
+ ],
+ "seat_height_m": 0.491,
+ "slots": [
+  "wood",
+  "cushion"
+ ],
+ "full_tris": 27536,
+ "web_tris": 27536,
+ "web_bytes": 653592,
+ "web_tex_px": 1024,
+ "web_draco": true,
+ "textures": [
+  "BEN-SHO-CLS-100_Fabric084Emerald_Color_2k.jpg",
+  "BEN-SHO-CLS-100_Fabric084Emerald_NormalGL_2k.jpg",
+  "BEN-SHO-CLS-100_Fabric084Emerald_Roughness_2k.jpg",
+  "BEN-SHO-CLS-100_Wood066_Color_2k.jpg",
+  "BEN-SHO-CLS-100_Wood066_NormalGL_2k.jpg",
+  "BEN-SHO-CLS-100_Wood066_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/entrance.py, bench_shoe)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/BEN/BEN-SHO-CLS-100/BEN-SHO-CLS-100.blend",
+  "glb": "library/furniture/BEN/BEN-SHO-CLS-100/BEN-SHO-CLS-100.glb",
+  "web_glb": "library/furniture/BEN/BEN-SHO-CLS-100/BEN-SHO-CLS-100_web.glb",
+  "plan_svg": "library/furniture/BEN/BEN-SHO-CLS-100/BEN-SHO-CLS-100_plan.svg",
+  "ifc": "library/furniture/BEN/BEN-SHO-CLS-100/BEN-SHO-CLS-100.ifc",
+  "thumb": "library/furniture/BEN/BEN-SHO-CLS-100/BEN-SHO-CLS-100_thumb.png",
+  "textures": "library/furniture/BEN/BEN-SHO-CLS-100/textures/"
+ },
+ "build_log": [
+  "   0.4s geometry ok dims=[1.0, 0.38, 0.492] faces=14252 slots=['wood', 'cushion']",
+  "   0.4s seat height 0.491",
+  "   1.7s blend + full glb ok, textures=6",
+  "  10.0s plan svg ok",
+  "  10.3s ifc ok",
+  " 251.3s thumbnail ok",
+  " 254.8s web glb 0.65 MB, tex 1024px q80, tris 27536, draco=True"
+ ]
+}

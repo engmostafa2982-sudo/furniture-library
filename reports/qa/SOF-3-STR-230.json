@@ -24,7 +24,7 @@
   {
    "check": "dims_match_catalogue",
    "pass": true,
-   "detail": "[2.2997 0.9509 0.7824] vs [2.2997 0.9509 0.7824]"
+   "detail": "[2.2997 0.9509 0.7704] vs [2.2997 0.9509 0.7704]"
   },
   {
    "check": "origin_footprint_centre_on_floor",
@@ -34,17 +34,17 @@
   {
    "check": "z_up_positive",
    "pass": true,
-   "detail": "z range 0.000..0.782"
+   "detail": "z range 0.000..0.770"
   },
   {
    "check": "front_faces_minus_y",
    "pass": true,
-   "detail": "mean y of top quarter = 0.331 (back must be +Y)"
+   "detail": "mean y of top quarter = 0.328 (back must be +Y)"
   },
   {
    "check": "normals_consistent",
    "pass": true,
-   "detail": "0.55% of sampled faces point into the solid (22/4000)"
+   "detail": "0.07% of sampled faces point into the solid (3/4000)"
   },
   {
    "check": "no_duplicate_faces",
@@ -94,17 +94,17 @@
   {
    "check": "glb_import_matches_blend",
    "pass": true,
-   "detail": "slots=['SOF-3-STR-230__cushion', 'SOF-3-STR-230__fabric', 'SOF-3-STR-230__legs'] bbox=[-1.1499 -0.4754  0.    ]..[1.1499 0.4754 0.7824]"
+   "detail": "slots=['SOF-3-STR-230__cushion', 'SOF-3-STR-230__fabric', 'SOF-3-STR-230__legs'] bbox=[-1.1499 -0.4754  0.    ]..[1.1499 0.4754 0.7704]"
   },
   {
    "check": "gltf_round_trip",
    "pass": true,
-   "detail": "tris 68172->68172, slots equal=True"
+   "detail": "tris 840204->840204, slots equal=True"
   },
   {
    "check": "web_glb_under_1MB",
    "pass": true,
-   "detail": "0.753 MB"
+   "detail": "0.965 MB"
   },
   {
    "check": "web_same_name_slots",
@@ -114,7 +114,7 @@
   {
    "check": "web_same_silhouette_origin",
    "pass": true,
-   "detail": "bbox diff max 0.0 mm, tris 15998"
+   "detail": "bbox diff max 0.1 mm, tris 24000"
   },
   {
    "check": "plan_svg_true_scale",
@@ -124,7 +124,7 @@
   {
    "check": "ifc_valid",
    "pass": true,
-   "detail": "dims [2.3   0.951 0.782]"
+   "detail": "dims [2.3   0.951 0.77 ]"
   },
   {
    "check": "thumbnail",
@@ -137,12 +137,10 @@
    "detail": "Owned (made for this library); textures CC0 1.0 (ambientCG)"
   }
  ],
- "warnings": [
-  "0.55% sampled faces look inward-facing (thin shells / interpenetrating parts)"
- ],
+ "warnings": [],
  "review_flags": [],
  "pass": true,
- "web_bytes": 752888,
- "tris_full": 68172,
- "tris_web": 15998
+ "web_bytes": 964784,
+ "tris_full": 840204,
+ "tris_web": 24000
 }

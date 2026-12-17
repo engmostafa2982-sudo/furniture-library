@@ -1,0 +1,47 @@
+{
+ "code": "RUG-RUN-CLS-250",
+ "dims_m": [
+  0.8,
+  2.5,
+  0.01
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "fabric"
+ ],
+ "full_tris": 188,
+ "web_tris": 188,
+ "web_bytes": 301512,
+ "web_tex_px": 512,
+ "web_draco": false,
+ "textures": [
+  "RUG-RUN-CLS-250_ClassicRunner001_Color_2k.jpg",
+  "RUG-RUN-CLS-250_ClassicRunner001_NormalGL_2k.jpg",
+  "RUG-RUN-CLS-250_ClassicRunner001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/bedroom.py, rug_plain)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/textiles/RUG/RUG-RUN-CLS-250/RUG-RUN-CLS-250.blend",
+  "glb": "library/textiles/RUG/RUG-RUN-CLS-250/RUG-RUN-CLS-250.glb",
+  "web_glb": "library/textiles/RUG/RUG-RUN-CLS-250/RUG-RUN-CLS-250_web.glb",
+  "plan_svg": "library/textiles/RUG/RUG-RUN-CLS-250/RUG-RUN-CLS-250_plan.svg",
+  "ifc": "library/textiles/RUG/RUG-RUN-CLS-250/RUG-RUN-CLS-250.ifc",
+  "thumb": "library/textiles/RUG/RUG-RUN-CLS-250/RUG-RUN-CLS-250_thumb.png",
+  "textures": "library/textiles/RUG/RUG-RUN-CLS-250/textures/"
+ },
+ "build_log": [
+  "   0.1s geometry ok dims=[0.8, 2.5, 0.01] faces=98 slots=['fabric']",
+  "   0.1s seat height None",
+  "   0.5s blend + full glb ok, textures=3",
+  "   0.5s plan svg ok",
+  "   0.7s ifc ok",
+  " 118.1s thumbnail ok",
+  " 118.8s web glb 0.30 MB, tex 512px q75, tris 188, draco=False"
+ ]
+}

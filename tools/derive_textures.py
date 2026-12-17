@@ -43,6 +43,11 @@ SETS = {
                      "note": "colour re-centred to soft sky blue sRGB (160,180,196), contrast x0.8"},
     "Fabric066Mustard": {"src": "Fabric066", "color_target": (204, 160, 82), "color_contrast": 0.8,
                          "note": "colour re-centred to mustard sRGB (204,160,82), contrast x0.8"},
+    # batch 06: modern classic entrance, velvet-look microfibre (Fabric084 is a soft short-pile microfibre)
+    "Fabric084Navy": {"src": "Fabric084", "color_target": (26, 33, 56), "color_contrast": 0.9,
+                      "normal_keep": 0.3, "note": "colour re-centred to deep navy sRGB (26,33,56), contrast x0.9; normal map flattened to 30% (smooth velvet pile)"},
+    "Fabric084Emerald": {"src": "Fabric084", "color_target": (34, 82, 66), "color_contrast": 0.9,
+                         "normal_keep": 0.3, "note": "colour re-centred to emerald sRGB (34,82,66), contrast x0.9; normal map flattened to 30% (smooth velvet pile)"},
 }
 
 
@@ -76,6 +81,11 @@ for name, cfg in SETS.items():
             a = load(f); m = a.mean()
             a = (a - m) * cfg.get("rough_contrast", 1.0) + cfg["rough_target"] * 255
             save(a, out)
+        elif mapname == "NormalGL" and "normal_keep" in cfg:
+            a = load(f); k = cfg["normal_keep"]
+            a[..., :2] = 128 + (a[..., :2] - 128) * k
+            v = (a / 255.0) * 2 - 1; v[..., 2] = np.sqrt(np.clip(1 - v[..., 0] ** 2 - v[..., 1] ** 2, 0, 1))
+            save((v + 1) / 2 * 255, out)
         else:
             shutil.copyfile(f, out)
     src = json.load(open(os.path.join(ROOT, "_sources", "ambientcg", cfg["src"], "source.json")))
