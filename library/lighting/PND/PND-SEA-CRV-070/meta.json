@@ -1,0 +1,60 @@
+{
+ "code": "PND-SEA-CRV-070",
+ "dims_m": [
+  0.724,
+  0.724,
+  0.9736
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "rattan",
+  "rope",
+  "metal",
+  "bulb"
+ ],
+ "full_tris": 12520,
+ "web_tris": 12520,
+ "web_bytes": 931156,
+ "web_tex_px": 1024,
+ "web_draco": true,
+ "textures": [
+  "PND-SEA-CRV-070_BulbWarm001_Color_2k.jpg",
+  "PND-SEA-CRV-070_BulbWarm001_NormalGL_2k.jpg",
+  "PND-SEA-CRV-070_BulbWarm001_Roughness_2k.jpg",
+  "PND-SEA-CRV-070_Metal046A_Color_2k.jpg",
+  "PND-SEA-CRV-070_Metal046A_Metalness_2k.jpg",
+  "PND-SEA-CRV-070_Metal046A_NormalGL_2k.jpg",
+  "PND-SEA-CRV-070_Metal046A_Roughness_2k.jpg",
+  "PND-SEA-CRV-070_Rope002Jute_Color_2k.jpg",
+  "PND-SEA-CRV-070_Rope002Jute_NormalGL_2k.jpg",
+  "PND-SEA-CRV-070_Rope002Jute_Roughness_2k.jpg",
+  "PND-SEA-CRV-070_Wicker007A_Color_2k.jpg",
+  "PND-SEA-CRV-070_Wicker007A_NormalGL_2k.jpg",
+  "PND-SEA-CRV-070_Wicker007A_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/boho.py, pendant_seagrass)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/lighting/PND/PND-SEA-CRV-070/PND-SEA-CRV-070.blend",
+  "glb": "library/lighting/PND/PND-SEA-CRV-070/PND-SEA-CRV-070.glb",
+  "web_glb": "library/lighting/PND/PND-SEA-CRV-070/PND-SEA-CRV-070_web.glb",
+  "plan_svg": "library/lighting/PND/PND-SEA-CRV-070/PND-SEA-CRV-070_plan.svg",
+  "ifc": "library/lighting/PND/PND-SEA-CRV-070/PND-SEA-CRV-070.ifc",
+  "thumb": "library/lighting/PND/PND-SEA-CRV-070/PND-SEA-CRV-070_thumb.png",
+  "textures": "library/lighting/PND/PND-SEA-CRV-070/textures/"
+ },
+ "build_log": [
+  "   0.3s geometry ok dims=[0.724, 0.724, 0.9736] faces=6360 slots=['rattan', 'rope', 'metal', 'bulb']",
+  "   0.3s seat height None",
+  "   1.9s blend + full glb ok, textures=13",
+  "   5.6s plan svg ok",
+  "   5.8s ifc ok",
+  "  89.4s thumbnail ok",
+  "  94.1s web glb 0.93 MB, tex 1024px q80, tris 12520, draco=True"
+ ]
+}

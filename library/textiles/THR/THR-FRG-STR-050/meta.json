@@ -1,0 +1,51 @@
+{
+ "code": "THR-FRG-STR-050",
+ "dims_m": [
+  0.5089,
+  0.3927,
+  0.0915
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "fabric",
+  "rope"
+ ],
+ "full_tris": 37808,
+ "web_tris": 37808,
+ "web_bytes": 944448,
+ "web_tex_px": 1024,
+ "web_draco": true,
+ "textures": [
+  "THR-FRG-STR-050_Fabric066Mustard_Color_2k.jpg",
+  "THR-FRG-STR-050_Fabric066Mustard_NormalGL_2k.jpg",
+  "THR-FRG-STR-050_Fabric066Mustard_Roughness_2k.jpg",
+  "THR-FRG-STR-050_Rope002Cotton_Color_2k.jpg",
+  "THR-FRG-STR-050_Rope002Cotton_NormalGL_2k.jpg",
+  "THR-FRG-STR-050_Rope002Cotton_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/boho.py, throw_folded)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/textiles/THR/THR-FRG-STR-050/THR-FRG-STR-050.blend",
+  "glb": "library/textiles/THR/THR-FRG-STR-050/THR-FRG-STR-050.glb",
+  "web_glb": "library/textiles/THR/THR-FRG-STR-050/THR-FRG-STR-050_web.glb",
+  "plan_svg": "library/textiles/THR/THR-FRG-STR-050/THR-FRG-STR-050_plan.svg",
+  "ifc": "library/textiles/THR/THR-FRG-STR-050/THR-FRG-STR-050.ifc",
+  "thumb": "library/textiles/THR/THR-FRG-STR-050/THR-FRG-STR-050_thumb.png",
+  "textures": "library/textiles/THR/THR-FRG-STR-050/textures/"
+ },
+ "build_log": [
+  "   0.4s geometry ok dims=[0.5089, 0.3927, 0.0915] faces=19628 slots=['fabric', 'rope']",
+  "   0.4s seat height None",
+  "   1.6s blend + full glb ok, textures=6",
+  "  18.0s plan svg ok",
+  "  18.3s ifc ok",
+  " 107.4s thumbnail ok",
+  " 109.9s web glb 0.94 MB, tex 1024px q80, tris 37808, draco=True"
+ ]
+}

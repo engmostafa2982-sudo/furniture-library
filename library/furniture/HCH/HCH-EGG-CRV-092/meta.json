@@ -1,0 +1,57 @@
+{
+ "code": "HCH-EGG-CRV-092",
+ "dims_m": [
+  0.92,
+  0.8335,
+  1.9577
+ ],
+ "seat_height_m": 1.538,
+ "slots": [
+  "rattan",
+  "cushion",
+  "metal"
+ ],
+ "full_tris": 14452,
+ "web_tris": 14452,
+ "web_bytes": 804988,
+ "web_tex_px": 512,
+ "web_draco": false,
+ "textures": [
+  "HCH-EGG-CRV-092_Fabric066Oat_Color_2k.jpg",
+  "HCH-EGG-CRV-092_Fabric066Oat_NormalGL_2k.jpg",
+  "HCH-EGG-CRV-092_Fabric066Oat_Roughness_2k.jpg",
+  "HCH-EGG-CRV-092_Metal046A_Color_2k.jpg",
+  "HCH-EGG-CRV-092_Metal046A_Metalness_2k.jpg",
+  "HCH-EGG-CRV-092_Metal046A_NormalGL_2k.jpg",
+  "HCH-EGG-CRV-092_Metal046A_Roughness_2k.jpg",
+  "HCH-EGG-CRV-092_Wicker011A_Color_2k.jpg",
+  "HCH-EGG-CRV-092_Wicker011A_NormalGL_2k.jpg",
+  "HCH-EGG-CRV-092_Wicker011A_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/boho.py, egg_chair)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/HCH/HCH-EGG-CRV-092/HCH-EGG-CRV-092.blend",
+  "glb": "library/furniture/HCH/HCH-EGG-CRV-092/HCH-EGG-CRV-092.glb",
+  "web_glb": "library/furniture/HCH/HCH-EGG-CRV-092/HCH-EGG-CRV-092_web.glb",
+  "plan_svg": "library/furniture/HCH/HCH-EGG-CRV-092/HCH-EGG-CRV-092_plan.svg",
+  "ifc": "library/furniture/HCH/HCH-EGG-CRV-092/HCH-EGG-CRV-092.ifc",
+  "thumb": "library/furniture/HCH/HCH-EGG-CRV-092/HCH-EGG-CRV-092_thumb.png",
+  "textures": "library/furniture/HCH/HCH-EGG-CRV-092/textures/"
+ },
+ "build_log": [
+  "cleanup: 1 degenerate faces dissolved",
+  "   0.4s geometry ok dims=[0.92, 0.8335, 1.9577] faces=7186 slots=['rattan', 'cushion', 'metal']",
+  "   0.5s seat height 1.538",
+  "   1.9s blend + full glb ok, textures=10",
+  "   7.4s plan svg ok",
+  "   7.7s ifc ok",
+  " 138.4s thumbnail ok",
+  " 145.1s web glb 0.80 MB, tex 512px q75, tris 14452, draco=False"
+ ]
+}

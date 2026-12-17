@@ -1,0 +1,56 @@
+{
+ "code": "PND-RTN-CRV-050",
+ "dims_m": [
+  0.5,
+  0.5,
+  1.1028
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "rattan",
+  "metal",
+  "bulb"
+ ],
+ "full_tris": 9160,
+ "web_tris": 9160,
+ "web_bytes": 845236,
+ "web_tex_px": 1024,
+ "web_draco": true,
+ "textures": [
+  "PND-RTN-CRV-050_BulbWarm001_Color_2k.jpg",
+  "PND-RTN-CRV-050_BulbWarm001_NormalGL_2k.jpg",
+  "PND-RTN-CRV-050_BulbWarm001_Roughness_2k.jpg",
+  "PND-RTN-CRV-050_Metal046A_Color_2k.jpg",
+  "PND-RTN-CRV-050_Metal046A_Metalness_2k.jpg",
+  "PND-RTN-CRV-050_Metal046A_NormalGL_2k.jpg",
+  "PND-RTN-CRV-050_Metal046A_Roughness_2k.jpg",
+  "PND-RTN-CRV-050_Wicker011A_Color_2k.jpg",
+  "PND-RTN-CRV-050_Wicker011A_NormalGL_2k.jpg",
+  "PND-RTN-CRV-050_Wicker011A_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/boho.py, pendant_rattan_dome)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/lighting/PND/PND-RTN-CRV-050/PND-RTN-CRV-050.blend",
+  "glb": "library/lighting/PND/PND-RTN-CRV-050/PND-RTN-CRV-050.glb",
+  "web_glb": "library/lighting/PND/PND-RTN-CRV-050/PND-RTN-CRV-050_web.glb",
+  "plan_svg": "library/lighting/PND/PND-RTN-CRV-050/PND-RTN-CRV-050_plan.svg",
+  "ifc": "library/lighting/PND/PND-RTN-CRV-050/PND-RTN-CRV-050.ifc",
+  "thumb": "library/lighting/PND/PND-RTN-CRV-050/PND-RTN-CRV-050_thumb.png",
+  "textures": "library/lighting/PND/PND-RTN-CRV-050/textures/"
+ },
+ "build_log": [
+  "   0.2s geometry ok dims=[0.5, 0.5, 1.1028] faces=4680 slots=['rattan', 'metal', 'bulb']",
+  "   0.2s seat height None",
+  "   1.5s blend + full glb ok, textures=10",
+  "   4.9s plan svg ok",
+  "   5.1s ifc ok",
+  "  96.4s thumbnail ok",
+  " 101.2s web glb 0.85 MB, tex 1024px q80, tris 9160, draco=True"
+ ]
+}

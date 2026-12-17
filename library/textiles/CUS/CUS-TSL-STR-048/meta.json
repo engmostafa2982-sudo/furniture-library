@@ -1,0 +1,51 @@
+{
+ "code": "CUS-TSL-STR-048",
+ "dims_m": [
+  0.51,
+  0.174,
+  0.5897
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "fabric",
+  "rope"
+ ],
+ "full_tris": 25180,
+ "web_tris": 24000,
+ "web_bytes": 855156,
+ "web_tex_px": 512,
+ "web_draco": false,
+ "textures": [
+  "CUS-TSL-STR-048_MudCloth001_Color_2k.jpg",
+  "CUS-TSL-STR-048_MudCloth001_NormalGL_2k.jpg",
+  "CUS-TSL-STR-048_MudCloth001_Roughness_2k.jpg",
+  "CUS-TSL-STR-048_Rope002Cotton_Color_2k.jpg",
+  "CUS-TSL-STR-048_Rope002Cotton_NormalGL_2k.jpg",
+  "CUS-TSL-STR-048_Rope002Cotton_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/boho.py, cushion_tassel)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/textiles/CUS/CUS-TSL-STR-048/CUS-TSL-STR-048.blend",
+  "glb": "library/textiles/CUS/CUS-TSL-STR-048/CUS-TSL-STR-048.glb",
+  "web_glb": "library/textiles/CUS/CUS-TSL-STR-048/CUS-TSL-STR-048_web.glb",
+  "plan_svg": "library/textiles/CUS/CUS-TSL-STR-048/CUS-TSL-STR-048_plan.svg",
+  "ifc": "library/textiles/CUS/CUS-TSL-STR-048/CUS-TSL-STR-048.ifc",
+  "thumb": "library/textiles/CUS/CUS-TSL-STR-048/CUS-TSL-STR-048_thumb.png",
+  "textures": "library/textiles/CUS/CUS-TSL-STR-048/textures/"
+ },
+ "build_log": [
+  "   0.2s geometry ok dims=[0.51, 0.174, 0.5897] faces=13042 slots=['fabric', 'rope']",
+  "   0.2s seat height None",
+  "   0.6s blend + full glb ok, textures=6",
+  "   7.3s plan svg ok",
+  "   7.6s ifc ok",
+  " 115.5s thumbnail ok",
+  " 117.2s web glb 0.86 MB, tex 512px q75, tris 24000, draco=False"
+ ]
+}

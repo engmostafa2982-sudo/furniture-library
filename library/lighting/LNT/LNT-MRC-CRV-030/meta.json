@@ -1,0 +1,52 @@
+{
+ "code": "LNT-MRC-CRV-030",
+ "dims_m": [
+  0.3584,
+  0.4064,
+  0.698
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "metal",
+  "bulb"
+ ],
+ "full_tris": 44056,
+ "web_tris": 44056,
+ "web_bytes": 425600,
+ "web_tex_px": 1024,
+ "web_draco": true,
+ "textures": [
+  "LNT-MRC-CRV-030_BulbWarm001_Color_2k.jpg",
+  "LNT-MRC-CRV-030_BulbWarm001_NormalGL_2k.jpg",
+  "LNT-MRC-CRV-030_BulbWarm001_Roughness_2k.jpg",
+  "LNT-MRC-CRV-030_Metal007Aged_Color_2k.jpg",
+  "LNT-MRC-CRV-030_Metal007Aged_Metalness_2k.jpg",
+  "LNT-MRC-CRV-030_Metal007Aged_NormalGL_2k.jpg",
+  "LNT-MRC-CRV-030_Metal007Aged_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/boho.py, lantern_moroccan)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/lighting/LNT/LNT-MRC-CRV-030/LNT-MRC-CRV-030.blend",
+  "glb": "library/lighting/LNT/LNT-MRC-CRV-030/LNT-MRC-CRV-030.glb",
+  "web_glb": "library/lighting/LNT/LNT-MRC-CRV-030/LNT-MRC-CRV-030_web.glb",
+  "plan_svg": "library/lighting/LNT/LNT-MRC-CRV-030/LNT-MRC-CRV-030_plan.svg",
+  "ifc": "library/lighting/LNT/LNT-MRC-CRV-030/LNT-MRC-CRV-030.ifc",
+  "thumb": "library/lighting/LNT/LNT-MRC-CRV-030/LNT-MRC-CRV-030_thumb.png",
+  "textures": "library/lighting/LNT/LNT-MRC-CRV-030/textures/"
+ },
+ "build_log": [
+  "   0.7s geometry ok dims=[0.3584, 0.4064, 0.698] faces=33076 slots=['metal', 'bulb']",
+  "   0.7s seat height None",
+  "   1.7s blend + full glb ok, textures=7",
+  "   5.4s plan svg ok",
+  "   5.7s ifc ok",
+  " 136.0s thumbnail ok",
+  " 138.1s web glb 0.43 MB, tex 1024px q80, tris 44056, draco=True"
+ ]
+}

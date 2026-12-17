@@ -1,0 +1,56 @@
+{
+ "code": "WSC-RTN-CRV-030",
+ "dims_m": [
+  0.3,
+  0.362,
+  0.2448
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "metal",
+  "rattan",
+  "bulb"
+ ],
+ "full_tris": 3012,
+ "web_tris": 3012,
+ "web_bytes": 960696,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "WSC-RTN-CRV-030_BulbWarm001_Color_2k.jpg",
+  "WSC-RTN-CRV-030_BulbWarm001_NormalGL_2k.jpg",
+  "WSC-RTN-CRV-030_BulbWarm001_Roughness_2k.jpg",
+  "WSC-RTN-CRV-030_Metal007Aged_Color_2k.jpg",
+  "WSC-RTN-CRV-030_Metal007Aged_Metalness_2k.jpg",
+  "WSC-RTN-CRV-030_Metal007Aged_NormalGL_2k.jpg",
+  "WSC-RTN-CRV-030_Metal007Aged_Roughness_2k.jpg",
+  "WSC-RTN-CRV-030_Wicker011A_Color_2k.jpg",
+  "WSC-RTN-CRV-030_Wicker011A_NormalGL_2k.jpg",
+  "WSC-RTN-CRV-030_Wicker011A_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/boho.py, sconce_rattan)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/lighting/WSC/WSC-RTN-CRV-030/WSC-RTN-CRV-030.blend",
+  "glb": "library/lighting/WSC/WSC-RTN-CRV-030/WSC-RTN-CRV-030.glb",
+  "web_glb": "library/lighting/WSC/WSC-RTN-CRV-030/WSC-RTN-CRV-030_web.glb",
+  "plan_svg": "library/lighting/WSC/WSC-RTN-CRV-030/WSC-RTN-CRV-030_plan.svg",
+  "ifc": "library/lighting/WSC/WSC-RTN-CRV-030/WSC-RTN-CRV-030.ifc",
+  "thumb": "library/lighting/WSC/WSC-RTN-CRV-030/WSC-RTN-CRV-030_thumb.png",
+  "textures": "library/lighting/WSC/WSC-RTN-CRV-030/textures/"
+ },
+ "build_log": [
+  "   0.1s geometry ok dims=[0.3, 0.362, 0.2448] faces=1458 slots=['metal', 'rattan', 'bulb']",
+  "   0.1s seat height None",
+  "   1.6s blend + full glb ok, textures=10",
+  "   2.8s plan svg ok",
+  "   3.0s ifc ok",
+  " 128.7s thumbnail ok",
+  " 130.6s web glb 0.96 MB, tex 1024px q82, tris 3012, draco=False"
+ ]
+}

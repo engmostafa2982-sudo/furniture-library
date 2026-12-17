@@ -1,0 +1,53 @@
+{
+ "code": "SOF-LOW-STR-220",
+ "dims_m": [
+  2.1997,
+  0.9809,
+  0.7084
+ ],
+ "seat_height_m": 0.4,
+ "slots": [
+  "fabric",
+  "cushion",
+  "legs"
+ ],
+ "full_tris": 840204,
+ "web_tris": 24000,
+ "web_bytes": 910948,
+ "web_tex_px": 512,
+ "web_draco": false,
+ "textures": [
+  "SOF-LOW-STR-220_Fabric066Rust_Color_2k.jpg",
+  "SOF-LOW-STR-220_Fabric066Rust_NormalGL_2k.jpg",
+  "SOF-LOW-STR-220_Fabric066Rust_Roughness_2k.jpg",
+  "SOF-LOW-STR-220_Wood068Oak_Color_2k.jpg",
+  "SOF-LOW-STR-220_Wood068Oak_NormalGL_2k.jpg",
+  "SOF-LOW-STR-220_Wood068Oak_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/sofa_straight.py, build)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/SOF/SOF-LOW-STR-220/SOF-LOW-STR-220.blend",
+  "glb": "library/furniture/SOF/SOF-LOW-STR-220/SOF-LOW-STR-220.glb",
+  "web_glb": "library/furniture/SOF/SOF-LOW-STR-220/SOF-LOW-STR-220_web.glb",
+  "plan_svg": "library/furniture/SOF/SOF-LOW-STR-220/SOF-LOW-STR-220_plan.svg",
+  "ifc": "library/furniture/SOF/SOF-LOW-STR-220/SOF-LOW-STR-220.ifc",
+  "thumb": "library/furniture/SOF/SOF-LOW-STR-220/SOF-LOW-STR-220_thumb.png",
+  "textures": "library/furniture/SOF/SOF-LOW-STR-220/textures/"
+ },
+ "build_log": [
+  "   3.9s geometry ok dims=[2.1997, 0.9809, 0.7084] faces=437478 slots=['fabric', 'cushion', 'legs']",
+  "   3.9s seat height 0.4",
+  "full glb textures re-encoded JPEG q92 (34.9 MB)",
+  "   7.9s blend + full glb ok, textures=6",
+  "  28.7s plan svg ok",
+  "  29.0s ifc ok",
+  " 163.3s thumbnail ok",
+  " 191.7s web glb 0.91 MB, tex 512px q75, tris 24000, draco=False"
+ ]
+}

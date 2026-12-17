@@ -1,0 +1,52 @@
+{
+ "code": "ARM-CAN-STR-064",
+ "dims_m": [
+  0.6,
+  0.7011,
+  0.7843
+ ],
+ "seat_height_m": 0.44,
+ "slots": [
+  "frame",
+  "cane"
+ ],
+ "full_tris": 1816,
+ "web_tris": 1816,
+ "web_bytes": 708720,
+ "web_tex_px": 512,
+ "web_draco": false,
+ "textures": [
+  "ARM-CAN-STR-064_CaneWebbing001_Color_2k.jpg",
+  "ARM-CAN-STR-064_CaneWebbing001_NormalGL_2k.jpg",
+  "ARM-CAN-STR-064_CaneWebbing001_Opacity_2k.jpg",
+  "ARM-CAN-STR-064_CaneWebbing001_Roughness_2k.jpg",
+  "ARM-CAN-STR-064_Wood068Oak_Color_2k.jpg",
+  "ARM-CAN-STR-064_Wood068Oak_NormalGL_2k.jpg",
+  "ARM-CAN-STR-064_Wood068Oak_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/boho.py, chair_cane)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/ARM/ARM-CAN-STR-064/ARM-CAN-STR-064.blend",
+  "glb": "library/furniture/ARM/ARM-CAN-STR-064/ARM-CAN-STR-064.glb",
+  "web_glb": "library/furniture/ARM/ARM-CAN-STR-064/ARM-CAN-STR-064_web.glb",
+  "plan_svg": "library/furniture/ARM/ARM-CAN-STR-064/ARM-CAN-STR-064_plan.svg",
+  "ifc": "library/furniture/ARM/ARM-CAN-STR-064/ARM-CAN-STR-064.ifc",
+  "thumb": "library/furniture/ARM/ARM-CAN-STR-064/ARM-CAN-STR-064_thumb.png",
+  "textures": "library/furniture/ARM/ARM-CAN-STR-064/textures/"
+ },
+ "build_log": [
+  "   0.1s geometry ok dims=[0.6, 0.7011, 0.7843] faces=886 slots=['frame', 'cane']",
+  "   0.1s seat height 0.44",
+  "   1.0s blend + full glb ok, textures=7",
+  "   1.8s plan svg ok",
+  "   2.0s ifc ok",
+  " 149.6s thumbnail ok",
+  " 152.0s web glb 0.71 MB, tex 512px q75, tris 1816, draco=False"
+ ]
+}

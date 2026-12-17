@@ -1,0 +1,47 @@
+{
+ "code": "POF-BRD-CRV-050",
+ "dims_m": [
+  0.5,
+  0.5,
+  0.3791
+ ],
+ "seat_height_m": 0.378,
+ "slots": [
+  "rope"
+ ],
+ "full_tris": 21668,
+ "web_tris": 21668,
+ "web_bytes": 430728,
+ "web_tex_px": 1024,
+ "web_draco": true,
+ "textures": [
+  "POF-BRD-CRV-050_Rope002Jute_Color_2k.jpg",
+  "POF-BRD-CRV-050_Rope002Jute_NormalGL_2k.jpg",
+  "POF-BRD-CRV-050_Rope002Jute_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/boho.py, pouf_braided)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/POF/POF-BRD-CRV-050/POF-BRD-CRV-050.blend",
+  "glb": "library/furniture/POF/POF-BRD-CRV-050/POF-BRD-CRV-050.glb",
+  "web_glb": "library/furniture/POF/POF-BRD-CRV-050/POF-BRD-CRV-050_web.glb",
+  "plan_svg": "library/furniture/POF/POF-BRD-CRV-050/POF-BRD-CRV-050_plan.svg",
+  "ifc": "library/furniture/POF/POF-BRD-CRV-050/POF-BRD-CRV-050.ifc",
+  "thumb": "library/furniture/POF/POF-BRD-CRV-050/POF-BRD-CRV-050_thumb.png",
+  "textures": "library/furniture/POF/POF-BRD-CRV-050/textures/"
+ },
+ "build_log": [
+  "   0.1s geometry ok dims=[0.5, 0.5, 0.3791] faces=10768 slots=['rope']",
+  "   0.2s seat height 0.378",
+  "   0.5s blend + full glb ok, textures=3",
+  "   7.2s plan svg ok",
+  "   7.5s ifc ok",
+  " 162.6s thumbnail ok",
+  " 163.6s web glb 0.43 MB, tex 1024px q80, tris 21668, draco=True"
+ ]
+}

@@ -32,7 +32,7 @@ def step(msg): log["steps"].append(f"{time.time()-t0:6.1f}s {msg}"); print(CODE,
 def lib_material(mcode, slot):
     m = MATLIB[mcode]
     mat = lp.pbr_material(f"{CODE}__{slot}", lp.acg_maps(os.path.join(ROOT, m["src_dir"])),
-                          repeat_m=m.get("repeat_xy") or m["repeat_m"], uv="uv_world")
+                          repeat_m=m.get("repeat_xy") or m["repeat_m"], uv="uv_world", alpha_clip=m.get("alpha_clip"))
     b = mat.node_tree.nodes["Principled BSDF"]
     for k, v in m.get("bsdf", {}).items(): b.inputs[k].default_value = v
     return mat

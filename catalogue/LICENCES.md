@@ -216,6 +216,46 @@ Every asset below is cleared for commercial use in client deliverables (rendered
 | WPN-BOI-CLS-120 | approved | Procedural (this library, tools/procedural/entrance.py, boiserie_panel) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
 | CRN-COV-CLS-240 | approved | Procedural (this library, tools/procedural/entrance.py, cornice) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
 | SKR-TOR-CLS-240 | approved | Procedural (this library, tools/procedural/entrance.py, skirting) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| SOF-LOW-STR-220 | approved | Procedural (this library, tools/procedural/sofa_straight.py, build) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| ARM-CAN-STR-064 | approved | Procedural (this library, tools/procedural/boho.py, chair_cane) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| HCH-EGG-CRV-092 | needs_review | Procedural (this library, tools/procedural/boho.py, egg_chair) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| POF-BRD-CRV-050 | approved | Procedural (this library, tools/procedural/boho.py, pouf_braided) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| POF-MUD-STR-045 | approved | Procedural (this library, tools/procedural/bedroom.py, pouf_cube) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| CUS-FLR-STR-060 | approved | Procedural (this library, tools/procedural/arabic.py, floor_cushion) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| STB-RTN-CRV-042 | approved | Procedural (this library, tools/procedural/boho.py, side_table_rattan) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| BKC-LDR-STR-062 | approved | Procedural (this library, tools/procedural/boho.py, ladder_shelf) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| TVU-CAN-STR-160 | approved | Procedural (this library, tools/procedural/boho.py, media_cane) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| DEC-LDR-STR-046 | approved | Procedural (this library, tools/procedural/boho.py, blanket_ladder) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| PND-RTN-CRV-050 | approved | Procedural (this library, tools/procedural/boho.py, pendant_rattan_dome) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| PND-SEA-CRV-070 | approved | Procedural (this library, tools/procedural/boho.py, pendant_seagrass) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| TLP-TER-CRV-040 | approved | Procedural (this library, tools/procedural/boho.py, lamp_terracotta) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| FLP-TRI-STR-050 | approved | Procedural (this library, tools/procedural/bedroom.py, floor_lamp_tripod) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| WSC-RTN-CRV-030 | approved | Procedural (this library, tools/procedural/boho.py, sconce_rattan) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| LNT-MRC-CRV-030 | approved | Procedural (this library, tools/procedural/boho.py, lantern_moroccan) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| RUG-KLM-STR-300 | approved | Procedural (this library, tools/procedural/bedroom.py, rug_plain) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| RUG-BNO-STR-230 | needs_review | Procedural (this library, tools/procedural/bedroom.py, rug_plain) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| RUG-JUT-CRV-120 | approved | Procedural (this library, tools/procedural/bedroom.py, rug_round) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| CUR-LIN-STR-140 | approved | Procedural (this library, tools/procedural/drape.py, curtain) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| CUS-TSL-STR-048 | approved | Procedural (this library, tools/procedural/boho.py, cushion_tassel) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| THR-FRG-STR-050 | needs_review | Procedural (this library, tools/procedural/boho.py, throw_folded) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| ART-MCR-STR-060 | approved | Procedural (this library, tools/procedural/boho.py, macrame) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| ART-BSK-CRV-080 | approved | Procedural (this library, tools/procedural/boho.py, wall_baskets) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| ART-BOH-STR-050 | approved | Procedural (this library, tools/procedural/bedroom.py, canvas_framed) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| MIR-SUN-CRV-090 | approved | Procedural (this library, tools/procedural/boho.py, mirror_sunburst) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| BSK-BLY-CRV-044 | approved | Procedural (this library, tools/procedural/boho.py, baskets_belly) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| VAS-TER-CRV-045 | approved | Procedural (this library, tools/procedural/boho.py, vases_terracotta) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| DEC-BED-STR-095 | approved | Procedural (this library, tools/procedural/boho.py, bead_garland) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| BWL-MNG-CRV-040 | approved | Procedural (this library, tools/procedural/boho.py, bowl_wood) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| CTB-PNT-STR-123 | approved | Poly Haven: Coffee Table 01 (CoffeeTable_01) | Fernando Quinn | CC0 1.0 Universal (public domain dedication) | https://polyhaven.com/a/CoffeeTable_01 |
+| CTB-TRK-CLS-077 | approved | Poly Haven: Treasure Chest (treasure_chest) | Rico Cilliers | CC0 1.0 Universal (public domain dedication) | https://polyhaven.com/a/treasure_chest |
+| DBD-VIN-CLS-197 | approved | Poly Haven: Vintage Day Bed (vintage_day_bed) | Aron Łyczek | CC0 1.0 Universal (public domain dedication) | https://polyhaven.com/a/vintage_day_bed |
+| CAB-PNT-CLS-120 | approved | Poly Haven: Painted Wooden Cabinet (painted_wooden_cabinet) | Kirill Sannikov | CC0 1.0 Universal (public domain dedication) | https://polyhaven.com/a/painted_wooden_cabinet |
+| BEN-PNT-CLS-117 | approved | Poly Haven: Painted Wooden Bench (painted_wooden_bench) | Kirill Sannikov | CC0 1.0 Universal (public domain dedication) | https://polyhaven.com/a/painted_wooden_bench |
+| STL-PNT-CLS-038 | approved | Poly Haven: Painted Wooden Stool (painted_wooden_stool) | Kirill Sannikov | CC0 1.0 Universal (public domain dedication) | https://polyhaven.com/a/painted_wooden_stool |
+| SHF-PNT-CLS-051 | approved | Poly Haven: Painted Wooden Shelves (painted_wooden_shelves) | Kirill Sannikov | CC0 1.0 Universal (public domain dedication) | https://polyhaven.com/a/painted_wooden_shelves |
+| STB-LAC-CRV-060 | approved | Poly Haven: Chinese Stool (chinese_stool) | Kirill Sannikov | CC0 1.0 Universal (public domain dedication) | https://polyhaven.com/a/chinese_stool |
+| LNT-WOD-CRV-022 | approved | Poly Haven: Wooden Lantern 01 (wooden_lantern_01) | James Ray Cock | CC0 1.0 Universal (public domain dedication) | https://polyhaven.com/a/wooden_lantern_01 |
+| DEC-SUI-CLS-080 | approved | Poly Haven: Vintage Suitcase (vintage_suitcase) | Maximilian Schuster | CC0 1.0 Universal (public domain dedication) | https://polyhaven.com/a/vintage_suitcase |
 
 ## Materials and textures
 
@@ -266,6 +306,18 @@ Every asset below is cleared for commercial use in client deliverables (rendered
 | MAT-TEX-RUN-001 | Made for this library (tools/make_owned_textures.py, ClassicRunner001) | Owned (made for this library) | made in this library |
 | MAT-TEX-MED-001 | Made for this library (tools/make_owned_textures.py, MedallionRound001) | Owned (made for this library) | made in this library |
 | MAT-TEX-COI-001 | Made for this library (tools/make_owned_textures.py, CoirMat001) | Owned (made for this library) | made in this library |
+| MAT-RTN-NAT-011 | ambientCG Wicker011A | CC0 1.0 | https://ambientcg.com/view?id=Wicker011A |
+| MAT-RTN-SEA-007 | ambientCG Wicker007A | CC0 1.0 | https://ambientcg.com/view?id=Wicker007A |
+| MAT-BMB-SPL-013 | ambientCG Wicker013 | CC0 1.0 | https://ambientcg.com/view?id=Wicker013 |
+| MAT-CAN-WEB-001 | Made for this library (tools/make_owned_textures.py, CaneWebbing001) | Owned (made for this library) | made in this library |
+| MAT-ROP-JUT-002 | ambientCG Rope002 (adjusted: re-toned from luminance to natural jute sRGB (168,132,86), contrast x1.1; metalness map dropped (natural fibre)) | CC0 1.0 | https://ambientcg.com/view?id=Rope002 |
+| MAT-ROP-COT-002 | ambientCG Rope002 (adjusted: re-toned from luminance to undyed cotton cord sRGB (222,214,196), contrast x0.6; metalness map dropped) | CC0 1.0 | https://ambientcg.com/view?id=Rope002 |
+| MAT-CER-TER-006 | ambientCG Clay006 (adjusted: colour re-centred to unglazed terracotta sRGB (172,96,64), contrast x0.8) | CC0 1.0 | https://ambientcg.com/view?id=Clay006 |
+| MAT-FAB-RST-066 | ambientCG Fabric066 (adjusted: colour re-centred to rust sRGB (160,80,50), contrast x0.8) | CC0 1.0 | https://ambientcg.com/view?id=Fabric066 |
+| MAT-TEX-KLM-001 | Made for this library (tools/make_owned_textures.py, KilimRug001) | Owned (made for this library) | made in this library |
+| MAT-TEX-BNO-001 | Made for this library (tools/make_owned_textures.py, BeniOurain001) | Owned (made for this library) | made in this library |
+| MAT-FAB-MUD-001 | Made for this library (tools/make_owned_textures.py, MudCloth001) | Owned (made for this library) | made in this library |
+| MAT-ART-BOH-001 | Made for this library (tools/make_owned_textures.py, BohoPrint001) | Owned (made for this library) | made in this library |
 | (room renders only) | Poly Haven HDRI kloofendal_48d_partly_cloudy_puresky | CC0 1.0 | https://polyhaven.com/a/kloofendal_48d_partly_cloudy_puresky |
 
 ## Licence texts

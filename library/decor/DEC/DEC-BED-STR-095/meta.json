@@ -1,0 +1,51 @@
+{
+ "code": "DEC-BED-STR-095",
+ "dims_m": [
+  0.8975,
+  0.2174,
+  0.024
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "wood",
+  "rope"
+ ],
+ "full_tris": 12904,
+ "web_tris": 12904,
+ "web_bytes": 994304,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "DEC-BED-STR-095_Rope002Jute_Color_2k.jpg",
+  "DEC-BED-STR-095_Rope002Jute_NormalGL_2k.jpg",
+  "DEC-BED-STR-095_Rope002Jute_Roughness_2k.jpg",
+  "DEC-BED-STR-095_Wood068Oak_Color_2k.jpg",
+  "DEC-BED-STR-095_Wood068Oak_NormalGL_2k.jpg",
+  "DEC-BED-STR-095_Wood068Oak_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/boho.py, bead_garland)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/decor/DEC/DEC-BED-STR-095/DEC-BED-STR-095.blend",
+  "glb": "library/decor/DEC/DEC-BED-STR-095/DEC-BED-STR-095.glb",
+  "web_glb": "library/decor/DEC/DEC-BED-STR-095/DEC-BED-STR-095_web.glb",
+  "plan_svg": "library/decor/DEC/DEC-BED-STR-095/DEC-BED-STR-095_plan.svg",
+  "ifc": "library/decor/DEC/DEC-BED-STR-095/DEC-BED-STR-095.ifc",
+  "thumb": "library/decor/DEC/DEC-BED-STR-095/DEC-BED-STR-095_thumb.png",
+  "textures": "library/decor/DEC/DEC-BED-STR-095/textures/"
+ },
+ "build_log": [
+  "   0.2s geometry ok dims=[0.8975, 0.2174, 0.024] faces=7072 slots=['wood', 'rope']",
+  "   0.2s seat height None",
+  "   0.9s blend + full glb ok, textures=6",
+  "   8.5s plan svg ok",
+  "   8.7s ifc ok",
+  "  51.0s thumbnail ok",
+  "  52.2s web glb 0.99 MB, tex 1024px q82, tris 12904, draco=False"
+ ]
+}

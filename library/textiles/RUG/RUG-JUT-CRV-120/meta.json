@@ -1,0 +1,47 @@
+{
+ "code": "RUG-JUT-CRV-120",
+ "dims_m": [
+  1.2,
+  1.2,
+  0.012
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "fabric"
+ ],
+ "full_tris": 1024,
+ "web_tris": 1024,
+ "web_bytes": 453384,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "RUG-JUT-CRV-120_JuteRound001_Color_2k.jpg",
+  "RUG-JUT-CRV-120_JuteRound001_NormalGL_2k.jpg",
+  "RUG-JUT-CRV-120_JuteRound001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/bedroom.py, rug_round)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/textiles/RUG/RUG-JUT-CRV-120/RUG-JUT-CRV-120.blend",
+  "glb": "library/textiles/RUG/RUG-JUT-CRV-120/RUG-JUT-CRV-120.glb",
+  "web_glb": "library/textiles/RUG/RUG-JUT-CRV-120/RUG-JUT-CRV-120_web.glb",
+  "plan_svg": "library/textiles/RUG/RUG-JUT-CRV-120/RUG-JUT-CRV-120_plan.svg",
+  "ifc": "library/textiles/RUG/RUG-JUT-CRV-120/RUG-JUT-CRV-120.ifc",
+  "thumb": "library/textiles/RUG/RUG-JUT-CRV-120/RUG-JUT-CRV-120_thumb.png",
+  "textures": "library/textiles/RUG/RUG-JUT-CRV-120/textures/"
+ },
+ "build_log": [
+  "   0.0s geometry ok dims=[1.2, 1.2, 0.012] faces=640 slots=['fabric']",
+  "   0.0s seat height None",
+  "   0.4s blend + full glb ok, textures=3",
+  "   0.7s plan svg ok",
+  "   0.9s ifc ok",
+  "  87.0s thumbnail ok",
+  "  87.9s web glb 0.45 MB, tex 1024px q82, tris 1024, draco=False"
+ ]
+}

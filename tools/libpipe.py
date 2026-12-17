@@ -15,7 +15,7 @@ from bpy_extras import mesh_utils
 SLOTS = ["fabric", "cushion", "leather", "frame", "legs", "top", "body", "door", "drawer",
          "base", "metal", "glass", "marble", "stone", "wood", "panel", "handle", "bin",
          "shade", "bulb", "rattan", "fill", "foliage", "pot", "soil", "bedding",
-         "ceramic", "art", "mirror", "candle", "front", "threshold"]
+         "ceramic", "art", "mirror", "candle", "front", "threshold", "cane", "rope"]
 SLOT_RE = re.compile(r"^(?P<code>[A-Z0-9\-]+)__(?P<slot>[a-z_]+)$")
 
 
@@ -228,7 +228,7 @@ def localise_textures(code, tex_dir, res_tag):
 
 
 # ---------------------------------------------------------------- materials
-def pbr_material(name, maps, repeat_m=None, uv="uv_world", tint=None):
+def pbr_material(name, maps, repeat_m=None, uv="uv_world", tint=None, alpha_clip=None):
     """Build a glTF-exportable Principled material from texture maps dict:
     {'color','normal','rough','metal','ao','alpha'} -> file paths. repeat_m: real-world
     size of one texture tile (m); applied via a Mapping node -> KHR_texture_transform."""
@@ -263,6 +263,10 @@ def pbr_material(name, maps, repeat_m=None, uv="uv_world", tint=None):
     if "normal" in maps:
         t = tex(maps["normal"], True); nm = N.new("ShaderNodeNormalMap"); nm.uv_map = uv
         L.new(t.outputs["Color"], nm.inputs["Color"]); L.new(nm.outputs["Normal"], b.inputs["Normal"])
+    if alpha_clip and "alpha" in maps:     # open weaves (cane webbing): glTF alphaMode MASK
+        t = tex(maps["alpha"], True); gt = N.new("ShaderNodeMath"); gt.operation = "GREATER_THAN"
+        gt.inputs[1].default_value = float(alpha_clip)
+        L.new(t.outputs["Color"], gt.inputs[0]); L.new(gt.outputs[0], b.inputs["Alpha"])
     return m
 
 

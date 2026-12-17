@@ -986,5 +986,256 @@
    0.6,
    0.9
   ]
+ },
+ "MAT-RTN-NAT-011": {
+  "type": "rattan",
+  "subtype": "woven rattan, natural",
+  "name_en": "Woven rattan, natural honey",
+  "name_ar": "خيزران (راتان) منسوج، لون عسلي طبيعي",
+  "src_dir": "_sources/ambientcg/Wicker011A/2K",
+  "acg_id": "Wicker011A",
+  "res": "2K",
+  "repeat_m": 0.16,
+  "tintable": false,
+  "bsdf": {},
+  "applies_to": [
+   "shade",
+   "body",
+   "frame",
+   "rattan",
+   "basket"
+  ],
+  "price_sar_m2": 260,
+  "price_est": true
+ },
+ "MAT-RTN-SEA-007": {
+  "type": "rattan",
+  "subtype": "woven seagrass / rattan, warm honey",
+  "name_en": "Woven seagrass, warm honey",
+  "name_ar": "عشب بحري منسوج، عسلي دافئ",
+  "src_dir": "_sources/ambientcg/Wicker007A/2K",
+  "acg_id": "Wicker007A",
+  "res": "2K",
+  "repeat_m": 0.2,
+  "tintable": false,
+  "bsdf": {},
+  "applies_to": [
+   "shade",
+   "body",
+   "basket",
+   "rattan"
+  ],
+  "price_sar_m2": 180,
+  "price_est": true
+ },
+ "MAT-BMB-SPL-013": {
+  "type": "bamboo",
+  "subtype": "split bamboo slats",
+  "name_en": "Split bamboo slats, natural",
+  "name_ar": "شرائح خيزران (بامبو) مشقوقة، طبيعي",
+  "src_dir": "_sources/ambientcg/Wicker013/2K",
+  "acg_id": "Wicker013",
+  "res": "2K",
+  "repeat_m": 0.3,
+  "tintable": false,
+  "bsdf": {},
+  "applies_to": [
+   "top",
+   "panel",
+   "body",
+   "shade"
+  ],
+  "price_sar_m2": 220,
+  "price_est": true
+ },
+ "MAT-CAN-WEB-001": {
+  "type": "rattan",
+  "subtype": "cane webbing (Vienna weave), open",
+  "name_en": "Rattan cane webbing, natural (open Vienna weave)",
+  "name_ar": "شبكة قش الراتان (نسج فييني مفتوح)، طبيعي",
+  "src_dir": "_sources/owned/CaneWebbing001/2K",
+  "acg_id": null,
+  "owned_id": "CaneWebbing001",
+  "res": "2K",
+  "repeat_m": 0.096,
+  "tintable": false,
+  "bsdf": {},
+  "applies_to": [
+   "panel",
+   "door",
+   "seat",
+   "cane"
+  ],
+  "price_sar_m2": 320,
+  "price_est": true,
+  "alpha_clip": 0.5
+ },
+ "MAT-ROP-JUT-002": {
+  "type": "fibre",
+  "subtype": "braided jute rope",
+  "name_en": "Braided jute rope, natural",
+  "name_ar": "حبل جوت مضفور، طبيعي",
+  "src_dir": "_sources/derived/Rope002Jute/2K",
+  "acg_id": "Rope002",
+  "res": "2K",
+  "repeat_m": 0.12,
+  "tintable": false,
+  "bsdf": {},
+  "applies_to": [
+   "rope",
+   "body",
+   "fabric"
+  ],
+  "price_sar_m2": 90,
+  "price_est": true,
+  "derived": "Rope002Jute"
+ },
+ "MAT-ROP-COT-002": {
+  "type": "fibre",
+  "subtype": "twisted cotton cord",
+  "name_en": "Twisted cotton cord, undyed",
+  "name_ar": "حبل قطني مبروم، غير مصبوغ",
+  "src_dir": "_sources/derived/Rope002Cotton/2K",
+  "acg_id": "Rope002",
+  "res": "2K",
+  "repeat_m": 0.08,
+  "tintable": false,
+  "bsdf": {},
+  "applies_to": [
+   "rope",
+   "cord",
+   "fabric"
+  ],
+  "price_sar_m2": 110,
+  "price_est": true,
+  "derived": "Rope002Cotton"
+ },
+ "MAT-CER-TER-006": {
+  "type": "ceramic",
+  "subtype": "unglazed terracotta",
+  "name_en": "Unglazed terracotta",
+  "name_ar": "فخار (تيراكوتا) غير مزجج",
+  "src_dir": "_sources/derived/Clay006Terracotta/2K",
+  "acg_id": "Clay006",
+  "res": "2K",
+  "repeat_m": 0.4,
+  "tintable": false,
+  "bsdf": {},
+  "applies_to": [
+   "body",
+   "base",
+   "pot",
+   "ceramic"
+  ],
+  "price_sar_m2": 0,
+  "price_est": true,
+  "derived": "Clay006Terracotta"
+ },
+ "MAT-FAB-RST-066": {
+  "type": "fabric",
+  "subtype": "linen-look woven fabric",
+  "name_en": "Linen-look fabric, rust",
+  "name_ar": "قماش بمظهر الكتان، صدئي (قرميدي)",
+  "src_dir": "_sources/derived/Fabric066Rust/2K",
+  "acg_id": "Fabric066",
+  "res": "2K",
+  "repeat_m": 0.3,
+  "tintable": true,
+  "bsdf": {},
+  "applies_to": [
+   "fabric",
+   "cushion",
+   "shade",
+   "bedding"
+  ],
+  "price_sar_m2": 95,
+  "price_est": true,
+  "derived": "Fabric066Rust"
+ },
+ "MAT-TEX-KLM-001": {
+  "type": "textile",
+  "subtype": "flat-weave wool kilim",
+  "name_en": "Kilim flat-weave wool rug design, rust and indigo (2.0 x 3.0 m)",
+  "name_ar": "تصميم سجادة كليم صوف منسوجة مسطحة، صدئي ونيلي (2.0 × 3.0 م)",
+  "src_dir": "_sources/owned/KilimRug001/2K",
+  "acg_id": null,
+  "owned_id": "KilimRug001",
+  "res": "2K",
+  "repeat_m": 3.0,
+  "tintable": false,
+  "bsdf": {},
+  "applies_to": [
+   "fabric"
+  ],
+  "price_sar_m2": 0,
+  "price_est": true,
+  "repeat_xy": [
+   2.0,
+   3.0
+  ]
+ },
+ "MAT-TEX-BNO-001": {
+  "type": "textile",
+  "subtype": "deep-pile wool shag",
+  "name_en": "Beni Ourain-style shag wool rug design, ivory with charcoal lattice (1.6 x 2.3 m)",
+  "name_ar": "تصميم سجادة صوف كثيفة على طراز بني ورين، عاجي بشبكة فحمية (1.6 × 2.3 م)",
+  "src_dir": "_sources/owned/BeniOurain001/2K",
+  "acg_id": null,
+  "owned_id": "BeniOurain001",
+  "res": "2K",
+  "repeat_m": 2.3,
+  "tintable": false,
+  "bsdf": {},
+  "applies_to": [
+   "fabric"
+  ],
+  "price_sar_m2": 0,
+  "price_est": true,
+  "repeat_xy": [
+   1.6,
+   2.3
+  ]
+ },
+ "MAT-FAB-MUD-001": {
+  "type": "fabric",
+  "subtype": "printed cotton",
+  "name_en": "Mud-cloth style cotton, charcoal and cream",
+  "name_ar": "قطن بنقشة القماش الطيني (مَد كلوث)، فحمي وكريمي",
+  "src_dir": "_sources/owned/MudCloth001/2K",
+  "acg_id": null,
+  "owned_id": "MudCloth001",
+  "res": "2K",
+  "repeat_m": 0.4,
+  "tintable": false,
+  "bsdf": {},
+  "applies_to": [
+   "fabric",
+   "cushion",
+   "throw"
+  ],
+  "price_sar_m2": 120,
+  "price_est": true
+ },
+ "MAT-ART-BOH-001": {
+  "type": "art",
+  "subtype": "giclée print on paper",
+  "name_en": "Original print, Nested arches (50 x 70 cm)",
+  "name_ar": "لوحة أصلية مطبوعة، أقواس متداخلة (50 × 70 سم)",
+  "src_dir": "_sources/owned/BohoPrint001/2K",
+  "acg_id": null,
+  "owned_id": "BohoPrint001",
+  "res": "2K",
+  "repeat_m": 0.7,
+  "tintable": false,
+  "bsdf": {},
+  "applies_to": [
+   "panel"
+  ],
+  "price_sar_m2": 0,
+  "price_est": true,
+  "repeat_xy": [
+   0.5,
+   0.7
+  ]
  }
 }

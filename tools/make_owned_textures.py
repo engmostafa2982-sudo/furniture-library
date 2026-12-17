@@ -419,3 +419,139 @@ d = np.minimum(np.minimum(xx, W - 1 - xx), np.minimum(yy, H - 1 - yy))
 col[d < 8] = (46, 42, 38)                                   # black PVC backing edge
 save("CoirMat001", {"Color": col, "NormalGL": normal_from(hgt, 2.5), "Roughness": (0.97 + 0.02 * fib.clip(-1, 1)) * 255},
      {"dimX_cm": 60, "dimY_cm": 90, "desc": "natural coir bristle door mat on black PVC backing, 0.6 x 0.9 m, mapped once"})
+
+# ================================================================ batch 07 (living, bohemian)
+def _blur(a, k):
+    """Cheap separable box blur (wraps), for soft strand profiles."""
+    for ax in (0, 1):
+        a = sum(np.roll(a, s, axis=ax) for s in range(-k, k + 1)) / (2 * k + 1)
+    return a
+
+
+# ---------------------------------------------------------------- Vienna cane webbing, tileable 96 mm
+# Six-way open weave: vertical and horizontal strand pairs plus two diagonals, leaving octagonal holes.
+N = 1024; P = 128                                          # 8 cells per tile -> 12 mm cell, 0.094 mm/px
+yy, xx = np.mgrid[0:N, 0:N]
+rngc = np.random.default_rng(71)
+def strand(c, half):                                       # distance-to-centre profile of periodic strands
+    d = np.abs(((c + P / 2) % P) - P / 2)
+    return np.clip(1 - (d / half) ** 2, 0, None)
+s_v = np.maximum(strand(xx - 50, 9), strand(xx - 78, 9))    # vertical pair
+s_h = np.maximum(strand(yy - 50, 9), strand(yy - 78, 9))    # horizontal pair
+s_d1 = strand((xx + yy) / np.sqrt(2) * np.sqrt(2), 11)      # diagonals through the cell corners
+s_d2 = strand((xx - yy), 11)
+hgt = np.maximum.reduce([s_v * 0.9, s_h * 1.0, s_d1 * 0.8, s_d2 * 0.75])
+alpha = (hgt > 0.02).astype(np.float64)
+fib_x = np.asarray(Image.fromarray(rngc.normal(0, 1, (N, N // 16)).astype(np.float32), mode="F").resize((N, N), Image.BICUBIC))
+fib_y = fib_x.T
+which = np.argmax(np.stack([s_v * 0.9, s_h, s_d1 * 0.8, s_d2 * 0.75]), axis=0)
+fib = np.where(which == 0, fib_y, np.where(which == 1, fib_x, 0.5 * (fib_x + fib_y)))
+CANE = np.array((206, 168, 112))
+col = CANE * (0.78 + 0.22 * hgt[..., None]) * (1 + 0.05 * fib[..., None])
+col[alpha < 0.5] = (60, 48, 36)                            # unseen (clipped), dark to avoid edge halos
+save("CaneWebbing001", {"Color": col, "NormalGL": normal_from(hgt * 1.2 + 0.03 * fib, 3.0),
+                        "Roughness": (0.62 - 0.12 * hgt + 0.03 * fib) * 255, "Opacity": alpha * 255},
+     {"dimX_cm": 9.6, "dimY_cm": 9.6, "desc": "natural rattan cane webbing (Vienna weave), open octagonal holes, tileable 96 mm, with opacity map"})
+
+# ---------------------------------------------------------------- kilim flat-weave rug, 2.0 x 3.0 m
+W, H = 2000, 3000
+yy, xx = np.mgrid[0:H, 0:W]
+RUST, OCHRE, INDIGO, CREAM, BRICK, OLIVE = (np.array(c) for c in ((156, 72, 46), (198, 146, 64), (52, 60, 92), (226, 212, 184), (122, 50, 38), (118, 112, 68)))
+col = np.zeros((H, W, 3)) + RUST
+d = np.minimum(np.minimum(xx, W - 1 - xx), np.minimum(yy, H - 1 - yy))
+# field: three stacked stepped lozenge medallions along the centre line
+for k, cy in enumerate((H * 0.28, H * 0.5, H * 0.72)):
+    u = np.abs(xx - W / 2) // 24 * 24; v = np.abs(yy - cy) // 24 * 24      # 24 mm steps (weft stepping)
+    q = u / 520 + v / 380
+    col[q < 1.0] = CREAM; col[q < 0.86] = INDIGO; col[q < 0.70] = OCHRE; col[q < 0.52] = BRICK; col[q < 0.30] = CREAM
+    col[q < 0.14] = INDIGO
+    hook = (np.abs(q - 0.93) < 0.035) & (((u + v) // 48) % 2 == 0)
+    col[hook] = BRICK
+# corner half-lozenges
+for cx, cy in ((0, 0), (W, 0), (0, H), (W, H)):
+    q = (np.abs(xx - cx) // 24 * 24) / 420 + (np.abs(yy - cy) // 24 * 24) / 420
+    col[(q < 1) & (d >= 260)] = OCHRE; col[(q < 0.6) & (d >= 260)] = INDIGO
+# borders: cream band with running zigzag, indigo guards
+col[(d >= 60) & (d < 250)] = CREAM
+along = np.where((yy < 250) | (yy >= H - 250), xx, yy) // 20 * 20
+zz = 155 + 55 * (np.abs(((along / 110) % 2) - 1) * 2 - 1)
+col[(d >= 60) & (d < 250) & (np.abs(d - zz) < 26)] = RUST
+col[(d >= 60) & (d < 250) & (np.abs(d - zz) < 10)] = OLIVE
+col[((d >= 60) & (d < 82)) | ((d >= 228) & (d < 250))] = INDIGO
+col[d < 60] = BRICK
+rngk = np.random.default_rng(72)
+abrash = np.asarray(Image.fromarray(rngk.normal(0, 1, (H // 60 + 2, 3)).astype(np.float32), mode="F").resize((W, H), Image.BICUBIC))
+weft = np.sin(yy * np.pi / 2.5) * 0.5 + 0.5                 # 5 mm weft picks
+warp = np.sin(xx * np.pi / 3.0) * 0.5 + 0.5
+fib = rngk.normal(0, 1, (H, W))
+shade = 1 + 0.05 * abrash + 0.06 * (weft - 0.5) + 0.025 * fib.clip(-2, 2)
+save("KilimRug001", {"Color": col * shade[..., None], "NormalGL": normal_from(0.5 * weft + 0.15 * warp + 0.1 * fib, 1.2),
+                     "Roughness": (0.93 + 0.03 * fib.clip(-1, 1)) * 255},
+     {"dimX_cm": 200, "dimY_cm": 300, "desc": "original kilim flat-weave design: rust field, three stepped lozenge medallions in indigo, ochre, brick and cream, zigzag cream border, wool, 2.0 x 3.0 m, mapped once"})
+
+# ---------------------------------------------------------------- Beni Ourain-style shag rug, 1.6 x 2.3 m
+W, H = 1600, 2300
+yy, xx = np.mgrid[0:H, 0:W]
+rngb = np.random.default_rng(73)
+IV = np.array((226, 218, 200)); INK = np.array((52, 48, 44))
+# hand-drawn diamond lattice: lines wobble and vary in width
+wob = np.asarray(Image.fromarray(rngb.normal(0, 1, (H // 90 + 2, W // 90 + 2)).astype(np.float32), mode="F").resize((W, H), Image.BICUBIC))
+u = (xx + 22 * wob) / 400; v = (yy + 18 * np.roll(wob, 300, 0)) / 560
+l1 = np.abs(((u + v) % 1) - 0.5); l2 = np.abs(((u - v) % 1) - 0.5)
+width = 0.018 + 0.006 * np.roll(wob, 500, 1)
+line = (np.maximum(l1, l2) > 0.5 - width)                # near either diagonal family
+d = np.minimum(np.minimum(xx, W - 1 - xx), np.minimum(yy, H - 1 - yy))
+line &= d > 70
+tuft = rngb.normal(0, 1, (H // 6 + 1, W // 6 + 1))[yy // 6, xx // 6]
+clump = np.asarray(Image.fromarray(rngb.normal(0, 1, (H // 25 + 2, W // 25 + 2)).astype(np.float32), mode="F").resize((W, H), Image.BICUBIC))
+fib = rngb.normal(0, 1, (H, W))
+col = np.where(line[..., None], INK, IV).astype(np.float64)
+shade = 1 + 0.07 * clump + 0.05 * tuft + 0.05 * fib.clip(-2, 2)
+save("BeniOurain001", {"Color": col * shade[..., None], "NormalGL": normal_from(0.8 * clump + 0.5 * tuft + 0.3 * fib, 2.2),
+                       "Roughness": (0.97 + 0.02 * fib.clip(-1, 1)) * 255},
+     {"dimX_cm": 160, "dimY_cm": 230, "desc": "original Beni Ourain-style deep-pile wool design: ivory shag with a hand-drawn charcoal diamond lattice, 1.6 x 2.3 m, mapped once"})
+
+# ---------------------------------------------------------------- mud-cloth style cotton, tileable 400 mm
+N = 1024; s = N / 400                                       # px per mm
+yy, xx = np.mgrid[0:N, 0:N]
+rngm = np.random.default_rng(74)
+CHAR, CRM = np.array((54, 50, 46)), np.array((214, 202, 178))
+col = np.zeros((N, N, 3)) + CHAR
+row = (yy // (N // 8)); ly = (yy % (N // 8)) - N // 16      # 8 motif rows of 50 mm
+jit = rngm.normal(0, 1, (8, 32))
+lx = (xx % (N // 16)) - N // 32
+cx = xx // (N // 16)
+m = np.zeros((N, N), bool)
+for r_ in range(8):
+    R = row == r_; j = jit[r_][cx % 32] * 1.2
+    kind = r_ % 4
+    if kind == 0:   m |= R & (np.abs(ly + j) < 2.2 * s) & (np.abs(lx) < 9 * s)                       # dashes
+    elif kind == 1: m |= R & (np.hypot(lx, ly + j) < 3.6 * s)                                          # dots
+    elif kind == 2: m |= R & ((np.abs(np.abs(lx) - np.abs(ly + j)) < 1.6 * s) & (np.abs(lx) < 8 * s))  # crosses
+    else:           m |= R & (np.abs(ly) < 1.4 * s)                                                   # continuous line
+col[m] = CRM
+wv = (np.sin(xx * np.pi / 2.0) + np.sin(yy * np.pi / 2.0)) * 0.25 + 0.5
+fib = rngm.normal(0, 1, (N, N))
+dye = np.asarray(Image.fromarray(rngm.normal(0, 1, (18, 18)).astype(np.float32), mode="F").resize((N, N), Image.BICUBIC))
+shade = 1 + 0.06 * (wv - 0.5) + 0.03 * fib.clip(-2, 2) + 0.03 * dye
+save("MudCloth001", {"Color": col * shade[..., None], "NormalGL": normal_from(0.4 * wv + 0.1 * fib, 1.2),
+                     "Roughness": (0.9 + 0.03 * fib.clip(-1, 1)) * 255},
+     {"dimX_cm": 40, "dimY_cm": 40, "desc": "original mud-cloth style print on cotton: cream dashes, dots, crosses and lines on charcoal, tileable 400 mm"})
+
+# ---------------------------------------------------------------- boho print, 500 x 700 mm
+W, H = 1000, 1400
+yy, xx = np.mgrid[0:H, 0:W]; yy = H - 1 - yy
+PAPER2 = np.array((236, 226, 206))
+col = np.zeros((H, W, 3)) + PAPER2
+cxp = W / 2
+for k, c in enumerate(((176, 92, 60), (210, 160, 104), (142, 120, 86), (226, 196, 150))):   # nested arches
+    rr = 360 - k * 70; base_ = 260
+    arch_ = ((np.abs(xx - cxp) < rr) & (yy > base_) & (yy < base_ + 520 - k * 40)) | (np.hypot(xx - cxp, yy - (base_ + 520 - k * 40)) < rr)
+    col[arch_ & (yy > base_)] = c
+sun = np.hypot(xx - cxp, yy - 1100) < 110
+col[sun] = (196, 120, 70)
+col[(yy < 260) & (yy > 230)] = (120, 92, 66)               # ground line
+g = paper(H, W, 75)
+save("BohoPrint001", {"Color": col * (1 + 0.015 * g[..., None]), "NormalGL": normal_from(0.08 * g, 1.0),
+                      "Roughness": (0.86 + 0.02 * g.clip(-1, 1)) * 255},
+     {"dimX_cm": 50, "dimY_cm": 70, "desc": "original print: nested arches in terracotta, ochre and sand under a low sun, 500 x 700 mm"})

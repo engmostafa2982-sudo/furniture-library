@@ -1,0 +1,55 @@
+{
+ "code": "MIR-SUN-CRV-090",
+ "dims_m": [
+  0.8923,
+  0.04,
+  0.8714
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "wood",
+  "mirror",
+  "rattan"
+ ],
+ "full_tris": 7064,
+ "web_tris": 7064,
+ "web_bytes": 876100,
+ "web_tex_px": 1024,
+ "web_draco": true,
+ "textures": [
+  "MIR-SUN-CRV-090_Mirror001_Color_2k.jpg",
+  "MIR-SUN-CRV-090_Mirror001_NormalGL_2k.jpg",
+  "MIR-SUN-CRV-090_Mirror001_Roughness_2k.jpg",
+  "MIR-SUN-CRV-090_Wicker011A_Color_2k.jpg",
+  "MIR-SUN-CRV-090_Wicker011A_NormalGL_2k.jpg",
+  "MIR-SUN-CRV-090_Wicker011A_Roughness_2k.jpg",
+  "MIR-SUN-CRV-090_Wood068Oak_Color_2k.jpg",
+  "MIR-SUN-CRV-090_Wood068Oak_NormalGL_2k.jpg",
+  "MIR-SUN-CRV-090_Wood068Oak_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/boho.py, mirror_sunburst)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/decor/MIR/MIR-SUN-CRV-090/MIR-SUN-CRV-090.blend",
+  "glb": "library/decor/MIR/MIR-SUN-CRV-090/MIR-SUN-CRV-090.glb",
+  "web_glb": "library/decor/MIR/MIR-SUN-CRV-090/MIR-SUN-CRV-090_web.glb",
+  "plan_svg": "library/decor/MIR/MIR-SUN-CRV-090/MIR-SUN-CRV-090_plan.svg",
+  "ifc": "library/decor/MIR/MIR-SUN-CRV-090/MIR-SUN-CRV-090.ifc",
+  "thumb": "library/decor/MIR/MIR-SUN-CRV-090/MIR-SUN-CRV-090_thumb.png",
+  "textures": "library/decor/MIR/MIR-SUN-CRV-090/textures/"
+ },
+ "build_log": [
+  "   0.1s geometry ok dims=[0.8923, 0.04, 0.8714] faces=3212 slots=['wood', 'mirror', 'rattan']",
+  "   0.1s seat height None",
+  "   1.0s blend + full glb ok, textures=9",
+  "   3.6s plan svg ok",
+  "   3.8s ifc ok",
+  " 106.9s thumbnail ok",
+  " 111.1s web glb 0.88 MB, tex 1024px q80, tris 7064, draco=True"
+ ]
+}

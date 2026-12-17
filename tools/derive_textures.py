@@ -46,6 +46,15 @@ SETS = {
     # batch 06: modern classic entrance, velvet-look microfibre (Fabric084 is a soft short-pile microfibre)
     "Fabric084Navy": {"src": "Fabric084", "color_target": (26, 33, 56), "color_contrast": 0.9,
                       "normal_keep": 0.3, "note": "colour re-centred to deep navy sRGB (26,33,56), contrast x0.9; normal map flattened to 30% (smooth velvet pile)"},
+    # batch 07: bohemian living
+    "Rope002Jute": {"src": "Rope002", "color_target": (168, 132, 86), "color_contrast": 1.1, "luma_only": True, "drop": ["Metalness"],
+                    "note": "re-toned from luminance to natural jute sRGB (168,132,86), contrast x1.1; metalness map dropped (natural fibre)"},
+    "Rope002Cotton": {"src": "Rope002", "color_target": (222, 214, 196), "color_contrast": 0.6, "luma_only": True, "drop": ["Metalness"],
+                      "note": "re-toned from luminance to undyed cotton cord sRGB (222,214,196), contrast x0.6; metalness map dropped"},
+    "Clay006Terracotta": {"src": "Clay006", "color_target": (172, 96, 64), "color_contrast": 0.8,
+                          "note": "colour re-centred to unglazed terracotta sRGB (172,96,64), contrast x0.8"},
+    "Fabric066Rust": {"src": "Fabric066", "color_target": (160, 80, 50), "color_contrast": 0.8,
+                      "note": "colour re-centred to rust sRGB (160,80,50), contrast x0.8"},
     "Fabric084Emerald": {"src": "Fabric084", "color_target": (34, 82, 66), "color_contrast": 0.9,
                          "normal_keep": 0.3, "note": "colour re-centred to emerald sRGB (34,82,66), contrast x0.9; normal map flattened to 30% (smooth velvet pile)"},
 }
@@ -62,7 +71,7 @@ for name, cfg in SETS.items():
     odir = os.path.join(ROOT, "_sources", "derived", name, "2K"); os.makedirs(odir, exist_ok=True)
     for f in glob.glob(os.path.join(sdir, f"{cfg['src']}_2K-JPG_*.jpg")):
         mapname = f.rsplit("_", 1)[1][:-4]
-        if mapname == "NormalDX": continue
+        if mapname == "NormalDX" or mapname in cfg.get("drop", ()): continue
         out = os.path.join(odir, f"{name}_2K-JPG_{mapname}.jpg")
         if mapname == "Color" and ("color_target" in cfg or "color_mul" in cfg):
             a = load(f)
