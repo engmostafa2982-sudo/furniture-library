@@ -1,0 +1,149 @@
+{
+ "code": "BED-PLT-STR-160",
+ "checks": [
+  {
+   "check": "files_present",
+   "pass": true,
+   "detail": "missing=[]"
+  },
+  {
+   "check": "single_mesh_object",
+   "pass": true,
+   "detail": "[('BED-PLT-STR-160', 'MESH')]"
+  },
+  {
+   "check": "no_parent_identity_transform",
+   "pass": true,
+   "detail": "[array([1., 0., 0., 0.], dtype=float32), array([0., 1., 0., 0.], dtype=float32), array([0., 0., 1., 0.], dtype=float32), array([0., 0., 0., 1.], dtype=float32)]"
+  },
+  {
+   "check": "slot_names",
+   "pass": true,
+   "detail": "['BED-PLT-STR-160__bedding', 'BED-PLT-STR-160__cushion', 'BED-PLT-STR-160__throw', 'BED-PLT-STR-160__wood'] vs ['BED-PLT-STR-160__bedding', 'BED-PLT-STR-160__cushion', 'BED-PLT-STR-160__throw', 'BED-PLT-STR-160__wood']"
+  },
+  {
+   "check": "dims_match_catalogue",
+   "pass": true,
+   "detail": "[1.9595 2.3226 1.0983] vs [1.9595 2.3226 1.0983]"
+  },
+  {
+   "check": "origin_footprint_centre_on_floor",
+   "pass": true,
+   "detail": "centre_xy=[0. 0.] min_z=0.0000"
+  },
+  {
+   "check": "z_up_positive",
+   "pass": true,
+   "detail": "z range 0.000..1.098"
+  },
+  {
+   "check": "front_faces_minus_y",
+   "pass": true,
+   "detail": "mean y of top quarter = 0.911 (back must be +Y)"
+  },
+  {
+   "check": "normals_consistent",
+   "pass": true,
+   "detail": "1.65% of sampled faces point into the solid (66/4000)"
+  },
+  {
+   "check": "no_duplicate_faces",
+   "pass": true,
+   "detail": "0 duplicate faces"
+  },
+  {
+   "check": "no_degenerate_faces",
+   "pass": true,
+   "detail": "0 zero-area faces"
+  },
+  {
+   "check": "uv_maps",
+   "pass": true,
+   "detail": "['UVMap', 'uv_world']"
+  },
+  {
+   "check": "blend_textures_exist_relative",
+   "pass": true,
+   "detail": "missing=[] absolute=[]"
+  },
+  {
+   "check": "glb_pbr_textures",
+   "pass": true,
+   "detail": "[]"
+  },
+  {
+   "check": "glb_no_extra_nodes",
+   "pass": true,
+   "detail": "nodes=1 meshes=1"
+  },
+  {
+   "check": "web_pbr_textures",
+   "pass": true,
+   "detail": "[]"
+  },
+  {
+   "check": "web_no_extra_nodes",
+   "pass": true,
+   "detail": "nodes=1 meshes=1"
+  },
+  {
+   "check": "glb_single_object",
+   "pass": true,
+   "detail": "['BED-PLT-STR-160']"
+  },
+  {
+   "check": "glb_import_matches_blend",
+   "pass": true,
+   "detail": "slots=['BED-PLT-STR-160__bedding', 'BED-PLT-STR-160__cushion', 'BED-PLT-STR-160__throw', 'BED-PLT-STR-160__wood'] bbox=[-0.9797 -1.1613  0.    ]..[0.9797 1.1613 1.0983]"
+  },
+  {
+   "check": "gltf_round_trip",
+   "pass": true,
+   "detail": "tris 287016->287016, slots equal=True"
+  },
+  {
+   "check": "web_glb_under_1MB",
+   "pass": true,
+   "detail": "0.700 MB"
+  },
+  {
+   "check": "web_same_name_slots",
+   "pass": true,
+   "detail": "['BED-PLT-STR-160'] ['BED-PLT-STR-160__bedding', 'BED-PLT-STR-160__cushion', 'BED-PLT-STR-160__throw', 'BED-PLT-STR-160__wood']"
+  },
+  {
+   "check": "web_same_silhouette_origin",
+   "pass": true,
+   "detail": "bbox diff max 0.0 mm, tris 100000"
+  },
+  {
+   "check": "plan_svg_true_scale",
+   "pass": true,
+   "detail": "1999.5x2362.6 mm incl. 20 mm margin"
+  },
+  {
+   "check": "ifc_valid",
+   "pass": true,
+   "detail": "dims [1.96  2.323 1.098]"
+  },
+  {
+   "check": "thumbnail",
+   "pass": true,
+   "detail": "(1024, 1024)"
+  },
+  {
+   "check": "licence_cleared",
+   "pass": true,
+   "detail": "Owned (made for this library); textures CC0 1.0 (ambientCG)"
+  }
+ ],
+ "warnings": [
+  "1.65% sampled faces look inward-facing (thin shells / interpenetrating parts)"
+ ],
+ "review_flags": [],
+ "web_draco": true,
+ "pass": true,
+ "web_bytes": 700324,
+ "tris_full": 287016,
+ "tris_web": 100000
+}

@@ -693,3 +693,100 @@ fib = _blur(fib, 1); cloud = _blur(r_.normal(0, 1, (n, n)), 20)
 col = np.zeros((n, n, 3)) + np.array((238, 232, 218)) * (1 + 0.012 * cloud[..., None] / cloud.std() - 0.10 * fib[..., None].clip(0, 1))
 save("RicePaper001", {"Color": col, "NormalGL": normal_from(0.3 * fib, 0.6), "Roughness": np.full((n, n), 0.88 * 255)},
      {"dimX_cm": 30, "dimY_cm": 30, "desc": "mulberry (rice) paper with long fibres, warm white, tileable 0.3 m"})
+
+# ================================================================ batch 11 (bedroom, bohemian)
+# ---------------------------------------------------------------- vintage-look faded rug 2.0 x 3.0 m (1 px = 2 mm)
+r_ = np.random.default_rng(111)
+W, H = 1000, 1500
+yy, xx = np.mgrid[0:H, 0:W]
+ROSE, RUSTV, IND, SANDV, CRM = (np.array(c, float) for c in ((176, 110, 98), (150, 74, 56), (64, 74, 98), (200, 170, 130), (222, 204, 178)))
+dist = np.minimum(np.minimum(xx, W - 1 - xx), np.minimum(yy, H - 1 - yy))
+col = np.zeros((H, W, 3)) + ROSE
+col[dist < 120] = IND; col[(dist >= 120) & (dist < 128)] = CRM; col[dist < 112] = IND
+# border: small stepped rosettes on indigo
+bu = (np.where(np.minimum(xx, W - 1 - xx) < np.minimum(yy, H - 1 - yy), yy, xx) % 90) - 45
+bv = (np.minimum(dist, 112) - 60)
+col[(np.abs(bu) + np.abs(bv) < 26) & (dist < 112)] = RUSTV
+col[(np.abs(bu) + np.abs(bv) < 12) & (dist < 112)] = CRM
+col[(dist > 18) & (dist < 24)] = CRM; col[(dist > 96) & (dist < 102)] = CRM
+# central stepped medallion and corner spandrels
+u = np.abs(xx - W / 2) // 10 * 10; v = np.abs(yy - H / 2) // 10 * 10
+q = u / 300 + v / 420
+col[(q < 1.0) & (dist >= 128)] = RUSTV; col[(q < 0.84) & (dist >= 128)] = SANDV; col[(q < 0.66) & (dist >= 128)] = IND
+col[(q < 0.46) & (dist >= 128)] = RUSTV; col[(q < 0.22) & (dist >= 128)] = CRM
+hooks = (np.abs(q - 1.07) < 0.03) & (((u + v) // 40) % 2 == 0) & (dist >= 128)
+col[hooks] = IND
+cu = np.minimum(xx - 128, W - 129 - xx); cv = np.minimum(yy - 128, H - 129 - yy)
+spand = (cu >= 0) & (cv >= 0) & (cu / 220 + cv / 220 < 1)
+col[spand] = SANDV; col[spand & (cu / 220 + cv / 220 < 0.6)] = RUSTV
+# vintage wash: faded, warm, low-pile wear patches showing the pale foundation
+fade = np.asarray(Image.fromarray(_blur(r_.normal(0, 1, (H // 10, W // 10)), 3).astype(np.float32), mode="F").resize((W, H), Image.BICUBIC))
+fade = fade + 0.35 * _blur(r_.normal(0, 1, (H, W)), 3) * fade.std() / 0.2; fade /= fade.std()
+col = col * (0.86 + 0.05 * fade[..., None]) + np.array((236, 214, 190)) * 0.14
+wear = (fade > 1.3).astype(float) * _blur(r_.uniform(0, 1, (H, W)), 1)
+col = col * (1 - 0.35 * wear[..., None]) + np.array((226, 210, 186)) * 0.35 * wear[..., None]
+knot = r_.normal(0, 1, (H, W))
+col = col * (1 + 0.03 * knot[..., None])
+save("VintageRug001", {"Color": col, "NormalGL": normal_from(0.3 * knot - 0.4 * wear, 0.8), "Roughness": (0.93 + 0.02 * knot.clip(-1, 1)) * 255},
+     {"dimX_cm": 200, "dimY_cm": 300, "desc": "original rug design: faded rose field, stepped rust and indigo medallion, rosette border, with sun-faded wash and worn low-pile patches; 2.0 x 3.0 m, mapped once"})
+
+# ---------------------------------------------------------------- striped cotton flat-weave rug 1.2 x 1.8 m (1 px = 1.5 mm)
+r_ = np.random.default_rng(112)
+W, H = 800, 1200
+yy, xx = np.mgrid[0:H, 0:W]
+stripes = [((236, 226, 206), 70), ((178, 92, 58), 14), ((236, 226, 206), 26), ((206, 156, 70), 8), ((236, 226, 206), 26), ((60, 56, 52), 4),
+           ((236, 226, 206), 40), ((178, 92, 58), 30), ((236, 226, 206), 22)]
+seq = []
+for c, h in stripes: seq += [c] * h
+seq = seq + seq[::-1]
+row = np.array([seq[int(y / H * len(seq)) % len(seq)] for y in range(H)], float)
+col = np.repeat(row[:, None, :], W, axis=1)
+weave = (np.sin(xx * np.pi / 2.0) * np.sin(yy * np.pi / 2.0))                   # 3 mm plain-weave ridges
+slub = _blur(r_.normal(0, 1, (H, W)), 2); slub /= slub.std()
+col = col * (1 + 0.04 * weave[..., None] + 0.03 * slub[..., None])
+save("StripeRug001", {"Color": col, "NormalGL": normal_from(0.6 * weave + 0.2 * slub, 1.0), "Roughness": (0.9 + 0.03 * slub.clip(-1, 1)) * 255},
+     {"dimX_cm": 120, "dimY_cm": 180, "desc": "original design: hand-loomed cotton flat-weave, cream with rust, ochre and charcoal stripes across the width, 1.2 x 1.8 m, mapped once"})
+
+# ---------------------------------------------------------------- woven tapestry 600 x 900 mm (1 px = 0.75 mm)
+r_ = np.random.default_rng(113)
+W, H = 800, 1200
+yy, xx = np.mgrid[0:H, 0:W]; yu = H - 1 - yy
+CR, RU, MU, SA, UM = (np.array(c, float) for c in ((230, 216, 192), (168, 82, 52), (206, 150, 60), (196, 168, 128), (104, 76, 58)))
+col = np.zeros((H, W, 3)) + CR
+col[yu < 300] = SA
+hill = 300 + 90 * np.sin(xx / W * np.pi * 1.3 + 0.4)
+col[(yu < hill) & (yu >= 300 - 1)] = RU
+hill2 = 230 + 60 * np.sin(xx / W * np.pi * 2.1 + 2.0)
+col[yu < hill2] = UM
+col[np.hypot(xx - 400, yu - 760) < 170] = MU
+for k, rr in enumerate((210, 236, 262)):                                       # sun rays as woven rings
+    ring = np.abs(np.hypot(xx - 400, yu - 760) - rr) < 6
+    col[ring & (yu > hill)] = RU if k % 2 == 0 else MU
+loop = (yu > 1060) & (((xx // 10) + (yu // 10)) % 2 == 0)                    # soumak-style band at the top
+col[loop] = UM
+weft = np.sin(yy * np.pi / 2.2) ** 2                                         # horizontal weft rows
+wool = _blur(r_.normal(0, 1, (H, W)), 1)
+col = col * (0.9 + 0.12 * weft[..., None] + 0.04 * wool[..., None])
+save("Tapestry001", {"Color": col, "NormalGL": normal_from(1.1 * weft + 0.4 * wool + 0.8 * loop, 1.3), "Roughness": np.full((H, W), 0.95 * 255)},
+     {"dimX_cm": 60, "dimY_cm": 90, "desc": "original woven wall tapestry: sun over rust and umber hills on cream, wool weft texture with a looped top band, 600 x 900 mm"})
+
+# ---------------------------------------------------------------- art print 'Desert hills', 500 x 700 mm
+W, H = 1000, 1400
+yy, xx = np.mgrid[0:H, 0:W]; yu = H - 1 - yy
+col = np.zeros((H, W, 3)) + np.array((236, 226, 208))
+layers = ((0.52, 70, 1.1, 0.3, (214, 176, 138)), (0.42, 60, 1.7, 1.9, (190, 128, 92)), (0.31, 50, 1.3, 3.1, (150, 92, 66)), (0.20, 40, 2.3, 0.8, (98, 74, 60)))
+for base_, amp_, fr, ph, c in layers:
+    col[yu < H * base_ + amp_ * np.sin(xx / W * np.pi * fr + ph)] = c
+col[np.hypot(xx - 640, yu - 1010) < 120] = (206, 148, 84)
+col[(yu < 90)] = (236, 226, 208)                                             # white margin at the foot of the print
+g = paper(H, W, 114)
+grain = _blur(np.random.default_rng(114).normal(0, 1, (H, W)), 1)
+save("HillsPrint001", {"Color": col * (1 + 0.02 * g[..., None] + 0.015 * grain[..., None]), "NormalGL": normal_from(0.1 * g, 1.0), "Roughness": np.full((H, W), 0.85 * 255)},
+     {"dimX_cm": 50, "dimY_cm": 70, "desc": "original print: layered desert hills in sand, terracotta and umber under an ochre sun, matt giclee paper, 500 x 700 mm"})
+
+# ---------------------------------------------------------------- candle wax, ivory, tileable 0.1 m
+r_ = np.random.default_rng(115); n = 512
+mott = _blur(r_.normal(0, 1, (n, n)), 12); mott /= mott.std()
+col = np.zeros((n, n, 3)) + np.array((236, 226, 202)) * (1 + 0.012 * mott[..., None])
+save("CandleWax001", {"Color": col, "NormalGL": normal_from(0.05 * mott, 1.0), "Roughness": (0.55 + 0.04 * mott.clip(-1, 1)) * 255},
+     {"dimX_cm": 10, "dimY_cm": 10, "desc": "ivory pillar-candle wax (paraffin / soy), soft satin surface, tileable 0.1 m (subsurface set on the material)"})

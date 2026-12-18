@@ -1,0 +1,51 @@
+{
+ "code": "RUG-STP-STR-180",
+ "dims_m": [
+  1.2,
+  1.9603,
+  0.008
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "fabric",
+  "rope"
+ ],
+ "full_tris": 2412,
+ "web_tris": 2412,
+ "web_bytes": 381280,
+ "web_tex_px": 512,
+ "web_draco": false,
+ "textures": [
+  "RUG-STP-STR-180_Rope002Cotton_Color_2k.jpg",
+  "RUG-STP-STR-180_Rope002Cotton_NormalGL_2k.jpg",
+  "RUG-STP-STR-180_Rope002Cotton_Roughness_2k.jpg",
+  "RUG-STP-STR-180_StripeRug001_Color_2k.jpg",
+  "RUG-STP-STR-180_StripeRug001_NormalGL_2k.jpg",
+  "RUG-STP-STR-180_StripeRug001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/boho_bed.py, rug_fringed)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/textiles/RUG/RUG-STP-STR-180/RUG-STP-STR-180.blend",
+  "glb": "library/textiles/RUG/RUG-STP-STR-180/RUG-STP-STR-180.glb",
+  "web_glb": "library/textiles/RUG/RUG-STP-STR-180/RUG-STP-STR-180_web.glb",
+  "plan_svg": "library/textiles/RUG/RUG-STP-STR-180/RUG-STP-STR-180_plan.svg",
+  "ifc": "library/textiles/RUG/RUG-STP-STR-180/RUG-STP-STR-180.ifc",
+  "thumb": "library/textiles/RUG/RUG-STP-STR-180/RUG-STP-STR-180_thumb.png",
+  "textures": "library/textiles/RUG/RUG-STP-STR-180/textures/"
+ },
+ "build_log": [
+  "   0.1s geometry ok dims=[1.2, 1.9603, 0.008] faces=1062 slots=['fabric', 'rope']",
+  "   0.1s seat height None",
+  "   0.5s blend + full glb ok, textures=6",
+  "  12.1s plan svg ok",
+  "  12.2s ifc ok",
+  " 101.2s thumbnail ok",
+  " 102.8s web glb 0.38 MB, tex 512px q75, tris 2412, draco=False"
+ ]
+}

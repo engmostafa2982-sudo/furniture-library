@@ -1,0 +1,61 @@
+{
+ "code": "BED-CAN-STR-180",
+ "dims_m": [
+  2.1822,
+  2.2548,
+  1.1983
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "wood",
+  "cane",
+  "bedding",
+  "cushion"
+ ],
+ "full_tris": 281384,
+ "web_tris": 24000,
+ "web_bytes": 995608,
+ "web_tex_px": 512,
+ "web_draco": true,
+ "textures": [
+  "BED-CAN-STR-180_CaneWebbing001_Color_2k.jpg",
+  "BED-CAN-STR-180_CaneWebbing001_NormalGL_2k.jpg",
+  "BED-CAN-STR-180_CaneWebbing001_Opacity_2k.jpg",
+  "BED-CAN-STR-180_CaneWebbing001_Roughness_2k.jpg",
+  "BED-CAN-STR-180_Fabric066Rust_Color_2k.jpg",
+  "BED-CAN-STR-180_Fabric066Rust_NormalGL_2k.jpg",
+  "BED-CAN-STR-180_Fabric066Rust_Roughness_2k.jpg",
+  "BED-CAN-STR-180_Fabric066White_Color_2k.jpg",
+  "BED-CAN-STR-180_Fabric066White_NormalGL_2k.jpg",
+  "BED-CAN-STR-180_Fabric066White_Roughness_2k.jpg",
+  "BED-CAN-STR-180_Wood068Oak_Color_2k.jpg",
+  "BED-CAN-STR-180_Wood068Oak_NormalGL_2k.jpg",
+  "BED-CAN-STR-180_Wood068Oak_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/boho_bed.py, bed_cane_panel)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/BED/BED-CAN-STR-180/BED-CAN-STR-180.blend",
+  "glb": "library/furniture/BED/BED-CAN-STR-180/BED-CAN-STR-180.glb",
+  "web_glb": "library/furniture/BED/BED-CAN-STR-180/BED-CAN-STR-180_web.glb",
+  "plan_svg": "library/furniture/BED/BED-CAN-STR-180/BED-CAN-STR-180_plan.svg",
+  "ifc": "library/furniture/BED/BED-CAN-STR-180/BED-CAN-STR-180.ifc",
+  "thumb": "library/furniture/BED/BED-CAN-STR-180/BED-CAN-STR-180_thumb.png",
+  "textures": "library/furniture/BED/BED-CAN-STR-180/textures/"
+ },
+ "build_log": [
+  "   1.5s geometry ok dims=[2.1822, 2.2548, 1.1983] faces=145146 slots=['wood', 'cane', 'bedding', 'cushion']",
+  "   1.5s seat height None",
+  "full glb textures re-encoded JPEG q92 (22.6 MB)",
+  "   6.4s blend + full glb ok, textures=13",
+  "  17.1s plan svg ok",
+  "  17.3s ifc ok",
+  " 159.6s thumbnail ok",
+  " 180.3s web glb 1.00 MB, tex 512px q70, tris 24000, draco=True"
+ ]
+}

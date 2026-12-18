@@ -1,0 +1,54 @@
+{
+ "code": "VNT-CAN-STR-100",
+ "dims_m": [
+  1.0,
+  0.45,
+  0.7608
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "wood",
+  "frame",
+  "cane",
+  "handle"
+ ],
+ "full_tris": 1708,
+ "web_tris": 1708,
+ "web_bytes": 722108,
+ "web_tex_px": 512,
+ "web_draco": false,
+ "textures": [
+  "VNT-CAN-STR-100_CaneWebbing001_Color_2k.jpg",
+  "VNT-CAN-STR-100_CaneWebbing001_NormalGL_2k.jpg",
+  "VNT-CAN-STR-100_CaneWebbing001_Opacity_2k.jpg",
+  "VNT-CAN-STR-100_CaneWebbing001_Roughness_2k.jpg",
+  "VNT-CAN-STR-100_Wood068Oak_Color_2k.jpg",
+  "VNT-CAN-STR-100_Wood068Oak_NormalGL_2k.jpg",
+  "VNT-CAN-STR-100_Wood068Oak_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/boho_bed.py, dressing_table_cane)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/VNT/VNT-CAN-STR-100/VNT-CAN-STR-100.blend",
+  "glb": "library/furniture/VNT/VNT-CAN-STR-100/VNT-CAN-STR-100.glb",
+  "web_glb": "library/furniture/VNT/VNT-CAN-STR-100/VNT-CAN-STR-100_web.glb",
+  "plan_svg": "library/furniture/VNT/VNT-CAN-STR-100/VNT-CAN-STR-100_plan.svg",
+  "ifc": "library/furniture/VNT/VNT-CAN-STR-100/VNT-CAN-STR-100.ifc",
+  "thumb": "library/furniture/VNT/VNT-CAN-STR-100/VNT-CAN-STR-100_thumb.png",
+  "textures": "library/furniture/VNT/VNT-CAN-STR-100/textures/"
+ },
+ "build_log": [
+  "   0.1s geometry ok dims=[1.0, 0.45, 0.7608] faces=912 slots=['wood', 'frame', 'cane', 'handle']",
+  "   0.1s seat height None",
+  "   1.2s blend + full glb ok, textures=7",
+  "   1.8s plan svg ok",
+  "   1.9s ifc ok",
+  "  62.0s thumbnail ok",
+  "  66.3s web glb 0.72 MB, tex 512px q75, tris 1708, draco=False"
+ ]
+}

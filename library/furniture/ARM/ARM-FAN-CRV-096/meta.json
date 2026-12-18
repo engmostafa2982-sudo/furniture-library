@@ -1,0 +1,51 @@
+{
+ "code": "ARM-FAN-CRV-096",
+ "dims_m": [
+  0.9074,
+  0.8889,
+  1.3987
+ ],
+ "seat_height_m": 0.47,
+ "slots": [
+  "rattan",
+  "cushion"
+ ],
+ "full_tris": 32524,
+ "web_tris": 32524,
+ "web_bytes": 404452,
+ "web_tex_px": 512,
+ "web_draco": true,
+ "textures": [
+  "ARM-FAN-CRV-096_Fabric066Rust_Color_2k.jpg",
+  "ARM-FAN-CRV-096_Fabric066Rust_NormalGL_2k.jpg",
+  "ARM-FAN-CRV-096_Fabric066Rust_Roughness_2k.jpg",
+  "ARM-FAN-CRV-096_Wicker011A_Color_2k.jpg",
+  "ARM-FAN-CRV-096_Wicker011A_NormalGL_2k.jpg",
+  "ARM-FAN-CRV-096_Wicker011A_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/boho_bed.py, chair_fan_back)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/ARM/ARM-FAN-CRV-096/ARM-FAN-CRV-096.blend",
+  "glb": "library/furniture/ARM/ARM-FAN-CRV-096/ARM-FAN-CRV-096.glb",
+  "web_glb": "library/furniture/ARM/ARM-FAN-CRV-096/ARM-FAN-CRV-096_web.glb",
+  "plan_svg": "library/furniture/ARM/ARM-FAN-CRV-096/ARM-FAN-CRV-096_plan.svg",
+  "ifc": "library/furniture/ARM/ARM-FAN-CRV-096/ARM-FAN-CRV-096.ifc",
+  "thumb": "library/furniture/ARM/ARM-FAN-CRV-096/ARM-FAN-CRV-096_thumb.png",
+  "textures": "library/furniture/ARM/ARM-FAN-CRV-096/textures/"
+ },
+ "build_log": [
+  "   0.2s geometry ok dims=[0.9074, 0.8889, 1.3987] faces=16230 slots=['rattan', 'cushion']",
+  "   0.2s seat height 0.47",
+  "   1.3s blend + full glb ok, textures=6",
+  "   8.3s plan svg ok",
+  "   8.5s ifc ok",
+  " 148.7s thumbnail ok",
+  " 153.9s web glb 0.40 MB, tex 512px q75, tris 32524, draco=True"
+ ]
+}

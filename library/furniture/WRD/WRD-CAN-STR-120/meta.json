@@ -1,0 +1,54 @@
+{
+ "code": "WRD-CAN-STR-120",
+ "dims_m": [
+  1.23,
+  0.603,
+  1.95
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "body",
+  "frame",
+  "cane",
+  "handle"
+ ],
+ "full_tris": 2216,
+ "web_tris": 2216,
+ "web_bytes": 741188,
+ "web_tex_px": 512,
+ "web_draco": false,
+ "textures": [
+  "WRD-CAN-STR-120_CaneWebbing001_Color_2k.jpg",
+  "WRD-CAN-STR-120_CaneWebbing001_NormalGL_2k.jpg",
+  "WRD-CAN-STR-120_CaneWebbing001_Opacity_2k.jpg",
+  "WRD-CAN-STR-120_CaneWebbing001_Roughness_2k.jpg",
+  "WRD-CAN-STR-120_Wood068Oak_Color_2k.jpg",
+  "WRD-CAN-STR-120_Wood068Oak_NormalGL_2k.jpg",
+  "WRD-CAN-STR-120_Wood068Oak_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/boho_bed.py, wardrobe_cane)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/WRD/WRD-CAN-STR-120/WRD-CAN-STR-120.blend",
+  "glb": "library/furniture/WRD/WRD-CAN-STR-120/WRD-CAN-STR-120.glb",
+  "web_glb": "library/furniture/WRD/WRD-CAN-STR-120/WRD-CAN-STR-120_web.glb",
+  "plan_svg": "library/furniture/WRD/WRD-CAN-STR-120/WRD-CAN-STR-120_plan.svg",
+  "ifc": "library/furniture/WRD/WRD-CAN-STR-120/WRD-CAN-STR-120.ifc",
+  "thumb": "library/furniture/WRD/WRD-CAN-STR-120/WRD-CAN-STR-120_thumb.png",
+  "textures": "library/furniture/WRD/WRD-CAN-STR-120/textures/"
+ },
+ "build_log": [
+  "   0.1s geometry ok dims=[1.23, 0.603, 1.95] faces=1444 slots=['body', 'frame', 'cane', 'handle']",
+  "   0.1s seat height None",
+  "   1.3s blend + full glb ok, textures=7",
+  "   2.0s plan svg ok",
+  "   2.2s ifc ok",
+  " 161.6s thumbnail ok",
+  " 166.5s web glb 0.74 MB, tex 512px q75, tris 2216, draco=False"
+ ]
+}

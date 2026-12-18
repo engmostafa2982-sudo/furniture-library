@@ -1,0 +1,47 @@
+{
+ "code": "NST-CRV-CRV-042",
+ "dims_m": [
+  0.42,
+  0.42,
+  0.52
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "wood"
+ ],
+ "full_tris": 29184,
+ "web_tris": 29184,
+ "web_bytes": 382516,
+ "web_tex_px": 1024,
+ "web_draco": true,
+ "textures": [
+  "NST-CRV-CRV-042_Wood066_Color_2k.jpg",
+  "NST-CRV-CRV-042_Wood066_NormalGL_2k.jpg",
+  "NST-CRV-CRV-042_Wood066_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/boho_bed.py, nightstand_carved)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/NST/NST-CRV-CRV-042/NST-CRV-CRV-042.blend",
+  "glb": "library/furniture/NST/NST-CRV-CRV-042/NST-CRV-CRV-042.glb",
+  "web_glb": "library/furniture/NST/NST-CRV-CRV-042/NST-CRV-CRV-042_web.glb",
+  "plan_svg": "library/furniture/NST/NST-CRV-CRV-042/NST-CRV-CRV-042_plan.svg",
+  "ifc": "library/furniture/NST/NST-CRV-CRV-042/NST-CRV-CRV-042.ifc",
+  "thumb": "library/furniture/NST/NST-CRV-CRV-042/NST-CRV-CRV-042_thumb.png",
+  "textures": "library/furniture/NST/NST-CRV-CRV-042/textures/"
+ },
+ "build_log": [
+  "   0.2s geometry ok dims=[0.42, 0.42, 0.52] faces=29184 slots=['wood']",
+  "   0.2s seat height None",
+  "   0.9s blend + full glb ok, textures=3",
+  "   9.1s plan svg ok",
+  "   9.3s ifc ok",
+  " 122.4s thumbnail ok",
+  " 124.6s web glb 0.38 MB, tex 1024px q80, tris 29184, draco=True"
+ ]
+}

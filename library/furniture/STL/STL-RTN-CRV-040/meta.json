@@ -1,0 +1,55 @@
+{
+ "code": "STL-RTN-CRV-040",
+ "dims_m": [
+  0.42,
+  0.42,
+  0.464
+ ],
+ "seat_height_m": 0.46,
+ "slots": [
+  "wood",
+  "rattan",
+  "cushion"
+ ],
+ "full_tris": 9532,
+ "web_tris": 9532,
+ "web_bytes": 654680,
+ "web_tex_px": 512,
+ "web_draco": false,
+ "textures": [
+  "STL-RTN-CRV-040_Fabric066Mustard_Color_2k.jpg",
+  "STL-RTN-CRV-040_Fabric066Mustard_NormalGL_2k.jpg",
+  "STL-RTN-CRV-040_Fabric066Mustard_Roughness_2k.jpg",
+  "STL-RTN-CRV-040_Wicker011A_Color_2k.jpg",
+  "STL-RTN-CRV-040_Wicker011A_NormalGL_2k.jpg",
+  "STL-RTN-CRV-040_Wicker011A_Roughness_2k.jpg",
+  "STL-RTN-CRV-040_Wood068Oak_Color_2k.jpg",
+  "STL-RTN-CRV-040_Wood068Oak_NormalGL_2k.jpg",
+  "STL-RTN-CRV-040_Wood068Oak_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/boho_bed.py, stool_rattan)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/STL/STL-RTN-CRV-040/STL-RTN-CRV-040.blend",
+  "glb": "library/furniture/STL/STL-RTN-CRV-040/STL-RTN-CRV-040.glb",
+  "web_glb": "library/furniture/STL/STL-RTN-CRV-040/STL-RTN-CRV-040_web.glb",
+  "plan_svg": "library/furniture/STL/STL-RTN-CRV-040/STL-RTN-CRV-040_plan.svg",
+  "ifc": "library/furniture/STL/STL-RTN-CRV-040/STL-RTN-CRV-040.ifc",
+  "thumb": "library/furniture/STL/STL-RTN-CRV-040/STL-RTN-CRV-040_thumb.png",
+  "textures": "library/furniture/STL/STL-RTN-CRV-040/textures/"
+ },
+ "build_log": [
+  "   0.1s geometry ok dims=[0.42, 0.42, 0.464] faces=4898 slots=['wood', 'rattan', 'cushion']",
+  "   0.1s seat height 0.46",
+  "   1.4s blend + full glb ok, textures=9",
+  "   4.4s plan svg ok",
+  "   4.6s ifc ok",
+  "  68.8s thumbnail ok",
+  "  74.0s web glb 0.65 MB, tex 512px q75, tris 9532, draco=False"
+ ]
+}

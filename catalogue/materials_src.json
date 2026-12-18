@@ -1643,5 +1643,141 @@
   ],
   "price_sar_m2": 60,
   "price_est": true
+ },
+ "MAT-TEX-VNT-001": {
+  "type": "textile",
+  "subtype": "hand-knotted wool rug, low pile, vintage wash",
+  "name_en": "Vintage-look wool rug design, faded rose and indigo (2.0 x 3.0 m)",
+  "name_ar": "تصميم سجادة صوف بمظهر عتيق، وردي باهت ونيلي (2.0 × 3.0 م)",
+  "src_dir": "_sources/owned/VintageRug001/2K",
+  "acg_id": null,
+  "owned_id": "VintageRug001",
+  "res": "2K",
+  "repeat_m": 3.0,
+  "tintable": false,
+  "bsdf": {},
+  "applies_to": [
+   "fabric"
+  ],
+  "price_sar_m2": 0,
+  "price_est": true,
+  "repeat_xy": [
+   2.0,
+   3.0
+  ]
+ },
+ "MAT-TEX-STP-001": {
+  "type": "textile",
+  "subtype": "hand-loomed cotton flat-weave",
+  "name_en": "Striped cotton flat-weave rug design, cream with rust and ochre (1.2 x 1.8 m)",
+  "name_ar": "تصميم سجادة قطن منسوجة مسطحة مخططة، كريمي مع صدئي ومغرة (1.2 × 1.8 م)",
+  "src_dir": "_sources/owned/StripeRug001/2K",
+  "acg_id": null,
+  "owned_id": "StripeRug001",
+  "res": "2K",
+  "repeat_m": 1.8,
+  "tintable": false,
+  "bsdf": {},
+  "applies_to": [
+   "fabric"
+  ],
+  "price_sar_m2": 0,
+  "price_est": true,
+  "repeat_xy": [
+   1.2,
+   1.8
+  ]
+ },
+ "MAT-ART-TPS-001": {
+  "type": "art",
+  "subtype": "woven wool tapestry",
+  "name_en": "Original woven tapestry, Sun over hills (60 x 90 cm)",
+  "name_ar": "نسيج جداري أصلي، شمس فوق التلال (60 × 90 سم)",
+  "src_dir": "_sources/owned/Tapestry001/2K",
+  "acg_id": null,
+  "owned_id": "Tapestry001",
+  "res": "2K",
+  "repeat_m": 0.9,
+  "tintable": false,
+  "bsdf": {},
+  "applies_to": [
+   "panel"
+  ],
+  "price_sar_m2": 0,
+  "price_est": true,
+  "repeat_xy": [
+   0.6,
+   0.9
+  ]
+ },
+ "MAT-ART-HIL-001": {
+  "type": "art",
+  "subtype": "giclee print on matt paper",
+  "name_en": "Original print, Desert hills (50 x 70 cm)",
+  "name_ar": "طبعة أصلية، تلال صحراوية (50 × 70 سم)",
+  "src_dir": "_sources/owned/HillsPrint001/2K",
+  "acg_id": null,
+  "owned_id": "HillsPrint001",
+  "res": "2K",
+  "repeat_m": 0.7,
+  "tintable": false,
+  "bsdf": {},
+  "applies_to": [
+   "panel"
+  ],
+  "price_sar_m2": 0,
+  "price_est": true,
+  "repeat_xy": [
+   0.5,
+   0.7
+  ]
+ },
+ "MAT-WAX-IVR-001": {
+  "type": "wax",
+  "subtype": "pillar-candle wax",
+  "name_en": "Candle wax, ivory (soft satin)",
+  "name_ar": "شمع الشموع، عاجي (نصف لامع ناعم)",
+  "src_dir": "_sources/owned/CandleWax001/2K",
+  "acg_id": null,
+  "owned_id": "CandleWax001",
+  "res": "2K",
+  "repeat_m": 0.1,
+  "tintable": false,
+  "bsdf": {
+   "Subsurface Weight": 0.6,
+   "Subsurface Radius": [
+    0.012,
+    0.008,
+    0.005
+   ],
+   "Subsurface Scale": 0.6
+  },
+  "applies_to": [
+   "candle"
+  ],
+  "price_sar_m2": 0,
+  "price_est": true
+ },
+ "MAT-FAB-GAU-001": {
+  "type": "fabric",
+  "subtype": "sheer cotton gauze (voile)",
+  "name_en": "Sheer cotton gauze, white (light-filtering)",
+  "name_ar": "شاش قطني شفاف، أبيض (يمرر الضوء)",
+  "src_dir": "_sources/derived/Fabric066White/2K",
+  "acg_id": "Fabric066",
+  "res": "2K",
+  "repeat_m": 0.4,
+  "tintable": true,
+  "bsdf": {
+   "Sheen Weight": 0.2,
+   "Alpha": 0.55
+  },
+  "applies_to": [
+   "sheer",
+   "fabric"
+  ],
+  "price_sar_m2": 45,
+  "price_est": true,
+  "derived": "Fabric066White"
  }
 }

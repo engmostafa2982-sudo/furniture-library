@@ -78,7 +78,7 @@ if rng:
 # plausibility: real-world ranges per type (W, D, H, seat). Out of range -> review flag
 # (blocks approval but is not a hard failure: the source may be right and the range wrong).
 RANGES = {"SOF": ((1.2, 3.8), (0.6, 1.8), (0.6, 1.1), (0.36, 0.50)),
-          "ARM": ((0.55, 1.10), (0.60, 1.10), (0.65, 1.20), (0.36, 0.50)),
+          "ARM": ((0.55, 1.10), (0.60, 1.10), (0.65, 1.50), (0.36, 0.50)),        # up to 1.5 m for fan-back / peacock rattan chairs
           "POF": ((0.35, 1.30), (0.35, 1.30), (0.30, 0.50), None),
           "CTB": ((0.50, 1.80), (0.40, 1.40), (0.28, 0.50), None),
           "STB": ((0.30, 0.70), (0.30, 0.70), (0.40, 0.70), None),
@@ -89,7 +89,7 @@ RANGES = {"SOF": ((1.2, 3.8), (0.6, 1.8), (0.6, 1.1), (0.36, 0.50)),
           "SCR": ((0.90, 2.40), (0.05, 0.60), (1.50, 2.10), None),
           "RUG": ((0.60, 4.00), (0.50, 5.00), (0.004, 0.03), None),
           "CUR": ((0.60, 3.00), (0.03, 0.25), (2.00, 3.50), None),
-          "BED": ((0.95, 3.20), (1.95, 2.40), (0.80, 1.90), None),          # up to 1.9 m for bunk / house-frame kids' beds; 3.2 m wide with built-in bedside ledges
+          "BED": ((0.95, 3.20), (1.95, 2.40), (0.80, 2.30), None),          # up to 1.9 m for bunk / house-frame kids' beds, 2.3 m for four-poster beds; 3.2 m wide with built-in bedside ledges
           "NST": ((0.35, 0.70), (0.30, 0.55), (0.40, 0.75), None),
           "DRS": ((0.80, 2.00), (0.40, 0.60), (0.70, 1.30), None),
           "WRD": ((0.80, 3.60), (0.50, 0.75), (1.80, 2.70), None),

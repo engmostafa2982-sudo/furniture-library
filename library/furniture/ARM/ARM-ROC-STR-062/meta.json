@@ -1,0 +1,52 @@
+{
+ "code": "ARM-ROC-STR-062",
+ "dims_m": [
+  0.62,
+  0.8758,
+  0.8887
+ ],
+ "seat_height_m": 0.4,
+ "slots": [
+  "frame",
+  "cane"
+ ],
+ "full_tris": 3096,
+ "web_tris": 3096,
+ "web_bytes": 750160,
+ "web_tex_px": 512,
+ "web_draco": false,
+ "textures": [
+  "ARM-ROC-STR-062_CaneWebbing001_Color_2k.jpg",
+  "ARM-ROC-STR-062_CaneWebbing001_NormalGL_2k.jpg",
+  "ARM-ROC-STR-062_CaneWebbing001_Opacity_2k.jpg",
+  "ARM-ROC-STR-062_CaneWebbing001_Roughness_2k.jpg",
+  "ARM-ROC-STR-062_Wood068Oak_Color_2k.jpg",
+  "ARM-ROC-STR-062_Wood068Oak_NormalGL_2k.jpg",
+  "ARM-ROC-STR-062_Wood068Oak_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/boho_bed.py, chair_rocking)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/ARM/ARM-ROC-STR-062/ARM-ROC-STR-062.blend",
+  "glb": "library/furniture/ARM/ARM-ROC-STR-062/ARM-ROC-STR-062.glb",
+  "web_glb": "library/furniture/ARM/ARM-ROC-STR-062/ARM-ROC-STR-062_web.glb",
+  "plan_svg": "library/furniture/ARM/ARM-ROC-STR-062/ARM-ROC-STR-062_plan.svg",
+  "ifc": "library/furniture/ARM/ARM-ROC-STR-062/ARM-ROC-STR-062.ifc",
+  "thumb": "library/furniture/ARM/ARM-ROC-STR-062/ARM-ROC-STR-062_thumb.png",
+  "textures": "library/furniture/ARM/ARM-ROC-STR-062/textures/"
+ },
+ "build_log": [
+  "   0.1s geometry ok dims=[0.62, 0.8758, 0.8887] faces=1434 slots=['frame', 'cane']",
+  "   0.1s seat height 0.4",
+  "   0.9s blend + full glb ok, textures=7",
+  "   2.0s plan svg ok",
+  "   2.1s ifc ok",
+  " 136.7s thumbnail ok",
+  " 138.9s web glb 0.75 MB, tex 512px q75, tris 3096, draco=False"
+ ]
+}

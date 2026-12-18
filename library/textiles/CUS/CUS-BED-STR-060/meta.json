@@ -1,0 +1,51 @@
+{
+ "code": "CUS-BED-STR-060",
+ "dims_m": [
+  0.7919,
+  0.6536,
+  0.5179
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "fabric",
+  "cushion"
+ ],
+ "full_tris": 66808,
+ "web_tris": 24000,
+ "web_bytes": 871092,
+ "web_tex_px": 512,
+ "web_draco": false,
+ "textures": [
+  "CUS-BED-STR-060_Fabric066Rust_Color_2k.jpg",
+  "CUS-BED-STR-060_Fabric066Rust_NormalGL_2k.jpg",
+  "CUS-BED-STR-060_Fabric066Rust_Roughness_2k.jpg",
+  "CUS-BED-STR-060_MudCloth001_Color_2k.jpg",
+  "CUS-BED-STR-060_MudCloth001_NormalGL_2k.jpg",
+  "CUS-BED-STR-060_MudCloth001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/boho_bed.py, cushions_bed)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/textiles/CUS/CUS-BED-STR-060/CUS-BED-STR-060.blend",
+  "glb": "library/textiles/CUS/CUS-BED-STR-060/CUS-BED-STR-060.glb",
+  "web_glb": "library/textiles/CUS/CUS-BED-STR-060/CUS-BED-STR-060_web.glb",
+  "plan_svg": "library/textiles/CUS/CUS-BED-STR-060/CUS-BED-STR-060_plan.svg",
+  "ifc": "library/textiles/CUS/CUS-BED-STR-060/CUS-BED-STR-060.ifc",
+  "thumb": "library/textiles/CUS/CUS-BED-STR-060/CUS-BED-STR-060_thumb.png",
+  "textures": "library/textiles/CUS/CUS-BED-STR-060/textures/"
+ },
+ "build_log": [
+  "   0.3s geometry ok dims=[0.7919, 0.6536, 0.5179] faces=34852 slots=['fabric', 'cushion']",
+  "   0.3s seat height None",
+  "   1.0s blend + full glb ok, textures=6",
+  "   7.9s plan svg ok",
+  "   8.2s ifc ok",
+  " 121.7s thumbnail ok",
+  " 124.6s web glb 0.87 MB, tex 512px q75, tris 24000, draco=False"
+ ]
+}

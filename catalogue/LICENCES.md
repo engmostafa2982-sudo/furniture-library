@@ -376,6 +376,46 @@ Every asset below is cleared for commercial use in client deliverables (rendered
 | ART-ARC-STR-090 | approved | Procedural (this library, tools/procedural/bedroom.py, canvas_framed) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
 | MIR-ORG-CRV-090 | approved | Procedural (this library, tools/procedural/warm_living.py, mirror_organic) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
 | CDL-TRY-STR-040 | needs_review | Procedural (this library, tools/procedural/warm_living.py, candles_tray) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| BED-RTN-CRV-160 | approved | Procedural (this library, tools/procedural/boho_bed.py, bed_rattan_arch) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| BED-CAN-STR-180 | approved | Procedural (this library, tools/procedural/boho_bed.py, bed_cane_panel) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| BED-PLT-STR-160 | approved | Procedural (this library, tools/procedural/boho_bed.py, bed_low_platform) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| BED-CNP-STR-180 | approved | Procedural (this library, tools/procedural/boho_bed.py, bed_canopy) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| HBD-RTN-CRV-180 | approved | Procedural (this library, tools/procedural/boho_bed.py, headboard_rattan_scallop) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| NST-RTN-CRV-045 | approved | Procedural (this library, tools/procedural/boho_bed.py, nightstand_rattan_drum) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| NST-CAN-STR-050 | approved | Procedural (this library, tools/procedural/boho_bed.py, nightstand_cane_drawer) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| NST-CRV-CRV-042 | approved | Procedural (this library, tools/procedural/boho_bed.py, nightstand_carved) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| DRS-CAN-STR-120 | approved | Procedural (this library, tools/procedural/boho_bed.py, dresser_cane) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| WRD-CAN-STR-120 | needs_review | Procedural (this library, tools/procedural/boho_bed.py, wardrobe_cane) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| CHT-RTN-STR-100 | approved | Procedural (this library, tools/procedural/boho_bed.py, chest_rattan) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| CLR-OAK-STR-100 | approved | Procedural (this library, tools/procedural/boho_bed.py, clothes_rail) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| SCR-RTN-CRV-150 | approved | Procedural (this library, tools/procedural/boho_bed.py, screen_rattan) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| ARM-FAN-CRV-096 | approved | Procedural (this library, tools/procedural/boho_bed.py, chair_fan_back) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| ARM-ROC-STR-062 | approved | Procedural (this library, tools/procedural/boho_bed.py, chair_rocking) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| BEN-RTN-STR-120 | approved | Procedural (this library, tools/procedural/boho_bed.py, bench_rattan) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| POF-LEA-CRV-055 | approved | Procedural (this library, tools/procedural/boho_bed.py, pouf_leather) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| VNT-CAN-STR-100 | approved | Procedural (this library, tools/procedural/boho_bed.py, dressing_table_cane) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| STL-RTN-CRV-040 | approved | Procedural (this library, tools/procedural/boho_bed.py, stool_rattan) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| PND-BSK-CRV-040 | approved | Procedural (this library, tools/procedural/boho_bed.py, pendant_basket) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| PND-TRI-CRV-070 | approved | Procedural (this library, tools/procedural/boho_bed.py, pendant_trio) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| TLP-MSH-CRV-040 | approved | Procedural (this library, tools/procedural/boho_bed.py, lamp_mushroom) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| TLP-GRD-CRV-038 | approved | Procedural (this library, tools/procedural/boho_bed.py, lamp_gourd_pleated) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| FLP-CON-CRV-056 | approved | Procedural (this library, tools/procedural/boho_bed.py, floor_lamp_cone) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| WSC-SWG-STR-055 | approved | Procedural (this library, tools/procedural/boho_bed.py, wall_swing_arm) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| RUG-VNT-STR-300 | approved | Procedural (this library, tools/procedural/bedroom.py, rug_plain) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| RUG-STP-STR-180 | approved | Procedural (this library, tools/procedural/boho_bed.py, rug_fringed) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| THR-TER-STR-050 | approved | Procedural (this library, tools/procedural/boho.py, throw_folded) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| CUS-BED-STR-060 | approved | Procedural (this library, tools/procedural/boho_bed.py, cushions_bed) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| CUR-GAU-STR-140 | needs_review | Procedural (this library, tools/procedural/drape.py, curtain) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| CUR-RST-STR-140 | approved | Procedural (this library, tools/procedural/drape.py, curtain) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| ART-TPS-STR-060 | approved | Procedural (this library, tools/procedural/boho_bed.py, tapestry) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| MIR-RTN-CRV-070 | approved | Procedural (this library, tools/procedural/boho_bed.py, mirror_arch_rattan) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| MIR-FLW-CRV-062 | approved | Procedural (this library, tools/procedural/boho_bed.py, mirror_flower) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| CDL-TER-CRV-030 | approved | Procedural (this library, tools/procedural/boho_bed.py, candles_terracotta) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| BSK-LND-CRV-044 | approved | Procedural (this library, tools/procedural/boho_bed.py, laundry_basket) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| HKR-PEG-STR-090 | approved | Procedural (this library, tools/procedural/boho_bed.py, peg_rail_hat) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| ART-FAN-CRV-062 | approved | Procedural (this library, tools/procedural/boho_bed.py, wall_fans) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| ART-HIL-STR-050 | approved | Procedural (this library, tools/procedural/bedroom.py, canvas_framed) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| VAS-JUT-CRV-034 | needs_review | Procedural (this library, tools/procedural/boho_bed.py, vases_jute) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
 
 ## Materials and textures
 
@@ -456,6 +496,12 @@ Every asset below is cleared for commercial use in client deliverables (rendered
 | MAT-TEX-WRM-001 | Made for this library (tools/make_owned_textures.py, WarmRug001) | Owned (made for this library) | made in this library |
 | MAT-ART-ARC-001 | Made for this library (tools/make_owned_textures.py, ArchArt001) | Owned (made for this library) | made in this library |
 | MAT-PAP-RIC-001 | Made for this library (tools/make_owned_textures.py, RicePaper001) | Owned (made for this library) | made in this library |
+| MAT-TEX-VNT-001 | Made for this library (tools/make_owned_textures.py, VintageRug001) | Owned (made for this library) | made in this library |
+| MAT-TEX-STP-001 | Made for this library (tools/make_owned_textures.py, StripeRug001) | Owned (made for this library) | made in this library |
+| MAT-ART-TPS-001 | Made for this library (tools/make_owned_textures.py, Tapestry001) | Owned (made for this library) | made in this library |
+| MAT-ART-HIL-001 | Made for this library (tools/make_owned_textures.py, HillsPrint001) | Owned (made for this library) | made in this library |
+| MAT-WAX-IVR-001 | Made for this library (tools/make_owned_textures.py, CandleWax001) | Owned (made for this library) | made in this library |
+| MAT-FAB-GAU-001 | ambientCG Fabric066 (adjusted: colour re-centred to off-white sRGB (230,226,216), contrast x0.45 (bedding)) | CC0 1.0 | https://ambientcg.com/view?id=Fabric066 |
 | (room renders only) | Poly Haven HDRI kloofendal_48d_partly_cloudy_puresky | CC0 1.0 | https://polyhaven.com/a/kloofendal_48d_partly_cloudy_puresky |
 
 ## Licence texts

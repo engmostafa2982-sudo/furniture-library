@@ -1,0 +1,57 @@
+{
+ "code": "BED-CNP-STR-180",
+ "dims_m": [
+  2.2025,
+  2.2691,
+  2.1
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "wood",
+  "sheer",
+  "bedding",
+  "cushion"
+ ],
+ "full_tris": 417544,
+ "web_tris": 100000,
+ "web_bytes": 760276,
+ "web_tex_px": 512,
+ "web_draco": true,
+ "textures": [
+  "BED-CNP-STR-180_Fabric066Mustard_Color_2k.jpg",
+  "BED-CNP-STR-180_Fabric066Mustard_NormalGL_2k.jpg",
+  "BED-CNP-STR-180_Fabric066Mustard_Roughness_2k.jpg",
+  "BED-CNP-STR-180_Fabric066White_Color_2k.jpg",
+  "BED-CNP-STR-180_Fabric066White_NormalGL_2k.jpg",
+  "BED-CNP-STR-180_Fabric066White_Roughness_2k.jpg",
+  "BED-CNP-STR-180_Wood068Oak_Color_2k.jpg",
+  "BED-CNP-STR-180_Wood068Oak_NormalGL_2k.jpg",
+  "BED-CNP-STR-180_Wood068Oak_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/boho_bed.py, bed_canopy)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/BED/BED-CNP-STR-180/BED-CNP-STR-180.blend",
+  "glb": "library/furniture/BED/BED-CNP-STR-180/BED-CNP-STR-180.glb",
+  "web_glb": "library/furniture/BED/BED-CNP-STR-180/BED-CNP-STR-180_web.glb",
+  "plan_svg": "library/furniture/BED/BED-CNP-STR-180/BED-CNP-STR-180_plan.svg",
+  "ifc": "library/furniture/BED/BED-CNP-STR-180/BED-CNP-STR-180.ifc",
+  "thumb": "library/furniture/BED/BED-CNP-STR-180/BED-CNP-STR-180_thumb.png",
+  "textures": "library/furniture/BED/BED-CNP-STR-180/textures/"
+ },
+ "build_log": [
+  "   2.3s geometry ok dims=[2.2025, 2.2691, 2.1] faces=212492 slots=['wood', 'sheer', 'bedding', 'cushion']",
+  "   2.3s seat height None",
+  "full glb textures re-encoded JPEG q92 (27.0 MB)",
+  "   7.1s blend + full glb ok, textures=9",
+  "  22.2s plan svg ok",
+  "  22.5s ifc ok",
+  " 258.5s thumbnail ok",
+  " 281.3s web glb 0.76 MB, tex 512px q75, tris 100000, draco=True"
+ ]
+}

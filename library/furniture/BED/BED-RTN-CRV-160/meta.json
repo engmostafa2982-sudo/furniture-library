@@ -1,0 +1,61 @@
+{
+ "code": "BED-RTN-CRV-160",
+ "dims_m": [
+  1.9838,
+  2.2451,
+  1.2999
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "wood",
+  "cane",
+  "bedding",
+  "cushion"
+ ],
+ "full_tris": 282476,
+ "web_tris": 24000,
+ "web_bytes": 938764,
+ "web_tex_px": 512,
+ "web_draco": true,
+ "textures": [
+  "BED-RTN-CRV-160_CaneWebbing001_Color_2k.jpg",
+  "BED-RTN-CRV-160_CaneWebbing001_NormalGL_2k.jpg",
+  "BED-RTN-CRV-160_CaneWebbing001_Opacity_2k.jpg",
+  "BED-RTN-CRV-160_CaneWebbing001_Roughness_2k.jpg",
+  "BED-RTN-CRV-160_Fabric066White_Color_2k.jpg",
+  "BED-RTN-CRV-160_Fabric066White_NormalGL_2k.jpg",
+  "BED-RTN-CRV-160_Fabric066White_Roughness_2k.jpg",
+  "BED-RTN-CRV-160_MudCloth001_Color_2k.jpg",
+  "BED-RTN-CRV-160_MudCloth001_NormalGL_2k.jpg",
+  "BED-RTN-CRV-160_MudCloth001_Roughness_2k.jpg",
+  "BED-RTN-CRV-160_Wood068Oak_Color_2k.jpg",
+  "BED-RTN-CRV-160_Wood068Oak_NormalGL_2k.jpg",
+  "BED-RTN-CRV-160_Wood068Oak_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/boho_bed.py, bed_rattan_arch)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/BED/BED-RTN-CRV-160/BED-RTN-CRV-160.blend",
+  "glb": "library/furniture/BED/BED-RTN-CRV-160/BED-RTN-CRV-160.glb",
+  "web_glb": "library/furniture/BED/BED-RTN-CRV-160/BED-RTN-CRV-160_web.glb",
+  "plan_svg": "library/furniture/BED/BED-RTN-CRV-160/BED-RTN-CRV-160_plan.svg",
+  "ifc": "library/furniture/BED/BED-RTN-CRV-160/BED-RTN-CRV-160.ifc",
+  "thumb": "library/furniture/BED/BED-RTN-CRV-160/BED-RTN-CRV-160_thumb.png",
+  "textures": "library/furniture/BED/BED-RTN-CRV-160/textures/"
+ },
+ "build_log": [
+  "cleanup: 4 degenerate faces dissolved",
+  "   1.5s geometry ok dims=[1.9838, 2.2451, 1.2999] faces=145872 slots=['wood', 'cane', 'bedding', 'cushion']",
+  "   1.6s seat height None",
+  "   3.5s blend + full glb ok, textures=13",
+  "  16.5s plan svg ok",
+  "  16.7s ifc ok",
+  " 167.6s thumbnail ok",
+  " 185.7s web glb 0.94 MB, tex 512px q70, tris 24000, draco=True"
+ ]
+}

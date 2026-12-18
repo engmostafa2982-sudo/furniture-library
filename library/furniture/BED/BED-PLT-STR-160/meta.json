@@ -1,0 +1,60 @@
+{
+ "code": "BED-PLT-STR-160",
+ "dims_m": [
+  1.9595,
+  2.3226,
+  1.0983
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "wood",
+  "bedding",
+  "cushion",
+  "throw"
+ ],
+ "full_tris": 287016,
+ "web_tris": 100000,
+ "web_bytes": 700324,
+ "web_tex_px": 512,
+ "web_draco": true,
+ "textures": [
+  "BED-PLT-STR-160_Fabric066White_Color_2k.jpg",
+  "BED-PLT-STR-160_Fabric066White_NormalGL_2k.jpg",
+  "BED-PLT-STR-160_Fabric066White_Roughness_2k.jpg",
+  "BED-PLT-STR-160_Fabric085Terracotta_Color_2k.jpg",
+  "BED-PLT-STR-160_Fabric085Terracotta_NormalGL_2k.jpg",
+  "BED-PLT-STR-160_Fabric085Terracotta_Roughness_2k.jpg",
+  "BED-PLT-STR-160_MudCloth001_Color_2k.jpg",
+  "BED-PLT-STR-160_MudCloth001_NormalGL_2k.jpg",
+  "BED-PLT-STR-160_MudCloth001_Roughness_2k.jpg",
+  "BED-PLT-STR-160_Wood066_Color_2k.jpg",
+  "BED-PLT-STR-160_Wood066_NormalGL_2k.jpg",
+  "BED-PLT-STR-160_Wood066_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/boho_bed.py, bed_low_platform)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/BED/BED-PLT-STR-160/BED-PLT-STR-160.blend",
+  "glb": "library/furniture/BED/BED-PLT-STR-160/BED-PLT-STR-160.glb",
+  "web_glb": "library/furniture/BED/BED-PLT-STR-160/BED-PLT-STR-160_web.glb",
+  "plan_svg": "library/furniture/BED/BED-PLT-STR-160/BED-PLT-STR-160_plan.svg",
+  "ifc": "library/furniture/BED/BED-PLT-STR-160/BED-PLT-STR-160.ifc",
+  "thumb": "library/furniture/BED/BED-PLT-STR-160/BED-PLT-STR-160_thumb.png",
+  "textures": "library/furniture/BED/BED-PLT-STR-160/textures/"
+ },
+ "build_log": [
+  "   1.3s geometry ok dims=[1.9595, 2.3226, 1.0983] faces=147476 slots=['wood', 'bedding', 'cushion', 'throw']",
+  "   1.3s seat height None",
+  "full glb textures re-encoded JPEG q92 (22.4 MB)",
+  "   6.1s blend + full glb ok, textures=12",
+  "  18.0s plan svg ok",
+  "  18.3s ifc ok",
+  " 147.0s thumbnail ok",
+  " 163.0s web glb 0.70 MB, tex 512px q75, tris 100000, draco=True"
+ ]
+}

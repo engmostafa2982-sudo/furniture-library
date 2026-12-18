@@ -42,7 +42,7 @@ reports/qa/<CODE>.json  every check with pass/fail and detail
 ## Material slots
 
 * Material names are `<CODE>__<slot>`, e.g. `SOF-3-STR-230__cushion`. To find the slot, split on `__`.
-* Slot vocabulary: `fabric, cushion, leather, frame, legs, top, body, door, drawer, base, metal, glass, marble, stone, wood, panel, handle, bin, shade, bulb, rattan, fill, foliage, pot, soil, bedding, ceramic, art, mirror, candle, front, threshold, insert, track`.
+* Slot vocabulary: `fabric, cushion, leather, frame, legs, top, body, door, drawer, base, metal, glass, marble, stone, wood, panel, handle, bin, shade, bulb, rattan, fill, foliage, pot, soil, bedding, ceramic, art, mirror, candle, front, threshold, insert, track, cane, rope, sheer, stitch, wick, throw`.
   A builder may tag faces `_drop` (e.g. scanned candle flames); they are deleted before export.
 * Each item's slots, and the materials allowed on each, are listed in `catalogue/items.json` under `parts`.
   The value `original` means the item's own scanned textures, which can be tinted through baseColorFactor.

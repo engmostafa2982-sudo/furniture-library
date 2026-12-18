@@ -1,0 +1,55 @@
+{
+ "code": "BEN-RTN-STR-120",
+ "dims_m": [
+  1.2,
+  0.4,
+  0.468
+ ],
+ "seat_height_m": 0.46,
+ "slots": [
+  "wood",
+  "rattan",
+  "cushion"
+ ],
+ "full_tris": 18616,
+ "web_tris": 18616,
+ "web_bytes": 898080,
+ "web_tex_px": 512,
+ "web_draco": false,
+ "textures": [
+  "BEN-RTN-STR-120_Fabric066Oat_Color_2k.jpg",
+  "BEN-RTN-STR-120_Fabric066Oat_NormalGL_2k.jpg",
+  "BEN-RTN-STR-120_Fabric066Oat_Roughness_2k.jpg",
+  "BEN-RTN-STR-120_Wicker011A_Color_2k.jpg",
+  "BEN-RTN-STR-120_Wicker011A_NormalGL_2k.jpg",
+  "BEN-RTN-STR-120_Wicker011A_Roughness_2k.jpg",
+  "BEN-RTN-STR-120_Wood068Oak_Color_2k.jpg",
+  "BEN-RTN-STR-120_Wood068Oak_NormalGL_2k.jpg",
+  "BEN-RTN-STR-120_Wood068Oak_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/boho_bed.py, bench_rattan)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/BEN/BEN-RTN-STR-120/BEN-RTN-STR-120.blend",
+  "glb": "library/furniture/BEN/BEN-RTN-STR-120/BEN-RTN-STR-120.glb",
+  "web_glb": "library/furniture/BEN/BEN-RTN-STR-120/BEN-RTN-STR-120_web.glb",
+  "plan_svg": "library/furniture/BEN/BEN-RTN-STR-120/BEN-RTN-STR-120_plan.svg",
+  "ifc": "library/furniture/BEN/BEN-RTN-STR-120/BEN-RTN-STR-120.ifc",
+  "thumb": "library/furniture/BEN/BEN-RTN-STR-120/BEN-RTN-STR-120_thumb.png",
+  "textures": "library/furniture/BEN/BEN-RTN-STR-120/textures/"
+ },
+ "build_log": [
+  "   0.2s geometry ok dims=[1.2, 0.4, 0.468] faces=9672 slots=['wood', 'rattan', 'cushion']",
+  "   0.2s seat height 0.46",
+  "   1.7s blend + full glb ok, textures=9",
+  "   6.8s plan svg ok",
+  "   7.0s ifc ok",
+  " 137.8s thumbnail ok",
+  " 143.5s web glb 0.90 MB, tex 512px q75, tris 18616, draco=False"
+ ]
+}

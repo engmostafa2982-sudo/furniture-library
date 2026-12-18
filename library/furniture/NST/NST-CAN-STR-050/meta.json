@@ -1,0 +1,54 @@
+{
+ "code": "NST-CAN-STR-050",
+ "dims_m": [
+  0.5057,
+  0.403,
+  0.5827
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "wood",
+  "frame",
+  "cane",
+  "handle"
+ ],
+ "full_tris": 1376,
+ "web_tris": 1376,
+ "web_bytes": 699264,
+ "web_tex_px": 512,
+ "web_draco": false,
+ "textures": [
+  "NST-CAN-STR-050_CaneWebbing001_Color_2k.jpg",
+  "NST-CAN-STR-050_CaneWebbing001_NormalGL_2k.jpg",
+  "NST-CAN-STR-050_CaneWebbing001_Opacity_2k.jpg",
+  "NST-CAN-STR-050_CaneWebbing001_Roughness_2k.jpg",
+  "NST-CAN-STR-050_Wood068Oak_Color_2k.jpg",
+  "NST-CAN-STR-050_Wood068Oak_NormalGL_2k.jpg",
+  "NST-CAN-STR-050_Wood068Oak_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/boho_bed.py, nightstand_cane_drawer)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/NST/NST-CAN-STR-050/NST-CAN-STR-050.blend",
+  "glb": "library/furniture/NST/NST-CAN-STR-050/NST-CAN-STR-050.glb",
+  "web_glb": "library/furniture/NST/NST-CAN-STR-050/NST-CAN-STR-050_web.glb",
+  "plan_svg": "library/furniture/NST/NST-CAN-STR-050/NST-CAN-STR-050_plan.svg",
+  "ifc": "library/furniture/NST/NST-CAN-STR-050/NST-CAN-STR-050.ifc",
+  "thumb": "library/furniture/NST/NST-CAN-STR-050/NST-CAN-STR-050_thumb.png",
+  "textures": "library/furniture/NST/NST-CAN-STR-050/textures/"
+ },
+ "build_log": [
+  "   0.1s geometry ok dims=[0.5057, 0.403, 0.5827] faces=672 slots=['wood', 'frame', 'cane', 'handle']",
+  "   0.1s seat height None",
+  "   1.2s blend + full glb ok, textures=7",
+  "   1.8s plan svg ok",
+  "   1.9s ifc ok",
+  " 178.0s thumbnail ok",
+  " 184.2s web glb 0.70 MB, tex 512px q75, tris 1376, draco=False"
+ ]
+}

@@ -1,0 +1,51 @@
+{
+ "code": "VAS-JUT-CRV-034",
+ "dims_m": [
+  0.304,
+  0.184,
+  0.3418
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "glass",
+  "rope"
+ ],
+ "full_tris": 40448,
+ "web_tris": 40448,
+ "web_bytes": 480744,
+ "web_tex_px": 1024,
+ "web_draco": true,
+ "textures": [
+  "VAS-JUT-CRV-034_GlassClear001_Color_2k.jpg",
+  "VAS-JUT-CRV-034_GlassClear001_NormalGL_2k.jpg",
+  "VAS-JUT-CRV-034_GlassClear001_Roughness_2k.jpg",
+  "VAS-JUT-CRV-034_Rope002Jute_Color_2k.jpg",
+  "VAS-JUT-CRV-034_Rope002Jute_NormalGL_2k.jpg",
+  "VAS-JUT-CRV-034_Rope002Jute_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/boho_bed.py, vases_jute)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/decor/VAS/VAS-JUT-CRV-034/VAS-JUT-CRV-034.blend",
+  "glb": "library/decor/VAS/VAS-JUT-CRV-034/VAS-JUT-CRV-034.glb",
+  "web_glb": "library/decor/VAS/VAS-JUT-CRV-034/VAS-JUT-CRV-034_web.glb",
+  "plan_svg": "library/decor/VAS/VAS-JUT-CRV-034/VAS-JUT-CRV-034_plan.svg",
+  "ifc": "library/decor/VAS/VAS-JUT-CRV-034/VAS-JUT-CRV-034.ifc",
+  "thumb": "library/decor/VAS/VAS-JUT-CRV-034/VAS-JUT-CRV-034_thumb.png",
+  "textures": "library/decor/VAS/VAS-JUT-CRV-034/textures/"
+ },
+ "build_log": [
+  "   0.2s geometry ok dims=[0.304, 0.184, 0.3418] faces=20352 slots=['glass', 'rope']",
+  "   0.2s seat height None",
+  "   0.6s blend + full glb ok, textures=6",
+  "   8.4s plan svg ok",
+  "   8.6s ifc ok",
+  " 153.0s thumbnail ok",
+  " 154.3s web glb 0.48 MB, tex 1024px q80, tris 40448, draco=True"
+ ]
+}
