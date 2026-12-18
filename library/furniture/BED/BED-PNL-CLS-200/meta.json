@@ -1,0 +1,67 @@
+{
+ "code": "BED-PNL-CLS-200",
+ "dims_m": [
+  2.3825,
+  2.3061,
+  1.4319
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "frame",
+  "fabric",
+  "metal",
+  "legs",
+  "bedding",
+  "cushion"
+ ],
+ "full_tris": 285132,
+ "web_tris": 99980,
+ "web_bytes": 692868,
+ "web_tex_px": 512,
+ "web_draco": true,
+ "textures": [
+  "BED-PNL-CLS-200_Fabric066White_Color_2k.jpg",
+  "BED-PNL-CLS-200_Fabric066White_NormalGL_2k.jpg",
+  "BED-PNL-CLS-200_Fabric066White_Roughness_2k.jpg",
+  "BED-PNL-CLS-200_Fabric084Champagne_Color_2k.jpg",
+  "BED-PNL-CLS-200_Fabric084Champagne_NormalGL_2k.jpg",
+  "BED-PNL-CLS-200_Fabric084Champagne_Roughness_2k.jpg",
+  "BED-PNL-CLS-200_Fabric084Taupe_Color_2k.jpg",
+  "BED-PNL-CLS-200_Fabric084Taupe_NormalGL_2k.jpg",
+  "BED-PNL-CLS-200_Fabric084Taupe_Roughness_2k.jpg",
+  "BED-PNL-CLS-200_Metal007Aged_Color_2k.jpg",
+  "BED-PNL-CLS-200_Metal007Aged_Metalness_2k.jpg",
+  "BED-PNL-CLS-200_Metal007Aged_NormalGL_2k.jpg",
+  "BED-PNL-CLS-200_Metal007Aged_Roughness_2k.jpg",
+  "BED-PNL-CLS-200_PaintGreige001_Color_2k.jpg",
+  "BED-PNL-CLS-200_PaintGreige001_NormalGL_2k.jpg",
+  "BED-PNL-CLS-200_PaintGreige001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/classic_bed.py, bed_panel_moulded)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/BED/BED-PNL-CLS-200/BED-PNL-CLS-200.blend",
+  "glb": "library/furniture/BED/BED-PNL-CLS-200/BED-PNL-CLS-200.glb",
+  "web_glb": "library/furniture/BED/BED-PNL-CLS-200/BED-PNL-CLS-200_web.glb",
+  "plan_svg": "library/furniture/BED/BED-PNL-CLS-200/BED-PNL-CLS-200_plan.svg",
+  "ifc": "library/furniture/BED/BED-PNL-CLS-200/BED-PNL-CLS-200.ifc",
+  "thumb": "library/furniture/BED/BED-PNL-CLS-200/BED-PNL-CLS-200_thumb.png",
+  "textures": "library/furniture/BED/BED-PNL-CLS-200/textures/"
+ },
+ "build_log": [
+  "cleanup: 8 degenerate faces dissolved",
+  "   1.2s geometry ok dims=[2.3825, 2.3061, 1.4319] faces=146952 slots=['frame', 'fabric', 'metal', 'legs', 'bedding', 'cushion']",
+  "   1.2s seat height None",
+  "full glb textures re-encoded JPEG q92 (22.5 MB)",
+  "   6.3s blend + full glb ok, textures=16",
+  "  17.0s plan svg ok",
+  "  17.3s ifc ok",
+  " 315.5s thumbnail ok",
+  " 327.2s web glb 0.69 MB, tex 512px q75, tris 99980, draco=True"
+ ]
+}

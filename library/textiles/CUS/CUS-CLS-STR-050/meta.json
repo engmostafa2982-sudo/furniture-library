@@ -1,0 +1,51 @@
+{
+ "code": "CUS-CLS-STR-050",
+ "dims_m": [
+  1.0527,
+  0.446,
+  0.5106
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "cushion",
+  "fabric"
+ ],
+ "full_tris": 69236,
+ "web_tris": 69236,
+ "web_bytes": 753992,
+ "web_tex_px": 1024,
+ "web_draco": true,
+ "textures": [
+  "CUS-CLS-STR-050_Fabric084Champagne_Color_2k.jpg",
+  "CUS-CLS-STR-050_Fabric084Champagne_NormalGL_2k.jpg",
+  "CUS-CLS-STR-050_Fabric084Champagne_Roughness_2k.jpg",
+  "CUS-CLS-STR-050_Fabric084Taupe_Color_2k.jpg",
+  "CUS-CLS-STR-050_Fabric084Taupe_NormalGL_2k.jpg",
+  "CUS-CLS-STR-050_Fabric084Taupe_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/classic_bed.py, cushions_classic)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/textiles/CUS/CUS-CLS-STR-050/CUS-CLS-STR-050.blend",
+  "glb": "library/textiles/CUS/CUS-CLS-STR-050/CUS-CLS-STR-050.glb",
+  "web_glb": "library/textiles/CUS/CUS-CLS-STR-050/CUS-CLS-STR-050_web.glb",
+  "plan_svg": "library/textiles/CUS/CUS-CLS-STR-050/CUS-CLS-STR-050_plan.svg",
+  "ifc": "library/textiles/CUS/CUS-CLS-STR-050/CUS-CLS-STR-050.ifc",
+  "thumb": "library/textiles/CUS/CUS-CLS-STR-050/CUS-CLS-STR-050_thumb.png",
+  "textures": "library/textiles/CUS/CUS-CLS-STR-050/textures/"
+ },
+ "build_log": [
+  "   0.4s geometry ok dims=[1.0527, 0.446, 0.5106] faces=36046 slots=['cushion', 'fabric']",
+  "   0.4s seat height None",
+  "   1.5s blend + full glb ok, textures=6",
+  "   7.8s plan svg ok",
+  "   8.0s ifc ok",
+  " 247.4s thumbnail ok",
+  " 250.5s web glb 0.75 MB, tex 1024px q80, tris 69236, draco=True"
+ ]
+}

@@ -1,0 +1,60 @@
+{
+ "code": "TVU-FLT-CLS-160",
+ "dims_m": [
+  1.62,
+  0.493,
+  0.6206
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "body",
+  "door",
+  "handle",
+  "drawer",
+  "legs",
+  "top"
+ ],
+ "full_tris": 13216,
+ "web_tris": 13216,
+ "web_bytes": 669496,
+ "web_tex_px": 1024,
+ "web_draco": true,
+ "textures": [
+  "TVU-FLT-CLS-160_Marble021_Color_2k.jpg",
+  "TVU-FLT-CLS-160_Marble021_NormalGL_2k.jpg",
+  "TVU-FLT-CLS-160_Marble021_Roughness_2k.jpg",
+  "TVU-FLT-CLS-160_Metal007Aged_Color_2k.jpg",
+  "TVU-FLT-CLS-160_Metal007Aged_Metalness_2k.jpg",
+  "TVU-FLT-CLS-160_Metal007Aged_NormalGL_2k.jpg",
+  "TVU-FLT-CLS-160_Metal007Aged_Roughness_2k.jpg",
+  "TVU-FLT-CLS-160_PaintGreige001_Color_2k.jpg",
+  "TVU-FLT-CLS-160_PaintGreige001_NormalGL_2k.jpg",
+  "TVU-FLT-CLS-160_PaintGreige001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/classic_bed.py, tv_unit_classic)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/TVU/TVU-FLT-CLS-160/TVU-FLT-CLS-160.blend",
+  "glb": "library/furniture/TVU/TVU-FLT-CLS-160/TVU-FLT-CLS-160.glb",
+  "web_glb": "library/furniture/TVU/TVU-FLT-CLS-160/TVU-FLT-CLS-160_web.glb",
+  "plan_svg": "library/furniture/TVU/TVU-FLT-CLS-160/TVU-FLT-CLS-160_plan.svg",
+  "ifc": "library/furniture/TVU/TVU-FLT-CLS-160/TVU-FLT-CLS-160.ifc",
+  "thumb": "library/furniture/TVU/TVU-FLT-CLS-160/TVU-FLT-CLS-160_thumb.png",
+  "textures": "library/furniture/TVU/TVU-FLT-CLS-160/textures/"
+ },
+ "build_log": [
+  "cleanup: 16 degenerate faces dissolved",
+  "   0.2s geometry ok dims=[1.62, 0.493, 0.6206] faces=6370 slots=['body', 'door', 'handle', 'drawer', 'legs', 'top']",
+  "   0.2s seat height None",
+  "   1.4s blend + full glb ok, textures=10",
+  "   5.0s plan svg ok",
+  "   5.2s ifc ok",
+  " 271.3s thumbnail ok",
+  " 274.5s web glb 0.67 MB, tex 1024px q80, tris 13216, draco=True"
+ ]
+}

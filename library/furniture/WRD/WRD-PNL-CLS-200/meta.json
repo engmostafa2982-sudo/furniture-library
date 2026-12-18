@@ -1,0 +1,54 @@
+{
+ "code": "WRD-PNL-CLS-200",
+ "dims_m": [
+  2.07,
+  0.655,
+  2.4
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "body",
+  "door",
+  "handle"
+ ],
+ "full_tris": 3752,
+ "web_tris": 3752,
+ "web_bytes": 621116,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "WRD-PNL-CLS-200_Metal007Aged_Color_2k.jpg",
+  "WRD-PNL-CLS-200_Metal007Aged_Metalness_2k.jpg",
+  "WRD-PNL-CLS-200_Metal007Aged_NormalGL_2k.jpg",
+  "WRD-PNL-CLS-200_Metal007Aged_Roughness_2k.jpg",
+  "WRD-PNL-CLS-200_PaintGreige001_Color_2k.jpg",
+  "WRD-PNL-CLS-200_PaintGreige001_NormalGL_2k.jpg",
+  "WRD-PNL-CLS-200_PaintGreige001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/classic_bed.py, wardrobe_classic)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/WRD/WRD-PNL-CLS-200/WRD-PNL-CLS-200.blend",
+  "glb": "library/furniture/WRD/WRD-PNL-CLS-200/WRD-PNL-CLS-200.glb",
+  "web_glb": "library/furniture/WRD/WRD-PNL-CLS-200/WRD-PNL-CLS-200_web.glb",
+  "plan_svg": "library/furniture/WRD/WRD-PNL-CLS-200/WRD-PNL-CLS-200_plan.svg",
+  "ifc": "library/furniture/WRD/WRD-PNL-CLS-200/WRD-PNL-CLS-200.ifc",
+  "thumb": "library/furniture/WRD/WRD-PNL-CLS-200/WRD-PNL-CLS-200_thumb.png",
+  "textures": "library/furniture/WRD/WRD-PNL-CLS-200/textures/"
+ },
+ "build_log": [
+  "cleanup: 64 degenerate faces dissolved",
+  "   0.1s geometry ok dims=[2.07, 0.655, 2.4] faces=1932 slots=['body', 'door', 'handle']",
+  "   0.1s seat height None",
+  "   0.8s blend + full glb ok, textures=7",
+  "   1.9s plan svg ok",
+  "   2.0s ifc ok",
+  " 267.1s thumbnail ok",
+  " 268.1s web glb 0.62 MB, tex 1024px q82, tris 3752, draco=False"
+ ]
+}

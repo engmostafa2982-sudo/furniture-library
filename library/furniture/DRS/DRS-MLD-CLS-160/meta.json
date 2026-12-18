@@ -1,0 +1,59 @@
+{
+ "code": "DRS-MLD-CLS-160",
+ "dims_m": [
+  1.632,
+  0.5494,
+  0.8206
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "body",
+  "legs",
+  "drawer",
+  "handle",
+  "top"
+ ],
+ "full_tris": 8980,
+ "web_tris": 8980,
+ "web_bytes": 977732,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "DRS-MLD-CLS-160_Marble021_Color_2k.jpg",
+  "DRS-MLD-CLS-160_Marble021_NormalGL_2k.jpg",
+  "DRS-MLD-CLS-160_Marble021_Roughness_2k.jpg",
+  "DRS-MLD-CLS-160_Metal007Aged_Color_2k.jpg",
+  "DRS-MLD-CLS-160_Metal007Aged_Metalness_2k.jpg",
+  "DRS-MLD-CLS-160_Metal007Aged_NormalGL_2k.jpg",
+  "DRS-MLD-CLS-160_Metal007Aged_Roughness_2k.jpg",
+  "DRS-MLD-CLS-160_PaintGreige001_Color_2k.jpg",
+  "DRS-MLD-CLS-160_PaintGreige001_NormalGL_2k.jpg",
+  "DRS-MLD-CLS-160_PaintGreige001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/classic_bed.py, dresser_classic)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/DRS/DRS-MLD-CLS-160/DRS-MLD-CLS-160.blend",
+  "glb": "library/furniture/DRS/DRS-MLD-CLS-160/DRS-MLD-CLS-160.glb",
+  "web_glb": "library/furniture/DRS/DRS-MLD-CLS-160/DRS-MLD-CLS-160_web.glb",
+  "plan_svg": "library/furniture/DRS/DRS-MLD-CLS-160/DRS-MLD-CLS-160_plan.svg",
+  "ifc": "library/furniture/DRS/DRS-MLD-CLS-160/DRS-MLD-CLS-160.ifc",
+  "thumb": "library/furniture/DRS/DRS-MLD-CLS-160/DRS-MLD-CLS-160_thumb.png",
+  "textures": "library/furniture/DRS/DRS-MLD-CLS-160/textures/"
+ },
+ "build_log": [
+  "cleanup: 48 degenerate faces dissolved",
+  "   0.3s geometry ok dims=[1.632, 0.5494, 0.8206] faces=4410 slots=['body', 'legs', 'drawer', 'handle', 'top']",
+  "   0.3s seat height None",
+  "   1.4s blend + full glb ok, textures=10",
+  "   4.5s plan svg ok",
+  "   4.7s ifc ok",
+  " 277.2s thumbnail ok",
+  " 279.1s web glb 0.98 MB, tex 1024px q82, tris 8980, draco=False"
+ ]
+}

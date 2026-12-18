@@ -1,0 +1,48 @@
+{
+ "code": "THR-QLT-STR-056",
+ "dims_m": [
+  0.568,
+  0.3957,
+  0.0737
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "fabric"
+ ],
+ "full_tris": 258914,
+ "web_tris": 24000,
+ "web_bytes": 954232,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "THR-QLT-STR-056_Fabric084Champagne_Color_2k.jpg",
+  "THR-QLT-STR-056_Fabric084Champagne_NormalGL_2k.jpg",
+  "THR-QLT-STR-056_Fabric084Champagne_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/classic_bed.py, throw_quilted)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/textiles/THR/THR-QLT-STR-056/THR-QLT-STR-056.blend",
+  "glb": "library/textiles/THR/THR-QLT-STR-056/THR-QLT-STR-056.glb",
+  "web_glb": "library/textiles/THR/THR-QLT-STR-056/THR-QLT-STR-056_web.glb",
+  "plan_svg": "library/textiles/THR/THR-QLT-STR-056/THR-QLT-STR-056_plan.svg",
+  "ifc": "library/textiles/THR/THR-QLT-STR-056/THR-QLT-STR-056.ifc",
+  "thumb": "library/textiles/THR/THR-QLT-STR-056/THR-QLT-STR-056_thumb.png",
+  "textures": "library/textiles/THR/THR-QLT-STR-056/textures/"
+ },
+ "build_log": [
+  "cleanup: 21 degenerate faces dissolved",
+  "  23.5s geometry ok dims=[0.568, 0.3957, 0.0737] faces=154155 slots=['fabric']",
+  "  23.5s seat height None",
+  "  24.3s blend + full glb ok, textures=3",
+  "  31.5s plan svg ok",
+  "  31.7s ifc ok",
+  " 236.5s thumbnail ok",
+  " 237.3s web glb 0.95 MB, tex 1024px q82, tris 24000, draco=False"
+ ]
+}

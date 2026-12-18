@@ -126,7 +126,9 @@ RANGES = {"SOF": ((1.2, 3.8), (0.6, 1.8), (0.6, 1.1), (0.36, 0.50)),
           "DBD": ((1.70, 2.20), (0.75, 1.10), (0.60, 1.20), None),
           "THR": ((0.35, 0.70), (0.25, 0.50), (0.02, 0.15), None),
           # batch 08: modern master bedroom
-          "NSW": ((0.35, 0.70), (0.25, 0.45), (0.12, 0.30), None)}          # wall-hung bedside unit (geometry only)
+          "NSW": ((0.35, 0.70), (0.25, 0.45), (0.12, 0.30), None),          # wall-hung bedside unit (geometry only)
+          # batch 12: modern classic bedroom
+          "CHL": ((1.40, 2.00), (0.55, 0.90), (0.70, 1.00), (0.38, 0.48))}  # chaise longue
 R["review_flags"] = []
 if TYPE in RANGES:
     rg = RANGES[TYPE]; d3 = mx - mn

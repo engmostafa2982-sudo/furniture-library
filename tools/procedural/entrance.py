@@ -98,9 +98,9 @@ def console_floating(W=1.00, D=0.35, H=0.22):
     return P
 
 
-def _tufted_top(name, W, D, T, z0, nx=6, ny=2, dimple=0.032, seed=3):
+def _tufted_top(name, W, D, T, z0, nx=6, ny=2, dimple=0.032, seed=3, cuts=26, max_faces=None):
     """Diamond-tufted cushion: soft box with buttons on a diamond grid, dimples and pleats."""
-    c, ws = pc.soft_box(name, (W, D, T), (0, 0, z0 + T / 2), 0.03, 26, 0.022, 0.006, welts=True, welt_r=0.005)
+    c, ws = pc.soft_box(name, (W, D, T), (0, 0, z0 + T / 2), 0.03, cuts, 0.022, 0.006, welts=True, welt_r=0.005)
     me = c.data
     co = np.empty(len(me.vertices) * 3); me.vertices.foreach_get("co", co); co = co.reshape(-1, 3)
     ztop = co[:, 2].max()
@@ -127,6 +127,9 @@ def _tufted_top(name, W, D, T, z0, nx=6, ny=2, dimple=0.032, seed=3):
                 d -= np.where(m, dimple * 0.5 * np.exp(-(ac / 0.008) ** 2) * np.sin(np.pi * np.clip(al / L, 0, 1)) ** 0.5, 0)
     co[:, 2] += d * top
     me.vertices.foreach_set("co", co.ravel()); me.update()
+    if max_faces and len(me.polygons) > max_faces:      # dense grid only needed to shape the dimples
+        dm = c.modifiers.new("dec", "DECIMATE"); dm.ratio = max_faces / len(me.polygons); pc.apply_mods(c)
+        for p_ in c.data.polygons: p_.use_smooth = True
     buttons = [pc.sphere(f"{name}_btn{k}", 0.011, (bx, by, ztop - dimple + 0.004), 16, (1, 1, 0.55)) for k, (bx, by) in enumerate(btn)]
     return [c] + ws + buttons
 
@@ -136,7 +139,7 @@ def bench_tufted(W=1.20, D=0.45, H=0.47, T=0.12):
     legs with aged-brass ferrules."""
     P = {"fabric": [], "wood": [], "metal": []}
     leg_h = H - T
-    P["fabric"] += _tufted_top("seat", W, D, T, leg_h)
+    P["fabric"] += _tufted_top("seat", W, D, T, leg_h, cuts=max(26, int(W / 0.014)), max_faces=60000)
     P["wood"].append(pc.box("apron", (W - 0.02, D - 0.02, 0.07), (0, 0, leg_h - 0.035), 0.003, 2))
     for sx in (-1, 1):
         for sy in (-1, 1):

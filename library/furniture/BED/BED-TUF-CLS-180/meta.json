@@ -1,0 +1,61 @@
+{
+ "code": "BED-TUF-CLS-180",
+ "dims_m": [
+  2.3459,
+  2.3683,
+  1.606
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "fabric",
+  "legs",
+  "bedding",
+  "cushion"
+ ],
+ "full_tris": 603640,
+ "web_tris": 100000,
+ "web_bytes": 739776,
+ "web_tex_px": 512,
+ "web_draco": true,
+ "textures": [
+  "BED-TUF-CLS-180_Fabric066White_Color_2k.jpg",
+  "BED-TUF-CLS-180_Fabric066White_NormalGL_2k.jpg",
+  "BED-TUF-CLS-180_Fabric066White_Roughness_2k.jpg",
+  "BED-TUF-CLS-180_Fabric084Champagne_Color_2k.jpg",
+  "BED-TUF-CLS-180_Fabric084Champagne_NormalGL_2k.jpg",
+  "BED-TUF-CLS-180_Fabric084Champagne_Roughness_2k.jpg",
+  "BED-TUF-CLS-180_Fabric084Taupe_Color_2k.jpg",
+  "BED-TUF-CLS-180_Fabric084Taupe_NormalGL_2k.jpg",
+  "BED-TUF-CLS-180_Fabric084Taupe_Roughness_2k.jpg",
+  "BED-TUF-CLS-180_Wood066_Color_2k.jpg",
+  "BED-TUF-CLS-180_Wood066_NormalGL_2k.jpg",
+  "BED-TUF-CLS-180_Wood066_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/classic_bed.py, bed_tufted_wing)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/BED/BED-TUF-CLS-180/BED-TUF-CLS-180.blend",
+  "glb": "library/furniture/BED/BED-TUF-CLS-180/BED-TUF-CLS-180.glb",
+  "web_glb": "library/furniture/BED/BED-TUF-CLS-180/BED-TUF-CLS-180_web.glb",
+  "plan_svg": "library/furniture/BED/BED-TUF-CLS-180/BED-TUF-CLS-180_plan.svg",
+  "ifc": "library/furniture/BED/BED-TUF-CLS-180/BED-TUF-CLS-180.ifc",
+  "thumb": "library/furniture/BED/BED-TUF-CLS-180/BED-TUF-CLS-180_thumb.png",
+  "textures": "library/furniture/BED/BED-TUF-CLS-180/textures/"
+ },
+ "build_log": [
+  "cleanup: 64 degenerate faces dissolved",
+  "  94.6s geometry ok dims=[2.3459, 2.3683, 1.606] faces=380629 slots=['fabric', 'legs', 'bedding', 'cushion']",
+  "  94.7s seat height None",
+  "full glb textures re-encoded JPEG q92 (34.0 MB)",
+  " 100.5s blend + full glb ok, textures=12",
+  " 116.4s plan svg ok",
+  " 116.7s ifc ok",
+  " 421.8s thumbnail ok",
+  " 443.3s web glb 0.74 MB, tex 512px q75, tris 100000, draco=True"
+ ]
+}

@@ -40,6 +40,7 @@ python3 -I tools/make_viewer.py .                                     # index.ht
 * Batch 09: doors, all six styles plus children's (40 door sets). Report: `reports/batch_09/REPORT.md`
 * Batch 10: living room, warm contemporary (40 items). Report: `reports/batch_10/REPORT.md`
 * Batch 11: bedroom, bohemian (40 items). Report: `reports/batch_11/REPORT.md`
+* Batch 12: master bedroom, modern classic (40 items). Report: `reports/batch_12/REPORT.md`
 
 ## Where the files are
 

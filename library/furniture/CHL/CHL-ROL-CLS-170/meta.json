@@ -1,0 +1,57 @@
+{
+ "code": "CHL-ROL-CLS-170",
+ "dims_m": [
+  1.749,
+  0.728,
+  0.8505
+ ],
+ "seat_height_m": 0.44,
+ "slots": [
+  "fabric",
+  "cushion",
+  "legs",
+  "metal"
+ ],
+ "full_tris": 62952,
+ "web_tris": 62952,
+ "web_bytes": 920168,
+ "web_tex_px": 1024,
+ "web_draco": true,
+ "textures": [
+  "CHL-ROL-CLS-170_Fabric084Taupe_Color_2k.jpg",
+  "CHL-ROL-CLS-170_Fabric084Taupe_NormalGL_2k.jpg",
+  "CHL-ROL-CLS-170_Fabric084Taupe_Roughness_2k.jpg",
+  "CHL-ROL-CLS-170_Metal007Aged_Color_2k.jpg",
+  "CHL-ROL-CLS-170_Metal007Aged_Metalness_2k.jpg",
+  "CHL-ROL-CLS-170_Metal007Aged_NormalGL_2k.jpg",
+  "CHL-ROL-CLS-170_Metal007Aged_Roughness_2k.jpg",
+  "CHL-ROL-CLS-170_Wood066_Color_2k.jpg",
+  "CHL-ROL-CLS-170_Wood066_NormalGL_2k.jpg",
+  "CHL-ROL-CLS-170_Wood066_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/classic_bed.py, chaise_longue)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/CHL/CHL-ROL-CLS-170/CHL-ROL-CLS-170.blend",
+  "glb": "library/furniture/CHL/CHL-ROL-CLS-170/CHL-ROL-CLS-170.glb",
+  "web_glb": "library/furniture/CHL/CHL-ROL-CLS-170/CHL-ROL-CLS-170_web.glb",
+  "plan_svg": "library/furniture/CHL/CHL-ROL-CLS-170/CHL-ROL-CLS-170_plan.svg",
+  "ifc": "library/furniture/CHL/CHL-ROL-CLS-170/CHL-ROL-CLS-170.ifc",
+  "thumb": "library/furniture/CHL/CHL-ROL-CLS-170/CHL-ROL-CLS-170_thumb.png",
+  "textures": "library/furniture/CHL/CHL-ROL-CLS-170/textures/"
+ },
+ "build_log": [
+  "   0.4s geometry ok dims=[1.749, 0.728, 0.8505] faces=32942 slots=['fabric', 'cushion', 'legs', 'metal']",
+  "   0.4s seat height 0.44",
+  "   2.3s blend + full glb ok, textures=10",
+  "   9.3s plan svg ok",
+  "   9.6s ifc ok",
+  " 255.5s thumbnail ok",
+  " 260.4s web glb 0.92 MB, tex 1024px q80, tris 62952, draco=True"
+ ]
+}

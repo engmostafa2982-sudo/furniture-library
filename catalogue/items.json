@@ -30006,5 +30006,3075 @@
   "qa_failed_checks": [],
   "photoreal_review": "Bottle shapes and clear glass necks are right, but the jute rope texture runs in diagonal chevrons, so the wrap reads as a woven sleeve rather than horizontal coils of rope. Needs the rope texture mapped along the coil direction.",
   "status": "needs_review"
+ },
+ {
+  "code": "BED-TUF-CLS-180",
+  "type": "bed",
+  "section": "furniture",
+  "form_family": "CLS",
+  "name_en": "King bed with tall diamond-tufted wingback headboard, 180 x 200",
+  "name_ar": "سرير كينج بظهر عالٍ مكسو بتنجيد معيّن وأجنحة جانبية، 180 × 200",
+  "styles": [
+   "modern_classic"
+  ],
+  "rooms": [
+   "master_bedroom"
+  ],
+  "width_m": 2.346,
+  "depth_m": 2.368,
+  "height_m": 1.606,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.7,
+   "back": 0,
+   "left": 0.6,
+   "right": 0.6
+  },
+  "parts": {
+   "fabric": [
+    "MAT-FAB-CHP-084",
+    "MAT-FAB-TAU-084",
+    "MAT-FAB-NVY-084",
+    "MAT-FAB-EMR-084",
+    "MAT-FAB-BCL-001",
+    "MAT-FAB-OAT-066",
+    "MAT-FAB-STN-066"
+   ],
+   "legs": [
+    "MAT-WOD-WAL-066",
+    "MAT-PNT-GRG-001",
+    "MAT-PNT-WHT-001"
+   ],
+   "bedding": [
+    "MAT-FAB-WHT-066",
+    "MAT-FAB-LIN-066",
+    "MAT-FAB-OAT-066"
+   ],
+   "cushion": [
+    "MAT-FAB-CHP-084",
+    "MAT-FAB-TAU-084",
+    "MAT-FAB-NVY-084",
+    "MAT-FAB-EMR-084",
+    "MAT-FAB-OAT-066"
+   ]
+  },
+  "default_materials": {
+   "fabric": "MAT-FAB-CHP-084",
+   "legs": "MAT-WOD-WAL-066",
+   "bedding": "MAT-FAB-WHT-066",
+   "cushion": "MAT-FAB-TAU-084"
+  },
+  "price_tier": "premium",
+  "price_sar": 8900,
+  "price_estimated": true,
+  "spec_en": "Bed for a 180 x 200 cm mattress, overall 2345 x 2370 x 1605 mm: 1.6 m headboard in champagne velvet-look fabric, diamond button-tufted, with welted side wings angled forward; fully upholstered side and foot rails, solid-wood slatted deck, turned walnut bun feet. Removable fabric on request. Price is for the bed frame; mattress and bedding are shown for styling and are not included.",
+  "spec_ar": "سرير لمرتبة 180 × 200 سم، الأبعاد الكلية 2345 x 2370 x 1605 mm: ظهر بارتفاع 1.6 م بقماش بمظهر المخمل بلون الشمباني، بتنجيد معيّن بأزرار، وجناحان جانبيان ببرواز مائلان للأمام؛ جوانب ونهاية منجدة بالكامل، وقاعدة شرائح من الخشب الصلب، وأرجل كروية مخروطة من الجوز. القماش قابل للفك عند الطلب. السعر لهيكل السرير فقط؛ المرتبة والمفارش معروضة للتنسيق وغير مشمولة.",
+  "source": "Procedural (this library, tools/procedural/classic_bed.py, bed_tufted_wing)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/furniture/BED/BED-TUF-CLS-180/BED-TUF-CLS-180.blend",
+   "glb": "library/furniture/BED/BED-TUF-CLS-180/BED-TUF-CLS-180.glb",
+   "web_glb": "library/furniture/BED/BED-TUF-CLS-180/BED-TUF-CLS-180_web.glb",
+   "plan_svg": "library/furniture/BED/BED-TUF-CLS-180/BED-TUF-CLS-180_plan.svg",
+   "ifc": "library/furniture/BED/BED-TUF-CLS-180/BED-TUF-CLS-180.ifc",
+   "thumb": "library/furniture/BED/BED-TUF-CLS-180/BED-TUF-CLS-180_thumb.png",
+   "textures": "library/furniture/BED/BED-TUF-CLS-180/textures/"
+  },
+  "web_glb_bytes": 739776,
+  "tris_full": 603640,
+  "tris_web": 100000,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Button-tufted wing headboard with diamond pleats, upholstered rails and bun feet reads as a real modern classic bed; made-up bedding. Minor: duvet foot hem shows regular blocky folds (shared bedding builder).",
+  "status": "approved"
+ },
+ {
+  "code": "BED-PNL-CLS-200",
+  "type": "bed",
+  "section": "furniture",
+  "form_family": "CLS",
+  "name_en": "Super-king lacquered bed with moulded headboard and upholstered inset, 200 x 200",
+  "name_ar": "سرير سوبر كينج ملكّ بظهر ببراويز وحشوة منجدة، 200 × 200",
+  "styles": [
+   "modern_classic"
+  ],
+  "rooms": [
+   "master_bedroom"
+  ],
+  "width_m": 2.382,
+  "depth_m": 2.306,
+  "height_m": 1.432,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.7,
+   "back": 0,
+   "left": 0.6,
+   "right": 0.6
+  },
+  "parts": {
+   "frame": [
+    "MAT-PNT-GRG-001",
+    "MAT-PNT-WHT-001",
+    "MAT-PNT-CHR-001",
+    "MAT-WOD-WAL-066"
+   ],
+   "fabric": [
+    "MAT-FAB-CHP-084",
+    "MAT-FAB-TAU-084",
+    "MAT-FAB-NVY-084",
+    "MAT-FAB-EMR-084",
+    "MAT-FAB-BCL-001",
+    "MAT-FAB-OAT-066",
+    "MAT-FAB-STN-066"
+   ],
+   "metal": [
+    "MAT-MET-BRS-007"
+   ],
+   "legs": [
+    "MAT-PNT-GRG-001",
+    "MAT-PNT-WHT-001",
+    "MAT-PNT-CHR-001",
+    "MAT-WOD-WAL-066"
+   ],
+   "bedding": [
+    "MAT-FAB-WHT-066",
+    "MAT-FAB-LIN-066",
+    "MAT-FAB-OAT-066"
+   ],
+   "cushion": [
+    "MAT-FAB-CHP-084",
+    "MAT-FAB-TAU-084",
+    "MAT-FAB-NVY-084",
+    "MAT-FAB-EMR-084",
+    "MAT-FAB-OAT-066"
+   ]
+  },
+  "default_materials": {
+   "frame": "MAT-PNT-GRG-001",
+   "fabric": "MAT-FAB-TAU-084",
+   "metal": "MAT-MET-BRS-007",
+   "legs": "MAT-PNT-GRG-001",
+   "bedding": "MAT-FAB-WHT-066",
+   "cushion": "MAT-FAB-CHP-084"
+  },
+  "price_tier": "luxury",
+  "price_sar": 11500,
+  "price_estimated": true,
+  "spec_en": "Bed for a 200 x 200 cm mattress, overall 2380 x 2305 x 1430 mm: MDF and solid-beech frame in greige satin lacquer; headboard with a raised-centre (chapeau) top and projecting cap moulding, bolection moulding round an upholstered taupe velvet-look inset; rails with an applied bead, tapered legs in aged-brass sabots, slatted deck with centre support. Price is for the bed frame; mattress and bedding are shown for styling and are not included.",
+  "spec_ar": "سرير لمرتبة 200 × 200 سم، الأبعاد الكلية 2380 x 2305 x 1430 mm: هيكل من MDF وخشب الزان الصلب بطلاء لاكيه نصف لامع بلون الجريج؛ ظهر بحافة علوية مرتفعة في الوسط وكورنيش بارز، وبرواز بارز حول حشوة منجدة بقماش بمظهر المخمل بلون التوب؛ جوانب بخرزة مضافة، وأرجل مستدقة بأحذية من النحاس المعتق، وقاعدة شرائح بدعامة وسطية. السعر لهيكل السرير فقط؛ المرتبة والمفارش معروضة للتنسيق وغير مشمولة.",
+  "source": "Procedural (this library, tools/procedural/classic_bed.py, bed_panel_moulded)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/furniture/BED/BED-PNL-CLS-200/BED-PNL-CLS-200.blend",
+   "glb": "library/furniture/BED/BED-PNL-CLS-200/BED-PNL-CLS-200.glb",
+   "web_glb": "library/furniture/BED/BED-PNL-CLS-200/BED-PNL-CLS-200_web.glb",
+   "plan_svg": "library/furniture/BED/BED-PNL-CLS-200/BED-PNL-CLS-200_plan.svg",
+   "ifc": "library/furniture/BED/BED-PNL-CLS-200/BED-PNL-CLS-200.ifc",
+   "thumb": "library/furniture/BED/BED-PNL-CLS-200/BED-PNL-CLS-200_thumb.png",
+   "textures": "library/furniture/BED/BED-PNL-CLS-200/textures/"
+  },
+  "web_glb_bytes": 692868,
+  "tris_full": 285132,
+  "tris_web": 99980,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Lacquered panel headboard with raised moulded fields and a footboard reads as a real product; made-up bedding. Minor: blocky duvet hem folds (shared builder).",
+  "status": "approved"
+ },
+ {
+  "code": "BED-ARC-CRV-180",
+  "type": "bed",
+  "section": "furniture",
+  "form_family": "CRV",
+  "name_en": "King bed with arched channel-tufted velvet headboard, 180 x 200",
+  "name_ar": "سرير كينج بظهر مقوس بتنجيد قنوات من المخمل، 180 × 200",
+  "styles": [
+   "modern_classic",
+   "modern"
+  ],
+  "rooms": [
+   "master_bedroom"
+  ],
+  "width_m": 2.183,
+  "depth_m": 2.336,
+  "height_m": 1.501,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.7,
+   "back": 0,
+   "left": 0.6,
+   "right": 0.6
+  },
+  "parts": {
+   "fabric": [
+    "MAT-FAB-CHP-084",
+    "MAT-FAB-TAU-084",
+    "MAT-FAB-NVY-084",
+    "MAT-FAB-EMR-084",
+    "MAT-FAB-BCL-001",
+    "MAT-FAB-OAT-066",
+    "MAT-FAB-STN-066"
+   ],
+   "metal": [
+    "MAT-MET-BRS-007"
+   ],
+   "bedding": [
+    "MAT-FAB-WHT-066",
+    "MAT-FAB-LIN-066",
+    "MAT-FAB-OAT-066"
+   ],
+   "cushion": [
+    "MAT-FAB-CHP-084",
+    "MAT-FAB-TAU-084",
+    "MAT-FAB-NVY-084",
+    "MAT-FAB-EMR-084",
+    "MAT-FAB-OAT-066"
+   ]
+  },
+  "default_materials": {
+   "fabric": "MAT-FAB-NVY-084",
+   "metal": "MAT-MET-BRS-007",
+   "bedding": "MAT-FAB-WHT-066",
+   "cushion": "MAT-FAB-CHP-084"
+  },
+  "price_tier": "premium",
+  "price_sar": 7600,
+  "price_estimated": true,
+  "spec_en": "Bed for a 180 x 200 cm mattress, overall 2185 x 2335 x 1500 mm: segmental-arch headboard 1.5 m high in vertical channel tufting, deep navy velvet-look fabric; fully upholstered welted base on a recessed polished-brass plinth (stainless steel with brass PVD finish), slatted deck. Price is for the bed frame; mattress and bedding are shown for styling and are not included.",
+  "spec_ar": "سرير لمرتبة 180 × 200 سم، الأبعاد الكلية 2185 x 2335 x 1500 mm: ظهر بقوس قطاعي بارتفاع 1.5 م بتنجيد قنوات عمودية، بقماش بمظهر المخمل بلون كحلي غامق؛ قاعدة منجدة بالكامل ببرواز على قاعدة غائرة من النحاس اللامع (ستانلس ستيل بطلاء PVD نحاسي)، وقاعدة شرائح. السعر لهيكل السرير فقط؛ المرتبة والمفارش معروضة للتنسيق وغير مشمولة.",
+  "source": "Procedural (this library, tools/procedural/classic_bed.py, bed_arch_channel)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/furniture/BED/BED-ARC-CRV-180/BED-ARC-CRV-180.blend",
+   "glb": "library/furniture/BED/BED-ARC-CRV-180/BED-ARC-CRV-180.glb",
+   "web_glb": "library/furniture/BED/BED-ARC-CRV-180/BED-ARC-CRV-180_web.glb",
+   "plan_svg": "library/furniture/BED/BED-ARC-CRV-180/BED-ARC-CRV-180_plan.svg",
+   "ifc": "library/furniture/BED/BED-ARC-CRV-180/BED-ARC-CRV-180.ifc",
+   "thumb": "library/furniture/BED/BED-ARC-CRV-180/BED-ARC-CRV-180_thumb.png",
+   "textures": "library/furniture/BED/BED-ARC-CRV-180/textures/"
+  },
+  "web_glb_bytes": 705976,
+  "tris_full": 576640,
+  "tris_web": 100000,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Arched channel-tufted headboard reads clearly; channels have visible depth. Minor: blocky duvet hem folds (shared builder).",
+  "status": "approved"
+ },
+ {
+  "code": "HBD-PNL-CLS-200",
+  "type": "headboard",
+  "section": "furniture",
+  "form_family": "CLS",
+  "name_en": "Wall headboard, three tufted velvet panels with lacquered cap, 200 cm",
+  "name_ar": "ظهر سرير جداري، ثلاثة ألواح مخمل منجدة بأزرار بغطاء ملكّ، 200 سم",
+  "styles": [
+   "modern_classic"
+  ],
+  "rooms": [
+   "master_bedroom"
+  ],
+  "width_m": 2.07,
+  "depth_m": 0.176,
+  "height_m": 1.298,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0,
+   "back": 0,
+   "left": 0,
+   "right": 0
+  },
+  "parts": {
+   "fabric": [
+    "MAT-FAB-CHP-084",
+    "MAT-FAB-TAU-084",
+    "MAT-FAB-NVY-084",
+    "MAT-FAB-EMR-084",
+    "MAT-FAB-BCL-001",
+    "MAT-FAB-OAT-066",
+    "MAT-FAB-STN-066"
+   ],
+   "frame": [
+    "MAT-PNT-GRG-001",
+    "MAT-PNT-WHT-001",
+    "MAT-PNT-CHR-001",
+    "MAT-WOD-WAL-066"
+   ]
+  },
+  "default_materials": {
+   "fabric": "MAT-FAB-CHP-084",
+   "frame": "MAT-PNT-WHT-001"
+  },
+  "price_tier": "mid",
+  "price_sar": 3400,
+  "price_estimated": true,
+  "spec_en": "Wall-mounted headboard for a king or super-king bed, overall 2070 x 175 x 1300 mm: three upright diamond button-tufted panels in champagne velvet-look fabric on plywood backs, under a white satin-lacquered moulded capping shelf; hung on concealed French cleats, bottom edge about 300 mm above the floor (fixings for solid or block wall; cavity anchors in gypsum board).",
+  "spec_ar": "ظهر سرير جداري لسرير كينج أو سوبر كينج، الأبعاد الكلية 2070 x 175 x 1300 mm: ثلاثة ألواح قائمة بتنجيد معيّن بأزرار بقماش بمظهر المخمل بلون الشمباني على ظهر من الخشب الرقائقي، تحت رف تغطية ببرواز مطلي بلاكيه أبيض نصف لامع؛ تُعلق على حوامل فرنسية مخفية، والحافة السفلية على ارتفاع 300 مم تقريبًا من الأرض (مثبتات للجدار المصمت أو البلوك؛ مثبتات تجويف لألواح الجبس).",
+  "source": "Procedural (this library, tools/procedural/classic_bed.py, headboard_wall_panels)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/furniture/HBD/HBD-PNL-CLS-200/HBD-PNL-CLS-200.blend",
+   "glb": "library/furniture/HBD/HBD-PNL-CLS-200/HBD-PNL-CLS-200.glb",
+   "web_glb": "library/furniture/HBD/HBD-PNL-CLS-200/HBD-PNL-CLS-200_web.glb",
+   "plan_svg": "library/furniture/HBD/HBD-PNL-CLS-200/HBD-PNL-CLS-200_plan.svg",
+   "ifc": "library/furniture/HBD/HBD-PNL-CLS-200/HBD-PNL-CLS-200.ifc",
+   "thumb": "library/furniture/HBD/HBD-PNL-CLS-200/HBD-PNL-CLS-200_thumb.png",
+   "textures": "library/furniture/HBD/HBD-PNL-CLS-200/textures/"
+  },
+  "web_glb_bytes": 894280,
+  "tris_full": 226180,
+  "tris_web": 100000,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Wall-mounted tufted headboard panels with gilt-edge frames read as a fitted feature wall.",
+  "status": "approved"
+ },
+ {
+  "code": "NST-MRB-CLS-055",
+  "type": "nightstand",
+  "section": "furniture",
+  "form_family": "CLS",
+  "name_en": "Three-drawer lacquered nightstand with marble top, 55 cm",
+  "name_ar": "كومودينو ملكّ بثلاثة أدراج وسطح رخام، 55 سم",
+  "styles": [
+   "modern_classic"
+  ],
+  "rooms": [
+   "master_bedroom"
+  ],
+  "width_m": 0.57,
+  "depth_m": 0.467,
+  "height_m": 0.661,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.5,
+   "back": 0,
+   "left": 0,
+   "right": 0
+  },
+  "parts": {
+   "body": [
+    "MAT-PNT-GRG-001",
+    "MAT-PNT-WHT-001",
+    "MAT-PNT-CHR-001",
+    "MAT-WOD-WAL-066"
+   ],
+   "drawer": [
+    "MAT-PNT-GRG-001",
+    "MAT-PNT-WHT-001",
+    "MAT-PNT-CHR-001",
+    "MAT-WOD-WAL-066"
+   ],
+   "handle": [
+    "MAT-MET-BRS-007"
+   ],
+   "legs": [
+    "MAT-PNT-GRG-001",
+    "MAT-PNT-WHT-001",
+    "MAT-PNT-CHR-001",
+    "MAT-WOD-WAL-066"
+   ],
+   "top": [
+    "MAT-STN-WHT-021",
+    "MAT-STN-MRB-014",
+    "MAT-STN-BLK-016",
+    "MAT-STN-TRV-009"
+   ]
+  },
+  "default_materials": {
+   "body": "MAT-PNT-GRG-001",
+   "drawer": "MAT-PNT-GRG-001",
+   "handle": "MAT-MET-BRS-007",
+   "legs": "MAT-PNT-GRG-001",
+   "top": "MAT-STN-WHT-021"
+  },
+  "price_tier": "mid",
+  "price_sar": 2450,
+  "price_estimated": true,
+  "spec_en": "Bedside chest, overall 570 x 465 x 660 mm: greige satin-lacquered case on turned beech legs, three drawers with raised moulded fronts on soft-close runners, aged-brass bail pulls, 20 mm polished white marble top with a moulded edge.",
+  "spec_ar": "كومودينو، الأبعاد الكلية 570 x 465 x 660 mm: هيكل مطلي بلاكيه جريج نصف لامع على أرجل مخروطة من الزان، وثلاثة أدراج بواجهات ببراويز بارزة على مجاري إغلاق هادئ، ومقابض معلقة من النحاس المعتق، وسطح رخام أبيض مصقول بسماكة 20 مم بحافة مشكّلة.",
+  "source": "Procedural (this library, tools/procedural/classic_bed.py, nightstand_classic)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/furniture/NST/NST-MRB-CLS-055/NST-MRB-CLS-055.blend",
+   "glb": "library/furniture/NST/NST-MRB-CLS-055/NST-MRB-CLS-055.glb",
+   "web_glb": "library/furniture/NST/NST-MRB-CLS-055/NST-MRB-CLS-055_web.glb",
+   "plan_svg": "library/furniture/NST/NST-MRB-CLS-055/NST-MRB-CLS-055_plan.svg",
+   "ifc": "library/furniture/NST/NST-MRB-CLS-055/NST-MRB-CLS-055.ifc",
+   "thumb": "library/furniture/NST/NST-MRB-CLS-055/NST-MRB-CLS-055_thumb.png",
+   "textures": "library/furniture/NST/NST-MRB-CLS-055/textures/"
+  },
+  "web_glb_bytes": 882852,
+  "tris_full": 6780,
+  "tris_web": 6780,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Moulded two-drawer nightstand with marble top, brass ring pulls and tapered legs reads convincingly.",
+  "status": "approved"
+ },
+ {
+  "code": "NST-FLT-CLS-050",
+  "type": "nightstand",
+  "section": "furniture",
+  "form_family": "CLS",
+  "name_en": "Fluted walnut nightstand with brass ring pulls, 50 cm",
+  "name_ar": "كومودينو من الجوز بأدراج مضلعة ومقابض حلقية نحاسية، 50 سم",
+  "styles": [
+   "modern_classic",
+   "warm_contemporary"
+  ],
+  "rooms": [
+   "master_bedroom"
+  ],
+  "width_m": 0.512,
+  "depth_m": 0.442,
+  "height_m": 0.6,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.5,
+   "back": 0,
+   "left": 0,
+   "right": 0
+  },
+  "parts": {
+   "body": [
+    "MAT-WOD-WAL-066",
+    "MAT-PNT-GRG-001",
+    "MAT-PNT-CHR-001"
+   ],
+   "drawer": [
+    "MAT-WOD-WAL-066",
+    "MAT-PNT-GRG-001",
+    "MAT-PNT-CHR-001"
+   ],
+   "handle": [
+    "MAT-MET-BRS-007"
+   ],
+   "legs": [
+    "MAT-WOD-WAL-066",
+    "MAT-PNT-GRG-001",
+    "MAT-PNT-CHR-001"
+   ],
+   "metal": [
+    "MAT-MET-BRS-007"
+   ]
+  },
+  "default_materials": {
+   "body": "MAT-WOD-WAL-066",
+   "drawer": "MAT-WOD-WAL-066",
+   "handle": "MAT-MET-BRS-007",
+   "legs": "MAT-WOD-WAL-066",
+   "metal": "MAT-MET-BRS-007"
+  },
+  "price_tier": "mid",
+  "price_sar": 1850,
+  "price_estimated": true,
+  "spec_en": "Bedside table, overall 510 x 440 x 600 mm: walnut-veneered case, two drawers with vertically fluted fronts on soft-close runners, aged-brass ring pulls, solid-walnut tapered legs in brass sabots.",
+  "spec_ar": "طاولة سرير، الأبعاد الكلية 510 x 440 x 600 mm: هيكل بقشرة الجوز، ودرجان بواجهات مضلعة عموديًا على مجاري إغلاق هادئ، ومقابض حلقية من النحاس المعتق، وأرجل مستدقة من الجوز الصلب بأحذية نحاسية.",
+  "source": "Procedural (this library, tools/procedural/classic_bed.py, nightstand_fluted)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/furniture/NST/NST-FLT-CLS-050/NST-FLT-CLS-050.blend",
+   "glb": "library/furniture/NST/NST-FLT-CLS-050/NST-FLT-CLS-050.glb",
+   "web_glb": "library/furniture/NST/NST-FLT-CLS-050/NST-FLT-CLS-050_web.glb",
+   "plan_svg": "library/furniture/NST/NST-FLT-CLS-050/NST-FLT-CLS-050_plan.svg",
+   "ifc": "library/furniture/NST/NST-FLT-CLS-050/NST-FLT-CLS-050.ifc",
+   "thumb": "library/furniture/NST/NST-FLT-CLS-050/NST-FLT-CLS-050_thumb.png",
+   "textures": "library/furniture/NST/NST-FLT-CLS-050/textures/"
+  },
+  "web_glb_bytes": 744968,
+  "tris_full": 6352,
+  "tris_web": 6352,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Walnut nightstand with a fluted two-drawer front, brass ring pulls and brass sabots on tapered legs reads as a real product; flutes catch light.",
+  "status": "approved"
+ },
+ {
+  "code": "NST-PED-CRV-045",
+  "type": "nightstand",
+  "section": "furniture",
+  "form_family": "CRV",
+  "name_en": "Round pedestal bedside table, fluted column and marble top, 45 cm",
+  "name_ar": "طاولة سرير دائرية بعمود مضلع وسطح رخام، 45 سم",
+  "styles": [
+   "modern_classic"
+  ],
+  "rooms": [
+   "master_bedroom",
+   "living"
+  ],
+  "width_m": 0.45,
+  "depth_m": 0.45,
+  "height_m": 0.58,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.4,
+   "back": 0,
+   "left": 0,
+   "right": 0
+  },
+  "parts": {
+   "top": [
+    "MAT-STN-WHT-021",
+    "MAT-STN-MRB-014",
+    "MAT-STN-BLK-016",
+    "MAT-STN-TRV-009"
+   ],
+   "body": [
+    "MAT-PNT-GRG-001",
+    "MAT-PNT-WHT-001",
+    "MAT-PNT-CHR-001",
+    "MAT-WOD-WAL-066"
+   ],
+   "metal": [
+    "MAT-MET-BRS-007"
+   ]
+  },
+  "default_materials": {
+   "top": "MAT-STN-MRB-014",
+   "body": "MAT-PNT-WHT-001",
+   "metal": "MAT-MET-BRS-007"
+  },
+  "price_tier": "mid",
+  "price_sar": 1650,
+  "price_estimated": true,
+  "spec_en": "Pedestal side table, overall 450 x 450 x 580 mm: 30 mm polished crema marble top, fluted column and stepped round plinth in white satin-lacquered MDF, aged-brass collar. Felt pads under the plinth.",
+  "spec_ar": "طاولة جانبية بقاعدة، الأبعاد الكلية 450 x 450 x 580 mm: سطح رخام كريما مصقول بسماكة 30 مم، وعمود مضلع وقاعدة دائرية متدرجة من MDF مطلي بلاكيه أبيض نصف لامع، وطوق من النحاس المعتق. لبادات أسفل القاعدة.",
+  "source": "Procedural (this library, tools/procedural/classic_bed.py, nightstand_pedestal)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/furniture/NST/NST-PED-CRV-045/NST-PED-CRV-045.blend",
+   "glb": "library/furniture/NST/NST-PED-CRV-045/NST-PED-CRV-045.glb",
+   "web_glb": "library/furniture/NST/NST-PED-CRV-045/NST-PED-CRV-045_web.glb",
+   "plan_svg": "library/furniture/NST/NST-PED-CRV-045/NST-PED-CRV-045_plan.svg",
+   "ifc": "library/furniture/NST/NST-PED-CRV-045/NST-PED-CRV-045.ifc",
+   "thumb": "library/furniture/NST/NST-PED-CRV-045/NST-PED-CRV-045_thumb.png",
+   "textures": "library/furniture/NST/NST-PED-CRV-045/textures/"
+  },
+  "web_glb_bytes": 892192,
+  "tris_full": 4444,
+  "tris_web": 4444,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Fluted white column pedestal with a marble top and brass band reads as a real product.",
+  "status": "approved"
+ },
+ {
+  "code": "DRS-MLD-CLS-160",
+  "type": "dresser",
+  "section": "furniture",
+  "form_family": "CLS",
+  "name_en": "Six-drawer lacquered dresser with marble top, 160 cm",
+  "name_ar": "تسريحة أدراج ملكّة بستة أدراج وسطح رخام، 160 سم",
+  "styles": [
+   "modern_classic"
+  ],
+  "rooms": [
+   "master_bedroom"
+  ],
+  "width_m": 1.632,
+  "depth_m": 0.549,
+  "height_m": 0.821,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.8,
+   "back": 0,
+   "left": 0,
+   "right": 0
+  },
+  "parts": {
+   "body": [
+    "MAT-PNT-GRG-001",
+    "MAT-PNT-WHT-001",
+    "MAT-PNT-CHR-001",
+    "MAT-WOD-WAL-066"
+   ],
+   "drawer": [
+    "MAT-PNT-GRG-001",
+    "MAT-PNT-WHT-001",
+    "MAT-PNT-CHR-001",
+    "MAT-WOD-WAL-066"
+   ],
+   "handle": [
+    "MAT-MET-BRS-007"
+   ],
+   "legs": [
+    "MAT-PNT-GRG-001",
+    "MAT-PNT-WHT-001",
+    "MAT-PNT-CHR-001",
+    "MAT-WOD-WAL-066"
+   ],
+   "top": [
+    "MAT-STN-WHT-021",
+    "MAT-STN-MRB-014",
+    "MAT-STN-BLK-016",
+    "MAT-STN-TRV-009"
+   ]
+  },
+  "default_materials": {
+   "body": "MAT-PNT-GRG-001",
+   "drawer": "MAT-PNT-GRG-001",
+   "handle": "MAT-MET-BRS-007",
+   "legs": "MAT-PNT-GRG-001",
+   "top": "MAT-STN-WHT-021"
+  },
+  "price_tier": "premium",
+  "price_sar": 6200,
+  "price_estimated": true,
+  "spec_en": "Dresser, overall 1630 x 550 x 820 mm: greige satin-lacquered case on a moulded plinth and turned bun feet, six drawers with raised moulded fronts on soft-close runners, aged-brass bail pulls, 20 mm polished white marble top. Fix to the wall with the anti-tip kit.",
+  "spec_ar": "خزانة أدراج، الأبعاد الكلية 1630 x 550 x 820 mm: هيكل مطلي بلاكيه جريج نصف لامع على قاعدة ببرواز وأرجل كروية مخروطة، وستة أدراج بواجهات ببراويز بارزة على مجاري إغلاق هادئ، ومقابض معلقة من النحاس المعتق، وسطح رخام أبيض مصقول بسماكة 20 مم. يُثبت بالجدار بطقم منع الانقلاب.",
+  "source": "Procedural (this library, tools/procedural/classic_bed.py, dresser_classic)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/furniture/DRS/DRS-MLD-CLS-160/DRS-MLD-CLS-160.blend",
+   "glb": "library/furniture/DRS/DRS-MLD-CLS-160/DRS-MLD-CLS-160.glb",
+   "web_glb": "library/furniture/DRS/DRS-MLD-CLS-160/DRS-MLD-CLS-160_web.glb",
+   "plan_svg": "library/furniture/DRS/DRS-MLD-CLS-160/DRS-MLD-CLS-160_plan.svg",
+   "ifc": "library/furniture/DRS/DRS-MLD-CLS-160/DRS-MLD-CLS-160.ifc",
+   "thumb": "library/furniture/DRS/DRS-MLD-CLS-160/DRS-MLD-CLS-160_thumb.png",
+   "textures": "library/furniture/DRS/DRS-MLD-CLS-160/textures/"
+  },
+  "web_glb_bytes": 977732,
+  "tris_full": 8980,
+  "tris_web": 8980,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Six-drawer moulded dresser with marble top and bail pulls reads as a real product.",
+  "status": "approved"
+ },
+ {
+  "code": "DRS-TLL-CLS-090",
+  "type": "dresser",
+  "section": "furniture",
+  "form_family": "CLS",
+  "name_en": "Tall lacquered chest of drawers with cornice, 90 cm",
+  "name_ar": "دولاب أدراج طويل ملكّ بكورنيش، 90 سم",
+  "styles": [
+   "modern_classic"
+  ],
+  "rooms": [
+   "master_bedroom"
+  ],
+  "width_m": 0.944,
+  "depth_m": 0.519,
+  "height_m": 1.25,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.8,
+   "back": 0,
+   "left": 0,
+   "right": 0
+  },
+  "parts": {
+   "body": [
+    "MAT-PNT-GRG-001",
+    "MAT-PNT-WHT-001",
+    "MAT-PNT-CHR-001",
+    "MAT-WOD-WAL-066"
+   ],
+   "drawer": [
+    "MAT-PNT-GRG-001",
+    "MAT-PNT-WHT-001",
+    "MAT-PNT-CHR-001",
+    "MAT-WOD-WAL-066"
+   ],
+   "handle": [
+    "MAT-MET-BRS-007"
+   ],
+   "legs": [
+    "MAT-PNT-GRG-001",
+    "MAT-PNT-WHT-001",
+    "MAT-PNT-CHR-001",
+    "MAT-WOD-WAL-066"
+   ]
+  },
+  "default_materials": {
+   "body": "MAT-PNT-GRG-001",
+   "drawer": "MAT-PNT-GRG-001",
+   "handle": "MAT-MET-BRS-007",
+   "legs": "MAT-PNT-GRG-001"
+  },
+  "price_tier": "premium",
+  "price_sar": 4300,
+  "price_estimated": true,
+  "spec_en": "Tall chest, overall 945 x 520 x 1250 mm: greige satin-lacquered case with moulded plinth and stepped cornice on turned bun feet, two small drawers over four graduated full-width drawers, raised moulded fronts, soft-close runners, aged-brass bail pulls. Fix to the wall with the anti-tip kit.",
+  "spec_ar": "دولاب أدراج طويل، الأبعاد الكلية 945 x 520 x 1250 mm: هيكل مطلي بلاكيه جريج نصف لامع بقاعدة ببرواز وكورنيش متدرج على أرجل كروية مخروطة، ودرجان صغيران فوق أربعة أدراج متدرجة بعرض كامل، بواجهات ببراويز بارزة على مجاري إغلاق هادئ، ومقابض معلقة من النحاس المعتق. يُثبت بالجدار بطقم منع الانقلاب.",
+  "source": "Procedural (this library, tools/procedural/classic_bed.py, chest_tall)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/furniture/DRS/DRS-TLL-CLS-090/DRS-TLL-CLS-090.blend",
+   "glb": "library/furniture/DRS/DRS-TLL-CLS-090/DRS-TLL-CLS-090.glb",
+   "web_glb": "library/furniture/DRS/DRS-TLL-CLS-090/DRS-TLL-CLS-090_web.glb",
+   "plan_svg": "library/furniture/DRS/DRS-TLL-CLS-090/DRS-TLL-CLS-090_plan.svg",
+   "ifc": "library/furniture/DRS/DRS-TLL-CLS-090/DRS-TLL-CLS-090.ifc",
+   "thumb": "library/furniture/DRS/DRS-TLL-CLS-090/DRS-TLL-CLS-090_thumb.png",
+   "textures": "library/furniture/DRS/DRS-TLL-CLS-090/textures/"
+  },
+  "web_glb_bytes": 815356,
+  "tris_full": 8980,
+  "tris_web": 8980,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Tall moulded chest of drawers with marble top; proportions and hardware read correctly.",
+  "status": "approved"
+ },
+ {
+  "code": "WRD-PNL-CLS-200",
+  "type": "wardrobe",
+  "section": "furniture",
+  "form_family": "CLS",
+  "name_en": "Four-door lacquered wardrobe with moulded panels and cornice, 200 cm",
+  "name_ar": "دولاب ملابس ملكّ بأربعة أبواب ببراويز وكورنيش، 200 سم",
+  "styles": [
+   "modern_classic"
+  ],
+  "rooms": [
+   "master_bedroom"
+  ],
+  "width_m": 2.07,
+  "depth_m": 0.655,
+  "height_m": 2.4,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.9,
+   "back": 0,
+   "left": 0,
+   "right": 0
+  },
+  "parts": {
+   "body": [
+    "MAT-PNT-GRG-001",
+    "MAT-PNT-WHT-001",
+    "MAT-PNT-CHR-001",
+    "MAT-WOD-WAL-066"
+   ],
+   "door": [
+    "MAT-PNT-GRG-001",
+    "MAT-PNT-WHT-001",
+    "MAT-PNT-CHR-001",
+    "MAT-WOD-WAL-066"
+   ],
+   "handle": [
+    "MAT-MET-BRS-007"
+   ]
+  },
+  "default_materials": {
+   "body": "MAT-PNT-GRG-001",
+   "door": "MAT-PNT-GRG-001",
+   "handle": "MAT-MET-BRS-007"
+  },
+  "price_tier": "luxury",
+  "price_sar": 14500,
+  "price_estimated": true,
+  "spec_en": "Wardrobe, overall 2070 x 655 x 2400 mm: greige satin-lacquered MDF case on a moulded plinth with frieze and stepped cornice; four doors each with two raised moulded panels on soft-close hinges, aged-brass bar pulls at the meeting stiles; inside two hanging rails, a shelf bay and a drawer pack (not modelled). Delivered flat and assembled on site. Fix to the wall with the anti-tip kit.",
+  "spec_ar": "دولاب ملابس، الأبعاد الكلية 2070 x 655 x 2400 mm: هيكل من MDF مطلي بلاكيه جريج نصف لامع على قاعدة ببرواز بإفريز وكورنيش متدرج؛ أربعة أبواب لكل منها لوحان ببراويز بارزة على مفصلات إغلاق هادئ، ومقابض قضيب من النحاس المعتق عند الأبواب المتقابلة؛ من الداخل عمودا تعليق وقسم رفوف ومجموعة أدراج (غير منمذجة). يُسلم مفككًا ويُركب في الموقع. يُثبت بالجدار بطقم منع الانقلاب.",
+  "source": "Procedural (this library, tools/procedural/classic_bed.py, wardrobe_classic)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/furniture/WRD/WRD-PNL-CLS-200/WRD-PNL-CLS-200.blend",
+   "glb": "library/furniture/WRD/WRD-PNL-CLS-200/WRD-PNL-CLS-200.glb",
+   "web_glb": "library/furniture/WRD/WRD-PNL-CLS-200/WRD-PNL-CLS-200_web.glb",
+   "plan_svg": "library/furniture/WRD/WRD-PNL-CLS-200/WRD-PNL-CLS-200_plan.svg",
+   "ifc": "library/furniture/WRD/WRD-PNL-CLS-200/WRD-PNL-CLS-200.ifc",
+   "thumb": "library/furniture/WRD/WRD-PNL-CLS-200/WRD-PNL-CLS-200_thumb.png",
+   "textures": "library/furniture/WRD/WRD-PNL-CLS-200/textures/"
+  },
+  "web_glb_bytes": 621116,
+  "tris_full": 3752,
+  "tris_web": 3752,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Four-door wardrobe with raised two-panel doors, cornice and plinth reads as a real fitted-look wardrobe.",
+  "status": "approved"
+ },
+ {
+  "code": "WRD-MIR-CLS-150",
+  "type": "wardrobe",
+  "section": "furniture",
+  "form_family": "CLS",
+  "name_en": "Three-door lacquered wardrobe with mirrored centre door, 150 cm",
+  "name_ar": "دولاب ملابس ملكّ بثلاثة أبواب وباب أوسط بمرآة، 150 سم",
+  "styles": [
+   "modern_classic"
+  ],
+  "rooms": [
+   "master_bedroom"
+  ],
+  "width_m": 1.57,
+  "depth_m": 0.655,
+  "height_m": 2.3,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.9,
+   "back": 0,
+   "left": 0,
+   "right": 0
+  },
+  "parts": {
+   "body": [
+    "MAT-PNT-GRG-001",
+    "MAT-PNT-WHT-001",
+    "MAT-PNT-CHR-001",
+    "MAT-WOD-WAL-066"
+   ],
+   "door": [
+    "MAT-PNT-GRG-001",
+    "MAT-PNT-WHT-001",
+    "MAT-PNT-CHR-001",
+    "MAT-WOD-WAL-066"
+   ],
+   "handle": [
+    "MAT-MET-BRS-007"
+   ],
+   "glass": [
+    "MAT-GLS-MIR-001"
+   ]
+  },
+  "default_materials": {
+   "body": "MAT-PNT-WHT-001",
+   "door": "MAT-PNT-WHT-001",
+   "handle": "MAT-MET-BRS-007",
+   "glass": "MAT-GLS-MIR-001"
+  },
+  "price_tier": "premium",
+  "price_sar": 11200,
+  "price_estimated": true,
+  "spec_en": "Wardrobe, overall 1570 x 655 x 2300 mm: white satin-lacquered MDF case with moulded plinth, frieze and stepped cornice; outer doors with two raised moulded panels, centre door with a 5 mm bevelled silver mirror (safety-backed) in a moulded frame, soft-close hinges, aged-brass bar pulls; inside a hanging rail and shelves (not modelled). Fix to the wall with the anti-tip kit.",
+  "spec_ar": "دولاب ملابس، الأبعاد الكلية 1570 x 655 x 2300 mm: هيكل من MDF مطلي بلاكيه أبيض نصف لامع بقاعدة ببرواز وإفريز وكورنيش متدرج؛ بابان خارجيان لكل منهما لوحان ببراويز بارزة، وباب أوسط بمرآة فضية مشطوفة الحواف بسماكة 5 مم (بغشاء أمان) داخل برواز، ومفصلات إغلاق هادئ، ومقابض قضيب من النحاس المعتق؛ من الداخل عمود تعليق ورفوف (غير منمذجة). يُثبت بالجدار بطقم منع الانقلاب.",
+  "source": "Procedural (this library, tools/procedural/classic_bed.py, wardrobe_mirror)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/furniture/WRD/WRD-MIR-CLS-150/WRD-MIR-CLS-150.blend",
+   "glb": "library/furniture/WRD/WRD-MIR-CLS-150/WRD-MIR-CLS-150.glb",
+   "web_glb": "library/furniture/WRD/WRD-MIR-CLS-150/WRD-MIR-CLS-150_web.glb",
+   "plan_svg": "library/furniture/WRD/WRD-MIR-CLS-150/WRD-MIR-CLS-150_plan.svg",
+   "ifc": "library/furniture/WRD/WRD-MIR-CLS-150/WRD-MIR-CLS-150.ifc",
+   "thumb": "library/furniture/WRD/WRD-MIR-CLS-150/WRD-MIR-CLS-150_thumb.png",
+   "textures": "library/furniture/WRD/WRD-MIR-CLS-150/textures/"
+  },
+  "web_glb_bytes": 604800,
+  "tris_full": 2980,
+  "tris_web": 2980,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Three-door wardrobe with a mirrored centre door; the mirror reflects the scene correctly.",
+  "status": "approved"
+ },
+ {
+  "code": "TVU-FLT-CLS-160",
+  "type": "tv_unit",
+  "section": "furniture",
+  "form_family": "CLS",
+  "name_en": "Low lacquered media cabinet with fluted doors and marble top, 160 cm",
+  "name_ar": "وحدة تلفزيون منخفضة ملكّة بأبواب مضلعة وسطح رخام، 160 سم",
+  "styles": [
+   "modern_classic"
+  ],
+  "rooms": [
+   "master_bedroom",
+   "living"
+  ],
+  "width_m": 1.62,
+  "depth_m": 0.493,
+  "height_m": 0.621,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.6,
+   "back": 0,
+   "left": 0,
+   "right": 0
+  },
+  "parts": {
+   "body": [
+    "MAT-PNT-GRG-001",
+    "MAT-PNT-WHT-001",
+    "MAT-PNT-CHR-001",
+    "MAT-WOD-WAL-066"
+   ],
+   "door": [
+    "MAT-PNT-GRG-001",
+    "MAT-PNT-WHT-001",
+    "MAT-PNT-CHR-001",
+    "MAT-WOD-WAL-066"
+   ],
+   "drawer": [
+    "MAT-PNT-GRG-001",
+    "MAT-PNT-WHT-001",
+    "MAT-PNT-CHR-001",
+    "MAT-WOD-WAL-066"
+   ],
+   "handle": [
+    "MAT-MET-BRS-007"
+   ],
+   "legs": [
+    "MAT-PNT-GRG-001",
+    "MAT-PNT-WHT-001",
+    "MAT-PNT-CHR-001",
+    "MAT-WOD-WAL-066"
+   ],
+   "top": [
+    "MAT-STN-WHT-021",
+    "MAT-STN-MRB-014",
+    "MAT-STN-BLK-016",
+    "MAT-STN-TRV-009"
+   ]
+  },
+  "default_materials": {
+   "body": "MAT-PNT-GRG-001",
+   "door": "MAT-PNT-GRG-001",
+   "drawer": "MAT-PNT-GRG-001",
+   "handle": "MAT-MET-BRS-007",
+   "legs": "MAT-PNT-GRG-001",
+   "top": "MAT-STN-WHT-021"
+  },
+  "price_tier": "premium",
+  "price_sar": 4900,
+  "price_estimated": true,
+  "spec_en": "Media cabinet for the bedroom, overall 1620 x 495 x 620 mm: greige satin-lacquered case on turned legs, two vertically fluted doors (one shelf behind each) flanking two raised-panel drawers, aged-brass ring pulls, 20 mm white marble top, cable outlets in the back. Takes a TV up to 65 in on the wall above.",
+  "spec_ar": "وحدة تلفزيون لغرفة النوم، الأبعاد الكلية 1620 x 495 x 620 mm: هيكل مطلي بلاكيه جريج نصف لامع على أرجل مخروطة، وبابان مضلعان عموديًا (خلف كل منهما رف) على جانبي درجين ببراويز، ومقابض حلقية من النحاس المعتق، وسطح رخام أبيض بسماكة 20 مم، وفتحات كابلات في الظهر. تناسب شاشة حتى 65 بوصة معلقة على الجدار فوقها.",
+  "source": "Procedural (this library, tools/procedural/classic_bed.py, tv_unit_classic)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/furniture/TVU/TVU-FLT-CLS-160/TVU-FLT-CLS-160.blend",
+   "glb": "library/furniture/TVU/TVU-FLT-CLS-160/TVU-FLT-CLS-160.glb",
+   "web_glb": "library/furniture/TVU/TVU-FLT-CLS-160/TVU-FLT-CLS-160_web.glb",
+   "plan_svg": "library/furniture/TVU/TVU-FLT-CLS-160/TVU-FLT-CLS-160_plan.svg",
+   "ifc": "library/furniture/TVU/TVU-FLT-CLS-160/TVU-FLT-CLS-160.ifc",
+   "thumb": "library/furniture/TVU/TVU-FLT-CLS-160/TVU-FLT-CLS-160_thumb.png",
+   "textures": "library/furniture/TVU/TVU-FLT-CLS-160/textures/"
+  },
+  "web_glb_bytes": 669496,
+  "tris_full": 13216,
+  "tris_web": 13216,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Fluted-door media console with drawers, marble top and brass pulls on turned legs reads convincingly.",
+  "status": "approved"
+ },
+ {
+  "code": "ARM-WNG-CLS-080",
+  "type": "armchair",
+  "section": "furniture",
+  "form_family": "CLS",
+  "name_en": "Wingback armchair with rolled arms, velvet",
+  "name_ar": "كرسي بذراعين بظهر مجنّح وذراعين ملفوفين، مخمل",
+  "styles": [
+   "modern_classic"
+  ],
+  "rooms": [
+   "master_bedroom",
+   "living"
+  ],
+  "width_m": 0.814,
+  "depth_m": 0.911,
+  "height_m": 1.1,
+  "seat_height_m": 0.46,
+  "seats": 1,
+  "clearance_m": {
+   "front": 0.6,
+   "back": 0,
+   "left": 0.1,
+   "right": 0.1
+  },
+  "parts": {
+   "fabric": [
+    "MAT-FAB-CHP-084",
+    "MAT-FAB-TAU-084",
+    "MAT-FAB-NVY-084",
+    "MAT-FAB-EMR-084",
+    "MAT-FAB-BCL-001",
+    "MAT-FAB-OAT-066",
+    "MAT-FAB-STN-066"
+   ],
+   "cushion": [
+    "MAT-FAB-CHP-084",
+    "MAT-FAB-TAU-084",
+    "MAT-FAB-NVY-084",
+    "MAT-FAB-EMR-084",
+    "MAT-FAB-BCL-001",
+    "MAT-FAB-OAT-066",
+    "MAT-FAB-STN-066"
+   ],
+   "legs": [
+    "MAT-WOD-WAL-066",
+    "MAT-PNT-GRG-001",
+    "MAT-PNT-WHT-001"
+   ]
+  },
+  "default_materials": {
+   "fabric": "MAT-FAB-EMR-084",
+   "cushion": "MAT-FAB-EMR-084",
+   "legs": "MAT-WOD-WAL-066"
+  },
+  "price_tier": "premium",
+  "price_sar": 3900,
+  "price_estimated": true,
+  "spec_en": "Armchair, overall 815 x 910 x 1100 mm: beech frame with webbing and foam, shaped wings sweeping into rolled arms, raked back, welted seat cushion with feather wrap, emerald velvet-look fabric; turned walnut front legs, splayed back legs.",
+  "spec_ar": "كرسي بذراعين، الأبعاد الكلية 815 x 910 x 1100 mm: هيكل من الزان بأحزمة وإسفنج، وجناحان مشكّلان يمتدان إلى ذراعين ملفوفين، وظهر مائل، ووسادة مقعد ببرواز ملفوفة بالريش، بقماش بمظهر المخمل بلون أخضر زمردي؛ أرجل أمامية مخروطة من الجوز وأرجل خلفية مائلة.",
+  "source": "Procedural (this library, tools/procedural/classic_bed.py, chair_wingback)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/furniture/ARM/ARM-WNG-CLS-080/ARM-WNG-CLS-080.blend",
+   "glb": "library/furniture/ARM/ARM-WNG-CLS-080/ARM-WNG-CLS-080.glb",
+   "web_glb": "library/furniture/ARM/ARM-WNG-CLS-080/ARM-WNG-CLS-080_web.glb",
+   "plan_svg": "library/furniture/ARM/ARM-WNG-CLS-080/ARM-WNG-CLS-080_plan.svg",
+   "ifc": "library/furniture/ARM/ARM-WNG-CLS-080/ARM-WNG-CLS-080.ifc",
+   "thumb": "library/furniture/ARM/ARM-WNG-CLS-080/ARM-WNG-CLS-080_thumb.png",
+   "textures": "library/furniture/ARM/ARM-WNG-CLS-080/textures/"
+  },
+  "web_glb_bytes": 701444,
+  "tris_full": 45180,
+  "tris_web": 45180,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Emerald velvet-look wingback with rolled arms and turned legs reads as a real chair. Minor: the fabric lacks true velvet pile sheen at grazing angles.",
+  "status": "approved"
+ },
+ {
+  "code": "ARM-BRG-CLS-066",
+  "type": "armchair",
+  "section": "furniture",
+  "form_family": "CLS",
+  "name_en": "Bergere-style armchair, lacquered frame and oval medallion back",
+  "name_ar": "كرسي بذراعين على طراز بيرجير بإطار ملكّ وظهر بيضاوي",
+  "styles": [
+   "modern_classic"
+  ],
+  "rooms": [
+   "master_bedroom",
+   "living"
+  ],
+  "width_m": 0.646,
+  "depth_m": 0.851,
+  "height_m": 0.954,
+  "seat_height_m": 0.46,
+  "seats": 1,
+  "clearance_m": {
+   "front": 0.6,
+   "back": 0,
+   "left": 0.1,
+   "right": 0.1
+  },
+  "parts": {
+   "frame": [
+    "MAT-PNT-GRG-001",
+    "MAT-PNT-WHT-001",
+    "MAT-PNT-CHR-001",
+    "MAT-WOD-WAL-066"
+   ],
+   "fabric": [
+    "MAT-FAB-CHP-084",
+    "MAT-FAB-TAU-084",
+    "MAT-FAB-NVY-084",
+    "MAT-FAB-EMR-084",
+    "MAT-FAB-BCL-001",
+    "MAT-FAB-OAT-066",
+    "MAT-FAB-STN-066",
+    "MAT-FAB-LIN-066"
+   ]
+  },
+  "default_materials": {
+   "frame": "MAT-PNT-WHT-001",
+   "fabric": "MAT-FAB-CHP-084"
+  },
+  "price_tier": "mid",
+  "price_sar": 3300,
+  "price_estimated": true,
+  "spec_en": "Armchair, overall 645 x 850 x 955 mm: solid-beech frame in white satin lacquer with an oval medallion back, open arms with padded rests on curved supports, turned front legs and splayed back legs; seat and back upholstered in champagne velvet-look fabric.",
+  "spec_ar": "كرسي بذراعين، الأبعاد الكلية 645 x 850 x 955 mm: إطار من الزان الصلب مطلي بلاكيه أبيض نصف لامع بظهر بيضاوي، وذراعان مفتوحتان بمساند منجدة على دعامات منحنية، وأرجل أمامية مخروطة وخلفية مائلة؛ المقعد والظهر منجدان بقماش بمظهر المخمل بلون الشمباني.",
+  "source": "Procedural (this library, tools/procedural/classic_bed.py, chair_bergere)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/furniture/ARM/ARM-BRG-CLS-066/ARM-BRG-CLS-066.blend",
+   "glb": "library/furniture/ARM/ARM-BRG-CLS-066/ARM-BRG-CLS-066.glb",
+   "web_glb": "library/furniture/ARM/ARM-BRG-CLS-066/ARM-BRG-CLS-066_web.glb",
+   "plan_svg": "library/furniture/ARM/ARM-BRG-CLS-066/ARM-BRG-CLS-066_plan.svg",
+   "ifc": "library/furniture/ARM/ARM-BRG-CLS-066/ARM-BRG-CLS-066.ifc",
+   "thumb": "library/furniture/ARM/ARM-BRG-CLS-066/ARM-BRG-CLS-066_thumb.png",
+   "textures": "library/furniture/ARM/ARM-BRG-CLS-066/textures/"
+  },
+  "web_glb_bytes": 679784,
+  "tris_full": 50864,
+  "tris_web": 50864,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Painted-frame bergère with an oval cameo back and upholstered seat reads as a real product.",
+  "status": "approved"
+ },
+ {
+  "code": "CHL-ROL-CLS-170",
+  "type": "chaise_longue",
+  "section": "furniture",
+  "form_family": "CLS",
+  "name_en": "Chaise longue with scroll arm and bolster, 170 cm",
+  "name_ar": "شيزلونج بذراع ملفوفة ووسادة أسطوانية، 170 سم",
+  "styles": [
+   "modern_classic"
+  ],
+  "rooms": [
+   "master_bedroom",
+   "living"
+  ],
+  "width_m": 1.749,
+  "depth_m": 0.728,
+  "height_m": 0.851,
+  "seat_height_m": 0.44,
+  "seats": 1,
+  "clearance_m": {
+   "front": 0.6,
+   "back": 0,
+   "left": 0.3,
+   "right": 0.1
+  },
+  "parts": {
+   "fabric": [
+    "MAT-FAB-CHP-084",
+    "MAT-FAB-TAU-084",
+    "MAT-FAB-NVY-084",
+    "MAT-FAB-EMR-084",
+    "MAT-FAB-BCL-001",
+    "MAT-FAB-OAT-066",
+    "MAT-FAB-STN-066"
+   ],
+   "cushion": [
+    "MAT-FAB-CHP-084",
+    "MAT-FAB-TAU-084",
+    "MAT-FAB-NVY-084",
+    "MAT-FAB-EMR-084",
+    "MAT-FAB-BCL-001",
+    "MAT-FAB-OAT-066",
+    "MAT-FAB-STN-066"
+   ],
+   "legs": [
+    "MAT-WOD-WAL-066",
+    "MAT-PNT-GRG-001",
+    "MAT-PNT-WHT-001"
+   ],
+   "metal": [
+    "MAT-MET-BRS-007"
+   ]
+  },
+  "default_materials": {
+   "fabric": "MAT-FAB-TAU-084",
+   "cushion": "MAT-FAB-TAU-084",
+   "legs": "MAT-WOD-WAL-066",
+   "metal": "MAT-MET-BRS-007"
+  },
+  "price_tier": "premium",
+  "price_sar": 5200,
+  "price_estimated": true,
+  "spec_en": "Chaise longue, overall 1750 x 730 x 850 mm: beech frame, scroll arm at the left end and a half back sweeping down along the seat, welted seat cushion and bolster, taupe velvet-look fabric; turned walnut legs with aged-brass ferrules. Right-hand arm version on request.",
+  "spec_ar": "شيزلونج، الأبعاد الكلية 1750 x 730 x 850 mm: هيكل من الزان، وذراع ملفوفة في الطرف الأيسر ونصف ظهر ينحدر على طول المقعد، ووسادة مقعد ببرواز ووسادة أسطوانية، بقماش بمظهر المخمل بلون التوب؛ أرجل مخروطة من الجوز بأطواق من النحاس المعتق. نسخة بالذراع يمينًا عند الطلب.",
+  "source": "Procedural (this library, tools/procedural/classic_bed.py, chaise_longue)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/furniture/CHL/CHL-ROL-CLS-170/CHL-ROL-CLS-170.blend",
+   "glb": "library/furniture/CHL/CHL-ROL-CLS-170/CHL-ROL-CLS-170.glb",
+   "web_glb": "library/furniture/CHL/CHL-ROL-CLS-170/CHL-ROL-CLS-170_web.glb",
+   "plan_svg": "library/furniture/CHL/CHL-ROL-CLS-170/CHL-ROL-CLS-170_plan.svg",
+   "ifc": "library/furniture/CHL/CHL-ROL-CLS-170/CHL-ROL-CLS-170.ifc",
+   "thumb": "library/furniture/CHL/CHL-ROL-CLS-170/CHL-ROL-CLS-170_thumb.png",
+   "textures": "library/furniture/CHL/CHL-ROL-CLS-170/textures/"
+  },
+  "web_glb_bytes": 920168,
+  "tris_full": 62952,
+  "tris_web": 62952,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Roll-arm chaise longue with bolster and turned legs reads correctly at room scale.",
+  "status": "approved"
+ },
+ {
+  "code": "BEN-TUF-CLS-140",
+  "type": "bench",
+  "section": "furniture",
+  "form_family": "CLS",
+  "name_en": "Bed-end bench, diamond-tufted velvet top, 140 cm",
+  "name_ar": "بنش لنهاية السرير بسطح مخمل منجد بأزرار، 140 سم",
+  "styles": [
+   "modern_classic"
+  ],
+  "rooms": [
+   "master_bedroom",
+   "entrance"
+  ],
+  "width_m": 1.412,
+  "depth_m": 0.472,
+  "height_m": 0.492,
+  "seat_height_m": 0.47,
+  "seats": 3,
+  "clearance_m": {
+   "front": 0.5,
+   "back": 0,
+   "left": 0,
+   "right": 0
+  },
+  "parts": {
+   "fabric": [
+    "MAT-FAB-CHP-084",
+    "MAT-FAB-TAU-084",
+    "MAT-FAB-NVY-084",
+    "MAT-FAB-EMR-084",
+    "MAT-FAB-BCL-001",
+    "MAT-FAB-OAT-066",
+    "MAT-FAB-STN-066"
+   ],
+   "wood": [
+    "MAT-WOD-WAL-066",
+    "MAT-PNT-GRG-001",
+    "MAT-PNT-WHT-001"
+   ],
+   "metal": [
+    "MAT-MET-BRS-007"
+   ]
+  },
+  "default_materials": {
+   "fabric": "MAT-FAB-CHP-084",
+   "wood": "MAT-WOD-WAL-066",
+   "metal": "MAT-MET-BRS-007"
+  },
+  "price_tier": "mid",
+  "price_sar": 2600,
+  "price_estimated": true,
+  "spec_en": "Bench, overall 1410 x 470 x 490 mm: diamond button-tufted champagne velvet-look top on a walnut apron frame, four turned legs with aged-brass ferrules; seats two to three.",
+  "spec_ar": "بنش، الأبعاد الكلية 1410 x 470 x 490 mm: سطح بتنجيد معيّن بأزرار بقماش بمظهر المخمل بلون الشمباني على إطار من الجوز، وأربع أرجل مخروطة بأطواق من النحاس المعتق؛ يتسع لشخصين أو ثلاثة.",
+  "source": "Procedural (this library, tools/procedural/entrance.py, bench_tufted)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/furniture/BEN/BEN-TUF-CLS-140/BEN-TUF-CLS-140.blend",
+   "glb": "library/furniture/BEN/BEN-TUF-CLS-140/BEN-TUF-CLS-140.glb",
+   "web_glb": "library/furniture/BEN/BEN-TUF-CLS-140/BEN-TUF-CLS-140_web.glb",
+   "plan_svg": "library/furniture/BEN/BEN-TUF-CLS-140/BEN-TUF-CLS-140_plan.svg",
+   "ifc": "library/furniture/BEN/BEN-TUF-CLS-140/BEN-TUF-CLS-140.ifc",
+   "thumb": "library/furniture/BEN/BEN-TUF-CLS-140/BEN-TUF-CLS-140_thumb.png",
+   "textures": "library/furniture/BEN/BEN-TUF-CLS-140/textures/"
+  },
+  "web_glb_bytes": 927492,
+  "tris_full": 126090,
+  "tris_web": 24000,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Tufted bed-end bench on turned legs reads correctly. Minor: tufting is soft (decimated mesh) compared with a real deep-buttoned bench.",
+  "status": "approved"
+ },
+ {
+  "code": "VNT-MRB-CLS-120",
+  "type": "dressing_table",
+  "section": "furniture",
+  "form_family": "CLS",
+  "name_en": "Lacquered dressing table with three drawers and marble top, 120 cm",
+  "name_ar": "طاولة زينة ملكّة بثلاثة أدراج وسطح رخام، 120 سم",
+  "styles": [
+   "modern_classic"
+  ],
+  "rooms": [
+   "master_bedroom"
+  ],
+  "width_m": 1.21,
+  "depth_m": 0.504,
+  "height_m": 0.771,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.8,
+   "back": 0,
+   "left": 0,
+   "right": 0
+  },
+  "parts": {
+   "body": [
+    "MAT-PNT-GRG-001",
+    "MAT-PNT-WHT-001",
+    "MAT-PNT-CHR-001",
+    "MAT-WOD-WAL-066"
+   ],
+   "drawer": [
+    "MAT-PNT-GRG-001",
+    "MAT-PNT-WHT-001",
+    "MAT-PNT-CHR-001",
+    "MAT-WOD-WAL-066"
+   ],
+   "handle": [
+    "MAT-MET-BRS-007"
+   ],
+   "legs": [
+    "MAT-PNT-GRG-001",
+    "MAT-PNT-WHT-001",
+    "MAT-PNT-CHR-001",
+    "MAT-WOD-WAL-066"
+   ],
+   "top": [
+    "MAT-STN-WHT-021",
+    "MAT-STN-MRB-014",
+    "MAT-STN-BLK-016",
+    "MAT-STN-TRV-009"
+   ]
+  },
+  "default_materials": {
+   "body": "MAT-PNT-WHT-001",
+   "drawer": "MAT-PNT-WHT-001",
+   "handle": "MAT-MET-BRS-007",
+   "legs": "MAT-PNT-WHT-001",
+   "top": "MAT-STN-WHT-021"
+  },
+  "price_tier": "premium",
+  "price_sar": 4400,
+  "price_estimated": true,
+  "spec_en": "Dressing table, overall 1210 x 505 x 770 mm: white satin-lacquered apron with three raised-panel drawers (wide centre drawer with a felt-lined tray), aged-brass bail pulls, four turned legs, 20 mm polished white marble top. Pair with the moulded wall mirror and tufted stool.",
+  "spec_ar": "طاولة زينة، الأبعاد الكلية 1210 x 505 x 770 mm: إطار مطلي بلاكيه أبيض نصف لامع بثلاثة أدراج ببراويز (الأوسط عريض بصينية مبطنة باللباد)، ومقابض معلقة من النحاس المعتق، وأربع أرجل مخروطة، وسطح رخام أبيض مصقول بسماكة 20 مم. تُنسق مع المرآة الجدارية ذات البرواز والكرسي المنجد.",
+  "source": "Procedural (this library, tools/procedural/classic_bed.py, vanity_classic)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/furniture/VNT/VNT-MRB-CLS-120/VNT-MRB-CLS-120.blend",
+   "glb": "library/furniture/VNT/VNT-MRB-CLS-120/VNT-MRB-CLS-120.glb",
+   "web_glb": "library/furniture/VNT/VNT-MRB-CLS-120/VNT-MRB-CLS-120_web.glb",
+   "plan_svg": "library/furniture/VNT/VNT-MRB-CLS-120/VNT-MRB-CLS-120_plan.svg",
+   "ifc": "library/furniture/VNT/VNT-MRB-CLS-120/VNT-MRB-CLS-120.ifc",
+   "thumb": "library/furniture/VNT/VNT-MRB-CLS-120/VNT-MRB-CLS-120_thumb.png",
+   "textures": "library/furniture/VNT/VNT-MRB-CLS-120/textures/"
+  },
+  "web_glb_bytes": 875704,
+  "tris_full": 6672,
+  "tris_web": 6672,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Dressing table with marble top, drawers and brass hardware reads as a real product.",
+  "status": "approved"
+ },
+ {
+  "code": "STL-TUF-CRV-045",
+  "type": "stool",
+  "section": "furniture",
+  "form_family": "CRV",
+  "name_en": "Round tufted vanity stool with brass ring, 45 cm",
+  "name_ar": "كرسي زينة دائري منجد بأزرار بحلقة نحاسية، 45 سم",
+  "styles": [
+   "modern_classic"
+  ],
+  "rooms": [
+   "master_bedroom"
+  ],
+  "width_m": 0.474,
+  "depth_m": 0.474,
+  "height_m": 0.48,
+  "seat_height_m": 0.47,
+  "seats": 1,
+  "clearance_m": {
+   "front": 0.4,
+   "back": 0,
+   "left": 0,
+   "right": 0
+  },
+  "parts": {
+   "fabric": [
+    "MAT-FAB-CHP-084",
+    "MAT-FAB-TAU-084",
+    "MAT-FAB-NVY-084",
+    "MAT-FAB-EMR-084",
+    "MAT-FAB-BCL-001",
+    "MAT-FAB-OAT-066",
+    "MAT-FAB-STN-066"
+   ],
+   "legs": [
+    "MAT-PNT-GRG-001",
+    "MAT-PNT-WHT-001",
+    "MAT-PNT-CHR-001",
+    "MAT-WOD-WAL-066",
+    "MAT-WOD-WAL-066"
+   ],
+   "metal": [
+    "MAT-MET-BRS-007"
+   ]
+  },
+  "default_materials": {
+   "fabric": "MAT-FAB-CHP-084",
+   "legs": "MAT-PNT-WHT-001",
+   "metal": "MAT-MET-BRS-007"
+  },
+  "price_tier": "economy",
+  "price_sar": 950,
+  "price_estimated": true,
+  "spec_en": "Vanity stool, overall 475 x 475 x 480 mm: button-tufted round seat in champagne velvet-look fabric, four turned beech legs in white satin lacquer joined by an aged-brass ring stretcher.",
+  "spec_ar": "كرسي زينة، الأبعاد الكلية 475 x 475 x 480 mm: مقعد دائري منجد بأزرار بقماش بمظهر المخمل بلون الشمباني، وأربع أرجل مخروطة من الزان مطلية بلاكيه أبيض نصف لامع موصولة بحلقة من النحاس المعتق.",
+  "source": "Procedural (this library, tools/procedural/classic_bed.py, stool_tufted)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/furniture/STL/STL-TUF-CRV-045/STL-TUF-CRV-045.blend",
+   "glb": "library/furniture/STL/STL-TUF-CRV-045/STL-TUF-CRV-045.glb",
+   "web_glb": "library/furniture/STL/STL-TUF-CRV-045/STL-TUF-CRV-045_web.glb",
+   "plan_svg": "library/furniture/STL/STL-TUF-CRV-045/STL-TUF-CRV-045_plan.svg",
+   "ifc": "library/furniture/STL/STL-TUF-CRV-045/STL-TUF-CRV-045.ifc",
+   "thumb": "library/furniture/STL/STL-TUF-CRV-045/STL-TUF-CRV-045_thumb.png",
+   "textures": "library/furniture/STL/STL-TUF-CRV-045/textures/"
+  },
+  "web_glb_bytes": 838588,
+  "tris_full": 21280,
+  "tris_web": 21280,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Round tufted vanity stool with a brass foot ring; button dimples now read at a realistic depth.",
+  "status": "approved"
+ },
+ {
+  "code": "POF-TUF-STR-080",
+  "type": "ottoman",
+  "section": "furniture",
+  "form_family": "STR",
+  "name_en": "Square tufted velvet ottoman, 80 cm",
+  "name_ar": "بف مربع منجد بأزرار من المخمل، 80 سم",
+  "styles": [
+   "modern_classic"
+  ],
+  "rooms": [
+   "master_bedroom",
+   "living"
+  ],
+  "width_m": 0.812,
+  "depth_m": 0.812,
+  "height_m": 0.442,
+  "seat_height_m": 0.42,
+  "seats": 1,
+  "clearance_m": {
+   "front": 0.4,
+   "back": 0.4,
+   "left": 0.4,
+   "right": 0.4
+  },
+  "parts": {
+   "fabric": [
+    "MAT-FAB-CHP-084",
+    "MAT-FAB-TAU-084",
+    "MAT-FAB-NVY-084",
+    "MAT-FAB-EMR-084",
+    "MAT-FAB-BCL-001",
+    "MAT-FAB-OAT-066",
+    "MAT-FAB-STN-066"
+   ],
+   "legs": [
+    "MAT-WOD-WAL-066",
+    "MAT-PNT-GRG-001",
+    "MAT-PNT-WHT-001"
+   ]
+  },
+  "default_materials": {
+   "fabric": "MAT-FAB-TAU-084",
+   "legs": "MAT-WOD-WAL-066"
+  },
+  "price_tier": "mid",
+  "price_sar": 2100,
+  "price_estimated": true,
+  "spec_en": "Ottoman, overall 810 x 810 x 440 mm: diamond button-tufted top over a welted base, taupe velvet-look fabric, turned walnut bun feet. Use as a footstool or, with a tray, as a soft coffee table.",
+  "spec_ar": "بف، الأبعاد الكلية 810 x 810 x 440 mm: سطح بتنجيد معيّن بأزرار فوق قاعدة ببرواز، بقماش بمظهر المخمل بلون التوب، وأرجل كروية مخروطة من الجوز. يُستخدم مسندًا للقدمين أو، مع صينية، طاولة قهوة ناعمة.",
+  "source": "Procedural (this library, tools/procedural/classic_bed.py, ottoman_tufted)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/furniture/POF/POF-TUF-STR-080/POF-TUF-STR-080.blend",
+   "glb": "library/furniture/POF/POF-TUF-STR-080/POF-TUF-STR-080.glb",
+   "web_glb": "library/furniture/POF/POF-TUF-STR-080/POF-TUF-STR-080_web.glb",
+   "plan_svg": "library/furniture/POF/POF-TUF-STR-080/POF-TUF-STR-080_plan.svg",
+   "ifc": "library/furniture/POF/POF-TUF-STR-080/POF-TUF-STR-080.ifc",
+   "thumb": "library/furniture/POF/POF-TUF-STR-080/POF-TUF-STR-080_thumb.png",
+   "textures": "library/furniture/POF/POF-TUF-STR-080/textures/"
+  },
+  "web_glb_bytes": 887776,
+  "tris_full": 142650,
+  "tris_web": 100000,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Square tufted ottoman with a 4x4 button grid and turned bun feet; tufting reads cleanly after the fix.",
+  "status": "approved"
+ },
+ {
+  "code": "PND-ARM-CLS-072",
+  "type": "chandelier",
+  "section": "lighting",
+  "form_family": "CLS",
+  "name_en": "Six-arm aged-brass chandelier with linen shades and crystal drops",
+  "name_ar": "ثريا بستة أذرع من النحاس المعتق بأغطية كتان وقطرات كريستال",
+  "styles": [
+   "modern_classic"
+  ],
+  "rooms": [
+   "master_bedroom",
+   "living",
+   "dining",
+   "majlis"
+  ],
+  "width_m": 0.73,
+  "depth_m": 0.652,
+  "height_m": 1.07,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.0,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "metal": [
+    "MAT-MET-BRS-007"
+   ],
+   "shade": [
+    "MAT-FAB-WHT-066",
+    "MAT-FAB-LIN-066",
+    "MAT-FAB-OAT-066"
+   ],
+   "bulb": [
+    "MAT-LGT-BLB-001"
+   ],
+   "glass": [
+    "MAT-GLS-CLR-001"
+   ],
+   "candle": [
+    "MAT-CER-WHT-001"
+   ]
+  },
+  "default_materials": {
+   "metal": "MAT-MET-BRS-007",
+   "shade": "MAT-FAB-WHT-066",
+   "bulb": "MAT-LGT-BLB-001",
+   "glass": "MAT-GLS-CLR-001",
+   "candle": "MAT-CER-WHT-001"
+  },
+  "price_tier": "premium",
+  "price_sar": 3800,
+  "price_estimated": true,
+  "spec_en": "Chandelier, overall 730 x 650 x 1070 mm as hung (chain adjustable to 1.0 m): turned aged-brass stem and bowl, six scrolled arms, ivory candle sleeves with 6 x E14 LED candle bulbs 4 W 2700 K under small tapered linen shades, faceted K9 crystal drops; dimmable. For ceilings 2.8 m and higher; needs a ceiling box rated 15 kg.",
+  "spec_ar": "ثريا، الأبعاد الكلية 730 x 650 x 1070 mm كما هي معلقة (السلسلة قابلة للتعديل حتى 1.0 م): ساق ووعاء مخروطان من النحاس المعتق، وستة أذرع ملتفة، وأكمام شموع عاجية بست لمبات LED شمعية E14 بقوة 4 واط و2700 كلفن تحت أغطية كتان صغيرة مستدقة، وقطرات كريستال K9 مشطوفة؛ قابلة للتعتيم. لأسقف بارتفاع 2.8 م فأكثر؛ تحتاج علبة سقف تتحمل 15 كجم.",
+  "source": "Procedural (this library, tools/procedural/classic_bed.py, chandelier_arms)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/lighting/PND/PND-ARM-CLS-072/PND-ARM-CLS-072.blend",
+   "glb": "library/lighting/PND/PND-ARM-CLS-072/PND-ARM-CLS-072.glb",
+   "web_glb": "library/lighting/PND/PND-ARM-CLS-072/PND-ARM-CLS-072_web.glb",
+   "plan_svg": "library/lighting/PND/PND-ARM-CLS-072/PND-ARM-CLS-072_plan.svg",
+   "ifc": "library/lighting/PND/PND-ARM-CLS-072/PND-ARM-CLS-072.ifc",
+   "thumb": "library/lighting/PND/PND-ARM-CLS-072/PND-ARM-CLS-072_thumb.png",
+   "textures": "library/lighting/PND/PND-ARM-CLS-072/textures/"
+  },
+  "web_glb_bytes": 887656,
+  "tris_full": 19232,
+  "tris_web": 19232,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Six-arm brass chandelier with pleated shades and chain reads as a real fixture.",
+  "status": "approved"
+ },
+ {
+  "code": "PND-DRM-CLS-060",
+  "type": "pendant",
+  "section": "lighting",
+  "form_family": "CLS",
+  "name_en": "Linen drum pendant with crystal drop fringe, 60 cm",
+  "name_ar": "إضاءة معلقة أسطوانية من الكتان بإطار من قطرات الكريستال، 60 سم",
+  "styles": [
+   "modern_classic"
+  ],
+  "rooms": [
+   "master_bedroom",
+   "living",
+   "dining"
+  ],
+  "width_m": 0.608,
+  "depth_m": 0.608,
+  "height_m": 0.987,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.0,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "shade": [
+    "MAT-FAB-WHT-066",
+    "MAT-FAB-LIN-066",
+    "MAT-FAB-OAT-066",
+    "MAT-FAB-CHP-084"
+   ],
+   "glass": [
+    "MAT-GLS-CLR-001"
+   ],
+   "metal": [
+    "MAT-MET-BRS-007"
+   ],
+   "bulb": [
+    "MAT-LGT-BLB-001"
+   ]
+  },
+  "default_materials": {
+   "shade": "MAT-FAB-LIN-066",
+   "glass": "MAT-GLS-CLR-001",
+   "metal": "MAT-MET-BRS-007",
+   "bulb": "MAT-LGT-BLB-001"
+  },
+  "price_tier": "mid",
+  "price_sar": 2300,
+  "price_estimated": true,
+  "spec_en": "Pendant, overall 610 x 610 x 985 mm as hung (rod drop adjustable): 600 mm tapered linen drum with a fabric diffuser, a fringe of 40 faceted K9 crystal drops round the bottom rim, aged-brass rods and canopy; 3 x E27 LED 9 W 2700 K, dimmable.",
+  "spec_ar": "إضاءة معلقة، الأبعاد الكلية 610 x 610 x 985 mm كما هي معلقة (ارتفاع القضيب قابل للتعديل): أسطوانة كتان مستدقة بقطر 600 مم بناشر قماشي، وحافة من 40 قطرة كريستال K9 مشطوفة حول الحافة السفلية، وقضبان وقاعدة سقف من النحاس المعتق؛ 3 لمبات LED E27 بقوة 9 واط و2700 كلفن، قابلة للتعتيم.",
+  "source": "Procedural (this library, tools/procedural/classic_bed.py, pendant_drum_crystal)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/lighting/PND/PND-DRM-CLS-060/PND-DRM-CLS-060.blend",
+   "glb": "library/lighting/PND/PND-DRM-CLS-060/PND-DRM-CLS-060.glb",
+   "web_glb": "library/lighting/PND/PND-DRM-CLS-060/PND-DRM-CLS-060_web.glb",
+   "plan_svg": "library/lighting/PND/PND-DRM-CLS-060/PND-DRM-CLS-060_plan.svg",
+   "ifc": "library/lighting/PND/PND-DRM-CLS-060/PND-DRM-CLS-060.ifc",
+   "thumb": "library/lighting/PND/PND-DRM-CLS-060/PND-DRM-CLS-060_thumb.png",
+   "textures": "library/lighting/PND/PND-DRM-CLS-060/textures/"
+  },
+  "web_glb_bytes": 910532,
+  "tris_full": 10408,
+  "tris_web": 10408,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Drum pendant with crystal drops reads correctly; crystals refract.",
+  "status": "approved"
+ },
+ {
+  "code": "TLP-CRY-CLS-068",
+  "type": "table_lamp",
+  "section": "lighting",
+  "form_family": "CLS",
+  "name_en": "Faceted crystal column table lamp with linen shade, 68 cm",
+  "name_ar": "أباجورة بعمود كريستال مشطوف وغطاء كتان، 68 سم",
+  "styles": [
+   "modern_classic"
+  ],
+  "rooms": [
+   "master_bedroom",
+   "living"
+  ],
+  "width_m": 0.4,
+  "depth_m": 0.4,
+  "height_m": 0.691,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.0,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "glass": [
+    "MAT-GLS-CLR-001"
+   ],
+   "metal": [
+    "MAT-MET-BRS-007"
+   ],
+   "shade": [
+    "MAT-FAB-WHT-066",
+    "MAT-FAB-LIN-066",
+    "MAT-FAB-OAT-066",
+    "MAT-FAB-CHP-084"
+   ],
+   "bulb": [
+    "MAT-LGT-BLB-001"
+   ]
+  },
+  "default_materials": {
+   "glass": "MAT-GLS-CLR-001",
+   "metal": "MAT-MET-BRS-007",
+   "shade": "MAT-FAB-WHT-066",
+   "bulb": "MAT-LGT-BLB-001"
+  },
+  "price_tier": "mid",
+  "price_sar": 1250,
+  "price_estimated": true,
+  "spec_en": "Table lamp, overall 400 x 400 x 690 mm: faceted K9 crystal baluster column on a square aged-brass plinth, tapered off-white linen drum shade 400 mm; E27 LED 9 W 2700 K, inline switch. Sold singly.",
+  "spec_ar": "أباجورة، الأبعاد الكلية 400 x 400 x 690 mm: عمود من كريستال K9 مشطوف على قاعدة مربعة من النحاس المعتق، وغطاء أسطواني مستدق من الكتان الأبيض الكريمي بقطر 400 مم؛ لمبة LED E27 بقوة 9 واط و2700 كلفن، مفتاح على السلك. تُباع بالقطعة.",
+  "source": "Procedural (this library, tools/procedural/classic_bed.py, lamp_crystal_column)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/lighting/TLP/TLP-CRY-CLS-068/TLP-CRY-CLS-068.blend",
+   "glb": "library/lighting/TLP/TLP-CRY-CLS-068/TLP-CRY-CLS-068.glb",
+   "web_glb": "library/lighting/TLP/TLP-CRY-CLS-068/TLP-CRY-CLS-068_web.glb",
+   "plan_svg": "library/lighting/TLP/TLP-CRY-CLS-068/TLP-CRY-CLS-068_plan.svg",
+   "ifc": "library/lighting/TLP/TLP-CRY-CLS-068/TLP-CRY-CLS-068.ifc",
+   "thumb": "library/lighting/TLP/TLP-CRY-CLS-068/TLP-CRY-CLS-068_thumb.png",
+   "textures": "library/lighting/TLP/TLP-CRY-CLS-068/textures/"
+  },
+  "web_glb_bytes": 848060,
+  "tris_full": 2260,
+  "tris_web": 2260,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Crystal column table lamp with shade; crystal refracts convincingly.",
+  "status": "approved"
+ },
+ {
+  "code": "TLP-BAL-CLS-064",
+  "type": "table_lamp",
+  "section": "lighting",
+  "form_family": "CLS",
+  "name_en": "Turned brass baluster lamp with pleated empire shade, 64 cm",
+  "name_ar": "أباجورة بعمود نحاسي مخروط وغطاء مكسر على طراز الإمباير، 64 سم",
+  "styles": [
+   "modern_classic"
+  ],
+  "rooms": [
+   "master_bedroom",
+   "living"
+  ],
+  "width_m": 0.404,
+  "depth_m": 0.404,
+  "height_m": 0.663,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.0,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "base": [
+    "MAT-STN-WHT-021",
+    "MAT-STN-MRB-014",
+    "MAT-STN-BLK-016",
+    "MAT-STN-TRV-009"
+   ],
+   "metal": [
+    "MAT-MET-BRS-007"
+   ],
+   "shade": [
+    "MAT-FAB-WHT-066",
+    "MAT-FAB-LIN-066",
+    "MAT-FAB-OAT-066",
+    "MAT-FAB-CHP-084"
+   ],
+   "bulb": [
+    "MAT-LGT-BLB-001"
+   ]
+  },
+  "default_materials": {
+   "base": "MAT-STN-WHT-021",
+   "metal": "MAT-MET-BRS-007",
+   "shade": "MAT-FAB-OAT-066",
+   "bulb": "MAT-LGT-BLB-001"
+  },
+  "price_tier": "mid",
+  "price_sar": 1100,
+  "price_estimated": true,
+  "spec_en": "Table lamp, overall 405 x 405 x 665 mm: turned aged-brass baluster on a round white-marble foot, knife-pleated oat linen empire shade 400 mm; E27 LED 9 W 2700 K, dimmer switch on the cord.",
+  "spec_ar": "أباجورة، الأبعاد الكلية 405 x 405 x 665 mm: عمود مخروط من النحاس المعتق على قاعدة دائرية من الرخام الأبيض، وغطاء كتان بلون الشوفان بطيات حادة على طراز الإمباير بقطر 400 مم؛ لمبة LED E27 بقوة 9 واط و2700 كلفن، مفتاح تعتيم على السلك.",
+  "source": "Procedural (this library, tools/procedural/classic_bed.py, lamp_brass_baluster)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/lighting/TLP/TLP-BAL-CLS-064/TLP-BAL-CLS-064.blend",
+   "glb": "library/lighting/TLP/TLP-BAL-CLS-064/TLP-BAL-CLS-064.glb",
+   "web_glb": "library/lighting/TLP/TLP-BAL-CLS-064/TLP-BAL-CLS-064_web.glb",
+   "plan_svg": "library/lighting/TLP/TLP-BAL-CLS-064/TLP-BAL-CLS-064_plan.svg",
+   "ifc": "library/lighting/TLP/TLP-BAL-CLS-064/TLP-BAL-CLS-064.ifc",
+   "thumb": "library/lighting/TLP/TLP-BAL-CLS-064/TLP-BAL-CLS-064_thumb.png",
+   "textures": "library/lighting/TLP/TLP-BAL-CLS-064/textures/"
+  },
+  "web_glb_bytes": 722800,
+  "tris_full": 13436,
+  "tris_web": 13436,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Brass baluster table lamp with a pleated shade reads as a real product.",
+  "status": "approved"
+ },
+ {
+  "code": "WSC-DBL-CLS-040",
+  "type": "wall_light",
+  "section": "lighting",
+  "form_family": "CLS",
+  "name_en": "Two-arm brass wall sconce with linen shades",
+  "name_ar": "إضاءة جدارية بذراعين من النحاس بأغطية كتان",
+  "styles": [
+   "modern_classic"
+  ],
+  "rooms": [
+   "master_bedroom",
+   "living",
+   "entrance",
+   "dining"
+  ],
+  "width_m": 0.4,
+  "depth_m": 0.221,
+  "height_m": 0.35,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.0,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "metal": [
+    "MAT-MET-BRS-007"
+   ],
+   "shade": [
+    "MAT-FAB-WHT-066",
+    "MAT-FAB-LIN-066",
+    "MAT-FAB-OAT-066"
+   ],
+   "bulb": [
+    "MAT-LGT-BLB-001"
+   ],
+   "candle": [
+    "MAT-CER-WHT-001"
+   ]
+  },
+  "default_materials": {
+   "metal": "MAT-MET-BRS-007",
+   "shade": "MAT-FAB-WHT-066",
+   "bulb": "MAT-LGT-BLB-001",
+   "candle": "MAT-CER-WHT-001"
+  },
+  "price_tier": "economy",
+  "price_sar": 780,
+  "price_estimated": true,
+  "spec_en": "Wall sconce, overall 400 x 220 x 350 mm: oval aged-brass backplate, two scrolled arms with ivory candle sleeves and 2 x E14 LED candle bulbs 4 W 2700 K under small tapered linen shades; hard-wired, centre about 1.6 m above the floor (1.45 m beside a bed).",
+  "spec_ar": "إضاءة جدارية، الأبعاد الكلية 400 x 220 x 350 mm: قاعدة بيضاوية من النحاس المعتق، وذراعان ملتفتان بأكمام شموع عاجية ولمبتين LED شمعيتين E14 بقوة 4 واط و2700 كلفن تحت أغطية كتان صغيرة مستدقة؛ توصيل كهربائي ثابت، والمركز على ارتفاع 1.6 م تقريبًا من الأرض (1.45 م بجانب السرير).",
+  "source": "Procedural (this library, tools/procedural/classic_bed.py, sconce_double)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/lighting/WSC/WSC-DBL-CLS-040/WSC-DBL-CLS-040.blend",
+   "glb": "library/lighting/WSC/WSC-DBL-CLS-040/WSC-DBL-CLS-040.glb",
+   "web_glb": "library/lighting/WSC/WSC-DBL-CLS-040/WSC-DBL-CLS-040_web.glb",
+   "plan_svg": "library/lighting/WSC/WSC-DBL-CLS-040/WSC-DBL-CLS-040_plan.svg",
+   "ifc": "library/lighting/WSC/WSC-DBL-CLS-040/WSC-DBL-CLS-040.ifc",
+   "thumb": "library/lighting/WSC/WSC-DBL-CLS-040/WSC-DBL-CLS-040_thumb.png",
+   "textures": "library/lighting/WSC/WSC-DBL-CLS-040/textures/"
+  },
+  "web_glb_bytes": 818684,
+  "tris_full": 4732,
+  "tris_web": 4732,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Double-arm brass sconce with small shades reads correctly.",
+  "status": "approved"
+ },
+ {
+  "code": "FLP-SWG-CLS-145",
+  "type": "floor_lamp",
+  "section": "lighting",
+  "form_family": "CLS",
+  "name_en": "Swing-arm brass reading floor lamp with marble base",
+  "name_ar": "أباجورة أرضية للقراءة بذراع متحركة من النحاس وقاعدة رخام",
+  "styles": [
+   "modern_classic"
+  ],
+  "rooms": [
+   "master_bedroom",
+   "living",
+   "office"
+  ],
+  "width_m": 0.825,
+  "depth_m": 0.36,
+  "height_m": 1.44,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.0,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "base": [
+    "MAT-STN-WHT-021",
+    "MAT-STN-MRB-014",
+    "MAT-STN-BLK-016",
+    "MAT-STN-TRV-009"
+   ],
+   "metal": [
+    "MAT-MET-BRS-007"
+   ],
+   "shade": [
+    "MAT-FAB-WHT-066",
+    "MAT-FAB-LIN-066",
+    "MAT-FAB-OAT-066"
+   ],
+   "bulb": [
+    "MAT-LGT-BLB-001"
+   ]
+  },
+  "default_materials": {
+   "base": "MAT-STN-WHT-021",
+   "metal": "MAT-MET-BRS-007",
+   "shade": "MAT-FAB-WHT-066",
+   "bulb": "MAT-LGT-BLB-001"
+  },
+  "price_tier": "mid",
+  "price_sar": 1650,
+  "price_estimated": true,
+  "spec_en": "Floor lamp, overall 825 x 360 x 1440 mm: round white-marble base, slim aged-brass stem and swing arm (turns 180 degrees) with a short drop to a tapered linen shade; E27 LED 9 W 2700 K, foot switch. Place beside the armchair or chaise for reading.",
+  "spec_ar": "أباجورة أرضية، الأبعاد الكلية 825 x 360 x 1440 mm: قاعدة دائرية من الرخام الأبيض، وساق نحيفة وذراع متحركة من النحاس المعتق (تدور 180 درجة) بنزول قصير إلى غطاء كتان مستدق؛ لمبة LED E27 بقوة 9 واط و2700 كلفن، مفتاح قدم. توضع بجانب الكرسي أو الشيزلونج للقراءة.",
+  "source": "Procedural (this library, tools/procedural/classic_bed.py, floor_lamp_swing)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/lighting/FLP/FLP-SWG-CLS-145/FLP-SWG-CLS-145.blend",
+   "glb": "library/lighting/FLP/FLP-SWG-CLS-145/FLP-SWG-CLS-145.glb",
+   "web_glb": "library/lighting/FLP/FLP-SWG-CLS-145/FLP-SWG-CLS-145_web.glb",
+   "plan_svg": "library/lighting/FLP/FLP-SWG-CLS-145/FLP-SWG-CLS-145_plan.svg",
+   "ifc": "library/lighting/FLP/FLP-SWG-CLS-145/FLP-SWG-CLS-145.ifc",
+   "thumb": "library/lighting/FLP/FLP-SWG-CLS-145/FLP-SWG-CLS-145_thumb.png",
+   "textures": "library/lighting/FLP/FLP-SWG-CLS-145/textures/"
+  },
+  "web_glb_bytes": 913752,
+  "tris_full": 3248,
+  "tris_web": 3248,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Brass swing-arm floor lamp with linen shade; proportions now correct after the stem fix.",
+  "status": "approved"
+ },
+ {
+  "code": "RUG-TRD-STR-340",
+  "type": "rug",
+  "section": "textiles",
+  "form_family": "STR",
+  "name_en": "Transitional medallion rug, ivory and slate blue, 240 x 340",
+  "name_ar": "سجادة بميدالية بتصميم انتقالي، عاجي وأزرق رمادي، 240 × 340",
+  "styles": [
+   "modern_classic"
+  ],
+  "rooms": [
+   "master_bedroom",
+   "living",
+   "majlis"
+  ],
+  "width_m": 2.4,
+  "depth_m": 3.4,
+  "height_m": 0.012,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.0,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "fabric": [
+    "MAT-TEX-TRD-001",
+    "MAT-TEX-SLK-001",
+    "MAT-TEX-RUN-001"
+   ]
+  },
+  "default_materials": {
+   "fabric": "MAT-TEX-TRD-001"
+  },
+  "price_tier": "luxury",
+  "price_sar": 6800,
+  "price_estimated": true,
+  "spec_en": "Rug 2400 x 3400 x 10 mm: hand-tufted New Zealand wool with viscose highlights, cut pile 10 mm; ivory field with a lobed outline medallion in slate blue and champagne, corner quarter-medallions, slate border with a scrolling vine (original design). Non-slip underlay recommended.",
+  "spec_ar": "سجادة 2400 x 3400 x 10 mm: صوف نيوزيلندي معقود بالإبرة بلمسات من الفيسكوز، وبر مقصوص 10 مم؛ أرضية عاجية بميدالية مفصّصة بخطوط بالأزرق الرمادي والشمباني، وأرباع ميداليات في الأركان، وإطار أزرق رمادي بغصن ملتف (تصميم أصلي). يُنصح بقاعدة مانعة للانزلاق.",
+  "source": "Procedural (this library, tools/procedural/bedroom.py, rug_plain)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/textiles/RUG/RUG-TRD-STR-340/RUG-TRD-STR-340.blend",
+   "glb": "library/textiles/RUG/RUG-TRD-STR-340/RUG-TRD-STR-340.glb",
+   "web_glb": "library/textiles/RUG/RUG-TRD-STR-340/RUG-TRD-STR-340_web.glb",
+   "plan_svg": "library/textiles/RUG/RUG-TRD-STR-340/RUG-TRD-STR-340_plan.svg",
+   "ifc": "library/textiles/RUG/RUG-TRD-STR-340/RUG-TRD-STR-340.ifc",
+   "thumb": "library/textiles/RUG/RUG-TRD-STR-340/RUG-TRD-STR-340_thumb.png",
+   "textures": "library/textiles/RUG/RUG-TRD-STR-340/textures/"
+  },
+  "web_glb_bytes": 515372,
+  "tris_full": 188,
+  "tris_web": 188,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Owned medallion rug texture with border vine reads as a traditional transitional rug at room scale.",
+  "status": "approved"
+ },
+ {
+  "code": "RUG-SLK-STR-300",
+  "type": "rug",
+  "section": "textiles",
+  "form_family": "STR",
+  "name_en": "Silk-look abstract rug, ivory and silver grey, 200 x 300",
+  "name_ar": "سجادة تجريدية بمظهر الحرير، عاجي ورمادي فضي، 200 × 300",
+  "styles": [
+   "modern_classic",
+   "modern"
+  ],
+  "rooms": [
+   "master_bedroom",
+   "living"
+  ],
+  "width_m": 2.0,
+  "depth_m": 3.0,
+  "height_m": 0.01,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.0,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "fabric": [
+    "MAT-TEX-SLK-001",
+    "MAT-TEX-TRD-001",
+    "MAT-TEX-MOD-001"
+   ]
+  },
+  "default_materials": {
+   "fabric": "MAT-TEX-SLK-001"
+  },
+  "price_tier": "premium",
+  "price_sar": 4600,
+  "price_estimated": true,
+  "spec_en": "Rug 2000 x 3000 x 10 mm: hand-loomed viscose (art silk) cut pile with a directional sheen, ivory and silver-grey cloud ground with soft taupe veining (original design). Viscose marks with water: dry-clean only; best in low-traffic bedrooms.",
+  "spec_ar": "سجادة 2000 x 3000 x 10 mm: فيسكوز (حرير صناعي) منسوج على النول اليدوي بوبر مقصوص ولمعة اتجاهية، أرضية سحابية عاجية ورمادية فضية بعروق ناعمة بلون التوب (تصميم أصلي). يتأثر الفيسكوز بالماء: تنظيف جاف فقط؛ يناسب غرف النوم قليلة الحركة.",
+  "source": "Procedural (this library, tools/procedural/bedroom.py, rug_plain)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/textiles/RUG/RUG-SLK-STR-300/RUG-SLK-STR-300.blend",
+   "glb": "library/textiles/RUG/RUG-SLK-STR-300/RUG-SLK-STR-300.glb",
+   "web_glb": "library/textiles/RUG/RUG-SLK-STR-300/RUG-SLK-STR-300_web.glb",
+   "plan_svg": "library/textiles/RUG/RUG-SLK-STR-300/RUG-SLK-STR-300_plan.svg",
+   "ifc": "library/textiles/RUG/RUG-SLK-STR-300/RUG-SLK-STR-300.ifc",
+   "thumb": "library/textiles/RUG/RUG-SLK-STR-300/RUG-SLK-STR-300_thumb.png",
+   "textures": "library/textiles/RUG/RUG-SLK-STR-300/textures/"
+  },
+  "web_glb_bytes": 139428,
+  "tris_full": 188,
+  "tris_web": 188,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Silk-look marbled rug with subtle sheen reads as a real viscose/silk rug.",
+  "status": "approved"
+ },
+ {
+  "code": "CUR-VLV-STR-140",
+  "type": "curtain",
+  "section": "textiles",
+  "form_family": "STR",
+  "name_en": "Champagne velvet curtain panel with blackout lining, 140 cm",
+  "name_ar": "لوح ستارة مخمل بلون الشمباني ببطانة معتمة، 140 سم",
+  "styles": [
+   "modern_classic"
+  ],
+  "rooms": [
+   "master_bedroom",
+   "living",
+   "majlis"
+  ],
+  "width_m": 1.408,
+  "depth_m": 0.201,
+  "height_m": 2.675,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.0,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "fabric": [
+    "MAT-FAB-CHP-084",
+    "MAT-FAB-TAU-084",
+    "MAT-FAB-NVY-084",
+    "MAT-FAB-EMR-084"
+   ]
+  },
+  "default_materials": {
+   "fabric": "MAT-FAB-CHP-084"
+  },
+  "price_tier": "premium",
+  "price_sar": 980,
+  "price_estimated": true,
+  "spec_en": "Curtain panel finished 1410 x 200 x 2675 mm: velvet-look polyester face in champagne with a blackout lining, ripple-fold tape on a ceiling track; price per panel, made to measure. Pair with the ivory sheer.",
+  "spec_ar": "لوح ستارة بالمقاس النهائي 1410 x 200 x 2675 mm: وجه من البوليستر بمظهر المخمل بلون الشمباني ببطانة معتمة، شريط طيات متموجة على مجرى سقفي؛ السعر للوح، تفصيل حسب المقاس. يُنسق مع الستارة الشفافة العاجية.",
+  "source": "Procedural (this library, tools/procedural/drape.py, curtain)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/textiles/CUR/CUR-VLV-STR-140/CUR-VLV-STR-140.blend",
+   "glb": "library/textiles/CUR/CUR-VLV-STR-140/CUR-VLV-STR-140.glb",
+   "web_glb": "library/textiles/CUR/CUR-VLV-STR-140/CUR-VLV-STR-140_web.glb",
+   "plan_svg": "library/textiles/CUR/CUR-VLV-STR-140/CUR-VLV-STR-140_plan.svg",
+   "ifc": "library/textiles/CUR/CUR-VLV-STR-140/CUR-VLV-STR-140.ifc",
+   "thumb": "library/textiles/CUR/CUR-VLV-STR-140/CUR-VLV-STR-140_thumb.png",
+   "textures": "library/textiles/CUR/CUR-VLV-STR-140/textures/"
+  },
+  "web_glb_bytes": 469300,
+  "tris_full": 61348,
+  "tris_web": 61348,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Heavy pleated drapes hang convincingly. Minor: velvet pile sheen is missing; reads more as heavy cotton.",
+  "status": "approved"
+ },
+ {
+  "code": "CUR-IVS-STR-140",
+  "type": "curtain",
+  "section": "textiles",
+  "form_family": "STR",
+  "name_en": "Ivory linen-look sheer curtain panel, 140 cm",
+  "name_ar": "لوح ستارة شفاف بمظهر الكتان، عاجي، 140 سم",
+  "styles": [
+   "modern_classic",
+   "warm_contemporary",
+   "modern"
+  ],
+  "rooms": [
+   "master_bedroom",
+   "living",
+   "majlis",
+   "dining"
+  ],
+  "width_m": 1.397,
+  "depth_m": 0.188,
+  "height_m": 2.676,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.0,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "fabric": [
+    "MAT-FAB-IVS-001",
+    "MAT-FAB-GAU-001"
+   ]
+  },
+  "default_materials": {
+   "fabric": "MAT-FAB-IVS-001"
+  },
+  "price_tier": "economy",
+  "price_sar": 420,
+  "price_estimated": true,
+  "spec_en": "Curtain panel finished 1400 x 190 x 2675 mm: unlined linen-look polyester voile in ivory that filters daylight, weighted hem, ripple-fold tape on a ceiling track; price per panel, made to measure.",
+  "spec_ar": "لوح ستارة بالمقاس النهائي 1400 x 190 x 2675 mm: فوال بوليستر بمظهر الكتان بلون عاجي بدون بطانة يمرر ضوء النهار، بحاشية مثقلة، وشريط طيات متموجة على مجرى سقفي؛ السعر للوح، تفصيل حسب المقاس.",
+  "source": "Procedural (this library, tools/procedural/drape.py, curtain)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/textiles/CUR/CUR-IVS-STR-140/CUR-IVS-STR-140.blend",
+   "glb": "library/textiles/CUR/CUR-IVS-STR-140/CUR-IVS-STR-140.glb",
+   "web_glb": "library/textiles/CUR/CUR-IVS-STR-140/CUR-IVS-STR-140_web.glb",
+   "plan_svg": "library/textiles/CUR/CUR-IVS-STR-140/CUR-IVS-STR-140_plan.svg",
+   "ifc": "library/textiles/CUR/CUR-IVS-STR-140/CUR-IVS-STR-140.ifc",
+   "thumb": "library/textiles/CUR/CUR-IVS-STR-140/CUR-IVS-STR-140_thumb.png",
+   "textures": "library/textiles/CUR/CUR-IVS-STR-140/textures/"
+  },
+  "web_glb_bytes": 808072,
+  "tris_full": 61348,
+  "tris_web": 61348,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Shortfall: the ivory sheer renders as an opaque grey-white sheet; light does not pass through like real voile. Needs a proper thin-transmission material (same issue as the batch 11 gauze).",
+  "status": "needs_review"
+ },
+ {
+  "code": "CUS-CLS-STR-050",
+  "type": "throw_cushion",
+  "section": "textiles",
+  "form_family": "STR",
+  "name_en": "Velvet cushion trio: two piped squares and a bolster",
+  "name_ar": "ثلاث وسائد مخمل: مربعتان ببرواز ووسادة أسطوانية",
+  "styles": [
+   "modern_classic"
+  ],
+  "rooms": [
+   "master_bedroom",
+   "living"
+  ],
+  "width_m": 1.053,
+  "depth_m": 0.446,
+  "height_m": 0.511,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.0,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "cushion": [
+    "MAT-FAB-CHP-084",
+    "MAT-FAB-TAU-084",
+    "MAT-FAB-NVY-084",
+    "MAT-FAB-EMR-084",
+    "MAT-FAB-BCL-001",
+    "MAT-FAB-OAT-066",
+    "MAT-FAB-STN-066"
+   ],
+   "fabric": [
+    "MAT-FAB-CHP-084",
+    "MAT-FAB-TAU-084",
+    "MAT-FAB-NVY-084",
+    "MAT-FAB-EMR-084",
+    "MAT-FAB-BCL-001",
+    "MAT-FAB-OAT-066",
+    "MAT-FAB-STN-066"
+   ]
+  },
+  "default_materials": {
+   "cushion": "MAT-FAB-CHP-084",
+   "fabric": "MAT-FAB-TAU-084"
+  },
+  "price_tier": "economy",
+  "price_sar": 650,
+  "price_estimated": true,
+  "spec_en": "Cushion set, as grouped 1055 x 445 x 510 mm: two 500 x 500 mm squares with self piping in champagne velvet-look fabric and a 560 mm x 190 mm diameter bolster in taupe with gathered ends and covered buttons; feather-fibre inners, zipped removable covers.",
+  "spec_ar": "طقم وسائد، المجموعة 1055 x 445 x 510 mm: وسادتان مربعتان 500 × 500 مم ببرواز من نفس القماش بمظهر المخمل بلون الشمباني، ووسادة أسطوانية بطول 560 مم وقطر 190 مم بلون التوب بأطراف مجمعة وأزرار مكسوة؛ حشوة من الريش والألياف، وأغطية بسحاب قابلة للفك.",
+  "source": "Procedural (this library, tools/procedural/classic_bed.py, cushions_classic)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/textiles/CUS/CUS-CLS-STR-050/CUS-CLS-STR-050.blend",
+   "glb": "library/textiles/CUS/CUS-CLS-STR-050/CUS-CLS-STR-050.glb",
+   "web_glb": "library/textiles/CUS/CUS-CLS-STR-050/CUS-CLS-STR-050_web.glb",
+   "plan_svg": "library/textiles/CUS/CUS-CLS-STR-050/CUS-CLS-STR-050_plan.svg",
+   "ifc": "library/textiles/CUS/CUS-CLS-STR-050/CUS-CLS-STR-050.ifc",
+   "thumb": "library/textiles/CUS/CUS-CLS-STR-050/CUS-CLS-STR-050_thumb.png",
+   "textures": "library/textiles/CUS/CUS-CLS-STR-050/textures/"
+  },
+  "web_glb_bytes": 753992,
+  "tris_full": 69236,
+  "tris_web": 69236,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Set of classic cushions with piping reads correctly.",
+  "status": "approved"
+ },
+ {
+  "code": "THR-QLT-STR-056",
+  "type": "throw",
+  "section": "textiles",
+  "form_family": "STR",
+  "name_en": "Diamond-quilted velvet throw, champagne, 130 x 180",
+  "name_ar": "بطانية مخمل مبطنة بخياطة معيّنة، شمباني، 130 × 180",
+  "styles": [
+   "modern_classic"
+  ],
+  "rooms": [
+   "master_bedroom",
+   "living"
+  ],
+  "width_m": 0.568,
+  "depth_m": 0.396,
+  "height_m": 0.074,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.0,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "fabric": [
+    "MAT-FAB-CHP-084",
+    "MAT-FAB-TAU-084",
+    "MAT-FAB-NVY-084",
+    "MAT-FAB-EMR-084",
+    "MAT-FAB-BCL-001",
+    "MAT-FAB-OAT-066",
+    "MAT-FAB-STN-066"
+   ]
+  },
+  "default_materials": {
+   "fabric": "MAT-FAB-CHP-084"
+  },
+  "price_tier": "economy",
+  "price_sar": 690,
+  "price_estimated": true,
+  "spec_en": "Throw 1300 x 1800 mm (shown folded, 570 x 395 x 75 mm): velvet-look polyester face with a diamond-quilted light wadding and a matching satin back; machine washable at 30 degrees.",
+  "spec_ar": "بطانية 1300 × 1800 مم (معروضة مطوية، 570 x 395 x 75 mm): وجه بوليستر بمظهر المخمل بحشوة خفيفة مبطنة بخياطة معيّنة وظهر ساتان مطابق؛ تُغسل في الغسالة على 30 درجة.",
+  "source": "Procedural (this library, tools/procedural/classic_bed.py, throw_quilted)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/textiles/THR/THR-QLT-STR-056/THR-QLT-STR-056.blend",
+   "glb": "library/textiles/THR/THR-QLT-STR-056/THR-QLT-STR-056.glb",
+   "web_glb": "library/textiles/THR/THR-QLT-STR-056/THR-QLT-STR-056_web.glb",
+   "plan_svg": "library/textiles/THR/THR-QLT-STR-056/THR-QLT-STR-056_plan.svg",
+   "ifc": "library/textiles/THR/THR-QLT-STR-056/THR-QLT-STR-056.ifc",
+   "thumb": "library/textiles/THR/THR-QLT-STR-056/THR-QLT-STR-056_thumb.png",
+   "textures": "library/textiles/THR/THR-QLT-STR-056/textures/"
+  },
+  "web_glb_bytes": 954232,
+  "tris_full": 258914,
+  "tris_web": 24000,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Quilted folded throw with stitched grooves reads as a real product.",
+  "status": "approved"
+ },
+ {
+  "code": "MIR-SBR-CRV-090",
+  "type": "mirror",
+  "section": "decor",
+  "form_family": "CRV",
+  "name_en": "Sunburst wall mirror, aged brass, 90 cm",
+  "name_ar": "مرآة جدارية على شكل شمس، نحاس معتق، 90 سم",
+  "styles": [
+   "modern_classic",
+   "modern_arabic"
+  ],
+  "rooms": [
+   "master_bedroom",
+   "living",
+   "entrance"
+  ],
+  "width_m": 0.884,
+  "depth_m": 0.034,
+  "height_m": 0.884,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.0,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "metal": [
+    "MAT-MET-BRS-007"
+   ],
+   "glass": [
+    "MAT-GLS-MIR-001"
+   ]
+  },
+  "default_materials": {
+   "metal": "MAT-MET-BRS-007",
+   "glass": "MAT-GLS-MIR-001"
+  },
+  "price_tier": "mid",
+  "price_sar": 1450,
+  "price_estimated": true,
+  "spec_en": "Wall mirror, overall 885 x 35 x 885 mm: 360 mm round mirror in a beaded bezel, 24 tapered steel rays of alternating length with ball ends, aged-brass finish; hangs on a single keyhole bracket.",
+  "spec_ar": "مرآة جدارية، الأبعاد الكلية 885 x 35 x 885 mm: مرآة دائرية بقطر 360 مم داخل إطار بخرز، و24 شعاعًا مستدقًا من الصلب بأطوال متناوبة بأطراف كروية، بتشطيب نحاسي معتق؛ تُعلق على حامل واحد.",
+  "source": "Procedural (this library, tools/procedural/classic_bed.py, mirror_sunburst)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/decor/MIR/MIR-SBR-CRV-090/MIR-SBR-CRV-090.blend",
+   "glb": "library/decor/MIR/MIR-SBR-CRV-090/MIR-SBR-CRV-090.glb",
+   "web_glb": "library/decor/MIR/MIR-SBR-CRV-090/MIR-SBR-CRV-090_web.glb",
+   "plan_svg": "library/decor/MIR/MIR-SBR-CRV-090/MIR-SBR-CRV-090_plan.svg",
+   "ifc": "library/decor/MIR/MIR-SBR-CRV-090/MIR-SBR-CRV-090.ifc",
+   "thumb": "library/decor/MIR/MIR-SBR-CRV-090/MIR-SBR-CRV-090_thumb.png",
+   "textures": "library/decor/MIR/MIR-SBR-CRV-090/textures/"
+  },
+  "web_glb_bytes": 757140,
+  "tris_full": 11928,
+  "tris_web": 11928,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Gilt sunburst mirror with radiating rods reads correctly; mirror reflects.",
+  "status": "approved"
+ },
+ {
+  "code": "MIR-MLD-CLS-080",
+  "type": "mirror",
+  "section": "decor",
+  "form_family": "CLS",
+  "name_en": "Moulded lacquered wall mirror with crest, 80 x 105",
+  "name_ar": "مرآة جدارية ببرواز ملكّ وتاج علوي، 80 × 105",
+  "styles": [
+   "modern_classic"
+  ],
+  "rooms": [
+   "master_bedroom",
+   "entrance",
+   "dining"
+  ],
+  "width_m": 0.8,
+  "depth_m": 0.048,
+  "height_m": 1.05,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.0,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "frame": [
+    "MAT-PNT-GRG-001",
+    "MAT-PNT-WHT-001",
+    "MAT-PNT-CHR-001",
+    "MAT-WOD-WAL-066",
+    "MAT-MET-BRS-007"
+   ],
+   "glass": [
+    "MAT-GLS-MIR-001"
+   ]
+  },
+  "default_materials": {
+   "frame": "MAT-PNT-WHT-001",
+   "glass": "MAT-GLS-MIR-001"
+  },
+  "price_tier": "mid",
+  "price_sar": 1600,
+  "price_estimated": true,
+  "spec_en": "Wall mirror, overall 800 x 50 x 1050 mm: 5 mm bevelled silver mirror in a moulded MDF frame with a raised-centre crest and inner bead, white satin lacquer; hangs on two D-rings, for over the dressing table or dresser.",
+  "spec_ar": "مرآة جدارية، الأبعاد الكلية 800 x 50 x 1050 mm: مرآة فضية مشطوفة الحواف بسماكة 5 مم داخل برواز من MDF بتاج علوي مرتفع في الوسط وخرزة داخلية، بطلاء لاكيه أبيض نصف لامع؛ تُعلق بحلقتين، فوق طاولة الزينة أو الخزانة.",
+  "source": "Procedural (this library, tools/procedural/classic_bed.py, mirror_moulded)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/decor/MIR/MIR-MLD-CLS-080/MIR-MLD-CLS-080.blend",
+   "glb": "library/decor/MIR/MIR-MLD-CLS-080/MIR-MLD-CLS-080.glb",
+   "web_glb": "library/decor/MIR/MIR-MLD-CLS-080/MIR-MLD-CLS-080_web.glb",
+   "plan_svg": "library/decor/MIR/MIR-MLD-CLS-080/MIR-MLD-CLS-080_plan.svg",
+   "ifc": "library/decor/MIR/MIR-MLD-CLS-080/MIR-MLD-CLS-080.ifc",
+   "thumb": "library/decor/MIR/MIR-MLD-CLS-080/MIR-MLD-CLS-080_thumb.png",
+   "textures": "library/decor/MIR/MIR-MLD-CLS-080/textures/"
+  },
+  "web_glb_bytes": 606440,
+  "tris_full": 7352,
+  "tris_web": 7352,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Moulded gilt-frame wall mirror reads as a real product.",
+  "status": "approved"
+ },
+ {
+  "code": "MIR-CHV-CLS-062",
+  "type": "mirror",
+  "section": "decor",
+  "form_family": "CLS",
+  "name_en": "Cheval floor mirror on turned stand",
+  "name_ar": "مرآة أرضية متأرجحة على حامل مخروط",
+  "styles": [
+   "modern_classic"
+  ],
+  "rooms": [
+   "master_bedroom"
+  ],
+  "width_m": 0.65,
+  "depth_m": 0.398,
+  "height_m": 1.72,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.8,
+   "back": 0,
+   "left": 0,
+   "right": 0
+  },
+  "parts": {
+   "frame": [
+    "MAT-PNT-GRG-001",
+    "MAT-PNT-WHT-001",
+    "MAT-PNT-CHR-001",
+    "MAT-WOD-WAL-066"
+   ],
+   "glass": [
+    "MAT-GLS-MIR-001"
+   ],
+   "metal": [
+    "MAT-MET-BRS-007"
+   ]
+  },
+  "default_materials": {
+   "frame": "MAT-PNT-WHT-001",
+   "glass": "MAT-GLS-MIR-001",
+   "metal": "MAT-MET-BRS-007"
+  },
+  "price_tier": "mid",
+  "price_sar": 2400,
+  "price_estimated": true,
+  "spec_en": "Floor mirror, overall 650 x 400 x 1720 mm: 500 x 1300 mm mirror in a moulded frame that tilts between two turned uprights on splayed feet, brass pivot knobs, solid beech in white satin lacquer; freestanding.",
+  "spec_ar": "مرآة أرضية، الأبعاد الكلية 650 x 400 x 1720 mm: مرآة 500 × 1300 مم داخل برواز تميل بين قائمين مخروطين على قاعدتين مائلتين، بمقابض محورية نحاسية، من الزان الصلب مطلي بلاكيه أبيض نصف لامع؛ قائمة بذاتها.",
+  "source": "Procedural (this library, tools/procedural/classic_bed.py, mirror_cheval)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/decor/MIR/MIR-CHV-CLS-062/MIR-CHV-CLS-062.blend",
+   "glb": "library/decor/MIR/MIR-CHV-CLS-062/MIR-CHV-CLS-062.glb",
+   "web_glb": "library/decor/MIR/MIR-CHV-CLS-062/MIR-CHV-CLS-062_web.glb",
+   "plan_svg": "library/decor/MIR/MIR-CHV-CLS-062/MIR-CHV-CLS-062_plan.svg",
+   "ifc": "library/decor/MIR/MIR-CHV-CLS-062/MIR-CHV-CLS-062.ifc",
+   "thumb": "library/decor/MIR/MIR-CHV-CLS-062/MIR-CHV-CLS-062_thumb.png",
+   "textures": "library/decor/MIR/MIR-CHV-CLS-062/textures/"
+  },
+  "web_glb_bytes": 643340,
+  "tris_full": 3804,
+  "tris_web": 3804,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Cheval floor mirror on a tilting frame reads correctly.",
+  "status": "approved"
+ },
+ {
+  "code": "VAS-GNG-CRV-046",
+  "type": "vase",
+  "section": "decor",
+  "form_family": "CRV",
+  "name_en": "Pair of lidded porcelain ginger jars on brass stands",
+  "name_ar": "زوج من جرار الزنجبيل الخزفية بأغطية على قواعد نحاسية",
+  "styles": [
+   "modern_classic",
+   "modern_arabic"
+  ],
+  "rooms": [
+   "master_bedroom",
+   "living",
+   "entrance",
+   "dining"
+  ],
+  "width_m": 0.511,
+  "depth_m": 0.3,
+  "height_m": 0.467,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.0,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "ceramic": [
+    "MAT-CER-WHT-001"
+   ],
+   "metal": [
+    "MAT-MET-BRS-007"
+   ]
+  },
+  "default_materials": {
+   "ceramic": "MAT-CER-WHT-001",
+   "metal": "MAT-MET-BRS-007"
+  },
+  "price_tier": "mid",
+  "price_sar": 980,
+  "price_estimated": true,
+  "spec_en": "Two ginger jars, grouped 510 x 300 x 465 mm: gloss white-glazed porcelain (460 and 340 mm tall with lids), aged-brass lid knobs and low turned stands. Decorative; not for food.",
+  "spec_ar": "جرتان للزنجبيل، المجموعة 510 x 300 x 465 mm: خزف بورسلين مزجج بالأبيض اللامع (بارتفاع 460 و340 مم بالأغطية)، ومقابض أغطية وقواعد مخروطة منخفضة من النحاس المعتق. للزينة؛ غير مخصصة للطعام.",
+  "source": "Procedural (this library, tools/procedural/classic_bed.py, vases_ginger)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/decor/VAS/VAS-GNG-CRV-046/VAS-GNG-CRV-046.blend",
+   "glb": "library/decor/VAS/VAS-GNG-CRV-046/VAS-GNG-CRV-046.glb",
+   "web_glb": "library/decor/VAS/VAS-GNG-CRV-046/VAS-GNG-CRV-046_web.glb",
+   "plan_svg": "library/decor/VAS/VAS-GNG-CRV-046/VAS-GNG-CRV-046_plan.svg",
+   "ifc": "library/decor/VAS/VAS-GNG-CRV-046/VAS-GNG-CRV-046.ifc",
+   "thumb": "library/decor/VAS/VAS-GNG-CRV-046/VAS-GNG-CRV-046_thumb.png",
+   "textures": "library/decor/VAS/VAS-GNG-CRV-046/textures/"
+  },
+  "web_glb_bytes": 483700,
+  "tris_full": 5376,
+  "tris_web": 5376,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Pair of ginger jars with glazed finish reads convincingly. Minor: the lid seam is barely visible.",
+  "status": "approved"
+ },
+ {
+  "code": "ART-BOT-CLS-056",
+  "type": "wall_art",
+  "section": "decor",
+  "form_family": "CLS",
+  "name_en": "Botanical study print in gilt moulded frame, 40 x 55",
+  "name_ar": "طبعة دراسة نباتية في برواز مذهب، 40 × 55",
+  "styles": [
+   "modern_classic"
+  ],
+  "rooms": [
+   "master_bedroom",
+   "living",
+   "entrance"
+  ],
+  "width_m": 0.67,
+  "depth_m": 0.042,
+  "height_m": 0.82,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.0,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "panel": [
+    "MAT-ART-BOT-001"
+   ],
+   "body": [
+    "MAT-PNT-WHT-001"
+   ],
+   "frame": [
+    "MAT-MET-BRS-007",
+    "MAT-PNT-GRG-001",
+    "MAT-PNT-WHT-001",
+    "MAT-PNT-CHR-001",
+    "MAT-WOD-WAL-066"
+   ]
+  },
+  "default_materials": {
+   "panel": "MAT-ART-BOT-001",
+   "body": "MAT-PNT-WHT-001",
+   "frame": "MAT-MET-BRS-007"
+  },
+  "price_tier": "economy",
+  "price_sar": 720,
+  "price_estimated": true,
+  "spec_en": "Framed print, overall 670 x 40 x 820 mm: 400 x 550 mm giclee print of an original botanical study (sepia ink and sage wash) behind an 80 mm white mount, moulded frame in aged-brass gilt finish, museum glass; hangs on two D-rings. Hang in pairs.",
+  "spec_ar": "طبعة مؤطرة، الأبعاد الكلية 670 x 40 x 820 mm: طبعة جيكليه 400 × 550 مم لدراسة نباتية أصلية (حبر بني داكن وغسلة خضراء رمادية) خلف حافة بيضاء بعرض 80 مم، وبرواز بتشطيب مذهب نحاسي معتق، وزجاج متحفي؛ يُعلق بحلقتين. يُعلق كزوج.",
+  "source": "Procedural (this library, tools/procedural/classic_bed.py, art_gilded)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/decor/ART/ART-BOT-CLS-056/ART-BOT-CLS-056.blend",
+   "glb": "library/decor/ART/ART-BOT-CLS-056/ART-BOT-CLS-056.glb",
+   "web_glb": "library/decor/ART/ART-BOT-CLS-056/ART-BOT-CLS-056_web.glb",
+   "plan_svg": "library/decor/ART/ART-BOT-CLS-056/ART-BOT-CLS-056_plan.svg",
+   "ifc": "library/decor/ART/ART-BOT-CLS-056/ART-BOT-CLS-056.ifc",
+   "thumb": "library/decor/ART/ART-BOT-CLS-056/ART-BOT-CLS-056_thumb.png",
+   "textures": "library/decor/ART/ART-BOT-CLS-056/textures/"
+  },
+  "web_glb_bytes": 167060,
+  "tris_full": 216,
+  "tris_web": 216,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Owned botanical etching in a gilt frame with mount reads as framed art.",
+  "status": "approved"
+ },
+ {
+  "code": "DEC-TRY-CRV-040",
+  "type": "tray",
+  "section": "decor",
+  "form_family": "CRV",
+  "name_en": "Oval marble vanity tray with perfume bottles",
+  "name_ar": "صينية زينة بيضاوية من الرخام مع زجاجات عطر",
+  "styles": [
+   "modern_classic"
+  ],
+  "rooms": [
+   "master_bedroom"
+  ],
+  "width_m": 0.452,
+  "depth_m": 0.268,
+  "height_m": 0.176,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.0,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "stone": [
+    "MAT-STN-WHT-021",
+    "MAT-STN-MRB-014",
+    "MAT-STN-BLK-016",
+    "MAT-STN-TRV-009"
+   ],
+   "metal": [
+    "MAT-MET-BRS-007"
+   ],
+   "glass": [
+    "MAT-GLS-CLR-001"
+   ]
+  },
+  "default_materials": {
+   "stone": "MAT-STN-WHT-021",
+   "metal": "MAT-MET-BRS-007",
+   "glass": "MAT-GLS-CLR-001"
+  },
+  "price_tier": "economy",
+  "price_sar": 540,
+  "price_estimated": true,
+  "spec_en": "Vanity set, grouped 450 x 270 x 175 mm: oval polished white-marble tray with an aged-brass gallery rim and handles, three glass perfume bottles with faceted stoppers and a lidded brass trinket box (styling set).",
+  "spec_ar": "طقم زينة، المجموعة 450 x 270 x 175 mm: صينية بيضاوية من الرخام الأبيض المصقول بحافة وقبضتين من النحاس المعتق، وثلاث زجاجات عطر بسدادات مشطوفة وعلبة نحاسية صغيرة بغطاء (طقم تنسيق).",
+  "source": "Procedural (this library, tools/procedural/classic_bed.py, tray_vanity)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/decor/DEC/DEC-TRY-CRV-040/DEC-TRY-CRV-040.blend",
+   "glb": "library/decor/DEC/DEC-TRY-CRV-040/DEC-TRY-CRV-040.glb",
+   "web_glb": "library/decor/DEC/DEC-TRY-CRV-040/DEC-TRY-CRV-040_web.glb",
+   "plan_svg": "library/decor/DEC/DEC-TRY-CRV-040/DEC-TRY-CRV-040_plan.svg",
+   "ifc": "library/decor/DEC/DEC-TRY-CRV-040/DEC-TRY-CRV-040.ifc",
+   "thumb": "library/decor/DEC/DEC-TRY-CRV-040/DEC-TRY-CRV-040_thumb.png",
+   "textures": "library/decor/DEC/DEC-TRY-CRV-040/textures/"
+  },
+  "web_glb_bytes": 797532,
+  "tris_full": 8868,
+  "tris_web": 8868,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Gilt oval tray with marble insert, glass perfume bottles and a lidded box; bottles now read as glass. Minor: the base of each bottle reads as dark smoked liquid.",
+  "status": "approved"
+ },
+ {
+  "code": "DEC-JWL-STR-030",
+  "type": "jewellery_box",
+  "section": "decor",
+  "form_family": "STR",
+  "name_en": "Lacquered jewellery box with velvet lid and brass mounts",
+  "name_ar": "صندوق مجوهرات ملكّ بغطاء مخمل وتركيبات نحاسية",
+  "styles": [
+   "modern_classic"
+  ],
+  "rooms": [
+   "master_bedroom"
+  ],
+  "width_m": 0.306,
+  "depth_m": 0.21,
+  "height_m": 0.139,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.0,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "body": [
+    "MAT-PNT-GRG-001",
+    "MAT-PNT-WHT-001",
+    "MAT-PNT-CHR-001",
+    "MAT-WOD-WAL-066"
+   ],
+   "fabric": [
+    "MAT-FAB-CHP-084",
+    "MAT-FAB-TAU-084",
+    "MAT-FAB-NVY-084",
+    "MAT-FAB-EMR-084",
+    "MAT-FAB-BCL-001",
+    "MAT-FAB-OAT-066",
+    "MAT-FAB-STN-066"
+   ],
+   "metal": [
+    "MAT-MET-BRS-007"
+   ]
+  },
+  "default_materials": {
+   "body": "MAT-PNT-WHT-001",
+   "fabric": "MAT-FAB-TAU-084",
+   "metal": "MAT-MET-BRS-007"
+  },
+  "price_tier": "economy",
+  "price_sar": 480,
+  "price_estimated": true,
+  "spec_en": "Jewellery box, overall 305 x 210 x 140 mm: white-lacquered wooden case with a padded velvet-look lid panel, aged-brass corner mounts, ball feet and clasp; velvet-lined trays inside.",
+  "spec_ar": "صندوق مجوهرات، الأبعاد الكلية 305 x 210 x 140 mm: صندوق خشبي مطلي باللاكيه الأبيض بلوح غطاء منجد بقماش بمظهر المخمل، وزوايا وأرجل كروية وقفل من النحاس المعتق؛ صواني مبطنة بالمخمل من الداخل.",
+  "source": "Procedural (this library, tools/procedural/classic_bed.py, jewellery_box)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/decor/DEC/DEC-JWL-STR-030/DEC-JWL-STR-030.blend",
+   "glb": "library/decor/DEC/DEC-JWL-STR-030/DEC-JWL-STR-030.glb",
+   "web_glb": "library/decor/DEC/DEC-JWL-STR-030/DEC-JWL-STR-030_web.glb",
+   "plan_svg": "library/decor/DEC/DEC-JWL-STR-030/DEC-JWL-STR-030_plan.svg",
+   "ifc": "library/decor/DEC/DEC-JWL-STR-030/DEC-JWL-STR-030.ifc",
+   "thumb": "library/decor/DEC/DEC-JWL-STR-030/DEC-JWL-STR-030_thumb.png",
+   "textures": "library/decor/DEC/DEC-JWL-STR-030/textures/"
+  },
+  "web_glb_bytes": 798252,
+  "tris_full": 10944,
+  "tris_web": 10944,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Lidded jewellery box with brass detail reads as a real product.",
+  "status": "approved"
+ },
+ {
+  "code": "CEM-ROS-CRV-060",
+  "type": "ceiling_medallion",
+  "section": "architectural",
+  "form_family": "CRV",
+  "name_en": "Plaster ceiling rosette with leaf ring, 60 cm",
+  "name_ar": "زخرفة سقف (وردة) من الجبس بحلقة أوراق، 60 سم",
+  "styles": [
+   "modern_classic",
+   "modern_arabic"
+  ],
+  "rooms": [
+   "master_bedroom",
+   "living",
+   "dining",
+   "majlis",
+   "entrance"
+  ],
+  "width_m": 0.6,
+  "depth_m": 0.6,
+  "height_m": 0.045,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.0,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "panel": [
+    "MAT-PLS-LIM-001"
+   ]
+  },
+  "default_materials": {
+   "panel": "MAT-PLS-LIM-001"
+  },
+  "price_tier": "economy",
+  "price_sar": 260,
+  "price_estimated": true,
+  "spec_en": "Ceiling rosette, overall 600 x 600 x 45 mm: cast fibrous plaster (GRG) with stepped rings, a ring of 16 raised leaves and a central boss with a 60 mm hole for a pendant or chandelier drop; bonded and screwed to the ceiling, painted with the ceiling. Price supply only.",
+  "spec_ar": "زخرفة سقف، الأبعاد الكلية 600 x 600 x 45 mm: جبس مسلح بالألياف (GRG) مصبوب بحلقات متدرجة وحلقة من 16 ورقة بارزة ومركز بفتحة 60 مم لتعليق الثريا أو الإضاءة؛ تُلصق وتُثبت بمسامير في السقف وتُدهن مع السقف. السعر للتوريد فقط.",
+  "source": "Procedural (this library, tools/procedural/classic_bed.py, ceiling_rosette)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/architectural/CEM/CEM-ROS-CRV-060/CEM-ROS-CRV-060.blend",
+   "glb": "library/architectural/CEM/CEM-ROS-CRV-060/CEM-ROS-CRV-060.glb",
+   "web_glb": "library/architectural/CEM/CEM-ROS-CRV-060/CEM-ROS-CRV-060_web.glb",
+   "plan_svg": "library/architectural/CEM/CEM-ROS-CRV-060/CEM-ROS-CRV-060_plan.svg",
+   "ifc": "library/architectural/CEM/CEM-ROS-CRV-060/CEM-ROS-CRV-060.ifc",
+   "thumb": "library/architectural/CEM/CEM-ROS-CRV-060/CEM-ROS-CRV-060_thumb.png",
+   "textures": "library/architectural/CEM/CEM-ROS-CRV-060/textures/"
+  },
+  "web_glb_bytes": 728988,
+  "tris_full": 9408,
+  "tris_web": 9408,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Plaster ceiling rosette reads correctly in the room. Note: the thumbnail shows the plain back because the decorated face points down.",
+  "status": "approved"
+ },
+ {
+  "code": "CRN-LED-CLS-240",
+  "type": "cornice",
+  "section": "architectural",
+  "form_family": "CLS",
+  "name_en": "Gypsum LED cove cornice, one 2.4 m run",
+  "name_ar": "كورنيش جبس بإضاءة LED مخفية، قطعة 2.4 م",
+  "styles": [
+   "modern_classic",
+   "modern",
+   "warm_contemporary"
+  ],
+  "rooms": [
+   "master_bedroom",
+   "living",
+   "majlis",
+   "dining"
+  ],
+  "width_m": 2.4,
+  "depth_m": 0.188,
+  "height_m": 0.181,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.0,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "panel": [
+    "MAT-PLS-LIM-001"
+   ],
+   "bulb": [
+    "MAT-LGT-BLB-001"
+   ]
+  },
+  "default_materials": {
+   "panel": "MAT-PLS-LIM-001",
+   "bulb": "MAT-LGT-BLB-001"
+  },
+  "price_tier": "economy",
+  "price_sar": 290,
+  "price_estimated": true,
+  "spec_en": "LED cove cornice, 2400 x 190 x 180 mm per run: gypsum-board soffit tray and front fascia with a small bead, open 60 mm below the ceiling so a 2700 K LED strip (14 W/m, included) washes the ceiling; fixed to the wall and ceiling on a galvanised-steel frame, jointed, taped and painted on site. Price per 2.4 m run, supply and install (Saudi fit-out rate, estimate).",
+  "spec_ar": "كورنيش إضاءة مخفية، 2400 x 190 x 180 mm للقطعة: صينية سفلية وواجهة أمامية من ألواح الجبس بخرزة صغيرة، مفتوحة بمسافة 60 مم أسفل السقف ليغمر شريط LED بدرجة 2700 كلفن (14 واط/م، مشمول) السقف بالضوء؛ يُثبت بالجدار والسقف على إطار من الصلب المجلفن، ويُعالج ويُدهن في الموقع. السعر لكل 2.4 م توريد وتركيب (سعر تشطيب سعودي، تقدير).",
+  "source": "Procedural (this library, tools/procedural/classic_bed.py, cornice_led_cove)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/architectural/CRN/CRN-LED-CLS-240/CRN-LED-CLS-240.blend",
+   "glb": "library/architectural/CRN/CRN-LED-CLS-240/CRN-LED-CLS-240.glb",
+   "web_glb": "library/architectural/CRN/CRN-LED-CLS-240/CRN-LED-CLS-240_web.glb",
+   "plan_svg": "library/architectural/CRN/CRN-LED-CLS-240/CRN-LED-CLS-240_plan.svg",
+   "ifc": "library/architectural/CRN/CRN-LED-CLS-240/CRN-LED-CLS-240.ifc",
+   "thumb": "library/architectural/CRN/CRN-LED-CLS-240/CRN-LED-CLS-240_thumb.png",
+   "textures": "library/architectural/CRN/CRN-LED-CLS-240/textures/"
+  },
+  "web_glb_bytes": 351480,
+  "tris_full": 208,
+  "tris_web": 208,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Moulded cornice with LED cove reads correctly in the room. Note: the thumbnail is thin and hard to read at that scale.",
+  "status": "approved"
  }
 ]

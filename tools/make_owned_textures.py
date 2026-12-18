@@ -13,7 +13,7 @@ Sets:
                  2000 x 3000 px = 2.0 x 3.0 m at 1 mm per pixel, with woven-thread normal
                  and roughness maps. Not tiling: mapped once over the rug.
 """
-import os, sys, json
+import os, sys, json, math
 import numpy as np
 from PIL import Image
 
@@ -790,3 +790,115 @@ mott = _blur(r_.normal(0, 1, (n, n)), 12); mott /= mott.std()
 col = np.zeros((n, n, 3)) + np.array((236, 226, 202)) * (1 + 0.012 * mott[..., None])
 save("CandleWax001", {"Color": col, "NormalGL": normal_from(0.05 * mott, 1.0), "Roughness": (0.55 + 0.04 * mott.clip(-1, 1)) * 255},
      {"dimX_cm": 10, "dimY_cm": 10, "desc": "ivory pillar-candle wax (paraffin / soy), soft satin surface, tileable 0.1 m (subsurface set on the material)"})
+
+# ================================================================ batch 12 (bedroom, modern classic)
+# ---------------------------------------------------------------- transitional medallion rug 2.4 x 3.4 m (1 px = 2 mm)
+r_ = np.random.default_rng(121)
+W, H = 1200, 1700
+yy, xx = np.mgrid[0:H, 0:W]
+IVT, SLB, CHP, GRY, DSB = (np.array(c, float) for c in ((226, 218, 202), (150, 162, 172), (196, 174, 136), (178, 174, 166), (108, 122, 136)))
+dist = np.minimum(np.minimum(xx, W - 1 - xx), np.minimum(yy, H - 1 - yy))
+col = np.zeros((H, W, 3)) + IVT
+# border: soft slate band with a scrolling vine (sine stem and paired leaves) in champagne
+band = (dist >= 40) & (dist < 150)
+col[band] = SLB
+along = np.where(np.minimum(xx, W - 1 - xx) < np.minimum(yy, H - 1 - yy), yy, xx).astype(float)
+acr = dist - 95.0
+stem = np.abs(acr - 26 * np.sin(along / 70 * np.pi)) < 3.2
+col[band & stem] = CHP
+ph = (along % 140) / 140.0
+for k, s in ((0.25, 1), (0.75, -1)):
+    lu = (along - (np.floor(along / 140) * 140 + k * 140)) / 22.0; lv = (acr - s * 34) / 11.0
+    col[band & (lu ** 2 + lv ** 2 < 1)] = CHP
+col[((dist >= 30) & (dist < 36)) | ((dist >= 160) & (dist < 166))] = CHP
+col[(dist >= 176) & (dist < 180)] = GRY
+# field: lobed central medallion (outline drawing only, transitional) and quarter medallions in the corners
+u = (xx - W / 2) / 250.0; v = (yy - H / 2) / 330.0
+rr = np.hypot(u, v); th = np.arctan2(v, u)
+lobe = 1 + 0.07 * np.cos(8 * th) + 0.03 * np.cos(16 * th)
+col[(np.abs(rr - lobe) < 0.022) & (dist > 180)] = DSB
+col[(np.abs(rr - 0.72 * lobe) < 0.014) & (dist > 180)] = CHP
+col[(rr < 0.42 * (1 + 0.15 * np.cos(4 * th))) & (dist > 180)] = SLB
+col[(rr < 0.20) & (dist > 180)] = CHP
+for cx_, cy_ in ((180, 180), (W - 181, 180), (180, H - 181), (W - 181, H - 181)):
+    q = np.hypot((xx - cx_) / 260.0, (yy - cy_) / 260.0); tq = np.arctan2(yy - cy_, xx - cx_)
+    m = (np.abs(q - (1 + 0.1 * np.cos(8 * tq))) < 0.03) & (dist > 180)
+    col[m] = DSB
+    col[(q < 0.45) & (dist > 180)] = GRY
+# field trellis: faint tone-on-tone lattice
+lat = (np.abs(((xx + yy) % 120) - 60) < 2) | (np.abs(((xx - yy) % 120) - 60) < 2)
+col[lat & (dist > 180) & (rr > 1.15 * lobe)] = col[lat & (dist > 180) & (rr > 1.15 * lobe)] * 0.94
+# distressed wash: low-contrast abrash bands along the length and a slight overall fade
+abr = np.asarray(Image.fromarray(r_.normal(0, 1, (H // 60 + 2, 3)).astype(np.float32), mode="F").resize((W, H), Image.BICUBIC))
+tn, fb, cl = _pile(H, W, 122)
+col = col * (1 + 0.025 * abr[..., None] + 0.03 * tn[..., None] + 0.025 * fb.clip(-2, 2)[..., None] + 0.012 * cl[..., None])
+col = col * 0.93 + np.array((232, 226, 214)) * 0.07
+save("TransRug001", {"Color": col, "NormalGL": normal_from(0.25 * tn + 0.2 * fb, 0.8), "Roughness": (0.94 + 0.02 * fb.clip(-1, 1)) * 255},
+     {"dimX_cm": 240, "dimY_cm": 340, "desc": "original transitional rug design: ivory field, lobed outline medallion in slate blue and champagne, quarter medallions in the corners, slate border with a scrolling champagne vine, soft abrash wash; hand-tufted wool and viscose, 2.4 x 3.4 m, mapped once"})
+
+# ---------------------------------------------------------------- silk-look abstract rug 2.0 x 3.0 m (1 px = 2 mm)
+r_ = np.random.default_rng(122)
+W, H = 1000, 1500
+yy, xx = np.mgrid[0:H, 0:W]
+def _up(n_y, n_x):
+    a = np.asarray(Image.fromarray(r_.normal(0, 1, (n_y, n_x)).astype(np.float32), mode="F").resize((W, H), Image.BICUBIC))
+    return a / a.std()
+base = 0.8 * _up(6, 4) + 0.35 * _up(18, 12)
+warp = _up(10, 7)
+vein = np.abs(np.sin((xx * 0.008 + yy * 0.004) + 1.6 * warp + 0.8 * base))
+veins = _blur(np.exp(-(vein / 0.10) ** 2), 3) * (0.45 + 0.4 * np.clip(warp, -1, 1))
+IV2, SIL, TAU = np.array((232, 228, 220)), np.array((176, 178, 180)), np.array((150, 136, 124))
+mix = np.clip(0.6 + 0.25 * base, 0, 1)[..., None]
+col = IV2 * mix + SIL * (1 - mix)
+col = col * (1 - 0.7 * veins[..., None]) + TAU * 0.7 * veins[..., None]
+dist = np.minimum(np.minimum(xx, W - 1 - xx), np.minimum(yy, H - 1 - yy))
+col[dist < 10] = SIL * 0.9                                                    # bound edge
+# viscose pile: sheen streaks along the pile lay (y) and fine fibre noise
+sheen = _blur(r_.normal(0, 1, (H // 6 + 1, W)), 2)[np.minimum(yy // 6, H // 6), xx]; sheen /= sheen.std()
+fib = r_.normal(0, 1, (H, W))
+col = col * (1 + 0.03 * sheen[..., None] + 0.02 * fib.clip(-2, 2)[..., None])
+save("SilkRug001", {"Color": col, "NormalGL": normal_from(0.15 * fib + 0.3 * sheen, 0.6), "Roughness": (0.58 - 0.08 * sheen.clip(-1.5, 1.5) + 0.02 * fib.clip(-1, 1)) * 255},
+     {"dimX_cm": 200, "dimY_cm": 300, "desc": "original abstract rug design: ivory and silver-grey cloud ground with soft taupe veining, viscose (art-silk) cut pile with directional sheen; 2.0 x 3.0 m, mapped once"})
+
+# ---------------------------------------------------------------- botanical print 400 x 550 mm (1 px = 0.5 mm)
+r_ = np.random.default_rng(123)
+W, H = 800, 1100
+yy, xx = np.mgrid[0:H, 0:W].astype(float)
+PAPER, INK, WASH = np.array((236, 228, 210)), np.array((92, 70, 52)), np.array((150, 156, 118))
+col = np.zeros((H, W, 3)) + PAPER
+ink = np.zeros((H, W)); wash = np.zeros((H, W))
+# arching stem from the foot, drawn as a polyline with paired elliptical leaves
+t = np.linspace(0, 1, 400)
+sx = 400 + 120 * np.sin(t * 2.4) - 60 * t; sy = 980 - 800 * t
+for k in range(len(t) - 1):
+    d2 = (xx - sx[k]) ** 2 + (yy - sy[k]) ** 2
+    if k % 4 == 0: ink[d2 < (4.0 - 2.5 * t[k]) ** 2] = 1
+for j, tk in enumerate(np.linspace(0.08, 0.92, 13)):
+    i = int(tk * 399); dx, dy = sx[i + 1] - sx[i], sy[i + 1] - sy[i]; a0 = math.atan2(dy, dx)
+    for s in (-1, 1):
+        a = a0 + s * (0.9 - 0.3 * tk); L = 150 * (1 - 0.55 * tk) + 12 * r_.random(); Wd = L * 0.26
+        cx_, cy_ = sx[i] + math.cos(a) * L * 0.55, sy[i] + math.sin(a) * L * 0.55
+        lu = ((xx - cx_) * math.cos(a) + (yy - cy_) * math.sin(a)) / (L / 2)
+        lv = (-(xx - cx_) * math.sin(a) + (yy - cy_) * math.cos(a)) / Wd
+        lv2 = lv / np.clip(1 - lu ** 2, 1e-3, None) ** 0.5
+        inside = (lu ** 2 + lv ** 2) < 1
+        wash[inside] = np.maximum(wash[inside], 0.55 + 0.25 * lu[inside])
+        ink[(np.abs(lu ** 2 + lv ** 2 - 1) < 0.05)] = 1                     # outline
+        ink[inside & (np.abs(lv) < 0.035)] = 1                              # midrib
+        for vk in np.linspace(-0.6, 0.6, 5):                                 # side veins
+            ink[inside & (np.abs(lv - 0.9 * (lu - vk)) < 0.03) & (lv > 0)] = 0.6
+            ink[inside & (np.abs(lv + 0.9 * (lu - vk)) < 0.03) & (lv < 0)] = 0.6
+# title block: three thin ruled lines and a row of short 'script' marks (no legible text)
+for yl in (1030, 1048):
+    ink[(np.abs(yy - yl) < 1.0) & (xx > 250) & (xx < 550)] = 0.7
+marks = (np.abs(yy - 1039) < 4) & (xx > 300) & (xx < 500) & (((xx // 9) % 3) != 0)
+ink[marks] = 0.5
+plate = (np.minimum(np.minimum(xx - 40, W - 41 - xx), np.minimum(yy - 40, H - 41 - yy)))
+ink[(plate >= 0) & (plate < 1.5)] = 0.35                                   # plate mark
+wash = _blur(wash, 3)
+g = paper(H, W, 124); fox = _blur(r_.normal(0, 1, (H, W)), 20); fox /= fox.std()
+col = col * (1 - 0.35 * wash[..., None]) + WASH * 0.35 * wash[..., None]
+col = col * (1 - 0.85 * ink[..., None]) + INK * 0.85 * ink[..., None]
+col = col * (1 + 0.015 * g[..., None] - 0.012 * np.clip(fox, 0, None)[..., None])
+save("BotanicalPrint001", {"Color": col, "NormalGL": normal_from(0.08 * g, 1.0), "Roughness": np.full((H, W), 0.86 * 255)},
+     {"dimX_cm": 40, "dimY_cm": 55, "desc": "original print: botanical study of a leafy branch, sepia ink line with a sage wash on cream etching paper, plate mark, 400 x 550 mm"})

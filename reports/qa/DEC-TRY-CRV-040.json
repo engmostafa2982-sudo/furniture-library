@@ -1,0 +1,146 @@
+{
+ "code": "DEC-TRY-CRV-040",
+ "checks": [
+  {
+   "check": "files_present",
+   "pass": true,
+   "detail": "missing=[]"
+  },
+  {
+   "check": "single_mesh_object",
+   "pass": true,
+   "detail": "[('DEC-TRY-CRV-040', 'MESH')]"
+  },
+  {
+   "check": "no_parent_identity_transform",
+   "pass": true,
+   "detail": "[array([1., 0., 0., 0.], dtype=float32), array([0., 1., 0., 0.], dtype=float32), array([0., 0., 1., 0.], dtype=float32), array([0., 0., 0., 1.], dtype=float32)]"
+  },
+  {
+   "check": "slot_names",
+   "pass": true,
+   "detail": "['DEC-TRY-CRV-040__glass', 'DEC-TRY-CRV-040__metal', 'DEC-TRY-CRV-040__stone'] vs ['DEC-TRY-CRV-040__glass', 'DEC-TRY-CRV-040__metal', 'DEC-TRY-CRV-040__stone']"
+  },
+  {
+   "check": "dims_match_catalogue",
+   "pass": true,
+   "detail": "[0.4521 0.268  0.1765] vs [0.4521 0.268  0.1765]"
+  },
+  {
+   "check": "origin_footprint_centre_on_floor",
+   "pass": true,
+   "detail": "centre_xy=[0. 0.] min_z=-0.0000"
+  },
+  {
+   "check": "z_up_positive",
+   "pass": true,
+   "detail": "z range -0.000..0.176"
+  },
+  {
+   "check": "front_faces_minus_y",
+   "pass": true,
+   "detail": "not automatically decidable for this type; verified on thumbnail/front render"
+  },
+  {
+   "check": "normals_consistent",
+   "pass": true,
+   "detail": "0.12% of sampled faces point into the solid (5/4000)"
+  },
+  {
+   "check": "no_duplicate_faces",
+   "pass": true,
+   "detail": "0 duplicate faces"
+  },
+  {
+   "check": "no_degenerate_faces",
+   "pass": true,
+   "detail": "0 zero-area faces"
+  },
+  {
+   "check": "uv_maps",
+   "pass": true,
+   "detail": "['UVMap', 'uv_world']"
+  },
+  {
+   "check": "blend_textures_exist_relative",
+   "pass": true,
+   "detail": "missing=[] absolute=[]"
+  },
+  {
+   "check": "glb_pbr_textures",
+   "pass": true,
+   "detail": "[]"
+  },
+  {
+   "check": "glb_no_extra_nodes",
+   "pass": true,
+   "detail": "nodes=1 meshes=1"
+  },
+  {
+   "check": "web_pbr_textures",
+   "pass": true,
+   "detail": "[]"
+  },
+  {
+   "check": "web_no_extra_nodes",
+   "pass": true,
+   "detail": "nodes=1 meshes=1"
+  },
+  {
+   "check": "glb_single_object",
+   "pass": true,
+   "detail": "['DEC-TRY-CRV-040']"
+  },
+  {
+   "check": "glb_import_matches_blend",
+   "pass": true,
+   "detail": "slots=['DEC-TRY-CRV-040__glass', 'DEC-TRY-CRV-040__metal', 'DEC-TRY-CRV-040__stone'] bbox=[-0.2261 -0.134  -0.    ]..[0.2261 0.134  0.1765]"
+  },
+  {
+   "check": "gltf_round_trip",
+   "pass": true,
+   "detail": "tris 8868->8868, slots equal=True"
+  },
+  {
+   "check": "web_glb_under_1MB",
+   "pass": true,
+   "detail": "0.798 MB"
+  },
+  {
+   "check": "web_same_name_slots",
+   "pass": true,
+   "detail": "['DEC-TRY-CRV-040'] ['DEC-TRY-CRV-040__glass', 'DEC-TRY-CRV-040__metal', 'DEC-TRY-CRV-040__stone']"
+  },
+  {
+   "check": "web_same_silhouette_origin",
+   "pass": true,
+   "detail": "bbox diff max 0.0 mm, tris 8868"
+  },
+  {
+   "check": "plan_svg_true_scale",
+   "pass": true,
+   "detail": "492.1x308.0 mm incl. 20 mm margin"
+  },
+  {
+   "check": "ifc_valid",
+   "pass": true,
+   "detail": "dims [0.452 0.268 0.176]"
+  },
+  {
+   "check": "thumbnail",
+   "pass": true,
+   "detail": "(1024, 1024)"
+  },
+  {
+   "check": "licence_cleared",
+   "pass": true,
+   "detail": "Owned (made for this library); textures CC0 1.0 (ambientCG)"
+  }
+ ],
+ "warnings": [],
+ "review_flags": [],
+ "pass": true,
+ "web_bytes": 797532,
+ "tris_full": 8868,
+ "tris_web": 8868
+}

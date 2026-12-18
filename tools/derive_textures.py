@@ -65,6 +65,11 @@ SETS = {
                       "note": "colour re-centred to rust sRGB (160,80,50), contrast x0.8"},
     "Fabric084Emerald": {"src": "Fabric084", "color_target": (34, 82, 66), "color_contrast": 0.9,
                          "normal_keep": 0.3, "note": "colour re-centred to emerald sRGB (34,82,66), contrast x0.9; normal map flattened to 30% (smooth velvet pile)"},
+    # batch 12: modern classic bedroom, velvet-look microfibre
+    "Fabric084Champagne": {"src": "Fabric084", "color_target": (196, 176, 142), "color_contrast": 0.8,
+                           "normal_keep": 0.3, "note": "colour re-centred to champagne sRGB (196,176,142), contrast x0.8; normal map flattened to 30% (smooth velvet pile)"},
+    "Fabric084Taupe": {"src": "Fabric084", "color_target": (124, 110, 100), "color_contrast": 0.85,
+                       "normal_keep": 0.3, "note": "colour re-centred to warm taupe sRGB (124,110,100), contrast x0.85; normal map flattened to 30% (smooth velvet pile)"},
 }
 
 

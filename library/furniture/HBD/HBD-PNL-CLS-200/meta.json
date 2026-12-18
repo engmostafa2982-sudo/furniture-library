@@ -1,0 +1,52 @@
+{
+ "code": "HBD-PNL-CLS-200",
+ "dims_m": [
+  2.07,
+  0.176,
+  1.298
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "fabric",
+  "frame"
+ ],
+ "full_tris": 226180,
+ "web_tris": 100000,
+ "web_bytes": 894280,
+ "web_tex_px": 1024,
+ "web_draco": true,
+ "textures": [
+  "HBD-PNL-CLS-200_Fabric084Champagne_Color_2k.jpg",
+  "HBD-PNL-CLS-200_Fabric084Champagne_NormalGL_2k.jpg",
+  "HBD-PNL-CLS-200_Fabric084Champagne_Roughness_2k.jpg",
+  "HBD-PNL-CLS-200_PaintWhite001_Color_2k.jpg",
+  "HBD-PNL-CLS-200_PaintWhite001_NormalGL_2k.jpg",
+  "HBD-PNL-CLS-200_PaintWhite001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/classic_bed.py, headboard_wall_panels)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/HBD/HBD-PNL-CLS-200/HBD-PNL-CLS-200.blend",
+  "glb": "library/furniture/HBD/HBD-PNL-CLS-200/HBD-PNL-CLS-200.glb",
+  "web_glb": "library/furniture/HBD/HBD-PNL-CLS-200/HBD-PNL-CLS-200_web.glb",
+  "plan_svg": "library/furniture/HBD/HBD-PNL-CLS-200/HBD-PNL-CLS-200_plan.svg",
+  "ifc": "library/furniture/HBD/HBD-PNL-CLS-200/HBD-PNL-CLS-200.ifc",
+  "thumb": "library/furniture/HBD/HBD-PNL-CLS-200/HBD-PNL-CLS-200_thumb.png",
+  "textures": "library/furniture/HBD/HBD-PNL-CLS-200/textures/"
+ },
+ "build_log": [
+  "cleanup: 30 degenerate faces dissolved",
+  "  95.9s geometry ok dims=[2.07, 0.176, 1.298] faces=182029 slots=['fabric', 'frame']",
+  "  95.9s seat height None",
+  "  96.8s blend + full glb ok, textures=6",
+  " 104.7s plan svg ok",
+  " 104.9s ifc ok",
+  " 400.7s thumbnail ok",
+  " 403.6s web glb 0.89 MB, tex 1024px q80, tris 100000, draco=True"
+ ]
+}

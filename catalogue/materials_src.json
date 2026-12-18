@@ -1779,5 +1779,139 @@
   "price_sar_m2": 45,
   "price_est": true,
   "derived": "Fabric066White"
+ },
+ "MAT-FAB-CHP-084": {
+  "type": "fabric",
+  "subtype": "short-pile microfibre (velvet look)",
+  "name_en": "Velvet-look microfibre upholstery, champagne",
+  "name_ar": "قماش تنجيد ميكروفايبر بمظهر المخمل، شمباني",
+  "src_dir": "_sources/derived/Fabric084Champagne/2K",
+  "acg_id": "Fabric084",
+  "res": "2K",
+  "repeat_m": 0.4,
+  "tintable": true,
+  "bsdf": {
+   "Sheen Weight": 0.25
+  },
+  "applies_to": [
+   "fabric",
+   "cushion",
+   "seat"
+  ],
+  "price_sar_m2": 140,
+  "price_est": true,
+  "derived": "Fabric084Champagne"
+ },
+ "MAT-FAB-TAU-084": {
+  "type": "fabric",
+  "subtype": "short-pile microfibre (velvet look)",
+  "name_en": "Velvet-look microfibre upholstery, warm taupe",
+  "name_ar": "قماش تنجيد ميكروفايبر بمظهر المخمل، رمادي بني دافئ (توب)",
+  "src_dir": "_sources/derived/Fabric084Taupe/2K",
+  "acg_id": "Fabric084",
+  "res": "2K",
+  "repeat_m": 0.4,
+  "tintable": true,
+  "bsdf": {
+   "Sheen Weight": 0.25
+  },
+  "applies_to": [
+   "fabric",
+   "cushion",
+   "seat"
+  ],
+  "price_sar_m2": 140,
+  "price_est": true,
+  "derived": "Fabric084Taupe"
+ },
+ "MAT-FAB-IVS-001": {
+  "type": "fabric",
+  "subtype": "sheer linen-look voile",
+  "name_en": "Sheer linen-look voile, ivory (light-filtering)",
+  "name_ar": "فوال شفاف بمظهر الكتان، عاجي (يمرر الضوء)",
+  "src_dir": "_sources/ambientcg/Fabric066/2K",
+  "acg_id": "Fabric066",
+  "res": "2K",
+  "repeat_m": 0.4,
+  "tintable": true,
+  "bsdf": {
+   "Sheen Weight": 0.2,
+   "Alpha": 0.6
+  },
+  "applies_to": [
+   "sheer",
+   "fabric"
+  ],
+  "price_sar_m2": 55,
+  "price_est": true,
+  "extra_res_dirs": [
+   "_sources/ambientcg/Fabric066/4K"
+  ]
+ },
+ "MAT-TEX-TRD-001": {
+  "type": "textile",
+  "subtype": "hand-tufted wool and viscose rug",
+  "name_en": "Transitional medallion rug design, ivory, slate blue and champagne (2.4 x 3.4 m)",
+  "name_ar": "تصميم سجادة بميدالية انتقالية، عاجي وأزرق رمادي وشمباني (2.4 × 3.4 م)",
+  "src_dir": "_sources/owned/TransRug001/2K",
+  "acg_id": null,
+  "owned_id": "TransRug001",
+  "res": "2K",
+  "repeat_m": 3.4,
+  "tintable": false,
+  "bsdf": {},
+  "applies_to": [
+   "fabric"
+  ],
+  "price_sar_m2": 0,
+  "price_est": true,
+  "repeat_xy": [
+   2.4,
+   3.4
+  ]
+ },
+ "MAT-TEX-SLK-001": {
+  "type": "textile",
+  "subtype": "viscose (art-silk) cut-pile rug",
+  "name_en": "Silk-look abstract rug design, ivory and silver grey (2.0 x 3.0 m)",
+  "name_ar": "تصميم سجادة تجريدية بمظهر الحرير، عاجي ورمادي فضي (2.0 × 3.0 م)",
+  "src_dir": "_sources/owned/SilkRug001/2K",
+  "acg_id": null,
+  "owned_id": "SilkRug001",
+  "res": "2K",
+  "repeat_m": 3.0,
+  "tintable": false,
+  "bsdf": {},
+  "applies_to": [
+   "fabric"
+  ],
+  "price_sar_m2": 0,
+  "price_est": true,
+  "repeat_xy": [
+   2.0,
+   3.0
+  ]
+ },
+ "MAT-ART-BOT-001": {
+  "type": "art",
+  "subtype": "giclee print on matt paper",
+  "name_en": "Original print, Botanical study (40 x 55 cm)",
+  "name_ar": "طبعة أصلية، دراسة نباتية (40 × 55 سم)",
+  "src_dir": "_sources/owned/BotanicalPrint001/2K",
+  "acg_id": null,
+  "owned_id": "BotanicalPrint001",
+  "res": "2K",
+  "repeat_m": 0.55,
+  "tintable": false,
+  "bsdf": {},
+  "applies_to": [
+   "panel"
+  ],
+  "price_sar_m2": 0,
+  "price_est": true,
+  "repeat_xy": [
+   0.4,
+   0.55
+  ]
  }
 }

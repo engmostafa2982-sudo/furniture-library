@@ -1,0 +1,55 @@
+{
+ "code": "DRS-TLL-CLS-090",
+ "dims_m": [
+  0.944,
+  0.5194,
+  1.25
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "body",
+  "legs",
+  "drawer",
+  "handle"
+ ],
+ "full_tris": 8980,
+ "web_tris": 8980,
+ "web_bytes": 815356,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "DRS-TLL-CLS-090_Metal007Aged_Color_2k.jpg",
+  "DRS-TLL-CLS-090_Metal007Aged_Metalness_2k.jpg",
+  "DRS-TLL-CLS-090_Metal007Aged_NormalGL_2k.jpg",
+  "DRS-TLL-CLS-090_Metal007Aged_Roughness_2k.jpg",
+  "DRS-TLL-CLS-090_PaintGreige001_Color_2k.jpg",
+  "DRS-TLL-CLS-090_PaintGreige001_NormalGL_2k.jpg",
+  "DRS-TLL-CLS-090_PaintGreige001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/classic_bed.py, chest_tall)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/DRS/DRS-TLL-CLS-090/DRS-TLL-CLS-090.blend",
+  "glb": "library/furniture/DRS/DRS-TLL-CLS-090/DRS-TLL-CLS-090.glb",
+  "web_glb": "library/furniture/DRS/DRS-TLL-CLS-090/DRS-TLL-CLS-090_web.glb",
+  "plan_svg": "library/furniture/DRS/DRS-TLL-CLS-090/DRS-TLL-CLS-090_plan.svg",
+  "ifc": "library/furniture/DRS/DRS-TLL-CLS-090/DRS-TLL-CLS-090.ifc",
+  "thumb": "library/furniture/DRS/DRS-TLL-CLS-090/DRS-TLL-CLS-090_thumb.png",
+  "textures": "library/furniture/DRS/DRS-TLL-CLS-090/textures/"
+ },
+ "build_log": [
+  "cleanup: 48 degenerate faces dissolved",
+  "   0.3s geometry ok dims=[0.944, 0.5194, 1.25] faces=4410 slots=['body', 'legs', 'drawer', 'handle']",
+  "   0.3s seat height None",
+  "   1.2s blend + full glb ok, textures=7",
+  "   4.5s plan svg ok",
+  "   4.6s ifc ok",
+  " 283.0s thumbnail ok",
+  " 283.8s web glb 0.82 MB, tex 1024px q82, tris 8980, draco=False"
+ ]
+}

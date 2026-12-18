@@ -1,0 +1,56 @@
+{
+ "code": "MIR-CHV-CLS-062",
+ "dims_m": [
+  0.65,
+  0.3982,
+  1.72
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "frame",
+  "metal",
+  "glass"
+ ],
+ "full_tris": 3804,
+ "web_tris": 3804,
+ "web_bytes": 643340,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "MIR-CHV-CLS-062_Metal007Aged_Color_2k.jpg",
+  "MIR-CHV-CLS-062_Metal007Aged_Metalness_2k.jpg",
+  "MIR-CHV-CLS-062_Metal007Aged_NormalGL_2k.jpg",
+  "MIR-CHV-CLS-062_Metal007Aged_Roughness_2k.jpg",
+  "MIR-CHV-CLS-062_Mirror001_Color_2k.jpg",
+  "MIR-CHV-CLS-062_Mirror001_NormalGL_2k.jpg",
+  "MIR-CHV-CLS-062_Mirror001_Roughness_2k.jpg",
+  "MIR-CHV-CLS-062_PaintWhite001_Color_2k.jpg",
+  "MIR-CHV-CLS-062_PaintWhite001_NormalGL_2k.jpg",
+  "MIR-CHV-CLS-062_PaintWhite001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/classic_bed.py, mirror_cheval)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/decor/MIR/MIR-CHV-CLS-062/MIR-CHV-CLS-062.blend",
+  "glb": "library/decor/MIR/MIR-CHV-CLS-062/MIR-CHV-CLS-062.glb",
+  "web_glb": "library/decor/MIR/MIR-CHV-CLS-062/MIR-CHV-CLS-062_web.glb",
+  "plan_svg": "library/decor/MIR/MIR-CHV-CLS-062/MIR-CHV-CLS-062_plan.svg",
+  "ifc": "library/decor/MIR/MIR-CHV-CLS-062/MIR-CHV-CLS-062.ifc",
+  "thumb": "library/decor/MIR/MIR-CHV-CLS-062/MIR-CHV-CLS-062_thumb.png",
+  "textures": "library/decor/MIR/MIR-CHV-CLS-062/textures/"
+ },
+ "build_log": [
+  "   0.1s geometry ok dims=[0.65, 0.3982, 1.72] faces=2318 slots=['frame', 'metal', 'glass']",
+  "   0.1s seat height None",
+  "   0.7s blend + full glb ok, textures=10",
+  "   1.8s plan svg ok",
+  "   2.0s ifc ok",
+  " 206.3s thumbnail ok",
+  " 207.2s web glb 0.64 MB, tex 1024px q82, tris 3804, draco=False"
+ ]
+}

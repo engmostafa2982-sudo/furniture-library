@@ -1,0 +1,64 @@
+{
+ "code": "PND-ARM-CLS-072",
+ "dims_m": [
+  0.73,
+  0.6523,
+  1.07
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "metal",
+  "glass",
+  "candle",
+  "bulb",
+  "shade"
+ ],
+ "full_tris": 19232,
+ "web_tris": 19232,
+ "web_bytes": 887656,
+ "web_tex_px": 1024,
+ "web_draco": true,
+ "textures": [
+  "PND-ARM-CLS-072_BulbWarm001_Color_2k.jpg",
+  "PND-ARM-CLS-072_BulbWarm001_NormalGL_2k.jpg",
+  "PND-ARM-CLS-072_BulbWarm001_Roughness_2k.jpg",
+  "PND-ARM-CLS-072_Fabric066White_Color_2k.jpg",
+  "PND-ARM-CLS-072_Fabric066White_NormalGL_2k.jpg",
+  "PND-ARM-CLS-072_Fabric066White_Roughness_2k.jpg",
+  "PND-ARM-CLS-072_GlassClear001_Color_2k.jpg",
+  "PND-ARM-CLS-072_GlassClear001_NormalGL_2k.jpg",
+  "PND-ARM-CLS-072_GlassClear001_Roughness_2k.jpg",
+  "PND-ARM-CLS-072_Metal007Aged_Color_2k.jpg",
+  "PND-ARM-CLS-072_Metal007Aged_Metalness_2k.jpg",
+  "PND-ARM-CLS-072_Metal007Aged_NormalGL_2k.jpg",
+  "PND-ARM-CLS-072_Metal007Aged_Roughness_2k.jpg",
+  "PND-ARM-CLS-072_Porcelain001_Color_2k.jpg",
+  "PND-ARM-CLS-072_Porcelain001_NormalGL_2k.jpg",
+  "PND-ARM-CLS-072_Porcelain001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/classic_bed.py, chandelier_arms)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/lighting/PND/PND-ARM-CLS-072/PND-ARM-CLS-072.blend",
+  "glb": "library/lighting/PND/PND-ARM-CLS-072/PND-ARM-CLS-072.glb",
+  "web_glb": "library/lighting/PND/PND-ARM-CLS-072/PND-ARM-CLS-072_web.glb",
+  "plan_svg": "library/lighting/PND/PND-ARM-CLS-072/PND-ARM-CLS-072_plan.svg",
+  "ifc": "library/lighting/PND/PND-ARM-CLS-072/PND-ARM-CLS-072.ifc",
+  "thumb": "library/lighting/PND/PND-ARM-CLS-072/PND-ARM-CLS-072_thumb.png",
+  "textures": "library/lighting/PND/PND-ARM-CLS-072/textures/"
+ },
+ "build_log": [
+  "   0.3s geometry ok dims=[0.73, 0.6523, 1.07] faces=10236 slots=['metal', 'glass', 'candle', 'bulb', 'shade']",
+  "   0.3s seat height None",
+  "   1.7s blend + full glb ok, textures=16",
+  "   8.1s plan svg ok",
+  "   8.3s ifc ok",
+  " 209.7s thumbnail ok",
+  " 213.7s web glb 0.89 MB, tex 1024px q80, tris 19232, draco=True"
+ ]
+}

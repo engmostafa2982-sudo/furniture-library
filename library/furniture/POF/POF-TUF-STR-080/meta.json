@@ -1,0 +1,52 @@
+{
+ "code": "POF-TUF-STR-080",
+ "dims_m": [
+  0.812,
+  0.812,
+  0.442
+ ],
+ "seat_height_m": 0.42,
+ "slots": [
+  "fabric",
+  "legs"
+ ],
+ "full_tris": 142650,
+ "web_tris": 100000,
+ "web_bytes": 887776,
+ "web_tex_px": 1024,
+ "web_draco": true,
+ "textures": [
+  "POF-TUF-STR-080_Fabric084Taupe_Color_2k.jpg",
+  "POF-TUF-STR-080_Fabric084Taupe_NormalGL_2k.jpg",
+  "POF-TUF-STR-080_Fabric084Taupe_Roughness_2k.jpg",
+  "POF-TUF-STR-080_Wood066_Color_2k.jpg",
+  "POF-TUF-STR-080_Wood066_NormalGL_2k.jpg",
+  "POF-TUF-STR-080_Wood066_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/classic_bed.py, ottoman_tufted)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/POF/POF-TUF-STR-080/POF-TUF-STR-080.blend",
+  "glb": "library/furniture/POF/POF-TUF-STR-080/POF-TUF-STR-080.glb",
+  "web_glb": "library/furniture/POF/POF-TUF-STR-080/POF-TUF-STR-080_web.glb",
+  "plan_svg": "library/furniture/POF/POF-TUF-STR-080/POF-TUF-STR-080_plan.svg",
+  "ifc": "library/furniture/POF/POF-TUF-STR-080/POF-TUF-STR-080.ifc",
+  "thumb": "library/furniture/POF/POF-TUF-STR-080/POF-TUF-STR-080_thumb.png",
+  "textures": "library/furniture/POF/POF-TUF-STR-080/textures/"
+ },
+ "build_log": [
+  "cleanup: 12 degenerate faces dissolved",
+  "  27.6s geometry ok dims=[0.812, 0.812, 0.442] faces=102053 slots=['fabric', 'legs']",
+  "  27.6s seat height 0.42",
+  "  29.9s blend + full glb ok, textures=6",
+  "  48.5s plan svg ok",
+  "  49.0s ifc ok",
+  " 222.1s thumbnail ok",
+  " 226.2s web glb 0.89 MB, tex 1024px q80, tris 100000, draco=True"
+ ]
+}

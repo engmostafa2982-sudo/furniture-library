@@ -1,0 +1,51 @@
+{
+ "code": "ARM-BRG-CLS-066",
+ "dims_m": [
+  0.646,
+  0.8508,
+  0.9539
+ ],
+ "seat_height_m": 0.46,
+ "slots": [
+  "frame",
+  "fabric"
+ ],
+ "full_tris": 50864,
+ "web_tris": 50864,
+ "web_bytes": 679784,
+ "web_tex_px": 1024,
+ "web_draco": true,
+ "textures": [
+  "ARM-BRG-CLS-066_Fabric084Champagne_Color_2k.jpg",
+  "ARM-BRG-CLS-066_Fabric084Champagne_NormalGL_2k.jpg",
+  "ARM-BRG-CLS-066_Fabric084Champagne_Roughness_2k.jpg",
+  "ARM-BRG-CLS-066_PaintWhite001_Color_2k.jpg",
+  "ARM-BRG-CLS-066_PaintWhite001_NormalGL_2k.jpg",
+  "ARM-BRG-CLS-066_PaintWhite001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/classic_bed.py, chair_bergere)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/ARM/ARM-BRG-CLS-066/ARM-BRG-CLS-066.blend",
+  "glb": "library/furniture/ARM/ARM-BRG-CLS-066/ARM-BRG-CLS-066.glb",
+  "web_glb": "library/furniture/ARM/ARM-BRG-CLS-066/ARM-BRG-CLS-066_web.glb",
+  "plan_svg": "library/furniture/ARM/ARM-BRG-CLS-066/ARM-BRG-CLS-066_plan.svg",
+  "ifc": "library/furniture/ARM/ARM-BRG-CLS-066/ARM-BRG-CLS-066.ifc",
+  "thumb": "library/furniture/ARM/ARM-BRG-CLS-066/ARM-BRG-CLS-066_thumb.png",
+  "textures": "library/furniture/ARM/ARM-BRG-CLS-066/textures/"
+ },
+ "build_log": [
+  "   0.5s geometry ok dims=[0.646, 0.8508, 0.9539] faces=26978 slots=['frame', 'fabric']",
+  "   0.5s seat height 0.46",
+  "   1.4s blend + full glb ok, textures=6",
+  "   8.3s plan svg ok",
+  "   8.6s ifc ok",
+  " 270.4s thumbnail ok",
+  " 272.3s web glb 0.68 MB, tex 1024px q80, tris 50864, draco=True"
+ ]
+}

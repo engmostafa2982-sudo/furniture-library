@@ -1,0 +1,52 @@
+{
+ "code": "VAS-GNG-CRV-046",
+ "dims_m": [
+  0.5109,
+  0.3,
+  0.467
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "metal",
+  "ceramic"
+ ],
+ "full_tris": 5376,
+ "web_tris": 5376,
+ "web_bytes": 483700,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "VAS-GNG-CRV-046_Metal007Aged_Color_2k.jpg",
+  "VAS-GNG-CRV-046_Metal007Aged_Metalness_2k.jpg",
+  "VAS-GNG-CRV-046_Metal007Aged_NormalGL_2k.jpg",
+  "VAS-GNG-CRV-046_Metal007Aged_Roughness_2k.jpg",
+  "VAS-GNG-CRV-046_Porcelain001_Color_2k.jpg",
+  "VAS-GNG-CRV-046_Porcelain001_NormalGL_2k.jpg",
+  "VAS-GNG-CRV-046_Porcelain001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/classic_bed.py, vases_ginger)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/decor/VAS/VAS-GNG-CRV-046/VAS-GNG-CRV-046.blend",
+  "glb": "library/decor/VAS/VAS-GNG-CRV-046/VAS-GNG-CRV-046.glb",
+  "web_glb": "library/decor/VAS/VAS-GNG-CRV-046/VAS-GNG-CRV-046_web.glb",
+  "plan_svg": "library/decor/VAS/VAS-GNG-CRV-046/VAS-GNG-CRV-046_plan.svg",
+  "ifc": "library/decor/VAS/VAS-GNG-CRV-046/VAS-GNG-CRV-046.ifc",
+  "thumb": "library/decor/VAS/VAS-GNG-CRV-046/VAS-GNG-CRV-046_thumb.png",
+  "textures": "library/decor/VAS/VAS-GNG-CRV-046/textures/"
+ },
+ "build_log": [
+  "   0.1s geometry ok dims=[0.5109, 0.3, 0.467] faces=3264 slots=['metal', 'ceramic']",
+  "   0.1s seat height None",
+  "   0.9s blend + full glb ok, textures=7",
+  "   2.7s plan svg ok",
+  "   2.8s ifc ok",
+  " 259.5s thumbnail ok",
+  " 261.0s web glb 0.48 MB, tex 1024px q82, tris 5376, draco=False"
+ ]
+}

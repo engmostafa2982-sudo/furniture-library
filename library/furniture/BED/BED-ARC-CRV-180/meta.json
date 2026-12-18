@@ -1,0 +1,61 @@
+{
+ "code": "BED-ARC-CRV-180",
+ "dims_m": [
+  2.1831,
+  2.3361,
+  1.501
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "fabric",
+  "metal",
+  "bedding",
+  "cushion"
+ ],
+ "full_tris": 576640,
+ "web_tris": 100000,
+ "web_bytes": 705976,
+ "web_tex_px": 512,
+ "web_draco": true,
+ "textures": [
+  "BED-ARC-CRV-180_Fabric066White_Color_2k.jpg",
+  "BED-ARC-CRV-180_Fabric066White_NormalGL_2k.jpg",
+  "BED-ARC-CRV-180_Fabric066White_Roughness_2k.jpg",
+  "BED-ARC-CRV-180_Fabric084Champagne_Color_2k.jpg",
+  "BED-ARC-CRV-180_Fabric084Champagne_NormalGL_2k.jpg",
+  "BED-ARC-CRV-180_Fabric084Champagne_Roughness_2k.jpg",
+  "BED-ARC-CRV-180_Fabric084Navy_Color_2k.jpg",
+  "BED-ARC-CRV-180_Fabric084Navy_NormalGL_2k.jpg",
+  "BED-ARC-CRV-180_Fabric084Navy_Roughness_2k.jpg",
+  "BED-ARC-CRV-180_Metal007Aged_Color_2k.jpg",
+  "BED-ARC-CRV-180_Metal007Aged_Metalness_2k.jpg",
+  "BED-ARC-CRV-180_Metal007Aged_NormalGL_2k.jpg",
+  "BED-ARC-CRV-180_Metal007Aged_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/classic_bed.py, bed_arch_channel)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/BED/BED-ARC-CRV-180/BED-ARC-CRV-180.blend",
+  "glb": "library/furniture/BED/BED-ARC-CRV-180/BED-ARC-CRV-180.glb",
+  "web_glb": "library/furniture/BED/BED-ARC-CRV-180/BED-ARC-CRV-180_web.glb",
+  "plan_svg": "library/furniture/BED/BED-ARC-CRV-180/BED-ARC-CRV-180_plan.svg",
+  "ifc": "library/furniture/BED/BED-ARC-CRV-180/BED-ARC-CRV-180.ifc",
+  "thumb": "library/furniture/BED/BED-ARC-CRV-180/BED-ARC-CRV-180_thumb.png",
+  "textures": "library/furniture/BED/BED-ARC-CRV-180/textures/"
+ },
+ "build_log": [
+  "   2.6s geometry ok dims=[2.1831, 2.3361, 1.501] faces=298404 slots=['fabric', 'metal', 'bedding', 'cushion']",
+  "   2.6s seat height None",
+  "full glb textures re-encoded JPEG q92 (31.8 MB)",
+  "   8.3s blend + full glb ok, textures=13",
+  "  22.7s plan svg ok",
+  "  22.9s ifc ok",
+  " 303.9s thumbnail ok",
+  " 329.4s web glb 0.71 MB, tex 512px q75, tris 100000, draco=True"
+ ]
+}

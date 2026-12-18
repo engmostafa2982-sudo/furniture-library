@@ -1,0 +1,47 @@
+{
+ "code": "CEM-ROS-CRV-060",
+ "dims_m": [
+  0.6,
+  0.6,
+  0.045
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "panel"
+ ],
+ "full_tris": 9408,
+ "web_tris": 9408,
+ "web_bytes": 728988,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "CEM-ROS-CRV-060_Plaster001_Color_2k.jpg",
+  "CEM-ROS-CRV-060_Plaster001_NormalGL_2k.jpg",
+  "CEM-ROS-CRV-060_Plaster001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/classic_bed.py, ceiling_rosette)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/architectural/CEM/CEM-ROS-CRV-060/CEM-ROS-CRV-060.blend",
+  "glb": "library/architectural/CEM/CEM-ROS-CRV-060/CEM-ROS-CRV-060.glb",
+  "web_glb": "library/architectural/CEM/CEM-ROS-CRV-060/CEM-ROS-CRV-060_web.glb",
+  "plan_svg": "library/architectural/CEM/CEM-ROS-CRV-060/CEM-ROS-CRV-060_plan.svg",
+  "ifc": "library/architectural/CEM/CEM-ROS-CRV-060/CEM-ROS-CRV-060.ifc",
+  "thumb": "library/architectural/CEM/CEM-ROS-CRV-060/CEM-ROS-CRV-060_thumb.png",
+  "textures": "library/architectural/CEM/CEM-ROS-CRV-060/textures/"
+ },
+ "build_log": [
+  "   0.2s geometry ok dims=[0.6, 0.6, 0.045] faces=5440 slots=['panel']",
+  "   0.2s seat height None",
+  "   0.9s blend + full glb ok, textures=3",
+  "   3.1s plan svg ok",
+  "   3.3s ifc ok",
+  " 183.3s thumbnail ok",
+  " 184.3s web glb 0.73 MB, tex 1024px q82, tris 9408, draco=False"
+ ]
+}

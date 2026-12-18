@@ -1,0 +1,59 @@
+{
+ "code": "VNT-MRB-CLS-120",
+ "dims_m": [
+  1.21,
+  0.5044,
+  0.7706
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "body",
+  "drawer",
+  "handle",
+  "legs",
+  "top"
+ ],
+ "full_tris": 6672,
+ "web_tris": 6672,
+ "web_bytes": 875704,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "VNT-MRB-CLS-120_Marble021_Color_2k.jpg",
+  "VNT-MRB-CLS-120_Marble021_NormalGL_2k.jpg",
+  "VNT-MRB-CLS-120_Marble021_Roughness_2k.jpg",
+  "VNT-MRB-CLS-120_Metal007Aged_Color_2k.jpg",
+  "VNT-MRB-CLS-120_Metal007Aged_Metalness_2k.jpg",
+  "VNT-MRB-CLS-120_Metal007Aged_NormalGL_2k.jpg",
+  "VNT-MRB-CLS-120_Metal007Aged_Roughness_2k.jpg",
+  "VNT-MRB-CLS-120_PaintWhite001_Color_2k.jpg",
+  "VNT-MRB-CLS-120_PaintWhite001_NormalGL_2k.jpg",
+  "VNT-MRB-CLS-120_PaintWhite001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/classic_bed.py, vanity_classic)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/VNT/VNT-MRB-CLS-120/VNT-MRB-CLS-120.blend",
+  "glb": "library/furniture/VNT/VNT-MRB-CLS-120/VNT-MRB-CLS-120.glb",
+  "web_glb": "library/furniture/VNT/VNT-MRB-CLS-120/VNT-MRB-CLS-120_web.glb",
+  "plan_svg": "library/furniture/VNT/VNT-MRB-CLS-120/VNT-MRB-CLS-120_plan.svg",
+  "ifc": "library/furniture/VNT/VNT-MRB-CLS-120/VNT-MRB-CLS-120.ifc",
+  "thumb": "library/furniture/VNT/VNT-MRB-CLS-120/VNT-MRB-CLS-120_thumb.png",
+  "textures": "library/furniture/VNT/VNT-MRB-CLS-120/textures/"
+ },
+ "build_log": [
+  "cleanup: 24 degenerate faces dissolved",
+  "   0.2s geometry ok dims=[1.21, 0.5044, 0.7706] faces=3364 slots=['body', 'drawer', 'handle', 'legs', 'top']",
+  "   0.2s seat height None",
+  "   1.3s blend + full glb ok, textures=10",
+  "   3.1s plan svg ok",
+  "   3.2s ifc ok",
+  " 238.7s thumbnail ok",
+  " 240.5s web glb 0.88 MB, tex 1024px q82, tris 6672, draco=False"
+ ]
+}

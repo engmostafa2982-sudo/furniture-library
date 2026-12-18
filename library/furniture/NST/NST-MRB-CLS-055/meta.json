@@ -1,0 +1,59 @@
+{
+ "code": "NST-MRB-CLS-055",
+ "dims_m": [
+  0.57,
+  0.4669,
+  0.6606
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "body",
+  "drawer",
+  "handle",
+  "legs",
+  "top"
+ ],
+ "full_tris": 6780,
+ "web_tris": 6780,
+ "web_bytes": 882852,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "NST-MRB-CLS-055_Marble021_Color_2k.jpg",
+  "NST-MRB-CLS-055_Marble021_NormalGL_2k.jpg",
+  "NST-MRB-CLS-055_Marble021_Roughness_2k.jpg",
+  "NST-MRB-CLS-055_Metal007Aged_Color_2k.jpg",
+  "NST-MRB-CLS-055_Metal007Aged_Metalness_2k.jpg",
+  "NST-MRB-CLS-055_Metal007Aged_NormalGL_2k.jpg",
+  "NST-MRB-CLS-055_Metal007Aged_Roughness_2k.jpg",
+  "NST-MRB-CLS-055_PaintGreige001_Color_2k.jpg",
+  "NST-MRB-CLS-055_PaintGreige001_NormalGL_2k.jpg",
+  "NST-MRB-CLS-055_PaintGreige001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/classic_bed.py, nightstand_classic)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/NST/NST-MRB-CLS-055/NST-MRB-CLS-055.blend",
+  "glb": "library/furniture/NST/NST-MRB-CLS-055/NST-MRB-CLS-055.glb",
+  "web_glb": "library/furniture/NST/NST-MRB-CLS-055/NST-MRB-CLS-055_web.glb",
+  "plan_svg": "library/furniture/NST/NST-MRB-CLS-055/NST-MRB-CLS-055_plan.svg",
+  "ifc": "library/furniture/NST/NST-MRB-CLS-055/NST-MRB-CLS-055.ifc",
+  "thumb": "library/furniture/NST/NST-MRB-CLS-055/NST-MRB-CLS-055_thumb.png",
+  "textures": "library/furniture/NST/NST-MRB-CLS-055/textures/"
+ },
+ "build_log": [
+  "cleanup: 24 degenerate faces dissolved",
+  "   0.1s geometry ok dims=[0.57, 0.4669, 0.6606] faces=3418 slots=['body', 'drawer', 'handle', 'legs', 'top']",
+  "   0.1s seat height None",
+  "   1.3s blend + full glb ok, textures=10",
+  "   3.3s plan svg ok",
+  "   3.4s ifc ok",
+  " 289.8s thumbnail ok",
+  " 291.6s web glb 0.88 MB, tex 1024px q82, tris 6780, draco=False"
+ ]
+}

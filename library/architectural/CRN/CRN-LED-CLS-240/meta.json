@@ -1,0 +1,51 @@
+{
+ "code": "CRN-LED-CLS-240",
+ "dims_m": [
+  2.4,
+  0.188,
+  0.181
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "panel",
+  "bulb"
+ ],
+ "full_tris": 208,
+ "web_tris": 208,
+ "web_bytes": 351480,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "CRN-LED-CLS-240_BulbWarm001_Color_2k.jpg",
+  "CRN-LED-CLS-240_BulbWarm001_NormalGL_2k.jpg",
+  "CRN-LED-CLS-240_BulbWarm001_Roughness_2k.jpg",
+  "CRN-LED-CLS-240_Plaster001_Color_2k.jpg",
+  "CRN-LED-CLS-240_Plaster001_NormalGL_2k.jpg",
+  "CRN-LED-CLS-240_Plaster001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/classic_bed.py, cornice_led_cove)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/architectural/CRN/CRN-LED-CLS-240/CRN-LED-CLS-240.blend",
+  "glb": "library/architectural/CRN/CRN-LED-CLS-240/CRN-LED-CLS-240.glb",
+  "web_glb": "library/architectural/CRN/CRN-LED-CLS-240/CRN-LED-CLS-240_web.glb",
+  "plan_svg": "library/architectural/CRN/CRN-LED-CLS-240/CRN-LED-CLS-240_plan.svg",
+  "ifc": "library/architectural/CRN/CRN-LED-CLS-240/CRN-LED-CLS-240.ifc",
+  "thumb": "library/architectural/CRN/CRN-LED-CLS-240/CRN-LED-CLS-240_thumb.png",
+  "textures": "library/architectural/CRN/CRN-LED-CLS-240/textures/"
+ },
+ "build_log": [
+  "   0.1s geometry ok dims=[2.4, 0.188, 0.181] faces=122 slots=['panel', 'bulb']",
+  "   0.1s seat height None",
+  "   0.6s blend + full glb ok, textures=6",
+  "   0.7s plan svg ok",
+  "   0.8s ifc ok",
+  "  95.5s thumbnail ok",
+  "  96.3s web glb 0.35 MB, tex 1024px q82, tris 208, draco=False"
+ ]
+}

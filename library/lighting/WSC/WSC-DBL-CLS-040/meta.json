@@ -1,0 +1,60 @@
+{
+ "code": "WSC-DBL-CLS-040",
+ "dims_m": [
+  0.4,
+  0.2205,
+  0.35
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "metal",
+  "candle",
+  "bulb",
+  "shade"
+ ],
+ "full_tris": 4732,
+ "web_tris": 4732,
+ "web_bytes": 818684,
+ "web_tex_px": 1024,
+ "web_draco": true,
+ "textures": [
+  "WSC-DBL-CLS-040_BulbWarm001_Color_2k.jpg",
+  "WSC-DBL-CLS-040_BulbWarm001_NormalGL_2k.jpg",
+  "WSC-DBL-CLS-040_BulbWarm001_Roughness_2k.jpg",
+  "WSC-DBL-CLS-040_Fabric066White_Color_2k.jpg",
+  "WSC-DBL-CLS-040_Fabric066White_NormalGL_2k.jpg",
+  "WSC-DBL-CLS-040_Fabric066White_Roughness_2k.jpg",
+  "WSC-DBL-CLS-040_Metal007Aged_Color_2k.jpg",
+  "WSC-DBL-CLS-040_Metal007Aged_Metalness_2k.jpg",
+  "WSC-DBL-CLS-040_Metal007Aged_NormalGL_2k.jpg",
+  "WSC-DBL-CLS-040_Metal007Aged_Roughness_2k.jpg",
+  "WSC-DBL-CLS-040_Porcelain001_Color_2k.jpg",
+  "WSC-DBL-CLS-040_Porcelain001_NormalGL_2k.jpg",
+  "WSC-DBL-CLS-040_Porcelain001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/classic_bed.py, sconce_double)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/lighting/WSC/WSC-DBL-CLS-040/WSC-DBL-CLS-040.blend",
+  "glb": "library/lighting/WSC/WSC-DBL-CLS-040/WSC-DBL-CLS-040.glb",
+  "web_glb": "library/lighting/WSC/WSC-DBL-CLS-040/WSC-DBL-CLS-040_web.glb",
+  "plan_svg": "library/lighting/WSC/WSC-DBL-CLS-040/WSC-DBL-CLS-040_plan.svg",
+  "ifc": "library/lighting/WSC/WSC-DBL-CLS-040/WSC-DBL-CLS-040.ifc",
+  "thumb": "library/lighting/WSC/WSC-DBL-CLS-040/WSC-DBL-CLS-040_thumb.png",
+  "textures": "library/lighting/WSC/WSC-DBL-CLS-040/textures/"
+ },
+ "build_log": [
+  "   0.1s geometry ok dims=[0.4, 0.2205, 0.35] faces=2680 slots=['metal', 'candle', 'bulb', 'shade']",
+  "   0.1s seat height None",
+  "   1.6s blend + full glb ok, textures=13",
+  "   2.9s plan svg ok",
+  "   3.1s ifc ok",
+  " 249.2s thumbnail ok",
+  " 254.0s web glb 0.82 MB, tex 1024px q80, tris 4732, draco=True"
+ ]
+}
