@@ -2512,5 +2512,209 @@
   "licence": "Owned (made for this library)",
   "licence_url": null,
   "status": "approved"
+ },
+ {
+  "code": "MAT-WOD-WOK-068",
+  "type": "wood",
+  "subtype": "oak veneer, white-oiled (Nordic white oil)",
+  "name_en": "White-oiled oak veneer, matt",
+  "name_ar": "قشرة بلوط بزيت أبيض، مطفي",
+  "base_colour_hex": "#ceb898",
+  "tintable": true,
+  "repeat_m": 0.8,
+  "texture_res": "2K",
+  "texture_files": [
+   "_sources/derived/Wood068WhiteOiled/2K/Wood068WhiteOiled_2K-JPG_Color.jpg",
+   "_sources/derived/Wood068WhiteOiled/2K/Wood068WhiteOiled_2K-JPG_Displacement.jpg",
+   "_sources/derived/Wood068WhiteOiled/2K/Wood068WhiteOiled_2K-JPG_NormalGL.jpg",
+   "_sources/derived/Wood068WhiteOiled/2K/Wood068WhiteOiled_2K-JPG_Roughness.jpg"
+  ],
+  "applies_to": [
+   "legs",
+   "frame",
+   "body",
+   "door",
+   "drawer",
+   "top",
+   "wood",
+   "panel",
+   "base"
+  ],
+  "price_sar_m2": 420,
+  "price_estimated": true,
+  "source": "ambientCG Wood068 (adjusted: re-toned from luminance to white-oiled oak sRGB (206,184,152), grain contrast x1.1 (Nordic white-oil finish))",
+  "source_url": "https://ambientcg.com/view?id=Wood068",
+  "licence": "CC0 1.0",
+  "licence_url": "https://docs.ambientcg.com/license/",
+  "status": "approved"
+ },
+ {
+  "code": "MAT-FAB-FOG-066",
+  "type": "fabric",
+  "subtype": "linen-look woven fabric",
+  "name_en": "Linen-look fabric, light fog grey",
+  "name_ar": "قماش بمظهر الكتان، رمادي فاتح ضبابي",
+  "base_colour_hex": "#bdbeb9",
+  "tintable": true,
+  "repeat_m": 0.3,
+  "texture_res": "2K",
+  "texture_files": [
+   "_sources/derived/Fabric066Fog/2K/Fabric066Fog_2K-JPG_AmbientOcclusion.jpg",
+   "_sources/derived/Fabric066Fog/2K/Fabric066Fog_2K-JPG_Color.jpg",
+   "_sources/derived/Fabric066Fog/2K/Fabric066Fog_2K-JPG_Displacement.jpg",
+   "_sources/derived/Fabric066Fog/2K/Fabric066Fog_2K-JPG_NormalGL.jpg",
+   "_sources/derived/Fabric066Fog/2K/Fabric066Fog_2K-JPG_Roughness.jpg"
+  ],
+  "applies_to": [
+   "fabric",
+   "cushion",
+   "shade",
+   "bedding"
+  ],
+  "price_sar_m2": 95,
+  "price_estimated": true,
+  "source": "ambientCG Fabric066 (adjusted: colour re-centred to light fog grey sRGB (190,190,186), contrast x0.7)",
+  "source_url": "https://ambientcg.com/view?id=Fabric066",
+  "licence": "CC0 1.0",
+  "licence_url": "https://docs.ambientcg.com/license/",
+  "status": "approved"
+ },
+ {
+  "code": "MAT-FEL-GRY-001",
+  "type": "fabric",
+  "subtype": "pressed wool felt (acoustic, 8-12 mm)",
+  "name_en": "Wool felt, grey melange",
+  "name_ar": "لباد صوف، رمادي مُبرقش",
+  "base_colour_hex": "#959593",
+  "tintable": false,
+  "repeat_m": 0.5,
+  "texture_res": "2K",
+  "texture_files": [
+   "_sources/owned/FeltGrey001/2K/FeltGrey001_2K-JPG_Color.jpg",
+   "_sources/owned/FeltGrey001/2K/FeltGrey001_2K-JPG_NormalGL.jpg",
+   "_sources/owned/FeltGrey001/2K/FeltGrey001_2K-JPG_Roughness.jpg"
+  ],
+  "applies_to": [
+   "fabric",
+   "panel",
+   "pad",
+   "seat"
+  ],
+  "price_sar_m2": 110,
+  "price_estimated": true,
+  "source": "Made for this library (tools/make_owned_textures.py, FeltGrey001)",
+  "source_url": null,
+  "licence": "Owned (made for this library)",
+  "licence_url": null,
+  "status": "approved"
+ },
+ {
+  "code": "MAT-FEL-CHR-001",
+  "type": "fabric",
+  "subtype": "pressed wool felt (acoustic, 8-12 mm)",
+  "name_en": "Wool felt, charcoal",
+  "name_ar": "لباد صوف، فحمي",
+  "base_colour_hex": "#454547",
+  "tintable": false,
+  "repeat_m": 0.5,
+  "texture_res": "2K",
+  "texture_files": [
+   "_sources/owned/FeltCharcoal001/2K/FeltCharcoal001_2K-JPG_Color.jpg",
+   "_sources/owned/FeltCharcoal001/2K/FeltCharcoal001_2K-JPG_NormalGL.jpg",
+   "_sources/owned/FeltCharcoal001/2K/FeltCharcoal001_2K-JPG_Roughness.jpg"
+  ],
+  "applies_to": [
+   "fabric",
+   "panel",
+   "pad",
+   "seat"
+  ],
+  "price_sar_m2": 110,
+  "price_estimated": true,
+  "source": "Made for this library (tools/make_owned_textures.py, FeltCharcoal001)",
+  "source_url": null,
+  "licence": "Owned (made for this library)",
+  "licence_url": null,
+  "status": "approved"
+ },
+ {
+  "code": "MAT-CRK-NAT-001",
+  "type": "cork",
+  "subtype": "agglomerated cork board",
+  "name_en": "Natural cork board",
+  "name_ar": "لوح فلين طبيعي",
+  "base_colour_hex": "#ac7d52",
+  "tintable": false,
+  "repeat_m": 0.3,
+  "texture_res": "2K",
+  "texture_files": [
+   "_sources/owned/Cork001/2K/Cork001_2K-JPG_Color.jpg",
+   "_sources/owned/Cork001/2K/Cork001_2K-JPG_NormalGL.jpg",
+   "_sources/owned/Cork001/2K/Cork001_2K-JPG_Roughness.jpg"
+  ],
+  "applies_to": [
+   "panel",
+   "pad",
+   "top"
+  ],
+  "price_sar_m2": 85,
+  "price_estimated": true,
+  "source": "Made for this library (tools/make_owned_textures.py, Cork001)",
+  "source_url": null,
+  "licence": "Owned (made for this library)",
+  "licence_url": null,
+  "status": "approved"
+ },
+ {
+  "code": "MAT-TEX-SCN-001",
+  "type": "textile",
+  "subtype": "hand-loomed wool flat-weave",
+  "name_en": "Scandinavian flat-weave wool rug design, ivory with charcoal, sage and sand diamonds (2.0 x 3.0 m)",
+  "name_ar": "تصميم سجادة صوف منسوجة مسطحة إسكندنافية، عاجي بمعينات فحمية ومريمية ورملية (2.0 × 3.0 م)",
+  "base_colour_hex": "#d0cabd",
+  "tintable": false,
+  "repeat_m": 3.0,
+  "texture_res": "2K",
+  "texture_files": [
+   "_sources/owned/ScandiRug001/2K/ScandiRug001_2K-JPG_Color.jpg",
+   "_sources/owned/ScandiRug001/2K/ScandiRug001_2K-JPG_NormalGL.jpg",
+   "_sources/owned/ScandiRug001/2K/ScandiRug001_2K-JPG_Roughness.jpg"
+  ],
+  "applies_to": [
+   "fabric"
+  ],
+  "price_sar_m2": 0,
+  "price_estimated": true,
+  "source": "Made for this library (tools/make_owned_textures.py, ScandiRug001)",
+  "source_url": null,
+  "licence": "Owned (made for this library)",
+  "licence_url": null,
+  "status": "approved"
+ },
+ {
+  "code": "MAT-ART-CUT-001",
+  "type": "art",
+  "subtype": "giclée print on paper",
+  "name_en": "Original print, Cut-paper shapes (50 x 70 cm)",
+  "name_ar": "لوحة أصلية مطبوعة، أشكال ورق مقصوص (50 × 70 سم)",
+  "base_colour_hex": "#c4c2b3",
+  "tintable": false,
+  "repeat_m": 0.7,
+  "texture_res": "2K",
+  "texture_files": [
+   "_sources/owned/CutPaperPrint001/2K/CutPaperPrint001_2K-JPG_Color.jpg",
+   "_sources/owned/CutPaperPrint001/2K/CutPaperPrint001_2K-JPG_NormalGL.jpg",
+   "_sources/owned/CutPaperPrint001/2K/CutPaperPrint001_2K-JPG_Roughness.jpg"
+  ],
+  "applies_to": [
+   "panel"
+  ],
+  "price_sar_m2": 0,
+  "price_estimated": true,
+  "source": "Made for this library (tools/make_owned_textures.py, CutPaperPrint001)",
+  "source_url": null,
+  "licence": "Owned (made for this library)",
+  "licence_url": null,
+  "status": "approved"
  }
 ]

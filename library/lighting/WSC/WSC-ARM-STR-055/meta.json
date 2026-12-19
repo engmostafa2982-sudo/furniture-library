@@ -1,0 +1,56 @@
+{
+ "code": "WSC-ARM-STR-055",
+ "dims_m": [
+  0.16,
+  0.639,
+  0.18
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "metal",
+  "wood",
+  "shade",
+  "bulb"
+ ],
+ "full_tris": 5324,
+ "web_tris": 5324,
+ "web_bytes": 625184,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "WSC-ARM-STR-055_BulbWarm001_Color_2k.jpg",
+  "WSC-ARM-STR-055_BulbWarm001_NormalGL_2k.jpg",
+  "WSC-ARM-STR-055_BulbWarm001_Roughness_2k.jpg",
+  "WSC-ARM-STR-055_PaintWhite001_Color_2k.jpg",
+  "WSC-ARM-STR-055_PaintWhite001_NormalGL_2k.jpg",
+  "WSC-ARM-STR-055_PaintWhite001_Roughness_2k.jpg",
+  "WSC-ARM-STR-055_Wood068WhiteOiled_Color_2k.jpg",
+  "WSC-ARM-STR-055_Wood068WhiteOiled_NormalGL_2k.jpg",
+  "WSC-ARM-STR-055_Wood068WhiteOiled_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/scandi_office.py, wall_swing_light)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/lighting/WSC/WSC-ARM-STR-055/WSC-ARM-STR-055.blend",
+  "glb": "library/lighting/WSC/WSC-ARM-STR-055/WSC-ARM-STR-055.glb",
+  "web_glb": "library/lighting/WSC/WSC-ARM-STR-055/WSC-ARM-STR-055_web.glb",
+  "plan_svg": "library/lighting/WSC/WSC-ARM-STR-055/WSC-ARM-STR-055_plan.svg",
+  "ifc": "library/lighting/WSC/WSC-ARM-STR-055/WSC-ARM-STR-055.ifc",
+  "thumb": "library/lighting/WSC/WSC-ARM-STR-055/WSC-ARM-STR-055_thumb.png",
+  "textures": "library/lighting/WSC/WSC-ARM-STR-055/textures/"
+ },
+ "build_log": [
+  "   0.2s geometry ok dims=[0.16, 0.639, 0.18] faces=2586 slots=['metal', 'wood', 'shade', 'bulb']",
+  "   0.2s seat height None",
+  "   1.0s blend + full glb ok, textures=9",
+  "   2.6s plan svg ok",
+  "   2.7s ifc ok",
+  " 219.4s thumbnail ok",
+  " 220.1s web glb 0.63 MB, tex 1024px q82, tris 5324, draco=False"
+ ]
+}

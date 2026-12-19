@@ -1,0 +1,52 @@
+{
+ "code": "PND-PLT-CRV-050",
+ "dims_m": [
+  0.5,
+  0.5,
+  0.8
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "metal",
+  "bulb",
+  "trim"
+ ],
+ "full_tris": 17648,
+ "web_tris": 17648,
+ "web_bytes": 813044,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "PND-PLT-CRV-050_BulbWarm001_Color_2k.jpg",
+  "PND-PLT-CRV-050_BulbWarm001_NormalGL_2k.jpg",
+  "PND-PLT-CRV-050_BulbWarm001_Roughness_2k.jpg",
+  "PND-PLT-CRV-050_PaintWhite001_Color_2k.jpg",
+  "PND-PLT-CRV-050_PaintWhite001_NormalGL_2k.jpg",
+  "PND-PLT-CRV-050_PaintWhite001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/scandi_office.py, pendant_plates)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/lighting/PND/PND-PLT-CRV-050/PND-PLT-CRV-050.blend",
+  "glb": "library/lighting/PND/PND-PLT-CRV-050/PND-PLT-CRV-050.glb",
+  "web_glb": "library/lighting/PND/PND-PLT-CRV-050/PND-PLT-CRV-050_web.glb",
+  "plan_svg": "library/lighting/PND/PND-PLT-CRV-050/PND-PLT-CRV-050_plan.svg",
+  "ifc": "library/lighting/PND/PND-PLT-CRV-050/PND-PLT-CRV-050.ifc",
+  "thumb": "library/lighting/PND/PND-PLT-CRV-050/PND-PLT-CRV-050_thumb.png",
+  "textures": "library/lighting/PND/PND-PLT-CRV-050/textures/"
+ },
+ "build_log": [
+  "   0.3s geometry ok dims=[0.5, 0.5, 0.8] faces=8876 slots=['metal', 'bulb', 'trim']",
+  "   0.3s seat height None",
+  "   0.7s blend + full glb ok, textures=6",
+  "   4.6s plan svg ok",
+  "   4.8s ifc ok",
+  " 207.5s thumbnail ok",
+  " 207.6s web glb 0.81 MB, tex 1024px q82, tris 17648, draco=False"
+ ]
+}

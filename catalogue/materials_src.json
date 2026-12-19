@@ -1913,5 +1913,158 @@
    0.4,
    0.55
   ]
+ },
+ "MAT-WOD-WOK-068": {
+  "type": "wood",
+  "subtype": "oak veneer, white-oiled (Nordic white oil)",
+  "name_en": "White-oiled oak veneer, matt",
+  "name_ar": "قشرة بلوط بزيت أبيض، مطفي",
+  "src_dir": "_sources/derived/Wood068WhiteOiled/2K",
+  "acg_id": "Wood068",
+  "res": "2K",
+  "repeat_m": 0.8,
+  "tintable": true,
+  "bsdf": {},
+  "applies_to": [
+   "legs",
+   "frame",
+   "body",
+   "door",
+   "drawer",
+   "top",
+   "wood",
+   "panel",
+   "base"
+  ],
+  "price_sar_m2": 420,
+  "price_est": true,
+  "derived": "Wood068WhiteOiled"
+ },
+ "MAT-FAB-FOG-066": {
+  "type": "fabric",
+  "subtype": "linen-look woven fabric",
+  "name_en": "Linen-look fabric, light fog grey",
+  "name_ar": "قماش بمظهر الكتان، رمادي فاتح ضبابي",
+  "src_dir": "_sources/derived/Fabric066Fog/2K",
+  "acg_id": "Fabric066",
+  "res": "2K",
+  "repeat_m": 0.3,
+  "tintable": true,
+  "bsdf": {},
+  "applies_to": [
+   "fabric",
+   "cushion",
+   "shade",
+   "bedding"
+  ],
+  "price_sar_m2": 95,
+  "price_est": true,
+  "derived": "Fabric066Fog"
+ },
+ "MAT-FEL-GRY-001": {
+  "type": "fabric",
+  "subtype": "pressed wool felt (acoustic, 8-12 mm)",
+  "name_en": "Wool felt, grey melange",
+  "name_ar": "لباد صوف، رمادي مُبرقش",
+  "src_dir": "_sources/owned/FeltGrey001/2K",
+  "acg_id": null,
+  "owned_id": "FeltGrey001",
+  "res": "2K",
+  "repeat_m": 0.5,
+  "tintable": false,
+  "bsdf": {},
+  "applies_to": [
+   "fabric",
+   "panel",
+   "pad",
+   "seat"
+  ],
+  "price_sar_m2": 110,
+  "price_est": true
+ },
+ "MAT-FEL-CHR-001": {
+  "type": "fabric",
+  "subtype": "pressed wool felt (acoustic, 8-12 mm)",
+  "name_en": "Wool felt, charcoal",
+  "name_ar": "لباد صوف، فحمي",
+  "src_dir": "_sources/owned/FeltCharcoal001/2K",
+  "acg_id": null,
+  "owned_id": "FeltCharcoal001",
+  "res": "2K",
+  "repeat_m": 0.5,
+  "tintable": false,
+  "bsdf": {},
+  "applies_to": [
+   "fabric",
+   "panel",
+   "pad",
+   "seat"
+  ],
+  "price_sar_m2": 110,
+  "price_est": true
+ },
+ "MAT-CRK-NAT-001": {
+  "type": "cork",
+  "subtype": "agglomerated cork board",
+  "name_en": "Natural cork board",
+  "name_ar": "لوح فلين طبيعي",
+  "src_dir": "_sources/owned/Cork001/2K",
+  "acg_id": null,
+  "owned_id": "Cork001",
+  "res": "2K",
+  "repeat_m": 0.3,
+  "tintable": false,
+  "bsdf": {},
+  "applies_to": [
+   "panel",
+   "pad",
+   "top"
+  ],
+  "price_sar_m2": 85,
+  "price_est": true
+ },
+ "MAT-TEX-SCN-001": {
+  "type": "textile",
+  "subtype": "hand-loomed wool flat-weave",
+  "name_en": "Scandinavian flat-weave wool rug design, ivory with charcoal, sage and sand diamonds (2.0 x 3.0 m)",
+  "name_ar": "تصميم سجادة صوف منسوجة مسطحة إسكندنافية، عاجي بمعينات فحمية ومريمية ورملية (2.0 × 3.0 م)",
+  "src_dir": "_sources/owned/ScandiRug001/2K",
+  "acg_id": null,
+  "owned_id": "ScandiRug001",
+  "res": "2K",
+  "repeat_m": 3.0,
+  "tintable": false,
+  "bsdf": {},
+  "applies_to": [
+   "fabric"
+  ],
+  "price_sar_m2": 0,
+  "price_est": true,
+  "repeat_xy": [
+   2.0,
+   3.0
+  ]
+ },
+ "MAT-ART-CUT-001": {
+  "type": "art",
+  "subtype": "giclée print on paper",
+  "name_en": "Original print, Cut-paper shapes (50 x 70 cm)",
+  "name_ar": "لوحة أصلية مطبوعة، أشكال ورق مقصوص (50 × 70 سم)",
+  "src_dir": "_sources/owned/CutPaperPrint001/2K",
+  "acg_id": null,
+  "owned_id": "CutPaperPrint001",
+  "res": "2K",
+  "repeat_m": 0.7,
+  "tintable": false,
+  "bsdf": {},
+  "applies_to": [
+   "panel"
+  ],
+  "price_sar_m2": 0,
+  "price_est": true,
+  "repeat_xy": [
+   0.5,
+   0.7
+  ]
  }
 }

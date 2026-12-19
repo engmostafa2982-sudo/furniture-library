@@ -1,0 +1,52 @@
+{
+ "code": "DSK-LSH-STR-160",
+ "dims_m": [
+  1.6,
+  1.5,
+  0.75
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "top",
+  "body",
+  "legs"
+ ],
+ "full_tris": 952,
+ "web_tris": 952,
+ "web_bytes": 489964,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "DSK-LSH-STR-160_PaintWhite001_Color_2k.jpg",
+  "DSK-LSH-STR-160_PaintWhite001_NormalGL_2k.jpg",
+  "DSK-LSH-STR-160_PaintWhite001_Roughness_2k.jpg",
+  "DSK-LSH-STR-160_Wood068WhiteOiled_Color_2k.jpg",
+  "DSK-LSH-STR-160_Wood068WhiteOiled_NormalGL_2k.jpg",
+  "DSK-LSH-STR-160_Wood068WhiteOiled_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/scandi_office.py, desk_l_shape)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/DSK/DSK-LSH-STR-160/DSK-LSH-STR-160.blend",
+  "glb": "library/furniture/DSK/DSK-LSH-STR-160/DSK-LSH-STR-160.glb",
+  "web_glb": "library/furniture/DSK/DSK-LSH-STR-160/DSK-LSH-STR-160_web.glb",
+  "plan_svg": "library/furniture/DSK/DSK-LSH-STR-160/DSK-LSH-STR-160_plan.svg",
+  "ifc": "library/furniture/DSK/DSK-LSH-STR-160/DSK-LSH-STR-160.ifc",
+  "thumb": "library/furniture/DSK/DSK-LSH-STR-160/DSK-LSH-STR-160_thumb.png",
+  "textures": "library/furniture/DSK/DSK-LSH-STR-160/textures/"
+ },
+ "build_log": [
+  "   0.1s geometry ok dims=[1.6, 1.5, 0.75] faces=508 slots=['top', 'body', 'legs']",
+  "   0.1s seat height None",
+  "   1.5s blend + full glb ok, textures=6",
+  "   1.9s plan svg ok",
+  "   2.2s ifc ok",
+  " 280.8s thumbnail ok",
+  " 282.1s web glb 0.49 MB, tex 1024px q82, tris 952, draco=False"
+ ]
+}

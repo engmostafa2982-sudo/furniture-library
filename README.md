@@ -41,6 +41,7 @@ python3 -I tools/make_viewer.py .                                     # index.ht
 * Batch 10: living room, warm contemporary (40 items). Report: `reports/batch_10/REPORT.md`
 * Batch 11: bedroom, bohemian (40 items). Report: `reports/batch_11/REPORT.md`
 * Batch 12: master bedroom, modern classic (40 items). Report: `reports/batch_12/REPORT.md`
+* Batch 13: home office, Scandinavian (40 items). Report: `reports/batch_13/REPORT.md`
 
 ## Where the files are
 

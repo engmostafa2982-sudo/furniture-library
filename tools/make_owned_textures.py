@@ -902,3 +902,100 @@ col = col * (1 - 0.85 * ink[..., None]) + INK * 0.85 * ink[..., None]
 col = col * (1 + 0.015 * g[..., None] - 0.012 * np.clip(fox, 0, None)[..., None])
 save("BotanicalPrint001", {"Color": col, "NormalGL": normal_from(0.08 * g, 1.0), "Roughness": np.full((H, W), 0.86 * 255)},
      {"dimX_cm": 40, "dimY_cm": 55, "desc": "original print: botanical study of a leafy branch, sepia ink line with a sage wash on cream etching paper, plate mark, 400 x 550 mm"})
+
+# ================================================================ batch 13 (home office, Scandinavian)
+def _tile_noise(r_, n, sigma):
+    """Periodic (tiling) smooth noise, unit std, feature size ~sigma px."""
+    k = np.exp(-((np.minimum(np.arange(n), n - np.arange(n)) / sigma) ** 2))
+    a = _fft_conv(r_.normal(0, 1, (n, n)), np.outer(k, k))
+    return a / a.std()
+
+
+def felt(name, rgb, seed, desc):
+    """Pressed wool felt: cloudy fibre density, fine hair speckle, fully matt. Tiles at 0.5 m."""
+    r_ = np.random.default_rng(seed); n = 1024
+    cloud = _tile_noise(r_, n, 18); mid = _tile_noise(r_, n, 4); fine = r_.normal(0, 1, (n, n))
+    hair = np.zeros((n, n))
+    for _ in range(9000):                                                   # short surface fibres
+        x0, y0 = r_.integers(0, n, 2); a = r_.uniform(0, np.pi); L = r_.integers(6, 18)
+        for s in range(L):
+            hair[int(y0 + s * np.sin(a)) % n, int(x0 + s * np.cos(a)) % n] += 1
+    hair = _fft_conv(hair, np.outer(*(2 * [np.exp(-((np.minimum(np.arange(n), n - np.arange(n)) / 0.8) ** 2))])))
+    hair = (hair - hair.mean()) / hair.std()
+    col = np.zeros((n, n, 3)) + np.array(rgb) * (1 + 0.035 * cloud[..., None] + 0.025 * mid[..., None] + 0.03 * np.clip(hair, -2, 3)[..., None] + 0.015 * fine[..., None])
+    save(name, {"Color": col, "NormalGL": normal_from(0.6 * mid + 0.35 * hair + 0.2 * cloud, 0.5),
+                "Roughness": (0.95 + 0.02 * fine.clip(-1, 1)) * 255},
+         {"dimX_cm": 50, "dimY_cm": 50, "desc": desc})
+
+
+felt("FeltGrey001", (150, 150, 148), 131, "pressed wool felt, mid grey melange, 0.5 m tile")
+felt("FeltCharcoal001", (70, 70, 72), 132, "pressed wool felt, charcoal, 0.5 m tile")
+
+# ---------------------------------------------------------------- natural cork, 0.3 m tile (1 px = 0.3 mm)
+r_ = np.random.default_rng(133); n = 1024
+gran = np.zeros((n, n)); tone = np.zeros((n, n))
+cy_, cx_ = r_.integers(0, n, (2, 2600)); rad = r_.uniform(5, 16, 2600); tv = r_.normal(0, 1, 2600)
+yy, xx = np.mgrid[0:n, 0:n]
+for y0, x0, rr, t_ in zip(cy_, cx_, rad, tv):                                # agglomerated granules
+    ys = slice(max(y0 - 17, 0), min(y0 + 17, n)); xs = slice(max(x0 - 17, 0), min(x0 + 17, n))
+    d = np.hypot(yy[ys, xs] - y0, xx[ys, xs] - x0) / rr
+    m = d < 1
+    gran[ys, xs][m] = np.maximum(gran[ys, xs][m], 1 - d[m] ** 2); tone[ys, xs][m] = t_
+pores = (r_.random((n, n)) < 0.004).astype(float); pores = _fft_conv(pores, np.outer(*(2 * [np.exp(-((np.minimum(np.arange(n), n - np.arange(n)) / 1.4) ** 2))])))
+pores /= pores.max()
+CORK = np.array((176, 128, 84))
+col = np.zeros((n, n, 3)) + CORK * (1 + 0.10 * tone[..., None] + 0.08 * (gran[..., None] - 0.5)) * (1 - 0.55 * pores[..., None])
+save("Cork001", {"Color": col, "NormalGL": normal_from(0.8 * gran - 1.2 * pores, 0.7), "Roughness": (0.82 + 0.06 * pores) * 255},
+     {"dimX_cm": 30, "dimY_cm": 30, "desc": "agglomerated natural cork board, 0.3 m tile"})
+
+# ---------------------------------------------------------------- Scandinavian flat-weave rug 2.0 x 3.0 m (1 px = 2 mm)
+r_ = np.random.default_rng(134)
+W, H = 1000, 1500
+yy, xx = np.mgrid[0:H, 0:W]
+IVR, CHA, SGE, SND = (np.array(c, float) for c in ((228, 222, 208), (64, 64, 66), (150, 162, 140), (204, 184, 150)))
+col = np.zeros((H, W, 3)) + IVR
+dist = np.minimum(np.minimum(xx, W - 1 - xx), np.minimum(yy, H - 1 - yy))
+# woven field: rows of stepped (pixel-stair) diamonds outlined in charcoal, every second row with a sage core
+cell = 100; sx, sy = (xx - 50) % cell - cell / 2, (yy - 50) % (cell * 1.3) - cell * 0.65
+step = 6
+dd = np.abs(np.floor(sx / step)) * step / 50.0 + np.abs(np.floor(sy / step)) * step / 65.0
+row = ((yy - 50) // (cell * 1.3)).astype(int)
+inner = (dist > 110)
+col[inner & (np.abs(dd - 0.80) < 0.06)] = CHA
+col[inner & (dd < 0.32) & (row % 2 == 0)] = SGE
+col[inner & (dd < 0.32) & (row % 2 == 1)] = SND
+# border: plain ivory band framed by two charcoal lines, short weft stripes at both ends
+col[((dist >= 60) & (dist < 68)) | ((dist >= 96) & (dist < 102))] = CHA
+ends = (np.minimum(yy, H - 1 - yy) < 40) & ((np.minimum(yy, H - 1 - yy) // 8) % 2 == 0)
+col[ends] = SND
+# weave: weft-faced plain weave, 3 mm picks along y; slight hand-loomed irregularity
+pick = np.sin(yy * np.pi / 1.5 + 0.4 * np.sin(xx / 23.0)) * 0.5 + 0.5
+warp = np.sin(xx * np.pi / 2.5) * 0.5 + 0.5
+irr = np.asarray(Image.fromarray(r_.normal(0, 1, (H // 25 + 2, 8)).astype(np.float32), mode="F").resize((W, H), Image.BICUBIC))
+fib = r_.normal(0, 1, (H, W))
+col = col * (1 + 0.05 * (pick[..., None] - 0.5) + 0.02 * irr[..., None] + 0.02 * fib.clip(-2, 2)[..., None])
+save("ScandiRug001", {"Color": col, "NormalGL": normal_from(0.9 * pick + 0.25 * warp + 0.1 * fib, 0.9), "Roughness": (0.92 + 0.03 * fib.clip(-1, 1)) * 255},
+     {"dimX_cm": 200, "dimY_cm": 300, "desc": "original Scandinavian flat-weave rug design: ivory wool with rows of stepped charcoal-outlined diamonds with alternating sage and sand cores, double-line border and striped ends; hand-loomed wool, 2.0 x 3.0 m, mapped once"})
+
+# ---------------------------------------------------------------- cut-paper shapes print 500 x 700 mm (1 px = 0.5 mm)
+r_ = np.random.default_rng(135)
+W, H = 1000, 1400
+yy, xx = np.mgrid[0:H, 0:W].astype(float); yy = H - 1 - yy
+col = np.zeros((H, W, 3)) + np.array((236, 230, 218))
+shadow = np.zeros((H, W))
+def _shape(mask, c):
+    global col
+    sh = np.roll(np.roll(mask, 6, 0), -4, 1) & ~mask                         # cut-paper drop shadow
+    shadow[sh] = 1
+    col[mask] = c
+arch_ = ((np.abs(xx - 380) < 230) & (yy < 760) & (yy > 180)) | ((np.hypot(xx - 380, yy - 760) < 230) & (yy >= 760))
+_shape(arch_, (150, 162, 140))                                              # sage arch
+_shape(np.hypot(xx - 650, yy - 1010) < 150, (214, 172, 104))               # ochre sun
+leaf_u = (xx - 640) / 150.0; leaf_v = (yy - 470) / 300.0
+_shape((leaf_u ** 2 / np.clip(1 - leaf_v ** 2, 1e-3, None) < 0.35) & (np.abs(leaf_v) < 1), (58, 74, 92))   # ink-blue leaf
+_shape((np.abs(yy - 175) < 10) & (xx > 140) & (xx < 860), (64, 64, 66))   # charcoal ground line
+shadow = _blur(shadow, 3)
+g = paper(H, W, 136)
+col = col * (1 - 0.18 * shadow[..., None]) * (1 + 0.012 * g[..., None])
+save("CutPaperPrint001", {"Color": col, "NormalGL": normal_from(0.08 * g, 1.0), "Roughness": np.full((H, W), 0.85 * 255)},
+     {"dimX_cm": 50, "dimY_cm": 70, "desc": "original print: cut-paper shapes, a sage arch, ochre sun and ink-blue leaf over a charcoal ground line on warm white, 500 x 700 mm"})

@@ -1,0 +1,55 @@
+{
+ "code": "TLP-MSH-CRV-032",
+ "dims_m": [
+  0.304,
+  0.304,
+  0.3199
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "base",
+  "glass",
+  "bulb"
+ ],
+ "full_tris": 11656,
+ "web_tris": 11656,
+ "web_bytes": 552704,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "TLP-MSH-CRV-032_BulbWarm001_Color_2k.jpg",
+  "TLP-MSH-CRV-032_BulbWarm001_NormalGL_2k.jpg",
+  "TLP-MSH-CRV-032_BulbWarm001_Roughness_2k.jpg",
+  "TLP-MSH-CRV-032_GlassOpal001_Color_2k.jpg",
+  "TLP-MSH-CRV-032_GlassOpal001_NormalGL_2k.jpg",
+  "TLP-MSH-CRV-032_GlassOpal001_Roughness_2k.jpg",
+  "TLP-MSH-CRV-032_Wood068WhiteOiled_Color_2k.jpg",
+  "TLP-MSH-CRV-032_Wood068WhiteOiled_NormalGL_2k.jpg",
+  "TLP-MSH-CRV-032_Wood068WhiteOiled_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/scandi_office.py, lamp_mushroom_opal)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/lighting/TLP/TLP-MSH-CRV-032/TLP-MSH-CRV-032.blend",
+  "glb": "library/lighting/TLP/TLP-MSH-CRV-032/TLP-MSH-CRV-032.glb",
+  "web_glb": "library/lighting/TLP/TLP-MSH-CRV-032/TLP-MSH-CRV-032_web.glb",
+  "plan_svg": "library/lighting/TLP/TLP-MSH-CRV-032/TLP-MSH-CRV-032_plan.svg",
+  "ifc": "library/lighting/TLP/TLP-MSH-CRV-032/TLP-MSH-CRV-032.ifc",
+  "thumb": "library/lighting/TLP/TLP-MSH-CRV-032/TLP-MSH-CRV-032_thumb.png",
+  "textures": "library/lighting/TLP/TLP-MSH-CRV-032/textures/"
+ },
+ "build_log": [
+  "   0.1s geometry ok dims=[0.304, 0.304, 0.3199] faces=5748 slots=['base', 'glass', 'bulb']",
+  "   0.1s seat height None",
+  "   0.6s blend + full glb ok, textures=9",
+  "   4.0s plan svg ok",
+  "   4.3s ifc ok",
+  " 368.8s thumbnail ok",
+  " 369.6s web glb 0.55 MB, tex 1024px q82, tris 11656, draco=False"
+ ]
+}

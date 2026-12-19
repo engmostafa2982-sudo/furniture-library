@@ -1,0 +1,51 @@
+{
+ "code": "DEC-MAG-STR-030",
+ "dims_m": [
+  0.286,
+  0.25,
+  0.31
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "fabric",
+  "paper"
+ ],
+ "full_tris": 2160,
+ "web_tris": 2160,
+ "web_bytes": 209648,
+ "web_tex_px": 512,
+ "web_draco": false,
+ "textures": [
+  "DEC-MAG-STR-030_FeltGrey001_Color_2k.jpg",
+  "DEC-MAG-STR-030_FeltGrey001_NormalGL_2k.jpg",
+  "DEC-MAG-STR-030_FeltGrey001_Roughness_2k.jpg",
+  "DEC-MAG-STR-030_RicePaper001_Color_2k.jpg",
+  "DEC-MAG-STR-030_RicePaper001_NormalGL_2k.jpg",
+  "DEC-MAG-STR-030_RicePaper001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/scandi_office.py, magazine_files)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/decor/DEC/DEC-MAG-STR-030/DEC-MAG-STR-030.blend",
+  "glb": "library/decor/DEC/DEC-MAG-STR-030/DEC-MAG-STR-030.glb",
+  "web_glb": "library/decor/DEC/DEC-MAG-STR-030/DEC-MAG-STR-030_web.glb",
+  "plan_svg": "library/decor/DEC/DEC-MAG-STR-030/DEC-MAG-STR-030_plan.svg",
+  "ifc": "library/decor/DEC/DEC-MAG-STR-030/DEC-MAG-STR-030.ifc",
+  "thumb": "library/decor/DEC/DEC-MAG-STR-030/DEC-MAG-STR-030_thumb.png",
+  "textures": "library/decor/DEC/DEC-MAG-STR-030/textures/"
+ },
+ "build_log": [
+  "   0.1s geometry ok dims=[0.286, 0.25, 0.31] faces=1098 slots=['fabric', 'paper']",
+  "   0.1s seat height None",
+  "   0.4s blend + full glb ok, textures=6",
+  "   1.4s plan svg ok",
+  "   1.5s ifc ok",
+  " 521.2s thumbnail ok",
+  " 522.0s web glb 0.21 MB, tex 512px q75, tris 2160, draco=False"
+ ]
+}

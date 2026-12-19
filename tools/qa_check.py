@@ -99,7 +99,7 @@ RANGES = {"SOF": ((1.2, 3.8), (0.6, 1.8), (0.6, 1.1), (0.36, 0.50)),
           "DCH": ((0.40, 0.70), (0.45, 0.70), (0.72, 1.05), (0.43, 0.50)),
           "SBD": ((1.20, 2.40), (0.38, 0.55), (0.65, 0.95), None),
           "CAB": ((0.60, 1.60), (0.35, 0.65), (1.10, 2.20), None),
-          "DSK": ((1.00, 2.20), (0.55, 0.95), (0.55, 0.78), None),          # 0.55-0.65 kids' desks
+          "DSK": ((1.00, 2.20), (0.55, 1.60), (0.55, 0.78), None),          # 0.55-0.65 kids' desks; depth up to 1.6 m for L-shaped corner desks
           "PED": ((0.35, 0.50), (0.45, 0.65), (0.50, 0.75), None),
           "CRD": ((1.00, 2.20), (0.35, 0.55), (0.55, 0.85), None),
           "OCH": ((0.55, 0.80), (0.55, 0.80), (0.85, 1.35), (0.42, 0.55)),
@@ -128,7 +128,11 @@ RANGES = {"SOF": ((1.2, 3.8), (0.6, 1.8), (0.6, 1.1), (0.36, 0.50)),
           # batch 08: modern master bedroom
           "NSW": ((0.35, 0.70), (0.25, 0.45), (0.12, 0.30), None),          # wall-hung bedside unit (geometry only)
           # batch 12: modern classic bedroom
-          "CHL": ((1.40, 2.00), (0.55, 0.90), (0.70, 1.00), (0.38, 0.48))}  # chaise longue
+          "CHL": ((1.40, 2.00), (0.55, 0.90), (0.70, 1.00), (0.38, 0.48)),  # chaise longue
+          # batch 13: home office, Scandinavian
+          "DKW": ((0.60, 1.20), (0.15, 0.70), (0.50, 1.20), None),          # wall-hung fold-down desk, shown open (geometry only)
+          "SCD": ((0.70, 1.20), (0.45, 0.65), (0.90, 1.70), None),          # secretary desk with hutch
+          "JNR": ((1.80, 3.60), (0.45, 0.70), (2.10, 2.80), None)}          # built-in desk / storage wall
 R["review_flags"] = []
 if TYPE in RANGES:
     rg = RANGES[TYPE]; d3 = mx - mn
@@ -140,7 +144,7 @@ if TYPE in RANGES:
 ctr = (mn + mx) / 2
 check("origin_footprint_centre_on_floor", abs(ctr[0]) < 0.003 and abs(ctr[1]) < 0.003 and abs(mn[2]) < 0.002,
       f"centre_xy={np.round(ctr[:2],4)} min_z={mn[2]:.4f}")
-check("z_up_positive", mn[2] > -0.002 and mx[2] > (0.003 if TYPE in ("RUG", "TRN") else 0.02),  # rugs and plates are flat
+check("z_up_positive", mn[2] > -0.002 and mx[2] > (0.003 if TYPE in ("RUG", "TRN", "PAD") else 0.02),  # rugs, plates and desk mats are flat
       f"z range {mn[2]:.3f}..{mx[2]:.3f}")
 if TYPE in BACKED:
     top = v[v[:, 2] > mn[2] + 0.75 * (mx[2] - mn[2])]

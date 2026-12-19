@@ -1,0 +1,52 @@
+{
+ "code": "SHF-PEG-STR-090",
+ "dims_m": [
+  0.9,
+  0.158,
+  0.6
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "panel",
+  "wood"
+ ],
+ "full_tris": 40212,
+ "web_tris": 40212,
+ "web_bytes": 791020,
+ "web_tex_px": 1024,
+ "web_draco": true,
+ "textures": [
+  "SHF-PEG-STR-090_Wood049_Color_2k.jpg",
+  "SHF-PEG-STR-090_Wood049_NormalGL_2k.jpg",
+  "SHF-PEG-STR-090_Wood049_Roughness_2k.jpg",
+  "SHF-PEG-STR-090_Wood068WhiteOiled_Color_2k.jpg",
+  "SHF-PEG-STR-090_Wood068WhiteOiled_NormalGL_2k.jpg",
+  "SHF-PEG-STR-090_Wood068WhiteOiled_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/scandi_office.py, pegboard_wall)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/SHF/SHF-PEG-STR-090/SHF-PEG-STR-090.blend",
+  "glb": "library/furniture/SHF/SHF-PEG-STR-090/SHF-PEG-STR-090.glb",
+  "web_glb": "library/furniture/SHF/SHF-PEG-STR-090/SHF-PEG-STR-090_web.glb",
+  "plan_svg": "library/furniture/SHF/SHF-PEG-STR-090/SHF-PEG-STR-090_plan.svg",
+  "ifc": "library/furniture/SHF/SHF-PEG-STR-090/SHF-PEG-STR-090.ifc",
+  "thumb": "library/furniture/SHF/SHF-PEG-STR-090/SHF-PEG-STR-090_thumb.png",
+  "textures": "library/furniture/SHF/SHF-PEG-STR-090/textures/"
+ },
+ "build_log": [
+  "cleanup: 2 degenerate faces dissolved",
+  "   0.5s geometry ok dims=[0.9, 0.158, 0.6] faces=25466 slots=['panel', 'wood']",
+  "   0.5s seat height None",
+  "   1.9s blend + full glb ok, textures=6",
+  "   8.2s plan svg ok",
+  "   8.4s ifc ok",
+  " 343.0s thumbnail ok",
+  " 346.2s web glb 0.79 MB, tex 1024px q80, tris 40212, draco=True"
+ ]
+}

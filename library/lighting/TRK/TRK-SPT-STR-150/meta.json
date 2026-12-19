@@ -1,0 +1,51 @@
+{
+ "code": "TRK-SPT-STR-150",
+ "dims_m": [
+  1.516,
+  0.1022,
+  0.1631
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "metal",
+  "glass"
+ ],
+ "full_tris": 3060,
+ "web_tris": 3060,
+ "web_bytes": 386700,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "TRK-SPT-STR-150_GlassOpal001_Color_2k.jpg",
+  "TRK-SPT-STR-150_GlassOpal001_NormalGL_2k.jpg",
+  "TRK-SPT-STR-150_GlassOpal001_Roughness_2k.jpg",
+  "TRK-SPT-STR-150_PaintWhite001_Color_2k.jpg",
+  "TRK-SPT-STR-150_PaintWhite001_NormalGL_2k.jpg",
+  "TRK-SPT-STR-150_PaintWhite001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/scandi_office.py, track_spots)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/lighting/TRK/TRK-SPT-STR-150/TRK-SPT-STR-150.blend",
+  "glb": "library/lighting/TRK/TRK-SPT-STR-150/TRK-SPT-STR-150.glb",
+  "web_glb": "library/lighting/TRK/TRK-SPT-STR-150/TRK-SPT-STR-150_web.glb",
+  "plan_svg": "library/lighting/TRK/TRK-SPT-STR-150/TRK-SPT-STR-150_plan.svg",
+  "ifc": "library/lighting/TRK/TRK-SPT-STR-150/TRK-SPT-STR-150.ifc",
+  "thumb": "library/lighting/TRK/TRK-SPT-STR-150/TRK-SPT-STR-150_thumb.png",
+  "textures": "library/lighting/TRK/TRK-SPT-STR-150/textures/"
+ },
+ "build_log": [
+  "   0.2s geometry ok dims=[1.516, 0.1022, 0.1631] faces=1242 slots=['metal', 'glass']",
+  "   0.2s seat height None",
+  "   0.4s blend + full glb ok, textures=6",
+  "   1.5s plan svg ok",
+  "   1.6s ifc ok",
+  " 182.6s thumbnail ok",
+  " 182.7s web glb 0.39 MB, tex 1024px q82, tris 3060, draco=False"
+ ]
+}

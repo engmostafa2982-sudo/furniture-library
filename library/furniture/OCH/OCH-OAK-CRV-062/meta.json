@@ -1,0 +1,59 @@
+{
+ "code": "OCH-OAK-CRV-062",
+ "dims_m": [
+  0.5756,
+  0.6221,
+  0.9452
+ ],
+ "seat_height_m": 0.47,
+ "slots": [
+  "metal",
+  "trim",
+  "wood",
+  "seat"
+ ],
+ "full_tris": 44896,
+ "web_tris": 24000,
+ "web_bytes": 988472,
+ "web_tex_px": 512,
+ "web_draco": false,
+ "textures": [
+  "OCH-OAK-CRV-062_Fabric066Fog_Color_2k.jpg",
+  "OCH-OAK-CRV-062_Fabric066Fog_NormalGL_2k.jpg",
+  "OCH-OAK-CRV-062_Fabric066Fog_Roughness_2k.jpg",
+  "OCH-OAK-CRV-062_PaintBlack001_Color_2k.jpg",
+  "OCH-OAK-CRV-062_PaintBlack001_NormalGL_2k.jpg",
+  "OCH-OAK-CRV-062_PaintBlack001_Roughness_2k.jpg",
+  "OCH-OAK-CRV-062_PaintWhite001_Color_2k.jpg",
+  "OCH-OAK-CRV-062_PaintWhite001_NormalGL_2k.jpg",
+  "OCH-OAK-CRV-062_PaintWhite001_Roughness_2k.jpg",
+  "OCH-OAK-CRV-062_Wood068WhiteOiled_Color_2k.jpg",
+  "OCH-OAK-CRV-062_Wood068WhiteOiled_NormalGL_2k.jpg",
+  "OCH-OAK-CRV-062_Wood068WhiteOiled_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/scandi_office.py, task_chair_oak)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/OCH/OCH-OAK-CRV-062/OCH-OAK-CRV-062.blend",
+  "glb": "library/furniture/OCH/OCH-OAK-CRV-062/OCH-OAK-CRV-062.glb",
+  "web_glb": "library/furniture/OCH/OCH-OAK-CRV-062/OCH-OAK-CRV-062_web.glb",
+  "plan_svg": "library/furniture/OCH/OCH-OAK-CRV-062/OCH-OAK-CRV-062_plan.svg",
+  "ifc": "library/furniture/OCH/OCH-OAK-CRV-062/OCH-OAK-CRV-062.ifc",
+  "thumb": "library/furniture/OCH/OCH-OAK-CRV-062/OCH-OAK-CRV-062_thumb.png",
+  "textures": "library/furniture/OCH/OCH-OAK-CRV-062/textures/"
+ },
+ "build_log": [
+  "   0.6s geometry ok dims=[0.5756, 0.6221, 0.9452] faces=23044 slots=['metal', 'trim', 'wood', 'seat']",
+  "   0.6s seat height 0.47",
+  "   2.0s blend + full glb ok, textures=12",
+  "  10.1s plan svg ok",
+  "  10.3s ifc ok",
+  " 289.0s thumbnail ok",
+  " 294.1s web glb 0.99 MB, tex 512px q75, tris 24000, draco=False"
+ ]
+}

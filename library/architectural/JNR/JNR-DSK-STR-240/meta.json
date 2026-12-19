@@ -1,0 +1,56 @@
+{
+ "code": "JNR-DSK-STR-240",
+ "dims_m": [
+  2.4,
+  0.6,
+  2.4
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "body",
+  "door",
+  "top",
+  "handle"
+ ],
+ "full_tris": 1964,
+ "web_tris": 1964,
+ "web_bytes": 732256,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "JNR-DSK-STR-240_PaintBlack001_Color_2k.jpg",
+  "JNR-DSK-STR-240_PaintBlack001_NormalGL_2k.jpg",
+  "JNR-DSK-STR-240_PaintBlack001_Roughness_2k.jpg",
+  "JNR-DSK-STR-240_PaintWhite001_Color_2k.jpg",
+  "JNR-DSK-STR-240_PaintWhite001_NormalGL_2k.jpg",
+  "JNR-DSK-STR-240_PaintWhite001_Roughness_2k.jpg",
+  "JNR-DSK-STR-240_Wood068WhiteOiled_Color_2k.jpg",
+  "JNR-DSK-STR-240_Wood068WhiteOiled_NormalGL_2k.jpg",
+  "JNR-DSK-STR-240_Wood068WhiteOiled_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/scandi_office.py, builtin_desk_wall)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/architectural/JNR/JNR-DSK-STR-240/JNR-DSK-STR-240.blend",
+  "glb": "library/architectural/JNR/JNR-DSK-STR-240/JNR-DSK-STR-240.glb",
+  "web_glb": "library/architectural/JNR/JNR-DSK-STR-240/JNR-DSK-STR-240_web.glb",
+  "plan_svg": "library/architectural/JNR/JNR-DSK-STR-240/JNR-DSK-STR-240_plan.svg",
+  "ifc": "library/architectural/JNR/JNR-DSK-STR-240/JNR-DSK-STR-240.ifc",
+  "thumb": "library/architectural/JNR/JNR-DSK-STR-240/JNR-DSK-STR-240_thumb.png",
+  "textures": "library/architectural/JNR/JNR-DSK-STR-240/textures/"
+ },
+ "build_log": [
+  "   0.1s geometry ok dims=[2.4, 0.6, 2.4] faces=1118 slots=['body', 'door', 'top', 'handle']",
+  "   0.1s seat height None",
+  "   1.0s blend + full glb ok, textures=9",
+  "   1.6s plan svg ok",
+  "   1.8s ifc ok",
+  " 245.3s thumbnail ok",
+  " 246.1s web glb 0.73 MB, tex 1024px q82, tris 1964, draco=False"
+ ]
+}

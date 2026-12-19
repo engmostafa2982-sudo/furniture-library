@@ -1,0 +1,52 @@
+{
+ "code": "DSK-TRS-STR-150",
+ "dims_m": [
+  1.5,
+  0.75,
+  0.7553
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "top",
+  "legs",
+  "metal"
+ ],
+ "full_tris": 1272,
+ "web_tris": 1272,
+ "web_bytes": 687188,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "DSK-TRS-STR-150_PaintBlack001_Color_2k.jpg",
+  "DSK-TRS-STR-150_PaintBlack001_NormalGL_2k.jpg",
+  "DSK-TRS-STR-150_PaintBlack001_Roughness_2k.jpg",
+  "DSK-TRS-STR-150_Wood049_Color_2k.jpg",
+  "DSK-TRS-STR-150_Wood049_NormalGL_2k.jpg",
+  "DSK-TRS-STR-150_Wood049_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/scandi_office.py, desk_trestle)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/DSK/DSK-TRS-STR-150/DSK-TRS-STR-150.blend",
+  "glb": "library/furniture/DSK/DSK-TRS-STR-150/DSK-TRS-STR-150.glb",
+  "web_glb": "library/furniture/DSK/DSK-TRS-STR-150/DSK-TRS-STR-150_web.glb",
+  "plan_svg": "library/furniture/DSK/DSK-TRS-STR-150/DSK-TRS-STR-150_plan.svg",
+  "ifc": "library/furniture/DSK/DSK-TRS-STR-150/DSK-TRS-STR-150.ifc",
+  "thumb": "library/furniture/DSK/DSK-TRS-STR-150/DSK-TRS-STR-150_thumb.png",
+  "textures": "library/furniture/DSK/DSK-TRS-STR-150/textures/"
+ },
+ "build_log": [
+  "   0.1s geometry ok dims=[1.5, 0.75, 0.7553] faces=666 slots=['top', 'legs', 'metal']",
+  "   0.1s seat height None",
+  "   1.5s blend + full glb ok, textures=6",
+  "   2.0s plan svg ok",
+  "   2.2s ifc ok",
+  " 261.1s thumbnail ok",
+  " 262.4s web glb 0.69 MB, tex 1024px q82, tris 1272, draco=False"
+ ]
+}

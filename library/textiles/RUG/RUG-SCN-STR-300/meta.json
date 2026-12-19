@@ -1,0 +1,48 @@
+{
+ "code": "RUG-SCN-STR-300",
+ "dims_m": [
+  2.0,
+  3.0,
+  0.008
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "fabric"
+ ],
+ "full_tris": 156,
+ "web_tris": 156,
+ "web_bytes": 148020,
+ "web_tex_px": 512,
+ "web_draco": false,
+ "textures": [
+  "RUG-SCN-STR-300_ScandiRug001_Color_2k.jpg",
+  "RUG-SCN-STR-300_ScandiRug001_NormalGL_2k.jpg",
+  "RUG-SCN-STR-300_ScandiRug001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/bedroom.py, rug_plain)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/textiles/RUG/RUG-SCN-STR-300/RUG-SCN-STR-300.blend",
+  "glb": "library/textiles/RUG/RUG-SCN-STR-300/RUG-SCN-STR-300.glb",
+  "web_glb": "library/textiles/RUG/RUG-SCN-STR-300/RUG-SCN-STR-300_web.glb",
+  "plan_svg": "library/textiles/RUG/RUG-SCN-STR-300/RUG-SCN-STR-300_plan.svg",
+  "ifc": "library/textiles/RUG/RUG-SCN-STR-300/RUG-SCN-STR-300.ifc",
+  "thumb": "library/textiles/RUG/RUG-SCN-STR-300/RUG-SCN-STR-300_thumb.png",
+  "textures": "library/textiles/RUG/RUG-SCN-STR-300/textures/"
+ },
+ "build_log": [
+  "cleanup: 16 degenerate faces dissolved",
+  "   0.1s geometry ok dims=[2.0, 3.0, 0.008] faces=82 slots=['fabric']",
+  "   0.1s seat height None",
+  "   0.4s blend + full glb ok, textures=3",
+  "   0.5s plan svg ok",
+  "   0.6s ifc ok",
+  " 175.6s thumbnail ok",
+  " 176.1s web glb 0.15 MB, tex 512px q75, tris 156, draco=False"
+ ]
+}

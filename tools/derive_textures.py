@@ -70,6 +70,11 @@ SETS = {
                            "normal_keep": 0.3, "note": "colour re-centred to champagne sRGB (196,176,142), contrast x0.8; normal map flattened to 30% (smooth velvet pile)"},
     "Fabric084Taupe": {"src": "Fabric084", "color_target": (124, 110, 100), "color_contrast": 0.85,
                        "normal_keep": 0.3, "note": "colour re-centred to warm taupe sRGB (124,110,100), contrast x0.85; normal map flattened to 30% (smooth velvet pile)"},
+    # batch 13: home office, Scandinavian
+    "Wood068WhiteOiled": {"src": "Wood068", "color_target": (206, 184, 152), "color_contrast": 1.1, "luma_only": True,
+                          "note": "re-toned from luminance to white-oiled oak sRGB (206,184,152), grain contrast x1.1 (Nordic white-oil finish)"},
+    "Fabric066Fog": {"src": "Fabric066", "color_target": (190, 190, 186), "color_contrast": 0.7,
+                     "note": "colour re-centred to light fog grey sRGB (190,190,186), contrast x0.7"},
 }
 
 

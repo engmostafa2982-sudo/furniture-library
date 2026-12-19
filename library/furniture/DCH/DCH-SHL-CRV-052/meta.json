@@ -1,0 +1,55 @@
+{
+ "code": "DCH-SHL-CRV-052",
+ "dims_m": [
+  0.5326,
+  0.5021,
+  0.7895
+ ],
+ "seat_height_m": 0.46,
+ "slots": [
+  "seat",
+  "metal",
+  "legs"
+ ],
+ "full_tris": 10464,
+ "web_tris": 10464,
+ "web_bytes": 988200,
+ "web_tex_px": 1024,
+ "web_draco": true,
+ "textures": [
+  "DCH-SHL-CRV-052_Fabric066Fog_Color_2k.jpg",
+  "DCH-SHL-CRV-052_Fabric066Fog_NormalGL_2k.jpg",
+  "DCH-SHL-CRV-052_Fabric066Fog_Roughness_2k.jpg",
+  "DCH-SHL-CRV-052_PaintBlack001_Color_2k.jpg",
+  "DCH-SHL-CRV-052_PaintBlack001_NormalGL_2k.jpg",
+  "DCH-SHL-CRV-052_PaintBlack001_Roughness_2k.jpg",
+  "DCH-SHL-CRV-052_Wood068WhiteOiled_Color_2k.jpg",
+  "DCH-SHL-CRV-052_Wood068WhiteOiled_NormalGL_2k.jpg",
+  "DCH-SHL-CRV-052_Wood068WhiteOiled_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/scandi_office.py, chair_shell_oak)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/DCH/DCH-SHL-CRV-052/DCH-SHL-CRV-052.blend",
+  "glb": "library/furniture/DCH/DCH-SHL-CRV-052/DCH-SHL-CRV-052.glb",
+  "web_glb": "library/furniture/DCH/DCH-SHL-CRV-052/DCH-SHL-CRV-052_web.glb",
+  "plan_svg": "library/furniture/DCH/DCH-SHL-CRV-052/DCH-SHL-CRV-052_plan.svg",
+  "ifc": "library/furniture/DCH/DCH-SHL-CRV-052/DCH-SHL-CRV-052.ifc",
+  "thumb": "library/furniture/DCH/DCH-SHL-CRV-052/DCH-SHL-CRV-052_thumb.png",
+  "textures": "library/furniture/DCH/DCH-SHL-CRV-052/textures/"
+ },
+ "build_log": [
+  "   0.1s geometry ok dims=[0.5326, 0.5021, 0.7895] faces=5152 slots=['seat', 'metal', 'legs']",
+  "   0.1s seat height 0.46",
+  "   1.7s blend + full glb ok, textures=9",
+  "   4.9s plan svg ok",
+  "   5.1s ifc ok",
+  " 293.0s thumbnail ok",
+  " 297.1s web glb 0.99 MB, tex 1024px q80, tris 10464, draco=True"
+ ]
+}

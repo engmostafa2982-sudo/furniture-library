@@ -1,0 +1,51 @@
+{
+ "code": "BSK-FEL-STR-032",
+ "dims_m": [
+  0.328,
+  0.32,
+  0.35
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "fabric",
+  "leather"
+ ],
+ "full_tris": 1184,
+ "web_tris": 1184,
+ "web_bytes": 230428,
+ "web_tex_px": 512,
+ "web_draco": false,
+ "textures": [
+  "BSK-FEL-STR-032_FeltGrey001_Color_2k.jpg",
+  "BSK-FEL-STR-032_FeltGrey001_NormalGL_2k.jpg",
+  "BSK-FEL-STR-032_FeltGrey001_Roughness_2k.jpg",
+  "BSK-FEL-STR-032_Leather029Cognac_Color_2k.jpg",
+  "BSK-FEL-STR-032_Leather029Cognac_NormalGL_2k.jpg",
+  "BSK-FEL-STR-032_Leather029Cognac_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/scandi_office.py, felt_basket)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/decor/BSK/BSK-FEL-STR-032/BSK-FEL-STR-032.blend",
+  "glb": "library/decor/BSK/BSK-FEL-STR-032/BSK-FEL-STR-032.glb",
+  "web_glb": "library/decor/BSK/BSK-FEL-STR-032/BSK-FEL-STR-032_web.glb",
+  "plan_svg": "library/decor/BSK/BSK-FEL-STR-032/BSK-FEL-STR-032_plan.svg",
+  "ifc": "library/decor/BSK/BSK-FEL-STR-032/BSK-FEL-STR-032.ifc",
+  "thumb": "library/decor/BSK/BSK-FEL-STR-032/BSK-FEL-STR-032_thumb.png",
+  "textures": "library/decor/BSK/BSK-FEL-STR-032/textures/"
+ },
+ "build_log": [
+  "   0.1s geometry ok dims=[0.328, 0.32, 0.35] faces=632 slots=['fabric', 'leather']",
+  "   0.1s seat height None",
+  "   0.9s blend + full glb ok, textures=6",
+  "   1.2s plan svg ok",
+  "   1.3s ifc ok",
+  " 286.8s thumbnail ok",
+  " 289.5s web glb 0.23 MB, tex 512px q75, tris 1184, draco=False"
+ ]
+}
