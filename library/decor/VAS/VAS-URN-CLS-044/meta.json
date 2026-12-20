@@ -1,0 +1,52 @@
+{
+ "code": "VAS-URN-CLS-044",
+ "dims_m": [
+  0.344,
+  0.344,
+  0.44
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "stone",
+  "metal"
+ ],
+ "full_tris": 5484,
+ "web_tris": 5484,
+ "web_bytes": 572512,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "VAS-URN-CLS-044_Marble021_Color_2k.jpg",
+  "VAS-URN-CLS-044_Marble021_NormalGL_2k.jpg",
+  "VAS-URN-CLS-044_Marble021_Roughness_2k.jpg",
+  "VAS-URN-CLS-044_Metal007Aged_Color_2k.jpg",
+  "VAS-URN-CLS-044_Metal007Aged_Metalness_2k.jpg",
+  "VAS-URN-CLS-044_Metal007Aged_NormalGL_2k.jpg",
+  "VAS-URN-CLS-044_Metal007Aged_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/classic_living.py, urn_campana)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/decor/VAS/VAS-URN-CLS-044/VAS-URN-CLS-044.blend",
+  "glb": "library/decor/VAS/VAS-URN-CLS-044/VAS-URN-CLS-044.glb",
+  "web_glb": "library/decor/VAS/VAS-URN-CLS-044/VAS-URN-CLS-044_web.glb",
+  "plan_svg": "library/decor/VAS/VAS-URN-CLS-044/VAS-URN-CLS-044_plan.svg",
+  "ifc": "library/decor/VAS/VAS-URN-CLS-044/VAS-URN-CLS-044.ifc",
+  "thumb": "library/decor/VAS/VAS-URN-CLS-044/VAS-URN-CLS-044_thumb.png",
+  "textures": "library/decor/VAS/VAS-URN-CLS-044/textures/"
+ },
+ "build_log": [
+  "   0.2s geometry ok dims=[0.344, 0.344, 0.44] faces=2870 slots=['stone', 'metal']",
+  "   0.2s seat height None",
+  "   1.3s blend + full glb ok, textures=7",
+  "   2.9s plan svg ok",
+  "   3.1s ifc ok",
+  " 297.4s thumbnail ok",
+  " 299.0s web glb 0.57 MB, tex 1024px q82, tris 5484, draco=False"
+ ]
+}

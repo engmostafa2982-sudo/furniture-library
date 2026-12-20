@@ -1,0 +1,56 @@
+{
+ "code": "CTB-MRB-STR-120",
+ "dims_m": [
+  1.204,
+  0.704,
+  0.42
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "metal",
+  "glass",
+  "stone"
+ ],
+ "full_tris": 1592,
+ "web_tris": 1592,
+ "web_bytes": 444984,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "CTB-MRB-STR-120_GlassBronze001_Color_2k.jpg",
+  "CTB-MRB-STR-120_GlassBronze001_NormalGL_2k.jpg",
+  "CTB-MRB-STR-120_GlassBronze001_Roughness_2k.jpg",
+  "CTB-MRB-STR-120_Marble021_Color_2k.jpg",
+  "CTB-MRB-STR-120_Marble021_NormalGL_2k.jpg",
+  "CTB-MRB-STR-120_Marble021_Roughness_2k.jpg",
+  "CTB-MRB-STR-120_Metal007Aged_Color_2k.jpg",
+  "CTB-MRB-STR-120_Metal007Aged_Metalness_2k.jpg",
+  "CTB-MRB-STR-120_Metal007Aged_NormalGL_2k.jpg",
+  "CTB-MRB-STR-120_Metal007Aged_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/classic_living.py, coffee_brass_marble)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/CTB/CTB-MRB-STR-120/CTB-MRB-STR-120.blend",
+  "glb": "library/furniture/CTB/CTB-MRB-STR-120/CTB-MRB-STR-120.glb",
+  "web_glb": "library/furniture/CTB/CTB-MRB-STR-120/CTB-MRB-STR-120_web.glb",
+  "plan_svg": "library/furniture/CTB/CTB-MRB-STR-120/CTB-MRB-STR-120_plan.svg",
+  "ifc": "library/furniture/CTB/CTB-MRB-STR-120/CTB-MRB-STR-120.ifc",
+  "thumb": "library/furniture/CTB/CTB-MRB-STR-120/CTB-MRB-STR-120_thumb.png",
+  "textures": "library/furniture/CTB/CTB-MRB-STR-120/textures/"
+ },
+ "build_log": [
+  "   0.1s geometry ok dims=[1.204, 0.704, 0.42] faces=800 slots=['metal', 'glass', 'stone']",
+  "   0.1s seat height None",
+  "   1.3s blend + full glb ok, textures=10",
+  "   1.8s plan svg ok",
+  "   1.9s ifc ok",
+  " 306.5s thumbnail ok",
+  " 308.1s web glb 0.44 MB, tex 1024px q82, tris 1592, draco=False"
+ ]
+}

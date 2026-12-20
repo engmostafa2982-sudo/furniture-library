@@ -1,0 +1,47 @@
+{
+ "code": "PLR-FLT-CLS-280",
+ "dims_m": [
+  0.38,
+  0.095,
+  2.8
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "panel"
+ ],
+ "full_tris": 1808,
+ "web_tris": 1808,
+ "web_bytes": 330796,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "PLR-FLT-CLS-280_PaintWhite001_Color_2k.jpg",
+  "PLR-FLT-CLS-280_PaintWhite001_NormalGL_2k.jpg",
+  "PLR-FLT-CLS-280_PaintWhite001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/classic_living.py, pilaster_fluted)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/architectural/PLR/PLR-FLT-CLS-280/PLR-FLT-CLS-280.blend",
+  "glb": "library/architectural/PLR/PLR-FLT-CLS-280/PLR-FLT-CLS-280.glb",
+  "web_glb": "library/architectural/PLR/PLR-FLT-CLS-280/PLR-FLT-CLS-280_web.glb",
+  "plan_svg": "library/architectural/PLR/PLR-FLT-CLS-280/PLR-FLT-CLS-280_plan.svg",
+  "ifc": "library/architectural/PLR/PLR-FLT-CLS-280/PLR-FLT-CLS-280.ifc",
+  "thumb": "library/architectural/PLR/PLR-FLT-CLS-280/PLR-FLT-CLS-280_thumb.png",
+  "textures": "library/architectural/PLR/PLR-FLT-CLS-280/textures/"
+ },
+ "build_log": [
+  "   0.1s geometry ok dims=[0.38, 0.095, 2.8] faces=1011 slots=['panel']",
+  "   0.1s seat height None",
+  "   0.2s blend + full glb ok, textures=3",
+  "   0.7s plan svg ok",
+  "   0.8s ifc ok",
+  " 205.9s thumbnail ok",
+  " 206.0s web glb 0.33 MB, tex 1024px q82, tris 1808, draco=False"
+ ]
+}

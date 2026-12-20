@@ -1,0 +1,51 @@
+{
+ "code": "CUS-FLG-STR-055",
+ "dims_m": [
+  1.1292,
+  0.5025,
+  0.5387
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "cushion",
+  "fabric"
+ ],
+ "full_tris": 118988,
+ "web_tris": 100000,
+ "web_bytes": 840084,
+ "web_tex_px": 1024,
+ "web_draco": true,
+ "textures": [
+  "CUS-FLG-STR-055_Fabric084Ivory_Color_2k.jpg",
+  "CUS-FLG-STR-055_Fabric084Ivory_NormalGL_2k.jpg",
+  "CUS-FLG-STR-055_Fabric084Ivory_Roughness_2k.jpg",
+  "CUS-FLG-STR-055_Fabric084Slate_Color_2k.jpg",
+  "CUS-FLG-STR-055_Fabric084Slate_NormalGL_2k.jpg",
+  "CUS-FLG-STR-055_Fabric084Slate_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/classic_living.py, cushions_flange)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/textiles/CUS/CUS-FLG-STR-055/CUS-FLG-STR-055.blend",
+  "glb": "library/textiles/CUS/CUS-FLG-STR-055/CUS-FLG-STR-055.glb",
+  "web_glb": "library/textiles/CUS/CUS-FLG-STR-055/CUS-FLG-STR-055_web.glb",
+  "plan_svg": "library/textiles/CUS/CUS-FLG-STR-055/CUS-FLG-STR-055_plan.svg",
+  "ifc": "library/textiles/CUS/CUS-FLG-STR-055/CUS-FLG-STR-055.ifc",
+  "thumb": "library/textiles/CUS/CUS-FLG-STR-055/CUS-FLG-STR-055_thumb.png",
+  "textures": "library/textiles/CUS/CUS-FLG-STR-055/textures/"
+ },
+ "build_log": [
+  "   0.8s geometry ok dims=[1.1292, 0.5025, 0.5387] faces=61986 slots=['cushion', 'fabric']",
+  "   0.8s seat height None",
+  "   2.0s blend + full glb ok, textures=6",
+  "  12.6s plan svg ok",
+  "  12.9s ifc ok",
+  " 129.1s thumbnail ok",
+  " 132.6s web glb 0.84 MB, tex 1024px q80, tris 100000, draco=True"
+ ]
+}

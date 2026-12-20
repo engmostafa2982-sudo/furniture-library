@@ -1,0 +1,64 @@
+{
+ "code": "TLP-URN-CLS-072",
+ "dims_m": [
+  0.4104,
+  0.4104,
+  0.748
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "stone",
+  "ceramic",
+  "metal",
+  "shade",
+  "bulb"
+ ],
+ "full_tris": 15732,
+ "web_tris": 15732,
+ "web_bytes": 777832,
+ "web_tex_px": 512,
+ "web_draco": false,
+ "textures": [
+  "TLP-URN-CLS-072_BulbWarm001_Color_2k.jpg",
+  "TLP-URN-CLS-072_BulbWarm001_NormalGL_2k.jpg",
+  "TLP-URN-CLS-072_BulbWarm001_Roughness_2k.jpg",
+  "TLP-URN-CLS-072_Fabric066White_Color_2k.jpg",
+  "TLP-URN-CLS-072_Fabric066White_NormalGL_2k.jpg",
+  "TLP-URN-CLS-072_Fabric066White_Roughness_2k.jpg",
+  "TLP-URN-CLS-072_Marble021_Color_2k.jpg",
+  "TLP-URN-CLS-072_Marble021_NormalGL_2k.jpg",
+  "TLP-URN-CLS-072_Marble021_Roughness_2k.jpg",
+  "TLP-URN-CLS-072_Metal007Aged_Color_2k.jpg",
+  "TLP-URN-CLS-072_Metal007Aged_Metalness_2k.jpg",
+  "TLP-URN-CLS-072_Metal007Aged_NormalGL_2k.jpg",
+  "TLP-URN-CLS-072_Metal007Aged_Roughness_2k.jpg",
+  "TLP-URN-CLS-072_Porcelain001_Color_2k.jpg",
+  "TLP-URN-CLS-072_Porcelain001_NormalGL_2k.jpg",
+  "TLP-URN-CLS-072_Porcelain001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/classic_living.py, lamp_urn)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/lighting/TLP/TLP-URN-CLS-072/TLP-URN-CLS-072.blend",
+  "glb": "library/lighting/TLP/TLP-URN-CLS-072/TLP-URN-CLS-072.glb",
+  "web_glb": "library/lighting/TLP/TLP-URN-CLS-072/TLP-URN-CLS-072_web.glb",
+  "plan_svg": "library/lighting/TLP/TLP-URN-CLS-072/TLP-URN-CLS-072_plan.svg",
+  "ifc": "library/lighting/TLP/TLP-URN-CLS-072/TLP-URN-CLS-072.ifc",
+  "thumb": "library/lighting/TLP/TLP-URN-CLS-072/TLP-URN-CLS-072_thumb.png",
+  "textures": "library/lighting/TLP/TLP-URN-CLS-072/textures/"
+ },
+ "build_log": [
+  "   0.1s geometry ok dims=[0.4104, 0.4104, 0.748] faces=8010 slots=['stone', 'ceramic', 'metal', 'shade', 'bulb']",
+  "   0.1s seat height None",
+  "   1.9s blend + full glb ok, textures=16",
+  "   7.3s plan svg ok",
+  "   7.5s ifc ok",
+  " 284.7s thumbnail ok",
+  " 292.3s web glb 0.78 MB, tex 512px q75, tris 15732, draco=False"
+ ]
+}

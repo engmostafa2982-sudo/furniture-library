@@ -2150,5 +2150,93 @@
    0.5,
    0.7
   ]
+ },
+ "MAT-FAB-IVR-084": {
+  "type": "fabric",
+  "subtype": "short-pile microfibre (velvet look)",
+  "name_en": "Velvet-look microfibre upholstery, ivory",
+  "name_ar": "قماش تنجيد مايكروفايبر بمظهر المخمل، عاجي",
+  "src_dir": "_sources/derived/Fabric084Ivory/2K",
+  "acg_id": "Fabric084",
+  "res": "2K",
+  "repeat_m": 0.4,
+  "tintable": true,
+  "bsdf": {
+   "Sheen Weight": 0.25
+  },
+  "applies_to": [
+   "fabric",
+   "cushion",
+   "seat"
+  ],
+  "price_sar_m2": 140,
+  "price_est": true,
+  "derived": "Fabric084Ivory"
+ },
+ "MAT-FAB-SLT-084": {
+  "type": "fabric",
+  "subtype": "short-pile microfibre (velvet look)",
+  "name_en": "Velvet-look microfibre upholstery, slate blue-grey",
+  "name_ar": "قماش تنجيد مايكروفايبر بمظهر المخمل، رمادي أزرق أردوازي",
+  "src_dir": "_sources/derived/Fabric084Slate/2K",
+  "acg_id": "Fabric084",
+  "res": "2K",
+  "repeat_m": 0.4,
+  "tintable": true,
+  "bsdf": {
+   "Sheen Weight": 0.25
+  },
+  "applies_to": [
+   "fabric",
+   "cushion",
+   "seat"
+  ],
+  "price_sar_m2": 140,
+  "price_est": true,
+  "derived": "Fabric084Slate"
+ },
+ "MAT-ART-ARK-001": {
+  "type": "art",
+  "subtype": "giclée print on paper",
+  "name_en": "Original print, Classical arcade study (50 x 70 cm)",
+  "name_ar": "لوحة أصلية مطبوعة، دراسة رواق كلاسيكي (50 × 70 سم)",
+  "src_dir": "_sources/owned/ArcadeStudyPrint001/2K",
+  "acg_id": null,
+  "owned_id": "ArcadeStudyPrint001",
+  "res": "2K",
+  "repeat_m": 0.7,
+  "tintable": false,
+  "bsdf": {},
+  "applies_to": [
+   "panel"
+  ],
+  "price_sar_m2": 0,
+  "price_est": true,
+  "repeat_xy": [
+   0.5,
+   0.7
+  ]
+ },
+ "MAT-TEX-GKY-001": {
+  "type": "textile",
+  "subtype": "hand-tufted wool and viscose, carved border",
+  "name_en": "Greek-key bordered wool rug design, greige with ivory and taupe border (2.5 x 3.5 m)",
+  "name_ar": "تصميم سجادة صوف بإطار المفتاح اليوناني، رمادي بيج بإطار عاجي وبني رمادي (2.5 × 3.5 م)",
+  "src_dir": "_sources/owned/GreekKeyRug001/2K",
+  "acg_id": null,
+  "owned_id": "GreekKeyRug001",
+  "res": "2K",
+  "repeat_m": 3.5,
+  "tintable": false,
+  "bsdf": {},
+  "applies_to": [
+   "fabric"
+  ],
+  "price_sar_m2": 0,
+  "price_est": true,
+  "repeat_xy": [
+   2.5,
+   3.5
+  ]
  }
 }

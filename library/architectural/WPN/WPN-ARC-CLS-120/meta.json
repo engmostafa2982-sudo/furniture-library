@@ -1,0 +1,47 @@
+{
+ "code": "WPN-ARC-CLS-120",
+ "dims_m": [
+  1.23,
+  0.037,
+  2.24
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "panel"
+ ],
+ "full_tris": 1356,
+ "web_tris": 1356,
+ "web_bytes": 322160,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "WPN-ARC-CLS-120_PaintWhite001_Color_2k.jpg",
+  "WPN-ARC-CLS-120_PaintWhite001_NormalGL_2k.jpg",
+  "WPN-ARC-CLS-120_PaintWhite001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/classic_living.py, wall_arch_moulding)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/architectural/WPN/WPN-ARC-CLS-120/WPN-ARC-CLS-120.blend",
+  "glb": "library/architectural/WPN/WPN-ARC-CLS-120/WPN-ARC-CLS-120.glb",
+  "web_glb": "library/architectural/WPN/WPN-ARC-CLS-120/WPN-ARC-CLS-120_web.glb",
+  "plan_svg": "library/architectural/WPN/WPN-ARC-CLS-120/WPN-ARC-CLS-120_plan.svg",
+  "ifc": "library/architectural/WPN/WPN-ARC-CLS-120/WPN-ARC-CLS-120.ifc",
+  "thumb": "library/architectural/WPN/WPN-ARC-CLS-120/WPN-ARC-CLS-120_thumb.png",
+  "textures": "library/architectural/WPN/WPN-ARC-CLS-120/textures/"
+ },
+ "build_log": [
+  "   0.1s geometry ok dims=[1.23, 0.037, 2.24] faces=816 slots=['panel']",
+  "   0.1s seat height None",
+  "   0.4s blend + full glb ok, textures=3",
+  "   0.7s plan svg ok",
+  "   0.9s ifc ok",
+  " 185.3s thumbnail ok",
+  " 185.4s web glb 0.32 MB, tex 1024px q82, tris 1356, draco=False"
+ ]
+}

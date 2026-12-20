@@ -1,0 +1,146 @@
+{
+ "code": "BKS-STK-STR-034",
+ "checks": [
+  {
+   "check": "files_present",
+   "pass": true,
+   "detail": "missing=[]"
+  },
+  {
+   "check": "single_mesh_object",
+   "pass": true,
+   "detail": "[('BKS-STK-STR-034', 'MESH')]"
+  },
+  {
+   "check": "no_parent_identity_transform",
+   "pass": true,
+   "detail": "[array([1., 0., 0., 0.], dtype=float32), array([0., 1., 0., 0.], dtype=float32), array([0., 0., 1., 0.], dtype=float32), array([0., 0., 0., 1.], dtype=float32)]"
+  },
+  {
+   "check": "slot_names",
+   "pass": true,
+   "detail": "['BKS-STK-STR-034__cover', 'BKS-STK-STR-034__metal', 'BKS-STK-STR-034__paper'] vs ['BKS-STK-STR-034__cover', 'BKS-STK-STR-034__metal', 'BKS-STK-STR-034__paper']"
+  },
+  {
+   "check": "dims_match_catalogue",
+   "pass": true,
+   "detail": "[0.3564 0.2911 0.218 ] vs [0.3564 0.2911 0.218 ]"
+  },
+  {
+   "check": "origin_footprint_centre_on_floor",
+   "pass": true,
+   "detail": "centre_xy=[0. 0.] min_z=0.0000"
+  },
+  {
+   "check": "z_up_positive",
+   "pass": true,
+   "detail": "z range 0.000..0.218"
+  },
+  {
+   "check": "front_faces_minus_y",
+   "pass": true,
+   "detail": "not automatically decidable for this type; verified on thumbnail/front render"
+  },
+  {
+   "check": "normals_consistent",
+   "pass": true,
+   "detail": "0.00% of sampled faces point into the solid (0/1960)"
+  },
+  {
+   "check": "no_duplicate_faces",
+   "pass": true,
+   "detail": "0 duplicate faces"
+  },
+  {
+   "check": "no_degenerate_faces",
+   "pass": true,
+   "detail": "0 zero-area faces"
+  },
+  {
+   "check": "uv_maps",
+   "pass": true,
+   "detail": "['UVMap', 'uv_world']"
+  },
+  {
+   "check": "blend_textures_exist_relative",
+   "pass": true,
+   "detail": "missing=[] absolute=[]"
+  },
+  {
+   "check": "glb_pbr_textures",
+   "pass": true,
+   "detail": "[]"
+  },
+  {
+   "check": "glb_no_extra_nodes",
+   "pass": true,
+   "detail": "nodes=1 meshes=1"
+  },
+  {
+   "check": "web_pbr_textures",
+   "pass": true,
+   "detail": "[]"
+  },
+  {
+   "check": "web_no_extra_nodes",
+   "pass": true,
+   "detail": "nodes=1 meshes=1"
+  },
+  {
+   "check": "glb_single_object",
+   "pass": true,
+   "detail": "['BKS-STK-STR-034']"
+  },
+  {
+   "check": "glb_import_matches_blend",
+   "pass": true,
+   "detail": "slots=['BKS-STK-STR-034__cover', 'BKS-STK-STR-034__metal', 'BKS-STK-STR-034__paper'] bbox=[-0.1782 -0.1455  0.    ]..[0.1782 0.1455 0.218 ]"
+  },
+  {
+   "check": "gltf_round_trip",
+   "pass": true,
+   "detail": "tris 3760->3760, slots equal=True"
+  },
+  {
+   "check": "web_glb_under_1MB",
+   "pass": true,
+   "detail": "0.343 MB"
+  },
+  {
+   "check": "web_same_name_slots",
+   "pass": true,
+   "detail": "['BKS-STK-STR-034'] ['BKS-STK-STR-034__cover', 'BKS-STK-STR-034__metal', 'BKS-STK-STR-034__paper']"
+  },
+  {
+   "check": "web_same_silhouette_origin",
+   "pass": true,
+   "detail": "bbox diff max 0.0 mm, tris 3760"
+  },
+  {
+   "check": "plan_svg_true_scale",
+   "pass": true,
+   "detail": "396.4x331.1 mm incl. 20 mm margin"
+  },
+  {
+   "check": "ifc_valid",
+   "pass": true,
+   "detail": "dims [0.356 0.291 0.218]"
+  },
+  {
+   "check": "thumbnail",
+   "pass": true,
+   "detail": "(1024, 1024)"
+  },
+  {
+   "check": "licence_cleared",
+   "pass": true,
+   "detail": "Owned (made for this library); textures CC0 1.0 (ambientCG)"
+  }
+ ],
+ "warnings": [],
+ "review_flags": [],
+ "pass": true,
+ "web_bytes": 343360,
+ "tris_full": 3760,
+ "tris_web": 3760
+}

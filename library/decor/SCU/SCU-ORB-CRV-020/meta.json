@@ -1,0 +1,52 @@
+{
+ "code": "SCU-ORB-CRV-020",
+ "dims_m": [
+  0.255,
+  0.12,
+  0.1652
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "metal",
+  "stone"
+ ],
+ "full_tris": 8896,
+ "web_tris": 8896,
+ "web_bytes": 757216,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "SCU-ORB-CRV-020_Marble016_Color_2k.jpg",
+  "SCU-ORB-CRV-020_Marble016_NormalGL_2k.jpg",
+  "SCU-ORB-CRV-020_Marble016_Roughness_2k.jpg",
+  "SCU-ORB-CRV-020_Metal007Aged_Color_2k.jpg",
+  "SCU-ORB-CRV-020_Metal007Aged_Metalness_2k.jpg",
+  "SCU-ORB-CRV-020_Metal007Aged_NormalGL_2k.jpg",
+  "SCU-ORB-CRV-020_Metal007Aged_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/classic_living.py, orbs_stand)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/decor/SCU/SCU-ORB-CRV-020/SCU-ORB-CRV-020.blend",
+  "glb": "library/decor/SCU/SCU-ORB-CRV-020/SCU-ORB-CRV-020.glb",
+  "web_glb": "library/decor/SCU/SCU-ORB-CRV-020/SCU-ORB-CRV-020_web.glb",
+  "plan_svg": "library/decor/SCU/SCU-ORB-CRV-020/SCU-ORB-CRV-020_plan.svg",
+  "ifc": "library/decor/SCU/SCU-ORB-CRV-020/SCU-ORB-CRV-020.ifc",
+  "thumb": "library/decor/SCU/SCU-ORB-CRV-020/SCU-ORB-CRV-020_thumb.png",
+  "textures": "library/decor/SCU/SCU-ORB-CRV-020/textures/"
+ },
+ "build_log": [
+  "   0.1s geometry ok dims=[0.255, 0.12, 0.1652] faces=4672 slots=['metal', 'stone']",
+  "   0.1s seat height None",
+  "   1.1s blend + full glb ok, textures=7",
+  "   4.5s plan svg ok",
+  "   4.7s ifc ok",
+  " 272.5s thumbnail ok",
+  " 274.3s web glb 0.76 MB, tex 1024px q82, tris 8896, draco=False"
+ ]
+}

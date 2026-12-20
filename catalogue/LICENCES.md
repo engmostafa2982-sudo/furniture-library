@@ -536,6 +536,46 @@ Every asset below is cleared for commercial use in client deliverables (rendered
 | DEC-BRD-STR-050 | approved | Procedural (this library, tools/procedural/scandi_dining.py, board_serving) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
 | WNS-BDB-STR-120 | approved | Procedural (this library, tools/procedural/scandi_dining.py, wainscot) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
 | BNQ-OAK-STR-220 | approved | Procedural (this library, tools/procedural/scandi_dining.py, builtin_banquette) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| SOF-3-CLS-240 | approved | Procedural (this library, tools/procedural/classic_living.py, sofa_classic) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| SOF-2-CLS-180 | approved | Procedural (this library, tools/procedural/classic_living.py, sofa_classic) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| ARM-ROL-CLS-092 | approved | Procedural (this library, tools/procedural/classic_living.py, sofa_classic) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| SOF-CHS-CLS-220 | approved | Procedural (this library, tools/procedural/classic_living.py, sofa_chesterfield) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| ARM-SLP-CLS-062 | approved | Procedural (this library, tools/procedural/classic_living.py, chair_slipper) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| ARM-BRL-CRV-076 | approved | Procedural (this library, tools/procedural/classic_living.py, chair_barrel) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| POF-TUF-STR-110 | approved | Procedural (this library, tools/procedural/classic_living.py, ottoman_cocktail) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| BEN-SCR-CLS-130 | approved | Procedural (this library, tools/procedural/classic_living.py, bench_scroll) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| CTB-MRB-STR-120 | approved | Procedural (this library, tools/procedural/classic_living.py, coffee_brass_marble) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| CTB-FLT-CRV-100 | approved | Procedural (this library, tools/procedural/classic_living.py, coffee_fluted_drum) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| STB-TRP-CRV-050 | approved | Procedural (this library, tools/procedural/classic_living.py, side_brass_tripod) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| STB-PED-CRV-045 | approved | Procedural (this library, tools/procedural/classic_living.py, side_pedestal_marble) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| STB-NST-STR-056 | approved | Procedural (this library, tools/procedural/classic_living.py, side_nest_brass) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| CNS-BRX-STR-150 | approved | Procedural (this library, tools/procedural/classic_living.py, console_brass_x) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| TVU-PNL-CLS-200 | approved | Procedural (this library, tools/procedural/classic_living.py, media_panelled) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| BKC-ARC-CLS-100 | approved | Procedural (this library, tools/procedural/classic_living.py, bookcase_arched) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| SCR-PNL-CLS-150 | approved | Procedural (this library, tools/procedural/classic_living.py, screen_panelled) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| CAB-VIT-CLS-090 | approved | Procedural (this library, tools/procedural/classic_living.py, cabinet_glazed) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| PND-GLB-CLS-120 | approved | Procedural (this library, tools/procedural/classic_living.py, pendant_globe_bar) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| PND-RNG-CLS-080 | approved | Procedural (this library, tools/procedural/classic_living.py, chandelier_ring) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| FLP-TRY-CLS-160 | approved | Procedural (this library, tools/procedural/classic_living.py, floor_lamp_tray) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| TLP-URN-CLS-072 | approved | Procedural (this library, tools/procedural/classic_living.py, lamp_urn) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| TLP-CDS-CLS-064 | approved | Procedural (this library, tools/procedural/classic_living.py, lamp_candlestick) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| WSC-PIC-CLS-060 | approved | Procedural (this library, tools/procedural/classic_living.py, picture_light) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| WSC-GLB-CLS-034 | approved | Procedural (this library, tools/procedural/classic_living.py, sconce_globe) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| RUG-GKY-STR-350 | approved | Procedural (this library, tools/procedural/bedroom.py, rug_plain) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| CUR-SLT-STR-150 | approved | Procedural (this library, tools/procedural/drape.py, curtain) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| CUS-FLG-STR-055 | needs_review | Procedural (this library, tools/procedural/classic_living.py, cushions_flange) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| CUS-RND-CRV-045 | approved | Procedural (this library, tools/procedural/classic_living.py, cushions_round_pleated) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| THR-FRG-STR-130 | approved | Procedural (this library, tools/procedural/classic_living.py, throw_fringed) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| MIR-OVL-CLS-110 | approved | Procedural (this library, tools/procedural/classic_living.py, mirror_oval_beaded) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| ART-ARK-CLS-070 | approved | Procedural (this library, tools/procedural/classic_bed.py, art_gilded) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| VAS-URN-CLS-044 | approved | Procedural (this library, tools/procedural/classic_living.py, urn_campana) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| CDL-HUR-CLS-042 | approved | Procedural (this library, tools/procedural/classic_living.py, hurricanes) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| BKS-STK-STR-034 | approved | Procedural (this library, tools/procedural/classic_living.py, books_stack) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| SCU-ORB-CRV-020 | approved | Procedural (this library, tools/procedural/classic_living.py, orbs_stand) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| DEC-TRY-STR-050 | approved | Procedural (this library, tools/procedural/classic_living.py, tray_marble) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| FPL-MRB-CLS-160 | approved | Procedural (this library, tools/procedural/classic_living.py, fireplace_surround) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| PLR-FLT-CLS-280 | approved | Procedural (this library, tools/procedural/classic_living.py, pilaster_fluted) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| WPN-ARC-CLS-120 | approved | Procedural (this library, tools/procedural/classic_living.py, wall_arch_moulding) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
 
 ## Materials and textures
 
@@ -639,6 +679,10 @@ Every asset below is cleared for commercial use in client deliverables (rendered
 | MAT-FAB-TCK-001 | Made for this library (tools/make_owned_textures.py, TickingLinen001) | Owned (made for this library) | made in this library |
 | MAT-CRD-PAP-001 | Made for this library (tools/make_owned_textures.py, PaperCord001) | Owned (made for this library) | made in this library |
 | MAT-ART-NRD-001 | Made for this library (tools/make_owned_textures.py, NordicLakePrint001) | Owned (made for this library) | made in this library |
+| MAT-FAB-IVR-084 | ambientCG Fabric084 (adjusted: colour re-centred to ivory sRGB (214,204,186), contrast x0.75; normal map flattened to 30% (smooth velvet pile)) | CC0 1.0 | https://ambientcg.com/view?id=Fabric084 |
+| MAT-FAB-SLT-084 | ambientCG Fabric084 (adjusted: colour re-centred to slate blue-grey sRGB (92,104,114), contrast x0.85; normal map flattened to 30% (smooth velvet pile)) | CC0 1.0 | https://ambientcg.com/view?id=Fabric084 |
+| MAT-ART-ARK-001 | Made for this library (tools/make_owned_textures.py, ArcadeStudyPrint001) | Owned (made for this library) | made in this library |
+| MAT-TEX-GKY-001 | Made for this library (tools/make_owned_textures.py, GreekKeyRug001) | Owned (made for this library) | made in this library |
 | (room renders only) | Poly Haven HDRI kloofendal_48d_partly_cloudy_puresky | CC0 1.0 | https://polyhaven.com/a/kloofendal_48d_partly_cloudy_puresky |
 
 ## Licence texts

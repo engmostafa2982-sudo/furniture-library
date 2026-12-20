@@ -1,0 +1,47 @@
+{
+ "code": "CUR-SLT-STR-150",
+ "dims_m": [
+  1.5,
+  0.2139,
+  2.7766
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "fabric"
+ ],
+ "full_tris": 61348,
+ "web_tris": 61348,
+ "web_bytes": 484036,
+ "web_tex_px": 1024,
+ "web_draco": true,
+ "textures": [
+  "CUR-SLT-STR-150_Fabric084Slate_Color_2k.jpg",
+  "CUR-SLT-STR-150_Fabric084Slate_NormalGL_2k.jpg",
+  "CUR-SLT-STR-150_Fabric084Slate_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/drape.py, curtain)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/textiles/CUR/CUR-SLT-STR-150/CUR-SLT-STR-150.blend",
+  "glb": "library/textiles/CUR/CUR-SLT-STR-150/CUR-SLT-STR-150.glb",
+  "web_glb": "library/textiles/CUR/CUR-SLT-STR-150/CUR-SLT-STR-150_web.glb",
+  "plan_svg": "library/textiles/CUR/CUR-SLT-STR-150/CUR-SLT-STR-150_plan.svg",
+  "ifc": "library/textiles/CUR/CUR-SLT-STR-150/CUR-SLT-STR-150.ifc",
+  "thumb": "library/textiles/CUR/CUR-SLT-STR-150/CUR-SLT-STR-150_thumb.png",
+  "textures": "library/textiles/CUR/CUR-SLT-STR-150/textures/"
+ },
+ "build_log": [
+  "  40.7s geometry ok dims=[1.5, 0.2139, 2.7766] faces=58788 slots=['fabric']",
+  "  40.7s seat height None",
+  "  41.2s blend + full glb ok, textures=3",
+  "  55.2s plan svg ok",
+  "  55.4s ifc ok",
+  " 390.0s thumbnail ok",
+  " 391.7s web glb 0.48 MB, tex 1024px q80, tris 61348, draco=True"
+ ]
+}

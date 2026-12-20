@@ -1,0 +1,57 @@
+{
+ "code": "ARM-BRL-CRV-076",
+ "dims_m": [
+  0.7599,
+  0.7499,
+  0.7805
+ ],
+ "seat_height_m": 0.46,
+ "slots": [
+  "fabric",
+  "cushion",
+  "legs",
+  "metal"
+ ],
+ "full_tris": 11272,
+ "web_tris": 11272,
+ "web_bytes": 860536,
+ "web_tex_px": 1024,
+ "web_draco": true,
+ "textures": [
+  "ARM-BRL-CRV-076_Fabric084Emerald_Color_2k.jpg",
+  "ARM-BRL-CRV-076_Fabric084Emerald_NormalGL_2k.jpg",
+  "ARM-BRL-CRV-076_Fabric084Emerald_Roughness_2k.jpg",
+  "ARM-BRL-CRV-076_Metal007Aged_Color_2k.jpg",
+  "ARM-BRL-CRV-076_Metal007Aged_Metalness_2k.jpg",
+  "ARM-BRL-CRV-076_Metal007Aged_NormalGL_2k.jpg",
+  "ARM-BRL-CRV-076_Metal007Aged_Roughness_2k.jpg",
+  "ARM-BRL-CRV-076_Wood066_Color_2k.jpg",
+  "ARM-BRL-CRV-076_Wood066_NormalGL_2k.jpg",
+  "ARM-BRL-CRV-076_Wood066_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/classic_living.py, chair_barrel)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/ARM/ARM-BRL-CRV-076/ARM-BRL-CRV-076.blend",
+  "glb": "library/furniture/ARM/ARM-BRL-CRV-076/ARM-BRL-CRV-076.glb",
+  "web_glb": "library/furniture/ARM/ARM-BRL-CRV-076/ARM-BRL-CRV-076_web.glb",
+  "plan_svg": "library/furniture/ARM/ARM-BRL-CRV-076/ARM-BRL-CRV-076_plan.svg",
+  "ifc": "library/furniture/ARM/ARM-BRL-CRV-076/ARM-BRL-CRV-076.ifc",
+  "thumb": "library/furniture/ARM/ARM-BRL-CRV-076/ARM-BRL-CRV-076_thumb.png",
+  "textures": "library/furniture/ARM/ARM-BRL-CRV-076/textures/"
+ },
+ "build_log": [
+  "   0.2s geometry ok dims=[0.7599, 0.7499, 0.7805] faces=6118 slots=['fabric', 'cushion', 'legs', 'metal']",
+  "   0.2s seat height 0.46",
+  "   2.3s blend + full glb ok, textures=10",
+  "   5.9s plan svg ok",
+  "   6.2s ifc ok",
+  " 324.0s thumbnail ok",
+  " 329.7s web glb 0.86 MB, tex 1024px q80, tris 11272, draco=True"
+ ]
+}

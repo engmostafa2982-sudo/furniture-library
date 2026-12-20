@@ -1,0 +1,57 @@
+{
+ "code": "BEN-SCR-CLS-130",
+ "dims_m": [
+  1.2999,
+  0.468,
+  0.6405
+ ],
+ "seat_height_m": 0.46,
+ "slots": [
+  "fabric",
+  "cushion",
+  "legs",
+  "metal"
+ ],
+ "full_tris": 46704,
+ "web_tris": 46704,
+ "web_bytes": 899624,
+ "web_tex_px": 1024,
+ "web_draco": true,
+ "textures": [
+  "BEN-SCR-CLS-130_Fabric084Ivory_Color_2k.jpg",
+  "BEN-SCR-CLS-130_Fabric084Ivory_NormalGL_2k.jpg",
+  "BEN-SCR-CLS-130_Fabric084Ivory_Roughness_2k.jpg",
+  "BEN-SCR-CLS-130_Metal007Aged_Color_2k.jpg",
+  "BEN-SCR-CLS-130_Metal007Aged_Metalness_2k.jpg",
+  "BEN-SCR-CLS-130_Metal007Aged_NormalGL_2k.jpg",
+  "BEN-SCR-CLS-130_Metal007Aged_Roughness_2k.jpg",
+  "BEN-SCR-CLS-130_Wood066_Color_2k.jpg",
+  "BEN-SCR-CLS-130_Wood066_NormalGL_2k.jpg",
+  "BEN-SCR-CLS-130_Wood066_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/classic_living.py, bench_scroll)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/BEN/BEN-SCR-CLS-130/BEN-SCR-CLS-130.blend",
+  "glb": "library/furniture/BEN/BEN-SCR-CLS-130/BEN-SCR-CLS-130.glb",
+  "web_glb": "library/furniture/BEN/BEN-SCR-CLS-130/BEN-SCR-CLS-130_web.glb",
+  "plan_svg": "library/furniture/BEN/BEN-SCR-CLS-130/BEN-SCR-CLS-130_plan.svg",
+  "ifc": "library/furniture/BEN/BEN-SCR-CLS-130/BEN-SCR-CLS-130.ifc",
+  "thumb": "library/furniture/BEN/BEN-SCR-CLS-130/BEN-SCR-CLS-130_thumb.png",
+  "textures": "library/furniture/BEN/BEN-SCR-CLS-130/textures/"
+ },
+ "build_log": [
+  "   0.4s geometry ok dims=[1.2999, 0.468, 0.6405] faces=24656 slots=['fabric', 'cushion', 'legs', 'metal']",
+  "   0.4s seat height 0.46",
+  "   2.3s blend + full glb ok, textures=10",
+  "  10.1s plan svg ok",
+  "  10.5s ifc ok",
+  " 339.9s thumbnail ok",
+  " 346.4s web glb 0.90 MB, tex 1024px q80, tris 46704, draco=True"
+ ]
+}

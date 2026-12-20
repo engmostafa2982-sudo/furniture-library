@@ -1,0 +1,47 @@
+{
+ "code": "THR-FRG-STR-130",
+ "dims_m": [
+  0.5095,
+  0.3778,
+  0.0781
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "fabric"
+ ],
+ "full_tris": 129320,
+ "web_tris": 100000,
+ "web_bytes": 812704,
+ "web_tex_px": 1024,
+ "web_draco": true,
+ "textures": [
+  "THR-FRG-STR-130_Fabric066Oat_Color_2k.jpg",
+  "THR-FRG-STR-130_Fabric066Oat_NormalGL_2k.jpg",
+  "THR-FRG-STR-130_Fabric066Oat_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/classic_living.py, throw_fringed)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/textiles/THR/THR-FRG-STR-130/THR-FRG-STR-130.blend",
+  "glb": "library/textiles/THR/THR-FRG-STR-130/THR-FRG-STR-130.glb",
+  "web_glb": "library/textiles/THR/THR-FRG-STR-130/THR-FRG-STR-130_web.glb",
+  "plan_svg": "library/textiles/THR/THR-FRG-STR-130/THR-FRG-STR-130_plan.svg",
+  "ifc": "library/textiles/THR/THR-FRG-STR-130/THR-FRG-STR-130.ifc",
+  "thumb": "library/textiles/THR/THR-FRG-STR-130/THR-FRG-STR-130_thumb.png",
+  "textures": "library/textiles/THR/THR-FRG-STR-130/textures/"
+ },
+ "build_log": [
+  "   0.5s geometry ok dims=[0.5095, 0.3778, 0.0781] faces=67250 slots=['fabric']",
+  "   0.5s seat height None",
+  "   1.2s blend + full glb ok, textures=3",
+  "  13.0s plan svg ok",
+  "  13.2s ifc ok",
+  " 288.4s thumbnail ok",
+  " 291.0s web glb 0.81 MB, tex 1024px q80, tris 100000, draco=True"
+ ]
+}

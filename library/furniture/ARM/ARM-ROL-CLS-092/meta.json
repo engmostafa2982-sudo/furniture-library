@@ -1,0 +1,57 @@
+{
+ "code": "ARM-ROL-CLS-092",
+ "dims_m": [
+  0.928,
+  0.909,
+  0.8599
+ ],
+ "seat_height_m": 0.47,
+ "slots": [
+  "fabric",
+  "cushion",
+  "legs",
+  "metal"
+ ],
+ "full_tris": 71840,
+ "web_tris": 71840,
+ "web_bytes": 966396,
+ "web_tex_px": 1024,
+ "web_draco": true,
+ "textures": [
+  "ARM-ROL-CLS-092_Fabric084Taupe_Color_2k.jpg",
+  "ARM-ROL-CLS-092_Fabric084Taupe_NormalGL_2k.jpg",
+  "ARM-ROL-CLS-092_Fabric084Taupe_Roughness_2k.jpg",
+  "ARM-ROL-CLS-092_Metal007Aged_Color_2k.jpg",
+  "ARM-ROL-CLS-092_Metal007Aged_Metalness_2k.jpg",
+  "ARM-ROL-CLS-092_Metal007Aged_NormalGL_2k.jpg",
+  "ARM-ROL-CLS-092_Metal007Aged_Roughness_2k.jpg",
+  "ARM-ROL-CLS-092_Wood066_Color_2k.jpg",
+  "ARM-ROL-CLS-092_Wood066_NormalGL_2k.jpg",
+  "ARM-ROL-CLS-092_Wood066_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/classic_living.py, sofa_classic)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/ARM/ARM-ROL-CLS-092/ARM-ROL-CLS-092.blend",
+  "glb": "library/furniture/ARM/ARM-ROL-CLS-092/ARM-ROL-CLS-092.glb",
+  "web_glb": "library/furniture/ARM/ARM-ROL-CLS-092/ARM-ROL-CLS-092_web.glb",
+  "plan_svg": "library/furniture/ARM/ARM-ROL-CLS-092/ARM-ROL-CLS-092_plan.svg",
+  "ifc": "library/furniture/ARM/ARM-ROL-CLS-092/ARM-ROL-CLS-092.ifc",
+  "thumb": "library/furniture/ARM/ARM-ROL-CLS-092/ARM-ROL-CLS-092_thumb.png",
+  "textures": "library/furniture/ARM/ARM-ROL-CLS-092/textures/"
+ },
+ "build_log": [
+  "   0.5s geometry ok dims=[0.928, 0.909, 0.8599] faces=37570 slots=['fabric', 'cushion', 'legs', 'metal']",
+  "   0.5s seat height 0.47",
+  "   3.0s blend + full glb ok, textures=10",
+  "  11.7s plan svg ok",
+  "  12.0s ifc ok",
+  " 240.3s thumbnail ok",
+  " 246.2s web glb 0.97 MB, tex 1024px q80, tris 71840, draco=True"
+ ]
+}

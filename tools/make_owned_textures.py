@@ -1086,3 +1086,81 @@ grain = _blur(r_.normal(0, 1, (H, W)), 1)
 col = col * (1 + 0.012 * g[..., None] + 0.02 * grain[..., None] * inside[..., None])
 save("NordicLakePrint001", {"Color": col, "NormalGL": normal_from(0.08 * g, 1.0), "Roughness": np.full((H, W), 0.85 * 255)},
      {"dimX_cm": 50, "dimY_cm": 70, "desc": "original print: Nordic lake, flat screen-print colours (forest ridge, lake, sage meadow, low ochre sun) inside a white margin, 500 x 700 mm"})
+
+# ================================================================ batch 15 (living, modern classic)
+# ---------------------------------------------------------------- Greek-key bordered rug 2.5 x 3.5 m (1 px = 2 mm)
+r_ = np.random.default_rng(151)
+W, H = 1250, 1750
+yy, xx = np.mgrid[0:H, 0:W]
+GREIGE, IVK, TAUK = np.array((188, 178, 162)), np.array((228, 220, 204)), np.array((126, 112, 98))
+dx = np.minimum(xx, W - 1 - xx); dy = np.minimum(yy, H - 1 - yy); d = np.minimum(dx, dy)
+col = np.zeros((H, W, 3)) + GREIGE
+KEY = ["########", ".......#", ".#####.#", ".#...#.#", ".#.#.#.#", ".#.###.#", ".#.....#", ".#######"]   # y0 at the outer edge
+KEY = np.array([[c == "#" for c in row] for row in KEY])
+c_px, b0 = 8, 46                                                           # 16 mm cells; key band 128 mm, starting 92 mm in
+col[(d >= 20) & (d < b0 + 8 * c_px + 26)] = TAUK                           # taupe outer band holding the key
+col[(d >= b0 - 6) & (d < b0 + 8 * c_px + 6)] = IVK
+band = (d >= b0) & (d < b0 + 8 * c_px)
+row_ = np.clip((d - b0) // c_px, 0, 7)
+along = np.where(dy < dx, xx, yy)                                          # run of the border this pixel belongs to
+colk = (along // c_px) % 8
+corner = (dx < b0 + 8 * c_px + 6) & (dy < b0 + 8 * c_px + 6)
+keyon = band & KEY[row_, colk] & ~corner
+col[keyon] = TAUK
+# corner blocks: concentric squares
+cs = np.maximum(np.abs(dx - (b0 + 4 * c_px)), np.abs(dy - (b0 + 4 * c_px)))
+col[corner & band & ((cs // c_px) % 2 == 0) & (np.minimum(dx, dy) >= b0)] = TAUK
+col[(d >= b0 + 8 * c_px + 40) & (d < b0 + 8 * c_px + 44)] = IVK            # inner ivory line
+col[(d >= 330) & (d < 333)] = np.array((172, 162, 146))                    # tone-on-tone panel line in the field
+tn, fb, cl = _pile(H, W, 152)
+abr = np.asarray(Image.fromarray(r_.normal(0, 1, (H // 200 + 2, 3)).astype(np.float32), mode="F").resize((W, H), Image.BICUBIC))
+shade = 1 + 0.03 * tn + 0.03 * fb.clip(-2, 2) + 0.012 * cl + 0.012 * abr
+save("GreekKeyRug001", {"Color": col * shade[..., None], "NormalGL": normal_from(0.25 * tn + 0.2 * fb + 0.6 * keyon, 0.8),
+                        "Roughness": (0.95 + 0.02 * fb.clip(-1, 1)) * 255},
+     {"dimX_cm": 250, "dimY_cm": 350, "desc": "hand-tufted wool and viscose rug, greige field with a tone-on-tone panel line, ivory Greek-key (meander) border in carved taupe on a taupe band, 2.5 x 3.5 m, mapped once"})
+
+# ---------------------------------------------------------------- classical arcade study print 500 x 700 mm (1 px = 0.5 mm)
+r_ = np.random.default_rng(153)
+W, H = 1000, 1400
+yy, xx = np.mgrid[0:H, 0:W].astype(float); yy = H - 1 - yy
+col = np.zeros((H, W, 3)) + np.array((236, 229, 214))
+SEP, WASH = np.array((96, 74, 56)), np.array((214, 200, 178))
+x0, x1, yb, yt = 170, 830, 260, 1180
+wash = (xx > x0 - 30) & (xx < x1 + 30) & (yy > yb - 40) & (yy < yt + 20)
+col[wash] = WASH * (1 + 0.03 * _blur(r_.normal(0, 1, (H, W)), 6)[wash][:, None])
+ink = np.zeros((H, W), bool)
+def line_h(y, a, b, t=1.6): return (np.abs(yy - y) < t) & (xx >= a) & (xx <= b)
+def line_v(x, a, b, t=1.6): return (np.abs(xx - x) < t) & (yy >= a) & (yy <= b)
+ink |= line_h(yb, x0, x1, 2.2) | line_h(yb + 40, x0, x1) | line_h(yb + 46, x0, x1)          # stylobate
+cx = (x0 + x1) / 2; R_ = 210; spring = 860
+for s in (-1, 1):
+    xc = cx + s * (R_ + 55)                                                  # column centre lines
+    for k in range(-3, 4):                                                   # fluted shaft
+        ink |= line_v(xc + k * 13, yb + 80, spring - 50, 1.1 if k else 1.4)
+    ink |= line_h(yb + 80, xc - 52, xc + 52) | line_h(yb + 66, xc - 58, xc + 58) | line_h(yb + 46, xc - 64, xc + 64)   # base
+    ink |= line_h(spring - 50, xc - 54, xc + 54) | line_h(spring - 20, xc - 64, xc + 64) | line_h(spring, xc - 70, xc + 70)  # capital
+    for v_ in (-1, 1):                                                       # volutes
+        ink |= np.abs(np.hypot(xx - (xc + v_ * 52), yy - (spring - 34)) - 13) < 1.3
+    ink |= line_v(xc + s * 70, spring, yt - 120)                              # pier edge up to the entablature
+r = np.hypot(xx - cx, yy - spring)
+ink |= ((np.abs(r - R_) < 1.8) | (np.abs(r - (R_ + 26)) < 1.3) | (np.abs(r - (R_ + 34)) < 1.0)) & (yy >= spring)   # archivolt
+for k in range(9):                                                           # voussoir joints
+    a = math.pi * (k + 0.5) / 9
+    t_ = (xx - cx) * math.sin(a) - (yy - spring) * math.cos(a)
+    ink |= (np.abs(t_) < 1.1) & (r > R_) & (r < R_ + 26) & (yy >= spring)
+ink |= np.abs(np.hypot(xx - cx, yy - (spring + R_ + 13)) - 15) < 1.4       # keystone roundel
+ink |= line_h(yt - 120, x0, x1) | line_h(yt - 80, x0, x1, 2.2) | line_h(yt - 40, x0, x1) | line_h(yt, x0, x1, 2.2)  # entablature
+for k in range(int((x1 - x0) / 30)):                                         # dentils
+    xa = x0 + 8 + k * 30
+    ink |= (yy > yt - 76) & (yy < yt - 46) & ((np.abs(xx - xa) < 1.0) | (np.abs(xx - xa - 16) < 1.0)) & (xx < x1)
+ink |= line_v(x0, yb, yt) | line_v(x1, yb, yt)
+shadow = (r < R_) & (yy >= spring) | ((np.abs(xx - cx) < R_) & (yy < spring) & (yy > yb + 46))   # soft wash inside the opening
+col[shadow & wash] *= 0.93
+for k in range(3):                                                           # ruled title lines (no legible text)
+    ink |= line_h(150 - 22 * k, cx - 160 + 40 * k, cx + 160 - 40 * k, 0.9)
+wob = _blur(r_.normal(0, 1, (H, W)), 2)
+col[ink] = SEP * (1 + 0.08 * wob[ink][:, None])
+g = paper(H, W, 154)
+col = col * (1 + 0.012 * g[..., None])
+save("ArcadeStudyPrint001", {"Color": col, "NormalGL": normal_from(0.08 * g, 1.0), "Roughness": np.full((H, W), 0.86 * 255)},
+     {"dimX_cm": 50, "dimY_cm": 70, "desc": "original print: classical arcade study, sepia line drawing (fluted Ionic columns, archivolt with keystone, dentil entablature) over a stone wash on cream paper, 500 x 700 mm"})

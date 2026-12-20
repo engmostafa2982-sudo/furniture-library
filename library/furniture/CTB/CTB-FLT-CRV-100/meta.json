@@ -1,0 +1,56 @@
+{
+ "code": "CTB-FLT-CRV-100",
+ "dims_m": [
+  1.0,
+  1.0,
+  0.4
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "metal",
+  "body",
+  "stone"
+ ],
+ "full_tris": 4348,
+ "web_tris": 4348,
+ "web_bytes": 890360,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "CTB-FLT-CRV-100_Marble014_Color_2k.jpg",
+  "CTB-FLT-CRV-100_Marble014_NormalGL_2k.jpg",
+  "CTB-FLT-CRV-100_Marble014_Roughness_2k.jpg",
+  "CTB-FLT-CRV-100_Metal007Aged_Color_2k.jpg",
+  "CTB-FLT-CRV-100_Metal007Aged_Metalness_2k.jpg",
+  "CTB-FLT-CRV-100_Metal007Aged_NormalGL_2k.jpg",
+  "CTB-FLT-CRV-100_Metal007Aged_Roughness_2k.jpg",
+  "CTB-FLT-CRV-100_PaintGreige001_Color_2k.jpg",
+  "CTB-FLT-CRV-100_PaintGreige001_NormalGL_2k.jpg",
+  "CTB-FLT-CRV-100_PaintGreige001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/classic_living.py, coffee_fluted_drum)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/CTB/CTB-FLT-CRV-100/CTB-FLT-CRV-100.blend",
+  "glb": "library/furniture/CTB/CTB-FLT-CRV-100/CTB-FLT-CRV-100.glb",
+  "web_glb": "library/furniture/CTB/CTB-FLT-CRV-100/CTB-FLT-CRV-100_web.glb",
+  "plan_svg": "library/furniture/CTB/CTB-FLT-CRV-100/CTB-FLT-CRV-100_plan.svg",
+  "ifc": "library/furniture/CTB/CTB-FLT-CRV-100/CTB-FLT-CRV-100.ifc",
+  "thumb": "library/furniture/CTB/CTB-FLT-CRV-100/CTB-FLT-CRV-100_thumb.png",
+  "textures": "library/furniture/CTB/CTB-FLT-CRV-100/textures/"
+ },
+ "build_log": [
+  "   0.1s geometry ok dims=[1.0, 1.0, 0.4] faces=3004 slots=['metal', 'body', 'stone']",
+  "   0.1s seat height None",
+  "   1.3s blend + full glb ok, textures=10",
+  "   3.1s plan svg ok",
+  "   3.3s ifc ok",
+  " 143.9s thumbnail ok",
+  " 145.7s web glb 0.89 MB, tex 1024px q82, tris 4348, draco=False"
+ ]
+}

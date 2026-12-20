@@ -1,0 +1,57 @@
+{
+ "code": "SCR-PNL-CLS-150",
+ "dims_m": [
+  1.3329,
+  0.2556,
+  1.8
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "frame",
+  "fabric",
+  "metal"
+ ],
+ "full_tris": 20388,
+ "web_tris": 20388,
+ "web_bytes": 856828,
+ "web_tex_px": 1024,
+ "web_draco": true,
+ "textures": [
+  "SCR-PNL-CLS-150_Fabric084Taupe_Color_2k.jpg",
+  "SCR-PNL-CLS-150_Fabric084Taupe_NormalGL_2k.jpg",
+  "SCR-PNL-CLS-150_Fabric084Taupe_Roughness_2k.jpg",
+  "SCR-PNL-CLS-150_Metal007Aged_Color_2k.jpg",
+  "SCR-PNL-CLS-150_Metal007Aged_Metalness_2k.jpg",
+  "SCR-PNL-CLS-150_Metal007Aged_NormalGL_2k.jpg",
+  "SCR-PNL-CLS-150_Metal007Aged_Roughness_2k.jpg",
+  "SCR-PNL-CLS-150_PaintWhite001_Color_2k.jpg",
+  "SCR-PNL-CLS-150_PaintWhite001_NormalGL_2k.jpg",
+  "SCR-PNL-CLS-150_PaintWhite001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/classic_living.py, screen_panelled)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/SCR/SCR-PNL-CLS-150/SCR-PNL-CLS-150.blend",
+  "glb": "library/furniture/SCR/SCR-PNL-CLS-150/SCR-PNL-CLS-150.glb",
+  "web_glb": "library/furniture/SCR/SCR-PNL-CLS-150/SCR-PNL-CLS-150_web.glb",
+  "plan_svg": "library/furniture/SCR/SCR-PNL-CLS-150/SCR-PNL-CLS-150_plan.svg",
+  "ifc": "library/furniture/SCR/SCR-PNL-CLS-150/SCR-PNL-CLS-150.ifc",
+  "thumb": "library/furniture/SCR/SCR-PNL-CLS-150/SCR-PNL-CLS-150_thumb.png",
+  "textures": "library/furniture/SCR/SCR-PNL-CLS-150/textures/"
+ },
+ "build_log": [
+  "cleanup: 6 degenerate faces dissolved",
+  "   0.2s geometry ok dims=[1.3329, 0.2556, 1.8] faces=12492 slots=['frame', 'fabric', 'metal']",
+  "   0.2s seat height None",
+  "   1.3s blend + full glb ok, textures=10",
+  "   6.4s plan svg ok",
+  "   6.7s ifc ok",
+  " 237.7s thumbnail ok",
+  " 241.0s web glb 0.86 MB, tex 1024px q80, tris 20388, draco=True"
+ ]
+}

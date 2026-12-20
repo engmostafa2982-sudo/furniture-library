@@ -1,0 +1,52 @@
+{
+ "code": "WSC-PIC-CLS-060",
+ "dims_m": [
+  0.604,
+  0.263,
+  0.147
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "metal",
+  "bulb"
+ ],
+ "full_tris": 1272,
+ "web_tris": 1272,
+ "web_bytes": 270480,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "WSC-PIC-CLS-060_BulbWarm001_Color_2k.jpg",
+  "WSC-PIC-CLS-060_BulbWarm001_NormalGL_2k.jpg",
+  "WSC-PIC-CLS-060_BulbWarm001_Roughness_2k.jpg",
+  "WSC-PIC-CLS-060_Metal007Aged_Color_2k.jpg",
+  "WSC-PIC-CLS-060_Metal007Aged_Metalness_2k.jpg",
+  "WSC-PIC-CLS-060_Metal007Aged_NormalGL_2k.jpg",
+  "WSC-PIC-CLS-060_Metal007Aged_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/classic_living.py, picture_light)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/lighting/WSC/WSC-PIC-CLS-060/WSC-PIC-CLS-060.blend",
+  "glb": "library/lighting/WSC/WSC-PIC-CLS-060/WSC-PIC-CLS-060.glb",
+  "web_glb": "library/lighting/WSC/WSC-PIC-CLS-060/WSC-PIC-CLS-060_web.glb",
+  "plan_svg": "library/lighting/WSC/WSC-PIC-CLS-060/WSC-PIC-CLS-060_plan.svg",
+  "ifc": "library/lighting/WSC/WSC-PIC-CLS-060/WSC-PIC-CLS-060.ifc",
+  "thumb": "library/lighting/WSC/WSC-PIC-CLS-060/WSC-PIC-CLS-060_thumb.png",
+  "textures": "library/lighting/WSC/WSC-PIC-CLS-060/textures/"
+ },
+ "build_log": [
+  "   0.1s geometry ok dims=[0.604, 0.263, 0.147] faces=724 slots=['metal', 'bulb']",
+  "   0.1s seat height None",
+  "   0.6s blend + full glb ok, textures=7",
+  "   0.9s plan svg ok",
+  "   1.0s ifc ok",
+  " 246.9s thumbnail ok",
+  " 247.7s web glb 0.27 MB, tex 1024px q82, tris 1272, draco=False"
+ ]
+}

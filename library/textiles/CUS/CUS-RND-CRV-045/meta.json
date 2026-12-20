@@ -1,0 +1,47 @@
+{
+ "code": "CUS-RND-CRV-045",
+ "dims_m": [
+  0.765,
+  0.4764,
+  0.4561
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "cushion"
+ ],
+ "full_tris": 47936,
+ "web_tris": 47936,
+ "web_bytes": 494664,
+ "web_tex_px": 1024,
+ "web_draco": true,
+ "textures": [
+  "CUS-RND-CRV-045_Fabric084Champagne_Color_2k.jpg",
+  "CUS-RND-CRV-045_Fabric084Champagne_NormalGL_2k.jpg",
+  "CUS-RND-CRV-045_Fabric084Champagne_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/classic_living.py, cushions_round_pleated)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/textiles/CUS/CUS-RND-CRV-045/CUS-RND-CRV-045.blend",
+  "glb": "library/textiles/CUS/CUS-RND-CRV-045/CUS-RND-CRV-045.glb",
+  "web_glb": "library/textiles/CUS/CUS-RND-CRV-045/CUS-RND-CRV-045_web.glb",
+  "plan_svg": "library/textiles/CUS/CUS-RND-CRV-045/CUS-RND-CRV-045_plan.svg",
+  "ifc": "library/textiles/CUS/CUS-RND-CRV-045/CUS-RND-CRV-045.ifc",
+  "thumb": "library/textiles/CUS/CUS-RND-CRV-045/CUS-RND-CRV-045_thumb.png",
+  "textures": "library/textiles/CUS/CUS-RND-CRV-045/textures/"
+ },
+ "build_log": [
+  "   1.1s geometry ok dims=[0.765, 0.4764, 0.4561] faces=44480 slots=['cushion']",
+  "   1.1s seat height None",
+  "   1.7s blend + full glb ok, textures=3",
+  "  10.6s plan svg ok",
+  "  10.8s ifc ok",
+  " 183.7s thumbnail ok",
+  " 185.3s web glb 0.49 MB, tex 1024px q80, tris 47936, draco=True"
+ ]
+}

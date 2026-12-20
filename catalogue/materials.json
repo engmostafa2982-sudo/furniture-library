@@ -2822,5 +2822,117 @@
   "licence": "Owned (made for this library)",
   "licence_url": null,
   "status": "approved"
+ },
+ {
+  "code": "MAT-FAB-IVR-084",
+  "type": "fabric",
+  "subtype": "short-pile microfibre (velvet look)",
+  "name_en": "Velvet-look microfibre upholstery, ivory",
+  "name_ar": "قماش تنجيد مايكروفايبر بمظهر المخمل، عاجي",
+  "base_colour_hex": "#d5cbba",
+  "tintable": true,
+  "repeat_m": 0.4,
+  "texture_res": "2K",
+  "texture_files": [
+   "_sources/derived/Fabric084Ivory/2K/Fabric084Ivory_2K-JPG_AmbientOcclusion.jpg",
+   "_sources/derived/Fabric084Ivory/2K/Fabric084Ivory_2K-JPG_Color.jpg",
+   "_sources/derived/Fabric084Ivory/2K/Fabric084Ivory_2K-JPG_Displacement.jpg",
+   "_sources/derived/Fabric084Ivory/2K/Fabric084Ivory_2K-JPG_NormalGL.jpg",
+   "_sources/derived/Fabric084Ivory/2K/Fabric084Ivory_2K-JPG_Roughness.jpg"
+  ],
+  "applies_to": [
+   "fabric",
+   "cushion",
+   "seat"
+  ],
+  "price_sar_m2": 140,
+  "price_estimated": true,
+  "source": "ambientCG Fabric084 (adjusted: colour re-centred to ivory sRGB (214,204,186), contrast x0.75; normal map flattened to 30% (smooth velvet pile))",
+  "source_url": "https://ambientcg.com/view?id=Fabric084",
+  "licence": "CC0 1.0",
+  "licence_url": "https://docs.ambientcg.com/license/",
+  "status": "approved"
+ },
+ {
+  "code": "MAT-FAB-SLT-084",
+  "type": "fabric",
+  "subtype": "short-pile microfibre (velvet look)",
+  "name_en": "Velvet-look microfibre upholstery, slate blue-grey",
+  "name_ar": "قماش تنجيد مايكروفايبر بمظهر المخمل، رمادي أزرق أردوازي",
+  "base_colour_hex": "#5c6872",
+  "tintable": true,
+  "repeat_m": 0.4,
+  "texture_res": "2K",
+  "texture_files": [
+   "_sources/derived/Fabric084Slate/2K/Fabric084Slate_2K-JPG_AmbientOcclusion.jpg",
+   "_sources/derived/Fabric084Slate/2K/Fabric084Slate_2K-JPG_Color.jpg",
+   "_sources/derived/Fabric084Slate/2K/Fabric084Slate_2K-JPG_Displacement.jpg",
+   "_sources/derived/Fabric084Slate/2K/Fabric084Slate_2K-JPG_NormalGL.jpg",
+   "_sources/derived/Fabric084Slate/2K/Fabric084Slate_2K-JPG_Roughness.jpg"
+  ],
+  "applies_to": [
+   "fabric",
+   "cushion",
+   "seat"
+  ],
+  "price_sar_m2": 140,
+  "price_estimated": true,
+  "source": "ambientCG Fabric084 (adjusted: colour re-centred to slate blue-grey sRGB (92,104,114), contrast x0.85; normal map flattened to 30% (smooth velvet pile))",
+  "source_url": "https://ambientcg.com/view?id=Fabric084",
+  "licence": "CC0 1.0",
+  "licence_url": "https://docs.ambientcg.com/license/",
+  "status": "approved"
+ },
+ {
+  "code": "MAT-ART-ARK-001",
+  "type": "art",
+  "subtype": "giclée print on paper",
+  "name_en": "Original print, Classical arcade study (50 x 70 cm)",
+  "name_ar": "لوحة أصلية مطبوعة، دراسة رواق كلاسيكي (50 × 70 سم)",
+  "base_colour_hex": "#d6cab8",
+  "tintable": false,
+  "repeat_m": 0.7,
+  "texture_res": "2K",
+  "texture_files": [
+   "_sources/owned/ArcadeStudyPrint001/2K/ArcadeStudyPrint001_2K-JPG_Color.jpg",
+   "_sources/owned/ArcadeStudyPrint001/2K/ArcadeStudyPrint001_2K-JPG_NormalGL.jpg",
+   "_sources/owned/ArcadeStudyPrint001/2K/ArcadeStudyPrint001_2K-JPG_Roughness.jpg"
+  ],
+  "applies_to": [
+   "panel"
+  ],
+  "price_sar_m2": 0,
+  "price_estimated": true,
+  "source": "Made for this library (tools/make_owned_textures.py, ArcadeStudyPrint001)",
+  "source_url": null,
+  "licence": "Owned (made for this library)",
+  "licence_url": null,
+  "status": "approved"
+ },
+ {
+  "code": "MAT-TEX-GKY-001",
+  "type": "textile",
+  "subtype": "hand-tufted wool and viscose, carved border",
+  "name_en": "Greek-key bordered wool rug design, greige with ivory and taupe border (2.5 x 3.5 m)",
+  "name_ar": "تصميم سجادة صوف بإطار المفتاح اليوناني، رمادي بيج بإطار عاجي وبني رمادي (2.5 × 3.5 م)",
+  "base_colour_hex": "#b5ab9b",
+  "tintable": false,
+  "repeat_m": 3.5,
+  "texture_res": "2K",
+  "texture_files": [
+   "_sources/owned/GreekKeyRug001/2K/GreekKeyRug001_2K-JPG_Color.jpg",
+   "_sources/owned/GreekKeyRug001/2K/GreekKeyRug001_2K-JPG_NormalGL.jpg",
+   "_sources/owned/GreekKeyRug001/2K/GreekKeyRug001_2K-JPG_Roughness.jpg"
+  ],
+  "applies_to": [
+   "fabric"
+  ],
+  "price_sar_m2": 0,
+  "price_estimated": true,
+  "source": "Made for this library (tools/make_owned_textures.py, GreekKeyRug001)",
+  "source_url": null,
+  "licence": "Owned (made for this library)",
+  "licence_url": null,
+  "status": "approved"
  }
 ]

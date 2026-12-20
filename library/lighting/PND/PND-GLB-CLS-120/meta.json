@@ -1,0 +1,56 @@
+{
+ "code": "PND-GLB-CLS-120",
+ "dims_m": [
+  1.232,
+  0.16,
+  0.75
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "metal",
+  "glass",
+  "bulb"
+ ],
+ "full_tris": 15868,
+ "web_tris": 15868,
+ "web_bytes": 741948,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "PND-GLB-CLS-120_BulbWarm001_Color_2k.jpg",
+  "PND-GLB-CLS-120_BulbWarm001_NormalGL_2k.jpg",
+  "PND-GLB-CLS-120_BulbWarm001_Roughness_2k.jpg",
+  "PND-GLB-CLS-120_GlassOpal001_Color_2k.jpg",
+  "PND-GLB-CLS-120_GlassOpal001_NormalGL_2k.jpg",
+  "PND-GLB-CLS-120_GlassOpal001_Roughness_2k.jpg",
+  "PND-GLB-CLS-120_Metal007Aged_Color_2k.jpg",
+  "PND-GLB-CLS-120_Metal007Aged_Metalness_2k.jpg",
+  "PND-GLB-CLS-120_Metal007Aged_NormalGL_2k.jpg",
+  "PND-GLB-CLS-120_Metal007Aged_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/classic_living.py, pendant_globe_bar)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/lighting/PND/PND-GLB-CLS-120/PND-GLB-CLS-120.blend",
+  "glb": "library/lighting/PND/PND-GLB-CLS-120/PND-GLB-CLS-120.glb",
+  "web_glb": "library/lighting/PND/PND-GLB-CLS-120/PND-GLB-CLS-120_web.glb",
+  "plan_svg": "library/lighting/PND/PND-GLB-CLS-120/PND-GLB-CLS-120_plan.svg",
+  "ifc": "library/lighting/PND/PND-GLB-CLS-120/PND-GLB-CLS-120.ifc",
+  "thumb": "library/lighting/PND/PND-GLB-CLS-120/PND-GLB-CLS-120_thumb.png",
+  "textures": "library/lighting/PND/PND-GLB-CLS-120/textures/"
+ },
+ "build_log": [
+  "   0.2s geometry ok dims=[1.232, 0.16, 0.75] faces=8438 slots=['metal', 'glass', 'bulb']",
+  "   0.2s seat height None",
+  "   0.8s blend + full glb ok, textures=10",
+  "   7.7s plan svg ok",
+  "   7.9s ifc ok",
+  " 291.5s thumbnail ok",
+  " 292.5s web glb 0.74 MB, tex 1024px q82, tris 15868, draco=False"
+ ]
+}

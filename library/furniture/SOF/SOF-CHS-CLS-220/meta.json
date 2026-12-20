@@ -1,0 +1,55 @@
+{
+ "code": "SOF-CHS-CLS-220",
+ "dims_m": [
+  2.2,
+  0.927,
+  0.764
+ ],
+ "seat_height_m": 0.46,
+ "slots": [
+  "fabric",
+  "cushion",
+  "legs"
+ ],
+ "full_tris": 4091336,
+ "web_tris": 100000,
+ "web_bytes": 560636,
+ "web_tex_px": 512,
+ "web_draco": true,
+ "textures": [
+  "SOF-CHS-CLS-220_Leather029Cognac_Color_2k.jpg",
+  "SOF-CHS-CLS-220_Leather029Cognac_NormalGL_2k.jpg",
+  "SOF-CHS-CLS-220_Leather029Cognac_Roughness_2k.jpg",
+  "SOF-CHS-CLS-220_Wood066_Color_2k.jpg",
+  "SOF-CHS-CLS-220_Wood066_NormalGL_2k.jpg",
+  "SOF-CHS-CLS-220_Wood066_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/classic_living.py, sofa_chesterfield)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/SOF/SOF-CHS-CLS-220/SOF-CHS-CLS-220.blend",
+  "glb": "library/furniture/SOF/SOF-CHS-CLS-220/SOF-CHS-CLS-220.glb",
+  "web_glb": "library/furniture/SOF/SOF-CHS-CLS-220/SOF-CHS-CLS-220_web.glb",
+  "plan_svg": "library/furniture/SOF/SOF-CHS-CLS-220/SOF-CHS-CLS-220_plan.svg",
+  "ifc": "library/furniture/SOF/SOF-CHS-CLS-220/SOF-CHS-CLS-220.ifc",
+  "thumb": "library/furniture/SOF/SOF-CHS-CLS-220/SOF-CHS-CLS-220_thumb.png",
+  "textures": "library/furniture/SOF/SOF-CHS-CLS-220/textures/"
+ },
+ "build_log": [
+  "  32.4s geometry ok dims=[2.2, 0.927, 0.764] faces=2133368 slots=['fabric', 'cushion', 'legs']",
+  "  32.5s seat height 0.46",
+  "full glb textures re-encoded JPEG q92 (140.2 MB)",
+  "full glb textures re-encoded JPEG q88 (138.2 MB)",
+  "full glb textures re-encoded JPEG q84 (137.1 MB)",
+  "  57.2s blend + full glb ok, textures=6",
+  " 127.6s plan svg ok",
+  " 127.8s ifc ok",
+  " 369.7s thumbnail ok",
+  " 550.0s web glb 0.56 MB, tex 512px q75, tris 100000, draco=True"
+ ]
+}

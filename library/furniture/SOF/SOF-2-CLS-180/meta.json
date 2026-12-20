@@ -1,0 +1,57 @@
+{
+ "code": "SOF-2-CLS-180",
+ "dims_m": [
+  1.808,
+  0.949,
+  0.8599
+ ],
+ "seat_height_m": 0.47,
+ "slots": [
+  "fabric",
+  "cushion",
+  "legs",
+  "metal"
+ ],
+ "full_tris": 112120,
+ "web_tris": 100000,
+ "web_bytes": 433044,
+ "web_tex_px": 512,
+ "web_draco": true,
+ "textures": [
+  "SOF-2-CLS-180_Fabric084Slate_Color_2k.jpg",
+  "SOF-2-CLS-180_Fabric084Slate_NormalGL_2k.jpg",
+  "SOF-2-CLS-180_Fabric084Slate_Roughness_2k.jpg",
+  "SOF-2-CLS-180_Metal007Aged_Color_2k.jpg",
+  "SOF-2-CLS-180_Metal007Aged_Metalness_2k.jpg",
+  "SOF-2-CLS-180_Metal007Aged_NormalGL_2k.jpg",
+  "SOF-2-CLS-180_Metal007Aged_Roughness_2k.jpg",
+  "SOF-2-CLS-180_Wood066_Color_2k.jpg",
+  "SOF-2-CLS-180_Wood066_NormalGL_2k.jpg",
+  "SOF-2-CLS-180_Wood066_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/classic_living.py, sofa_classic)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/SOF/SOF-2-CLS-180/SOF-2-CLS-180.blend",
+  "glb": "library/furniture/SOF/SOF-2-CLS-180/SOF-2-CLS-180.glb",
+  "web_glb": "library/furniture/SOF/SOF-2-CLS-180/SOF-2-CLS-180_web.glb",
+  "plan_svg": "library/furniture/SOF/SOF-2-CLS-180/SOF-2-CLS-180_plan.svg",
+  "ifc": "library/furniture/SOF/SOF-2-CLS-180/SOF-2-CLS-180.ifc",
+  "thumb": "library/furniture/SOF/SOF-2-CLS-180/SOF-2-CLS-180_thumb.png",
+  "textures": "library/furniture/SOF/SOF-2-CLS-180/textures/"
+ },
+ "build_log": [
+  "   0.9s geometry ok dims=[1.808, 0.949, 0.8599] faces=58518 slots=['fabric', 'cushion', 'legs', 'metal']",
+  "   0.9s seat height 0.47",
+  "   3.3s blend + full glb ok, textures=10",
+  "  14.0s plan svg ok",
+  "  14.4s ifc ok",
+  " 251.0s thumbnail ok",
+  " 261.5s web glb 0.43 MB, tex 512px q75, tris 100000, draco=True"
+ ]
+}

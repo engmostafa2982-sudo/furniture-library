@@ -1,0 +1,52 @@
+{
+ "code": "STB-TRP-CRV-050",
+ "dims_m": [
+  0.512,
+  0.512,
+  0.572
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "stone",
+  "metal"
+ ],
+ "full_tris": 10092,
+ "web_tris": 10092,
+ "web_bytes": 709292,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "STB-TRP-CRV-050_Marble021_Color_2k.jpg",
+  "STB-TRP-CRV-050_Marble021_NormalGL_2k.jpg",
+  "STB-TRP-CRV-050_Marble021_Roughness_2k.jpg",
+  "STB-TRP-CRV-050_Metal007Aged_Color_2k.jpg",
+  "STB-TRP-CRV-050_Metal007Aged_Metalness_2k.jpg",
+  "STB-TRP-CRV-050_Metal007Aged_NormalGL_2k.jpg",
+  "STB-TRP-CRV-050_Metal007Aged_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/classic_living.py, side_brass_tripod)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/STB/STB-TRP-CRV-050/STB-TRP-CRV-050.blend",
+  "glb": "library/furniture/STB/STB-TRP-CRV-050/STB-TRP-CRV-050.glb",
+  "web_glb": "library/furniture/STB/STB-TRP-CRV-050/STB-TRP-CRV-050_web.glb",
+  "plan_svg": "library/furniture/STB/STB-TRP-CRV-050/STB-TRP-CRV-050_plan.svg",
+  "ifc": "library/furniture/STB/STB-TRP-CRV-050/STB-TRP-CRV-050.ifc",
+  "thumb": "library/furniture/STB/STB-TRP-CRV-050/STB-TRP-CRV-050_thumb.png",
+  "textures": "library/furniture/STB/STB-TRP-CRV-050/textures/"
+ },
+ "build_log": [
+  "   0.1s geometry ok dims=[0.512, 0.512, 0.572] faces=5166 slots=['stone', 'metal']",
+  "   0.1s seat height None",
+  "   1.2s blend + full glb ok, textures=7",
+  "   5.3s plan svg ok",
+  "   5.4s ifc ok",
+  " 261.4s thumbnail ok",
+  " 263.0s web glb 0.71 MB, tex 1024px q82, tris 10092, draco=False"
+ ]
+}

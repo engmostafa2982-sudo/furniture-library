@@ -75,6 +75,11 @@ SETS = {
                           "note": "re-toned from luminance to white-oiled oak sRGB (206,184,152), grain contrast x1.1 (Nordic white-oil finish)"},
     "Fabric066Fog": {"src": "Fabric066", "color_target": (190, 190, 186), "color_contrast": 0.7,
                      "note": "colour re-centred to light fog grey sRGB (190,190,186), contrast x0.7"},
+    # batch 15: living, modern classic, velvet-look microfibre
+    "Fabric084Ivory": {"src": "Fabric084", "color_target": (214, 204, 186), "color_contrast": 0.75,
+                       "normal_keep": 0.3, "note": "colour re-centred to ivory sRGB (214,204,186), contrast x0.75; normal map flattened to 30% (smooth velvet pile)"},
+    "Fabric084Slate": {"src": "Fabric084", "color_target": (92, 104, 114), "color_contrast": 0.85,
+                       "normal_keep": 0.3, "note": "colour re-centred to slate blue-grey sRGB (92,104,114), contrast x0.85; normal map flattened to 30% (smooth velvet pile)"},
 }
 
 

@@ -1,0 +1,57 @@
+{
+ "code": "POF-TUF-STR-110",
+ "dims_m": [
+  1.112,
+  0.712,
+  0.462
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "fabric",
+  "legs",
+  "metal"
+ ],
+ "full_tris": 163640,
+ "web_tris": 24000,
+ "web_bytes": 941036,
+ "web_tex_px": 512,
+ "web_draco": false,
+ "textures": [
+  "POF-TUF-STR-110_Fabric084Taupe_Color_2k.jpg",
+  "POF-TUF-STR-110_Fabric084Taupe_NormalGL_2k.jpg",
+  "POF-TUF-STR-110_Fabric084Taupe_Roughness_2k.jpg",
+  "POF-TUF-STR-110_Metal007Aged_Color_2k.jpg",
+  "POF-TUF-STR-110_Metal007Aged_Metalness_2k.jpg",
+  "POF-TUF-STR-110_Metal007Aged_NormalGL_2k.jpg",
+  "POF-TUF-STR-110_Metal007Aged_Roughness_2k.jpg",
+  "POF-TUF-STR-110_Wood066_Color_2k.jpg",
+  "POF-TUF-STR-110_Wood066_NormalGL_2k.jpg",
+  "POF-TUF-STR-110_Wood066_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/classic_living.py, ottoman_cocktail)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/POF/POF-TUF-STR-110/POF-TUF-STR-110.blend",
+  "glb": "library/furniture/POF/POF-TUF-STR-110/POF-TUF-STR-110.glb",
+  "web_glb": "library/furniture/POF/POF-TUF-STR-110/POF-TUF-STR-110_web.glb",
+  "plan_svg": "library/furniture/POF/POF-TUF-STR-110/POF-TUF-STR-110_plan.svg",
+  "ifc": "library/furniture/POF/POF-TUF-STR-110/POF-TUF-STR-110.ifc",
+  "thumb": "library/furniture/POF/POF-TUF-STR-110/POF-TUF-STR-110_thumb.png",
+  "textures": "library/furniture/POF/POF-TUF-STR-110/textures/"
+ },
+ "build_log": [
+  "cleanup: 11 degenerate faces dissolved",
+  "  26.2s geometry ok dims=[1.112, 0.712, 0.462] faces=126003 slots=['fabric', 'legs', 'metal']",
+  "  26.2s seat height None",
+  "  27.8s blend + full glb ok, textures=10",
+  "  39.7s plan svg ok",
+  "  40.0s ifc ok",
+  " 357.4s thumbnail ok",
+  " 365.5s web glb 0.94 MB, tex 512px q75, tris 24000, draco=False"
+ ]
+}

@@ -1,0 +1,58 @@
+{
+ "code": "BKC-ARC-CLS-100",
+ "dims_m": [
+  1.06,
+  0.3805,
+  2.1
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "body",
+  "back",
+  "door",
+  "handle"
+ ],
+ "full_tris": 6452,
+ "web_tris": 6452,
+ "web_bytes": 888820,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "BKC-ARC-CLS-100_Metal007Aged_Color_2k.jpg",
+  "BKC-ARC-CLS-100_Metal007Aged_Metalness_2k.jpg",
+  "BKC-ARC-CLS-100_Metal007Aged_NormalGL_2k.jpg",
+  "BKC-ARC-CLS-100_Metal007Aged_Roughness_2k.jpg",
+  "BKC-ARC-CLS-100_PaintCharcoal001_Color_2k.jpg",
+  "BKC-ARC-CLS-100_PaintCharcoal001_NormalGL_2k.jpg",
+  "BKC-ARC-CLS-100_PaintCharcoal001_Roughness_2k.jpg",
+  "BKC-ARC-CLS-100_PaintGreige001_Color_2k.jpg",
+  "BKC-ARC-CLS-100_PaintGreige001_NormalGL_2k.jpg",
+  "BKC-ARC-CLS-100_PaintGreige001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/classic_living.py, bookcase_arched)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/BKC/BKC-ARC-CLS-100/BKC-ARC-CLS-100.blend",
+  "glb": "library/furniture/BKC/BKC-ARC-CLS-100/BKC-ARC-CLS-100.glb",
+  "web_glb": "library/furniture/BKC/BKC-ARC-CLS-100/BKC-ARC-CLS-100_web.glb",
+  "plan_svg": "library/furniture/BKC/BKC-ARC-CLS-100/BKC-ARC-CLS-100_plan.svg",
+  "ifc": "library/furniture/BKC/BKC-ARC-CLS-100/BKC-ARC-CLS-100.ifc",
+  "thumb": "library/furniture/BKC/BKC-ARC-CLS-100/BKC-ARC-CLS-100_thumb.png",
+  "textures": "library/furniture/BKC/BKC-ARC-CLS-100/textures/"
+ },
+ "build_log": [
+  "cleanup: 16 degenerate faces dissolved",
+  "   0.2s geometry ok dims=[1.06, 0.3805, 2.1] faces=3327 slots=['body', 'back', 'door', 'handle']",
+  "   0.2s seat height None",
+  "   1.3s blend + full glb ok, textures=10",
+  "   3.0s plan svg ok",
+  "   3.2s ifc ok",
+  " 168.1s thumbnail ok",
+  " 169.1s web glb 0.89 MB, tex 1024px q82, tris 6452, draco=False"
+ ]
+}

@@ -1,0 +1,57 @@
+{
+ "code": "ARM-SLP-CLS-062",
+ "dims_m": [
+  0.62,
+  0.7528,
+  0.9407
+ ],
+ "seat_height_m": 0.46,
+ "slots": [
+  "fabric",
+  "cushion",
+  "legs",
+  "metal"
+ ],
+ "full_tris": 45628,
+ "web_tris": 45628,
+ "web_bytes": 906864,
+ "web_tex_px": 1024,
+ "web_draco": true,
+ "textures": [
+  "ARM-SLP-CLS-062_Fabric084Champagne_Color_2k.jpg",
+  "ARM-SLP-CLS-062_Fabric084Champagne_NormalGL_2k.jpg",
+  "ARM-SLP-CLS-062_Fabric084Champagne_Roughness_2k.jpg",
+  "ARM-SLP-CLS-062_Metal007Aged_Color_2k.jpg",
+  "ARM-SLP-CLS-062_Metal007Aged_Metalness_2k.jpg",
+  "ARM-SLP-CLS-062_Metal007Aged_NormalGL_2k.jpg",
+  "ARM-SLP-CLS-062_Metal007Aged_Roughness_2k.jpg",
+  "ARM-SLP-CLS-062_Wood066_Color_2k.jpg",
+  "ARM-SLP-CLS-062_Wood066_NormalGL_2k.jpg",
+  "ARM-SLP-CLS-062_Wood066_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/classic_living.py, chair_slipper)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/ARM/ARM-SLP-CLS-062/ARM-SLP-CLS-062.blend",
+  "glb": "library/furniture/ARM/ARM-SLP-CLS-062/ARM-SLP-CLS-062.glb",
+  "web_glb": "library/furniture/ARM/ARM-SLP-CLS-062/ARM-SLP-CLS-062_web.glb",
+  "plan_svg": "library/furniture/ARM/ARM-SLP-CLS-062/ARM-SLP-CLS-062_plan.svg",
+  "ifc": "library/furniture/ARM/ARM-SLP-CLS-062/ARM-SLP-CLS-062.ifc",
+  "thumb": "library/furniture/ARM/ARM-SLP-CLS-062/ARM-SLP-CLS-062_thumb.png",
+  "textures": "library/furniture/ARM/ARM-SLP-CLS-062/textures/"
+ },
+ "build_log": [
+  "   0.4s geometry ok dims=[0.62, 0.7528, 0.9407] faces=23894 slots=['fabric', 'cushion', 'legs', 'metal']",
+  "   0.4s seat height 0.46",
+  "   2.9s blend + full glb ok, textures=10",
+  "  11.3s plan svg ok",
+  "  11.6s ifc ok",
+  " 308.7s thumbnail ok",
+  " 315.0s web glb 0.91 MB, tex 1024px q80, tris 45628, draco=True"
+ ]
+}
