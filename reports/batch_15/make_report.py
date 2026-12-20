@@ -46,6 +46,7 @@ Slot maps (segmentation check for multi-slot items):
 * Changes after visual review:
   * The bookcase deck and cabinet base had dark z-fighting bands at the sides. They now project 4 to 6 mm as a lip.
   * The flanged cushions were made fuller; they still fall short (see below).
+  * The Chesterfield's full files were too large to store (4.09 M triangles; the GLB was 137 MB against a 50 MB per-file storage limit). The hidden back and side faces of the tufted panels are now merged, and the tufted face is triangulated. The pleat groove was widened from 8 to 16 mm so the diamonds no longer step. It is now 214 k triangles, with a 37 MB GLB and a 7 MB .blend.
 * New materials (4), all owned. The catalogue now has 102 materials.
   * Velvet-look microfibre in ivory (MAT-FAB-IVR-084).
   * Velvet-look microfibre in slate blue-grey (MAT-FAB-SLT-084).

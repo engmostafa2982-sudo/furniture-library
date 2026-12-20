@@ -1,3 +1,4 @@
+import math
 """Procedural modern-classic living-room pieces (batch 15). Every function returns {slot: [objects]}
 in metres, Z up, front -Y (seating: sitter faces -Y, back at +Y; wall pieces: wall at +Y;
 ceiling pieces: ceiling at the top). build_item.py assigns materials and normalises. Designs
@@ -39,7 +40,23 @@ def _shade_rings(P, name, rb, rt, z0, h, slot="metal"):
 def _tpanel(name, W, H, T, x, y_back, z0, nx, ny, dimple, cuts):
     """Upright diamond-tufted panel like classic_bed._tufted_panel, but with an explicit mesh
     density and no decimation (decimating long thin panels folds the pleats over)."""
-    return _upright(_tufted_top(name, W, H, T, 0.0, nx, ny, dimple, cuts=cuts, max_faces=None), x, y_back, z0 + H / 2)
+    objs = _tufted_top(name, W, H, T, 0.0, nx, ny, dimple, cuts=cuts, max_faces=None, pleat_w=0.016)
+    c = objs[0]   # dissolve the flat hidden faces (sides/back) only; the tufted face keeps its grid
+    import bmesh
+    bm = bmesh.new(); bm.from_mesh(c.data)
+    zt = max(v.co.z for v in bm.verts)
+    def _keep(f):
+        cc = f.calc_center_median()
+        return cc.z > zt - 0.05 and abs(cc.x) < W / 2 - 0.03 and abs(cc.y) < H / 2 - 0.03
+    low = [f for f in bm.faces if not _keep(f)]
+    low_set = set(low)
+    eds = [e for e in bm.edges if all(lf in low_set for lf in e.link_faces)]
+    vs = [v for v in bm.verts if all(lf in low_set for lf in v.link_faces)]
+    bmesh.ops.dissolve_limit(bm, angle_limit=math.radians(1.0), verts=vs, edges=eds)
+    bmesh.ops.triangulate(bm, faces=bm.faces[:])   # planar tris: dimpled quads are non-planar
+    bm.to_mesh(c.data); bm.free(); c.data.update()
+    for p_ in c.data.polygons: p_.use_smooth = True
+    return _upright(objs, x, y_back, z0 + H / 2)
 
 
 def _rot(objs, ax, deg, about=(0, 0, 0)):
@@ -114,11 +131,11 @@ def sofa_chesterfield(W=2.20, D=0.92, H=0.76, seat_h=0.46, leg_h=0.09):
     r = 0.068; zr = H - r
     # back shell and tufted inner back
     P["fabric"].append(pc.box("backshell", (W - 0.02, 0.08, zr - leg_h), (0, yb - 0.04, leg_h + (zr - leg_h) / 2), 0.02, 3))
-    P["fabric"] += _tpanel("iback", W - 0.36, zr - zd + 0.02, 0.12, 0, yb - 0.075, zd - 0.01, 12, 2, 0.026, 130)
+    P["fabric"] += _tpanel("iback", W - 0.36, zr - zd + 0.02, 0.12, 0, yb - 0.075, zd - 0.01, 12, 2, 0.026, 150)
     P["fabric"].append(pc.tube("broll", [(-W / 2 + 0.09, yb - 0.075, zr), (W / 2 - 0.09, yb - 0.075, zr)], [r, r], 32))
     for s in (-1, 1):
         P["fabric"].append(pc.box(f"armshell{s}", (0.07, D - 0.03, zr - leg_h), (s * (W / 2 - 0.035), -0.005, leg_h + (zr - leg_h) / 2), 0.02, 3))
-        arm = _tpanel(f"iarm{s}", D - 0.20, zr - zd + 0.02, 0.11, 0, 0, zd - 0.01, 4, 2, 0.026, 44)
+        arm = _tpanel(f"iarm{s}", D - 0.20, zr - zd + 0.02, 0.11, 0, 0, zd - 0.01, 4, 2, 0.026, 64)
         _rot(arm, "z", 90 if s < 0 else -90)
         _move(arm, (s * (W / 2 - 0.07), -0.045, 0))
         P["fabric"] += arm

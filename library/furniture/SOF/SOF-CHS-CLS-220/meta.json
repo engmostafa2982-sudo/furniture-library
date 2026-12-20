@@ -11,9 +11,9 @@
   "cushion",
   "legs"
  ],
- "full_tris": 4091336,
+ "full_tris": 213830,
  "web_tris": 100000,
- "web_bytes": 560636,
+ "web_bytes": 530400,
  "web_tex_px": 512,
  "web_draco": true,
  "textures": [
@@ -41,15 +41,13 @@
   "textures": "library/furniture/SOF/SOF-CHS-CLS-220/textures/"
  },
  "build_log": [
-  "  32.4s geometry ok dims=[2.2, 0.927, 0.764] faces=2133368 slots=['fabric', 'cushion', 'legs']",
-  "  32.5s seat height 0.46",
-  "full glb textures re-encoded JPEG q92 (140.2 MB)",
-  "full glb textures re-encoded JPEG q88 (138.2 MB)",
-  "full glb textures re-encoded JPEG q84 (137.1 MB)",
-  "  57.2s blend + full glb ok, textures=6",
-  " 127.6s plan svg ok",
-  " 127.8s ifc ok",
-  " 369.7s thumbnail ok",
-  " 550.0s web glb 0.56 MB, tex 512px q75, tris 100000, draco=True"
+  "cleanup: 16 degenerate faces dissolved",
+  " 412.2s geometry ok dims=[2.2, 0.927, 0.764] faces=164836 slots=['fabric', 'cushion', 'legs']",
+  " 412.2s seat height 0.46",
+  " 414.4s blend + full glb ok, textures=6",
+  " 428.7s plan svg ok",
+  " 429.1s ifc ok",
+  " 516.1s thumbnail ok",
+  " 529.4s web glb 0.53 MB, tex 512px q75, tris 100000, draco=True"
  ]
 }

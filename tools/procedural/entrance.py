@@ -98,7 +98,7 @@ def console_floating(W=1.00, D=0.35, H=0.22):
     return P
 
 
-def _tufted_top(name, W, D, T, z0, nx=6, ny=2, dimple=0.032, seed=3, cuts=26, max_faces=None):
+def _tufted_top(name, W, D, T, z0, nx=6, ny=2, dimple=0.032, seed=3, cuts=26, max_faces=None, pleat_w=0.008):
     """Diamond-tufted cushion: soft box with buttons on a diamond grid, dimples and pleats."""
     c, ws = pc.soft_box(name, (W, D, T), (0, 0, z0 + T / 2), 0.03, cuts, 0.022, 0.006, welts=True, welt_r=0.005)
     me = c.data
@@ -124,7 +124,7 @@ def _tufted_top(name, W, D, T, z0, nx=6, ny=2, dimple=0.032, seed=3, cuts=26, ma
                 u = v / L; rel = co[:, :2] - a
                 al = rel @ u; ac = rel @ np.array([-u[1], u[0]])
                 m = (al > 0) & (al < L)
-                d -= np.where(m, dimple * 0.5 * np.exp(-(ac / 0.008) ** 2) * np.sin(np.pi * np.clip(al / L, 0, 1)) ** 0.5, 0)
+                d -= np.where(m, dimple * 0.5 * np.exp(-(ac / pleat_w) ** 2) * np.sin(np.pi * np.clip(al / L, 0, 1)) ** 0.5, 0)
     co[:, 2] += d * top
     me.vertices.foreach_set("co", co.ravel()); me.update()
     if max_faces and len(me.polygons) > max_faces:      # dense grid only needed to shape the dimples

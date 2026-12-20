@@ -39,12 +39,12 @@
   {
    "check": "front_faces_minus_y",
    "pass": true,
-   "detail": "mean y of top quarter = 0.256 (back must be +Y)"
+   "detail": "mean y of top quarter = 0.143 (back must be +Y)"
   },
   {
    "check": "normals_consistent",
    "pass": true,
-   "detail": "0.40% of sampled faces point into the solid (16/4000)"
+   "detail": "0.00% of sampled faces point into the solid (0/4000)"
   },
   {
    "check": "no_duplicate_faces",
@@ -99,12 +99,12 @@
   {
    "check": "gltf_round_trip",
    "pass": true,
-   "detail": "tris 4091336->4091336, slots equal=True"
+   "detail": "tris 213830->213830, slots equal=True"
   },
   {
    "check": "web_glb_under_1MB",
    "pass": true,
-   "detail": "0.561 MB"
+   "detail": "0.530 MB"
   },
   {
    "check": "web_same_name_slots",
@@ -124,7 +124,7 @@
   {
    "check": "ifc_valid",
    "pass": true,
-   "detail": "dims [2.199 0.926 0.764]"
+   "detail": "dims [2.2   0.927 0.764]"
   },
   {
    "check": "thumbnail",
@@ -141,7 +141,7 @@
  "review_flags": [],
  "web_draco": true,
  "pass": true,
- "web_bytes": 560636,
- "tris_full": 4091336,
+ "web_bytes": 530400,
+ "tris_full": 213830,
  "tris_web": 100000
 }

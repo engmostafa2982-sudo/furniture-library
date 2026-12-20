@@ -29,6 +29,7 @@ Slot maps (segmentation check for multi-slot items):
 * Changes after visual review:
   * The bookcase deck and cabinet base had dark z-fighting bands at the sides. They now project 4 to 6 mm as a lip.
   * The flanged cushions were made fuller; they still fall short (see below).
+  * The Chesterfield's full files were too large to store (4.09 M triangles; the GLB was 137 MB against a 50 MB per-file storage limit). The hidden back and side faces of the tufted panels are now merged, and the tufted face is triangulated. The pleat groove was widened from 8 to 16 mm so the diamonds no longer step. It is now 214 k triangles, with a 37 MB GLB and a 7 MB .blend.
 * New materials (4), all owned. The catalogue now has 102 materials.
   * Velvet-look microfibre in ivory (MAT-FAB-IVR-084).
   * Velvet-look microfibre in slate blue-grey (MAT-FAB-SLT-084).
@@ -68,7 +69,7 @@ Slot maps (segmentation check for multi-slot items):
 | SOF-3-CLS-240 | Classic three-seat sofa with scroll arms, ivory velvet, 240 cm | 2.41 x 0.95 x 0.86 | 0.49 MB | 9,800 (est.) | approved | Procedural (owned geometry). Flared scroll arms over recessed panels, welted loose seat and back cushions and turned walnut legs with brass caps read as a real classic sofa. Minor: no stitching or seam puckers. |
 | SOF-2-CLS-180 | Classic two-seat sofa with scroll arms, slate velvet, 180 cm | 1.81 x 0.95 x 0.86 | 0.43 MB | 7,600 (est.) | approved | Procedural (owned geometry). Two-seat version of the scroll-arm sofa in slate velvet reads correctly; velvet sheen is subtle. |
 | ARM-ROL-CLS-092 | Classic scroll-arm armchair, taupe velvet | 0.93 x 0.91 x 0.86 | 0.97 MB | 4,200 (est.) | approved | Procedural (owned geometry). Scroll-arm armchair with welted loose cushions reads as a real club armchair. |
-| SOF-CHS-CLS-220 | Chesterfield-style tufted sofa, cognac leather, 220 cm | 2.20 x 0.93 x 0.76 | 0.56 MB | 12,500 (est.) | approved | Procedural (owned geometry). Equal-height rolled back and arms, diamond button tufting and bun feet read as a Chesterfield-style sofa. Minor: tufting is shallower than a deep-buttoned leather original; no nailhead trim. |
+| SOF-CHS-CLS-220 | Chesterfield-style tufted sofa, cognac leather, 220 cm | 2.20 x 0.93 x 0.76 | 0.53 MB | 12,500 (est.) | approved | Procedural (owned geometry). Equal-height rolled back and arms, diamond button tufting and bun feet read as a Chesterfield-style sofa. Minor: tufting is shallower than a deep-buttoned leather original; no nailhead trim. |
 | ARM-SLP-CLS-062 | Armless slipper chair, champagne velvet | 0.62 x 0.75 x 0.94 | 0.91 MB | 2,900 (est.) | approved | Procedural (owned geometry). Tall raised-centre back raked 8 degrees, loose welted seat and turned legs read as a real slipper chair. |
 | ARM-BRL-CRV-076 | Channel-tufted barrel chair, emerald velvet | 0.76 x 0.75 x 0.78 | 0.86 MB | 3,600 (est.) | approved | Procedural (owned geometry). Curved shell stepping down to the arms with vertical channel tufting and a round welted cushion reads convincingly. |
 | POF-TUF-STR-110 | Tufted cocktail ottoman on castors, 110 x 70 | 1.11 x 0.71 x 0.46 | 0.94 MB | 3,200 (est.) | approved | Procedural (owned geometry). Diamond-tufted top, welted apron and turned legs on brass castors read as a real cocktail ottoman. |
