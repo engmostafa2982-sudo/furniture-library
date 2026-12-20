@@ -1,0 +1,52 @@
+{
+ "code": "DCH-CAR-CRV-058",
+ "dims_m": [
+  0.57,
+  0.5623,
+  0.7934
+ ],
+ "seat_height_m": 0.465,
+ "slots": [
+  "wood",
+  "legs",
+  "seat"
+ ],
+ "full_tris": 25376,
+ "web_tris": 24000,
+ "web_bytes": 927720,
+ "web_tex_px": 512,
+ "web_draco": false,
+ "textures": [
+  "DCH-CAR-CRV-058_Fabric066Fog_Color_2k.jpg",
+  "DCH-CAR-CRV-058_Fabric066Fog_NormalGL_2k.jpg",
+  "DCH-CAR-CRV-058_Fabric066Fog_Roughness_2k.jpg",
+  "DCH-CAR-CRV-058_Wood049_Color_2k.jpg",
+  "DCH-CAR-CRV-058_Wood049_NormalGL_2k.jpg",
+  "DCH-CAR-CRV-058_Wood049_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/scandi_dining.py, chair_carver)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/DCH/DCH-CAR-CRV-058/DCH-CAR-CRV-058.blend",
+  "glb": "library/furniture/DCH/DCH-CAR-CRV-058/DCH-CAR-CRV-058.glb",
+  "web_glb": "library/furniture/DCH/DCH-CAR-CRV-058/DCH-CAR-CRV-058_web.glb",
+  "plan_svg": "library/furniture/DCH/DCH-CAR-CRV-058/DCH-CAR-CRV-058_plan.svg",
+  "ifc": "library/furniture/DCH/DCH-CAR-CRV-058/DCH-CAR-CRV-058.ifc",
+  "thumb": "library/furniture/DCH/DCH-CAR-CRV-058/DCH-CAR-CRV-058_thumb.png",
+  "textures": "library/furniture/DCH/DCH-CAR-CRV-058/textures/"
+ },
+ "build_log": [
+  "   0.2s geometry ok dims=[0.57, 0.5623, 0.7934] faces=13242 slots=['wood', 'legs', 'seat']",
+  "   0.2s seat height 0.465",
+  "   1.6s blend + full glb ok, textures=6",
+  "   7.5s plan svg ok",
+  "   7.8s ifc ok",
+  " 143.8s thumbnail ok",
+  " 149.0s web glb 0.93 MB, tex 512px q75, tris 24000, draco=False"
+ ]
+}

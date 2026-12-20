@@ -999,3 +999,90 @@ g = paper(H, W, 136)
 col = col * (1 - 0.18 * shadow[..., None]) * (1 + 0.012 * g[..., None])
 save("CutPaperPrint001", {"Color": col, "NormalGL": normal_from(0.08 * g, 1.0), "Roughness": np.full((H, W), 0.85 * 255)},
      {"dimX_cm": 50, "dimY_cm": 70, "desc": "original print: cut-paper shapes, a sage arch, ochre sun and ink-blue leaf over a charcoal ground line on warm white, 500 x 700 mm"})
+
+
+# ================================================================ batch 14 (dining, Scandinavian)
+# ---------------------------------------------------------------- striped flat-weave dining rug 2.4 x 3.4 m (1 px = 2 mm)
+r_ = np.random.default_rng(141)
+W, H = 1200, 1700
+yy, xx = np.mgrid[0:H, 0:W]
+IVR, CHA, OAT_, SGE = (np.array(c, float) for c in ((230, 224, 210), (70, 70, 72), (196, 182, 156), (148, 160, 140)))
+col = np.zeros((H, W, 3)) + IVR
+dist = np.minimum(np.minimum(xx, W - 1 - xx), np.minimum(yy, H - 1 - yy))
+# field: wide oat bands and pairs of fine charcoal pinstripes across the width, a single sage band near each end
+v = yy % 170
+col[(v >= 20) & (v < 70)] = OAT_
+col[((v >= 100) & (v < 104)) | ((v >= 112) & (v < 116))] = CHA
+ends = np.minimum(yy, H - 1 - yy)
+col[(ends >= 60) & (ends < 90)] = SGE
+col[ends < 20] = CHA                                                       # bound charcoal ends
+col[(np.minimum(xx, W - 1 - xx) < 10)] = CHA                              # charcoal side binding
+pick = np.sin(yy * np.pi / 1.4 + 0.35 * np.sin(xx / 19.0)) * 0.5 + 0.5
+warp = np.sin(xx * np.pi / 2.2) * 0.5 + 0.5
+irr = np.asarray(Image.fromarray(r_.normal(0, 1, (H // 25 + 2, 8)).astype(np.float32), mode="F").resize((W, H), Image.BICUBIC))
+fib = r_.normal(0, 1, (H, W))
+mel = _blur(r_.normal(0, 1, (H, W)), 2)
+col = col * (1 + 0.05 * (pick[..., None] - 0.5) + 0.02 * irr[..., None] + 0.02 * fib.clip(-2, 2)[..., None] + 0.03 * mel[..., None])
+save("StripeRugScandi001", {"Color": col, "NormalGL": normal_from(0.9 * pick + 0.25 * warp + 0.1 * fib, 0.9), "Roughness": (0.92 + 0.03 * fib.clip(-1, 1)) * 255},
+     {"dimX_cm": 240, "dimY_cm": 340, "desc": "original Scandinavian flat-weave dining rug design: ivory wool with wide oat bands, paired charcoal pinstripes, sage end bands and charcoal binding; 2.4 x 3.4 m, mapped once"})
+
+# ---------------------------------------------------------------- ticking-stripe linen, 0.3 m tile (1 px = 0.3 mm)
+r_ = np.random.default_rng(142); n = 1024
+yy, xx = np.mgrid[0:n, 0:n]
+LINW, INK = np.array((232, 228, 218), float), np.array((60, 66, 78), float)
+col = np.zeros((n, n, 3)) + LINW
+xp = yy % 256                                                              # 76.8 mm repeat: one 4 mm and one 1.2 mm ink stripe, running along U (lengthwise on runners and cushions)
+col[(xp < 13)] = INK
+col[(xp >= 30) & (xp < 34)] = INK
+weft = np.sin(yy * np.pi / 1.6) * 0.5 + 0.5; warp_ = np.sin(xx * np.pi / 1.6) * 0.5 + 0.5
+slub = _tile_noise(r_, n, 3)
+sl = np.zeros((n, n))
+for _ in range(220):                                                       # linen slubs along the weft
+    y0, x0 = r_.integers(0, n, 2); L = r_.integers(20, 90)
+    sl[y0, np.arange(x0, x0 + L) % n] += r_.uniform(0.6, 1.2)
+sl = _blur(sl, 1)
+fine = r_.normal(0, 1, (n, n))
+col = col * (1 + 0.04 * ((weft + warp_) / 2 - 0.5)[..., None] + 0.03 * slub[..., None] + 0.05 * sl[..., None] + 0.015 * fine[..., None])
+save("TickingLinen001", {"Color": col, "NormalGL": normal_from(0.6 * (weft + warp_) + 0.5 * sl + 0.2 * slub, 0.6), "Roughness": (0.9 + 0.03 * fine.clip(-1, 1)) * 255},
+     {"dimX_cm": 30, "dimY_cm": 30, "desc": "washed linen in off-white with an ink-blue ticking stripe (4 mm and 1.2 mm every 77 mm), 0.3 m tile"})
+
+# ---------------------------------------------------------------- woven Danish paper cord seat, 0.1 m tile (1 px = 0.1 mm)
+r_ = np.random.default_rng(143); n = 1024
+yy, xx = np.mgrid[0:n, 0:n].astype(float)
+P = 64.0                                                                   # 6.4 mm pitch: cords run in pairs, basket weave
+cu = (xx % P) / P; cv = (yy % P) / P
+over = ((xx // P + yy // (2 * P)) % 2 == 0)
+prof_x = np.sin(np.pi * ((xx % (P / 2)) / (P / 2))) ** 0.6               # two cords per pitch
+prof_y = np.sin(np.pi * ((yy % (P / 2)) / (P / 2))) ** 0.6
+twist_x = 0.5 + 0.5 * np.sin((yy + xx * 0.3) * 2 * np.pi / 9.0)          # paper twist along the cord
+twist_y = 0.5 + 0.5 * np.sin((xx + yy * 0.3) * 2 * np.pi / 9.0)
+hgt = np.where(over, prof_x * (0.85 + 0.15 * twist_x), prof_y * (0.85 + 0.15 * twist_y))
+CORD = np.array((206, 186, 150), float)
+tone = _tile_noise(r_, n, 30)
+col = np.zeros((n, n, 3)) + CORD * (0.72 + 0.32 * hgt[..., None]) * (1 + 0.03 * tone[..., None])
+save("PaperCord001", {"Color": col, "NormalGL": normal_from(1.6 * hgt, 0.8), "Roughness": (0.78 - 0.06 * hgt) * 255},
+     {"dimX_cm": 10, "dimY_cm": 10, "desc": "woven natural paper cord (twisted kraft cord in paired basket weave) for chair seats, 0.1 m tile"})
+
+# ---------------------------------------------------------------- Nordic lake print 500 x 700 mm (1 px = 0.5 mm)
+r_ = np.random.default_rng(144)
+W, H = 1000, 1400
+yy, xx = np.mgrid[0:H, 0:W].astype(float); yy = H - 1 - yy
+col = np.zeros((H, W, 3)) + np.array((238, 234, 224))
+m0, m1 = 140, 860                                                          # print area inside a white margin
+inside = (xx > m0 - 40) & (xx < m1 + 40) & (yy > 220) & (yy < 1200)
+def ridge(base_, amp, f, ph): return base_ + amp * np.sin(xx / W * np.pi * f + ph) + 0.4 * amp * np.sin(xx / W * np.pi * f * 2.7 + 2 * ph)
+sky = inside & (yy >= 760)
+col[sky] = (214, 220, 222)
+col[inside & (yy < ridge(900, 40, 1.3, 0.4)) & (yy >= 760)] = (150, 164, 160)          # far hills, blue-grey
+col[inside & (yy < ridge(840, 55, 2.1, 1.9)) & (yy >= 760)] = (92, 112, 104)           # forest ridge, deep green
+col[inside & (yy < 760) & (yy >= 560)] = (176, 190, 192)                                # lake
+col[inside & (yy < 760) & (yy >= 560) & (np.abs(((yy - 560) % 26) - 13) < 1.2) & ((xx // 60 + (yy // 26)) % 3 == 0)] = (214, 220, 222)  # light on water
+col[inside & (yy < 560)] = (196, 182, 156)                                              # shore, oat
+col[inside & (yy < ridge(420, 25, 1.6, 2.7))] = (150, 160, 140)                         # meadow, sage
+sun = np.hypot(xx - 650, yy - 1040) < 70
+col[sun] = (222, 170, 108)
+g = paper(H, W, 145)
+grain = _blur(r_.normal(0, 1, (H, W)), 1)
+col = col * (1 + 0.012 * g[..., None] + 0.02 * grain[..., None] * inside[..., None])
+save("NordicLakePrint001", {"Color": col, "NormalGL": normal_from(0.08 * g, 1.0), "Roughness": np.full((H, W), 0.85 * 255)},
+     {"dimX_cm": 50, "dimY_cm": 70, "desc": "original print: Nordic lake, flat screen-print colours (forest ridge, lake, sage meadow, low ochre sun) inside a white margin, 500 x 700 mm"})

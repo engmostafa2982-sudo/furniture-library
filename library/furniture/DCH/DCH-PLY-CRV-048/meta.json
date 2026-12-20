@@ -1,0 +1,52 @@
+{
+ "code": "DCH-PLY-CRV-048",
+ "dims_m": [
+  0.4604,
+  0.5116,
+  0.8009
+ ],
+ "seat_height_m": 0.46,
+ "slots": [
+  "wood",
+  "metal",
+  "trim"
+ ],
+ "full_tris": 7684,
+ "web_tris": 7684,
+ "web_bytes": 632232,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "DCH-PLY-CRV-048_PaintBlack001_Color_2k.jpg",
+  "DCH-PLY-CRV-048_PaintBlack001_NormalGL_2k.jpg",
+  "DCH-PLY-CRV-048_PaintBlack001_Roughness_2k.jpg",
+  "DCH-PLY-CRV-048_Wood068WhiteOiled_Color_2k.jpg",
+  "DCH-PLY-CRV-048_Wood068WhiteOiled_NormalGL_2k.jpg",
+  "DCH-PLY-CRV-048_Wood068WhiteOiled_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/scandi_dining.py, chair_ply_stack)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/DCH/DCH-PLY-CRV-048/DCH-PLY-CRV-048.blend",
+  "glb": "library/furniture/DCH/DCH-PLY-CRV-048/DCH-PLY-CRV-048.glb",
+  "web_glb": "library/furniture/DCH/DCH-PLY-CRV-048/DCH-PLY-CRV-048_web.glb",
+  "plan_svg": "library/furniture/DCH/DCH-PLY-CRV-048/DCH-PLY-CRV-048_plan.svg",
+  "ifc": "library/furniture/DCH/DCH-PLY-CRV-048/DCH-PLY-CRV-048.ifc",
+  "thumb": "library/furniture/DCH/DCH-PLY-CRV-048/DCH-PLY-CRV-048_thumb.png",
+  "textures": "library/furniture/DCH/DCH-PLY-CRV-048/textures/"
+ },
+ "build_log": [
+  "   0.1s geometry ok dims=[0.4604, 0.5116, 0.8009] faces=3848 slots=['wood', 'metal', 'trim']",
+  "   0.1s seat height 0.46",
+  "   1.1s blend + full glb ok, textures=6",
+  "   3.5s plan svg ok",
+  "   3.7s ifc ok",
+  " 246.9s thumbnail ok",
+  " 247.7s web glb 0.63 MB, tex 1024px q82, tris 7684, draco=False"
+ ]
+}

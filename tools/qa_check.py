@@ -24,7 +24,7 @@ TYPE = CODE.split("-")[0]
 D = os.path.join(ROOT, "library", S["section"], TYPE, CODE)
 R = {"code": CODE, "checks": [], "warnings": []}
 LICENCE_OK = ("CC0 1.0", "Owned")
-BACKED = {"SOF", "ARM", "CHR", "BED", "MJL", "BNK", "DCH", "OCH", "KCH", "KAR", "HTR"}       # types with a back that must face +Y
+BACKED = {"SOF", "ARM", "CHR", "BED", "MJL", "BNK", "DCH", "OCH", "KCH", "KAR", "HTR", "BNQ"}       # types with a back that must face +Y
 
 
 def check(name, ok, detail=""):
@@ -132,7 +132,10 @@ RANGES = {"SOF": ((1.2, 3.8), (0.6, 1.8), (0.6, 1.1), (0.36, 0.50)),
           # batch 13: home office, Scandinavian
           "DKW": ((0.60, 1.20), (0.15, 0.70), (0.50, 1.20), None),          # wall-hung fold-down desk, shown open (geometry only)
           "SCD": ((0.70, 1.20), (0.45, 0.65), (0.90, 1.70), None),          # secretary desk with hutch
-          "JNR": ((1.80, 3.60), (0.45, 0.70), (2.10, 2.80), None)}          # built-in desk / storage wall
+          "JNR": ((1.80, 3.60), (0.45, 0.70), (2.10, 2.80), None),          # built-in desk / storage wall
+          # batch 14: dining, Scandinavian
+          "BNQ": ((1.20, 3.60), (0.45, 0.75), (0.75, 1.10), (0.43, 0.50)),  # built-in banquette
+          "WNS": ((0.60, 2.40), (0.02, 0.08), (0.80, 1.50), None)}          # wainscot module
 R["review_flags"] = []
 if TYPE in RANGES:
     rg = RANGES[TYPE]; d3 = mx - mn
@@ -144,7 +147,7 @@ if TYPE in RANGES:
 ctr = (mn + mx) / 2
 check("origin_footprint_centre_on_floor", abs(ctr[0]) < 0.003 and abs(ctr[1]) < 0.003 and abs(mn[2]) < 0.002,
       f"centre_xy={np.round(ctr[:2],4)} min_z={mn[2]:.4f}")
-check("z_up_positive", mn[2] > -0.002 and mx[2] > (0.003 if TYPE in ("RUG", "TRN", "PAD") else 0.02),  # rugs, plates and desk mats are flat
+check("z_up_positive", mn[2] > -0.002 and mx[2] > (0.003 if TYPE in ("RUG", "TRN", "PAD", "PLM") else 0.02),  # rugs, plates and desk mats are flat
       f"z range {mn[2]:.3f}..{mx[2]:.3f}")
 if TYPE in BACKED:
     top = v[v[:, 2] > mn[2] + 0.75 * (mx[2] - mn[2])]

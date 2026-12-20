@@ -1,0 +1,60 @@
+{
+ "code": "PND-TRI-STR-090",
+ "dims_m": [
+  0.9,
+  0.2,
+  1.002
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "glass",
+  "wood",
+  "bulb",
+  "trim",
+  "metal"
+ ],
+ "full_tris": 21504,
+ "web_tris": 21504,
+ "web_bytes": 529380,
+ "web_tex_px": 1024,
+ "web_draco": true,
+ "textures": [
+  "PND-TRI-STR-090_BulbWarm001_Color_2k.jpg",
+  "PND-TRI-STR-090_BulbWarm001_NormalGL_2k.jpg",
+  "PND-TRI-STR-090_BulbWarm001_Roughness_2k.jpg",
+  "PND-TRI-STR-090_GlassOpal001_Color_2k.jpg",
+  "PND-TRI-STR-090_GlassOpal001_NormalGL_2k.jpg",
+  "PND-TRI-STR-090_GlassOpal001_Roughness_2k.jpg",
+  "PND-TRI-STR-090_PaintWhite001_Color_2k.jpg",
+  "PND-TRI-STR-090_PaintWhite001_NormalGL_2k.jpg",
+  "PND-TRI-STR-090_PaintWhite001_Roughness_2k.jpg",
+  "PND-TRI-STR-090_Wood068WhiteOiled_Color_2k.jpg",
+  "PND-TRI-STR-090_Wood068WhiteOiled_NormalGL_2k.jpg",
+  "PND-TRI-STR-090_Wood068WhiteOiled_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/scandi_dining.py, pendant_trio)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/lighting/PND/PND-TRI-STR-090/PND-TRI-STR-090.blend",
+  "glb": "library/lighting/PND/PND-TRI-STR-090/PND-TRI-STR-090.glb",
+  "web_glb": "library/lighting/PND/PND-TRI-STR-090/PND-TRI-STR-090_web.glb",
+  "plan_svg": "library/lighting/PND/PND-TRI-STR-090/PND-TRI-STR-090_plan.svg",
+  "ifc": "library/lighting/PND/PND-TRI-STR-090/PND-TRI-STR-090.ifc",
+  "thumb": "library/lighting/PND/PND-TRI-STR-090/PND-TRI-STR-090_thumb.png",
+  "textures": "library/lighting/PND/PND-TRI-STR-090/textures/"
+ },
+ "build_log": [
+  "   0.2s geometry ok dims=[0.9, 0.2, 1.002] faces=10986 slots=['glass', 'wood', 'bulb', 'trim', 'metal']",
+  "   0.2s seat height None",
+  "   0.9s blend + full glb ok, textures=12",
+  "   6.3s plan svg ok",
+  "   6.4s ifc ok",
+  " 225.2s thumbnail ok",
+  " 227.3s web glb 0.53 MB, tex 1024px q80, tris 21504, draco=True"
+ ]
+}

@@ -1,0 +1,55 @@
+{
+ "code": "TLP-CDL-CRV-028",
+ "dims_m": [
+  0.17,
+  0.17,
+  0.28
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "wood",
+  "metal",
+  "bulb"
+ ],
+ "full_tris": 7004,
+ "web_tris": 7004,
+ "web_bytes": 659528,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "TLP-CDL-CRV-028_BulbWarm001_Color_2k.jpg",
+  "TLP-CDL-CRV-028_BulbWarm001_NormalGL_2k.jpg",
+  "TLP-CDL-CRV-028_BulbWarm001_Roughness_2k.jpg",
+  "TLP-CDL-CRV-028_PaintWhite001_Color_2k.jpg",
+  "TLP-CDL-CRV-028_PaintWhite001_NormalGL_2k.jpg",
+  "TLP-CDL-CRV-028_PaintWhite001_Roughness_2k.jpg",
+  "TLP-CDL-CRV-028_Wood068WhiteOiled_Color_2k.jpg",
+  "TLP-CDL-CRV-028_Wood068WhiteOiled_NormalGL_2k.jpg",
+  "TLP-CDL-CRV-028_Wood068WhiteOiled_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/scandi_dining.py, lamp_cordless)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/lighting/TLP/TLP-CDL-CRV-028/TLP-CDL-CRV-028.blend",
+  "glb": "library/lighting/TLP/TLP-CDL-CRV-028/TLP-CDL-CRV-028.glb",
+  "web_glb": "library/lighting/TLP/TLP-CDL-CRV-028/TLP-CDL-CRV-028_web.glb",
+  "plan_svg": "library/lighting/TLP/TLP-CDL-CRV-028/TLP-CDL-CRV-028_plan.svg",
+  "ifc": "library/lighting/TLP/TLP-CDL-CRV-028/TLP-CDL-CRV-028.ifc",
+  "thumb": "library/lighting/TLP/TLP-CDL-CRV-028/TLP-CDL-CRV-028_thumb.png",
+  "textures": "library/lighting/TLP/TLP-CDL-CRV-028/textures/"
+ },
+ "build_log": [
+  "   0.1s geometry ok dims=[0.17, 0.17, 0.28] faces=3646 slots=['wood', 'metal', 'bulb']",
+  "   0.1s seat height None",
+  "   0.8s blend + full glb ok, textures=9",
+  "   2.4s plan svg ok",
+  "   2.5s ifc ok",
+  " 254.5s thumbnail ok",
+  " 255.4s web glb 0.66 MB, tex 1024px q82, tris 7004, draco=False"
+ ]
+}

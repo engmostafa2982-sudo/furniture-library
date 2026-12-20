@@ -1,0 +1,47 @@
+{
+ "code": "DEC-CRF-CRV-025",
+ "dims_m": [
+  0.263,
+  0.142,
+  0.245
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "glass"
+ ],
+ "full_tris": 5200,
+ "web_tris": 5200,
+ "web_bytes": 179000,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "DEC-CRF-CRV-025_GlassClear001_Color_2k.jpg",
+  "DEC-CRF-CRV-025_GlassClear001_NormalGL_2k.jpg",
+  "DEC-CRF-CRV-025_GlassClear001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/scandi_dining.py, carafe_set)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/decor/DEC/DEC-CRF-CRV-025/DEC-CRF-CRV-025.blend",
+  "glb": "library/decor/DEC/DEC-CRF-CRV-025/DEC-CRF-CRV-025.glb",
+  "web_glb": "library/decor/DEC/DEC-CRF-CRV-025/DEC-CRF-CRV-025_web.glb",
+  "plan_svg": "library/decor/DEC/DEC-CRF-CRV-025/DEC-CRF-CRV-025_plan.svg",
+  "ifc": "library/decor/DEC/DEC-CRF-CRV-025/DEC-CRF-CRV-025.ifc",
+  "thumb": "library/decor/DEC/DEC-CRF-CRV-025/DEC-CRF-CRV-025_thumb.png",
+  "textures": "library/decor/DEC/DEC-CRF-CRV-025/textures/"
+ },
+ "build_log": [
+  "   0.1s geometry ok dims=[0.263, 0.142, 0.245] faces=2800 slots=['glass']",
+  "   0.1s seat height None",
+  "   0.1s blend + full glb ok, textures=3",
+  "   1.6s plan svg ok",
+  "   1.8s ifc ok",
+  " 474.9s thumbnail ok",
+  " 474.9s web glb 0.18 MB, tex 1024px q82, tris 5200, draco=False"
+ ]
+}

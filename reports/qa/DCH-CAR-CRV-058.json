@@ -1,0 +1,146 @@
+{
+ "code": "DCH-CAR-CRV-058",
+ "checks": [
+  {
+   "check": "files_present",
+   "pass": true,
+   "detail": "missing=[]"
+  },
+  {
+   "check": "single_mesh_object",
+   "pass": true,
+   "detail": "[('DCH-CAR-CRV-058', 'MESH')]"
+  },
+  {
+   "check": "no_parent_identity_transform",
+   "pass": true,
+   "detail": "[array([1., 0., 0., 0.], dtype=float32), array([0., 1., 0., 0.], dtype=float32), array([0., 0., 1., 0.], dtype=float32), array([0., 0., 0., 1.], dtype=float32)]"
+  },
+  {
+   "check": "slot_names",
+   "pass": true,
+   "detail": "['DCH-CAR-CRV-058__legs', 'DCH-CAR-CRV-058__seat', 'DCH-CAR-CRV-058__wood'] vs ['DCH-CAR-CRV-058__legs', 'DCH-CAR-CRV-058__seat', 'DCH-CAR-CRV-058__wood']"
+  },
+  {
+   "check": "dims_match_catalogue",
+   "pass": true,
+   "detail": "[0.57   0.5623 0.7934] vs [0.57   0.5623 0.7934]"
+  },
+  {
+   "check": "origin_footprint_centre_on_floor",
+   "pass": true,
+   "detail": "centre_xy=[0. 0.] min_z=0.0000"
+  },
+  {
+   "check": "z_up_positive",
+   "pass": true,
+   "detail": "z range 0.000..0.793"
+  },
+  {
+   "check": "front_faces_minus_y",
+   "pass": true,
+   "detail": "mean y of top quarter = 0.163 (back must be +Y)"
+  },
+  {
+   "check": "normals_consistent",
+   "pass": true,
+   "detail": "0.10% of sampled faces point into the solid (4/4000)"
+  },
+  {
+   "check": "no_duplicate_faces",
+   "pass": true,
+   "detail": "0 duplicate faces"
+  },
+  {
+   "check": "no_degenerate_faces",
+   "pass": true,
+   "detail": "0 zero-area faces"
+  },
+  {
+   "check": "uv_maps",
+   "pass": true,
+   "detail": "['UVMap', 'uv_world']"
+  },
+  {
+   "check": "blend_textures_exist_relative",
+   "pass": true,
+   "detail": "missing=[] absolute=[]"
+  },
+  {
+   "check": "glb_pbr_textures",
+   "pass": true,
+   "detail": "[]"
+  },
+  {
+   "check": "glb_no_extra_nodes",
+   "pass": true,
+   "detail": "nodes=1 meshes=1"
+  },
+  {
+   "check": "web_pbr_textures",
+   "pass": true,
+   "detail": "[]"
+  },
+  {
+   "check": "web_no_extra_nodes",
+   "pass": true,
+   "detail": "nodes=1 meshes=1"
+  },
+  {
+   "check": "glb_single_object",
+   "pass": true,
+   "detail": "['DCH-CAR-CRV-058']"
+  },
+  {
+   "check": "glb_import_matches_blend",
+   "pass": true,
+   "detail": "slots=['DCH-CAR-CRV-058__legs', 'DCH-CAR-CRV-058__seat', 'DCH-CAR-CRV-058__wood'] bbox=[-0.285  -0.2811  0.    ]..[0.285  0.2811 0.7934]"
+  },
+  {
+   "check": "gltf_round_trip",
+   "pass": true,
+   "detail": "tris 25376->25376, slots equal=True"
+  },
+  {
+   "check": "web_glb_under_1MB",
+   "pass": true,
+   "detail": "0.928 MB"
+  },
+  {
+   "check": "web_same_name_slots",
+   "pass": true,
+   "detail": "['DCH-CAR-CRV-058'] ['DCH-CAR-CRV-058__legs', 'DCH-CAR-CRV-058__seat', 'DCH-CAR-CRV-058__wood']"
+  },
+  {
+   "check": "web_same_silhouette_origin",
+   "pass": true,
+   "detail": "bbox diff max 0.0 mm, tris 24000"
+  },
+  {
+   "check": "plan_svg_true_scale",
+   "pass": true,
+   "detail": "610.0x602.3 mm incl. 20 mm margin"
+  },
+  {
+   "check": "ifc_valid",
+   "pass": true,
+   "detail": "dims [0.57  0.562 0.793]"
+  },
+  {
+   "check": "thumbnail",
+   "pass": true,
+   "detail": "(1024, 1024)"
+  },
+  {
+   "check": "licence_cleared",
+   "pass": true,
+   "detail": "Owned (made for this library); textures CC0 1.0 (ambientCG)"
+  }
+ ],
+ "warnings": [],
+ "review_flags": [],
+ "pass": true,
+ "web_bytes": 927720,
+ "tris_full": 25376,
+ "tris_web": 24000
+}

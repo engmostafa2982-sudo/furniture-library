@@ -1,0 +1,53 @@
+{
+ "code": "CAB-HIB-STR-100",
+ "dims_m": [
+  1.0,
+  0.441,
+  1.3015
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "body",
+  "glass",
+  "door",
+  "legs"
+ ],
+ "full_tris": 1444,
+ "web_tris": 1444,
+ "web_bytes": 274568,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "CAB-HIB-STR-100_GlassClear001_Color_2k.jpg",
+  "CAB-HIB-STR-100_GlassClear001_NormalGL_2k.jpg",
+  "CAB-HIB-STR-100_GlassClear001_Roughness_2k.jpg",
+  "CAB-HIB-STR-100_Wood068WhiteOiled_Color_2k.jpg",
+  "CAB-HIB-STR-100_Wood068WhiteOiled_NormalGL_2k.jpg",
+  "CAB-HIB-STR-100_Wood068WhiteOiled_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/scandi_dining.py, cabinet_highboard)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/CAB/CAB-HIB-STR-100/CAB-HIB-STR-100.blend",
+  "glb": "library/furniture/CAB/CAB-HIB-STR-100/CAB-HIB-STR-100.glb",
+  "web_glb": "library/furniture/CAB/CAB-HIB-STR-100/CAB-HIB-STR-100_web.glb",
+  "plan_svg": "library/furniture/CAB/CAB-HIB-STR-100/CAB-HIB-STR-100_plan.svg",
+  "ifc": "library/furniture/CAB/CAB-HIB-STR-100/CAB-HIB-STR-100.ifc",
+  "thumb": "library/furniture/CAB/CAB-HIB-STR-100/CAB-HIB-STR-100_thumb.png",
+  "textures": "library/furniture/CAB/CAB-HIB-STR-100/textures/"
+ },
+ "build_log": [
+  "   0.1s geometry ok dims=[1.0, 0.441, 1.3015] faces=712 slots=['body', 'glass', 'door', 'legs']",
+  "   0.1s seat height None",
+  "   1.4s blend + full glb ok, textures=6",
+  "   1.8s plan svg ok",
+  "   1.9s ifc ok",
+  " 431.4s thumbnail ok",
+  " 432.9s web glb 0.27 MB, tex 1024px q82, tris 1444, draco=False"
+ ]
+}

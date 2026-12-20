@@ -1,0 +1,47 @@
+{
+ "code": "DEC-TBW-CRV-028",
+ "dims_m": [
+  0.57,
+  0.27,
+  0.079
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "ceramic"
+ ],
+ "full_tris": 9024,
+ "web_tris": 9024,
+ "web_bytes": 336896,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "DEC-TBW-CRV-028_Porcelain001_Color_2k.jpg",
+  "DEC-TBW-CRV-028_Porcelain001_NormalGL_2k.jpg",
+  "DEC-TBW-CRV-028_Porcelain001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/scandi_dining.py, tableware_set)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/decor/DEC/DEC-TBW-CRV-028/DEC-TBW-CRV-028.blend",
+  "glb": "library/decor/DEC/DEC-TBW-CRV-028/DEC-TBW-CRV-028.glb",
+  "web_glb": "library/decor/DEC/DEC-TBW-CRV-028/DEC-TBW-CRV-028_web.glb",
+  "plan_svg": "library/decor/DEC/DEC-TBW-CRV-028/DEC-TBW-CRV-028_plan.svg",
+  "ifc": "library/decor/DEC/DEC-TBW-CRV-028/DEC-TBW-CRV-028.ifc",
+  "thumb": "library/decor/DEC/DEC-TBW-CRV-028/DEC-TBW-CRV-028_thumb.png",
+  "textures": "library/decor/DEC/DEC-TBW-CRV-028/textures/"
+ },
+ "build_log": [
+  "   0.1s geometry ok dims=[0.57, 0.27, 0.079] faces=4896 slots=['ceramic']",
+  "   0.1s seat height None",
+  "   0.5s blend + full glb ok, textures=3",
+  "   2.8s plan svg ok",
+  "   2.9s ifc ok",
+  " 214.6s thumbnail ok",
+  " 215.3s web glb 0.34 MB, tex 1024px q82, tris 9024, draco=False"
+ ]
+}

@@ -1,0 +1,56 @@
+{
+ "code": "PND-CNE-CRV-045",
+ "dims_m": [
+  0.45,
+  0.45,
+  0.9
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "metal",
+  "wood",
+  "bulb",
+  "trim"
+ ],
+ "full_tris": 8668,
+ "web_tris": 8668,
+ "web_bytes": 727292,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "PND-CNE-CRV-045_BulbWarm001_Color_2k.jpg",
+  "PND-CNE-CRV-045_BulbWarm001_NormalGL_2k.jpg",
+  "PND-CNE-CRV-045_BulbWarm001_Roughness_2k.jpg",
+  "PND-CNE-CRV-045_PaintWhite001_Color_2k.jpg",
+  "PND-CNE-CRV-045_PaintWhite001_NormalGL_2k.jpg",
+  "PND-CNE-CRV-045_PaintWhite001_Roughness_2k.jpg",
+  "PND-CNE-CRV-045_Wood068WhiteOiled_Color_2k.jpg",
+  "PND-CNE-CRV-045_Wood068WhiteOiled_NormalGL_2k.jpg",
+  "PND-CNE-CRV-045_Wood068WhiteOiled_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/scandi_dining.py, pendant_cone_white)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/lighting/PND/PND-CNE-CRV-045/PND-CNE-CRV-045.blend",
+  "glb": "library/lighting/PND/PND-CNE-CRV-045/PND-CNE-CRV-045.glb",
+  "web_glb": "library/lighting/PND/PND-CNE-CRV-045/PND-CNE-CRV-045_web.glb",
+  "plan_svg": "library/lighting/PND/PND-CNE-CRV-045/PND-CNE-CRV-045_plan.svg",
+  "ifc": "library/lighting/PND/PND-CNE-CRV-045/PND-CNE-CRV-045.ifc",
+  "thumb": "library/lighting/PND/PND-CNE-CRV-045/PND-CNE-CRV-045_thumb.png",
+  "textures": "library/lighting/PND/PND-CNE-CRV-045/textures/"
+ },
+ "build_log": [
+  "   0.1s geometry ok dims=[0.45, 0.45, 0.9] faces=4462 slots=['metal', 'wood', 'bulb', 'trim']",
+  "   0.1s seat height None",
+  "   0.8s blend + full glb ok, textures=9",
+  "   2.9s plan svg ok",
+  "   3.0s ifc ok",
+  "  66.0s thumbnail ok",
+  "  66.8s web glb 0.73 MB, tex 1024px q82, tris 8668, draco=False"
+ ]
+}

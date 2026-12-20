@@ -1,0 +1,48 @@
+{
+ "code": "RUG-NSR-STR-340",
+ "dims_m": [
+  2.4,
+  3.4,
+  0.008
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "fabric"
+ ],
+ "full_tris": 156,
+ "web_tris": 156,
+ "web_bytes": 467964,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "RUG-NSR-STR-340_StripeRugScandi001_Color_2k.jpg",
+  "RUG-NSR-STR-340_StripeRugScandi001_NormalGL_2k.jpg",
+  "RUG-NSR-STR-340_StripeRugScandi001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/bedroom.py, rug_plain)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/textiles/RUG/RUG-NSR-STR-340/RUG-NSR-STR-340.blend",
+  "glb": "library/textiles/RUG/RUG-NSR-STR-340/RUG-NSR-STR-340.glb",
+  "web_glb": "library/textiles/RUG/RUG-NSR-STR-340/RUG-NSR-STR-340_web.glb",
+  "plan_svg": "library/textiles/RUG/RUG-NSR-STR-340/RUG-NSR-STR-340_plan.svg",
+  "ifc": "library/textiles/RUG/RUG-NSR-STR-340/RUG-NSR-STR-340.ifc",
+  "thumb": "library/textiles/RUG/RUG-NSR-STR-340/RUG-NSR-STR-340_thumb.png",
+  "textures": "library/textiles/RUG/RUG-NSR-STR-340/textures/"
+ },
+ "build_log": [
+  "cleanup: 16 degenerate faces dissolved",
+  "   0.1s geometry ok dims=[2.4, 3.4, 0.008] faces=82 slots=['fabric']",
+  "   0.1s seat height None",
+  "   0.4s blend + full glb ok, textures=3",
+  "   0.4s plan svg ok",
+  "   0.5s ifc ok",
+  " 163.0s thumbnail ok",
+  " 163.7s web glb 0.47 MB, tex 1024px q82, tris 156, draco=False"
+ ]
+}

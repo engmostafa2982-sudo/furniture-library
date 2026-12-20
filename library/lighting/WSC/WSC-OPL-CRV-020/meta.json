@@ -1,0 +1,59 @@
+{
+ "code": "WSC-OPL-CRV-020",
+ "dims_m": [
+  0.15,
+  0.182,
+  0.3
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "wood",
+  "metal",
+  "glass",
+  "bulb"
+ ],
+ "full_tris": 3492,
+ "web_tris": 3492,
+ "web_bytes": 571892,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "WSC-OPL-CRV-020_BulbWarm001_Color_2k.jpg",
+  "WSC-OPL-CRV-020_BulbWarm001_NormalGL_2k.jpg",
+  "WSC-OPL-CRV-020_BulbWarm001_Roughness_2k.jpg",
+  "WSC-OPL-CRV-020_GlassOpal001_Color_2k.jpg",
+  "WSC-OPL-CRV-020_GlassOpal001_NormalGL_2k.jpg",
+  "WSC-OPL-CRV-020_GlassOpal001_Roughness_2k.jpg",
+  "WSC-OPL-CRV-020_PaintWhite001_Color_2k.jpg",
+  "WSC-OPL-CRV-020_PaintWhite001_NormalGL_2k.jpg",
+  "WSC-OPL-CRV-020_PaintWhite001_Roughness_2k.jpg",
+  "WSC-OPL-CRV-020_Wood068WhiteOiled_Color_2k.jpg",
+  "WSC-OPL-CRV-020_Wood068WhiteOiled_NormalGL_2k.jpg",
+  "WSC-OPL-CRV-020_Wood068WhiteOiled_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/scandi_dining.py, sconce_oak_opal)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/lighting/WSC/WSC-OPL-CRV-020/WSC-OPL-CRV-020.blend",
+  "glb": "library/lighting/WSC/WSC-OPL-CRV-020/WSC-OPL-CRV-020.glb",
+  "web_glb": "library/lighting/WSC/WSC-OPL-CRV-020/WSC-OPL-CRV-020_web.glb",
+  "plan_svg": "library/lighting/WSC/WSC-OPL-CRV-020/WSC-OPL-CRV-020_plan.svg",
+  "ifc": "library/lighting/WSC/WSC-OPL-CRV-020/WSC-OPL-CRV-020.ifc",
+  "thumb": "library/lighting/WSC/WSC-OPL-CRV-020/WSC-OPL-CRV-020_thumb.png",
+  "textures": "library/lighting/WSC/WSC-OPL-CRV-020/textures/"
+ },
+ "build_log": [
+  "   0.1s geometry ok dims=[0.15, 0.182, 0.3] faces=1804 slots=['wood', 'metal', 'glass', 'bulb']",
+  "   0.1s seat height None",
+  "   0.7s blend + full glb ok, textures=12",
+  "   1.9s plan svg ok",
+  "   2.0s ifc ok",
+  " 372.7s thumbnail ok",
+  " 373.6s web glb 0.57 MB, tex 1024px q82, tris 3492, draco=False"
+ ]
+}

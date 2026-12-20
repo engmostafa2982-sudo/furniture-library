@@ -1,0 +1,47 @@
+{
+ "code": "CUS-SEA-STR-040",
+ "dims_m": [
+  0.866,
+  0.5642,
+  0.047
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "fabric"
+ ],
+ "full_tris": 50792,
+ "web_tris": 50792,
+ "web_bytes": 964596,
+ "web_tex_px": 1024,
+ "web_draco": true,
+ "textures": [
+  "CUS-SEA-STR-040_TickingLinen001_Color_2k.jpg",
+  "CUS-SEA-STR-040_TickingLinen001_NormalGL_2k.jpg",
+  "CUS-SEA-STR-040_TickingLinen001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/scandi_dining.py, seat_pads)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/textiles/CUS/CUS-SEA-STR-040/CUS-SEA-STR-040.blend",
+  "glb": "library/textiles/CUS/CUS-SEA-STR-040/CUS-SEA-STR-040.glb",
+  "web_glb": "library/textiles/CUS/CUS-SEA-STR-040/CUS-SEA-STR-040_web.glb",
+  "plan_svg": "library/textiles/CUS/CUS-SEA-STR-040/CUS-SEA-STR-040_plan.svg",
+  "ifc": "library/textiles/CUS/CUS-SEA-STR-040/CUS-SEA-STR-040.ifc",
+  "thumb": "library/textiles/CUS/CUS-SEA-STR-040/CUS-SEA-STR-040_thumb.png",
+  "textures": "library/textiles/CUS/CUS-SEA-STR-040/textures/"
+ },
+ "build_log": [
+  "   0.3s geometry ok dims=[0.866, 0.5642, 0.047] faces=26348 slots=['fabric']",
+  "   0.3s seat height None",
+  "   0.5s blend + full glb ok, textures=3",
+  "   8.1s plan svg ok",
+  "   8.3s ifc ok",
+  " 146.6s thumbnail ok",
+  " 147.2s web glb 0.96 MB, tex 1024px q80, tris 50792, draco=True"
+ ]
+}

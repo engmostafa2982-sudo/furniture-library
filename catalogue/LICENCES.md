@@ -496,6 +496,46 @@ Every asset below is cleared for commercial use in client deliverables (rendered
 | CLK-OAK-CRV-030 | approved | Procedural (this library, tools/procedural/scandi_office.py, clock_oak) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
 | WPN-FEL-STR-060 | approved | Procedural (this library, tools/procedural/scandi_office.py, felt_wall_panel) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
 | JNR-DSK-STR-240 | approved | Procedural (this library, tools/procedural/scandi_office.py, builtin_desk_wall) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| DTB-EXT-STR-180 | approved | Procedural (this library, tools/procedural/scandi_dining.py, table_extend) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| DTB-RND-CRV-110 | approved | Procedural (this library, tools/procedural/scandi_dining.py, table_round_splay) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| DTB-OVL-CRV-200 | approved | Procedural (this library, tools/procedural/scandi_dining.py, table_oval) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| DTB-TRS-STR-220 | approved | Procedural (this library, tools/procedural/scandi_office.py, desk_trestle) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| DTB-DRP-STR-120 | approved | Procedural (this library, tools/procedural/scandi_dining.py, table_dropleaf) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| DCH-CRD-CRV-052 | approved | Procedural (this library, tools/procedural/scandi_dining.py, chair_cord) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| DCH-BNT-CRV-050 | approved | Procedural (this library, tools/procedural/scandi_dining.py, chair_bentback) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| DCH-CAR-CRV-058 | approved | Procedural (this library, tools/procedural/scandi_dining.py, chair_carver) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| DCH-PLY-CRV-048 | approved | Procedural (this library, tools/procedural/scandi_dining.py, chair_ply_stack) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| DCH-LDR-CRV-046 | approved | Procedural (this library, tools/procedural/scandi_dining.py, chair_ladder) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| BEN-PLK-STR-160 | approved | Procedural (this library, tools/procedural/scandi_dining.py, bench_plank) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| BEN-BCK-STR-140 | approved | Procedural (this library, tools/procedural/scandi_dining.py, bench_back) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| SBD-OAK-STR-180 | approved | Procedural (this library, tools/procedural/scandi_dining.py, sideboard_scandi) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| CAB-HIB-STR-100 | approved | Procedural (this library, tools/procedural/scandi_dining.py, cabinet_highboard) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| CAB-VIT-STR-080 | approved | Procedural (this library, tools/procedural/scandi_dining.py, display_vitrine) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| SHF-PLR-STR-100 | approved | Procedural (this library, tools/procedural/scandi_dining.py, plate_rack) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| TRL-SRV-STR-075 | approved | Procedural (this library, tools/procedural/scandi_dining.py, trolley_serving_oak) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| CNS-OAK-STR-120 | approved | Procedural (this library, tools/procedural/scandi_dining.py, console_scandi) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| PND-OPL-CRV-040 | approved | Procedural (this library, tools/procedural/scandi_dining.py, pendant_opal_oak) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| PND-CNE-CRV-045 | approved | Procedural (this library, tools/procedural/scandi_dining.py, pendant_cone_white) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| PND-LNR-STR-120 | approved | Procedural (this library, tools/procedural/scandi_dining.py, pendant_linear_oak) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| PND-TRI-STR-090 | approved | Procedural (this library, tools/procedural/scandi_dining.py, pendant_trio) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| WSC-OPL-CRV-020 | approved | Procedural (this library, tools/procedural/scandi_dining.py, sconce_oak_opal) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| TLP-CDL-CRV-028 | approved | Procedural (this library, tools/procedural/scandi_dining.py, lamp_cordless) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| RUG-NSR-STR-340 | approved | Procedural (this library, tools/procedural/bedroom.py, rug_plain) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| CUR-NAT-STR-140 | approved | Procedural (this library, tools/procedural/drape.py, curtain) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| BLD-RMN-STR-120 | approved | Procedural (this library, tools/procedural/scandi_dining.py, roman_blind) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| TRN-TCK-STR-200 | approved | Procedural (this library, tools/procedural/dining_office.py, table_runner) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| CUS-SEA-STR-040 | approved | Procedural (this library, tools/procedural/scandi_dining.py, seat_pads) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| PLM-LIN-STR-045 | approved | Procedural (this library, tools/procedural/scandi_dining.py, placemats) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| BWL-OAK-CRV-032 | approved | Procedural (this library, tools/procedural/scandi_dining.py, bowl_turned) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| VAS-BUD-CRV-020 | approved | Procedural (this library, tools/procedural/scandi_dining.py, vases_bud) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| CDL-OAK-CRV-030 | approved | Procedural (this library, tools/procedural/scandi_dining.py, candle_holders_oak) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| DEC-TBW-CRV-028 | approved | Procedural (this library, tools/procedural/scandi_dining.py, tableware_set) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| ART-NRD-STR-050 | approved | Procedural (this library, tools/procedural/kids.py, print_framed) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| MIR-OAK-CRV-060 | approved | Procedural (this library, tools/procedural/scandi_dining.py, mirror_round_oak) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| DEC-CRF-CRV-025 | approved | Procedural (this library, tools/procedural/scandi_dining.py, carafe_set) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| DEC-BRD-STR-050 | approved | Procedural (this library, tools/procedural/scandi_dining.py, board_serving) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| WNS-BDB-STR-120 | approved | Procedural (this library, tools/procedural/scandi_dining.py, wainscot) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| BNQ-OAK-STR-220 | approved | Procedural (this library, tools/procedural/scandi_dining.py, builtin_banquette) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
 
 ## Materials and textures
 
@@ -595,6 +635,10 @@ Every asset below is cleared for commercial use in client deliverables (rendered
 | MAT-CRK-NAT-001 | Made for this library (tools/make_owned_textures.py, Cork001) | Owned (made for this library) | made in this library |
 | MAT-TEX-SCN-001 | Made for this library (tools/make_owned_textures.py, ScandiRug001) | Owned (made for this library) | made in this library |
 | MAT-ART-CUT-001 | Made for this library (tools/make_owned_textures.py, CutPaperPrint001) | Owned (made for this library) | made in this library |
+| MAT-TEX-NSR-001 | Made for this library (tools/make_owned_textures.py, StripeRugScandi001) | Owned (made for this library) | made in this library |
+| MAT-FAB-TCK-001 | Made for this library (tools/make_owned_textures.py, TickingLinen001) | Owned (made for this library) | made in this library |
+| MAT-CRD-PAP-001 | Made for this library (tools/make_owned_textures.py, PaperCord001) | Owned (made for this library) | made in this library |
+| MAT-ART-NRD-001 | Made for this library (tools/make_owned_textures.py, NordicLakePrint001) | Owned (made for this library) | made in this library |
 | (room renders only) | Poly Haven HDRI kloofendal_48d_partly_cloudy_puresky | CC0 1.0 | https://polyhaven.com/a/kloofendal_48d_partly_cloudy_puresky |
 
 ## Licence texts

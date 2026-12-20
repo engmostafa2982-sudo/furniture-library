@@ -1,0 +1,49 @@
+{
+ "code": "DTB-DRP-STR-120",
+ "dims_m": [
+  1.2,
+  0.8,
+  0.75
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "top",
+  "body",
+  "legs"
+ ],
+ "full_tris": 1820,
+ "web_tris": 1820,
+ "web_bytes": 276456,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "DTB-DRP-STR-120_Wood068WhiteOiled_Color_2k.jpg",
+  "DTB-DRP-STR-120_Wood068WhiteOiled_NormalGL_2k.jpg",
+  "DTB-DRP-STR-120_Wood068WhiteOiled_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/scandi_dining.py, table_dropleaf)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/DTB/DTB-DRP-STR-120/DTB-DRP-STR-120.blend",
+  "glb": "library/furniture/DTB/DTB-DRP-STR-120/DTB-DRP-STR-120.glb",
+  "web_glb": "library/furniture/DTB/DTB-DRP-STR-120/DTB-DRP-STR-120_web.glb",
+  "plan_svg": "library/furniture/DTB/DTB-DRP-STR-120/DTB-DRP-STR-120_plan.svg",
+  "ifc": "library/furniture/DTB/DTB-DRP-STR-120/DTB-DRP-STR-120.ifc",
+  "thumb": "library/furniture/DTB/DTB-DRP-STR-120/DTB-DRP-STR-120_thumb.png",
+  "textures": "library/furniture/DTB/DTB-DRP-STR-120/textures/"
+ },
+ "build_log": [
+  "   0.1s geometry ok dims=[1.2, 0.8, 0.75] faces=836 slots=['top', 'body', 'legs']",
+  "   0.1s seat height None",
+  "   1.1s blend + full glb ok, textures=3",
+  "   1.8s plan svg ok",
+  "   1.9s ifc ok",
+  " 257.8s thumbnail ok",
+  " 259.3s web glb 0.28 MB, tex 1024px q82, tris 1820, draco=False"
+ ]
+}

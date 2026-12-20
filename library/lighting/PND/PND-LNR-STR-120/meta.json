@@ -1,0 +1,56 @@
+{
+ "code": "PND-LNR-STR-120",
+ "dims_m": [
+  1.2,
+  0.08,
+  0.9
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "wood",
+  "glass",
+  "trim",
+  "metal"
+ ],
+ "full_tris": 1928,
+ "web_tris": 1928,
+ "web_bytes": 531964,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "PND-LNR-STR-120_GlassOpal001_Color_2k.jpg",
+  "PND-LNR-STR-120_GlassOpal001_NormalGL_2k.jpg",
+  "PND-LNR-STR-120_GlassOpal001_Roughness_2k.jpg",
+  "PND-LNR-STR-120_PaintWhite001_Color_2k.jpg",
+  "PND-LNR-STR-120_PaintWhite001_NormalGL_2k.jpg",
+  "PND-LNR-STR-120_PaintWhite001_Roughness_2k.jpg",
+  "PND-LNR-STR-120_Wood068WhiteOiled_Color_2k.jpg",
+  "PND-LNR-STR-120_Wood068WhiteOiled_NormalGL_2k.jpg",
+  "PND-LNR-STR-120_Wood068WhiteOiled_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/scandi_dining.py, pendant_linear_oak)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/lighting/PND/PND-LNR-STR-120/PND-LNR-STR-120.blend",
+  "glb": "library/lighting/PND/PND-LNR-STR-120/PND-LNR-STR-120.glb",
+  "web_glb": "library/lighting/PND/PND-LNR-STR-120/PND-LNR-STR-120_web.glb",
+  "plan_svg": "library/lighting/PND/PND-LNR-STR-120/PND-LNR-STR-120_plan.svg",
+  "ifc": "library/lighting/PND/PND-LNR-STR-120/PND-LNR-STR-120.ifc",
+  "thumb": "library/lighting/PND/PND-LNR-STR-120/PND-LNR-STR-120_thumb.png",
+  "textures": "library/lighting/PND/PND-LNR-STR-120/textures/"
+ },
+ "build_log": [
+  "   0.1s geometry ok dims=[1.2, 0.08, 0.9] faces=944 slots=['wood', 'glass', 'trim', 'metal']",
+  "   0.1s seat height None",
+  "   0.8s blend + full glb ok, textures=9",
+  "   1.4s plan svg ok",
+  "   1.6s ifc ok",
+  " 175.4s thumbnail ok",
+  " 176.1s web glb 0.53 MB, tex 1024px q82, tris 1928, draco=False"
+ ]
+}

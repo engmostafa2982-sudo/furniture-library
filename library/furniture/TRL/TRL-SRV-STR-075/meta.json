@@ -1,0 +1,53 @@
+{
+ "code": "TRL-SRV-STR-075",
+ "dims_m": [
+  0.7309,
+  0.57,
+  0.7836
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "wood",
+  "legs",
+  "trim",
+  "metal"
+ ],
+ "full_tris": 5924,
+ "web_tris": 5924,
+ "web_bytes": 620792,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "TRL-SRV-STR-075_PaintBlack001_Color_2k.jpg",
+  "TRL-SRV-STR-075_PaintBlack001_NormalGL_2k.jpg",
+  "TRL-SRV-STR-075_PaintBlack001_Roughness_2k.jpg",
+  "TRL-SRV-STR-075_Wood068WhiteOiled_Color_2k.jpg",
+  "TRL-SRV-STR-075_Wood068WhiteOiled_NormalGL_2k.jpg",
+  "TRL-SRV-STR-075_Wood068WhiteOiled_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/scandi_dining.py, trolley_serving_oak)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/TRL/TRL-SRV-STR-075/TRL-SRV-STR-075.blend",
+  "glb": "library/furniture/TRL/TRL-SRV-STR-075/TRL-SRV-STR-075.glb",
+  "web_glb": "library/furniture/TRL/TRL-SRV-STR-075/TRL-SRV-STR-075_web.glb",
+  "plan_svg": "library/furniture/TRL/TRL-SRV-STR-075/TRL-SRV-STR-075_plan.svg",
+  "ifc": "library/furniture/TRL/TRL-SRV-STR-075/TRL-SRV-STR-075.ifc",
+  "thumb": "library/furniture/TRL/TRL-SRV-STR-075/TRL-SRV-STR-075_thumb.png",
+  "textures": "library/furniture/TRL/TRL-SRV-STR-075/textures/"
+ },
+ "build_log": [
+  "   0.2s geometry ok dims=[0.7309, 0.57, 0.7836] faces=2942 slots=['wood', 'legs', 'trim', 'metal']",
+  "   0.2s seat height None",
+  "   1.5s blend + full glb ok, textures=6",
+  "   3.4s plan svg ok",
+  "   3.5s ifc ok",
+  " 286.7s thumbnail ok",
+  " 287.9s web glb 0.62 MB, tex 1024px q82, tris 5924, draco=False"
+ ]
+}

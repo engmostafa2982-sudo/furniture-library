@@ -1,0 +1,60 @@
+{
+ "code": "PND-OPL-CRV-040",
+ "dims_m": [
+  0.4,
+  0.4,
+  0.9
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "glass",
+  "wood",
+  "bulb",
+  "trim",
+  "metal"
+ ],
+ "full_tris": 8956,
+ "web_tris": 8956,
+ "web_bytes": 723968,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "PND-OPL-CRV-040_BulbWarm001_Color_2k.jpg",
+  "PND-OPL-CRV-040_BulbWarm001_NormalGL_2k.jpg",
+  "PND-OPL-CRV-040_BulbWarm001_Roughness_2k.jpg",
+  "PND-OPL-CRV-040_GlassOpal001_Color_2k.jpg",
+  "PND-OPL-CRV-040_GlassOpal001_NormalGL_2k.jpg",
+  "PND-OPL-CRV-040_GlassOpal001_Roughness_2k.jpg",
+  "PND-OPL-CRV-040_PaintWhite001_Color_2k.jpg",
+  "PND-OPL-CRV-040_PaintWhite001_NormalGL_2k.jpg",
+  "PND-OPL-CRV-040_PaintWhite001_Roughness_2k.jpg",
+  "PND-OPL-CRV-040_Wood068WhiteOiled_Color_2k.jpg",
+  "PND-OPL-CRV-040_Wood068WhiteOiled_NormalGL_2k.jpg",
+  "PND-OPL-CRV-040_Wood068WhiteOiled_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/scandi_dining.py, pendant_opal_oak)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/lighting/PND/PND-OPL-CRV-040/PND-OPL-CRV-040.blend",
+  "glb": "library/lighting/PND/PND-OPL-CRV-040/PND-OPL-CRV-040.glb",
+  "web_glb": "library/lighting/PND/PND-OPL-CRV-040/PND-OPL-CRV-040_web.glb",
+  "plan_svg": "library/lighting/PND/PND-OPL-CRV-040/PND-OPL-CRV-040_plan.svg",
+  "ifc": "library/lighting/PND/PND-OPL-CRV-040/PND-OPL-CRV-040.ifc",
+  "thumb": "library/lighting/PND/PND-OPL-CRV-040/PND-OPL-CRV-040_thumb.png",
+  "textures": "library/lighting/PND/PND-OPL-CRV-040/textures/"
+ },
+ "build_log": [
+  "   0.1s geometry ok dims=[0.4, 0.4, 0.9] faces=4654 slots=['glass', 'wood', 'bulb', 'trim', 'metal']",
+  "   0.1s seat height None",
+  "   0.7s blend + full glb ok, textures=12",
+  "   2.8s plan svg ok",
+  "   3.0s ifc ok",
+  " 135.9s thumbnail ok",
+  " 136.8s web glb 0.72 MB, tex 1024px q82, tris 8956, draco=False"
+ ]
+}

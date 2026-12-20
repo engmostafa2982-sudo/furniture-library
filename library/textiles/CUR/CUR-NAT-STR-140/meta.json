@@ -1,0 +1,47 @@
+{
+ "code": "CUR-NAT-STR-140",
+ "dims_m": [
+  1.4006,
+  0.2474,
+  2.6751
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "fabric"
+ ],
+ "full_tris": 61348,
+ "web_tris": 61348,
+ "web_bytes": 804952,
+ "web_tex_px": 1024,
+ "web_draco": true,
+ "textures": [
+  "CUR-NAT-STR-140_Fabric066_Color_2k.jpg",
+  "CUR-NAT-STR-140_Fabric066_NormalGL_2k.jpg",
+  "CUR-NAT-STR-140_Fabric066_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/drape.py, curtain)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/textiles/CUR/CUR-NAT-STR-140/CUR-NAT-STR-140.blend",
+  "glb": "library/textiles/CUR/CUR-NAT-STR-140/CUR-NAT-STR-140.glb",
+  "web_glb": "library/textiles/CUR/CUR-NAT-STR-140/CUR-NAT-STR-140_web.glb",
+  "plan_svg": "library/textiles/CUR/CUR-NAT-STR-140/CUR-NAT-STR-140_plan.svg",
+  "ifc": "library/textiles/CUR/CUR-NAT-STR-140/CUR-NAT-STR-140.ifc",
+  "thumb": "library/textiles/CUR/CUR-NAT-STR-140/CUR-NAT-STR-140_thumb.png",
+  "textures": "library/textiles/CUR/CUR-NAT-STR-140/textures/"
+ },
+ "build_log": [
+  "  33.2s geometry ok dims=[1.4006, 0.2474, 2.6751] faces=58788 slots=['fabric']",
+  "  33.2s seat height None",
+  "  33.9s blend + full glb ok, textures=3",
+  "  44.5s plan svg ok",
+  "  44.7s ifc ok",
+  " 377.5s thumbnail ok",
+  " 379.3s web glb 0.80 MB, tex 1024px q80, tris 61348, draco=True"
+ ]
+}

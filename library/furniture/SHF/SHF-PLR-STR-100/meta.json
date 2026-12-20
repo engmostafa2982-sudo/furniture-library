@@ -1,0 +1,52 @@
+{
+ "code": "SHF-PLR-STR-100",
+ "dims_m": [
+  1.0,
+  0.22,
+  0.723
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "side",
+  "wood",
+  "ceramic"
+ ],
+ "full_tris": 7536,
+ "web_tris": 7536,
+ "web_bytes": 562344,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "SHF-PLR-STR-100_Porcelain001_Color_2k.jpg",
+  "SHF-PLR-STR-100_Porcelain001_NormalGL_2k.jpg",
+  "SHF-PLR-STR-100_Porcelain001_Roughness_2k.jpg",
+  "SHF-PLR-STR-100_Wood068WhiteOiled_Color_2k.jpg",
+  "SHF-PLR-STR-100_Wood068WhiteOiled_NormalGL_2k.jpg",
+  "SHF-PLR-STR-100_Wood068WhiteOiled_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/scandi_dining.py, plate_rack)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/SHF/SHF-PLR-STR-100/SHF-PLR-STR-100.blend",
+  "glb": "library/furniture/SHF/SHF-PLR-STR-100/SHF-PLR-STR-100.glb",
+  "web_glb": "library/furniture/SHF/SHF-PLR-STR-100/SHF-PLR-STR-100_web.glb",
+  "plan_svg": "library/furniture/SHF/SHF-PLR-STR-100/SHF-PLR-STR-100_plan.svg",
+  "ifc": "library/furniture/SHF/SHF-PLR-STR-100/SHF-PLR-STR-100.ifc",
+  "thumb": "library/furniture/SHF/SHF-PLR-STR-100/SHF-PLR-STR-100_thumb.png",
+  "textures": "library/furniture/SHF/SHF-PLR-STR-100/textures/"
+ },
+ "build_log": [
+  "   0.1s geometry ok dims=[1.0, 0.22, 0.723] faces=4142 slots=['side', 'wood', 'ceramic']",
+  "   0.1s seat height None",
+  "   1.2s blend + full glb ok, textures=6",
+  "   3.7s plan svg ok",
+  "   3.8s ifc ok",
+  " 343.5s thumbnail ok",
+  " 345.7s web glb 0.56 MB, tex 1024px q82, tris 7536, draco=False"
+ ]
+}

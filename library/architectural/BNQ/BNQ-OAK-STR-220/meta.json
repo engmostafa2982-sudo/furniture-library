@@ -1,0 +1,56 @@
+{
+ "code": "BNQ-OAK-STR-220",
+ "dims_m": [
+  2.22,
+  0.5545,
+  0.9
+ ],
+ "seat_height_m": 0.47,
+ "slots": [
+  "body",
+  "drawer",
+  "top",
+  "fabric"
+ ],
+ "full_tris": 110544,
+ "web_tris": 24000,
+ "web_bytes": 992472,
+ "web_tex_px": 512,
+ "web_draco": false,
+ "textures": [
+  "BNQ-OAK-STR-220_Fabric066Fog_Color_2k.jpg",
+  "BNQ-OAK-STR-220_Fabric066Fog_NormalGL_2k.jpg",
+  "BNQ-OAK-STR-220_Fabric066Fog_Roughness_2k.jpg",
+  "BNQ-OAK-STR-220_PaintWhite001_Color_2k.jpg",
+  "BNQ-OAK-STR-220_PaintWhite001_NormalGL_2k.jpg",
+  "BNQ-OAK-STR-220_PaintWhite001_Roughness_2k.jpg",
+  "BNQ-OAK-STR-220_Wood068WhiteOiled_Color_2k.jpg",
+  "BNQ-OAK-STR-220_Wood068WhiteOiled_NormalGL_2k.jpg",
+  "BNQ-OAK-STR-220_Wood068WhiteOiled_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/scandi_dining.py, builtin_banquette)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/architectural/BNQ/BNQ-OAK-STR-220/BNQ-OAK-STR-220.blend",
+  "glb": "library/architectural/BNQ/BNQ-OAK-STR-220/BNQ-OAK-STR-220.glb",
+  "web_glb": "library/architectural/BNQ/BNQ-OAK-STR-220/BNQ-OAK-STR-220_web.glb",
+  "plan_svg": "library/architectural/BNQ/BNQ-OAK-STR-220/BNQ-OAK-STR-220_plan.svg",
+  "ifc": "library/architectural/BNQ/BNQ-OAK-STR-220/BNQ-OAK-STR-220.ifc",
+  "thumb": "library/architectural/BNQ/BNQ-OAK-STR-220/BNQ-OAK-STR-220_thumb.png",
+  "textures": "library/architectural/BNQ/BNQ-OAK-STR-220/textures/"
+ },
+ "build_log": [
+  "   0.6s geometry ok dims=[2.22, 0.5545, 0.9] faces=57500 slots=['body', 'drawer', 'top', 'fabric']",
+  "   0.7s seat height 0.47",
+  "   2.4s blend + full glb ok, textures=9",
+  "   9.9s plan svg ok",
+  "  10.1s ifc ok",
+  " 149.2s thumbnail ok",
+  " 155.8s web glb 0.99 MB, tex 512px q75, tris 24000, draco=False"
+ ]
+}

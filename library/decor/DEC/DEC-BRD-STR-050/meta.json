@@ -1,0 +1,51 @@
+{
+ "code": "DEC-BRD-STR-050",
+ "dims_m": [
+  0.5503,
+  0.2,
+  0.0298
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "wood",
+  "leather"
+ ],
+ "full_tris": 2284,
+ "web_tris": 2284,
+ "web_bytes": 309628,
+ "web_tex_px": 512,
+ "web_draco": false,
+ "textures": [
+  "DEC-BRD-STR-050_Leather029Cognac_Color_2k.jpg",
+  "DEC-BRD-STR-050_Leather029Cognac_NormalGL_2k.jpg",
+  "DEC-BRD-STR-050_Leather029Cognac_Roughness_2k.jpg",
+  "DEC-BRD-STR-050_Wood049_Color_2k.jpg",
+  "DEC-BRD-STR-050_Wood049_NormalGL_2k.jpg",
+  "DEC-BRD-STR-050_Wood049_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/scandi_dining.py, board_serving)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/decor/DEC/DEC-BRD-STR-050/DEC-BRD-STR-050.blend",
+  "glb": "library/decor/DEC/DEC-BRD-STR-050/DEC-BRD-STR-050.glb",
+  "web_glb": "library/decor/DEC/DEC-BRD-STR-050/DEC-BRD-STR-050_web.glb",
+  "plan_svg": "library/decor/DEC/DEC-BRD-STR-050/DEC-BRD-STR-050_plan.svg",
+  "ifc": "library/decor/DEC/DEC-BRD-STR-050/DEC-BRD-STR-050.ifc",
+  "thumb": "library/decor/DEC/DEC-BRD-STR-050/DEC-BRD-STR-050_thumb.png",
+  "textures": "library/decor/DEC/DEC-BRD-STR-050/textures/"
+ },
+ "build_log": [
+  "   0.1s geometry ok dims=[0.5503, 0.2, 0.0298] faces=1416 slots=['wood', 'leather']",
+  "   0.1s seat height None",
+  "   1.3s blend + full glb ok, textures=6",
+  "   2.1s plan svg ok",
+  "   2.2s ifc ok",
+  " 194.5s thumbnail ok",
+  " 198.4s web glb 0.31 MB, tex 512px q75, tris 2284, draco=False"
+ ]
+}

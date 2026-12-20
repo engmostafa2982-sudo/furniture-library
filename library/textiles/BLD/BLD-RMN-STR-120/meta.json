@@ -1,0 +1,51 @@
+{
+ "code": "BLD-RMN-STR-120",
+ "dims_m": [
+  1.21,
+  0.0785,
+  0.99
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "metal",
+  "fabric"
+ ],
+ "full_tris": 852,
+ "web_tris": 852,
+ "web_bytes": 811980,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "BLD-RMN-STR-120_Fabric066White_Color_2k.jpg",
+  "BLD-RMN-STR-120_Fabric066White_NormalGL_2k.jpg",
+  "BLD-RMN-STR-120_Fabric066White_Roughness_2k.jpg",
+  "BLD-RMN-STR-120_PaintWhite001_Color_2k.jpg",
+  "BLD-RMN-STR-120_PaintWhite001_NormalGL_2k.jpg",
+  "BLD-RMN-STR-120_PaintWhite001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/scandi_dining.py, roman_blind)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/textiles/BLD/BLD-RMN-STR-120/BLD-RMN-STR-120.blend",
+  "glb": "library/textiles/BLD/BLD-RMN-STR-120/BLD-RMN-STR-120.glb",
+  "web_glb": "library/textiles/BLD/BLD-RMN-STR-120/BLD-RMN-STR-120_web.glb",
+  "plan_svg": "library/textiles/BLD/BLD-RMN-STR-120/BLD-RMN-STR-120_plan.svg",
+  "ifc": "library/textiles/BLD/BLD-RMN-STR-120/BLD-RMN-STR-120.ifc",
+  "thumb": "library/textiles/BLD/BLD-RMN-STR-120/BLD-RMN-STR-120_thumb.png",
+  "textures": "library/textiles/BLD/BLD-RMN-STR-120/textures/"
+ },
+ "build_log": [
+  "   0.1s geometry ok dims=[1.21, 0.0785, 0.99] faces=378 slots=['metal', 'fabric']",
+  "   0.1s seat height None",
+  "   0.7s blend + full glb ok, textures=6",
+  "   1.0s plan svg ok",
+  "   1.1s ifc ok",
+  " 300.0s thumbnail ok",
+  " 300.8s web glb 0.81 MB, tex 1024px q82, tris 852, draco=False"
+ ]
+}

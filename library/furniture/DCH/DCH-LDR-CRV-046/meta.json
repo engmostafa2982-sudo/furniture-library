@@ -1,0 +1,52 @@
+{
+ "code": "DCH-LDR-CRV-046",
+ "dims_m": [
+  0.45,
+  0.4905,
+  0.9005
+ ],
+ "seat_height_m": 0.45,
+ "slots": [
+  "legs",
+  "wood",
+  "seat"
+ ],
+ "full_tris": 26484,
+ "web_tris": 26484,
+ "web_bytes": 870352,
+ "web_tex_px": 1024,
+ "web_draco": true,
+ "textures": [
+  "DCH-LDR-CRV-046_PaintSage001_Color_2k.jpg",
+  "DCH-LDR-CRV-046_PaintSage001_NormalGL_2k.jpg",
+  "DCH-LDR-CRV-046_PaintSage001_Roughness_2k.jpg",
+  "DCH-LDR-CRV-046_PaperCord001_Color_2k.jpg",
+  "DCH-LDR-CRV-046_PaperCord001_NormalGL_2k.jpg",
+  "DCH-LDR-CRV-046_PaperCord001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/scandi_dining.py, chair_ladder)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/DCH/DCH-LDR-CRV-046/DCH-LDR-CRV-046.blend",
+  "glb": "library/furniture/DCH/DCH-LDR-CRV-046/DCH-LDR-CRV-046.glb",
+  "web_glb": "library/furniture/DCH/DCH-LDR-CRV-046/DCH-LDR-CRV-046_web.glb",
+  "plan_svg": "library/furniture/DCH/DCH-LDR-CRV-046/DCH-LDR-CRV-046_plan.svg",
+  "ifc": "library/furniture/DCH/DCH-LDR-CRV-046/DCH-LDR-CRV-046.ifc",
+  "thumb": "library/furniture/DCH/DCH-LDR-CRV-046/DCH-LDR-CRV-046_thumb.png",
+  "textures": "library/furniture/DCH/DCH-LDR-CRV-046/textures/"
+ },
+ "build_log": [
+  "   0.7s geometry ok dims=[0.45, 0.4905, 0.9005] faces=12746 slots=['legs', 'wood', 'seat']",
+  "   0.7s seat height 0.45",
+  "   1.2s blend + full glb ok, textures=6",
+  "  11.3s plan svg ok",
+  "  11.5s ifc ok",
+  " 239.0s thumbnail ok",
+  " 239.6s web glb 0.87 MB, tex 1024px q80, tris 26484, draco=True"
+ ]
+}

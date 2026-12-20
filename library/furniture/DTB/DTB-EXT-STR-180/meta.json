@@ -1,0 +1,49 @@
+{
+ "code": "DTB-EXT-STR-180",
+ "dims_m": [
+  1.8,
+  0.9,
+  0.75
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "top",
+  "body",
+  "legs"
+ ],
+ "full_tris": 1284,
+ "web_tris": 1284,
+ "web_bytes": 251796,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "DTB-EXT-STR-180_Wood068WhiteOiled_Color_2k.jpg",
+  "DTB-EXT-STR-180_Wood068WhiteOiled_NormalGL_2k.jpg",
+  "DTB-EXT-STR-180_Wood068WhiteOiled_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/scandi_dining.py, table_extend)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/DTB/DTB-EXT-STR-180/DTB-EXT-STR-180.blend",
+  "glb": "library/furniture/DTB/DTB-EXT-STR-180/DTB-EXT-STR-180.glb",
+  "web_glb": "library/furniture/DTB/DTB-EXT-STR-180/DTB-EXT-STR-180_web.glb",
+  "plan_svg": "library/furniture/DTB/DTB-EXT-STR-180/DTB-EXT-STR-180_plan.svg",
+  "ifc": "library/furniture/DTB/DTB-EXT-STR-180/DTB-EXT-STR-180.ifc",
+  "thumb": "library/furniture/DTB/DTB-EXT-STR-180/DTB-EXT-STR-180_thumb.png",
+  "textures": "library/furniture/DTB/DTB-EXT-STR-180/textures/"
+ },
+ "build_log": [
+  "   0.1s geometry ok dims=[1.8, 0.9, 0.75] faces=606 slots=['top', 'body', 'legs']",
+  "   0.1s seat height None",
+  "   1.2s blend + full glb ok, textures=3",
+  "   1.7s plan svg ok",
+  "   1.8s ifc ok",
+  " 257.0s thumbnail ok",
+  " 258.3s web glb 0.25 MB, tex 1024px q82, tris 1284, draco=False"
+ ]
+}

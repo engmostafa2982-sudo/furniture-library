@@ -1,0 +1,2247 @@
+{
+ "batch": "14-dining-scandinavian",
+ "notes": "Prices are ESTIMATES (est=true) from typical Saudi retail ranges for comparable products (IKEA KSA, Home Centre, Pan Home, H&M Home and Zara Home KSA, Saudi lighting showrooms, Riyadh and Jeddah joinery workshops), Dec 2026; not sourced quotes.",
+ "items": [
+  {
+   "code": "DTB-EXT-STR-180",
+   "type": "dining_table",
+   "section": "furniture",
+   "form_family": "STR",
+   "name_en": "Extending oak dining table, 180 to 230 cm",
+   "name_ar": "طاولة طعام قابلة للتمديد من البلوط، 180 إلى 230 سم",
+   "source": {
+    "kind": "procedural",
+    "builder": "scandi_dining.table_extend",
+    "params": {}
+   },
+   "slots": {
+    "top": [
+     "MAT-WOD-WOK-068",
+     "MAT-WOD-OAK-068",
+     "MAT-WOD-OAK-049",
+     "MAT-WOD-SMK-068"
+    ],
+    "body": [
+     "MAT-WOD-WOK-068",
+     "MAT-WOD-OAK-068",
+     "MAT-WOD-OAK-049",
+     "MAT-WOD-SMK-068"
+    ],
+    "legs": [
+     "MAT-WOD-WOK-068",
+     "MAT-WOD-OAK-068",
+     "MAT-WOD-OAK-049",
+     "MAT-WOD-SMK-068"
+    ]
+   },
+   "default_materials": {
+    "top": "MAT-WOD-WOK-068",
+    "body": "MAT-WOD-WOK-068",
+    "legs": "MAT-WOD-WOK-068"
+   },
+   "styles": [
+    "scandinavian",
+    "warm_contemporary"
+   ],
+   "rooms": [
+    "dining"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.9,
+    "back": 0.9,
+    "left": 0.6,
+    "right": 0.6
+   },
+   "price_tier": "premium",
+   "price_sar": 5900,
+   "price_est": true,
+   "spec_en": "Extending dining table shown closed, 1800 x 900 x 750 mm: 30 mm solid-oak top in white-oiled finish with softened corners, split at the centre over a 500 mm butterfly leaf stored in the frame (opens to 2300 mm, seats 6 to 8), recessed apron, four solid-oak round tapered legs.",
+   "spec_ar": "طاولة طعام قابلة للتمديد معروضة مغلقة، 1800 x 900 x 750 mm: سطح من البلوط الصلب بسماكة 30 مم بتشطيب الزيت الأبيض وزوايا ناعمة، مقسوم في المنتصف فوق امتداد فراشة بعرض 500 مم مخزن داخل الإطار (تمتد إلى 2300 مم وتتسع لـ 6 إلى 8 أشخاص)، وإطار غائر، وأربع أرجل دائرية مستدقة من البلوط الصلب."
+  },
+  {
+   "code": "DTB-RND-CRV-110",
+   "type": "dining_table",
+   "section": "furniture",
+   "form_family": "CRV",
+   "name_en": "Round oak dining table on splayed legs, 110 cm",
+   "name_ar": "طاولة طعام دائرية من البلوط على أرجل مائلة، 110 سم",
+   "source": {
+    "kind": "procedural",
+    "builder": "scandi_dining.table_round_splay",
+    "params": {}
+   },
+   "slots": {
+    "top": [
+     "MAT-WOD-WOK-068",
+     "MAT-WOD-OAK-068",
+     "MAT-WOD-OAK-049",
+     "MAT-WOD-SMK-068",
+     "MAT-PNT-WHT-001"
+    ],
+    "legs": [
+     "MAT-WOD-WOK-068",
+     "MAT-WOD-OAK-068",
+     "MAT-WOD-OAK-049",
+     "MAT-WOD-SMK-068"
+    ]
+   },
+   "default_materials": {
+    "top": "MAT-WOD-WOK-068",
+    "legs": "MAT-WOD-WOK-068"
+   },
+   "styles": [
+    "scandinavian"
+   ],
+   "rooms": [
+    "dining",
+    "living"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.9,
+    "back": 0.9,
+    "left": 0.9,
+    "right": 0.9
+   },
+   "price_tier": "mid",
+   "price_sar": 3400,
+   "price_est": true,
+   "spec_en": "Round dining table, 1100 x 1100 x 750 mm: 28 mm solid-oak top with a chamfered underside edge in white-oiled finish, ring apron, four splayed round solid-oak legs; seats 4.",
+   "spec_ar": "طاولة طعام دائرية، 1100 x 1100 x 750 mm: سطح من البلوط الصلب بسماكة 28 مم بحافة سفلية مشطوفة وتشطيب الزيت الأبيض، وإطار دائري، وأربع أرجل دائرية مائلة من البلوط الصلب؛ تتسع لـ 4 أشخاص."
+  },
+  {
+   "code": "DTB-OVL-CRV-200",
+   "type": "dining_table",
+   "section": "furniture",
+   "form_family": "CRV",
+   "name_en": "Oval solid-oak dining table, 200 cm",
+   "name_ar": "طاولة طعام بيضاوية من البلوط الصلب، 200 سم",
+   "source": {
+    "kind": "procedural",
+    "builder": "scandi_dining.table_oval",
+    "params": {}
+   },
+   "slots": {
+    "top": [
+     "MAT-WOD-WOK-068",
+     "MAT-WOD-OAK-068",
+     "MAT-WOD-OAK-049",
+     "MAT-WOD-SMK-068"
+    ],
+    "legs": [
+     "MAT-WOD-WOK-068",
+     "MAT-WOD-OAK-068",
+     "MAT-WOD-OAK-049",
+     "MAT-WOD-SMK-068"
+    ]
+   },
+   "default_materials": {
+    "top": "MAT-WOD-OAK-049",
+    "legs": "MAT-WOD-OAK-049"
+   },
+   "styles": [
+    "scandinavian",
+    "warm_contemporary"
+   ],
+   "rooms": [
+    "dining"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.9,
+    "back": 0.9,
+    "left": 0.6,
+    "right": 0.6
+   },
+   "price_tier": "premium",
+   "price_sar": 6800,
+   "price_est": true,
+   "spec_en": "Oval dining table, 2000 x 1000 x 750 mm: 30 mm solid-oak super-elliptic top in natural matt lacquer, slim inset apron, four splayed round legs set towards the ends so six chairs fit without straddling a leg; seats 6.",
+   "spec_ar": "طاولة طعام بيضاوية، 2000 x 1000 x 750 mm: سطح من البلوط الصلب بسماكة 30 مم بشكل بيضاوي مربع الأطراف وورنيش طبيعي مطفي، وإطار رفيع غائر، وأربع أرجل دائرية مائلة قريبة من الطرفين لتتسع لستة كراسي دون أن تعيق أي رجل الجالس؛ تتسع لـ 6 أشخاص."
+  },
+  {
+   "code": "DTB-TRS-STR-220",
+   "type": "dining_table",
+   "section": "furniture",
+   "form_family": "STR",
+   "name_en": "Solid oak trestle dining table, 220 cm",
+   "name_ar": "طاولة طعام من البلوط الصلب على حوامل، 220 سم",
+   "source": {
+    "kind": "procedural",
+    "builder": "scandi_office.desk_trestle",
+    "params": {
+     "W": 2.2,
+     "D": 0.95,
+     "H": 0.75,
+     "top_t": 0.035
+    }
+   },
+   "slots": {
+    "top": [
+     "MAT-WOD-WOK-068",
+     "MAT-WOD-OAK-068",
+     "MAT-WOD-OAK-049",
+     "MAT-WOD-SMK-068"
+    ],
+    "legs": [
+     "MAT-WOD-WOK-068",
+     "MAT-WOD-OAK-068",
+     "MAT-WOD-OAK-049",
+     "MAT-WOD-SMK-068"
+    ],
+    "metal": [
+     "MAT-PNT-BLK-001"
+    ]
+   },
+   "default_materials": {
+    "top": "MAT-WOD-OAK-049",
+    "legs": "MAT-WOD-OAK-049",
+    "metal": "MAT-PNT-BLK-001"
+   },
+   "styles": [
+    "scandinavian",
+    "warm_contemporary"
+   ],
+   "rooms": [
+    "dining"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.9,
+    "back": 0.9,
+    "left": 0.6,
+    "right": 0.6
+   },
+   "price_tier": "premium",
+   "price_sar": 5200,
+   "price_est": true,
+   "spec_en": "Trestle dining table, 2200 x 950 x 755 mm: 35 mm solid-oak top in natural matt lacquer on two A-frame solid-oak trestles tied by a black steel stretcher; ends free for a chair at each end; seats 8. Knocks down for delivery.",
+   "spec_ar": "طاولة طعام على حوامل، 2200 x 950 x 755 mm: سطح من البلوط الصلب بسماكة 35 مم بورنيش طبيعي مطفي على حاملين على شكل A من البلوط الصلب يربطهما قضيب من الصلب الأسود؛ الطرفان خاليان لكرسي في كل طرف؛ تتسع لـ 8 أشخاص. قابلة للفك للتوصيل."
+  },
+  {
+   "code": "DTB-DRP-STR-120",
+   "type": "dining_table",
+   "section": "furniture",
+   "form_family": "STR",
+   "name_en": "Gateleg drop-leaf table, oak, 40 to 120 cm",
+   "name_ar": "طاولة بجناحين قابلين للطي على أرجل بوابية، بلوط، 40 إلى 120 سم",
+   "source": {
+    "kind": "procedural",
+    "builder": "scandi_dining.table_dropleaf",
+    "params": {}
+   },
+   "slots": {
+    "top": [
+     "MAT-WOD-WOK-068",
+     "MAT-WOD-OAK-068",
+     "MAT-WOD-OAK-049",
+     "MAT-WOD-SMK-068",
+     "MAT-PNT-WHT-001"
+    ],
+    "body": [
+     "MAT-WOD-WOK-068",
+     "MAT-WOD-OAK-068",
+     "MAT-WOD-OAK-049",
+     "MAT-WOD-SMK-068",
+     "MAT-PNT-WHT-001"
+    ],
+    "legs": [
+     "MAT-WOD-WOK-068",
+     "MAT-WOD-OAK-068",
+     "MAT-WOD-OAK-049",
+     "MAT-WOD-SMK-068",
+     "MAT-PNT-WHT-001"
+    ]
+   },
+   "default_materials": {
+    "top": "MAT-WOD-WOK-068",
+    "body": "MAT-WOD-WOK-068",
+    "legs": "MAT-WOD-WOK-068"
+   },
+   "styles": [
+    "scandinavian"
+   ],
+   "rooms": [
+    "dining",
+    "living",
+    "entrance"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.8,
+    "back": 0.8,
+    "left": 0.2,
+    "right": 0.2
+   },
+   "price_tier": "mid",
+   "price_sar": 2300,
+   "price_est": true,
+   "spec_en": "Gateleg table shown open, 1200 x 800 x 750 mm: oak-veneered top with two rounded leaves on swing-out gate legs, solid-oak legs and stretchers; folds to 400 x 800 mm against a wall; seats 4 open, 2 with one leaf.",
+   "spec_ar": "طاولة بأرجل بوابية معروضة مفتوحة، 1200 x 800 x 750 mm: سطح بقشرة البلوط بجناحين مستديرين على أرجل بوابية تدور للخارج، وأرجل وعوارض من البلوط الصلب؛ تطوى إلى 400 × 800 مم بجانب الجدار؛ تتسع لـ 4 أشخاص مفتوحة، ولشخصين بجناح واحد."
+  },
+  {
+   "code": "DCH-CRD-CRV-052",
+   "type": "chair",
+   "section": "furniture",
+   "form_family": "CRV",
+   "name_en": "Oak dining chair with curved crest rail and paper-cord seat",
+   "name_ar": "كرسي طعام من البلوط بعارضة علوية منحنية ومقعد من الحبل الورقي",
+   "source": {
+    "kind": "procedural",
+    "builder": "scandi_dining.chair_cord",
+    "params": {}
+   },
+   "slots": {
+    "wood": [
+     "MAT-WOD-WOK-068",
+     "MAT-WOD-OAK-068",
+     "MAT-WOD-OAK-049",
+     "MAT-WOD-SMK-068",
+     "MAT-PNT-BLK-001"
+    ],
+    "legs": [
+     "MAT-WOD-WOK-068",
+     "MAT-WOD-OAK-068",
+     "MAT-WOD-OAK-049",
+     "MAT-WOD-SMK-068",
+     "MAT-PNT-BLK-001"
+    ],
+    "seat": [
+     "MAT-CRD-PAP-001"
+    ]
+   },
+   "default_materials": {
+    "wood": "MAT-WOD-OAK-049",
+    "legs": "MAT-WOD-OAK-049",
+    "seat": "MAT-CRD-PAP-001"
+   },
+   "styles": [
+    "scandinavian"
+   ],
+   "rooms": [
+    "dining"
+   ],
+   "seats": 1,
+   "seat_height": 0.45,
+   "clearance": {
+    "front": 0.6,
+    "back": 0.3,
+    "left": 0,
+    "right": 0
+   },
+   "price_tier": "mid",
+   "price_sar": 1450,
+   "price_est": true,
+   "spec_en": "Dining chair, 510 x 525 x 760 mm, seat height 450 mm: solid oak in natural matt lacquer, back legs rising into a steam-bent curved crest rail with a centre splat, hand-woven natural paper-cord seat on round rails. Original design for this library.",
+   "spec_ar": "كرسي طعام، 510 x 525 x 760 mm، ارتفاع المقعد 450 مم: بلوط صلب بورنيش طبيعي مطفي، والأرجل الخلفية ترتفع لتتصل بعارضة علوية منحنية بالبخار مع لوح أوسط، ومقعد منسوج يدويًا من الحبل الورقي الطبيعي على عوارض دائرية. تصميم أصلي لهذه المكتبة."
+  },
+  {
+   "code": "DCH-BNT-CRV-050",
+   "type": "chair",
+   "section": "furniture",
+   "form_family": "CRV",
+   "name_en": "Oak dining chair with bent backrest and upholstered seat",
+   "name_ar": "كرسي طعام من البلوط بظهر منحنٍ ومقعد منجد",
+   "source": {
+    "kind": "procedural",
+    "builder": "scandi_dining.chair_bentback",
+    "params": {}
+   },
+   "slots": {
+    "wood": [
+     "MAT-WOD-WOK-068",
+     "MAT-WOD-OAK-068",
+     "MAT-WOD-OAK-049",
+     "MAT-WOD-SMK-068"
+    ],
+    "legs": [
+     "MAT-WOD-WOK-068",
+     "MAT-WOD-OAK-068",
+     "MAT-WOD-OAK-049",
+     "MAT-WOD-SMK-068"
+    ],
+    "seat": [
+     "MAT-FAB-FOG-066",
+     "MAT-FAB-STN-066",
+     "MAT-FAB-OAT-066",
+     "MAT-FAB-CHR-066",
+     "MAT-FAB-SGE-066",
+     "MAT-FAB-BCL-001",
+     "MAT-FAB-TCK-001"
+    ]
+   },
+   "default_materials": {
+    "wood": "MAT-WOD-WOK-068",
+    "legs": "MAT-WOD-WOK-068",
+    "seat": "MAT-FAB-FOG-066"
+   },
+   "styles": [
+    "scandinavian",
+    "modern"
+   ],
+   "rooms": [
+    "dining"
+   ],
+   "seats": 1,
+   "seat_height": 0.465,
+   "clearance": {
+    "front": 0.6,
+    "back": 0.3,
+    "left": 0,
+    "right": 0
+   },
+   "price_tier": "mid",
+   "price_sar": 1050,
+   "price_est": true,
+   "spec_en": "Dining chair, 510 x 580 x 760 mm, seat height 465 mm: four splayed solid-oak legs on a seat frame, upholstered seat pad in fog-grey woven fabric (removable cover), curved bent-oak backrest on two rising back posts.",
+   "spec_ar": "كرسي طعام، 510 x 580 x 760 mm، ارتفاع المقعد 465 مم: أربع أرجل مائلة من البلوط الصلب على إطار المقعد، ووسادة مقعد منجدة بقماش منسوج رمادي ضبابي (غطاء قابل للفك)، وظهر منحنٍ من البلوط المثني على قائمين خلفيين."
+  },
+  {
+   "code": "DCH-CAR-CRV-058",
+   "type": "chair",
+   "section": "furniture",
+   "form_family": "CRV",
+   "name_en": "Oak dining armchair (carver) with upholstered seat",
+   "name_ar": "كرسي طعام بمساند ذراعين من البلوط بمقعد منجد",
+   "source": {
+    "kind": "procedural",
+    "builder": "scandi_dining.chair_carver",
+    "params": {}
+   },
+   "slots": {
+    "wood": [
+     "MAT-WOD-WOK-068",
+     "MAT-WOD-OAK-068",
+     "MAT-WOD-OAK-049",
+     "MAT-WOD-SMK-068"
+    ],
+    "legs": [
+     "MAT-WOD-WOK-068",
+     "MAT-WOD-OAK-068",
+     "MAT-WOD-OAK-049",
+     "MAT-WOD-SMK-068"
+    ],
+    "seat": [
+     "MAT-FAB-FOG-066",
+     "MAT-FAB-STN-066",
+     "MAT-FAB-OAT-066",
+     "MAT-FAB-CHR-066",
+     "MAT-FAB-SGE-066",
+     "MAT-FAB-BCL-001",
+     "MAT-FAB-TCK-001"
+    ]
+   },
+   "default_materials": {
+    "wood": "MAT-WOD-OAK-049",
+    "legs": "MAT-WOD-OAK-049",
+    "seat": "MAT-FAB-FOG-066"
+   },
+   "styles": [
+    "scandinavian",
+    "warm_contemporary"
+   ],
+   "rooms": [
+    "dining"
+   ],
+   "seats": 1,
+   "seat_height": 0.465,
+   "clearance": {
+    "front": 0.6,
+    "back": 0.3,
+    "left": 0.1,
+    "right": 0.1
+   },
+   "price_tier": "premium",
+   "price_sar": 1650,
+   "price_est": true,
+   "spec_en": "Dining armchair for the table ends, 570 x 560 x 795 mm, seat height 465 mm, arm height 660 mm (sits at the table end; the arms do not slide under a standard 80 mm apron): solid-oak frame, flat arms on the front legs, curved crest rail with three slats, upholstered seat pad in fog-grey woven fabric.",
+   "spec_ar": "كرسي طعام بذراعين لطرفي الطاولة، 570 x 560 x 795 mm، ارتفاع المقعد 465 مم وارتفاع الذراع 660 مم (يوضع عند طرف الطاولة؛ لا تدخل الذراعان تحت إطار قياسي بارتفاع 80 مم): إطار من البلوط الصلب، ومساند ذراعين مسطحة على الأرجل الأمامية، وعارضة علوية منحنية بثلاثة ألواح، ووسادة مقعد منجدة بقماش منسوج رمادي ضبابي."
+  },
+  {
+   "code": "DCH-PLY-CRV-048",
+   "type": "chair",
+   "section": "furniture",
+   "form_family": "CRV",
+   "name_en": "Stacking chair, oak plywood on black steel",
+   "name_ar": "كرسي قابل للتكديس، خشب رقائقي بقشرة البلوط على صلب أسود",
+   "source": {
+    "kind": "procedural",
+    "builder": "scandi_dining.chair_ply_stack",
+    "params": {}
+   },
+   "slots": {
+    "wood": [
+     "MAT-WOD-WOK-068",
+     "MAT-WOD-OAK-068",
+     "MAT-WOD-OAK-049",
+     "MAT-WOD-SMK-068",
+     "MAT-PNT-WHT-001",
+     "MAT-PNT-SGE-001"
+    ],
+    "metal": [
+     "MAT-PNT-BLK-001",
+     "MAT-PNT-WHT-001"
+    ],
+    "trim": [
+     "MAT-PNT-BLK-001"
+    ]
+   },
+   "default_materials": {
+    "wood": "MAT-WOD-WOK-068",
+    "metal": "MAT-PNT-BLK-001",
+    "trim": "MAT-PNT-BLK-001"
+   },
+   "styles": [
+    "scandinavian",
+    "modern"
+   ],
+   "rooms": [
+    "dining",
+    "home_office"
+   ],
+   "seats": 1,
+   "seat_height": 0.46,
+   "clearance": {
+    "front": 0.6,
+    "back": 0.3,
+    "left": 0,
+    "right": 0
+   },
+   "price_tier": "economy",
+   "price_sar": 690,
+   "price_est": true,
+   "spec_en": "Stacking chair, 460 x 510 x 800 mm, seat height 460 mm: moulded oak-veneered plywood seat and curved back on a 21 mm black powder-coated steel tube frame, felt glides; stacks 6 high.",
+   "spec_ar": "كرسي قابل للتكديس، 460 x 510 x 800 mm، ارتفاع المقعد 460 مم: مقعد وظهر منحنٍ من الخشب الرقائقي المصبوب بقشرة البلوط على إطار من أنابيب الصلب المطلي بالبودرة السوداء بقطر 21 مم، ولبادات أسفل الأرجل؛ يكدس حتى 6 كراسي."
+  },
+  {
+   "code": "DCH-LDR-CRV-046",
+   "type": "chair",
+   "section": "furniture",
+   "form_family": "CRV",
+   "name_en": "Painted ladder-back chair with paper-cord seat",
+   "name_ar": "كرسي بظهر سلمي مدهون بمقعد من الحبل الورقي",
+   "source": {
+    "kind": "procedural",
+    "builder": "scandi_dining.chair_ladder",
+    "params": {}
+   },
+   "slots": {
+    "wood": [
+     "MAT-PNT-SGE-001",
+     "MAT-PNT-WHT-001",
+     "MAT-PNT-CHR-001",
+     "MAT-WOD-WOK-068",
+     "MAT-WOD-OAK-068",
+     "MAT-WOD-OAK-049",
+     "MAT-WOD-SMK-068"
+    ],
+    "legs": [
+     "MAT-PNT-SGE-001",
+     "MAT-PNT-WHT-001",
+     "MAT-PNT-CHR-001",
+     "MAT-WOD-WOK-068",
+     "MAT-WOD-OAK-068",
+     "MAT-WOD-OAK-049",
+     "MAT-WOD-SMK-068"
+    ],
+    "seat": [
+     "MAT-CRD-PAP-001"
+    ]
+   },
+   "default_materials": {
+    "wood": "MAT-PNT-SGE-001",
+    "legs": "MAT-PNT-SGE-001",
+    "seat": "MAT-CRD-PAP-001"
+   },
+   "styles": [
+    "scandinavian"
+   ],
+   "rooms": [
+    "dining",
+    "entrance",
+    "master_bedroom"
+   ],
+   "seats": 1,
+   "seat_height": 0.45,
+   "clearance": {
+    "front": 0.6,
+    "back": 0.3,
+    "left": 0,
+    "right": 0
+   },
+   "price_tier": "mid",
+   "price_sar": 980,
+   "price_est": true,
+   "spec_en": "Ladder-back chair, 450 x 490 x 900 mm, seat height 450 mm: solid beech, turned legs, three curved ladder slats, double front stretchers, painted sage (white or charcoal on request), hand-woven natural paper-cord seat.",
+   "spec_ar": "كرسي بظهر سلمي، 450 x 490 x 900 mm، ارتفاع المقعد 450 مم: خشب الزان الصلب، وأرجل مخروطة، وثلاثة ألواح منحنية في الظهر، وعارضتان أماميتان، مدهون بلون المريمية (أبيض أو فحمي عند الطلب)، ومقعد منسوج يدويًا من الحبل الورقي الطبيعي."
+  },
+  {
+   "code": "BEN-PLK-STR-160",
+   "type": "bench",
+   "section": "furniture",
+   "form_family": "STR",
+   "name_en": "Solid oak plank dining bench, 160 cm",
+   "name_ar": "مقعد طعام طويل من لوح البلوط الصلب، 160 سم",
+   "source": {
+    "kind": "procedural",
+    "builder": "scandi_dining.bench_plank",
+    "params": {}
+   },
+   "slots": {
+    "wood": [
+     "MAT-WOD-WOK-068",
+     "MAT-WOD-OAK-068",
+     "MAT-WOD-OAK-049",
+     "MAT-WOD-SMK-068"
+    ],
+    "legs": [
+     "MAT-WOD-WOK-068",
+     "MAT-WOD-OAK-068",
+     "MAT-WOD-OAK-049",
+     "MAT-WOD-SMK-068"
+    ]
+   },
+   "default_materials": {
+    "wood": "MAT-WOD-OAK-049",
+    "legs": "MAT-WOD-OAK-049"
+   },
+   "styles": [
+    "scandinavian",
+    "warm_contemporary"
+   ],
+   "rooms": [
+    "dining",
+    "entrance"
+   ],
+   "seats": 3,
+   "seat_height": 0.45,
+   "clearance": {
+    "front": 0.4,
+    "back": 0.4,
+    "left": 0,
+    "right": 0
+   },
+   "price_tier": "mid",
+   "price_sar": 1600,
+   "price_est": true,
+   "spec_en": "Backless dining bench, 1600 x 360 x 450 mm, seat height 450 mm: 40 mm solid-oak plank seat with eased edges in natural matt lacquer on four splayed round legs with a long centre stretcher; seats 2 to 3; pairs with DTB-EXT-STR-180 and DTB-TRS-STR-220.",
+   "spec_ar": "مقعد طعام بلا ظهر، 1600 x 360 x 450 mm، ارتفاع المقعد 450 مم: لوح من البلوط الصلب بسماكة 40 مم بحواف ناعمة وورنيش طبيعي مطفي على أربع أرجل دائرية مائلة بعارضة وسطى طويلة؛ يتسع لشخصين إلى ثلاثة؛ يناسب DTB-EXT-STR-180 وDTB-TRS-STR-220."
+  },
+  {
+   "code": "BEN-BCK-STR-140",
+   "type": "bench",
+   "section": "furniture",
+   "form_family": "STR",
+   "name_en": "Oak dining bench with slatted back and cushion, 140 cm",
+   "name_ar": "مقعد طعام من البلوط بظهر شرائح ووسادة، 140 سم",
+   "source": {
+    "kind": "procedural",
+    "builder": "scandi_dining.bench_back",
+    "params": {}
+   },
+   "slots": {
+    "wood": [
+     "MAT-WOD-WOK-068",
+     "MAT-WOD-OAK-068",
+     "MAT-WOD-OAK-049",
+     "MAT-WOD-SMK-068"
+    ],
+    "legs": [
+     "MAT-WOD-WOK-068",
+     "MAT-WOD-OAK-068",
+     "MAT-WOD-OAK-049",
+     "MAT-WOD-SMK-068"
+    ],
+    "fabric": [
+     "MAT-FAB-FOG-066",
+     "MAT-FAB-STN-066",
+     "MAT-FAB-OAT-066",
+     "MAT-FAB-CHR-066",
+     "MAT-FAB-SGE-066",
+     "MAT-FAB-BCL-001",
+     "MAT-FAB-TCK-001"
+    ]
+   },
+   "default_materials": {
+    "wood": "MAT-WOD-WOK-068",
+    "legs": "MAT-WOD-WOK-068",
+    "fabric": "MAT-FAB-TCK-001"
+   },
+   "styles": [
+    "scandinavian"
+   ],
+   "rooms": [
+    "dining",
+    "entrance"
+   ],
+   "seats": 2,
+   "seat_height": 0.45,
+   "clearance": {
+    "front": 0.5,
+    "back": 0,
+    "left": 0,
+    "right": 0
+   },
+   "price_tier": "mid",
+   "price_sar": 2900,
+   "price_est": true,
+   "spec_en": "Dining bench with back, 1390 x 530 x 800 mm, seat height 450 mm: solid-oak frame, slatted back leaning 8 degrees, slatted deck, loose seat cushion in washed ticking-stripe linen with welted edges; seats 2.",
+   "spec_ar": "مقعد طعام بظهر، 1390 x 530 x 800 mm، ارتفاع المقعد 450 مم: إطار من البلوط الصلب، وظهر من الشرائح مائل 8 درجات، وقاعدة شرائح، ووسادة مقعد منفصلة من الكتان المغسول بخطوط زرقاء بحواف مبرْوزة؛ يتسع لشخصين."
+  },
+  {
+   "code": "SBD-OAK-STR-180",
+   "type": "sideboard",
+   "section": "furniture",
+   "form_family": "STR",
+   "name_en": "Oak and white sideboard with drawers, 180 cm",
+   "name_ar": "بوفيه من البلوط والأبيض بأدراج، 180 سم",
+   "source": {
+    "kind": "procedural",
+    "builder": "scandi_dining.sideboard_scandi",
+    "params": {}
+   },
+   "slots": {
+    "body": [
+     "MAT-WOD-WOK-068",
+     "MAT-WOD-OAK-068",
+     "MAT-WOD-OAK-049",
+     "MAT-WOD-SMK-068"
+    ],
+    "door": [
+     "MAT-PNT-WHT-001",
+     "MAT-PNT-SGE-001",
+     "MAT-PNT-CHR-001",
+     "MAT-WOD-WOK-068",
+     "MAT-WOD-OAK-068",
+     "MAT-WOD-OAK-049",
+     "MAT-WOD-SMK-068"
+    ],
+    "drawer": [
+     "MAT-WOD-WOK-068",
+     "MAT-WOD-OAK-068",
+     "MAT-WOD-OAK-049",
+     "MAT-WOD-SMK-068",
+     "MAT-PNT-WHT-001",
+     "MAT-PNT-SGE-001",
+     "MAT-PNT-CHR-001"
+    ],
+    "legs": [
+     "MAT-WOD-WOK-068",
+     "MAT-WOD-OAK-068",
+     "MAT-WOD-OAK-049",
+     "MAT-WOD-SMK-068"
+    ]
+   },
+   "default_materials": {
+    "body": "MAT-WOD-WOK-068",
+    "door": "MAT-PNT-WHT-001",
+    "drawer": "MAT-WOD-WOK-068",
+    "legs": "MAT-WOD-WOK-068"
+   },
+   "styles": [
+    "scandinavian"
+   ],
+   "rooms": [
+    "dining",
+    "living"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.9,
+    "back": 0,
+    "left": 0,
+    "right": 0
+   },
+   "price_tier": "premium",
+   "price_sar": 5400,
+   "price_est": true,
+   "spec_en": "Sideboard, 1800 x 470 x 780 mm: oak-veneered carcass on a solid-oak leg frame, two white lacquered doors (adjustable shelf behind each) either side of three oak drawers, all handle-less with finger notches, soft-close hinges and runners.",
+   "spec_ar": "بوفيه، 1800 x 470 x 780 mm: هيكل بقشرة البلوط على إطار أرجل من البلوط الصلب، وبابان مطليان باللاكيه الأبيض (خلف كل منهما رف قابل للتعديل) على جانبي ثلاثة أدراج من البلوط، كلها بلا مقابض بتجاويف للأصابع، ومفصلات ومجاري إغلاق هادئ."
+  },
+  {
+   "code": "CAB-HIB-STR-100",
+   "type": "cabinet",
+   "section": "furniture",
+   "form_family": "STR",
+   "name_en": "Oak highboard with glass upper doors, 100 cm",
+   "name_ar": "خزانة عالية من البلوط بأبواب علوية زجاجية، 100 سم",
+   "source": {
+    "kind": "procedural",
+    "builder": "scandi_dining.cabinet_highboard",
+    "params": {}
+   },
+   "slots": {
+    "body": [
+     "MAT-WOD-WOK-068",
+     "MAT-WOD-OAK-068",
+     "MAT-WOD-OAK-049",
+     "MAT-WOD-SMK-068",
+     "MAT-PNT-WHT-001",
+     "MAT-PNT-SGE-001",
+     "MAT-PNT-CHR-001"
+    ],
+    "door": [
+     "MAT-WOD-WOK-068",
+     "MAT-WOD-OAK-068",
+     "MAT-WOD-OAK-049",
+     "MAT-WOD-SMK-068",
+     "MAT-PNT-WHT-001",
+     "MAT-PNT-SGE-001",
+     "MAT-PNT-CHR-001"
+    ],
+    "glass": [
+     "MAT-GLS-CLR-001"
+    ],
+    "legs": [
+     "MAT-WOD-WOK-068",
+     "MAT-WOD-OAK-068",
+     "MAT-WOD-OAK-049",
+     "MAT-WOD-SMK-068"
+    ]
+   },
+   "default_materials": {
+    "body": "MAT-WOD-WOK-068",
+    "door": "MAT-WOD-WOK-068",
+    "glass": "MAT-GLS-CLR-001",
+    "legs": "MAT-WOD-WOK-068"
+   },
+   "styles": [
+    "scandinavian"
+   ],
+   "rooms": [
+    "dining",
+    "living"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.9,
+    "back": 0,
+    "left": 0,
+    "right": 0
+   },
+   "price_tier": "premium",
+   "price_sar": 4200,
+   "price_est": true,
+   "spec_en": "Highboard, 1000 x 440 x 1300 mm: oak-veneered cabinet on four round oak legs, upper section with clear tempered-glass doors in slim oak frames and a glass shelf, lower section with two handle-less doors and an adjustable shelf. Fix to the wall with the anti-tip kit.",
+   "spec_ar": "خزانة عالية، 1000 x 440 x 1300 mm: خزانة بقشرة البلوط على أربع أرجل دائرية من البلوط، والقسم العلوي بأبواب من الزجاج المقسى الشفاف في إطارات بلوط رفيعة ورف زجاجي، والقسم السفلي ببابين بلا مقابض ورف قابل للتعديل. تُثبت بالجدار بطقم منع الانقلاب."
+  },
+  {
+   "code": "CAB-VIT-STR-080",
+   "type": "cabinet",
+   "section": "furniture",
+   "form_family": "STR",
+   "name_en": "Solid oak glass vitrine, 80 cm",
+   "name_ar": "خزانة عرض زجاجية من البلوط الصلب، 80 سم",
+   "source": {
+    "kind": "procedural",
+    "builder": "scandi_dining.display_vitrine",
+    "params": {}
+   },
+   "slots": {
+    "wood": [
+     "MAT-WOD-WOK-068",
+     "MAT-WOD-OAK-068",
+     "MAT-WOD-OAK-049",
+     "MAT-WOD-SMK-068",
+     "MAT-PNT-BLK-001"
+    ],
+    "legs": [
+     "MAT-WOD-WOK-068",
+     "MAT-WOD-OAK-068",
+     "MAT-WOD-OAK-049",
+     "MAT-WOD-SMK-068",
+     "MAT-PNT-BLK-001"
+    ],
+    "glass": [
+     "MAT-GLS-CLR-001"
+    ]
+   },
+   "default_materials": {
+    "wood": "MAT-WOD-WOK-068",
+    "legs": "MAT-WOD-WOK-068",
+    "glass": "MAT-GLS-CLR-001"
+   },
+   "styles": [
+    "scandinavian",
+    "modern"
+   ],
+   "rooms": [
+    "dining",
+    "living"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.8,
+    "back": 0,
+    "left": 0,
+    "right": 0
+   },
+   "price_tier": "premium",
+   "price_sar": 3900,
+   "price_est": true,
+   "spec_en": "Glass vitrine, 820 x 430 x 1800 mm: solid-oak posts, top and base, clear tempered glass on three sides and in the hinged front door (oak pull), three 8 mm glass shelves; LED strip under the top on request. Fix to the wall with the anti-tip kit.",
+   "spec_ar": "خزانة عرض زجاجية، 820 x 430 x 1800 mm: قوائم وسطح وقاعدة من البلوط الصلب، وزجاج مقسى شفاف على ثلاثة جوانب وفي الباب الأمامي المفصلي (بمقبض بلوط)، وثلاثة رفوف زجاجية بسماكة 8 مم؛ شريط LED أسفل السطح عند الطلب. تُثبت بالجدار بطقم منع الانقلاب."
+  },
+  {
+   "code": "SHF-PLR-STR-100",
+   "type": "shelf",
+   "section": "furniture",
+   "form_family": "STR",
+   "name_en": "Wall-hung oak plate rack, 100 cm",
+   "name_ar": "رف أطباق جداري من البلوط، 100 سم",
+   "source": {
+    "kind": "procedural",
+    "builder": "scandi_dining.plate_rack",
+    "params": {},
+    "vertical_grain": [
+     "side"
+    ]
+   },
+   "slots": {
+    "wood": [
+     "MAT-WOD-WOK-068",
+     "MAT-WOD-OAK-068",
+     "MAT-WOD-OAK-049",
+     "MAT-WOD-SMK-068",
+     "MAT-PNT-WHT-001",
+     "MAT-PNT-SGE-001"
+    ],
+    "side": [
+     "MAT-WOD-WOK-068",
+     "MAT-WOD-OAK-068",
+     "MAT-WOD-OAK-049",
+     "MAT-WOD-SMK-068",
+     "MAT-PNT-WHT-001",
+     "MAT-PNT-SGE-001"
+    ],
+    "ceramic": [
+     "MAT-CER-WHT-001"
+    ]
+   },
+   "default_materials": {
+    "wood": "MAT-WOD-WOK-068",
+    "side": "MAT-WOD-WOK-068",
+    "ceramic": "MAT-CER-WHT-001"
+   },
+   "styles": [
+    "scandinavian"
+   ],
+   "rooms": [
+    "dining"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.0,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "economy",
+   "price_sar": 950,
+   "price_est": true,
+   "spec_en": "Plate rack, 1000 x 220 x 725 mm: solid oak, shaped sides, top shelf, lower shelf with a double row of oak dowels that hold plates upright, hanging rail for fixing to solid or block wall. Plates and bowls shown for styling.",
+   "spec_ar": "رف أطباق، 1000 x 220 x 725 mm: بلوط صلب، وجانبان مشكلان، ورف علوي، ورف سفلي بصفين من الأوتاد الخشبية لتثبيت الأطباق رأسيًا، وعارضة تعليق للتثبيت على جدار مصمت أو بلوك. الأطباق والأوعية للتنسيق."
+  },
+  {
+   "code": "TRL-SRV-STR-075",
+   "type": "trolley",
+   "section": "furniture",
+   "form_family": "STR",
+   "name_en": "Oak serving trolley with two trays",
+   "name_ar": "عربة تقديم من البلوط بصينيتين",
+   "source": {
+    "kind": "procedural",
+    "builder": "scandi_dining.trolley_serving_oak",
+    "params": {}
+   },
+   "slots": {
+    "wood": [
+     "MAT-WOD-WOK-068",
+     "MAT-WOD-OAK-068",
+     "MAT-WOD-OAK-049",
+     "MAT-WOD-SMK-068"
+    ],
+    "legs": [
+     "MAT-WOD-WOK-068",
+     "MAT-WOD-OAK-068",
+     "MAT-WOD-OAK-049",
+     "MAT-WOD-SMK-068"
+    ],
+    "metal": [
+     "MAT-PNT-BLK-001"
+    ],
+    "trim": [
+     "MAT-PNT-BLK-001"
+    ]
+   },
+   "default_materials": {
+    "wood": "MAT-WOD-WOK-068",
+    "legs": "MAT-WOD-WOK-068",
+    "metal": "MAT-PNT-BLK-001",
+    "trim": "MAT-PNT-BLK-001"
+   },
+   "styles": [
+    "scandinavian"
+   ],
+   "rooms": [
+    "dining",
+    "living"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.0,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "mid",
+   "price_sar": 1350,
+   "price_est": true,
+   "spec_en": "Serving trolley, 730 x 570 x 785 mm: two solid-oak trays with raised rims on four round oak legs, two 120 mm wheels with grey rubber tyres at one end, oak push bar at the other.",
+   "spec_ar": "عربة تقديم، 730 x 570 x 785 mm: صينيتان من البلوط الصلب بحواف مرتفعة على أربع أرجل دائرية من البلوط، وعجلتان بقطر 120 مم بإطارات مطاطية رمادية في طرف، ومقبض دفع من البلوط في الطرف الآخر."
+  },
+  {
+   "code": "CNS-OAK-STR-120",
+   "type": "console",
+   "section": "furniture",
+   "form_family": "STR",
+   "name_en": "Oak dining console with drawers, 120 cm",
+   "name_ar": "كونسول طعام من البلوط بأدراج، 120 سم",
+   "source": {
+    "kind": "procedural",
+    "builder": "scandi_dining.console_scandi",
+    "params": {}
+   },
+   "slots": {
+    "top": [
+     "MAT-WOD-WOK-068",
+     "MAT-WOD-OAK-068",
+     "MAT-WOD-OAK-049",
+     "MAT-WOD-SMK-068"
+    ],
+    "body": [
+     "MAT-WOD-WOK-068",
+     "MAT-WOD-OAK-068",
+     "MAT-WOD-OAK-049",
+     "MAT-WOD-SMK-068",
+     "MAT-PNT-WHT-001",
+     "MAT-PNT-SGE-001",
+     "MAT-PNT-CHR-001"
+    ],
+    "drawer": [
+     "MAT-WOD-WOK-068",
+     "MAT-WOD-OAK-068",
+     "MAT-WOD-OAK-049",
+     "MAT-WOD-SMK-068",
+     "MAT-PNT-WHT-001",
+     "MAT-PNT-SGE-001",
+     "MAT-PNT-CHR-001"
+    ],
+    "legs": [
+     "MAT-WOD-WOK-068",
+     "MAT-WOD-OAK-068",
+     "MAT-WOD-OAK-049",
+     "MAT-WOD-SMK-068"
+    ]
+   },
+   "default_materials": {
+    "top": "MAT-WOD-WOK-068",
+    "body": "MAT-WOD-WOK-068",
+    "drawer": "MAT-WOD-WOK-068",
+    "legs": "MAT-WOD-WOK-068"
+   },
+   "styles": [
+    "scandinavian"
+   ],
+   "rooms": [
+    "dining",
+    "entrance",
+    "living"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.8,
+    "back": 0,
+    "left": 0,
+    "right": 0
+   },
+   "price_tier": "mid",
+   "price_sar": 2200,
+   "price_est": true,
+   "spec_en": "Console, 1200 x 360 x 800 mm: solid-oak top, slim apron with two handle-less drawers (cutlery inserts on request), lower slatted shelf, four round tapered legs.",
+   "spec_ar": "كونسول، 1200 x 360 x 800 mm: سطح من البلوط الصلب، وإطار رفيع بدرجين بلا مقابض (فواصل أدوات المائدة عند الطلب)، ورف سفلي من الشرائح، وأربع أرجل دائرية مستدقة."
+  },
+  {
+   "code": "PND-OPL-CRV-040",
+   "type": "pendant",
+   "section": "lighting",
+   "form_family": "CRV",
+   "name_en": "Opal glass globe pendant with oak neck, 40 cm",
+   "name_ar": "ثريا معلقة كروية من الزجاج الأوبال برقبة بلوط، 40 سم",
+   "source": {
+    "kind": "procedural",
+    "builder": "scandi_dining.pendant_opal_oak",
+    "params": {}
+   },
+   "slots": {
+    "glass": [
+     "MAT-GLS-OPL-001"
+    ],
+    "wood": [
+     "MAT-WOD-WOK-068",
+     "MAT-WOD-OAK-068",
+     "MAT-WOD-OAK-049",
+     "MAT-WOD-SMK-068"
+    ],
+    "metal": [
+     "MAT-PNT-WHT-001",
+     "MAT-PNT-BLK-001"
+    ],
+    "trim": [
+     "MAT-PNT-WHT-001",
+     "MAT-PNT-BLK-001"
+    ],
+    "bulb": [
+     "MAT-LGT-BLB-001"
+    ]
+   },
+   "default_materials": {
+    "glass": "MAT-GLS-OPL-001",
+    "wood": "MAT-WOD-WOK-068",
+    "metal": "MAT-PNT-WHT-001",
+    "trim": "MAT-PNT-WHT-001",
+    "bulb": "MAT-LGT-BLB-001"
+   },
+   "styles": [
+    "scandinavian",
+    "modern"
+   ],
+   "rooms": [
+    "dining",
+    "living",
+    "entrance"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.0,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "mid",
+   "price_sar": 890,
+   "price_est": true,
+   "spec_en": "Pendant, 400 x 400 x 900 mm at 900 mm drop: mouth-blown opal glass globe with a turned solid-oak neck, white textile cable and canopy; E27 LED 8 W 2700 K, dimmable. Hang 700 to 800 mm above the table top. Hard-wired.",
+   "spec_ar": "ثريا معلقة، 400 x 400 x 900 mm بتدلٍ 900 مم: كرة من الزجاج الأوبال المنفوخ بالفم برقبة مخروطة من البلوط الصلب، وكابل نسيجي أبيض وقاعدة سقف؛ لمبة LED E27 بقدرة 8 واط و2700 كلفن قابلة للتعتيم. تُعلق على ارتفاع 700 إلى 800 مم فوق سطح الطاولة. توصيل مباشر."
+  },
+  {
+   "code": "PND-CNE-CRV-045",
+   "type": "pendant",
+   "section": "lighting",
+   "form_family": "CRV",
+   "name_en": "White cone pendant with oak crown, 45 cm",
+   "name_ar": "ثريا معلقة مخروطية بيضاء بتاج من البلوط، 45 سم",
+   "source": {
+    "kind": "procedural",
+    "builder": "scandi_dining.pendant_cone_white",
+    "params": {}
+   },
+   "slots": {
+    "metal": [
+     "MAT-PNT-WHT-001",
+     "MAT-PNT-BLK-001",
+     "MAT-PNT-SGE-001"
+    ],
+    "wood": [
+     "MAT-WOD-WOK-068",
+     "MAT-WOD-OAK-068",
+     "MAT-WOD-OAK-049",
+     "MAT-WOD-SMK-068"
+    ],
+    "trim": [
+     "MAT-PNT-WHT-001",
+     "MAT-PNT-BLK-001"
+    ],
+    "bulb": [
+     "MAT-LGT-BLB-001"
+    ]
+   },
+   "default_materials": {
+    "metal": "MAT-PNT-WHT-001",
+    "wood": "MAT-WOD-WOK-068",
+    "trim": "MAT-PNT-WHT-001",
+    "bulb": "MAT-LGT-BLB-001"
+   },
+   "styles": [
+    "scandinavian"
+   ],
+   "rooms": [
+    "dining",
+    "living"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.0,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "economy",
+   "price_sar": 650,
+   "price_est": true,
+   "spec_en": "Pendant, 450 x 450 x 900 mm at 900 mm drop: spun aluminium cone shade in matt white (white inside for glare-free downlight), turned oak crown, textile cable and canopy; E27 LED 8 W 2700 K. Hard-wired.",
+   "spec_ar": "ثريا معلقة، 450 x 450 x 900 mm بتدلٍ 900 مم: غطاء مخروطي من الألمنيوم المشكل بالدوران بلون أبيض مطفي (أبيض من الداخل لإضاءة سفلية بلا وهج)، وتاج مخروط من البلوط، وكابل نسيجي وقاعدة سقف؛ لمبة LED E27 بقدرة 8 واط و2700 كلفن. توصيل مباشر."
+  },
+  {
+   "code": "PND-LNR-STR-120",
+   "type": "pendant",
+   "section": "lighting",
+   "form_family": "STR",
+   "name_en": "Linear oak LED pendant, 120 cm",
+   "name_ar": "ثريا معلقة خطية من البلوط بإضاءة LED، 120 سم",
+   "source": {
+    "kind": "procedural",
+    "builder": "scandi_dining.pendant_linear_oak",
+    "params": {}
+   },
+   "slots": {
+    "wood": [
+     "MAT-WOD-WOK-068",
+     "MAT-WOD-OAK-068",
+     "MAT-WOD-OAK-049",
+     "MAT-WOD-SMK-068"
+    ],
+    "glass": [
+     "MAT-GLS-OPL-001"
+    ],
+    "metal": [
+     "MAT-PNT-WHT-001",
+     "MAT-PNT-BLK-001"
+    ],
+    "trim": [
+     "MAT-PNT-WHT-001",
+     "MAT-PNT-BLK-001"
+    ]
+   },
+   "default_materials": {
+    "wood": "MAT-WOD-WOK-068",
+    "glass": "MAT-GLS-OPL-001",
+    "metal": "MAT-PNT-WHT-001",
+    "trim": "MAT-PNT-WHT-001"
+   },
+   "styles": [
+    "scandinavian",
+    "modern"
+   ],
+   "rooms": [
+    "dining",
+    "home_office"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.0,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "premium",
+   "price_sar": 1800,
+   "price_est": true,
+   "spec_en": "Linear pendant for 180 to 230 cm tables, 1200 x 80 x 900 mm at 900 mm drop: solid-oak bar with an opal acrylic diffuser, integrated LED 24 W 2700 K 2000 lm, dimmable (0-10 V or phase), two textile cables to slim white canopies. Hard-wired.",
+   "spec_ar": "ثريا خطية للطاولات بطول 180 إلى 230 سم، 1200 x 80 x 900 mm بتدلٍ 900 مم: قضيب من البلوط الصلب بناشر أكريليك أوبال، وإضاءة LED مدمجة بقدرة 24 واط و2700 كلفن و2000 لومن قابلة للتعتيم (0-10 فولت أو بالطور)، وكابلان نسيجيان إلى قاعدتي سقف بيضاوين رفيعتين. توصيل مباشر."
+  },
+  {
+   "code": "PND-TRI-STR-090",
+   "type": "pendant",
+   "section": "lighting",
+   "form_family": "STR",
+   "name_en": "Trio pendant, opal domes on oak cups, 90 cm",
+   "name_ar": "ثريا ثلاثية، قباب زجاج أوبال على أكواب بلوط، 90 سم",
+   "source": {
+    "kind": "procedural",
+    "builder": "scandi_dining.pendant_trio",
+    "params": {}
+   },
+   "slots": {
+    "glass": [
+     "MAT-GLS-OPL-001"
+    ],
+    "wood": [
+     "MAT-WOD-WOK-068",
+     "MAT-WOD-OAK-068",
+     "MAT-WOD-OAK-049",
+     "MAT-WOD-SMK-068"
+    ],
+    "metal": [
+     "MAT-PNT-WHT-001",
+     "MAT-PNT-BLK-001"
+    ],
+    "trim": [
+     "MAT-PNT-WHT-001",
+     "MAT-PNT-BLK-001"
+    ],
+    "bulb": [
+     "MAT-LGT-BLB-001"
+    ]
+   },
+   "default_materials": {
+    "glass": "MAT-GLS-OPL-001",
+    "wood": "MAT-WOD-WOK-068",
+    "metal": "MAT-PNT-WHT-001",
+    "trim": "MAT-PNT-WHT-001",
+    "bulb": "MAT-LGT-BLB-001"
+   },
+   "styles": [
+    "scandinavian"
+   ],
+   "rooms": [
+    "dining",
+    "entrance"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.0,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "mid",
+   "price_sar": 1450,
+   "price_est": true,
+   "spec_en": "Cluster pendant, 900 x 200 x 1000 mm at 1000 mm drop: three 200 mm opal glass domes on turned oak cups hung at staggered drops from a white linear canopy (drops adjustable on site); 3 x G9 LED 3 W 2700 K. Hard-wired.",
+   "spec_ar": "ثريا عنقودية، 900 x 200 x 1000 mm بتدلٍ 1000 مم: ثلاث قباب من الزجاج الأوبال بقطر 200 مم على أكواب مخروطة من البلوط معلقة بارتفاعات متدرجة من قاعدة سقف خطية بيضاء (الارتفاعات قابلة للتعديل في الموقع)؛ 3 لمبات LED G9 بقدرة 3 واط و2700 كلفن. توصيل مباشر."
+  },
+  {
+   "code": "WSC-OPL-CRV-020",
+   "type": "wall_light",
+   "section": "lighting",
+   "form_family": "CRV",
+   "name_en": "Oak and opal globe wall light",
+   "name_ar": "إضاءة جدارية من البلوط بكرة أوبال",
+   "source": {
+    "kind": "procedural",
+    "builder": "scandi_dining.sconce_oak_opal",
+    "params": {}
+   },
+   "slots": {
+    "wood": [
+     "MAT-WOD-WOK-068",
+     "MAT-WOD-OAK-068",
+     "MAT-WOD-OAK-049",
+     "MAT-WOD-SMK-068"
+    ],
+    "glass": [
+     "MAT-GLS-OPL-001"
+    ],
+    "metal": [
+     "MAT-PNT-WHT-001",
+     "MAT-PNT-BLK-001"
+    ],
+    "bulb": [
+     "MAT-LGT-BLB-001"
+    ]
+   },
+   "default_materials": {
+    "wood": "MAT-WOD-WOK-068",
+    "glass": "MAT-GLS-OPL-001",
+    "metal": "MAT-PNT-WHT-001",
+    "bulb": "MAT-LGT-BLB-001"
+   },
+   "styles": [
+    "scandinavian"
+   ],
+   "rooms": [
+    "dining",
+    "entrance",
+    "master_bedroom"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.0,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "economy",
+   "price_sar": 520,
+   "price_est": true,
+   "spec_en": "Wall light, 150 x 180 x 300 mm: solid-oak back plate, short white steel arm, 150 mm opal glass globe; G9 LED 3 W 2700 K. Mount centre at 1700 to 1800 mm beside a sideboard or mirror. Hard-wired.",
+   "spec_ar": "إضاءة جدارية، 150 x 180 x 300 mm: لوح خلفي من البلوط الصلب، وذراع قصيرة من الصلب الأبيض، وكرة من الزجاج الأوبال بقطر 150 مم؛ لمبة LED G9 بقدرة 3 واط و2700 كلفن. يُركب مركزها على ارتفاع 1700 إلى 1800 مم بجانب بوفيه أو مرآة. توصيل مباشر."
+  },
+  {
+   "code": "TLP-CDL-CRV-028",
+   "type": "table_lamp",
+   "section": "lighting",
+   "form_family": "CRV",
+   "name_en": "Cordless rechargeable table lamp, white and oak",
+   "name_ar": "مصباح طاولة لاسلكي قابل للشحن، أبيض وبلوط",
+   "source": {
+    "kind": "procedural",
+    "builder": "scandi_dining.lamp_cordless",
+    "params": {}
+   },
+   "slots": {
+    "wood": [
+     "MAT-WOD-WOK-068",
+     "MAT-WOD-OAK-068",
+     "MAT-WOD-OAK-049",
+     "MAT-WOD-SMK-068"
+    ],
+    "metal": [
+     "MAT-PNT-WHT-001",
+     "MAT-PNT-BLK-001",
+     "MAT-PNT-SGE-001"
+    ],
+    "bulb": [
+     "MAT-LGT-BLB-001"
+    ]
+   },
+   "default_materials": {
+    "wood": "MAT-WOD-WOK-068",
+    "metal": "MAT-PNT-WHT-001",
+    "bulb": "MAT-LGT-BLB-001"
+   },
+   "styles": [
+    "scandinavian",
+    "modern"
+   ],
+   "rooms": [
+    "dining",
+    "living",
+    "master_bedroom"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.0,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "economy",
+   "price_sar": 420,
+   "price_est": true,
+   "spec_en": "Cordless table lamp, 170 x 170 x 280 mm: white powder-coated steel dome shade and stem on a turned solid-oak base, integrated LED 2.5 W 2700 K, three-step touch dimmer, battery about 10 hours, USB-C charging. IP44.",
+   "spec_ar": "مصباح طاولة لاسلكي، 170 x 170 x 280 mm: غطاء قبة وساق من الصلب المطلي بالبودرة البيضاء على قاعدة مخروطة من البلوط الصلب، وإضاءة LED مدمجة بقدرة 2.5 واط و2700 كلفن، ومعتم لمسي بثلاث درجات، وبطارية نحو 10 ساعات، وشحن USB-C. حماية IP44."
+  },
+  {
+   "code": "RUG-NSR-STR-340",
+   "type": "rug",
+   "section": "textiles",
+   "form_family": "STR",
+   "name_en": "Striped flat-weave wool dining rug, 240 x 340",
+   "name_ar": "سجادة طعام صوف منسوجة مسطحة مخططة، 240 × 340",
+   "source": {
+    "kind": "procedural",
+    "builder": "bedroom.rug_plain",
+    "params": {
+     "W": 2.4,
+     "L": 3.4,
+     "t": 0.008
+    }
+   },
+   "slots": {
+    "fabric": [
+     "MAT-TEX-NSR-001",
+     "MAT-TEX-SCN-001",
+     "MAT-TEX-HRB-001"
+    ]
+   },
+   "default_materials": {
+    "fabric": "MAT-TEX-NSR-001"
+   },
+   "styles": [
+    "scandinavian"
+   ],
+   "rooms": [
+    "dining",
+    "living"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.0,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "premium",
+   "price_sar": 3800,
+   "price_est": true,
+   "spec_en": "Flat-weave dining rug, 2400 x 3400 x 10 mm: hand-loomed wool on a cotton warp, ivory with wide oat bands, paired charcoal pinstripes and sage end bands, charcoal bound edges; 8 mm and flat so chairs slide easily. Sized for a 180 to 220 cm table with chairs pulled out. Original design for this library.",
+   "spec_ar": "سجادة طعام منسوجة مسطحة، 2400 x 3400 x 10 mm: صوف منسوج يدويًا على سدى قطني، عاجي بأشرطة شوفانية عريضة وخطوط فحمية رفيعة مزدوجة وأشرطة طرفية بلون المريمية، وحواف مثبتة باللون الفحمي؛ بسماكة 8 مم ومسطحة لتنزلق الكراسي بسهولة. مقاسها لطاولة 180 إلى 220 سم مع سحب الكراسي. تصميم أصلي لهذه المكتبة."
+  },
+  {
+   "code": "CUR-NAT-STR-140",
+   "type": "curtain",
+   "section": "textiles",
+   "form_family": "STR",
+   "name_en": "Natural linen curtain panel, 140 cm",
+   "name_ar": "لوح ستارة من الكتان الطبيعي، 140 سم",
+   "source": {
+    "kind": "procedural",
+    "builder": "drape.curtain",
+    "params": {
+     "W": 1.4,
+     "H": 2.7,
+     "seed": 14
+    }
+   },
+   "slots": {
+    "fabric": [
+     "MAT-FAB-LIN-066",
+     "MAT-FAB-WHT-066",
+     "MAT-FAB-FOG-066",
+     "MAT-FAB-OAT-066"
+    ]
+   },
+   "default_materials": {
+    "fabric": "MAT-FAB-LIN-066"
+   },
+   "styles": [
+    "scandinavian"
+   ],
+   "rooms": [
+    "dining",
+    "living",
+    "master_bedroom"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.0,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "economy",
+   "price_sar": 450,
+   "price_est": true,
+   "spec_en": "Curtain panel, 1400 x 245 x 2675 mm: washed linen-look fabric in natural beige, unlined (light-filtering), ripple-fold heading on a ceiling track, 100% fullness, weighted hem. Price per panel; track not included.",
+   "spec_ar": "لوح ستارة، 1400 x 245 x 2675 mm: قماش بمظهر الكتان المغسول بلون بيج طبيعي، بلا بطانة (مخفف للضوء)، برأس تموجي على سكة سقفية، وامتلاء 100%، وحافة سفلية مثقلة. السعر للوح؛ السكة غير مشمولة."
+  },
+  {
+   "code": "BLD-RMN-STR-120",
+   "type": "blind",
+   "section": "textiles",
+   "form_family": "STR",
+   "name_en": "Linen Roman blind, 120 cm",
+   "name_ar": "ستارة رومانية من الكتان، 120 سم",
+   "source": {
+    "kind": "procedural",
+    "builder": "scandi_dining.roman_blind",
+    "params": {}
+   },
+   "slots": {
+    "fabric": [
+     "MAT-FAB-LIN-066",
+     "MAT-FAB-WHT-066",
+     "MAT-FAB-FOG-066",
+     "MAT-FAB-TCK-001"
+    ],
+    "metal": [
+     "MAT-PNT-WHT-001",
+     "MAT-PNT-BLK-001"
+    ]
+   },
+   "default_materials": {
+    "fabric": "MAT-FAB-WHT-066",
+    "metal": "MAT-PNT-WHT-001"
+   },
+   "styles": [
+    "scandinavian"
+   ],
+   "rooms": [
+    "dining",
+    "master_bedroom",
+    "home_office"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.0,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "economy",
+   "price_sar": 650,
+   "price_est": true,
+   "spec_en": "Roman blind shown part-lowered (950 mm), 1210 x 80 x 990 mm: off-white linen-look fabric with a cotton lining, three soft folds, white aluminium headrail with cord-lock and child-safety cleat. Made to measure; price for 1.2 x 1.6 m.",
+   "spec_ar": "ستارة رومانية معروضة منخفضة جزئيًا (950 مم)، 1210 x 80 x 990 mm: قماش بمظهر الكتان أبيض مكسور ببطانة قطنية، وثلاث طيات ناعمة، وسكة علوية من الألمنيوم الأبيض بقفل حبل ومثبت أمان للأطفال. تُصنع حسب المقاس؛ السعر لمقاس 1.2 × 1.6 م."
+  },
+  {
+   "code": "TRN-TCK-STR-200",
+   "type": "table_runner",
+   "section": "textiles",
+   "form_family": "STR",
+   "name_en": "Ticking-stripe linen table runner, 40 x 200",
+   "name_ar": "مفرش طاولة طولي من الكتان بخطوط، 40 × 200",
+   "source": {
+    "kind": "procedural",
+    "builder": "dining_office.table_runner",
+    "params": {
+     "W": 0.4,
+     "L": 2.0
+    }
+   },
+   "slots": {
+    "fabric": [
+     "MAT-FAB-TCK-001",
+     "MAT-FAB-LIN-066",
+     "MAT-FAB-WHT-066",
+     "MAT-FAB-FOG-066"
+    ]
+   },
+   "default_materials": {
+    "fabric": "MAT-FAB-TCK-001"
+   },
+   "styles": [
+    "scandinavian"
+   ],
+   "rooms": [
+    "dining"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.0,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "economy",
+   "price_sar": 160,
+   "price_est": true,
+   "spec_en": "Table runner, 2000 x 400 x 5 mm: washed linen in off-white with an ink-blue ticking stripe, 15 mm double hems. For tables 1.8 to 2.4 m.",
+   "spec_ar": "مفرش طاولة طولي، 2000 x 400 x 5 mm: كتان مغسول أبيض مكسور بخطوط زرقاء حبرية، بحواف مزدوجة 15 مم. للطاولات من 1.8 إلى 2.4 م."
+  },
+  {
+   "code": "CUS-SEA-STR-040",
+   "type": "cushion",
+   "section": "textiles",
+   "form_family": "STR",
+   "name_en": "Chair seat pads with ties, set of two, 40 cm",
+   "name_ar": "وسائد مقاعد كراسي بأربطة، طقم من اثنتين، 40 سم",
+   "source": {
+    "kind": "procedural",
+    "builder": "scandi_dining.seat_pads",
+    "params": {}
+   },
+   "slots": {
+    "fabric": [
+     "MAT-FAB-TCK-001",
+     "MAT-FAB-FOG-066",
+     "MAT-FAB-LIN-066",
+     "MAT-FAB-SGE-066",
+     "MAT-FAB-CHR-066"
+    ]
+   },
+   "default_materials": {
+    "fabric": "MAT-FAB-TCK-001"
+   },
+   "styles": [
+    "scandinavian"
+   ],
+   "rooms": [
+    "dining",
+    "home_office"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.0,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "economy",
+   "price_sar": 180,
+   "price_est": true,
+   "spec_en": "Seat pads, 865 x 565 x 45 mm for the set as shown: two 40 x 40 cm pads, 35 mm foam, piped edges, two ties at the back corners, zipped removable covers in washed ticking-stripe linen. For DCH-CRD-CRV-052 and DCH-LDR-CRV-046.",
+   "spec_ar": "وسائد مقاعد، 865 x 565 x 45 mm للطقم كما هو معروض: وسادتان بمقاس 40 × 40 سم، وإسفنج 35 مم، وحواف مبرْوزة، وربطتان في الزاويتين الخلفيتين، وأغطية قابلة للفك بسحاب من الكتان المغسول بخطوط. تناسب DCH-CRD-CRV-052 وDCH-LDR-CRV-046."
+  },
+  {
+   "code": "PLM-LIN-STR-045",
+   "type": "placemat",
+   "section": "textiles",
+   "form_family": "STR",
+   "name_en": "Linen placemats and napkins, set of four",
+   "name_ar": "مفارش أطباق ومناديل من الكتان، طقم من أربعة",
+   "source": {
+    "kind": "procedural",
+    "builder": "scandi_dining.placemats",
+    "params": {}
+   },
+   "slots": {
+    "fabric": [
+     "MAT-FAB-LIN-066",
+     "MAT-FAB-WHT-066",
+     "MAT-FAB-FOG-066",
+     "MAT-FAB-SGE-066",
+     "MAT-FAB-TCK-001"
+    ]
+   },
+   "default_materials": {
+    "fabric": "MAT-FAB-LIN-066"
+   },
+   "styles": [
+    "scandinavian"
+   ],
+   "rooms": [
+    "dining"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.0,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "economy",
+   "price_sar": 190,
+   "price_est": true,
+   "spec_en": "Placemats, 460 x 340 x 30 mm as stacked: four 45 x 33 cm washed linen placemats with mitred hems and matching napkins (two shown folded on top), machine washable.",
+   "spec_ar": "مفارش أطباق، 460 x 340 x 30 mm مكدسة: أربعة مفارش من الكتان المغسول بمقاس 45 × 33 سم بحواف مشطوفة الزوايا ومناديل مطابقة (اثنان معروضان مطويين في الأعلى)، قابلة للغسل في الغسالة."
+  },
+  {
+   "code": "BWL-OAK-CRV-032",
+   "type": "bowl",
+   "section": "decor",
+   "form_family": "CRV",
+   "name_en": "Turned solid-oak serving bowl, 32 cm",
+   "name_ar": "وعاء تقديم مخروط من البلوط الصلب، 32 سم",
+   "source": {
+    "kind": "procedural",
+    "builder": "scandi_dining.bowl_turned",
+    "params": {}
+   },
+   "slots": {
+    "wood": [
+     "MAT-WOD-WOK-068",
+     "MAT-WOD-OAK-068",
+     "MAT-WOD-OAK-049",
+     "MAT-WOD-SMK-068"
+    ]
+   },
+   "default_materials": {
+    "wood": "MAT-WOD-OAK-049"
+   },
+   "styles": [
+    "scandinavian",
+    "warm_contemporary"
+   ],
+   "rooms": [
+    "dining",
+    "living"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.0,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "economy",
+   "price_sar": 320,
+   "price_est": true,
+   "spec_en": "Serving bowl, 320 x 320 x 110 mm: turned from one piece of solid oak, low foot, food-safe oil finish; hand wash.",
+   "spec_ar": "وعاء تقديم، 320 x 320 x 110 mm: مخروط من قطعة واحدة من البلوط الصلب، بقاعدة منخفضة، وتشطيب بزيت آمن للطعام؛ يُغسل يدويًا."
+  },
+  {
+   "code": "VAS-BUD-CRV-020",
+   "type": "vase",
+   "section": "decor",
+   "form_family": "CRV",
+   "name_en": "Stoneware bud vases, set of three",
+   "name_ar": "مزهريات صغيرة من الخزف الحجري، طقم من ثلاث",
+   "source": {
+    "kind": "procedural",
+    "builder": "scandi_dining.vases_bud",
+    "params": {}
+   },
+   "slots": {
+    "ceramic": [
+     "MAT-CER-WHT-001",
+     "MAT-CER-TER-006",
+     "MAT-PLS-LIM-001"
+    ]
+   },
+   "default_materials": {
+    "ceramic": "MAT-CER-WHT-001"
+   },
+   "styles": [
+    "scandinavian",
+    "modern"
+   ],
+   "rooms": [
+    "dining",
+    "living",
+    "master_bedroom"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.0,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "economy",
+   "price_sar": 260,
+   "price_est": true,
+   "spec_en": "Bud vases, 280 x 150 x 255 mm as grouped: tall bottle (255 mm), round flask (135 mm) and short cylinder (120 mm) in white-glazed stoneware.",
+   "spec_ar": "مزهريات صغيرة، 280 x 150 x 255 mm كمجموعة: زجاجة طويلة (255 مم) وقارورة مستديرة (135 مم) وأسطوانة قصيرة (120 مم) من الخزف الحجري المزجج بالأبيض."
+  },
+  {
+   "code": "CDL-OAK-CRV-030",
+   "type": "candle_holder",
+   "section": "decor",
+   "form_family": "CRV",
+   "name_en": "Turned oak candle holders with taper candles, set of three",
+   "name_ar": "حاملات شموع مخروطة من البلوط مع شموع رفيعة، طقم من ثلاثة",
+   "source": {
+    "kind": "procedural",
+    "builder": "scandi_dining.candle_holders_oak",
+    "params": {}
+   },
+   "slots": {
+    "wood": [
+     "MAT-WOD-WOK-068",
+     "MAT-WOD-OAK-068",
+     "MAT-WOD-OAK-049",
+     "MAT-WOD-SMK-068",
+     "MAT-PNT-BLK-001"
+    ],
+    "candle": [
+     "MAT-WAX-IVR-001",
+     "MAT-CER-WHT-001"
+    ]
+   },
+   "default_materials": {
+    "wood": "MAT-WOD-WOK-068",
+    "candle": "MAT-WAX-IVR-001"
+   },
+   "styles": [
+    "scandinavian"
+   ],
+   "rooms": [
+    "dining",
+    "living"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.0,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "economy",
+   "price_sar": 240,
+   "price_est": true,
+   "spec_en": "Candle holders, 225 x 115 x 410 mm as grouped: three turned solid-oak holders (70, 100 and 160 mm) for 22 mm taper candles; ivory unscented taper candles shown. Never leave burning candles unattended.",
+   "spec_ar": "حاملات شموع، 225 x 115 x 410 mm كمجموعة: ثلاثة حاملات مخروطة من البلوط الصلب (70 و100 و160 مم) لشموع رفيعة بقطر 22 مم؛ الشموع الرفيعة العاجية بلا رائحة معروضة. لا تترك الشموع مشتعلة دون مراقبة."
+  },
+  {
+   "code": "DEC-TBW-CRV-028",
+   "type": "tableware",
+   "section": "decor",
+   "form_family": "CRV",
+   "name_en": "Stoneware place setting for styling",
+   "name_ar": "طقم أطباق من الخزف الحجري للتنسيق",
+   "source": {
+    "kind": "procedural",
+    "builder": "scandi_dining.tableware_set",
+    "params": {}
+   },
+   "slots": {
+    "ceramic": [
+     "MAT-CER-WHT-001",
+     "MAT-PLS-LIM-001",
+     "MAT-CER-TER-006"
+    ]
+   },
+   "default_materials": {
+    "ceramic": "MAT-CER-WHT-001"
+   },
+   "styles": [
+    "scandinavian",
+    "modern"
+   ],
+   "rooms": [
+    "dining"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.0,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "economy",
+   "price_sar": 210,
+   "price_est": true,
+   "spec_en": "Place setting, 570 x 270 x 80 mm as shown: dinner plate 270 mm, side plate 210 mm and bowl 150 mm in white reactive-glaze stoneware, with a second dinner plate; dishwasher safe. Price per setting.",
+   "spec_ar": "طقم مائدة لشخص، 570 x 270 x 80 mm كما هو معروض: طبق رئيسي 270 مم، وطبق جانبي 210 مم، ووعاء 150 مم من الخزف الحجري بطلاء أبيض متفاعل، مع طبق رئيسي ثانٍ؛ آمن لغسالة الصحون. السعر لطقم واحد."
+  },
+  {
+   "code": "ART-NRD-STR-050",
+   "type": "art",
+   "section": "decor",
+   "form_family": "STR",
+   "name_en": "Framed print, Nordic lake, 50 x 70 in oak",
+   "name_ar": "لوحة مطبوعة مؤطرة، بحيرة شمالية، 50 × 70 بإطار بلوط",
+   "source": {
+    "kind": "procedural",
+    "builder": "kids.print_framed",
+    "params": {
+     "W": 0.5,
+     "H": 0.7,
+     "mount": 0.0,
+     "frame": 0.022,
+     "depth": 0.025
+    }
+   },
+   "slots": {
+    "panel": [
+     "MAT-ART-NRD-001"
+    ],
+    "fabric": [
+     "MAT-FAB-WHT-066"
+    ],
+    "wood": [
+     "MAT-WOD-WOK-068",
+     "MAT-WOD-OAK-068",
+     "MAT-WOD-OAK-049",
+     "MAT-WOD-SMK-068",
+     "MAT-PNT-WHT-001",
+     "MAT-PNT-BLK-001"
+    ],
+    "glass": [
+     "MAT-GLS-CLR-001"
+    ]
+   },
+   "default_materials": {
+    "panel": "MAT-ART-NRD-001",
+    "fabric": "MAT-FAB-WHT-066",
+    "wood": "MAT-WOD-WOK-068",
+    "glass": "MAT-GLS-CLR-001"
+   },
+   "styles": [
+    "scandinavian"
+   ],
+   "rooms": [
+    "dining",
+    "living",
+    "master_bedroom"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.0,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "economy",
+   "price_sar": 420,
+   "price_est": true,
+   "spec_en": "Framed print, overall 545 x 25 x 745 mm: original screen-print style design for this library (forest ridge, lake, sage meadow and a low ochre sun) in a white margin, giclee on 240 g matt paper, slim white-oiled oak frame, acrylic glazing, hung with D-rings.",
+   "spec_ar": "لوحة مؤطرة، الأبعاد الكلية 545 x 25 x 745 mm: تصميم أصلي بأسلوب الطباعة الحريرية لهذه المكتبة (تلال غابات وبحيرة ومرج بلون المريمية وشمس مغرة منخفضة) بهامش أبيض، طباعة جيكلي على ورق مطفي 240 جم، وإطار رفيع من البلوط بزيت أبيض، وزجاج أكريليك، تُعلق بحلقات D."
+  },
+  {
+   "code": "MIR-OAK-CRV-060",
+   "type": "mirror",
+   "section": "decor",
+   "form_family": "CRV",
+   "name_en": "Round mirror in solid oak frame, 60 cm",
+   "name_ar": "مرآة دائرية بإطار من البلوط الصلب، 60 سم",
+   "source": {
+    "kind": "procedural",
+    "builder": "scandi_dining.mirror_round_oak",
+    "params": {}
+   },
+   "slots": {
+    "wood": [
+     "MAT-WOD-WOK-068",
+     "MAT-WOD-OAK-068",
+     "MAT-WOD-OAK-049",
+     "MAT-WOD-SMK-068",
+     "MAT-PNT-WHT-001",
+     "MAT-PNT-BLK-001"
+    ],
+    "glass": [
+     "MAT-GLS-MIR-001"
+    ]
+   },
+   "default_materials": {
+    "wood": "MAT-WOD-WOK-068",
+    "glass": "MAT-GLS-MIR-001"
+   },
+   "styles": [
+    "scandinavian"
+   ],
+   "rooms": [
+    "dining",
+    "entrance",
+    "master_bedroom"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.0,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "economy",
+   "price_sar": 690,
+   "price_est": true,
+   "spec_en": "Wall mirror, 600 x 30 x 600 mm: 4 mm silver mirror glass with safety backing in a solid-oak ring frame with a softened profile, French cleat for hanging.",
+   "spec_ar": "مرآة حائط، 600 x 30 x 600 mm: زجاج مرآة فضي بسماكة 4 مم بطبقة أمان خلفية في إطار دائري من البلوط الصلب بحواف ناعمة، يُعلق بقطعة تثبيت مائلة."
+  },
+  {
+   "code": "DEC-CRF-CRV-025",
+   "type": "carafe",
+   "section": "decor",
+   "form_family": "CRV",
+   "name_en": "Glass water carafe with two tumblers",
+   "name_ar": "دورق ماء زجاجي مع كوبين",
+   "source": {
+    "kind": "procedural",
+    "builder": "scandi_dining.carafe_set",
+    "params": {}
+   },
+   "slots": {
+    "glass": [
+     "MAT-GLS-CLR-001",
+     "MAT-GLS-BRZ-001"
+    ]
+   },
+   "default_materials": {
+    "glass": "MAT-GLS-CLR-001"
+   },
+   "styles": [
+    "scandinavian",
+    "modern"
+   ],
+   "rooms": [
+    "dining",
+    "master_bedroom"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.0,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "economy",
+   "price_sar": 160,
+   "price_est": true,
+   "spec_en": "Water set, 265 x 140 x 245 mm as grouped: 1 L mouth-blown clear borosilicate carafe and two 250 ml tumblers; dishwasher safe.",
+   "spec_ar": "طقم ماء، 265 x 140 x 245 mm كمجموعة: دورق شفاف من زجاج البوروسيليكات المنفوخ بالفم سعة 1 لتر وكوبان سعة 250 مل؛ آمن لغسالة الصحون."
+  },
+  {
+   "code": "DEC-BRD-STR-050",
+   "type": "serving_board",
+   "section": "decor",
+   "form_family": "STR",
+   "name_en": "Solid oak serving board with handle, 50 cm",
+   "name_ar": "لوح تقديم من البلوط الصلب بمقبض، 50 سم",
+   "source": {
+    "kind": "procedural",
+    "builder": "scandi_dining.board_serving",
+    "params": {}
+   },
+   "slots": {
+    "wood": [
+     "MAT-WOD-WOK-068",
+     "MAT-WOD-OAK-068",
+     "MAT-WOD-OAK-049",
+     "MAT-WOD-SMK-068"
+    ],
+    "leather": [
+     "MAT-LEA-TAN-029",
+     "MAT-LEA-BLK-029"
+    ]
+   },
+   "default_materials": {
+    "wood": "MAT-WOD-OAK-049",
+    "leather": "MAT-LEA-TAN-029"
+   },
+   "styles": [
+    "scandinavian",
+    "warm_contemporary"
+   ],
+   "rooms": [
+    "dining"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.0,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "economy",
+   "price_sar": 150,
+   "price_est": true,
+   "spec_en": "Serving board, 550 x 200 x 30 mm: 22 mm edge-grain solid oak with a rounded handle and a tan leather hanging loop, food-safe oil finish; hand wash.",
+   "spec_ar": "لوح تقديم، 550 x 200 x 30 mm: بلوط صلب بسماكة 22 مم بمقبض مستدير وحلقة تعليق من الجلد البني، وتشطيب بزيت آمن للطعام؛ يُغسل يدويًا."
+  },
+  {
+   "code": "WNS-BDB-STR-120",
+   "type": "wainscot",
+   "section": "architectural",
+   "form_family": "STR",
+   "name_en": "Painted beadboard wainscot, 1.2 m module, 1.1 m high",
+   "name_ar": "تكسية جدارية سفلية بألواح مخددة مدهونة، وحدة 1.2 م، ارتفاع 1.1 م",
+   "source": {
+    "kind": "procedural",
+    "builder": "scandi_dining.wainscot",
+    "params": {},
+    "vertical_grain": [
+     "panel"
+    ]
+   },
+   "slots": {
+    "panel": [
+     "MAT-PNT-WHT-001",
+     "MAT-PNT-SGE-001",
+     "MAT-PNT-CHR-001",
+     "MAT-PNT-SGE-001",
+     "MAT-PNT-SKY-001"
+    ],
+    "trim": [
+     "MAT-PNT-WHT-001",
+     "MAT-PNT-SGE-001",
+     "MAT-PNT-CHR-001",
+     "MAT-PNT-SGE-001",
+     "MAT-PNT-SKY-001"
+    ]
+   },
+   "default_materials": {
+    "panel": "MAT-PNT-SGE-001",
+    "trim": "MAT-PNT-SGE-001"
+   },
+   "styles": [
+    "scandinavian",
+    "modern_classic"
+   ],
+   "rooms": [
+    "dining",
+    "entrance",
+    "children_bedroom"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.0,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "mid",
+   "price_sar": 780,
+   "price_est": true,
+   "spec_en": "Wainscot module, 1200 x 45 x 1100 mm: 12 mm MDF tongue-and-groove beadboard at 100 mm centres, moulded dado cap at 1100 mm, 120 mm skirting, painted sage in washable eggshell (any colour). Bonded and pinned to the wall; price per 1.2 m module, supply and install (estimate).",
+   "spec_ar": "وحدة تكسية جدارية، 1200 x 45 x 1100 mm: ألواح MDF مخددة بلسان وتجويف بسماكة 12 مم كل 100 مم، وحلية علوية على ارتفاع 1100 مم، ووزرة 120 مم، مدهونة بلون المريمية بطلاء نصف مطفي قابل للغسل (أي لون). تُلصق وتُثبت بالمسامير على الجدار؛ السعر لوحدة 1.2 م توريد وتركيب (تقدير)."
+  },
+  {
+   "code": "BNQ-OAK-STR-220",
+   "type": "banquette",
+   "section": "architectural",
+   "form_family": "STR",
+   "name_en": "Built-in dining banquette with drawers, 2.2 m",
+   "name_ar": "مقعد طعام مدمج بالجدار بأدراج، 2.2 م",
+   "source": {
+    "kind": "procedural",
+    "builder": "scandi_dining.builtin_banquette",
+    "params": {
+     "seat_h": 0.445
+    }
+   },
+   "slots": {
+    "body": [
+     "MAT-PNT-WHT-001",
+     "MAT-PNT-SGE-001",
+     "MAT-PNT-CHR-001",
+     "MAT-PNT-SGE-001"
+    ],
+    "drawer": [
+     "MAT-WOD-WOK-068",
+     "MAT-WOD-OAK-068",
+     "MAT-WOD-OAK-049",
+     "MAT-WOD-SMK-068",
+     "MAT-PNT-WHT-001",
+     "MAT-PNT-SGE-001",
+     "MAT-PNT-CHR-001"
+    ],
+    "top": [
+     "MAT-WOD-WOK-068",
+     "MAT-WOD-OAK-068",
+     "MAT-WOD-OAK-049",
+     "MAT-WOD-SMK-068"
+    ],
+    "fabric": [
+     "MAT-FAB-FOG-066",
+     "MAT-FAB-STN-066",
+     "MAT-FAB-OAT-066",
+     "MAT-FAB-CHR-066",
+     "MAT-FAB-SGE-066",
+     "MAT-FAB-BCL-001",
+     "MAT-FAB-TCK-001"
+    ]
+   },
+   "default_materials": {
+    "body": "MAT-PNT-WHT-001",
+    "drawer": "MAT-WOD-WOK-068",
+    "top": "MAT-WOD-WOK-068",
+    "fabric": "MAT-FAB-FOG-066"
+   },
+   "styles": [
+    "scandinavian"
+   ],
+   "rooms": [
+    "dining"
+   ],
+   "seats": 3,
+   "seat_height": 0.47,
+   "clearance": {
+    "front": 0.6,
+    "back": 0,
+    "left": 0,
+    "right": 0
+   },
+   "price_tier": "premium",
+   "price_sar": 9800,
+   "price_est": true,
+   "spec_en": "Built-in banquette, 2220 x 555 x 900 mm, seat height 470 mm: white lacquered MDF base on a recessed plinth with two wide oak-veneered drawers, solid-oak seat lid, beadboard back with oak cap, loose seat cushion and three back cushions in fog-grey woven fabric. Made to measure on site; price supply and install for 2.2 m (Riyadh or Jeddah joinery workshop, estimate).",
+   "spec_ar": "مقعد مدمج، 2220 x 555 x 900 mm، ارتفاع المقعد 470 مم: قاعدة من MDF مطلية باللاكيه الأبيض على قاعدة غائرة بدرجين عريضين بقشرة البلوط، وغطاء مقعد من البلوط الصلب، وظهر بألواح مخددة بغطاء علوي من البلوط، ووسادة مقعد منفصلة وثلاث وسائد ظهر بقماش منسوج رمادي ضبابي. يُصنع حسب المقاس في الموقع؛ السعر توريد وتركيب لطول 2.2 م (ورشة نجارة في الرياض أو جدة، تقدير)."
+  }
+ ]
+}
