@@ -1,0 +1,56 @@
+{
+ "code": "VAN-LEG-WAL-100",
+ "dims_m": [
+  1.0,
+  0.5,
+  0.85
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "frame",
+  "wood",
+  "metal",
+  "top"
+ ],
+ "full_tris": 3196,
+ "web_tris": 3196,
+ "web_bytes": 845088,
+ "web_tex_px": 1024,
+ "web_draco": true,
+ "textures": [
+  "VAN-LEG-WAL-100_Marble016_Color_2k.jpg",
+  "VAN-LEG-WAL-100_Marble016_NormalGL_2k.jpg",
+  "VAN-LEG-WAL-100_Marble016_Roughness_2k.jpg",
+  "VAN-LEG-WAL-100_MatteBlackPVD001_Color_2k.jpg",
+  "VAN-LEG-WAL-100_MatteBlackPVD001_NormalGL_2k.jpg",
+  "VAN-LEG-WAL-100_MatteBlackPVD001_Roughness_2k.jpg",
+  "VAN-LEG-WAL-100_Wood066_Color_2k.jpg",
+  "VAN-LEG-WAL-100_Wood066_NormalGL_2k.jpg",
+  "VAN-LEG-WAL-100_Wood066_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/bath_modern.py, vanity_legs_walnut)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/VAN/VAN-LEG-WAL-100/VAN-LEG-WAL-100.blend",
+  "glb": "library/furniture/VAN/VAN-LEG-WAL-100/VAN-LEG-WAL-100.glb",
+  "web_glb": "library/furniture/VAN/VAN-LEG-WAL-100/VAN-LEG-WAL-100_web.glb",
+  "plan_svg": "library/furniture/VAN/VAN-LEG-WAL-100/VAN-LEG-WAL-100_plan.svg",
+  "ifc": "library/furniture/VAN/VAN-LEG-WAL-100/VAN-LEG-WAL-100.ifc",
+  "thumb": "library/furniture/VAN/VAN-LEG-WAL-100/VAN-LEG-WAL-100_thumb.png",
+  "textures": "library/furniture/VAN/VAN-LEG-WAL-100/textures/"
+ },
+ "build_log": [
+  "   0.3s geometry ok dims=[1.0, 0.5, 0.85] faces=1666 slots=['frame', 'wood', 'metal', 'top']",
+  "   0.3s seat height None",
+  "   1.7s blend + full glb ok, textures=9",
+  "   3.1s plan svg ok",
+  "   3.3s ifc ok",
+  " 329.1s thumbnail ok",
+  " 333.2s web glb 0.85 MB, tex 1024px q80, tris 3196, draco=True"
+ ]
+}

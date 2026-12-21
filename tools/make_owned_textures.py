@@ -1164,3 +1164,90 @@ g = paper(H, W, 154)
 col = col * (1 + 0.012 * g[..., None])
 save("ArcadeStudyPrint001", {"Color": col, "NormalGL": normal_from(0.08 * g, 1.0), "Roughness": np.full((H, W), 0.86 * 255)},
      {"dimX_cm": 50, "dimY_cm": 70, "desc": "original print: classical arcade study, sepia line drawing (fluted Ionic columns, archivolt with keystone, dentil entablature) over a stone wash on cream paper, 500 x 700 mm"})
+
+
+# ================================================================ batch 16 (bathroom, modern)
+def _fine(r_, n, sigma):
+    return _tile_noise(r_, n, sigma)
+
+
+def metal_finish(name, rgb, rough, seed, desc, brushed=0.0, speck=0.0):
+    """Smooth tiling metal / coating: very faint polishing cloud; optional brushing along U."""
+    r_ = np.random.default_rng(seed); n = 1024
+    cloud = _fine(r_, n, 60); fine = r_.normal(0, 1, (n, n))
+    col = np.zeros((n, n, 3)) + np.array(rgb) * (1 + 0.003 * cloud[..., None])
+    hgt = 0.02 * cloud; ro = np.full((n, n), rough) + 0.01 * cloud
+    if brushed:                                                     # long streaks along x (periodic)
+        st = _fft_conv(r_.normal(0, 1, (n, n)), np.exp(-(np.minimum(np.arange(n), n - np.arange(n))[None, :] / 90.0) ** 2)
+                       * np.exp(-(np.minimum(np.arange(n), n - np.arange(n))[:, None] / 0.7) ** 2))
+        st /= st.std()
+        col *= (1 + 0.02 * brushed * st[..., None]); hgt = hgt + 0.25 * brushed * st; ro = ro + 0.03 * brushed * st
+    if speck:                                                       # powder-coat micro texture
+        hgt = hgt + speck * _fine(r_, n, 1.5); ro = ro + 0.02 * _fine(r_, n, 2)
+    save(name, {"Color": col, "NormalGL": normal_from(hgt, 0.5), "Roughness": ro.clip(0, 1) * 255},
+         {"dimX_cm": 20, "dimY_cm": 20, "desc": desc})
+
+
+metal_finish("ChromePolished001", (226, 228, 231), 0.05, 161, "polished chrome plating on brass, 0.2 m tile")
+metal_finish("MatteBlackPVD001", (30, 30, 31), 0.48, 162, "matte black finish (PVD / powder coat) on brass, fine even grain, no mottling, 0.2 m tile", speck=0.06)
+metal_finish("SteelBrushed001", (192, 194, 196), 0.26, 163, "brushed stainless steel AISI 304, grain along U, 0.2 m tile", brushed=1.0)
+
+
+def solid_surface(name, rgb, rough, seed, desc, ripple=0.0, size_cm=50):
+    """Cast mineral / stone-resin: faint cloud, fine speckle; optional slate ripple."""
+    r_ = np.random.default_rng(seed); n = 1024
+    cloud = _fine(r_, n, 80); sp = _fine(r_, n, 1.2); mid = _fine(r_, n, 10)
+    col = np.zeros((n, n, 3)) + np.array(rgb) * (1 + 0.01 * cloud[..., None] + 0.012 * sp[..., None])
+    hgt = 0.03 * sp
+    if ripple:
+        rip = _fine(r_, n, 26) + 0.5 * mid
+        col *= (1 + 0.05 * ripple * rip[..., None]); hgt = hgt + ripple * rip
+    save(name, {"Color": col, "NormalGL": normal_from(hgt, 0.6), "Roughness": (np.full((n, n), rough) + 0.03 * cloud).clip(0, 1) * 255},
+         {"dimX_cm": size_cm, "dimY_cm": size_cm, "desc": desc})
+
+
+solid_surface("SolidSurfaceWhite001", (238, 237, 233), 0.32, 164, "matte white cast mineral composite (stone resin / solid surface), 0.5 m tile")
+solid_surface("SlateResin001", (66, 66, 68), 0.72, 165, "anthracite stone resin with slate-texture surface, 0.5 m tile", ripple=0.5)
+
+
+def tiles(name, tw, th, ncol, nrow, grout, rgb, grout_rgb, rough, seed, desc, px_mm=1.0, stack=True, vary=0.03, veil=0.0):
+    """Tiled surface tw x th mm tiles, ncol x nrow per texture repeat, grout width in mm."""
+    r_ = np.random.default_rng(seed)
+    W, H = int(tw * ncol / px_mm), int(th * nrow / px_mm)
+    yy_, xx_ = np.mgrid[0:H, 0:W]
+    ci, ri = (xx_ * px_mm // tw).astype(int), (yy_ * px_mm // th).astype(int)
+    u, v = (xx_ * px_mm) % tw, (yy_ * px_mm) % th
+    edge = np.minimum(np.minimum(u, tw - u), np.minimum(v, th - v))
+    g = edge < grout / 2
+    tone = r_.normal(0, 1, (nrow + 1, ncol + 1))[ri, ci]
+    cl = _fine(r_, max(W, H), 40)[:H, :W] if W == H else np.asarray(Image.fromarray(r_.normal(0, 1, (H // 60 + 2, W // 60 + 2)).astype(np.float32), mode="F").resize((W, H), Image.BICUBIC))
+    fg = _blur(r_.normal(0, 1, (H, W)), 2); fg /= fg.std()
+    col = np.zeros((H, W, 3)) + np.array(rgb) * (1 + vary * tone[..., None] + veil * cl[..., None] + 0.6 * veil * fg[..., None])
+    col[g] = grout_rgb
+    bev = np.clip(edge / (grout * 1.2 + 1e-6), 0, 1)                     # rounded tile arris
+    hgt = bev - 1.0 * g + 0.01 * r_.normal(0, 1, (H, W))
+    ro = np.where(g, 0.9, rough + 0.02 * cl)
+    save(name, {"Color": col, "NormalGL": normal_from(hgt, 1.5), "Roughness": ro.clip(0, 1) * 255},
+         {"dimX_cm": tw * ncol / 10, "dimY_cm": th * nrow / 10, "desc": desc})
+
+
+tiles("TilePorcelainGrey001", 600, 1200, 2, 1, 2.0, (150, 146, 140), (170, 168, 164), 0.62, 166,
+      "large-format rectified porcelain tile 600 x 1200 mm, warm grey concrete look, matt, 2 mm grout; texture covers 2 tiles (1.2 x 1.2 m)",
+      px_mm=1.0, vary=0.025, veil=0.022)
+tiles("TileStackWhite001", 75, 300, 8, 2, 1.5, (240, 240, 236), (214, 212, 206), 0.10, 167,
+      "glazed ceramic tile 75 x 300 mm, gloss white, laid vertical stack bond, 1.5 mm grout; texture 0.6 x 0.6 m",
+      px_mm=0.5, vary=0.012)
+
+
+def terry(name, rgb, seed, desc):
+    """Cotton terry: dense random loops, soft and fully matt. Tiles at 0.15 m (1 px = 0.15 mm)."""
+    r_ = np.random.default_rng(seed); n = 1024
+    loops = _fine(r_, n, 5.5); fine = r_.normal(0, 1, (n, n)); cloud = _fine(r_, n, 70)
+    rows = np.sin(np.arange(n)[:, None] / n * 2 * np.pi * 75) * 0.25            # woven ground rows (2 mm pitch)
+    col = np.zeros((n, n, 3)) + np.array(rgb) * (1 + 0.05 * loops[..., None] + 0.02 * fine[..., None] + 0.01 * cloud[..., None])
+    save(name, {"Color": col, "NormalGL": normal_from(loops + 0.2 * fine + rows, 0.9),
+                "Roughness": (0.96 + 0.02 * fine.clip(-1, 1)) * 255}, {"dimX_cm": 15, "dimY_cm": 15, "desc": desc})
+
+
+terry("TerryWhite001", (238, 236, 230), 168, "cotton terry towelling (loop pile), white, 0.15 m tile")
+terry("TerryStone001", (150, 146, 138), 169, "cotton terry towelling (loop pile), stone grey, 0.15 m tile")

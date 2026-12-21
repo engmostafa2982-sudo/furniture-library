@@ -576,6 +576,46 @@ Every asset below is cleared for commercial use in client deliverables (rendered
 | FPL-MRB-CLS-160 | approved | Procedural (this library, tools/procedural/classic_living.py, fireplace_surround) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
 | PLR-FLT-CLS-280 | approved | Procedural (this library, tools/procedural/classic_living.py, pilaster_fluted) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
 | WPN-ARC-CLS-120 | approved | Procedural (this library, tools/procedural/classic_living.py, wall_arch_moulding) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| WCW-RML-MOD-054 | approved | Procedural (this library, tools/procedural/bath_modern.py, wc_wall_hung) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| WCF-BTW-MOD-058 | approved | Procedural (this library, tools/procedural/bath_modern.py, wc_floor_btw) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| FLP-DUL-MOD-025 | approved | Procedural (this library, tools/procedural/bath_modern.py, flush_plate) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| SPR-HND-MOD-030 | approved | Procedural (this library, tools/procedural/bath_modern.py, shattaf) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| BSN-VSL-RND-042 | approved | Procedural (this library, tools/procedural/bath_modern.py, basin_vessel_round) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| BSN-VSL-REC-055 | approved | Procedural (this library, tools/procedural/bath_modern.py, basin_vessel_rect) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| BSN-WHG-MOD-060 | approved | Procedural (this library, tools/procedural/bath_modern.py, basin_wall_hung) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| BSN-MON-MOD-040 | approved | Procedural (this library, tools/procedural/bath_modern.py, basin_monolith) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| TUB-FST-OVL-170 | approved | Procedural (this library, tools/procedural/bath_modern.py, bath_freestanding) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| TUB-BLT-REC-170 | approved | Procedural (this library, tools/procedural/bath_modern.py, bath_built_in) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| STY-SLT-MOD-120 | approved | Procedural (this library, tools/procedural/bath_modern.py, shower_tray) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| SHS-WLK-MOD-120 | approved | Procedural (this library, tools/procedural/bath_modern.py, shower_walk_in) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| SHE-HNG-MOD-090 | approved | Procedural (this library, tools/procedural/bath_modern.py, shower_corner) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| MXB-TAL-MOD-030 | approved | Procedural (this library, tools/procedural/bath_modern.py, mixer_basin_tall) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| MXB-SHT-MOD-016 | approved | Procedural (this library, tools/procedural/bath_modern.py, mixer_basin_short) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| MXW-WAL-MOD-020 | approved | Procedural (this library, tools/procedural/bath_modern.py, mixer_wall_spout) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| SHW-THM-MOD-300 | approved | Procedural (this library, tools/procedural/bath_modern.py, shower_thermo) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| SHW-RAN-MOD-400 | approved | Procedural (this library, tools/procedural/bath_modern.py, shower_rain_ceiling) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| MXF-FST-MOD-090 | approved | Procedural (this library, tools/procedural/bath_modern.py, bath_filler) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| DRN-LIN-MOD-080 | approved | Procedural (this library, tools/procedural/bath_modern.py, drain_linear) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| VAN-WHG-OAK-140 | approved | Procedural (this library, tools/procedural/bath_modern.py, vanity_double_oak) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| VAN-WHG-WHT-080 | approved | Procedural (this library, tools/procedural/bath_modern.py, vanity_single_white) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| VAN-LEG-WAL-100 | approved | Procedural (this library, tools/procedural/bath_modern.py, vanity_legs_walnut) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| COL-TAL-OAK-040 | approved | Procedural (this library, tools/procedural/bath_modern.py, column_tall) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| MRC-LED-MOD-080 | approved | Procedural (this library, tools/procedural/bath_modern.py, mirror_cabinet) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| MIR-LED-RND-070 | approved | Procedural (this library, tools/procedural/bath_modern.py, mirror_round_led) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| MIR-FRM-REC-060 | approved | Procedural (this library, tools/procedural/bath_modern.py, mirror_framed) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| SHL-TWL-MOD-060 | approved | Procedural (this library, tools/procedural/bath_modern.py, shelf_towel) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| STL-BTH-OAK-045 | approved | Procedural (this library, tools/procedural/bath_modern.py, stool_bath) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| HMP-OAK-MOD-040 | needs_review | Procedural (this library, tools/procedural/bath_modern.py, hamper) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| WSC-BAR-MOD-060 | approved | Procedural (this library, tools/procedural/bath_modern.py, light_bar) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| DLT-REC-MOD-009 | approved | Procedural (this library, tools/procedural/bath_modern.py, downlight) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| PND-OPL-MOD-015 | approved | Procedural (this library, tools/procedural/bath_modern.py, pendant_opal) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| TWR-LAD-MOD-120 | approved | Procedural (this library, tools/procedural/bath_modern.py, towel_ladder) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| TWB-BAR-MOD-060 | approved | Procedural (this library, tools/procedural/bath_modern.py, towel_bar) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| TRH-ARM-MOD-016 | approved | Procedural (this library, tools/procedural/bath_modern.py, roll_holder) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| ACC-VAN-MOD-026 | approved | Procedural (this library, tools/procedural/bath_modern.py, vanity_set) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| TWL-STK-MOD-036 | approved | Procedural (this library, tools/procedural/bath_modern.py, towels_stack) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| BMT-TRY-MOD-080 | approved | Procedural (this library, tools/procedural/bath_modern.py, bath_mat) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
+| NIC-REC-MOD-060 | approved | Procedural (this library, tools/procedural/bath_modern.py, niche) | asset-library pipeline | Owned (made for this library); textures CC0 1.0 (ambientCG) | made in this library |
 
 ## Materials and textures
 
@@ -683,6 +723,15 @@ Every asset below is cleared for commercial use in client deliverables (rendered
 | MAT-FAB-SLT-084 | ambientCG Fabric084 (adjusted: colour re-centred to slate blue-grey sRGB (92,104,114), contrast x0.85; normal map flattened to 30% (smooth velvet pile)) | CC0 1.0 | https://ambientcg.com/view?id=Fabric084 |
 | MAT-ART-ARK-001 | Made for this library (tools/make_owned_textures.py, ArcadeStudyPrint001) | Owned (made for this library) | made in this library |
 | MAT-TEX-GKY-001 | Made for this library (tools/make_owned_textures.py, GreekKeyRug001) | Owned (made for this library) | made in this library |
+| MAT-MET-CHR-001 | Made for this library (tools/make_owned_textures.py, ChromePolished001) | Owned (made for this library) | made in this library |
+| MAT-MET-MBK-001 | Made for this library (tools/make_owned_textures.py, MatteBlackPVD001) | Owned (made for this library) | made in this library |
+| MAT-MET-SST-001 | Made for this library (tools/make_owned_textures.py, SteelBrushed001) | Owned (made for this library) | made in this library |
+| MAT-SLD-WHT-001 | Made for this library (tools/make_owned_textures.py, SolidSurfaceWhite001) | Owned (made for this library) | made in this library |
+| MAT-SLD-SLT-001 | Made for this library (tools/make_owned_textures.py, SlateResin001) | Owned (made for this library) | made in this library |
+| MAT-TIL-GRY-001 | Made for this library (tools/make_owned_textures.py, TilePorcelainGrey001) | Owned (made for this library) | made in this library |
+| MAT-TIL-WHT-001 | Made for this library (tools/make_owned_textures.py, TileStackWhite001) | Owned (made for this library) | made in this library |
+| MAT-FAB-TRY-001 | Made for this library (tools/make_owned_textures.py, TerryWhite001) | Owned (made for this library) | made in this library |
+| MAT-FAB-TRG-001 | Made for this library (tools/make_owned_textures.py, TerryStone001) | Owned (made for this library) | made in this library |
 | (room renders only) | Poly Haven HDRI kloofendal_48d_partly_cloudy_puresky | CC0 1.0 | https://polyhaven.com/a/kloofendal_48d_partly_cloudy_puresky |
 
 ## Licence texts

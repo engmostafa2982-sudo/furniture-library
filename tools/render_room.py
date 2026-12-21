@@ -27,27 +27,32 @@ paint = bpy.data.materials.new("wall_paint"); paint.use_nodes = True
 b = paint.node_tree.nodes["Principled BSDF"]; b.inputs["Base Color"].default_value = (0.80, 0.77, 0.72, 1)
 b.inputs["Roughness"].default_value = 0.85
 ceil = paint.copy(); ceil.node_tree.nodes["Principled BSDF"].inputs["Base Color"].default_value = (0.86, 0.85, 0.83, 1)
-mat_floor = json.load(open(os.path.join(ROOT, "catalogue", "materials_src.json")))["MAT-WOD-FLR-051"]
-floor_m = lp.pbr_material("floor", lp.acg_maps(os.path.join(ROOT, mat_floor["src_dir"])), repeat_m=mat_floor["repeat_m"], uv="UVMap")
+MATS = json.load(open(os.path.join(ROOT, "catalogue", "materials_src.json")))
+def lib_mat(code, name):   # library material at true scale on a world-UV box projection
+    m_ = MATS[code]; return lp.pbr_material(name, lp.acg_maps(os.path.join(ROOT, m_["src_dir"])), repeat_m=m_["repeat_m"], uv="UVMap")
+floor_m = lib_mat(L.get("floor_mat", "MAT-WOD-FLR-051"), "floor")   # optional "floor_mat" / "wall_mats" {"back": code, ...}
+WM = {k: lib_mat(v, f"wall_{k}") for k, v in L.get("wall_mats", {}).items()}
 fl = box("floor", (W, D, 0.02), (0, 0, -0.01), floor_m); lp.add_world_uv(fl, "UVMap")
 skirting = bpy.data.materials.new("skirting"); skirting.use_nodes = True
 skirting.node_tree.nodes["Principled BSDF"].inputs["Base Color"].default_value = (0.85, 0.84, 0.82, 1)
 skirting.node_tree.nodes["Principled BSDF"].inputs["Roughness"].default_value = 0.4
 box("ceiling", (W + 2 * T, D + 2 * T, T), (0, 0, H + T / 2), ceil)
 BT = L.get("back_t", T)   # back wall thickness (match a door set's wall to show it in its opening)
-wb = box("wall_back", (W + 2 * T, BT, H + 0.02), (0, D / 2 + BT / 2, H / 2 + 0.01), paint)  # 2 cm into the ceiling: no light leak at the joint
-box("wall_front", (W + 2 * T, T, H), (0, -D / 2 - T / 2, H / 2), paint)
-box("wall_right", (T, D, H), (W / 2 + T / 2, 0, H / 2), paint)
+wb = box("wall_back", (W + 2 * T, BT, H + 0.02), (0, D / 2 + BT / 2, H / 2 + 0.01), WM.get("back", paint))  # 2 cm into the ceiling: no light leak at the joint
+box("wall_front", (W + 2 * T, T, H), (0, -D / 2 - T / 2, H / 2), WM.get("front", paint))
+box("wall_right", (T, D, H), (W / 2 + T / 2, 0, H / 2), WM.get("right", paint))
 # left wall with a window opening (1.8 x 1.7 m, sill 0.6 m)
 ww, wh, sill, wy = 1.8, 1.7, 0.6, -0.3
-lw = box("wall_left", (T, D, H), (-W / 2 - T / 2, 0, H / 2), paint)
+lw = box("wall_left", (T, D, H), (-W / 2 - T / 2, 0, H / 2), WM.get("left", paint))
 cut = box("cut", (T * 3, ww, wh), (-W / 2 - T / 2, wy, sill + wh / 2), paint)
 m = lw.modifiers.new("win", "BOOLEAN"); m.object = cut; m.operation = "DIFFERENCE"
 bpy.context.view_layer.objects.active = lw; bpy.ops.object.modifier_apply(modifier="win")
 bpy.data.objects.remove(cut, do_unlink=True)
+for o in [o for o in bpy.data.objects if o.name.startswith("wall_")]:
+    if any(m_.name.startswith("wall_") for m_ in o.data.materials): lp.add_world_uv(o, "UVMap")
 for nm, sz, lc in (("sk_back", (W, 0.012, 0.09), (0, D / 2 - 0.006, 0.045)),
                    ("sk_right", (0.012, D, 0.09), (W / 2 - 0.006, 0, 0.045))):
-    box(nm, sz, lc, skirting)
+    if not L.get("no_skirting"): box(nm, sz, lc, skirting)
 # openings in the back wall for door sets: {"x", "w", "h", "arch": bool}; an arch is a
 # semicircle of diameter w whose top is at h. Cuts the skirting too.
 for k, op in enumerate(L.get("back_cuts", [])):

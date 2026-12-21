@@ -76,7 +76,7 @@ proc("ARM-ROL-CLS-092", "armchair", "furniture", "CLS", "Classic scroll-arm armc
      seats=1, seat_h=0.47, vgrain=["legs"])
 proc("SOF-CHS-CLS-220", "sofa", "furniture", "CLS", "Chesterfield-style tufted sofa, cognac leather, 220 cm",
      "كنبة بنمط تشسترفيلد منجدة بالأزرار، جلد كونياك، 220 سم", "sofa_chesterfield", {},
-     {"fabric": [TAN, BLKL] + VEL, "cushion": [TAN, BLKL] + VEL, "legs": LEGS}, {"fabric": TAN, "cushion": TAN, "legs": WAL}, MC, LIV + ["majlis", "office"], "luxury", 12500, C(0.9, 0.0, 0.3, 0.3),
+     {"fabric": [TAN, BLKL] + VEL, "cushion": [TAN, BLKL] + VEL, "legs": LEGS}, {"fabric": TAN, "cushion": TAN, "legs": WAL}, MC, LIV + ["majlis", "home_office"], "luxury", 12500, C(0.9, 0.0, 0.3, 0.3),
      "Chesterfield-style sofa, {dims}: back and arms at one height with a continuous rolled edge, deep diamond button tufting on the inner back and arms, two loose welted seat cushions, full-grain leather in cognac (also offered in velvet), turned walnut bun feet. Seat height 460 mm.",
      "كنبة بنمط تشسترفيلد، {dims}: ظهر وأذرع بارتفاع واحد بحافة ملفوفة متصلة، وتنجيد عميق بالأزرار على شكل معيّنات على الظهر والأذرع من الداخل، ووسادتا مقعد منفصلتان ببرواز، وجلد طبيعي كامل الحبيبات بلون الكونياك (متوفرة أيضًا بالمخمل)، وأقدام كروية مخروطة من الجوز. ارتفاع المقعد 460 مم.",
      seats=3, seat_h=0.46, vgrain=["legs"])
@@ -88,7 +88,7 @@ proc("ARM-SLP-CLS-062", "armchair", "furniture", "CLS", "Armless slipper chair, 
      seats=1, seat_h=0.46, vgrain=["legs"])
 proc("ARM-BRL-CRV-076", "armchair", "furniture", "CRV", "Channel-tufted barrel chair, emerald velvet",
      "كرسي برميلي منجد بقنوات عمودية، مخمل زمردي", "chair_barrel", {},
-     UPH, {"fabric": EMR, "cushion": EMR, "legs": WAL, "metal": BRS}, MC, LIV + ["master_bedroom", "office"], "mid", 3600, C(0.6, 0.0, 0.1, 0.1),
+     UPH, {"fabric": EMR, "cushion": EMR, "legs": WAL, "metal": BRS}, MC, LIV + ["master_bedroom", "home_office"], "mid", 3600, C(0.6, 0.0, 0.1, 0.1),
      "Barrel (tub) chair, {dims}: hardwood and plywood frame, curved shell wrapping 230 degrees that steps down from the back to the arms, vertical channel tufting inside, round welted seat cushion, velvet-look microfibre in emerald; four turned walnut legs with aged-brass caps. Seat height 460 mm, arm height 640 mm.",
      "كرسي برميلي، {dims}: هيكل من الخشب الصلب والخشب الرقائقي، وهيكل منحنٍ يلتف 230 درجة وينخفض من الظهر إلى الأذرع، وتنجيد بقنوات عمودية من الداخل، ووسادة مقعد دائرية ببرواز، وقماش مايكروفايبر بمظهر المخمل بلون زمردي؛ أربع أرجل مخروطة من الجوز بأغطية نحاسية. ارتفاع المقعد 460 مم وارتفاع الذراع 640 مم.",
      seats=1, seat_h=0.46, vgrain=["legs"])
@@ -144,7 +144,7 @@ proc("TVU-PNL-CLS-200", "tv_unit", "furniture", "CLS", "Panelled lacquer media u
 # ================================================================== STORAGE
 proc("BKC-ARC-CLS-100", "bookcase", "furniture", "CLS", "Arched lacquer bookcase with cupboard, 100 cm",
      "مكتبة مطلية بفتحة مقوسة وخزانة سفلية، 100 سم", "bookcase_arched", {},
-     {"body": LAQ, "back": LAQ + [MIR, "MAT-PNT-TEA-001"], "door": LAQ, "handle": [BRS]}, {"body": GRG, "back": CHR, "door": GRG, "handle": BRS}, MC, LIV + ["office"], "premium", 5400, C(0.6, 0.0, 0.0, 0.0),
+     {"body": LAQ, "back": LAQ + [MIR, "MAT-PNT-TEA-001"], "door": LAQ, "handle": [BRS]}, {"body": GRG, "back": CHR, "door": GRG, "handle": BRS}, MC, LIV + ["home_office"], "premium", 5400, C(0.6, 0.0, 0.0, 0.0),
      "Bookcase, {dims}: MDF in greige satin lacquer with a charcoal back panel, arched opening in a moulded face frame with a bead, four fixed shelves (25 kg each), lower cupboard with two raised-panel doors and aged-brass ring pulls, cornice and plinth mouldings. Fix to the wall (anti-tip kit included). Build in a pair either side of a fireplace or media wall.",
      "مكتبة، {dims}: MDF بورنيش ساتان رمادي بيج مع لوح خلفي فحمي، وفتحة مقوسة في إطار أمامي مقولب بحافة، وأربعة رفوف ثابتة (25 كجم لكل رف)، وخزانة سفلية ببابين بألواح بارزة ومقابض حلقية من النحاس المعتق، وكورنيش وقاعدة مقولبة. تُثبت بالجدار (طقم منع الانقلاب مشمول). تُركب كزوج على جانبي المدفأة أو جدار التلفزيون.")
 proc("SCR-PNL-CLS-150", "room_divider", "furniture", "CLS", "Three-panel upholstered folding screen",
@@ -182,12 +182,12 @@ proc("TLP-URN-CLS-072", "table_lamp", "lighting", "CLS", "Ceramic urn table lamp
      "أباجورة طاولة، الأبعاد الكلية {dims}: جرة سيراميك بيضاء لامعة بمقبضين على قاعدة مربعة من الرخام الأبيض، وعنق ورأس من النحاس المعتق، وغطاء كتان بطيات حادة؛ لمبة LED E27 بقوة 9 واط و2700 كلفن، مفتاح على السلك. تُباع منفردة؛ تُستخدم عادة كزوج على الكونسول أو الطاولات الجانبية.")
 proc("TLP-CDS-CLS-064", "table_lamp", "lighting", "CLS", "Brass candlestick table lamp on marble base",
      "أباجورة طاولة شمعدان من النحاس على قاعدة رخام", "lamp_candlestick", {},
-     {"stone": STONE, "metal": [BRS], "shade": SHADE, "bulb": [BLB]}, {"stone": BMB, "metal": BRS, "shade": WHT, "bulb": BLB}, MC, LIV + ["master_bedroom", "office"], "mid", 1100, C(),
+     {"stone": STONE, "metal": [BRS], "shade": SHADE, "bulb": [BLB]}, {"stone": BMB, "metal": BRS, "shade": WHT, "bulb": BLB}, MC, LIV + ["master_bedroom", "home_office"], "mid", 1100, C(),
      "Table lamp, overall {dims}: turned solid-brass candlestick column in an aged finish on a stepped square Nero marble base, tapered linen drum shade; E27 LED 9 W 2700 K, in-line switch.",
      "أباجورة طاولة، الأبعاد الكلية {dims}: عمود شمعدان مخروط من النحاس الصلب بتشطيب معتق على قاعدة مربعة متدرجة من رخام نيرو الأسود، وغطاء كتان أسطواني مستدق؛ لمبة LED E27 بقوة 9 واط و2700 كلفن، مفتاح على السلك.")
 proc("WSC-PIC-CLS-060", "wall_lamp", "lighting", "CLS", "Brass picture light, 60 cm",
      "إضاءة لوحات من النحاس، 60 سم", "picture_light", {},
-     {"metal": [BRS, BLK], "bulb": [BLB]}, {"metal": BRS, "bulb": BLB}, MC, LIV + ["office", "dining", "entrance"], "economy", 750, C(),
+     {"metal": [BRS, BLK], "bulb": [BLB]}, {"metal": BRS, "bulb": BLB}, MC, LIV + ["home_office", "dining", "entrance"], "economy", 750, C(),
      "Picture light, {dims}: round aged-brass wall plate, swan-neck arm and hooded half-round shade with a 6 W 2700 K CRI 95 LED strip; hard-wired, for frames 600 to 900 mm wide. Fix 100 to 150 mm above the frame.",
      "إضاءة لوحات، {dims}: قاعدة جدارية دائرية من النحاس المعتق، وذراع منحنية وغطاء نصف دائري بشريط LED بقوة 6 واط و2700 كلفن ومؤشر تجسيد ألوان 95؛ توصيل ثابت، للبراويز بعرض 600 إلى 900 مم. تُثبت على ارتفاع 100 إلى 150 مم فوق البرواز.")
 proc("WSC-GLB-CLS-034", "wall_lamp", "lighting", "CLS", "Brass wall sconce with opal globe",
@@ -231,7 +231,7 @@ proc("MIR-OVL-CLS-110", "mirror", "decor", "CLS", "Oval beaded overmantel mirror
      "مرآة جدارية، {dims}: إطار مقولب من الريزن بتشطيب ورق النحاس المعتق، وصف خرز داخلي ورأس مخروط في الأعلى، وزجاج مرآة 5 مم بشطف 15 مم؛ حلقتا تعليق، تُعلق فوق المدفأة أو الكونسول.")
 proc("ART-ARK-CLS-070", "wall_art", "decor", "CLS", "Classical arcade study print in gilt frame, 50 x 70",
      "لوحة دراسة رواق كلاسيكي في برواز مذهب، 50 × 70", "art_gilded", {"W": 0.50, "H": 0.70, "mat": 0.09, "frame": 0.06},
-     {"panel": [ARK, BOT], "body": [PWH], "frame": [BRS, CHR, WAL]}, {"panel": ARK, "body": PWH, "frame": BRS}, MC, LIV + ["office", "entrance", "master_bedroom"], "economy", 950, C(),
+     {"panel": [ARK, BOT], "body": [PWH], "frame": [BRS, CHR, WAL]}, {"panel": ARK, "body": PWH, "frame": BRS}, MC, LIV + ["home_office", "entrance", "master_bedroom"], "economy", 950, C(),
      "Framed print, overall {dims}: original sepia line study of a classical arcade (fluted Ionic columns, archivolt, dentil entablature) over a stone wash, made for this library; giclee on 310 g cotton rag, 90 mm white mount, moulded gilt frame in aged-brass leaf, acrylic glazing, D-ring hangers. Hang as a pair or above a sofa.",
      "لوحة مؤطرة، الأبعاد الكلية {dims}: دراسة خطية أصلية بلون بني داكن لرواق كلاسيكي (أعمدة أيونية مخددة، وقوس، وإفريز بأسنان) فوق خلفية حجرية، مصممة لهذه المكتبة؛ طباعة جيكلي على ورق قطني 310 جم، وهامش أبيض 90 مم، وبرواز مقولب مذهب بورق النحاس المعتق، وزجاج أكريليك، وحلقات تعليق. تُعلق كزوج أو فوق الكنبة.", mod="classic_bed")
 proc("VAS-URN-CLS-044", "vase", "decor", "CLS", "Marble campana urn with brass ring handles",
@@ -246,12 +246,12 @@ proc("CDL-HUR-CLS-042", "candle_holder", "decor", "CLS", "Brass and glass hurric
      "زوج فوانيس شموع، المجموعة {dims}: قاعدتان مخروطتان من النحاس بتشطيب معتق، ومدخنتان من الزجاج الشفاف المنفوخ يدويًا (الارتفاع الكلي 420 و320 مم)، وشمعتان عاجيتان 70 × 120 مم مشمولتان (استخدم شموع LED قرب الستائر).")
 proc("BKS-STK-STR-034", "books", "decor", "STR", "Coffee-table book stack with brass sphere",
      "مجموعة كتب طاولة القهوة مع كرة نحاسية", "books_stack", {},
-     {"cover": [STN, SLT, TAU, LIN, NVY, EMR], "paper": [PAP], "metal": [BRS]}, {"cover": STN, "paper": PAP, "metal": BRS}, MC + ["warm_contemporary", "modern"], LIV + ["office"], "economy", 450, C(),
+     {"cover": [STN, SLT, TAU, LIN, NVY, EMR], "paper": [PAP], "metal": [BRS]}, {"cover": STN, "paper": PAP, "metal": BRS}, MC + ["warm_contemporary", "modern"], LIV + ["home_office"], "economy", 450, C(),
      "Styling set, as grouped {dims}: three cloth-bound hardcover books (340, 310 and 280 mm; covers plain, no titles) and a 100 mm aged-brass sphere on a turned stand. Price is an allowance; source books locally to the client's taste.",
      "مجموعة تنسيق، المجموعة {dims}: ثلاثة كتب بأغلفة قماشية صلبة (340 و310 و280 مم؛ أغلفة سادة بدون عناوين) وكرة من النحاس المعتق بقطر 100 مم على حامل مخروط. السعر تقديري؛ تُشترى الكتب محليًا حسب ذوق العميل.")
 proc("SCU-ORB-CRV-020", "sculpture", "decor", "CRV", "Marble spheres on brass stands, pair",
      "كرتان من الرخام على حوامل نحاسية", "orbs_stand", {},
-     {"stone": STONE, "metal": [BRS]}, {"stone": BMB, "metal": BRS}, MC + ["modern"], LIV + ["office", "entrance"], "economy", 520, C(),
+     {"stone": STONE, "metal": [BRS]}, {"stone": BMB, "metal": BRS}, MC + ["modern"], LIV + ["home_office", "entrance"], "economy", 520, C(),
      "Decorative spheres, pair, as grouped {dims}: polished Nero marble spheres of 120 and 90 mm on turned aged-brass cup stands.",
      "كرتان ديكور، المجموعة {dims}: كرتان من رخام نيرو الأسود المصقول بقطر 120 و90 مم على حوامل مخروطة من النحاس المعتق.")
 proc("DEC-TRY-STR-050", "tray", "decor", "STR", "Marble tray with brass handles, 50 x 30",

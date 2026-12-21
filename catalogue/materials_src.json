@@ -2238,5 +2238,187 @@
    2.5,
    3.5
   ]
+ },
+ "MAT-MET-CHR-001": {
+  "type": "metal",
+  "subtype": "polished chrome plating on brass",
+  "name_en": "Polished chrome",
+  "name_ar": "كروم لامع",
+  "src_dir": "_sources/owned/ChromePolished001/2K",
+  "acg_id": null,
+  "owned_id": "ChromePolished001",
+  "res": "2K",
+  "repeat_m": 0.2,
+  "tintable": false,
+  "bsdf": {
+   "Metallic": 1.0,
+   "Roughness": 0.05
+  },
+  "applies_to": [
+   "metal",
+   "handle",
+   "frame"
+  ],
+  "price_sar_m2": 1200,
+  "price_est": true
+ },
+ "MAT-MET-MBK-001": {
+  "type": "metal",
+  "subtype": "matte black PVD / powder coat on brass",
+  "name_en": "Matte black (fittings finish)",
+  "name_ar": "أسود مطفي (تشطيب الخلاطات والإكسسوارات)",
+  "src_dir": "_sources/owned/MatteBlackPVD001/2K",
+  "acg_id": null,
+  "owned_id": "MatteBlackPVD001",
+  "res": "2K",
+  "repeat_m": 0.2,
+  "tintable": false,
+  "bsdf": {
+   "Metallic": 0.0
+  },
+  "applies_to": [
+   "metal",
+   "handle",
+   "frame"
+  ],
+  "price_sar_m2": 1300,
+  "price_est": true
+ },
+ "MAT-MET-SST-001": {
+  "type": "metal",
+  "subtype": "brushed stainless steel AISI 304",
+  "name_en": "Brushed stainless steel",
+  "name_ar": "ستانلس ستيل مصنفر (فرشاة) 304",
+  "src_dir": "_sources/owned/SteelBrushed001/2K",
+  "acg_id": null,
+  "owned_id": "SteelBrushed001",
+  "res": "2K",
+  "repeat_m": 0.2,
+  "tintable": false,
+  "bsdf": {
+   "Metallic": 1.0
+  },
+  "applies_to": [
+   "metal",
+   "handle",
+   "frame"
+  ],
+  "price_sar_m2": 900,
+  "price_est": true
+ },
+ "MAT-SLD-WHT-001": {
+  "type": "solid_surface",
+  "subtype": "cast mineral composite (stone resin)",
+  "name_en": "Matte white stone resin (solid surface)",
+  "name_ar": "حجر صناعي (ستون ريزن) أبيض مطفي",
+  "src_dir": "_sources/owned/SolidSurfaceWhite001/2K",
+  "acg_id": null,
+  "owned_id": "SolidSurfaceWhite001",
+  "res": "2K",
+  "repeat_m": 0.5,
+  "tintable": false,
+  "bsdf": {},
+  "applies_to": [
+   "ceramic",
+   "body",
+   "top"
+  ],
+  "price_sar_m2": 1100,
+  "price_est": true
+ },
+ "MAT-SLD-SLT-001": {
+  "type": "solid_surface",
+  "subtype": "stone resin, slate-texture finish",
+  "name_en": "Anthracite stone resin, slate texture",
+  "name_ar": "حجر صناعي أنثراسايت بملمس الأردواز",
+  "src_dir": "_sources/owned/SlateResin001/2K",
+  "acg_id": null,
+  "owned_id": "SlateResin001",
+  "res": "2K",
+  "repeat_m": 0.5,
+  "tintable": false,
+  "bsdf": {},
+  "applies_to": [
+   "ceramic",
+   "body",
+   "top"
+  ],
+  "price_sar_m2": 900,
+  "price_est": true
+ },
+ "MAT-TIL-GRY-001": {
+  "type": "tile",
+  "subtype": "rectified porcelain 600 x 1200 mm, matt",
+  "name_en": "Porcelain tile 60 x 120 cm, warm grey concrete look, matt",
+  "name_ar": "بلاط بورسلين 60 × 120 سم، رمادي دافئ بمظهر الخرسانة، مطفي",
+  "src_dir": "_sources/owned/TilePorcelainGrey001/2K",
+  "acg_id": null,
+  "owned_id": "TilePorcelainGrey001",
+  "res": "2K",
+  "repeat_m": 1.2,
+  "tintable": false,
+  "bsdf": {},
+  "applies_to": [
+   "tile",
+   "panel",
+   "top"
+  ],
+  "price_sar_m2": 160,
+  "price_est": true
+ },
+ "MAT-TIL-WHT-001": {
+  "type": "tile",
+  "subtype": "glazed ceramic 75 x 300 mm, vertical stack",
+  "name_en": "Ceramic tile 7.5 x 30 cm, gloss white, vertical stack",
+  "name_ar": "بلاط سيراميك 7.5 × 30 سم، أبيض لامع، تركيب عمودي متراص",
+  "src_dir": "_sources/owned/TileStackWhite001/2K",
+  "acg_id": null,
+  "owned_id": "TileStackWhite001",
+  "res": "2K",
+  "repeat_m": 0.6,
+  "tintable": false,
+  "bsdf": {},
+  "applies_to": [
+   "tile",
+   "panel"
+  ],
+  "price_sar_m2": 140,
+  "price_est": true
+ },
+ "MAT-FAB-TRY-001": {
+  "type": "fabric",
+  "subtype": "cotton terry towelling (loop pile)",
+  "name_en": "Cotton terry towelling, white",
+  "name_ar": "قماش مناشف قطن (وبر حلقي)، أبيض",
+  "src_dir": "_sources/owned/TerryWhite001/2K",
+  "acg_id": null,
+  "owned_id": "TerryWhite001",
+  "res": "2K",
+  "repeat_m": 0.15,
+  "tintable": false,
+  "bsdf": {},
+  "applies_to": [
+   "fabric"
+  ],
+  "price_sar_m2": 60,
+  "price_est": true
+ },
+ "MAT-FAB-TRG-001": {
+  "type": "fabric",
+  "subtype": "cotton terry towelling (loop pile)",
+  "name_en": "Cotton terry towelling, stone grey",
+  "name_ar": "قماش مناشف قطن (وبر حلقي)، رمادي حجري",
+  "src_dir": "_sources/owned/TerryStone001/2K",
+  "acg_id": null,
+  "owned_id": "TerryStone001",
+  "res": "2K",
+  "repeat_m": 0.15,
+  "tintable": false,
+  "bsdf": {},
+  "applies_to": [
+   "fabric"
+  ],
+  "price_sar_m2": 60,
+  "price_est": true
  }
 }

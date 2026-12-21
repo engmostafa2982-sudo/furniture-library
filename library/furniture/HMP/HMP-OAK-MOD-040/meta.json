@@ -1,0 +1,51 @@
+{
+ "code": "HMP-OAK-MOD-040",
+ "dims_m": [
+  0.4,
+  0.35,
+  0.6
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "wood",
+  "fabric"
+ ],
+ "full_tris": 25004,
+ "web_tris": 25004,
+ "web_bytes": 894224,
+ "web_tex_px": 1024,
+ "web_draco": true,
+ "textures": [
+  "HMP-OAK-MOD-040_Fabric066_Color_2k.jpg",
+  "HMP-OAK-MOD-040_Fabric066_NormalGL_2k.jpg",
+  "HMP-OAK-MOD-040_Fabric066_Roughness_2k.jpg",
+  "HMP-OAK-MOD-040_Wood068Oak_Color_2k.jpg",
+  "HMP-OAK-MOD-040_Wood068Oak_NormalGL_2k.jpg",
+  "HMP-OAK-MOD-040_Wood068Oak_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/bath_modern.py, hamper)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/HMP/HMP-OAK-MOD-040/HMP-OAK-MOD-040.blend",
+  "glb": "library/furniture/HMP/HMP-OAK-MOD-040/HMP-OAK-MOD-040.glb",
+  "web_glb": "library/furniture/HMP/HMP-OAK-MOD-040/HMP-OAK-MOD-040_web.glb",
+  "plan_svg": "library/furniture/HMP/HMP-OAK-MOD-040/HMP-OAK-MOD-040_plan.svg",
+  "ifc": "library/furniture/HMP/HMP-OAK-MOD-040/HMP-OAK-MOD-040.ifc",
+  "thumb": "library/furniture/HMP/HMP-OAK-MOD-040/HMP-OAK-MOD-040_thumb.png",
+  "textures": "library/furniture/HMP/HMP-OAK-MOD-040/textures/"
+ },
+ "build_log": [
+  "   0.1s geometry ok dims=[0.4, 0.35, 0.6] faces=13034 slots=['wood', 'fabric']",
+  "   0.1s seat height None",
+  "   3.0s blend + full glb ok, textures=6",
+  "  10.1s plan svg ok",
+  "  10.4s ifc ok",
+  " 216.6s thumbnail ok",
+  " 219.9s web glb 0.89 MB, tex 1024px q80, tris 25004, draco=True"
+ ]
+}

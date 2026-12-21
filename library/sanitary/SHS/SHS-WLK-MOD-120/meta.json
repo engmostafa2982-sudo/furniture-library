@@ -1,0 +1,51 @@
+{
+ "code": "SHS-WLK-MOD-120",
+ "dims_m": [
+  0.915,
+  1.2,
+  2.0
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "glass",
+  "metal"
+ ],
+ "full_tris": 936,
+ "web_tris": 936,
+ "web_bytes": 318188,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "SHS-WLK-MOD-120_GlassClear001_Color_2k.jpg",
+  "SHS-WLK-MOD-120_GlassClear001_NormalGL_2k.jpg",
+  "SHS-WLK-MOD-120_GlassClear001_Roughness_2k.jpg",
+  "SHS-WLK-MOD-120_MatteBlackPVD001_Color_2k.jpg",
+  "SHS-WLK-MOD-120_MatteBlackPVD001_NormalGL_2k.jpg",
+  "SHS-WLK-MOD-120_MatteBlackPVD001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/bath_modern.py, shower_walk_in)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/sanitary/SHS/SHS-WLK-MOD-120/SHS-WLK-MOD-120.blend",
+  "glb": "library/sanitary/SHS/SHS-WLK-MOD-120/SHS-WLK-MOD-120.glb",
+  "web_glb": "library/sanitary/SHS/SHS-WLK-MOD-120/SHS-WLK-MOD-120_web.glb",
+  "plan_svg": "library/sanitary/SHS/SHS-WLK-MOD-120/SHS-WLK-MOD-120_plan.svg",
+  "ifc": "library/sanitary/SHS/SHS-WLK-MOD-120/SHS-WLK-MOD-120.ifc",
+  "thumb": "library/sanitary/SHS/SHS-WLK-MOD-120/SHS-WLK-MOD-120_thumb.png",
+  "textures": "library/sanitary/SHS/SHS-WLK-MOD-120/textures/"
+ },
+ "build_log": [
+  "   0.1s geometry ok dims=[0.915, 1.2, 2.0] faces=444 slots=['glass', 'metal']",
+  "   0.1s seat height None",
+  "   0.4s blend + full glb ok, textures=6",
+  "   0.8s plan svg ok",
+  "   0.9s ifc ok",
+  " 357.9s thumbnail ok",
+  " 358.0s web glb 0.32 MB, tex 1024px q82, tris 936, draco=False"
+ ]
+}

@@ -1,0 +1,47 @@
+{
+ "code": "TWR-LAD-MOD-120",
+ "dims_m": [
+  0.515,
+  0.1325,
+  1.2
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "metal"
+ ],
+ "full_tris": 4500,
+ "web_tris": 4500,
+ "web_bytes": 438284,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "TWR-LAD-MOD-120_MatteBlackPVD001_Color_2k.jpg",
+  "TWR-LAD-MOD-120_MatteBlackPVD001_NormalGL_2k.jpg",
+  "TWR-LAD-MOD-120_MatteBlackPVD001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/bath_modern.py, towel_ladder)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/decor/TWR/TWR-LAD-MOD-120/TWR-LAD-MOD-120.blend",
+  "glb": "library/decor/TWR/TWR-LAD-MOD-120/TWR-LAD-MOD-120.glb",
+  "web_glb": "library/decor/TWR/TWR-LAD-MOD-120/TWR-LAD-MOD-120_web.glb",
+  "plan_svg": "library/decor/TWR/TWR-LAD-MOD-120/TWR-LAD-MOD-120_plan.svg",
+  "ifc": "library/decor/TWR/TWR-LAD-MOD-120/TWR-LAD-MOD-120.ifc",
+  "thumb": "library/decor/TWR/TWR-LAD-MOD-120/TWR-LAD-MOD-120_thumb.png",
+  "textures": "library/decor/TWR/TWR-LAD-MOD-120/textures/"
+ },
+ "build_log": [
+  "   0.1s geometry ok dims=[0.515, 0.1325, 1.2] faces=1694 slots=['metal']",
+  "   0.1s seat height None",
+  "   0.3s blend + full glb ok, textures=3",
+  "   1.8s plan svg ok",
+  "   2.0s ifc ok",
+  " 227.9s thumbnail ok",
+  " 228.0s web glb 0.44 MB, tex 1024px q82, tris 4500, draco=False"
+ ]
+}

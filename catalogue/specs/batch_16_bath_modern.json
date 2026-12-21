@@ -1,0 +1,2075 @@
+{
+ "batch": "16-bathroom-modern",
+ "items": [
+  {
+   "code": "WCW-RML-MOD-054",
+   "type": "wc_wall_hung",
+   "section": "sanitary",
+   "form_family": "MOD",
+   "name_en": "Rimless wall-hung WC with slim soft-close seat, 54 cm",
+   "name_ar": "مرحاض معلّق بدون حافة داخلية مع مقعد رفيع بإغلاق هادئ، 54 سم",
+   "source": {
+    "kind": "procedural",
+    "builder": "bath_modern.wc_wall_hung",
+    "params": {}
+   },
+   "slots": {
+    "ceramic": [
+     "MAT-CER-WHT-001",
+     "MAT-SLD-WHT-001"
+    ],
+    "seat": [
+     "MAT-CER-WHT-001",
+     "MAT-PNT-BLK-001"
+    ],
+    "metal": [
+     "MAT-MET-CHR-001",
+     "MAT-MET-MBK-001",
+     "MAT-MET-SST-001",
+     "MAT-MET-BRS-007"
+    ]
+   },
+   "default_materials": {
+    "ceramic": "MAT-CER-WHT-001",
+    "seat": "MAT-CER-WHT-001",
+    "metal": "MAT-MET-CHR-001"
+   },
+   "styles": [
+    "modern",
+    "warm_contemporary",
+    "scandinavian"
+   ],
+   "rooms": [
+    "bathroom"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.6,
+    "back": 0.0,
+    "left": 0.2,
+    "right": 0.2
+   },
+   "price_tier": "mid",
+   "price_sar": 1450,
+   "price_est": true,
+   "spec_en": "Wall-hung WC pan, 360 x 540 x 395 mm: vitreous china, gloss white, rimless bowl with direct flush, 540 mm projection; slim duroplast seat and lid with soft-close quick-release hinges. Hangs on a concealed cistern frame (not included; see the flush plate). Mount with the rim at 400 mm above the finished floor (adjustable 380 to 430).",
+   "spec_ar": "حوض مرحاض معلّق، 360 x 540 x 395 mm: بورسلين صحي (فيتروس تشاينا) أبيض لامع، بدون حافة داخلية مع دفق مباشر، بروز 540 مم؛ مقعد وغطاء رفيعان من الديوروبلاست بمفصلات إغلاق هادئ وفك سريع. يُعلَّق على إطار سيفون مخفي (غير مشمول؛ انظر لوحة الدفق). يُركَّب بحيث تكون الحافة على ارتفاع 400 مم من الأرضية النهائية (قابل للضبط من 380 إلى 430)."
+  },
+  {
+   "code": "WCF-BTW-MOD-058",
+   "type": "wc_floor",
+   "section": "sanitary",
+   "form_family": "MOD",
+   "name_en": "Rimless back-to-wall floor WC with soft-close seat, 58 cm",
+   "name_ar": "مرحاض أرضي ملاصق للجدار بدون حافة داخلية مع مقعد بإغلاق هادئ، 58 سم",
+   "source": {
+    "kind": "procedural",
+    "builder": "bath_modern.wc_floor_btw",
+    "params": {}
+   },
+   "slots": {
+    "ceramic": [
+     "MAT-CER-WHT-001",
+     "MAT-SLD-WHT-001"
+    ],
+    "seat": [
+     "MAT-CER-WHT-001",
+     "MAT-PNT-BLK-001"
+    ],
+    "metal": [
+     "MAT-MET-CHR-001",
+     "MAT-MET-MBK-001",
+     "MAT-MET-SST-001",
+     "MAT-MET-BRS-007"
+    ]
+   },
+   "default_materials": {
+    "ceramic": "MAT-CER-WHT-001",
+    "seat": "MAT-CER-WHT-001",
+    "metal": "MAT-MET-CHR-001"
+   },
+   "styles": [
+    "modern",
+    "warm_contemporary",
+    "scandinavian",
+    "modern_classic"
+   ],
+   "rooms": [
+    "bathroom"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.6,
+    "back": 0.0,
+    "left": 0.2,
+    "right": 0.2
+   },
+   "price_tier": "mid",
+   "price_sar": 1650,
+   "price_est": true,
+   "spec_en": "Back-to-wall WC pan, 360 x 580 x 445 mm: vitreous china, gloss white, rimless bowl, pedestal fully closed to the wall (no visible trap), 400 mm rim height; slim soft-close duroplast seat and lid. For a concealed cistern (in-wall or behind a furniture panel); horizontal outlet, floor-fixed with concealed brackets.",
+   "spec_ar": "حوض مرحاض أرضي ملاصق للجدار، 360 x 580 x 445 mm: بورسلين صحي أبيض لامع، بدون حافة داخلية، قاعدة مغلقة بالكامل حتى الجدار (السيفون غير ظاهر)، ارتفاع الحافة 400 مم؛ مقعد وغطاء رفيعان من الديوروبلاست بإغلاق هادئ. يعمل مع سيفون مخفي (داخل الجدار أو خلف لوح أثاث)؛ مخرج أفقي، ويُثبَّت في الأرض بكوابيل مخفية."
+  },
+  {
+   "code": "FLP-DUL-MOD-025",
+   "type": "flush_plate",
+   "section": "sanitary",
+   "form_family": "MOD",
+   "name_en": "Dual-flush plate for concealed cistern, matte black",
+   "name_ar": "لوحة دفق مزدوج للسيفون المخفي، أسود مطفي",
+   "source": {
+    "kind": "procedural",
+    "builder": "bath_modern.flush_plate",
+    "params": {}
+   },
+   "slots": {
+    "metal": [
+     "MAT-MET-CHR-001",
+     "MAT-MET-MBK-001",
+     "MAT-MET-SST-001",
+     "MAT-MET-BRS-007",
+     "MAT-PNT-WHT-001"
+    ],
+    "button": [
+     "MAT-MET-CHR-001",
+     "MAT-MET-MBK-001",
+     "MAT-MET-SST-001",
+     "MAT-MET-BRS-007",
+     "MAT-PNT-WHT-001"
+    ]
+   },
+   "default_materials": {
+    "metal": "MAT-MET-MBK-001",
+    "button": "MAT-MET-MBK-001"
+   },
+   "styles": [
+    "modern",
+    "warm_contemporary",
+    "scandinavian"
+   ],
+   "rooms": [
+    "bathroom"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.0,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "economy",
+   "price_sar": 450,
+   "price_est": true,
+   "spec_en": "Dual-flush actuator plate, 245 x 10 x 165 mm: two large rectangular buttons (full and part flush, 6/3 L), metal finish in matte black (also chrome, brushed steel, white); fits standard 112 mm concealed cistern frames. Mount centred over the WC at about 1,000 to 1,100 mm above the floor.",
+   "spec_ar": "لوحة دفق مزدوج، 245 x 10 x 165 mm: زرّان مستطيلان كبيران (دفق كامل ونصف دفق، 6/3 لتر)، بتشطيب معدني أسود مطفي (متوفرة أيضًا كروم وستانلس مصنفر وأبيض)؛ تناسب إطارات السيفون المخفي القياسية 112 مم. تُركَّب في منتصف المرحاض على ارتفاع 1,000 إلى 1,100 مم تقريبًا من الأرض."
+  },
+  {
+   "code": "SPR-HND-MOD-030",
+   "type": "shattaf",
+   "section": "sanitary",
+   "form_family": "MOD",
+   "name_en": "Hand bidet sprayer (shattaf) with stop valve, chrome",
+   "name_ar": "شطاف يدوي مع محبس، كروم",
+   "source": {
+    "kind": "procedural",
+    "builder": "bath_modern.shattaf",
+    "params": {}
+   },
+   "slots": {
+    "metal": [
+     "MAT-MET-CHR-001",
+     "MAT-MET-MBK-001",
+     "MAT-MET-SST-001",
+     "MAT-MET-BRS-007"
+    ]
+   },
+   "default_materials": {
+    "metal": "MAT-MET-CHR-001"
+   },
+   "styles": [
+    "modern",
+    "warm_contemporary",
+    "scandinavian",
+    "modern_classic",
+    "modern_arabic"
+   ],
+   "rooms": [
+    "bathroom"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.0,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "economy",
+   "price_sar": 320,
+   "price_est": true,
+   "spec_en": "Bidet sprayer set (shattaf), 140 x 75 x 300 mm: brass angle stop valve with lever and wall flange, 1.2 m stainless double-lock hose, wall holder, ergonomic brass spray head with trigger; chrome (also matte black, brushed steel). Fix beside the WC at about 450 to 550 mm above the floor, on the cold (or blended) supply.",
+   "spec_ar": "طقم شطاف، 140 x 75 x 300 mm: محبس زاوية من النحاس بذراع وغطاء جداري، وخرطوم ستانلس مزدوج القفل بطول 1.2 م، وحامل جداري، ورأس رش نحاسي مريح بزناد؛ كروم (متوفر أيضًا أسود مطفي وستانلس مصنفر). يُركَّب بجانب المرحاض على ارتفاع 450 إلى 550 مم تقريبًا من الأرض، على خط الماء البارد (أو المخلوط)."
+  },
+  {
+   "code": "BSN-VSL-RND-042",
+   "type": "basin",
+   "section": "sanitary",
+   "form_family": "MOD",
+   "name_en": "Round countertop (vessel) basin, 42 cm",
+   "name_ar": "مغسلة سطحية دائرية، 42 سم",
+   "source": {
+    "kind": "procedural",
+    "builder": "bath_modern.basin_vessel_round",
+    "params": {}
+   },
+   "slots": {
+    "ceramic": [
+     "MAT-CER-WHT-001",
+     "MAT-SLD-WHT-001",
+     "MAT-SLD-SLT-001"
+    ],
+    "metal": [
+     "MAT-MET-CHR-001",
+     "MAT-MET-MBK-001",
+     "MAT-MET-SST-001",
+     "MAT-MET-BRS-007"
+    ]
+   },
+   "default_materials": {
+    "ceramic": "MAT-CER-WHT-001",
+    "metal": "MAT-MET-CHR-001"
+   },
+   "styles": [
+    "modern",
+    "warm_contemporary",
+    "scandinavian",
+    "bohemian"
+   ],
+   "rooms": [
+    "bathroom"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.6,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "mid",
+   "price_sar": 650,
+   "price_est": true,
+   "spec_en": "Countertop basin, 420 x 420 x 140 mm: fine fireclay ceramic, gloss white, 6 mm thin rim, no overflow; supplied with a click-clack waste cap. Sits on a vanity top drilled for a 40 mm waste; pair with a tall or wall-mounted mixer.",
+   "spec_ar": "مغسلة سطحية، 420 x 420 x 140 mm: سيراميك فاين فاير كلاي أبيض لامع، بحافة رفيعة 6 مم، بدون فتحة فائض؛ مع غطاء صرف كليك كلاك. توضع على سطح وحدة مثقوب لصرف 40 مم؛ تُستخدم مع خلاط مرتفع أو خلاط جداري."
+  },
+  {
+   "code": "BSN-VSL-REC-055",
+   "type": "basin",
+   "section": "sanitary",
+   "form_family": "MOD",
+   "name_en": "Rectangular countertop (vessel) basin, 55 cm",
+   "name_ar": "مغسلة سطحية مستطيلة، 55 سم",
+   "source": {
+    "kind": "procedural",
+    "builder": "bath_modern.basin_vessel_rect",
+    "params": {}
+   },
+   "slots": {
+    "ceramic": [
+     "MAT-CER-WHT-001",
+     "MAT-SLD-WHT-001",
+     "MAT-SLD-SLT-001"
+    ],
+    "metal": [
+     "MAT-MET-CHR-001",
+     "MAT-MET-MBK-001",
+     "MAT-MET-SST-001",
+     "MAT-MET-BRS-007"
+    ]
+   },
+   "default_materials": {
+    "ceramic": "MAT-CER-WHT-001",
+    "metal": "MAT-MET-CHR-001"
+   },
+   "styles": [
+    "modern",
+    "warm_contemporary",
+    "scandinavian"
+   ],
+   "rooms": [
+    "bathroom"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.6,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "mid",
+   "price_sar": 750,
+   "price_est": true,
+   "spec_en": "Countertop basin, 550 x 380 x 120 mm: fine fireclay ceramic, gloss white, thin walls with soft inner corners and a flat bottom, no overflow; click-clack waste cap included. For a vanity top drilled for a 40 mm waste.",
+   "spec_ar": "مغسلة سطحية، 550 x 380 x 120 mm: سيراميك فاين فاير كلاي أبيض لامع، بجدران رفيعة وزوايا داخلية ناعمة وقاع مستوٍ، بدون فتحة فائض؛ مع غطاء صرف كليك كلاك. لسطح وحدة مثقوب لصرف 40 مم."
+  },
+  {
+   "code": "BSN-WHG-MOD-060",
+   "type": "basin",
+   "section": "sanitary",
+   "form_family": "MOD",
+   "name_en": "Wall-hung basin with tap deck, 60 cm",
+   "name_ar": "مغسلة معلّقة بسطح للخلاط، 60 سم",
+   "source": {
+    "kind": "procedural",
+    "builder": "bath_modern.basin_wall_hung",
+    "params": {}
+   },
+   "slots": {
+    "ceramic": [
+     "MAT-CER-WHT-001",
+     "MAT-SLD-WHT-001"
+    ],
+    "metal": [
+     "MAT-MET-CHR-001",
+     "MAT-MET-MBK-001",
+     "MAT-MET-SST-001",
+     "MAT-MET-BRS-007"
+    ]
+   },
+   "default_materials": {
+    "ceramic": "MAT-CER-WHT-001",
+    "metal": "MAT-MET-CHR-001"
+   },
+   "styles": [
+    "modern",
+    "warm_contemporary",
+    "scandinavian",
+    "modern_classic"
+   ],
+   "rooms": [
+    "bathroom"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.6,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "mid",
+   "price_sar": 900,
+   "price_est": true,
+   "spec_en": "Wall-hung basin, 600 x 420 x 160 mm: vitreous china, gloss white, slim 10 mm edges, one tap hole on the back deck, concealed overflow; fixed with concealed wall bolts. Mount with the rim at 850 mm above the floor. Also fits as the top of the 80 cm white vanity.",
+   "spec_ar": "مغسلة معلّقة، 600 x 420 x 160 mm: بورسلين صحي أبيض لامع، بحواف رفيعة 10 مم، وفتحة خلاط واحدة على السطح الخلفي، وفائض مخفي؛ تُثبَّت بمسامير جدارية مخفية. تُركَّب بحيث تكون الحافة على ارتفاع 850 مم من الأرض. تصلح أيضًا كسطح لوحدة 80 سم البيضاء."
+  },
+  {
+   "code": "BSN-MON-MOD-040",
+   "type": "basin",
+   "section": "sanitary",
+   "form_family": "MOD",
+   "name_en": "Freestanding monolith basin, stone resin",
+   "name_ar": "مغسلة قائمة أسطوانية، حجر صناعي",
+   "source": {
+    "kind": "procedural",
+    "builder": "bath_modern.basin_monolith",
+    "params": {}
+   },
+   "slots": {
+    "ceramic": [
+     "MAT-SLD-WHT-001",
+     "MAT-SLD-SLT-001",
+     "MAT-CER-WHT-001"
+    ],
+    "metal": [
+     "MAT-MET-CHR-001",
+     "MAT-MET-MBK-001",
+     "MAT-MET-SST-001",
+     "MAT-MET-BRS-007"
+    ]
+   },
+   "default_materials": {
+    "ceramic": "MAT-SLD-WHT-001",
+    "metal": "MAT-MET-CHR-001"
+   },
+   "styles": [
+    "modern",
+    "warm_contemporary"
+   ],
+   "rooms": [
+    "bathroom"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.6,
+    "back": 0.0,
+    "left": 0.2,
+    "right": 0.2
+   },
+   "price_tier": "premium",
+   "price_sar": 3900,
+   "price_est": true,
+   "spec_en": "Freestanding basin, 400 x 400 x 850 mm: cast mineral composite (stone resin), matte white, gently tapered column with the bowl in its top, floor-connected waste hidden in the column; click-clack cap. Pair with a wall-mounted mixer. Needs floor waste and a wall supply positioned before tiling.",
+   "spec_ar": "مغسلة قائمة، 400 x 400 x 850 mm: حجر صناعي (مركب معدني مصبوب) أبيض مطفي، عمود يضيق تدريجيًا والحوض في أعلاه، وصرف أرضي مخفي داخل العمود؛ مع غطاء كليك كلاك. تُستخدم مع خلاط جداري. تحتاج إلى تجهيز صرف أرضي وتغذية جدارية قبل التبليط."
+  },
+  {
+   "code": "TUB-FST-OVL-170",
+   "type": "bath",
+   "section": "sanitary",
+   "form_family": "MOD",
+   "name_en": "Freestanding oval bath, stone resin, 170 cm",
+   "name_ar": "بانيو قائم بيضاوي، حجر صناعي، 170 سم",
+   "source": {
+    "kind": "procedural",
+    "builder": "bath_modern.bath_freestanding",
+    "params": {}
+   },
+   "slots": {
+    "ceramic": [
+     "MAT-SLD-WHT-001",
+     "MAT-CER-WHT-001",
+     "MAT-SLD-SLT-001"
+    ],
+    "metal": [
+     "MAT-MET-CHR-001",
+     "MAT-MET-MBK-001",
+     "MAT-MET-SST-001",
+     "MAT-MET-BRS-007"
+    ]
+   },
+   "default_materials": {
+    "ceramic": "MAT-SLD-WHT-001",
+    "metal": "MAT-MET-CHR-001"
+   },
+   "styles": [
+    "modern",
+    "warm_contemporary",
+    "modern_classic"
+   ],
+   "rooms": [
+    "bathroom"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.7,
+    "back": 0.0,
+    "left": 0.3,
+    "right": 0.3
+   },
+   "price_tier": "luxury",
+   "price_sar": 9500,
+   "price_est": true,
+   "spec_en": "Freestanding bath, 1700 x 800 x 580 mm: double-ended oval, cast mineral composite (stone resin), matte white, 20 mm rim, about 220 L to the overflow, slotted overflow and centre click-clack waste with a flexible trap. Pair with the floor-standing bath filler. Check the floor load (about 450 kg filled with a bather).",
+   "spec_ar": "بانيو قائم، 1700 x 800 x 580 mm: بيضاوي بظهرين متماثلين، من الحجر الصناعي (مركب معدني مصبوب) أبيض مطفي، حافة 20 مم، سعة 220 لترًا تقريبًا حتى الفائض، وفائض مشقوق وصرف كليك كلاك في الوسط مع سيفون مرن. يُستخدم مع خلاط البانيو الأرضي. يجب التحقق من تحمل الأرضية (حوالي 450 كجم وهو ممتلئ مع المستخدم)."
+  },
+  {
+   "code": "TUB-BLT-REC-170",
+   "type": "bath",
+   "section": "sanitary",
+   "form_family": "MOD",
+   "name_en": "Built-in bath with tiled front panel, 170 x 75",
+   "name_ar": "بانيو مدمج بلوح أمامي مبلّط، 170 × 75",
+   "source": {
+    "kind": "procedural",
+    "builder": "bath_modern.bath_built_in",
+    "params": {}
+   },
+   "slots": {
+    "ceramic": [
+     "MAT-CER-WHT-001",
+     "MAT-SLD-WHT-001"
+    ],
+    "tile": [
+     "MAT-TIL-GRY-001",
+     "MAT-TIL-WHT-001",
+     "MAT-STN-WHT-021"
+    ],
+    "metal": [
+     "MAT-MET-CHR-001",
+     "MAT-MET-MBK-001",
+     "MAT-MET-SST-001",
+     "MAT-MET-BRS-007"
+    ]
+   },
+   "default_materials": {
+    "ceramic": "MAT-CER-WHT-001",
+    "tile": "MAT-TIL-GRY-001",
+    "metal": "MAT-MET-CHR-001"
+   },
+   "styles": [
+    "modern",
+    "warm_contemporary",
+    "scandinavian",
+    "modern_classic"
+   ],
+   "rooms": [
+    "bathroom"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.7,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "mid",
+   "price_sar": 3900,
+   "price_est": true,
+   "spec_en": "Built-in bath for an alcove, 1700 x 750 x 560 mm: 5 mm reinforced sanitary acrylic on an adjustable leg set, gloss white, slim deck, end waste and overflow; front apron built on site in moisture-resistant board and tiled to match the floor (shown in 60 x 120 grey porcelain). Price includes the bath, leg set and waste; the tiling is priced as tiling.",
+   "spec_ar": "بانيو مدمج لتجويف، 1700 x 750 x 560 mm: أكريليك صحي مقوّى 5 مم على طقم أرجل قابلة للضبط، أبيض لامع، بحافة رفيعة، وصرف وفائض عند الطرف؛ اللوح الأمامي يُنفَّذ في الموقع من ألواح مقاومة للرطوبة ويُبلَّط مثل الأرضية (معروض ببورسلين رمادي 60 × 120). السعر يشمل البانيو وطقم الأرجل والصرف؛ التبليط يُسعَّر كأعمال بلاط."
+  },
+  {
+   "code": "STY-SLT-MOD-120",
+   "type": "shower_tray",
+   "section": "sanitary",
+   "form_family": "MOD",
+   "name_en": "Low-profile shower tray with linear drain, slate texture, 120 x 90",
+   "name_ar": "قاعدة دش منخفضة بتصريف خطي، ملمس أردواز، 120 × 90",
+   "source": {
+    "kind": "procedural",
+    "builder": "bath_modern.shower_tray",
+    "params": {}
+   },
+   "slots": {
+    "body": [
+     "MAT-SLD-SLT-001",
+     "MAT-SLD-WHT-001"
+    ],
+    "metal": [
+     "MAT-MET-CHR-001",
+     "MAT-MET-MBK-001",
+     "MAT-MET-SST-001",
+     "MAT-MET-BRS-007"
+    ]
+   },
+   "default_materials": {
+    "body": "MAT-SLD-SLT-001",
+    "metal": "MAT-MET-SST-001"
+   },
+   "styles": [
+    "modern",
+    "warm_contemporary",
+    "scandinavian"
+   ],
+   "rooms": [
+    "bathroom"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.6,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "mid",
+   "price_sar": 1750,
+   "price_est": true,
+   "spec_en": "Shower tray, 1200 x 900 x 35 mm: 30 mm low-profile stone resin with a slate-texture anti-slip surface, anthracite, falls to a linear drain along the back with a brushed stainless grate; can be cut to size on site. Lay flush with the floor tiles or on top.",
+   "spec_ar": "قاعدة دش، 1200 x 900 x 35 mm: حجر صناعي منخفض بسماكة 30 مم بسطح مانع للانزلاق بملمس الأردواز، لون أنثراسايت، بميل نحو تصريف خطي على طول الجهة الخلفية مع شبكة ستانلس مصنفر؛ قابلة للقص في الموقع. تُركَّب مستوية مع بلاط الأرضية أو فوقه."
+  },
+  {
+   "code": "SHS-WLK-MOD-120",
+   "type": "shower_screen",
+   "section": "sanitary",
+   "form_family": "MOD",
+   "name_en": "Walk-in shower screen, 8 mm glass, matte black fittings, 120 cm",
+   "name_ar": "حاجز دش مفتوح (ووك إن)، زجاج 8 مم، إكسسوارات سوداء مطفية، 120 سم",
+   "source": {
+    "kind": "procedural",
+    "builder": "bath_modern.shower_walk_in",
+    "params": {}
+   },
+   "slots": {
+    "glass": [
+     "MAT-GLS-CLR-001",
+     "MAT-GLS-BRZ-001"
+    ],
+    "metal": [
+     "MAT-MET-CHR-001",
+     "MAT-MET-MBK-001",
+     "MAT-MET-SST-001",
+     "MAT-MET-BRS-007"
+    ]
+   },
+   "default_materials": {
+    "glass": "MAT-GLS-CLR-001",
+    "metal": "MAT-MET-MBK-001"
+   },
+   "styles": [
+    "modern",
+    "warm_contemporary",
+    "scandinavian"
+   ],
+   "rooms": [
+    "bathroom"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.0,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "premium",
+   "price_sar": 2600,
+   "price_est": true,
+   "spec_en": "Walk-in shower screen, 915 x 1200 x 2000 mm: 8 mm toughened safety glass (EN 12150) with an easy-clean coating, 1,200 x 2,000 mm panel in a wall U-channel, 900 mm stabiliser bar to the side wall, matte black profile and bar (also chrome, brushed steel, brass). Leaves a 900 mm open entry; set on a level floor or tray.",
+   "spec_ar": "حاجز دش مفتوح، 915 x 1200 x 2000 mm: زجاج أمان مقسّى 8 مم (EN 12150) بطبقة سهلة التنظيف، لوح 1,200 × 2,000 مم في قناة جدارية على شكل U، وذراع تثبيت 900 مم إلى الجدار الجانبي، وقناة وذراع بالأسود المطفي (متوفر أيضًا كروم وستانلس مصنفر ونحاسي). يترك مدخلًا مفتوحًا بعرض 900 مم؛ يُركَّب على أرضية مستوية أو على قاعدة الدش."
+  },
+  {
+   "code": "SHE-HNG-MOD-090",
+   "type": "shower_enclosure",
+   "section": "sanitary",
+   "form_family": "MOD",
+   "name_en": "Corner shower enclosure with hinged door, 90 x 90",
+   "name_ar": "كابينة دش ركنية بباب مفصلي، 90 × 90",
+   "source": {
+    "kind": "procedural",
+    "builder": "bath_modern.shower_corner",
+    "params": {}
+   },
+   "slots": {
+    "glass": [
+     "MAT-GLS-CLR-001",
+     "MAT-GLS-BRZ-001"
+    ],
+    "metal": [
+     "MAT-MET-CHR-001",
+     "MAT-MET-MBK-001",
+     "MAT-MET-SST-001",
+     "MAT-MET-BRS-007"
+    ]
+   },
+   "default_materials": {
+    "glass": "MAT-GLS-CLR-001",
+    "metal": "MAT-MET-CHR-001"
+   },
+   "styles": [
+    "modern",
+    "warm_contemporary",
+    "scandinavian",
+    "modern_classic"
+   ],
+   "rooms": [
+    "bathroom"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.6,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "premium",
+   "price_sar": 4200,
+   "price_est": true,
+   "spec_en": "Corner shower enclosure, 910 x 955 x 1990 mm: 8 mm toughened safety glass with easy-clean coating, 600 mm outward-opening hinged door with a fixed panel and a fixed 900 mm side panel, solid brass hinges and clamps, 400 mm bar handle; chrome (also matte black). For a 900 x 900 tray or a level tiled floor; walls on the back and right.",
+   "spec_ar": "كابينة دش ركنية، 910 x 955 x 1990 mm: زجاج أمان مقسّى 8 مم بطبقة سهلة التنظيف، باب مفصلي 600 مم يفتح للخارج مع لوح ثابت، ولوح جانبي ثابت 900 مم، ومفصلات ومشابك من النحاس المصمت، ومقبض طولي 400 مم؛ كروم (متوفر أيضًا أسود مطفي). لقاعدة 900 × 900 أو أرضية مبلطة مستوية؛ الجداران من الخلف واليمين."
+  },
+  {
+   "code": "MXB-TAL-MOD-030",
+   "type": "basin_mixer",
+   "section": "sanitary",
+   "form_family": "MOD",
+   "name_en": "Tall single-lever basin mixer for vessel basins, chrome",
+   "name_ar": "خلاط مغسلة مرتفع بذراع واحدة للمغاسل السطحية، كروم",
+   "source": {
+    "kind": "procedural",
+    "builder": "bath_modern.mixer_basin_tall",
+    "params": {}
+   },
+   "slots": {
+    "metal": [
+     "MAT-MET-CHR-001",
+     "MAT-MET-MBK-001",
+     "MAT-MET-SST-001",
+     "MAT-MET-BRS-007"
+    ]
+   },
+   "default_materials": {
+    "metal": "MAT-MET-CHR-001"
+   },
+   "styles": [
+    "modern",
+    "warm_contemporary",
+    "scandinavian"
+   ],
+   "rooms": [
+    "bathroom"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.0,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "mid",
+   "price_sar": 1150,
+   "price_est": true,
+   "spec_en": "Tall basin mixer, 50 x 225 x 300 mm: solid brass body, 35 mm ceramic cartridge, curved spout with 160 mm reach and an aerator limited to 5 L/min, flexible tails; chrome (also matte black, brushed steel, brushed brass). Deck-mounted beside or behind a vessel basin.",
+   "spec_ar": "خلاط مغسلة مرتفع، 50 x 225 x 300 mm: جسم من النحاس المصمت، خرطوشة سيراميك 35 مم، صنبور منحنٍ بمدى 160 مم ومهوٍّ محدد بتدفق 5 لتر/دقيقة، ووصلات مرنة؛ كروم (متوفر أيضًا أسود مطفي وستانلس مصنفر ونحاسي مصنفر). يُركَّب على السطح بجانب أو خلف المغسلة السطحية."
+  },
+  {
+   "code": "MXB-SHT-MOD-016",
+   "type": "basin_mixer",
+   "section": "sanitary",
+   "form_family": "MOD",
+   "name_en": "Compact single-lever basin mixer, matte black",
+   "name_ar": "خلاط مغسلة قصير بذراع واحدة، أسود مطفي",
+   "source": {
+    "kind": "procedural",
+    "builder": "bath_modern.mixer_basin_short",
+    "params": {}
+   },
+   "slots": {
+    "metal": [
+     "MAT-MET-CHR-001",
+     "MAT-MET-MBK-001",
+     "MAT-MET-SST-001",
+     "MAT-MET-BRS-007"
+    ]
+   },
+   "default_materials": {
+    "metal": "MAT-MET-MBK-001"
+   },
+   "styles": [
+    "modern",
+    "warm_contemporary",
+    "scandinavian"
+   ],
+   "rooms": [
+    "bathroom"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.0,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "mid",
+   "price_sar": 850,
+   "price_est": true,
+   "spec_en": "Basin mixer, 50 x 185 x 170 mm: solid brass body, 35 mm ceramic cartridge, straight spout with 120 mm reach, flow limited to 5 L/min, click-clack-ready (no pull rod); matte black (also chrome, brushed steel, brushed brass). For basins with a tap hole or a drilled vanity top.",
+   "spec_ar": "خلاط مغسلة، 50 x 185 x 170 mm: جسم من النحاس المصمت، خرطوشة سيراميك 35 مم، صنبور مستقيم بمدى 120 مم، وتدفق محدد بـ 5 لتر/دقيقة، يناسب صرف الكليك كلاك (بدون ذراع سحب)؛ أسود مطفي (متوفر أيضًا كروم وستانلس مصنفر ونحاسي مصنفر). للمغاسل ذات فتحة الخلاط أو لسطح وحدة مثقوب."
+  },
+  {
+   "code": "MXW-WAL-MOD-020",
+   "type": "basin_mixer",
+   "section": "sanitary",
+   "form_family": "MOD",
+   "name_en": "Wall-mounted basin mixer, spout 200 mm, matte black",
+   "name_ar": "خلاط مغسلة جداري، صنبور 200 مم، أسود مطفي",
+   "source": {
+    "kind": "procedural",
+    "builder": "bath_modern.mixer_wall_spout",
+    "params": {}
+   },
+   "slots": {
+    "metal": [
+     "MAT-MET-CHR-001",
+     "MAT-MET-MBK-001",
+     "MAT-MET-SST-001",
+     "MAT-MET-BRS-007"
+    ]
+   },
+   "default_materials": {
+    "metal": "MAT-MET-MBK-001"
+   },
+   "styles": [
+    "modern",
+    "warm_contemporary",
+    "scandinavian",
+    "modern_classic"
+   ],
+   "rooms": [
+    "bathroom"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.0,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "premium",
+   "price_sar": 1550,
+   "price_est": true,
+   "spec_en": "Wall-mounted basin mixer, 60 x 210 x 170 mm: separate 200 mm flat spout and lever on round plates, concealed brass body (included, set in the wall before tiling); matte black (also chrome, brushed steel, brushed brass). Set the spout 150 to 200 mm above the basin rim.",
+   "spec_ar": "خلاط مغسلة جداري، 60 x 210 x 170 mm: صنبور مسطح 200 مم وذراع منفصلان على غطاءين دائريين، وجسم نحاسي مخفي (مشمول، يُركَّب في الجدار قبل التبليط)؛ أسود مطفي (متوفر أيضًا كروم وستانلس مصنفر ونحاسي مصنفر). يُركَّب الصنبور أعلى حافة المغسلة بمسافة 150 إلى 200 مم."
+  },
+  {
+   "code": "SHW-THM-MOD-300",
+   "type": "shower_system",
+   "section": "sanitary",
+   "form_family": "MOD",
+   "name_en": "Thermostatic shower column, 300 mm head and hand shower, chrome",
+   "name_ar": "عمود دش بخلاط ثرموستاتي، رأس 300 مم ودش يدوي، كروم",
+   "source": {
+    "kind": "procedural",
+    "builder": "bath_modern.shower_thermo",
+    "params": {}
+   },
+   "slots": {
+    "metal": [
+     "MAT-MET-CHR-001",
+     "MAT-MET-MBK-001",
+     "MAT-MET-SST-001",
+     "MAT-MET-BRS-007"
+    ],
+    "head": [
+     "MAT-MET-CHR-001",
+     "MAT-MET-MBK-001",
+     "MAT-MET-SST-001",
+     "MAT-MET-BRS-007"
+    ]
+   },
+   "default_materials": {
+    "metal": "MAT-MET-CHR-001",
+    "head": "MAT-MET-CHR-001"
+   },
+   "styles": [
+    "modern",
+    "warm_contemporary",
+    "scandinavian",
+    "modern_classic"
+   ],
+   "rooms": [
+    "bathroom"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.6,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "premium",
+   "price_sar": 2900,
+   "price_est": true,
+   "spec_en": "Exposed thermostatic shower system, 390 x 510 x 1295 mm: bar thermostat with 38 C safety stop and a diverter knob, riser with a swivel arm, 300 mm round overhead shower, single-spray hand shower on a height slider with a 1.5 m hose; chrome (also matte black). Fix the thermostat at about 1,000 to 1,100 mm above the floor on 150 mm centres.",
+   "spec_ar": "نظام دش ظاهر بخلاط ثرموستاتي، 390 x 510 x 1295 mm: خلاط ثرموستاتي أفقي بقفل أمان عند 38 درجة ومقبض تحويل، وعمود رأسي بذراع دوّارة، ورأس دش علوي دائري 300 مم، ودش يدوي على منزلق قابل للضبط مع خرطوم 1.5 م؛ كروم (متوفر أيضًا أسود مطفي). يُركَّب الخلاط على ارتفاع 1,000 إلى 1,100 مم تقريبًا من الأرض وبين مركزي الوصلتين 150 مم."
+  },
+  {
+   "code": "SHW-RAN-MOD-400",
+   "type": "shower_head",
+   "section": "sanitary",
+   "form_family": "MOD",
+   "name_en": "Ceiling rain shower 400 x 400, brushed stainless",
+   "name_ar": "دش مطري سقفي 400 × 400، ستانلس مصنفر",
+   "source": {
+    "kind": "procedural",
+    "builder": "bath_modern.shower_rain_ceiling",
+    "params": {}
+   },
+   "slots": {
+    "metal": [
+     "MAT-MET-CHR-001",
+     "MAT-MET-MBK-001",
+     "MAT-MET-SST-001",
+     "MAT-MET-BRS-007"
+    ],
+    "head": [
+     "MAT-MET-CHR-001",
+     "MAT-MET-MBK-001",
+     "MAT-MET-SST-001",
+     "MAT-MET-BRS-007"
+    ]
+   },
+   "default_materials": {
+    "metal": "MAT-MET-SST-001",
+    "head": "MAT-MET-SST-001"
+   },
+   "styles": [
+    "modern",
+    "warm_contemporary",
+    "scandinavian"
+   ],
+   "rooms": [
+    "bathroom"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.0,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "mid",
+   "price_sar": 1600,
+   "price_est": true,
+   "spec_en": "Ceiling rain shower, 400 x 400 x 160 mm: 400 x 400 mm, 8 mm-thin stainless steel head with anti-limescale silicone nozzles, 150 mm ceiling arm with flange; brushed stainless (also chrome, matte black). Needs a concealed thermostatic valve (priced separately) and a ceiling supply.",
+   "spec_ar": "دش مطري سقفي، 400 x 400 x 160 mm: رأس 400 × 400 مم من الستانلس ستيل بسماكة 8 مم مع فتحات سيليكون مانعة للتكلس، وذراع سقفي 150 مم مع غطاء؛ ستانلس مصنفر (متوفر أيضًا كروم وأسود مطفي). يحتاج إلى خلاط ثرموستاتي مخفي (يُسعَّر منفصلًا) وتغذية من السقف."
+  },
+  {
+   "code": "MXF-FST-MOD-090",
+   "type": "bath_filler",
+   "section": "sanitary",
+   "form_family": "MOD",
+   "name_en": "Floor-standing bath filler with hand shower, chrome",
+   "name_ar": "خلاط بانيو أرضي مع دش يدوي، كروم",
+   "source": {
+    "kind": "procedural",
+    "builder": "bath_modern.bath_filler",
+    "params": {}
+   },
+   "slots": {
+    "metal": [
+     "MAT-MET-CHR-001",
+     "MAT-MET-MBK-001",
+     "MAT-MET-SST-001",
+     "MAT-MET-BRS-007"
+    ]
+   },
+   "default_materials": {
+    "metal": "MAT-MET-CHR-001"
+   },
+   "styles": [
+    "modern",
+    "warm_contemporary",
+    "modern_classic"
+   ],
+   "rooms": [
+    "bathroom"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.0,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "premium",
+   "price_sar": 3400,
+   "price_est": true,
+   "spec_en": "Floor-standing bath mixer, 115 x 270 x 900 mm: brass column on a floor flange with a concealed floor kit (included), swan spout with 180 mm reach, single-lever cartridge with diverter, hand shower in a cradle with a 1.25 m hose; chrome (also matte black, brushed steel). Place beside the freestanding bath, spout over the rim.",
+   "spec_ar": "خلاط بانيو أرضي، 115 x 270 x 900 mm: عمود نحاسي على قاعدة أرضية مع طقم تأسيس أرضي مخفي (مشمول)، وصنبور على شكل عنق البجعة بمدى 180 مم، وخرطوشة بذراع واحدة مع محوّل، ودش يدوي في حامل مع خرطوم 1.25 م؛ كروم (متوفر أيضًا أسود مطفي وستانلس مصنفر). يوضع بجانب البانيو القائم والصنبور فوق الحافة."
+  },
+  {
+   "code": "DRN-LIN-MOD-080",
+   "type": "floor_drain",
+   "section": "sanitary",
+   "form_family": "MOD",
+   "name_en": "Linear shower drain, slotted grate, 80 cm",
+   "name_ar": "تصريف دش خطي بشبكة مشقوقة، 80 سم",
+   "source": {
+    "kind": "procedural",
+    "builder": "bath_modern.drain_linear",
+    "params": {}
+   },
+   "slots": {
+    "metal": [
+     "MAT-MET-CHR-001",
+     "MAT-MET-MBK-001",
+     "MAT-MET-SST-001",
+     "MAT-MET-BRS-007"
+    ]
+   },
+   "default_materials": {
+    "metal": "MAT-MET-SST-001"
+   },
+   "styles": [
+    "modern",
+    "warm_contemporary",
+    "scandinavian"
+   ],
+   "rooms": [
+    "bathroom"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.0,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "mid",
+   "price_sar": 650,
+   "price_est": true,
+   "spec_en": "Linear shower drain, 800 x 70 x 5 mm (grate): AISI 304 brushed stainless, slotted grate on a channel body with an odour trap (about 0.6 L/s), adjustable feet and a waterproofing flange. For walk-in showers with the floor laid to one fall.",
+   "spec_ar": "تصريف دش خطي، 800 x 70 x 5 mm (الشبكة): ستانلس ستيل 304 مصنفر، شبكة مشقوقة على قناة مع مانع روائح (حوالي 0.6 لتر/ثانية)، وأرجل قابلة للضبط وحافة للعزل المائي. لأماكن الدش المفتوحة مع أرضية بميل في اتجاه واحد."
+  },
+  {
+   "code": "VAN-WHG-OAK-140",
+   "type": "vanity",
+   "section": "furniture",
+   "form_family": "MOD",
+   "name_en": "Wall-hung double vanity, oak, stone top, 140 cm",
+   "name_ar": "وحدة مغسلة مزدوجة معلّقة، بلوط، سطح حجري، 140 سم",
+   "source": {
+    "kind": "procedural",
+    "builder": "bath_modern.vanity_double_oak",
+    "params": {}
+   },
+   "slots": {
+    "wood": [
+     "MAT-WOD-OAK-068",
+     "MAT-WOD-WAL-066",
+     "MAT-WOD-SMK-068",
+     "MAT-WOD-WOK-068",
+     "MAT-PNT-WHT-001",
+     "MAT-PNT-GRG-001",
+     "MAT-PNT-CHR-001",
+     "MAT-PNT-BLK-001"
+    ],
+    "top": [
+     "MAT-STN-WHT-021",
+     "MAT-STN-BLK-016",
+     "MAT-STN-MRB-014",
+     "MAT-STN-TRV-009",
+     "MAT-TIL-GRY-001"
+    ]
+   },
+   "default_materials": {
+    "wood": "MAT-WOD-OAK-068",
+    "top": "MAT-STN-WHT-021"
+   },
+   "styles": [
+    "modern",
+    "warm_contemporary",
+    "scandinavian"
+   ],
+   "rooms": [
+    "bathroom"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.7,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "premium",
+   "price_sar": 7800,
+   "price_est": true,
+   "spec_en": "Wall-hung double vanity, 1400 x 480 x 500 mm: moisture-resistant board carcass in oak veneer with a matt lacquer, four push-to-open drawers on soft-close runners (utility cut-outs at the back), 12 mm stone top drilled for two vessel basins (basins and mixers priced separately). Mount with the top at about 850 mm.",
+   "spec_ar": "وحدة مغسلة مزدوجة معلّقة، 1400 x 480 x 500 mm: هيكل من ألواح مقاومة للرطوبة بقشرة البلوط وورنيش مطفي، وأربعة أدراج تُفتح بالضغط على مجارٍ بإغلاق هادئ (مع فتحات للتمديدات في الخلف)، وسطح حجري 12 مم مثقوب لمغسلتين سطحيتين (المغاسل والخلاطات تُسعَّر منفصلة). يُركَّب بحيث يكون السطح على ارتفاع 850 مم تقريبًا."
+  },
+  {
+   "code": "VAN-WHG-WHT-080",
+   "type": "vanity",
+   "section": "furniture",
+   "form_family": "MOD",
+   "name_en": "Wall-hung vanity with ceramic basin top, matte white, 80 cm",
+   "name_ar": "وحدة مغسلة معلّقة بسطح مغسلة سيراميك، أبيض مطفي، 80 سم",
+   "source": {
+    "kind": "procedural",
+    "builder": "bath_modern.vanity_single_white",
+    "params": {}
+   },
+   "slots": {
+    "body": [
+     "MAT-PNT-WHT-001",
+     "MAT-PNT-GRG-001",
+     "MAT-PNT-CHR-001",
+     "MAT-PNT-BLK-001",
+     "MAT-WOD-OAK-068",
+     "MAT-WOD-WAL-066",
+     "MAT-WOD-SMK-068",
+     "MAT-WOD-WOK-068"
+    ],
+    "ceramic": [
+     "MAT-CER-WHT-001",
+     "MAT-SLD-WHT-001"
+    ],
+    "metal": [
+     "MAT-MET-CHR-001",
+     "MAT-MET-MBK-001",
+     "MAT-MET-SST-001",
+     "MAT-MET-BRS-007"
+    ]
+   },
+   "default_materials": {
+    "body": "MAT-PNT-WHT-001",
+    "ceramic": "MAT-CER-WHT-001",
+    "metal": "MAT-MET-CHR-001"
+   },
+   "styles": [
+    "modern",
+    "scandinavian",
+    "warm_contemporary"
+   ],
+   "rooms": [
+    "bathroom"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.6,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "mid",
+   "price_sar": 3200,
+   "price_est": true,
+   "spec_en": "Wall-hung vanity, 800 x 460 x 480 mm: moisture-resistant board carcass in matt white lacquer, two push-to-open soft-close drawers (the top one U-shaped round the trap), integrated vitreous-china basin top with one tap hole and a click-clack waste. Mount with the rim at about 850 mm.",
+   "spec_ar": "وحدة مغسلة معلّقة، 800 x 460 x 480 mm: هيكل من ألواح مقاومة للرطوبة بورنيش أبيض مطفي، ودرجان يُفتحان بالضغط بإغلاق هادئ (العلوي على شكل U حول السيفون)، وسطح مغسلة مدمج من البورسلين الصحي بفتحة خلاط واحدة وصرف كليك كلاك. يُركَّب بحيث تكون الحافة على ارتفاع 850 مم تقريبًا."
+  },
+  {
+   "code": "VAN-LEG-WAL-100",
+   "type": "vanity",
+   "section": "furniture",
+   "form_family": "MOD",
+   "name_en": "Floor-standing vanity on black steel frame, walnut, marble top, 100 cm",
+   "name_ar": "وحدة مغسلة أرضية على إطار حديد أسود، جوز، سطح رخام، 100 سم",
+   "source": {
+    "kind": "procedural",
+    "builder": "bath_modern.vanity_legs_walnut",
+    "params": {}
+   },
+   "slots": {
+    "wood": [
+     "MAT-WOD-OAK-068",
+     "MAT-WOD-WAL-066",
+     "MAT-WOD-SMK-068",
+     "MAT-WOD-WOK-068",
+     "MAT-PNT-WHT-001",
+     "MAT-PNT-GRG-001",
+     "MAT-PNT-CHR-001",
+     "MAT-PNT-BLK-001"
+    ],
+    "frame": [
+     "MAT-MET-BLK-046",
+     "MAT-MET-MBK-001",
+     "MAT-MET-BRS-007",
+     "MAT-MET-SST-001"
+    ],
+    "top": [
+     "MAT-STN-WHT-021",
+     "MAT-STN-BLK-016",
+     "MAT-STN-MRB-014",
+     "MAT-STN-TRV-009",
+     "MAT-TIL-GRY-001"
+    ],
+    "metal": [
+     "MAT-MET-CHR-001",
+     "MAT-MET-MBK-001",
+     "MAT-MET-SST-001",
+     "MAT-MET-BRS-007"
+    ]
+   },
+   "default_materials": {
+    "wood": "MAT-WOD-WAL-066",
+    "frame": "MAT-MET-MBK-001",
+    "top": "MAT-STN-BLK-016",
+    "metal": "MAT-MET-MBK-001"
+   },
+   "styles": [
+    "modern",
+    "warm_contemporary"
+   ],
+   "rooms": [
+    "bathroom"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.7,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "premium",
+   "price_sar": 6200,
+   "price_est": true,
+   "spec_en": "Floor-standing vanity, 1000 x 500 x 850 mm: 20 mm square steel frame in matte black powder coat with a lower towel shelf, two walnut-veneer drawers on soft-close runners with slim bar pulls, 20 mm honed marble top drilled for one vessel basin (shown in black marble). Adjustable feet; fix to the wall with two brackets.",
+   "spec_ar": "وحدة مغسلة أرضية، 1000 x 500 x 850 mm: إطار من الحديد المربع 20 مم مطلي بالبودرة أسود مطفي مع رف سفلي للمناشف، ودرجان بقشرة الجوز على مجارٍ بإغلاق هادئ ومقابض رفيعة، وسطح رخام مطفي 20 مم مثقوب لمغسلة سطحية واحدة (معروض بالرخام الأسود). أرجل قابلة للضبط؛ تُثبَّت بالجدار بكوابيل."
+  },
+  {
+   "code": "COL-TAL-OAK-040",
+   "type": "bath_column",
+   "section": "furniture",
+   "form_family": "MOD",
+   "name_en": "Wall-hung tall bathroom column, oak, 160 cm",
+   "name_ar": "دولاب حمام طولي معلّق، بلوط، 160 سم",
+   "source": {
+    "kind": "procedural",
+    "builder": "bath_modern.column_tall",
+    "params": {}
+   },
+   "slots": {
+    "wood": [
+     "MAT-WOD-OAK-068",
+     "MAT-WOD-WAL-066",
+     "MAT-WOD-SMK-068",
+     "MAT-WOD-WOK-068",
+     "MAT-PNT-WHT-001",
+     "MAT-PNT-GRG-001",
+     "MAT-PNT-CHR-001",
+     "MAT-PNT-BLK-001"
+    ]
+   },
+   "default_materials": {
+    "wood": "MAT-WOD-OAK-068"
+   },
+   "styles": [
+    "modern",
+    "warm_contemporary",
+    "scandinavian"
+   ],
+   "rooms": [
+    "bathroom"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.5,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "mid",
+   "price_sar": 2100,
+   "price_est": true,
+   "spec_en": "Tall wall-hung column, 400 x 350 x 1600 mm: moisture-resistant board in oak veneer with a matt lacquer, one push-to-open door (left or right hand), four adjustable glass shelves inside (not modelled); hang 250 to 300 mm off the floor to match the vanity.",
+   "spec_ar": "دولاب طولي معلّق، 400 x 350 x 1600 mm: ألواح مقاومة للرطوبة بقشرة البلوط وورنيش مطفي، وباب واحد يُفتح بالضغط (يمين أو يسار)، وأربعة أرفف زجاجية قابلة للضبط في الداخل (غير ممثلة في النموذج)؛ يُعلَّق على ارتفاع 250 إلى 300 مم من الأرض ليتماشى مع وحدة المغسلة."
+  },
+  {
+   "code": "MRC-LED-MOD-080",
+   "type": "mirror_cabinet",
+   "section": "furniture",
+   "form_family": "MOD",
+   "name_en": "Mirror cabinet with LED under-light, 80 cm",
+   "name_ar": "دولاب مرآة بإضاءة LED سفلية، 80 سم",
+   "source": {
+    "kind": "procedural",
+    "builder": "bath_modern.mirror_cabinet",
+    "params": {}
+   },
+   "slots": {
+    "body": [
+     "MAT-PNT-WHT-001",
+     "MAT-PNT-GRG-001",
+     "MAT-PNT-CHR-001",
+     "MAT-PNT-BLK-001",
+     "MAT-WOD-OAK-068",
+     "MAT-WOD-WAL-066",
+     "MAT-WOD-SMK-068",
+     "MAT-WOD-WOK-068"
+    ],
+    "glass": [
+     "MAT-GLS-MIR-001"
+    ],
+    "bulb": [
+     "MAT-LGT-BLB-001"
+    ]
+   },
+   "default_materials": {
+    "body": "MAT-PNT-WHT-001",
+    "glass": "MAT-GLS-MIR-001",
+    "bulb": "MAT-LGT-BLB-001"
+   },
+   "styles": [
+    "modern",
+    "scandinavian",
+    "warm_contemporary"
+   ],
+   "rooms": [
+    "bathroom"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.5,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "mid",
+   "price_sar": 2400,
+   "price_est": true,
+   "spec_en": "Mirror cabinet, 800 x 150 x 700 mm: two double-sided mirrored doors on soft-close hinges, glass shelves and a USB/shaver socket inside, IP44 LED strip (4000 K) lighting the basin from below; matt white carcass. Hang with the top at about 1,900 to 2,000 mm.",
+   "spec_ar": "دولاب مرآة، 800 x 150 x 700 mm: بابان بمرايا على الوجهين بمفصلات إغلاق هادئ، وأرفف زجاجية ومقبس USB وماكينة حلاقة في الداخل، وشريط LED بحماية IP44 (4000 كلفن) يضيء المغسلة من الأسفل؛ هيكل أبيض مطفي. يُعلَّق بحيث يكون أعلاه على ارتفاع 1,900 إلى 2,000 مم تقريبًا."
+  },
+  {
+   "code": "MIR-LED-RND-070",
+   "type": "mirror",
+   "section": "decor",
+   "form_family": "MOD",
+   "name_en": "Round backlit LED mirror with demister, 70 cm",
+   "name_ar": "مرآة دائرية بإضاءة LED خلفية ومزيل ضباب، 70 سم",
+   "source": {
+    "kind": "procedural",
+    "builder": "bath_modern.mirror_round_led",
+    "params": {}
+   },
+   "slots": {
+    "glass": [
+     "MAT-GLS-MIR-001"
+    ],
+    "back": [
+     "MAT-PNT-BLK-001",
+     "MAT-PNT-WHT-001",
+     "MAT-MET-MBK-001"
+    ],
+    "bulb": [
+     "MAT-LGT-BLB-001"
+    ]
+   },
+   "default_materials": {
+    "glass": "MAT-GLS-MIR-001",
+    "back": "MAT-PNT-BLK-001",
+    "bulb": "MAT-LGT-BLB-001"
+   },
+   "styles": [
+    "modern",
+    "warm_contemporary",
+    "scandinavian",
+    "bohemian"
+   ],
+   "rooms": [
+    "bathroom",
+    "entrance",
+    "master_bedroom"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.0,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "mid",
+   "price_sar": 1250,
+   "price_est": true,
+   "spec_en": "Backlit mirror, 700 x 35 x 700 mm: 5 mm copper-free silver mirror, IP44 LED halo behind (3000 K / 4000 K switchable, touch sensor), heated demister pad; floats 35 mm off the wall on a hidden bracket. Centre about 1,600 mm above the floor over the basin.",
+   "spec_ar": "مرآة بإضاءة خلفية، 700 x 35 x 700 mm: مرآة فضية 5 مم خالية من النحاس، وهالة LED خلفية بحماية IP44 (3000/4000 كلفن قابلة للتبديل، بحساس لمس)، ووسادة تدفئة لإزالة الضباب؛ تبرز 35 مم عن الجدار على حامل مخفي. يكون مركزها على ارتفاع 1,600 مم تقريبًا فوق المغسلة."
+  },
+  {
+   "code": "MIR-FRM-REC-060",
+   "type": "mirror",
+   "section": "decor",
+   "form_family": "MOD",
+   "name_en": "Rectangular mirror, slim matte-black frame, 60 x 90",
+   "name_ar": "مرآة مستطيلة بإطار رفيع أسود مطفي، 60 × 90",
+   "source": {
+    "kind": "procedural",
+    "builder": "bath_modern.mirror_framed",
+    "params": {}
+   },
+   "slots": {
+    "glass": [
+     "MAT-GLS-MIR-001"
+    ],
+    "frame": [
+     "MAT-MET-MBK-001",
+     "MAT-MET-BLK-046",
+     "MAT-MET-BRS-007",
+     "MAT-MET-CHR-001",
+     "MAT-MET-SST-001"
+    ]
+   },
+   "default_materials": {
+    "glass": "MAT-GLS-MIR-001",
+    "frame": "MAT-MET-MBK-001"
+   },
+   "styles": [
+    "modern",
+    "scandinavian",
+    "warm_contemporary"
+   ],
+   "rooms": [
+    "bathroom",
+    "entrance",
+    "master_bedroom",
+    "children_bedroom"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.0,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "economy",
+   "price_sar": 650,
+   "price_est": true,
+   "spec_en": "Framed mirror, 600 x 25 x 900 mm: 5 mm copper-free silver mirror in a 12 mm aluminium frame, matte black powder coat (also brass, chrome, brushed steel); hangs portrait or landscape on two hidden keyhole brackets.",
+   "spec_ar": "مرآة بإطار، 600 x 25 x 900 mm: مرآة فضية 5 مم خالية من النحاس في إطار ألومنيوم 12 مم مطلي بالبودرة أسود مطفي (متوفر أيضًا نحاسي وكروم وستانلس مصنفر)؛ تُعلَّق عموديًا أو أفقيًا على حاملين مخفيين."
+  },
+  {
+   "code": "SHL-TWL-MOD-060",
+   "type": "wall_shelf",
+   "section": "furniture",
+   "form_family": "MOD",
+   "name_en": "Oak wall shelf with towel rail, black steel brackets, 60 cm",
+   "name_ar": "رف جداري من البلوط مع علاقة مناشف، كوابيل حديد أسود، 60 سم",
+   "source": {
+    "kind": "procedural",
+    "builder": "bath_modern.shelf_towel",
+    "params": {}
+   },
+   "slots": {
+    "wood": [
+     "MAT-WOD-OAK-068",
+     "MAT-WOD-WAL-066",
+     "MAT-WOD-SMK-068",
+     "MAT-WOD-WOK-068"
+    ],
+    "metal": [
+     "MAT-MET-MBK-001",
+     "MAT-MET-BLK-046",
+     "MAT-MET-BRS-007",
+     "MAT-MET-CHR-001",
+     "MAT-MET-SST-001"
+    ]
+   },
+   "default_materials": {
+    "wood": "MAT-WOD-OAK-068",
+    "metal": "MAT-MET-MBK-001"
+   },
+   "styles": [
+    "modern",
+    "scandinavian",
+    "warm_contemporary",
+    "bohemian"
+   ],
+   "rooms": [
+    "bathroom"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.0,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "economy",
+   "price_sar": 450,
+   "price_est": true,
+   "spec_en": "Wall shelf, 600 x 220 x 200 mm: 22 mm solid oak board, oiled for humid rooms, on two folded steel brackets with a 16 mm towel rail under the board; matte black powder coat. Fix to masonry with four plugs and screws.",
+   "spec_ar": "رف جداري، 600 x 220 x 200 mm: لوح بلوط مصمت 22 مم مزيّت للغرف الرطبة، على كابولين من الحديد المثني مع علاقة مناشف 16 مم أسفل اللوح؛ مطلي بالبودرة أسود مطفي. يُثبَّت في الجدار بأربعة مسامير وفيشر."
+  },
+  {
+   "code": "STL-BTH-OAK-045",
+   "type": "stool",
+   "section": "furniture",
+   "form_family": "MOD",
+   "name_en": "Slatted oak bath stool",
+   "name_ar": "كرسي حمام صغير بشرائح من البلوط",
+   "source": {
+    "kind": "procedural",
+    "builder": "bath_modern.stool_bath",
+    "params": {}
+   },
+   "slots": {
+    "wood": [
+     "MAT-WOD-OAK-068",
+     "MAT-WOD-WAL-066",
+     "MAT-WOD-SMK-068",
+     "MAT-WOD-WOK-068"
+    ]
+   },
+   "default_materials": {
+    "wood": "MAT-WOD-OAK-068"
+   },
+   "styles": [
+    "modern",
+    "scandinavian",
+    "warm_contemporary",
+    "bohemian"
+   ],
+   "rooms": [
+    "bathroom",
+    "children_bedroom"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.0,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "economy",
+   "price_sar": 520,
+   "price_est": true,
+   "spec_en": "Bath stool, 450 x 300 x 450 mm: solid oak slats and legs, mortise-and-tenon joints, finished with hard-wax oil for wet areas; seat at 450 mm. Use in the shower area or as a bedside step.",
+   "spec_ar": "كرسي حمام صغير، 450 x 300 x 450 mm: شرائح وأرجل من البلوط المصمت، بوصلات نقر ولسان، ومشطب بزيت الشمع الصلب للأماكن الرطبة؛ ارتفاع المقعد 450 مم. يُستخدم في منطقة الدش أو كدرجة بجانب السرير."
+  },
+  {
+   "code": "HMP-OAK-MOD-040",
+   "type": "hamper",
+   "section": "furniture",
+   "form_family": "MOD",
+   "name_en": "Laundry hamper, oak frame with linen bag",
+   "name_ar": "سلة غسيل بإطار بلوط وكيس كتان",
+   "source": {
+    "kind": "procedural",
+    "builder": "bath_modern.hamper",
+    "params": {}
+   },
+   "slots": {
+    "wood": [
+     "MAT-WOD-OAK-068",
+     "MAT-WOD-WAL-066",
+     "MAT-WOD-SMK-068",
+     "MAT-WOD-WOK-068"
+    ],
+    "fabric": [
+     "MAT-FAB-LIN-066",
+     "MAT-FAB-OAT-066",
+     "MAT-FAB-TRG-001"
+    ]
+   },
+   "default_materials": {
+    "wood": "MAT-WOD-OAK-068",
+    "fabric": "MAT-FAB-LIN-066"
+   },
+   "styles": [
+    "modern",
+    "scandinavian",
+    "warm_contemporary",
+    "bohemian"
+   ],
+   "rooms": [
+    "bathroom",
+    "master_bedroom",
+    "children_bedroom"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.0,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "economy",
+   "price_sar": 480,
+   "price_est": true,
+   "spec_en": "Laundry hamper, 400 x 350 x 600 mm: solid oak frame with oiled finish, removable washed-linen bag (about 60 L) on a top rail, so the bag lifts out to carry.",
+   "spec_ar": "سلة غسيل، 400 x 350 x 600 mm: إطار من البلوط المصمت بتشطيب زيتي، وكيس من الكتان المغسول قابل للفك (حوالي 60 لترًا) معلّق على إطار علوي، يُرفع الكيس لحمله."
+  },
+  {
+   "code": "WSC-BAR-MOD-060",
+   "type": "sconce",
+   "section": "lighting",
+   "form_family": "MOD",
+   "name_en": "IP44 LED bar light for above a mirror, chrome, 60 cm",
+   "name_ar": "إضاءة LED طولية فوق المرآة بحماية IP44، كروم، 60 سم",
+   "source": {
+    "kind": "procedural",
+    "builder": "bath_modern.light_bar",
+    "params": {}
+   },
+   "slots": {
+    "metal": [
+     "MAT-MET-CHR-001",
+     "MAT-MET-MBK-001",
+     "MAT-MET-SST-001",
+     "MAT-MET-BRS-007"
+    ],
+    "bulb": [
+     "MAT-LGT-BLB-001"
+    ]
+   },
+   "default_materials": {
+    "metal": "MAT-MET-CHR-001",
+    "bulb": "MAT-LGT-BLB-001"
+   },
+   "styles": [
+    "modern",
+    "scandinavian",
+    "warm_contemporary"
+   ],
+   "rooms": [
+    "bathroom"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.0,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "economy",
+   "price_sar": 380,
+   "price_est": true,
+   "spec_en": "Mirror light, 600 x 85 x 60 mm: aluminium body, chrome (also matte black, brushed steel), opal diffuser, 9 W LED (about 900 lm, 4000 K, CRI 90), IP44 for zone 2. Fix centred above the mirror at about 1,950 to 2,000 mm.",
+   "spec_ar": "إضاءة فوق المرآة، 600 x 85 x 60 mm: جسم من الألومنيوم بتشطيب كروم (متوفر أيضًا أسود مطفي وستانلس مصنفر)، وناشر ضوء أوبال، وLED بقدرة 9 واط (حوالي 900 لومن، 4000 كلفن، CRI 90)، بحماية IP44 للمنطقة 2. تُركَّب في منتصف المرآة من الأعلى على ارتفاع 1,950 إلى 2,000 مم تقريبًا."
+  },
+  {
+   "code": "DLT-REC-MOD-009",
+   "type": "downlight",
+   "section": "lighting",
+   "form_family": "MOD",
+   "name_en": "Recessed IP65 LED downlight, 90 mm",
+   "name_ar": "سبوت LED غاطس بحماية IP65، 90 مم",
+   "source": {
+    "kind": "procedural",
+    "builder": "bath_modern.downlight",
+    "params": {}
+   },
+   "slots": {
+    "metal": [
+     "MAT-PNT-WHT-001",
+     "MAT-MET-MBK-001",
+     "MAT-MET-CHR-001",
+     "MAT-MET-SST-001"
+    ],
+    "bulb": [
+     "MAT-LGT-BLB-001"
+    ]
+   },
+   "default_materials": {
+    "metal": "MAT-PNT-WHT-001",
+    "bulb": "MAT-LGT-BLB-001"
+   },
+   "styles": [
+    "modern",
+    "scandinavian",
+    "warm_contemporary",
+    "modern_classic"
+   ],
+   "rooms": [
+    "bathroom",
+    "entrance",
+    "living",
+    "children_bedroom",
+    "master_bedroom",
+    "home_office"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.0,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "economy",
+   "price_sar": 140,
+   "price_est": true,
+   "spec_en": "Recessed downlight, 90 x 90 x 30 mm (trim): die-cast aluminium, white trim (also black, chrome), frosted lens, 7 W LED (about 600 lm, 3000 K, CRI 90, 60 degree beam), IP65 for the shower zone, fire-rated; needs a 70 mm cut-out and 70 mm of ceiling void. (Thumbnail shown face-up.)",
+   "spec_ar": "سبوت غاطس، 90 x 90 x 30 mm (الإطار): ألومنيوم مصبوب، إطار أبيض (متوفر أيضًا أسود وكروم)، وعدسة مصنفرة، وLED بقدرة 7 واط (حوالي 600 لومن، 3000 كلفن، CRI 90، زاوية 60 درجة)، بحماية IP65 لمنطقة الدش، ومقاوم للحريق؛ يحتاج فتحة 70 مم وفراغ سقف 70 مم. (الصورة المصغرة معروضة والوجه لأعلى.)",
+   "thumb": {
+    "flip": true
+   }
+  },
+  {
+   "code": "PND-OPL-MOD-015",
+   "type": "pendant",
+   "section": "lighting",
+   "form_family": "MOD",
+   "name_en": "Small opal-glass globe pendant, IP44, 15 cm",
+   "name_ar": "إضاءة معلّقة صغيرة بكرة زجاج أوبال، IP44، 15 سم",
+   "source": {
+    "kind": "procedural",
+    "builder": "bath_modern.pendant_opal",
+    "params": {}
+   },
+   "slots": {
+    "metal": [
+     "MAT-MET-CHR-001",
+     "MAT-MET-MBK-001",
+     "MAT-MET-SST-001",
+     "MAT-MET-BRS-007"
+    ],
+    "glass": [
+     "MAT-GLS-OPL-001"
+    ],
+    "bulb": [
+     "MAT-LGT-BLB-001"
+    ]
+   },
+   "default_materials": {
+    "metal": "MAT-MET-CHR-001",
+    "glass": "MAT-GLS-OPL-001",
+    "bulb": "MAT-LGT-BLB-001"
+   },
+   "styles": [
+    "modern",
+    "scandinavian",
+    "warm_contemporary",
+    "modern_classic"
+   ],
+   "rooms": [
+    "bathroom",
+    "master_bedroom",
+    "dining",
+    "entrance"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.0,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "economy",
+   "price_sar": 550,
+   "price_est": true,
+   "spec_en": "Pendant, 150 x 150 x 780 mm: 150 mm mouth-blown opal glass globe, chrome cap and canopy (also matte black, brass), 600 mm drop on a white fabric cable (cut to length), G9 LED 3 W warm white, IP44. Hang in pairs either side of the mirror, outside zones 0 and 1.",
+   "spec_ar": "إضاءة معلّقة، 150 x 150 x 780 mm: كرة من زجاج الأوبال المنفوخ يدويًا بقطر 150 مم، مع غطاء علوي وقاعدة سقفية كروم (متوفر أيضًا أسود مطفي ونحاسي)، وتدلٍّ 600 مم بكابل قماشي أبيض (يُقص حسب الطول)، ولمبة G9 LED بقدرة 3 واط أبيض دافئ، بحماية IP44. تُعلَّق كزوج على جانبي المرآة خارج المنطقتين 0 و1."
+  },
+  {
+   "code": "TWR-LAD-MOD-120",
+   "type": "towel_radiator",
+   "section": "decor",
+   "form_family": "MOD",
+   "name_en": "Electric heated towel ladder, matte black, 50 x 120",
+   "name_ar": "مدفأة مناشف كهربائية على شكل سلم، أسود مطفي، 50 × 120",
+   "source": {
+    "kind": "procedural",
+    "builder": "bath_modern.towel_ladder",
+    "params": {}
+   },
+   "slots": {
+    "metal": [
+     "MAT-MET-MBK-001",
+     "MAT-MET-CHR-001",
+     "MAT-MET-SST-001",
+     "MAT-PNT-WHT-001"
+    ]
+   },
+   "default_materials": {
+    "metal": "MAT-MET-MBK-001"
+   },
+   "styles": [
+    "modern",
+    "scandinavian",
+    "warm_contemporary"
+   ],
+   "rooms": [
+    "bathroom"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.0,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "mid",
+   "price_sar": 1500,
+   "price_est": true,
+   "spec_en": "Heated towel rail, 515 x 130 x 1200 mm: steel ladder with 25 mm uprights and nine 17 mm bars, matte black (also chrome, brushed steel, white), dry electric element (about 100 W) with a timer, IP44; hard-wired through a fused spur outside zones 0 and 1.",
+   "spec_ar": "مدفأة مناشف، 515 x 130 x 1200 mm: سلم من الحديد بقائمين 25 مم وتسعة أذرع 17 مم، أسود مطفي (متوفر أيضًا كروم وستانلس مصنفر وأبيض)، وعنصر تسخين كهربائي جاف (حوالي 100 واط) مع مؤقت، بحماية IP44؛ يُوصَّل كهربائيًا بشكل ثابت عبر نقطة بفيوز خارج المنطقتين 0 و1."
+  },
+  {
+   "code": "TWB-BAR-MOD-060",
+   "type": "towel_bar",
+   "section": "decor",
+   "form_family": "MOD",
+   "name_en": "Towel bar, chrome, 60 cm",
+   "name_ar": "علاقة مناشف طولية، كروم، 60 سم",
+   "source": {
+    "kind": "procedural",
+    "builder": "bath_modern.towel_bar",
+    "params": {}
+   },
+   "slots": {
+    "metal": [
+     "MAT-MET-CHR-001",
+     "MAT-MET-MBK-001",
+     "MAT-MET-SST-001",
+     "MAT-MET-BRS-007"
+    ]
+   },
+   "default_materials": {
+    "metal": "MAT-MET-CHR-001"
+   },
+   "styles": [
+    "modern",
+    "scandinavian",
+    "warm_contemporary",
+    "modern_classic"
+   ],
+   "rooms": [
+    "bathroom"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.0,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "economy",
+   "price_sar": 260,
+   "price_est": true,
+   "spec_en": "Towel bar, 605 x 75 x 45 mm: solid brass, chrome plated (also matte black, brushed steel, brushed brass), concealed fixings. Fix at about 1,100 to 1,200 mm above the floor.",
+   "spec_ar": "علاقة مناشف، 605 x 75 x 45 mm: نحاس مصمت مطلي بالكروم (متوفر أيضًا أسود مطفي وستانلس مصنفر ونحاسي مصنفر)، بتثبيت مخفي. تُركَّب على ارتفاع 1,100 إلى 1,200 مم تقريبًا من الأرض."
+  },
+  {
+   "code": "TRH-ARM-MOD-016",
+   "type": "roll_holder",
+   "section": "decor",
+   "form_family": "MOD",
+   "name_en": "Toilet roll holder, matte black",
+   "name_ar": "حامل ورق تواليت، أسود مطفي",
+   "source": {
+    "kind": "procedural",
+    "builder": "bath_modern.roll_holder",
+    "params": {}
+   },
+   "slots": {
+    "metal": [
+     "MAT-MET-CHR-001",
+     "MAT-MET-MBK-001",
+     "MAT-MET-SST-001",
+     "MAT-MET-BRS-007"
+    ],
+    "paper": [
+     "MAT-PAP-RIC-001"
+    ]
+   },
+   "default_materials": {
+    "metal": "MAT-MET-MBK-001",
+    "paper": "MAT-PAP-RIC-001"
+   },
+   "styles": [
+    "modern",
+    "scandinavian",
+    "warm_contemporary"
+   ],
+   "rooms": [
+    "bathroom"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.0,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "economy",
+   "price_sar": 190,
+   "price_est": true,
+   "spec_en": "Toilet roll holder, 150 x 140 x 115 mm: solid brass L-arm on a square plate, matte black (also chrome, brushed steel, brushed brass), concealed fixing. Fix about 700 mm above the floor, within reach of the WC.",
+   "spec_ar": "حامل ورق تواليت، 150 x 140 x 115 mm: ذراع على شكل L من النحاس المصمت على قاعدة مربعة، أسود مطفي (متوفر أيضًا كروم وستانلس مصنفر ونحاسي مصنفر)، بتثبيت مخفي. يُركَّب على ارتفاع 700 مم تقريبًا من الأرض في متناول اليد من المرحاض."
+  },
+  {
+   "code": "ACC-VAN-MOD-026",
+   "type": "vanity_set",
+   "section": "decor",
+   "form_family": "MOD",
+   "name_en": "Vanity set on marble tray: soap dispenser and tumbler",
+   "name_ar": "طقم إكسسوارات مغسلة على صينية رخام: موزع صابون وكوب",
+   "source": {
+    "kind": "procedural",
+    "builder": "bath_modern.vanity_set",
+    "params": {}
+   },
+   "slots": {
+    "ceramic": [
+     "MAT-SLD-WHT-001",
+     "MAT-CER-WHT-001",
+     "MAT-SLD-SLT-001"
+    ],
+    "metal": [
+     "MAT-MET-CHR-001",
+     "MAT-MET-MBK-001",
+     "MAT-MET-SST-001",
+     "MAT-MET-BRS-007"
+    ],
+    "stone": [
+     "MAT-STN-WHT-021",
+     "MAT-STN-BLK-016",
+     "MAT-STN-MRB-014",
+     "MAT-STN-TRV-009",
+     "MAT-TIL-GRY-001"
+    ]
+   },
+   "default_materials": {
+    "ceramic": "MAT-SLD-WHT-001",
+    "metal": "MAT-MET-CHR-001",
+    "stone": "MAT-STN-WHT-021"
+   },
+   "styles": [
+    "modern",
+    "scandinavian",
+    "warm_contemporary",
+    "modern_classic"
+   ],
+   "rooms": [
+    "bathroom"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.0,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "economy",
+   "price_sar": 340,
+   "price_est": true,
+   "spec_en": "Vanity set, 260 x 130 x 200 mm: matte stone-resin soap dispenser (about 300 ml) with a chrome pump and a matching tumbler on a honed marble tray.",
+   "spec_ar": "طقم إكسسوارات، 260 x 130 x 200 mm: موزع صابون من الحجر الصناعي المطفي (حوالي 300 مل) بمضخة كروم وكوب مطابق على صينية من الرخام المطفي."
+  },
+  {
+   "code": "TWL-STK-MOD-036",
+   "type": "towels",
+   "section": "textiles",
+   "form_family": "MOD",
+   "name_en": "Folded cotton towels, set of two bath and two hand towels",
+   "name_ar": "مناشف قطن مطوية، طقم منشفتين للاستحمام ومنشفتين لليد",
+   "source": {
+    "kind": "procedural",
+    "builder": "bath_modern.towels_stack",
+    "params": {}
+   },
+   "slots": {
+    "fabric": [
+     "MAT-FAB-TRY-001",
+     "MAT-FAB-TRG-001"
+    ]
+   },
+   "default_materials": {
+    "fabric": "MAT-FAB-TRY-001"
+   },
+   "styles": [
+    "modern",
+    "scandinavian",
+    "warm_contemporary",
+    "modern_classic",
+    "bohemian"
+   ],
+   "rooms": [
+    "bathroom"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.0,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "economy",
+   "price_sar": 290,
+   "price_est": true,
+   "spec_en": "Towel set, 370 x 270 x 175 mm (folded stack): 600 g/m2 combed-cotton terry, two bath towels 70 x 140 cm and two hand towels 50 x 90 cm, white (also stone grey). Shown folded on a shelf or stool.",
+   "spec_ar": "طقم مناشف، 370 x 270 x 175 mm (مطوية فوق بعضها): قطن ممشط بوبر حلقي 600 جم/م²، منشفتان للاستحمام 70 × 140 سم ومنشفتان لليد 50 × 90 سم، أبيض (متوفر أيضًا رمادي حجري). معروضة مطوية على رف أو كرسي."
+  },
+  {
+   "code": "BMT-TRY-MOD-080",
+   "type": "bath_mat",
+   "section": "textiles",
+   "form_family": "MOD",
+   "name_en": "Cotton terry bath mat, stone grey, 50 x 80",
+   "name_ar": "دواسة حمام قطن بوبر حلقي، رمادي حجري، 50 × 80",
+   "source": {
+    "kind": "procedural",
+    "builder": "bath_modern.bath_mat",
+    "params": {}
+   },
+   "slots": {
+    "fabric": [
+     "MAT-FAB-TRG-001",
+     "MAT-FAB-TRY-001"
+    ]
+   },
+   "default_materials": {
+    "fabric": "MAT-FAB-TRG-001"
+   },
+   "styles": [
+    "modern",
+    "scandinavian",
+    "warm_contemporary",
+    "modern_classic",
+    "bohemian"
+   ],
+   "rooms": [
+    "bathroom"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.0,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "economy",
+   "price_sar": 160,
+   "price_est": true,
+   "spec_en": "Bath mat, 800 x 500 x 15 mm: heavy 1,000 g/m2 cotton terry with a non-slip backing, stone grey (also white); machine washable.",
+   "spec_ar": "دواسة حمام، 800 x 500 x 15 mm: قطن ثقيل بوبر حلقي 1,000 جم/م² مع ظهر مانع للانزلاق، رمادي حجري (متوفر أيضًا أبيض)؛ قابلة للغسل في الغسالة."
+  },
+  {
+   "code": "NIC-REC-MOD-060",
+   "type": "niche",
+   "section": "architectural",
+   "form_family": "MOD",
+   "name_en": "Recessed tiled shower niche with steel trims, 60 x 30",
+   "name_ar": "تجويف دش غاطس مبلّط بحواف ستانلس، 60 × 30",
+   "source": {
+    "kind": "procedural",
+    "builder": "bath_modern.niche",
+    "params": {}
+   },
+   "slots": {
+    "tile": [
+     "MAT-TIL-GRY-001",
+     "MAT-TIL-WHT-001",
+     "MAT-STN-WHT-021",
+     "MAT-STN-BLK-016"
+    ],
+    "metal": [
+     "MAT-MET-CHR-001",
+     "MAT-MET-MBK-001",
+     "MAT-MET-SST-001",
+     "MAT-MET-BRS-007"
+    ]
+   },
+   "default_materials": {
+    "tile": "MAT-TIL-GRY-001",
+    "metal": "MAT-MET-SST-001"
+   },
+   "styles": [
+    "modern",
+    "scandinavian",
+    "warm_contemporary",
+    "modern_classic"
+   ],
+   "rooms": [
+    "bathroom"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.0,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "mid",
+   "price_sar": 1100,
+   "price_est": true,
+   "spec_en": "Shower niche, 600 x 100 x 300 mm: prefabricated waterproof foam-board niche box, set into the stud or block wall, tiled inside to match the walls (shown in 60 x 120 grey porcelain) and edged with brushed stainless trims. Supply and install, including waterproofing and tiling of the niche.",
+   "spec_ar": "تجويف دش، 600 x 100 x 300 mm: صندوق تجويف جاهز من ألواح فوم مقاومة للماء، يُركَّب داخل الجدار الخفيف أو البلوك، ويُبلَّط من الداخل مثل الجدران (معروض ببورسلين رمادي 60 × 120) بحواف من الستانلس المصنفر. شامل التوريد والتركيب، ويشمل العزل المائي وتبليط التجويف."
+  }
+ ]
+}

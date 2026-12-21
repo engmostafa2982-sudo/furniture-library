@@ -1,0 +1,47 @@
+{
+ "code": "MXB-SHT-MOD-016",
+ "dims_m": [
+  0.052,
+  0.1835,
+  0.168
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "metal"
+ ],
+ "full_tris": 1012,
+ "web_tris": 1012,
+ "web_bytes": 305188,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "MXB-SHT-MOD-016_MatteBlackPVD001_Color_2k.jpg",
+  "MXB-SHT-MOD-016_MatteBlackPVD001_NormalGL_2k.jpg",
+  "MXB-SHT-MOD-016_MatteBlackPVD001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/bath_modern.py, mixer_basin_short)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/sanitary/MXB/MXB-SHT-MOD-016/MXB-SHT-MOD-016.blend",
+  "glb": "library/sanitary/MXB/MXB-SHT-MOD-016/MXB-SHT-MOD-016.glb",
+  "web_glb": "library/sanitary/MXB/MXB-SHT-MOD-016/MXB-SHT-MOD-016_web.glb",
+  "plan_svg": "library/sanitary/MXB/MXB-SHT-MOD-016/MXB-SHT-MOD-016_plan.svg",
+  "ifc": "library/sanitary/MXB/MXB-SHT-MOD-016/MXB-SHT-MOD-016.ifc",
+  "thumb": "library/sanitary/MXB/MXB-SHT-MOD-016/MXB-SHT-MOD-016_thumb.png",
+  "textures": "library/sanitary/MXB/MXB-SHT-MOD-016/textures/"
+ },
+ "build_log": [
+  "   0.1s geometry ok dims=[0.052, 0.1835, 0.168] faces=534 slots=['metal']",
+  "   0.1s seat height None",
+  "   0.3s blend + full glb ok, textures=3",
+  "   0.6s plan svg ok",
+  "   0.7s ifc ok",
+  " 249.4s thumbnail ok",
+  " 249.4s web glb 0.31 MB, tex 1024px q82, tris 1012, draco=False"
+ ]
+}

@@ -1,0 +1,51 @@
+{
+ "code": "BSN-VSL-REC-055",
+ "dims_m": [
+  0.55,
+  0.38,
+  0.12
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "ceramic",
+  "metal"
+ ],
+ "full_tris": 5408,
+ "web_tris": 5408,
+ "web_bytes": 289096,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "BSN-VSL-REC-055_ChromePolished001_Color_2k.jpg",
+  "BSN-VSL-REC-055_ChromePolished001_NormalGL_2k.jpg",
+  "BSN-VSL-REC-055_ChromePolished001_Roughness_2k.jpg",
+  "BSN-VSL-REC-055_Porcelain001_Color_2k.jpg",
+  "BSN-VSL-REC-055_Porcelain001_NormalGL_2k.jpg",
+  "BSN-VSL-REC-055_Porcelain001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/bath_modern.py, basin_vessel_rect)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/sanitary/BSN/BSN-VSL-REC-055/BSN-VSL-REC-055.blend",
+  "glb": "library/sanitary/BSN/BSN-VSL-REC-055/BSN-VSL-REC-055.glb",
+  "web_glb": "library/sanitary/BSN/BSN-VSL-REC-055/BSN-VSL-REC-055_web.glb",
+  "plan_svg": "library/sanitary/BSN/BSN-VSL-REC-055/BSN-VSL-REC-055_plan.svg",
+  "ifc": "library/sanitary/BSN/BSN-VSL-REC-055/BSN-VSL-REC-055.ifc",
+  "thumb": "library/sanitary/BSN/BSN-VSL-REC-055/BSN-VSL-REC-055_thumb.png",
+  "textures": "library/sanitary/BSN/BSN-VSL-REC-055/textures/"
+ },
+ "build_log": [
+  "   0.1s geometry ok dims=[0.55, 0.38, 0.12] faces=2880 slots=['ceramic', 'metal']",
+  "   0.1s seat height None",
+  "   0.6s blend + full glb ok, textures=6",
+  "   2.3s plan svg ok",
+  "   2.5s ifc ok",
+  " 327.9s thumbnail ok",
+  " 328.7s web glb 0.29 MB, tex 1024px q82, tris 5408, draco=False"
+ ]
+}

@@ -4,7 +4,7 @@ Writes library/<section>/<TYPE>/<CODE>/:
   <CODE>.blend  <CODE>.glb  <CODE>_web.glb  <CODE>_plan.svg  <CODE>.ifc  <CODE>_thumb.png
   textures/  meta.json
 """
-import sys, os, json, time, math, shutil
+import sys, math, os, json, time, math, shutil
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path[:0] = [HERE, os.path.join(HERE, "procedural")]
 import bpy, numpy as np
@@ -262,8 +262,13 @@ step("ifc ok")
 # ------------------------------------------------------------------ thumbnail
 if not NO_THUMB:
     web.hide_render = True
-    studio.setup(ob)
+    TH = S.get("thumb", {})                      # optional: {"flip": true} shows a ceiling piece face-up; az_deg / el_deg
+    if TH.get("flip"):
+        ob.rotation_euler = (math.pi, 0, 0); ob.location = (0, 0, dims[2]); bpy.context.view_layer.update()
+    studio.setup(ob, az_deg=TH.get("az_deg", -30.0), el_deg=TH.get("el_deg", 18.0))
     studio.render(os.path.join(OUT, f"{CODE}_thumb.png"))
+    if TH.get("flip"):
+        ob.rotation_euler = (0, 0, 0); ob.location = (0, 0, 0); bpy.context.view_layer.update()
     for o in list(bpy.data.objects):
         if o not in (ob, web): bpy.data.objects.remove(o, do_unlink=True)
     web.hide_render = False

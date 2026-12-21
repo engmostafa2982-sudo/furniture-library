@@ -1,0 +1,52 @@
+{
+ "code": "WCF-BTW-MOD-058",
+ "dims_m": [
+  0.36,
+  0.58,
+  0.445
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "ceramic",
+  "seat",
+  "metal"
+ ],
+ "full_tris": 10936,
+ "web_tris": 10936,
+ "web_bytes": 470732,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "WCF-BTW-MOD-058_ChromePolished001_Color_2k.jpg",
+  "WCF-BTW-MOD-058_ChromePolished001_NormalGL_2k.jpg",
+  "WCF-BTW-MOD-058_ChromePolished001_Roughness_2k.jpg",
+  "WCF-BTW-MOD-058_Porcelain001_Color_2k.jpg",
+  "WCF-BTW-MOD-058_Porcelain001_NormalGL_2k.jpg",
+  "WCF-BTW-MOD-058_Porcelain001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/bath_modern.py, wc_floor_btw)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/sanitary/WCF/WCF-BTW-MOD-058/WCF-BTW-MOD-058.blend",
+  "glb": "library/sanitary/WCF/WCF-BTW-MOD-058/WCF-BTW-MOD-058.glb",
+  "web_glb": "library/sanitary/WCF/WCF-BTW-MOD-058/WCF-BTW-MOD-058_web.glb",
+  "plan_svg": "library/sanitary/WCF/WCF-BTW-MOD-058/WCF-BTW-MOD-058_plan.svg",
+  "ifc": "library/sanitary/WCF/WCF-BTW-MOD-058/WCF-BTW-MOD-058.ifc",
+  "thumb": "library/sanitary/WCF/WCF-BTW-MOD-058/WCF-BTW-MOD-058_thumb.png",
+  "textures": "library/sanitary/WCF/WCF-BTW-MOD-058/textures/"
+ },
+ "build_log": [
+  "   0.2s geometry ok dims=[0.36, 0.58, 0.445] faces=5684 slots=['ceramic', 'seat', 'metal']",
+  "   0.2s seat height None",
+  "   1.2s blend + full glb ok, textures=6",
+  "   4.6s plan svg ok",
+  "   4.8s ifc ok",
+  " 333.3s thumbnail ok",
+  " 334.4s web glb 0.47 MB, tex 1024px q82, tris 10936, draco=False"
+ ]
+}

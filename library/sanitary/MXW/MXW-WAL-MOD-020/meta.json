@@ -1,0 +1,47 @@
+{
+ "code": "MXW-WAL-MOD-020",
+ "dims_m": [
+  0.06,
+  0.208,
+  0.17
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "metal"
+ ],
+ "full_tris": 1900,
+ "web_tris": 1900,
+ "web_bytes": 332764,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "MXW-WAL-MOD-020_MatteBlackPVD001_Color_2k.jpg",
+  "MXW-WAL-MOD-020_MatteBlackPVD001_NormalGL_2k.jpg",
+  "MXW-WAL-MOD-020_MatteBlackPVD001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/bath_modern.py, mixer_wall_spout)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/sanitary/MXW/MXW-WAL-MOD-020/MXW-WAL-MOD-020.blend",
+  "glb": "library/sanitary/MXW/MXW-WAL-MOD-020/MXW-WAL-MOD-020.glb",
+  "web_glb": "library/sanitary/MXW/MXW-WAL-MOD-020/MXW-WAL-MOD-020_web.glb",
+  "plan_svg": "library/sanitary/MXW/MXW-WAL-MOD-020/MXW-WAL-MOD-020_plan.svg",
+  "ifc": "library/sanitary/MXW/MXW-WAL-MOD-020/MXW-WAL-MOD-020.ifc",
+  "thumb": "library/sanitary/MXW/MXW-WAL-MOD-020/MXW-WAL-MOD-020_thumb.png",
+  "textures": "library/sanitary/MXW/MXW-WAL-MOD-020/textures/"
+ },
+ "build_log": [
+  "   0.1s geometry ok dims=[0.06, 0.208, 0.17] faces=794 slots=['metal']",
+  "   0.1s seat height None",
+  "   0.3s blend + full glb ok, textures=3",
+  "   0.9s plan svg ok",
+  "   1.1s ifc ok",
+  " 252.8s thumbnail ok",
+  " 252.9s web glb 0.33 MB, tex 1024px q82, tris 1900, draco=False"
+ ]
+}

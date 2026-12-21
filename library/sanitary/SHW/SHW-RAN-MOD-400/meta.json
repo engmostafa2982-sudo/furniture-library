@@ -1,0 +1,48 @@
+{
+ "code": "SHW-RAN-MOD-400",
+ "dims_m": [
+  0.4,
+  0.4,
+  0.158
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "metal",
+  "head"
+ ],
+ "full_tris": 852,
+ "web_tris": 852,
+ "web_bytes": 551932,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "SHW-RAN-MOD-400_SteelBrushed001_Color_2k.jpg",
+  "SHW-RAN-MOD-400_SteelBrushed001_NormalGL_2k.jpg",
+  "SHW-RAN-MOD-400_SteelBrushed001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/bath_modern.py, shower_rain_ceiling)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/sanitary/SHW/SHW-RAN-MOD-400/SHW-RAN-MOD-400.blend",
+  "glb": "library/sanitary/SHW/SHW-RAN-MOD-400/SHW-RAN-MOD-400.glb",
+  "web_glb": "library/sanitary/SHW/SHW-RAN-MOD-400/SHW-RAN-MOD-400_web.glb",
+  "plan_svg": "library/sanitary/SHW/SHW-RAN-MOD-400/SHW-RAN-MOD-400_plan.svg",
+  "ifc": "library/sanitary/SHW/SHW-RAN-MOD-400/SHW-RAN-MOD-400.ifc",
+  "thumb": "library/sanitary/SHW/SHW-RAN-MOD-400/SHW-RAN-MOD-400_thumb.png",
+  "textures": "library/sanitary/SHW/SHW-RAN-MOD-400/textures/"
+ },
+ "build_log": [
+  "   0.1s geometry ok dims=[0.4, 0.4, 0.158] faces=366 slots=['metal', 'head']",
+  "   0.1s seat height None",
+  "   0.3s blend + full glb ok, textures=3",
+  "   0.6s plan svg ok",
+  "   0.7s ifc ok",
+  "  51.9s thumbnail ok",
+  "  52.0s web glb 0.55 MB, tex 1024px q82, tris 852, draco=False"
+ ]
+}

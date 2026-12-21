@@ -121,6 +121,17 @@ RANGES = {"SOF": ((1.2, 3.8), (0.6, 1.8), (0.6, 1.1), (0.36, 0.50)),
           "WPN": ((0.60, 1.60), (0.02, 0.08), (2.20, 3.20), None),
           "FPL": ((1.00, 2.20), (0.15, 0.60), (0.90, 1.50), None),
           "PLR": ((0.20, 0.60), (0.03, 0.15), (2.20, 3.40), None),
+          "WCW": ((0.33, 0.42), (0.48, 0.62), (0.30, 0.45), None),      # wall-hung WC pan incl. seat and lid
+          "WCF": ((0.33, 0.42), (0.52, 0.72), (0.38, 0.50), None),
+          "BSN": ((0.30, 0.75), (0.30, 0.55), (0.10, 0.95), None),
+          "TUB": ((1.40, 1.90), (0.65, 0.95), (0.45, 0.70), None),
+          "STY": ((0.70, 1.80), (0.70, 1.20), (0.02, 0.06), None),
+          "SHS": ((0.60, 1.20), (0.70, 1.60), (1.90, 2.10), None),
+          "SHE": ((0.75, 1.40), (0.75, 1.40), (1.90, 2.10), None),
+          "VAN": ((0.55, 1.80), (0.38, 0.60), (0.40, 0.95), None),
+          "COL": ((0.30, 0.60), (0.25, 0.40), (1.20, 1.90), None),
+          "MRC": ((0.45, 1.40), (0.10, 0.20), (0.55, 0.90), None),
+          "TWR": ((0.40, 0.70), (0.08, 0.16), (0.70, 1.80), None),
           "CRN": ((2.30, 2.50), (0.05, 0.20), (0.05, 0.25), None),
           "SKR": ((2.30, 2.50), (0.01, 0.03), (0.08, 0.25), None),
           # batch 07: bohemian living
@@ -149,7 +160,7 @@ if TYPE in RANGES:
 ctr = (mn + mx) / 2
 check("origin_footprint_centre_on_floor", abs(ctr[0]) < 0.003 and abs(ctr[1]) < 0.003 and abs(mn[2]) < 0.002,
       f"centre_xy={np.round(ctr[:2],4)} min_z={mn[2]:.4f}")
-check("z_up_positive", mn[2] > -0.002 and mx[2] > (0.003 if TYPE in ("RUG", "TRN", "PAD", "PLM") else 0.02),  # rugs, plates and desk mats are flat
+check("z_up_positive", mn[2] > -0.002 and mx[2] > (0.003 if TYPE in ("RUG", "TRN", "PAD", "PLM", "DRN", "BMT") else 0.02),  # rugs, plates, desk mats, bath mats and drain grates are flat
       f"z range {mn[2]:.3f}..{mx[2]:.3f}")
 if TYPE in BACKED:
     top = v[v[:, 2] > mn[2] + 0.75 * (mx[2] - mn[2])]

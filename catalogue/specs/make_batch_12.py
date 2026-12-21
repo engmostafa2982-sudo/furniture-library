@@ -199,7 +199,7 @@ proc("WSC-DBL-CLS-040", "wall_light", "lighting", "CLS", "Two-arm brass wall sco
      "إضاءة جدارية، الأبعاد الكلية {dims}: قاعدة بيضاوية من النحاس المعتق، وذراعان ملتفتان بأكمام شموع عاجية ولمبتين LED شمعيتين E14 بقوة 4 واط و2700 كلفن تحت أغطية كتان صغيرة مستدقة؛ توصيل كهربائي ثابت، والمركز على ارتفاع 1.6 م تقريبًا من الأرض (1.45 م بجانب السرير).")
 proc("FLP-SWG-CLS-145", "floor_lamp", "lighting", "CLS", "Swing-arm brass reading floor lamp with marble base",
      "أباجورة أرضية للقراءة بذراع متحركة من النحاس وقاعدة رخام", "floor_lamp_swing", {},
-     {"base": STONE, "metal": [BRS], "shade": [WHT, LIN, OAT], "bulb": [BLB]}, {"base": WMB, "metal": BRS, "shade": WHT, "bulb": BLB}, MC, BR + ["living", "office"], "mid", 1650, C(),
+     {"base": STONE, "metal": [BRS], "shade": [WHT, LIN, OAT], "bulb": [BLB]}, {"base": WMB, "metal": BRS, "shade": WHT, "bulb": BLB}, MC, BR + ["living", "home_office"], "mid", 1650, C(),
      "Floor lamp, overall {dims}: round white-marble base, slim aged-brass stem and swing arm (turns 180 degrees) with a short drop to a tapered linen shade; E27 LED 9 W 2700 K, foot switch. Place beside the armchair or chaise for reading.",
      "أباجورة أرضية، الأبعاد الكلية {dims}: قاعدة دائرية من الرخام الأبيض، وساق نحيفة وذراع متحركة من النحاس المعتق (تدور 180 درجة) بنزول قصير إلى غطاء كتان مستدق؛ لمبة LED E27 بقوة 9 واط و2700 كلفن، مفتاح قدم. توضع بجانب الكرسي أو الشيزلونج للقراءة.")
 

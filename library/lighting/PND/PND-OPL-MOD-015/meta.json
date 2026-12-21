@@ -1,0 +1,55 @@
+{
+ "code": "PND-OPL-MOD-015",
+ "dims_m": [
+  0.15,
+  0.15,
+  0.78
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "metal",
+  "glass",
+  "bulb"
+ ],
+ "full_tris": 5340,
+ "web_tris": 5340,
+ "web_bytes": 245796,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "PND-OPL-MOD-015_BulbWarm001_Color_2k.jpg",
+  "PND-OPL-MOD-015_BulbWarm001_NormalGL_2k.jpg",
+  "PND-OPL-MOD-015_BulbWarm001_Roughness_2k.jpg",
+  "PND-OPL-MOD-015_ChromePolished001_Color_2k.jpg",
+  "PND-OPL-MOD-015_ChromePolished001_NormalGL_2k.jpg",
+  "PND-OPL-MOD-015_ChromePolished001_Roughness_2k.jpg",
+  "PND-OPL-MOD-015_GlassOpal001_Color_2k.jpg",
+  "PND-OPL-MOD-015_GlassOpal001_NormalGL_2k.jpg",
+  "PND-OPL-MOD-015_GlassOpal001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/bath_modern.py, pendant_opal)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/lighting/PND/PND-OPL-MOD-015/PND-OPL-MOD-015.blend",
+  "glb": "library/lighting/PND/PND-OPL-MOD-015/PND-OPL-MOD-015.glb",
+  "web_glb": "library/lighting/PND/PND-OPL-MOD-015/PND-OPL-MOD-015_web.glb",
+  "plan_svg": "library/lighting/PND/PND-OPL-MOD-015/PND-OPL-MOD-015_plan.svg",
+  "ifc": "library/lighting/PND/PND-OPL-MOD-015/PND-OPL-MOD-015.ifc",
+  "thumb": "library/lighting/PND/PND-OPL-MOD-015/PND-OPL-MOD-015_thumb.png",
+  "textures": "library/lighting/PND/PND-OPL-MOD-015/textures/"
+ },
+ "build_log": [
+  "   0.1s geometry ok dims=[0.15, 0.15, 0.78] faces=2862 slots=['metal', 'glass', 'bulb']",
+  "   0.1s seat height None",
+  "   0.3s blend + full glb ok, textures=9",
+  "   2.3s plan svg ok",
+  "   2.4s ifc ok",
+  " 226.4s thumbnail ok",
+  " 226.5s web glb 0.25 MB, tex 1024px q82, tris 5340, draco=False"
+ ]
+}

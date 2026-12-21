@@ -1,0 +1,51 @@
+{
+ "code": "BSN-MON-MOD-040",
+ "dims_m": [
+  0.4,
+  0.4,
+  0.85
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "ceramic",
+  "metal"
+ ],
+ "full_tris": 3104,
+ "web_tris": 3104,
+ "web_bytes": 537940,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "BSN-MON-MOD-040_ChromePolished001_Color_2k.jpg",
+  "BSN-MON-MOD-040_ChromePolished001_NormalGL_2k.jpg",
+  "BSN-MON-MOD-040_ChromePolished001_Roughness_2k.jpg",
+  "BSN-MON-MOD-040_SolidSurfaceWhite001_Color_2k.jpg",
+  "BSN-MON-MOD-040_SolidSurfaceWhite001_NormalGL_2k.jpg",
+  "BSN-MON-MOD-040_SolidSurfaceWhite001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/bath_modern.py, basin_monolith)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/sanitary/BSN/BSN-MON-MOD-040/BSN-MON-MOD-040.blend",
+  "glb": "library/sanitary/BSN/BSN-MON-MOD-040/BSN-MON-MOD-040.glb",
+  "web_glb": "library/sanitary/BSN/BSN-MON-MOD-040/BSN-MON-MOD-040_web.glb",
+  "plan_svg": "library/sanitary/BSN/BSN-MON-MOD-040/BSN-MON-MOD-040_plan.svg",
+  "ifc": "library/sanitary/BSN/BSN-MON-MOD-040/BSN-MON-MOD-040.ifc",
+  "thumb": "library/sanitary/BSN/BSN-MON-MOD-040/BSN-MON-MOD-040_thumb.png",
+  "textures": "library/sanitary/BSN/BSN-MON-MOD-040/textures/"
+ },
+ "build_log": [
+  "   0.1s geometry ok dims=[0.4, 0.4, 0.85] faces=1728 slots=['ceramic', 'metal']",
+  "   0.1s seat height None",
+  "   0.3s blend + full glb ok, textures=6",
+  "   1.4s plan svg ok",
+  "   1.6s ifc ok",
+  " 287.7s thumbnail ok",
+  " 287.8s web glb 0.54 MB, tex 1024px q82, tris 3104, draco=False"
+ ]
+}

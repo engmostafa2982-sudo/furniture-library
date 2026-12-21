@@ -1,0 +1,47 @@
+{
+ "code": "TWB-BAR-MOD-060",
+ "dims_m": [
+  0.604,
+  0.0735,
+  0.044
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "metal"
+ ],
+ "full_tris": 1804,
+ "web_tris": 1804,
+ "web_bytes": 125984,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "TWB-BAR-MOD-060_ChromePolished001_Color_2k.jpg",
+  "TWB-BAR-MOD-060_ChromePolished001_NormalGL_2k.jpg",
+  "TWB-BAR-MOD-060_ChromePolished001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/bath_modern.py, towel_bar)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/decor/TWB/TWB-BAR-MOD-060/TWB-BAR-MOD-060.blend",
+  "glb": "library/decor/TWB/TWB-BAR-MOD-060/TWB-BAR-MOD-060.glb",
+  "web_glb": "library/decor/TWB/TWB-BAR-MOD-060/TWB-BAR-MOD-060_web.glb",
+  "plan_svg": "library/decor/TWB/TWB-BAR-MOD-060/TWB-BAR-MOD-060_plan.svg",
+  "ifc": "library/decor/TWB/TWB-BAR-MOD-060/TWB-BAR-MOD-060.ifc",
+  "thumb": "library/decor/TWB/TWB-BAR-MOD-060/TWB-BAR-MOD-060_thumb.png",
+  "textures": "library/decor/TWB/TWB-BAR-MOD-060/textures/"
+ },
+ "build_log": [
+  "   0.1s geometry ok dims=[0.604, 0.0735, 0.044] faces=722 slots=['metal']",
+  "   0.1s seat height None",
+  "   0.2s blend + full glb ok, textures=3",
+  "   0.7s plan svg ok",
+  "   0.8s ifc ok",
+  " 210.8s thumbnail ok",
+  " 210.9s web glb 0.13 MB, tex 1024px q82, tris 1804, draco=False"
+ ]
+}

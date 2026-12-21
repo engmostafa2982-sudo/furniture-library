@@ -1,0 +1,55 @@
+{
+ "code": "MRC-LED-MOD-080",
+ "dims_m": [
+  0.8,
+  0.1499,
+  0.7004
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "body",
+  "glass",
+  "bulb"
+ ],
+ "full_tris": 752,
+ "web_tris": 752,
+ "web_bytes": 313772,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "MRC-LED-MOD-080_BulbWarm001_Color_2k.jpg",
+  "MRC-LED-MOD-080_BulbWarm001_NormalGL_2k.jpg",
+  "MRC-LED-MOD-080_BulbWarm001_Roughness_2k.jpg",
+  "MRC-LED-MOD-080_Mirror001_Color_2k.jpg",
+  "MRC-LED-MOD-080_Mirror001_NormalGL_2k.jpg",
+  "MRC-LED-MOD-080_Mirror001_Roughness_2k.jpg",
+  "MRC-LED-MOD-080_PaintWhite001_Color_2k.jpg",
+  "MRC-LED-MOD-080_PaintWhite001_NormalGL_2k.jpg",
+  "MRC-LED-MOD-080_PaintWhite001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/bath_modern.py, mirror_cabinet)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/MRC/MRC-LED-MOD-080/MRC-LED-MOD-080.blend",
+  "glb": "library/furniture/MRC/MRC-LED-MOD-080/MRC-LED-MOD-080.glb",
+  "web_glb": "library/furniture/MRC/MRC-LED-MOD-080/MRC-LED-MOD-080_web.glb",
+  "plan_svg": "library/furniture/MRC/MRC-LED-MOD-080/MRC-LED-MOD-080_plan.svg",
+  "ifc": "library/furniture/MRC/MRC-LED-MOD-080/MRC-LED-MOD-080.ifc",
+  "thumb": "library/furniture/MRC/MRC-LED-MOD-080/MRC-LED-MOD-080_thumb.png",
+  "textures": "library/furniture/MRC/MRC-LED-MOD-080/textures/"
+ },
+ "build_log": [
+  "   0.1s geometry ok dims=[0.8, 0.1499, 0.7004] faces=392 slots=['body', 'glass', 'bulb']",
+  "   0.1s seat height None",
+  "   0.3s blend + full glb ok, textures=9",
+  "   0.6s plan svg ok",
+  "   0.7s ifc ok",
+  " 349.4s thumbnail ok",
+  " 349.5s web glb 0.31 MB, tex 1024px q82, tris 752, draco=False"
+ ]
+}

@@ -74,13 +74,13 @@ proc("POF-BRD-CRV-050", "pouf", "furniture", "CRV", "Hand-braided jute pouf, 50 
      seats=1)
 proc("POF-MUD-STR-045", "pouf", "furniture", "STR", "Mud-cloth print cube pouf, 45 cm",
      "بوف مكعب بنقشة المَد كلوث (طين أفريقي)، 45 سم", "pouf_cube", {"S": 0.45, "H": 0.40},
-     {"fabric": [MUD] + UPH}, {"fabric": MUD}, BO, LIV + ["master_bedroom", "kids_bedroom"], "economy", 380, C(0.4),
+     {"fabric": [MUD] + UPH}, {"fabric": MUD}, BO, LIV + ["master_bedroom", "children_bedroom"], "economy", 380, C(0.4),
      "Cube pouf 450 x 450 x 400 mm: printed cotton canvas cover with a hand-drawn mud-cloth motif (charcoal on ecru), self-piped edges, firm foam fill, zipped removable cover.",
      "بوف مكعب 450 × 450 × 400 مم: كسوة قماش قطني مطبوع بنقشة المَد كلوث المرسومة يدويًا (فحمي على بيج)، حواف بارزة من نفس القماش، حشوة إسفنج متماسك، وكسوة بسحاب قابلة للفك.",
      seats=1, mod="bedroom")
 proc("CUS-FLR-STR-060", "floor_cushion", "textiles", "STR", "Tufted floor cushion, rust linen, 60 cm",
      "وسادة أرضية مزررة بقماش كتان صدئي، 60 سم", "floor_cushion", {"S": 0.6, "T": 0.16},
-     {"fabric": UPH}, {"fabric": RST}, BO + ["modern_arabic"], LIV + ["majlis", "kids_bedroom"], "economy", 260, C(0.3),
+     {"fabric": UPH}, {"fabric": RST}, BO + ["modern_arabic"], LIV + ["majlis", "children_bedroom"], "economy", 260, C(0.3),
      "Floor cushion 600 x 600 x 160 mm: rust washed-linen cover, button-tufted, polyester-fibre and foam fill, carry handle.",
      "وسادة أرضية 600 × 600 × 160 مم: كسوة كتان مغسول بلون صدئي، مزررة، حشوة ألياف بوليستر وإسفنج، ومقبض للحمل.",
      seats=1, mod="arabic")
@@ -157,7 +157,7 @@ proc("RUG-BNO-STR-230", "rug", "textiles", "STR", "Beni Ourain-style shaggy wool
      mod="bedroom")
 proc("RUG-JUT-CRV-120", "rug", "textiles", "CRV", "Round braided jute rug, 120 cm",
      "سجادة جوت مضفرة دائرية، 120 سم", "rug_round", {"Dm": 1.2, "t": 0.012},
-     {"fabric": [JTR]}, {"fabric": JTR}, BO + ["warm_contemporary", "scandinavian"], LIV + ["entrance", "kids_bedroom"], "economy", 420, C(),
+     {"fabric": [JTR]}, {"fabric": JTR}, BO + ["warm_contemporary", "scandinavian"], LIV + ["entrance", "children_bedroom"], "economy", 420, C(),
      "Round rug diameter 1200 mm, 12 mm: hand-braided natural jute stitched in a spiral; for layering over a larger rug or under a reading chair.",
      "سجادة دائرية بقطر 1200 مم وسماكة 12 مم: جوت طبيعي مضفر يدويًا مخيط بشكل حلزوني؛ للاستخدام فوق سجادة أكبر أو تحت كرسي القراءة.",
      mod="bedroom")
@@ -181,7 +181,7 @@ proc("THR-FRG-STR-050", "throw", "textiles", "STR", "Folded cotton throw with fr
 # ================================================================== DECOR
 proc("ART-MCR-STR-060", "wall_art", "decor", "STR", "Macramé wall hanging on oak dowel, 72 x 78",
      "معلقة جدارية مكرميه على عصا بلوط، 72 × 78", "macrame", {},
-     {"wood": WOOD, "rope": [COT, JUT]}, {"wood": OAK, "rope": COT}, BO, LIV + ["master_bedroom", "kids_bedroom"], "economy", 260, C(),
+     {"wood": WOOD, "rope": [COT, JUT]}, {"wood": OAK, "rope": COT}, BO, LIV + ["master_bedroom", "children_bedroom"], "economy", 260, C(),
      "Wall hanging 720 x 44 x 775 mm (dowel 720 mm, cords 600 mm wide): 5 mm natural cotton cord lark's-headed onto a solid-oak dowel, seven rows of square-knot net, V-cut fringe; hangs from one nail.",
      "معلقة جدارية 720 × 44 × 775 مم (العصا 720 مم والحبال بعرض 600 مم): حبل قطني طبيعي 5 مم معقود على عصا من البلوط الصلب، سبعة صفوف من شبكة العقد المربعة، وأطراف مقصوصة على شكل V؛ تُعلّق على مسمار واحد.")
 proc("ART-BSK-CRV-080", "wall_art", "decor", "CRV", "Set of three woven seagrass wall baskets",
@@ -191,7 +191,7 @@ proc("ART-BSK-CRV-080", "wall_art", "decor", "CRV", "Set of three woven seagrass
      "مجموعة جدارية بأبعاد حوالي 790 × 50 × 720 مم: ثلاثة أطباق من عشب البحر المنسوج يدويًا بأقطار 440 و340 و260 مم بحواف ملفوفة بالجوت وحلقات تعليق خلفية.")
 proc("ART-BOH-STR-050", "wall_art", "decor", "STR", "Abstract arches and sun print, oak floater frame, 50 x 70",
      "لوحة تجريدية بأقواس وشمس بإطار بلوط عائم، 50 × 70", "canvas_framed", {"W": 0.5, "H": 0.7},
-     {"panel": [BOH], "wood": WOOD}, {"panel": BOH, "wood": OAK}, BO + ["warm_contemporary"], LIV + ["master_bedroom", "kids_bedroom"], "economy", 380, C(),
+     {"panel": [BOH], "wood": WOOD}, {"panel": BOH, "wood": OAK}, BO + ["warm_contemporary"], LIV + ["master_bedroom", "children_bedroom"], "economy", 380, C(),
      "Art print on stretched canvas 500 x 700 mm in a solid-oak floater frame (frame depth 45 mm): nested terracotta, ochre and sage arches under a rising sun; original artwork owned by the library.",
      "لوحة مطبوعة على قماش مشدود 500 × 700 مم في إطار عائم من البلوط الصلب (عمق 45 مم): أقواس متداخلة بألوان الطين والمغرة والمريمية تحت شمس مشرقة؛ تصميم أصلي مملوك للمكتبة.",
      mod="bedroom")
@@ -202,7 +202,7 @@ proc("MIR-SUN-CRV-090", "mirror", "decor", "CRV", "Rattan sunburst wall mirror, 
      "مرآة جدارية بقطر حوالي 890 مم وعمق 40 مم: مرآة دائرية 400 مم في حلقة ملفوفة بالروطان، 28 شعاعًا من الروطان بأطوال متناوبة على قرص خلفي، وحلقة تعليق.")
 proc("BSK-BLY-CRV-044", "basket", "decor", "CRV", "Pair of seagrass belly baskets with handles",
      "زوج سلال من عشب البحر بأيدٍ جانبية", "baskets_belly", {},
-     {"rattan": WEAVE, "rope": [JUT, COT]}, {"rattan": SEA, "rope": JUT}, BO + ["scandinavian"], LIV + ["kids_bedroom", "master_bedroom"], "economy", 290, C(),
+     {"rattan": WEAVE, "rope": [JUT, COT]}, {"rattan": SEA, "rope": JUT}, BO + ["scandinavian"], LIV + ["children_bedroom", "master_bedroom"], "economy", 290, C(),
      "Two baskets diameter 440 / 340 mm, height 420 / 300 mm (set footprint about 885 x 465 mm): hand-woven seagrass with turned-down cuffs and jute rope handles; for throws, plants (with liner) or toys.",
      "سلتان بقطر 440 / 340 مم وارتفاع 420 / 300 مم (أثر المجموعة حوالي 885 × 465 مم): عشب بحري منسوج يدويًا بحواف مقلوبة وأيدٍ من حبل الجوت؛ للبطانيات أو النباتات (مع بطانة) أو الألعاب.")
 proc("VAS-TER-CRV-045", "vase", "decor", "CRV", "Set of three terracotta vessels",
@@ -212,7 +212,7 @@ proc("VAS-TER-CRV-045", "vase", "decor", "CRV", "Set of three terracotta vessels
      "ثلاث أوانٍ من الفخار غير المزجج: زجاجة 200 × 450 مم، جرة دائرية 260 × 260 مم، ومزهرية صغيرة 140 × 160 مم (أثر الطقم حوالي 590 × 280 مم)؛ مشمعة من الداخل، للنباتات المجففة.")
 proc("DEC-BED-STR-095", "decor_object", "decor", "STR", "Wooden bead garland with jute tassels, 95 cm",
      "عقد خرز خشبي بشراشيب جوت، 95 سم", "bead_garland", {},
-     {"wood": WOOD, "rope": [JUT, COT]}, {"wood": OAK, "rope": JUT}, BO + ["scandinavian"], LIV + ["kids_bedroom", "dining"], "economy", 85, C(),
+     {"wood": WOOD, "rope": [JUT, COT]}, {"wood": OAK, "rope": JUT}, BO + ["scandinavian"], LIV + ["children_bedroom", "dining"], "economy", 85, C(),
      "Garland about 900 x 220 mm as laid (cord length about 950 mm): about 40 natural wood beads 18-24 mm on jute cord, jute tassels at both ends; styled on a coffee table or tray.",
      "عقد بأبعاد حوالي 900 × 220 مم كما هو موضوع (طول الحبل حوالي 950 مم): حوالي 40 خرزة خشب طبيعي 18-24 مم على حبل جوت، مع شراشيب جوت في الطرفين؛ يُنسق على طاولة القهوة أو صينية.")
 proc("BWL-MNG-CRV-040", "bowl", "decor", "CRV", "Hand-turned mango-wood bowl, 40 cm",
@@ -247,11 +247,11 @@ ph("BEN-PNT-CLS-117", "bench", "furniture", "CLS", "Red-painted primitive bench 
    "Bench about 1165 x 497 x 889 mm (dimensions as modelled): solid wood bench with a back rail, scrolled sides and a lower shelf, worn barn-red paint; add seat cushions.",
    "بنش بأبعاد حوالي 1165 × 497 × 889 مم (حسب النموذج): خشب صلب بظهر وجوانب ملفوفة ورف سفلي، بطلاء أحمر ريفي باهت؛ يُضاف له وسائد للجلوس.")
 ph("STL-PNT-CLS-038", "stool", "furniture", "CLS", "Distressed painted wooden stool, 58 cm", "مقعد خشبي صغير بطلاء معتّق، 58 سم",
-   "painted_wooden_stool", single("wood"), {"wood": O}, BO, LIV + ["kids_bedroom", "entrance"], "economy", 450, C(0.3),
+   "painted_wooden_stool", single("wood"), {"wood": O}, BO, LIV + ["children_bedroom", "entrance"], "economy", 450, C(0.3),
    "Stool about 384 x 406 x 578 mm (dimensions as modelled): solid wood with stretchers, chipped grey-white paint over raw wood; also a plant stand.",
    "مقعد بأبعاد حوالي 384 × 406 × 578 مم (حسب النموذج): خشب صلب بعوارض، بطلاء رمادي أبيض متقشر فوق الخشب الخام؛ يصلح أيضًا حاملًا للنباتات.")
 ph("SHF-PNT-CLS-051", "wall_shelf", "furniture", "CLS", "Red-painted primitive wall shelf, 51 cm", "رف جداري ريفي مطلي بالأحمر، 51 سم",
-   "painted_wooden_shelves", single("wood"), {"wood": O}, BO, LIV + ["dining", "kids_bedroom"], "economy", 650, C(),
+   "painted_wooden_shelves", single("wood"), {"wood": O}, BO, LIV + ["dining", "children_bedroom"], "economy", 650, C(),
    "Wall shelf unit about 512 x 367 x 1125 mm (dimensions as modelled): solid wood with a tall shaped back and hanging hole, curved shelves and a lower bin, worn red paint; fix to the wall or stand on a console.",
    "وحدة رفوف جدارية بأبعاد حوالي 512 × 367 × 1125 مم (حسب النموذج): خشب صلب بظهر طويل مشكل وفتحة تعليق، رفوف منحنية وصندوق سفلي، بطلاء أحمر باهت؛ يُثبت على الحائط أو يوضع على كونسول.")
 ph("STB-LAC-CRV-060", "side_table", "furniture", "CRV", "Ming-style dark wood stool / side table, 60 cm", "مقعد بطراز مينغ من الخشب الداكن / طاولة جانبية، 60 سم",

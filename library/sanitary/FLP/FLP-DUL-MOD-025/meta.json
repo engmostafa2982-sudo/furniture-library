@@ -1,0 +1,48 @@
+{
+ "code": "FLP-DUL-MOD-025",
+ "dims_m": [
+  0.246,
+  0.0125,
+  0.165
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "metal",
+  "button"
+ ],
+ "full_tris": 564,
+ "web_tris": 564,
+ "web_bytes": 293112,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "FLP-DUL-MOD-025_MatteBlackPVD001_Color_2k.jpg",
+  "FLP-DUL-MOD-025_MatteBlackPVD001_NormalGL_2k.jpg",
+  "FLP-DUL-MOD-025_MatteBlackPVD001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/bath_modern.py, flush_plate)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/sanitary/FLP/FLP-DUL-MOD-025/FLP-DUL-MOD-025.blend",
+  "glb": "library/sanitary/FLP/FLP-DUL-MOD-025/FLP-DUL-MOD-025.glb",
+  "web_glb": "library/sanitary/FLP/FLP-DUL-MOD-025/FLP-DUL-MOD-025_web.glb",
+  "plan_svg": "library/sanitary/FLP/FLP-DUL-MOD-025/FLP-DUL-MOD-025_plan.svg",
+  "ifc": "library/sanitary/FLP/FLP-DUL-MOD-025/FLP-DUL-MOD-025.ifc",
+  "thumb": "library/sanitary/FLP/FLP-DUL-MOD-025/FLP-DUL-MOD-025_thumb.png",
+  "textures": "library/sanitary/FLP/FLP-DUL-MOD-025/textures/"
+ },
+ "build_log": [
+  "   0.1s geometry ok dims=[0.246, 0.0125, 0.165] faces=294 slots=['metal', 'button']",
+  "   0.1s seat height None",
+  "   0.3s blend + full glb ok, textures=3",
+  "   0.6s plan svg ok",
+  "   0.8s ifc ok",
+  " 277.6s thumbnail ok",
+  " 277.7s web glb 0.29 MB, tex 1024px q82, tris 564, draco=False"
+ ]
+}
