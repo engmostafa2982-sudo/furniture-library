@@ -45112,5 +45112,2836 @@
   "qa_failed_checks": [],
   "photoreal_review": "Recessed tiled niche with steel edge trims reads correctly.",
   "status": "approved"
+ },
+ {
+  "code": "WCW-SFT-WRM-052",
+  "type": "wc_wall_hung",
+  "section": "sanitary",
+  "form_family": "WRM",
+  "name_en": "Rimless wall-hung WC, soft-square form, 52 cm",
+  "name_ar": "مرحاض معلّق بدون حافة داخلية، شكل مربع بزوايا ناعمة، 52 سم",
+  "styles": [
+   "warm_contemporary",
+   "modern",
+   "modern_classic"
+  ],
+  "rooms": [
+   "bathroom"
+  ],
+  "width_m": 0.37,
+  "depth_m": 0.522,
+  "height_m": 0.395,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.6,
+   "back": 0.0,
+   "left": 0.2,
+   "right": 0.2
+  },
+  "parts": {
+   "ceramic": [
+    "MAT-CER-WHT-001",
+    "MAT-SLD-WHT-001",
+    "MAT-SLD-SND-001"
+   ],
+   "seat": [
+    "MAT-CER-WHT-001",
+    "MAT-SLD-SND-001"
+   ],
+   "metal": [
+    "MAT-MET-BBZ-001",
+    "MAT-MET-BRS-007",
+    "MAT-MET-MBK-001",
+    "MAT-MET-CHR-001",
+    "MAT-MET-SST-001"
+   ]
+  },
+  "default_materials": {
+   "ceramic": "MAT-CER-WHT-001",
+   "seat": "MAT-CER-WHT-001",
+   "metal": "MAT-MET-BBZ-001"
+  },
+  "price_tier": "mid",
+  "price_sar": 1900,
+  "price_estimated": true,
+  "spec_en": "Wall-hung WC pan, 370 x 520 x 395 mm: vitreous china, gloss white (also matte white or matte sand glaze), soft-square form, rimless bowl with direct flush, 520 mm projection; slim duroplast seat and lid with soft-close quick-release hinges in brushed bronze. For a concealed cistern frame (not included). Rim at 400 mm above the finished floor.",
+  "spec_ar": "حوض مرحاض معلّق، 370 x 520 x 395 mm: بورسلين صحي أبيض لامع (متوفر أيضًا أبيض مطفي ورملي مطفي)، شكل مربع بزوايا ناعمة، بدون حافة داخلية مع دفق مباشر، بروز 520 مم؛ مقعد وغطاء رفيعان من الديوروبلاست بمفصلات إغلاق هادئ وفك سريع بلون البرونز المصنفر. يعمل مع إطار سيفون مخفي (غير مشمول). ارتفاع الحافة 400 مم من الأرضية النهائية.",
+  "source": "Procedural (this library, tools/procedural/bath_warm.py, wc_wall_soft)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/sanitary/WCW/WCW-SFT-WRM-052/WCW-SFT-WRM-052.blend",
+   "glb": "library/sanitary/WCW/WCW-SFT-WRM-052/WCW-SFT-WRM-052.glb",
+   "web_glb": "library/sanitary/WCW/WCW-SFT-WRM-052/WCW-SFT-WRM-052_web.glb",
+   "plan_svg": "library/sanitary/WCW/WCW-SFT-WRM-052/WCW-SFT-WRM-052_plan.svg",
+   "ifc": "library/sanitary/WCW/WCW-SFT-WRM-052/WCW-SFT-WRM-052.ifc",
+   "thumb": "library/sanitary/WCW/WCW-SFT-WRM-052/WCW-SFT-WRM-052_thumb.png",
+   "textures": "library/sanitary/WCW/WCW-SFT-WRM-052/textures/"
+  },
+  "web_glb_bytes": 780784,
+  "tris_full": 10680,
+  "tris_web": 10680,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Soft-square rimless wall-hung pan with slim seat and lid and bronze hinges reads as a real product. Minor: the bowl is hidden by the closed lid; the cistern frame is BoQ only.",
+  "status": "approved"
+ },
+ {
+  "code": "FLP-RND-WRM-022",
+  "type": "flush_plate",
+  "section": "sanitary",
+  "form_family": "WRM",
+  "name_en": "Dual-flush plate with round buttons, brushed bronze",
+  "name_ar": "لوحة دفق مزدوج بأزرار دائرية، برونز مصنفر",
+  "styles": [
+   "warm_contemporary",
+   "modern",
+   "modern_classic"
+  ],
+  "rooms": [
+   "bathroom"
+  ],
+  "width_m": 0.22,
+  "depth_m": 0.011,
+  "height_m": 0.15,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.0,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "metal": [
+    "MAT-MET-BBZ-001",
+    "MAT-MET-BRS-007",
+    "MAT-MET-MBK-001",
+    "MAT-MET-CHR-001",
+    "MAT-MET-SST-001"
+   ],
+   "button": [
+    "MAT-MET-BBZ-001",
+    "MAT-MET-BRS-007",
+    "MAT-MET-MBK-001",
+    "MAT-MET-CHR-001",
+    "MAT-MET-SST-001"
+   ]
+  },
+  "default_materials": {
+   "metal": "MAT-MET-BBZ-001",
+   "button": "MAT-MET-BBZ-001"
+  },
+  "price_tier": "mid",
+  "price_sar": 520,
+  "price_estimated": true,
+  "spec_en": "Dual-flush actuator plate, 220 x 10 x 150 mm: metal plate with two round buttons (large full flush, small part flush, 6/3 L), brushed bronze PVD (also brass, matte black, chrome, brushed steel); for standard concealed cistern frames. Centred over the WC at about 1,000 to 1,100 mm above the floor.",
+  "spec_ar": "لوحة دفق مزدوج، 220 x 10 x 150 mm: لوحة معدنية بزرّين دائريين (كبير للدفق الكامل وصغير لنصف الدفق، 6/3 لتر)، برونز مصنفر PVD (متوفرة أيضًا نحاسي وأسود مطفي وكروم وستانلس مصنفر)؛ تناسب إطارات السيفون المخفي القياسية. تُركَّب في منتصف المرحاض على ارتفاع 1,000 إلى 1,100 مم تقريبًا.",
+  "source": "Procedural (this library, tools/procedural/bath_warm.py, flush_plate_round)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/sanitary/FLP/FLP-RND-WRM-022/FLP-RND-WRM-022.blend",
+   "glb": "library/sanitary/FLP/FLP-RND-WRM-022/FLP-RND-WRM-022.glb",
+   "web_glb": "library/sanitary/FLP/FLP-RND-WRM-022/FLP-RND-WRM-022_web.glb",
+   "plan_svg": "library/sanitary/FLP/FLP-RND-WRM-022/FLP-RND-WRM-022_plan.svg",
+   "ifc": "library/sanitary/FLP/FLP-RND-WRM-022/FLP-RND-WRM-022.ifc",
+   "thumb": "library/sanitary/FLP/FLP-RND-WRM-022/FLP-RND-WRM-022_thumb.png",
+   "textures": "library/sanitary/FLP/FLP-RND-WRM-022/textures/"
+  },
+  "web_glb_bytes": 443084,
+  "tris_full": 1716,
+  "tris_web": 1716,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Brushed-bronze plate with two round buttons reads as a real actuator plate.",
+  "status": "approved"
+ },
+ {
+  "code": "SPR-HND-WRM-030",
+  "type": "shattaf",
+  "section": "sanitary",
+  "form_family": "WRM",
+  "name_en": "Hand bidet sprayer (shattaf) with stop valve, brushed bronze",
+  "name_ar": "شطاف يدوي مع محبس، برونز مصنفر",
+  "styles": [
+   "warm_contemporary",
+   "modern",
+   "modern_classic",
+   "modern_arabic"
+  ],
+  "rooms": [
+   "bathroom"
+  ],
+  "width_m": 0.138,
+  "depth_m": 0.074,
+  "height_m": 0.302,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.0,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "metal": [
+    "MAT-MET-BBZ-001",
+    "MAT-MET-BRS-007",
+    "MAT-MET-MBK-001",
+    "MAT-MET-CHR-001",
+    "MAT-MET-SST-001"
+   ]
+  },
+  "default_materials": {
+   "metal": "MAT-MET-BBZ-001"
+  },
+  "price_tier": "economy",
+  "price_sar": 380,
+  "price_estimated": true,
+  "spec_en": "Bidet sprayer set (shattaf), 140 x 75 x 300 mm: brass angle stop valve with wall flange, 1.2 m double-lock hose, wall holder and brass spray head with trigger, brushed bronze PVD. Fix beside the WC at about 450 to 550 mm above the floor.",
+  "spec_ar": "طقم شطاف، 140 x 75 x 300 mm: محبس زاوية نحاسي بغطاء جداري، وخرطوم مزدوج القفل بطول 1.2 م، وحامل جداري، ورأس رش نحاسي بزناد، برونز مصنفر PVD. يُركَّب بجانب المرحاض على ارتفاع 450 إلى 550 مم تقريبًا.",
+  "source": "Procedural (this library, tools/procedural/bath_modern.py, shattaf)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/sanitary/SPR/SPR-HND-WRM-030/SPR-HND-WRM-030.blend",
+   "glb": "library/sanitary/SPR/SPR-HND-WRM-030/SPR-HND-WRM-030.glb",
+   "web_glb": "library/sanitary/SPR/SPR-HND-WRM-030/SPR-HND-WRM-030_web.glb",
+   "plan_svg": "library/sanitary/SPR/SPR-HND-WRM-030/SPR-HND-WRM-030_plan.svg",
+   "ifc": "library/sanitary/SPR/SPR-HND-WRM-030/SPR-HND-WRM-030.ifc",
+   "thumb": "library/sanitary/SPR/SPR-HND-WRM-030/SPR-HND-WRM-030_thumb.png",
+   "textures": "library/sanitary/SPR/SPR-HND-WRM-030/textures/"
+  },
+  "web_glb_bytes": 577196,
+  "tris_full": 5560,
+  "tris_web": 5560,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Stop valve, hose, holder and trigger handset read as a real shattaf in bronze.",
+  "status": "approved"
+ },
+ {
+  "code": "BSN-STN-TRV-045",
+  "type": "basin",
+  "section": "sanitary",
+  "form_family": "WRM",
+  "name_en": "Carved stone block countertop basin, travertine, 45 cm",
+  "name_ar": "مغسلة سطحية منحوتة من كتلة حجر، ترافرتين، 45 سم",
+  "styles": [
+   "warm_contemporary",
+   "modern_arabic",
+   "bohemian"
+  ],
+  "rooms": [
+   "bathroom"
+  ],
+  "width_m": 0.45,
+  "depth_m": 0.35,
+  "height_m": 0.15,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.6,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "stone": [
+    "MAT-STN-TRV-009",
+    "MAT-STN-MRB-014",
+    "MAT-STN-WHT-021",
+    "MAT-STN-BLK-016"
+   ],
+   "metal": [
+    "MAT-MET-BBZ-001",
+    "MAT-MET-BRS-007",
+    "MAT-MET-MBK-001",
+    "MAT-MET-CHR-001",
+    "MAT-MET-SST-001"
+   ]
+  },
+  "default_materials": {
+   "stone": "MAT-STN-TRV-009",
+   "metal": "MAT-MET-BBZ-001"
+  },
+  "price_tier": "premium",
+  "price_sar": 2400,
+  "price_estimated": true,
+  "spec_en": "Countertop basin, 450 x 350 x 150 mm: carved from one block of honed, filled travertine, square outside with a soft round bowl, no overflow; sealed for wet use, click-clack waste cap in brushed bronze. Natural stone: veining and tone vary piece to piece. For a vanity top drilled for a 40 mm waste; reseal yearly.",
+  "spec_ar": "مغسلة سطحية، 450 x 350 x 150 mm: منحوتة من كتلة واحدة من الترافرتين المصقول المعبأ، مربعة من الخارج بحوض دائري ناعم من الداخل، بدون فتحة فائض؛ معالجة بمادة عازلة للاستخدام الرطب، مع غطاء صرف كليك كلاك برونزي مصنفر. حجر طبيعي: تختلف العروق والدرجة من قطعة لأخرى. لسطح وحدة مثقوب لصرف 40 مم؛ تُعاد معالجتها بالعازل سنويًا.",
+  "source": "Procedural (this library, tools/procedural/bath_warm.py, basin_stone_block)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/sanitary/BSN/BSN-STN-TRV-045/BSN-STN-TRV-045.blend",
+   "glb": "library/sanitary/BSN/BSN-STN-TRV-045/BSN-STN-TRV-045.glb",
+   "web_glb": "library/sanitary/BSN/BSN-STN-TRV-045/BSN-STN-TRV-045_web.glb",
+   "plan_svg": "library/sanitary/BSN/BSN-STN-TRV-045/BSN-STN-TRV-045_plan.svg",
+   "ifc": "library/sanitary/BSN/BSN-STN-TRV-045/BSN-STN-TRV-045.ifc",
+   "thumb": "library/sanitary/BSN/BSN-STN-TRV-045/BSN-STN-TRV-045_thumb.png",
+   "textures": "library/sanitary/BSN/BSN-STN-TRV-045/textures/"
+  },
+  "web_glb_bytes": 716144,
+  "tris_full": 5152,
+  "tris_web": 5152,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Square travertine block with a soft carved bowl and horizontal veining reads convincingly as a stone basin.",
+  "status": "approved"
+ },
+ {
+  "code": "BSN-VSL-OVL-050",
+  "type": "basin",
+  "section": "sanitary",
+  "form_family": "WRM",
+  "name_en": "Oval countertop (vessel) basin, matte sand stone resin, 50 cm",
+  "name_ar": "مغسلة سطحية بيضاوية، ريزن حجري رملي مطفي، 50 سم",
+  "styles": [
+   "warm_contemporary",
+   "modern",
+   "scandinavian"
+  ],
+  "rooms": [
+   "bathroom"
+  ],
+  "width_m": 0.5,
+  "depth_m": 0.36,
+  "height_m": 0.14,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.6,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "ceramic": [
+    "MAT-SLD-SND-001",
+    "MAT-SLD-WHT-001",
+    "MAT-CER-WHT-001"
+   ],
+   "metal": [
+    "MAT-MET-BBZ-001",
+    "MAT-MET-BRS-007",
+    "MAT-MET-MBK-001",
+    "MAT-MET-CHR-001",
+    "MAT-MET-SST-001"
+   ]
+  },
+  "default_materials": {
+   "ceramic": "MAT-SLD-SND-001",
+   "metal": "MAT-MET-BBZ-001"
+  },
+  "price_tier": "mid",
+  "price_sar": 950,
+  "price_estimated": true,
+  "spec_en": "Countertop basin, 500 x 360 x 140 mm: cast stone resin (mineral composite), matte warm sand, 8 mm walls, no overflow; click-clack waste cap in brushed bronze. Repairable by light sanding. For a vanity top drilled for a 40 mm waste.",
+  "spec_ar": "مغسلة سطحية، 500 x 360 x 140 mm: ريزن حجري مصبوب (مركب معدني)، رملي دافئ مطفي، بسماكة جدار 8 مم، بدون فتحة فائض؛ مع غطاء صرف كليك كلاك برونزي مصنفر. يمكن إصلاح خدوشها بصنفرة خفيفة. لسطح وحدة مثقوب لصرف 40 مم.",
+  "source": "Procedural (this library, tools/procedural/bath_warm.py, basin_vessel_oval)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/sanitary/BSN/BSN-VSL-OVL-050/BSN-VSL-OVL-050.blend",
+   "glb": "library/sanitary/BSN/BSN-VSL-OVL-050/BSN-VSL-OVL-050.glb",
+   "web_glb": "library/sanitary/BSN/BSN-VSL-OVL-050/BSN-VSL-OVL-050_web.glb",
+   "plan_svg": "library/sanitary/BSN/BSN-VSL-OVL-050/BSN-VSL-OVL-050_plan.svg",
+   "ifc": "library/sanitary/BSN/BSN-VSL-OVL-050/BSN-VSL-OVL-050.ifc",
+   "thumb": "library/sanitary/BSN/BSN-VSL-OVL-050/BSN-VSL-OVL-050_thumb.png",
+   "textures": "library/sanitary/BSN/BSN-VSL-OVL-050/textures/"
+  },
+  "web_glb_bytes": 918524,
+  "tris_full": 5664,
+  "tris_web": 5664,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Thin-walled oval vessel in matte sand stone resin reads correctly.",
+  "status": "approved"
+ },
+ {
+  "code": "TUB-FST-SFT-165",
+  "type": "bath",
+  "section": "sanitary",
+  "form_family": "WRM",
+  "name_en": "Freestanding soft-rectangular bath, matte sand stone resin, 165 cm",
+  "name_ar": "بانيو قائم بذاته مستطيل بزوايا ناعمة، ريزن حجري رملي مطفي، 165 سم",
+  "styles": [
+   "warm_contemporary",
+   "modern"
+  ],
+  "rooms": [
+   "bathroom"
+  ],
+  "width_m": 1.65,
+  "depth_m": 0.75,
+  "height_m": 0.56,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.7,
+   "back": 0.0,
+   "left": 0.3,
+   "right": 0.3
+  },
+  "parts": {
+   "ceramic": [
+    "MAT-SLD-SND-001",
+    "MAT-SLD-WHT-001"
+   ],
+   "metal": [
+    "MAT-MET-BBZ-001",
+    "MAT-MET-BRS-007",
+    "MAT-MET-MBK-001",
+    "MAT-MET-CHR-001",
+    "MAT-MET-SST-001"
+   ]
+  },
+  "default_materials": {
+   "ceramic": "MAT-SLD-SND-001",
+   "metal": "MAT-MET-BBZ-001"
+  },
+  "price_tier": "luxury",
+  "price_sar": 11500,
+  "price_estimated": true,
+  "spec_en": "Freestanding bath, 1650 x 750 x 560 mm: cast stone resin, matte warm sand, soft-rectangular form with a 25 mm flat rim, about 230 L to the overflow; centre click-clack waste in brushed bronze, concealed overflow, levelling feet. Needs a floor-standing filler or wall spout and a floor waste set out at the bath centre.",
+  "spec_ar": "بانيو قائم بذاته، 1650 x 750 x 560 mm: ريزن حجري مصبوب، رملي دافئ مطفي، شكل مستطيل بزوايا ناعمة وحافة مسطحة 25 مم، سعة 230 لترًا تقريبًا حتى الفائض؛ صرف كليك كلاك في المنتصف برونزي مصنفر، وفائض مخفي، وأرجل ضبط. يحتاج خلاط أرضي أو مصب جداري وصرف أرضي في منتصف البانيو.",
+  "source": "Procedural (this library, tools/procedural/bath_warm.py, bath_soft_rect)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/sanitary/TUB/TUB-FST-SFT-165/TUB-FST-SFT-165.blend",
+   "glb": "library/sanitary/TUB/TUB-FST-SFT-165/TUB-FST-SFT-165.glb",
+   "web_glb": "library/sanitary/TUB/TUB-FST-SFT-165/TUB-FST-SFT-165_web.glb",
+   "plan_svg": "library/sanitary/TUB/TUB-FST-SFT-165/TUB-FST-SFT-165_plan.svg",
+   "ifc": "library/sanitary/TUB/TUB-FST-SFT-165/TUB-FST-SFT-165.ifc",
+   "thumb": "library/sanitary/TUB/TUB-FST-SFT-165/TUB-FST-SFT-165_thumb.png",
+   "textures": "library/sanitary/TUB/TUB-FST-SFT-165/textures/"
+  },
+  "web_glb_bytes": 962824,
+  "tris_full": 7328,
+  "tris_web": 7328,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Soft-rectangular freestanding bath with flat rim reads convincingly. No water modelled.",
+  "status": "approved"
+ },
+ {
+  "code": "TUB-FST-OVL-150",
+  "type": "bath",
+  "section": "sanitary",
+  "form_family": "WRM",
+  "name_en": "Compact freestanding oval bath, matte sand stone resin, 150 cm",
+  "name_ar": "بانيو قائم بذاته بيضاوي مدمج، ريزن حجري رملي مطفي، 150 سم",
+  "styles": [
+   "warm_contemporary",
+   "modern",
+   "modern_classic"
+  ],
+  "rooms": [
+   "bathroom"
+  ],
+  "width_m": 1.5,
+  "depth_m": 0.72,
+  "height_m": 0.56,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.7,
+   "back": 0.0,
+   "left": 0.3,
+   "right": 0.3
+  },
+  "parts": {
+   "ceramic": [
+    "MAT-SLD-SND-001",
+    "MAT-SLD-WHT-001"
+   ],
+   "metal": [
+    "MAT-MET-BBZ-001",
+    "MAT-MET-BRS-007",
+    "MAT-MET-MBK-001",
+    "MAT-MET-CHR-001",
+    "MAT-MET-SST-001"
+   ]
+  },
+  "default_materials": {
+   "ceramic": "MAT-SLD-SND-001",
+   "metal": "MAT-MET-BBZ-001"
+  },
+  "price_tier": "premium",
+  "price_sar": 7900,
+  "price_estimated": true,
+  "spec_en": "Freestanding bath for smaller rooms, 1500 x 720 x 560 mm: cast stone resin, matte warm sand, double-ended oval with a 20 mm rim, about 180 L to the overflow; centre click-clack waste in brushed bronze. Needs a floor-standing filler or wall spout.",
+  "spec_ar": "بانيو قائم بذاته للمساحات الأصغر، 1500 x 720 x 560 mm: ريزن حجري مصبوب، رملي دافئ مطفي، بيضاوي بطرفين متماثلين وحافة 20 مم، سعة 180 لترًا تقريبًا حتى الفائض؛ صرف كليك كلاك في المنتصف برونزي مصنفر. يحتاج خلاط أرضي أو مصب جداري.",
+  "source": "Procedural (this library, tools/procedural/bath_modern.py, bath_freestanding)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/sanitary/TUB/TUB-FST-OVL-150/TUB-FST-OVL-150.blend",
+   "glb": "library/sanitary/TUB/TUB-FST-OVL-150/TUB-FST-OVL-150.glb",
+   "web_glb": "library/sanitary/TUB/TUB-FST-OVL-150/TUB-FST-OVL-150_web.glb",
+   "plan_svg": "library/sanitary/TUB/TUB-FST-OVL-150/TUB-FST-OVL-150_plan.svg",
+   "ifc": "library/sanitary/TUB/TUB-FST-OVL-150/TUB-FST-OVL-150.ifc",
+   "thumb": "library/sanitary/TUB/TUB-FST-OVL-150/TUB-FST-OVL-150_thumb.png",
+   "textures": "library/sanitary/TUB/TUB-FST-OVL-150/textures/"
+  },
+  "web_glb_bytes": 979464,
+  "tris_full": 7968,
+  "tris_web": 7968,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Compact double-ended oval bath reads correctly.",
+  "status": "approved"
+ },
+ {
+  "code": "STY-SND-WRM-140",
+  "type": "shower_tray",
+  "section": "sanitary",
+  "form_family": "WRM",
+  "name_en": "Low-profile shower tray, warm sand stone resin, 140 x 90",
+  "name_ar": "قاعدة دش منخفضة، ريزن حجري رملي دافئ، 140 × 90",
+  "styles": [
+   "warm_contemporary",
+   "modern"
+  ],
+  "rooms": [
+   "bathroom"
+  ],
+  "width_m": 1.4,
+  "depth_m": 0.9,
+  "height_m": 0.033,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.6,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "body": [
+    "MAT-SLD-SND-001",
+    "MAT-SLD-WHT-001",
+    "MAT-SLD-SLT-001"
+   ],
+   "metal": [
+    "MAT-MET-BBZ-001",
+    "MAT-MET-BRS-007",
+    "MAT-MET-MBK-001",
+    "MAT-MET-CHR-001",
+    "MAT-MET-SST-001"
+   ]
+  },
+  "default_materials": {
+   "body": "MAT-SLD-SND-001",
+   "metal": "MAT-MET-BBZ-001"
+  },
+  "price_tier": "mid",
+  "price_sar": 2100,
+  "price_estimated": true,
+  "spec_en": "Shower tray, 1400 x 900 x 35 mm: cast stone resin, matte warm sand with a fine stone texture, 30 mm low profile, anti-slip class C; linear grate across the back in brushed bronze. Cut-to-size on site; set flush with the floor on a levelled screed.",
+  "spec_ar": "قاعدة دش، 1400 x 900 x 35 mm: ريزن حجري مصبوب، رملي دافئ مطفي بملمس حجري ناعم، ارتفاع منخفض 30 مم، مانعة للانزلاق فئة C؛ شبكة صرف طولية في الخلف برونزية مصنفرة. يمكن قصها بالمقاس في الموقع؛ تُركَّب مستوية مع الأرضية على طبقة تسوية.",
+  "source": "Procedural (this library, tools/procedural/bath_modern.py, shower_tray)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/sanitary/STY/STY-SND-WRM-140/STY-SND-WRM-140.blend",
+   "glb": "library/sanitary/STY/STY-SND-WRM-140/STY-SND-WRM-140.glb",
+   "web_glb": "library/sanitary/STY/STY-SND-WRM-140/STY-SND-WRM-140_web.glb",
+   "plan_svg": "library/sanitary/STY/STY-SND-WRM-140/STY-SND-WRM-140_plan.svg",
+   "ifc": "library/sanitary/STY/STY-SND-WRM-140/STY-SND-WRM-140.ifc",
+   "thumb": "library/sanitary/STY/STY-SND-WRM-140/STY-SND-WRM-140_thumb.png",
+   "textures": "library/sanitary/STY/STY-SND-WRM-140/textures/"
+  },
+  "web_glb_bytes": 854988,
+  "tris_full": 2100,
+  "tris_web": 2100,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Low sand stone-resin tray with bronze linear grate reads as a real product. Minor: the stone texture shows soft cloudy patches.",
+  "status": "approved"
+ },
+ {
+  "code": "SHS-FLT-WRM-120",
+  "type": "shower_screen",
+  "section": "sanitary",
+  "form_family": "WRM",
+  "name_en": "Walk-in shower screen, 8 mm fluted glass, brushed bronze, 120 cm",
+  "name_ar": "حاجز دش مفتوح، زجاج مضلّع 8 مم، برونز مصنفر، 120 سم",
+  "styles": [
+   "warm_contemporary",
+   "modern",
+   "modern_classic"
+  ],
+  "rooms": [
+   "bathroom"
+  ],
+  "width_m": 0.915,
+  "depth_m": 1.2,
+  "height_m": 2.0,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.0,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "glass": [
+    "MAT-GLS-FLT-001",
+    "MAT-GLS-CLR-001",
+    "MAT-GLS-BRZ-001"
+   ],
+   "metal": [
+    "MAT-MET-BBZ-001",
+    "MAT-MET-BRS-007",
+    "MAT-MET-MBK-001",
+    "MAT-MET-CHR-001",
+    "MAT-MET-SST-001"
+   ]
+  },
+  "default_materials": {
+   "glass": "MAT-GLS-FLT-001",
+   "metal": "MAT-MET-BBZ-001"
+  },
+  "price_tier": "premium",
+  "price_sar": 3400,
+  "price_estimated": true,
+  "spec_en": "Walk-in screen, 915 x 1200 x 2000 mm: 8 mm toughened reeded (fluted) glass with 10 mm flutes and easy-clean coating, wall U-channel, stabiliser bar to the side wall and floor sill, all in brushed bronze. Fluted glass blurs the view while letting light through.",
+  "spec_ar": "حاجز دش مفتوح، 915 x 1200 x 2000 mm: زجاج مقسّى مضلّع 8 مم بأضلاع 10 مم مع طبقة سهلة التنظيف، وقناة جدارية، وذراع تثبيت إلى الجدار الجانبي، وعتبة أرضية، جميعها برونزية مصنفرة. الزجاج المضلّع يحجب الرؤية جزئيًا ويسمح بمرور الضوء.",
+  "source": "Procedural (this library, tools/procedural/bath_modern.py, shower_walk_in)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/sanitary/SHS/SHS-FLT-WRM-120/SHS-FLT-WRM-120.blend",
+   "glb": "library/sanitary/SHS/SHS-FLT-WRM-120/SHS-FLT-WRM-120.glb",
+   "web_glb": "library/sanitary/SHS/SHS-FLT-WRM-120/SHS-FLT-WRM-120_web.glb",
+   "plan_svg": "library/sanitary/SHS/SHS-FLT-WRM-120/SHS-FLT-WRM-120_plan.svg",
+   "ifc": "library/sanitary/SHS/SHS-FLT-WRM-120/SHS-FLT-WRM-120.ifc",
+   "thumb": "library/sanitary/SHS/SHS-FLT-WRM-120/SHS-FLT-WRM-120_thumb.png",
+   "textures": "library/sanitary/SHS/SHS-FLT-WRM-120/textures/"
+  },
+  "web_glb_bytes": 641480,
+  "tris_full": 936,
+  "tris_web": 936,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Fluted glass panel with bronze channel and stabiliser bar reads as reeded glass. Minor: the flutes are a normal map, not geometry, so the edge of the glass is smooth.",
+  "status": "approved"
+ },
+ {
+  "code": "SHD-PIV-WRM-090",
+  "type": "shower_door",
+  "section": "sanitary",
+  "form_family": "WRM",
+  "name_en": "Framed pivot shower door for an alcove, brushed bronze, 90 cm",
+  "name_ar": "باب دش محوري بإطار لفتحة بين جدارين، برونز مصنفر، 90 سم",
+  "styles": [
+   "warm_contemporary",
+   "modern_classic",
+   "modern"
+  ],
+  "rooms": [
+   "bathroom"
+  ],
+  "width_m": 0.9,
+  "depth_m": 0.085,
+  "height_m": 2.0,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.7,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "glass": [
+    "MAT-GLS-CLR-001",
+    "MAT-GLS-FLT-001",
+    "MAT-GLS-BRZ-001"
+   ],
+   "metal": [
+    "MAT-MET-BBZ-001",
+    "MAT-MET-BRS-007",
+    "MAT-MET-MBK-001",
+    "MAT-MET-CHR-001",
+    "MAT-MET-SST-001"
+   ]
+  },
+  "default_materials": {
+   "glass": "MAT-GLS-CLR-001",
+   "metal": "MAT-MET-BBZ-001"
+  },
+  "price_tier": "premium",
+  "price_sar": 4600,
+  "price_estimated": true,
+  "spec_en": "Pivot shower door, 900 x 85 x 2000 mm: 6 to 8 mm clear toughened glass in a slim 22 mm metal frame with one transom bar, wall profiles both sides (adjustable 880 to 910 mm), top and bottom pivots set in from the hinge side so it opens both ways, vertical bar handle; brushed bronze. For an alcove at least 2.0 m high.",
+  "spec_ar": "باب دش محوري، 900 x 85 x 2000 mm: زجاج مقسّى شفاف 6 إلى 8 مم في إطار معدني رفيع 22 مم مع قاطع أفقي واحد، وقطاعات جدارية على الجانبين (قابلة للضبط من 880 إلى 910 مم)، ومحاور علوية وسفلية بعيدة عن جانب المفصل ليفتح في الاتجاهين، ومقبض رأسي؛ برونز مصنفر. لفتحة بين جدارين بارتفاع لا يقل عن 2.0 م.",
+  "source": "Procedural (this library, tools/procedural/bath_warm.py, shower_pivot_door)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/sanitary/SHD/SHD-PIV-WRM-090/SHD-PIV-WRM-090.blend",
+   "glb": "library/sanitary/SHD/SHD-PIV-WRM-090/SHD-PIV-WRM-090.glb",
+   "web_glb": "library/sanitary/SHD/SHD-PIV-WRM-090/SHD-PIV-WRM-090_web.glb",
+   "plan_svg": "library/sanitary/SHD/SHD-PIV-WRM-090/SHD-PIV-WRM-090_plan.svg",
+   "ifc": "library/sanitary/SHD/SHD-PIV-WRM-090/SHD-PIV-WRM-090.ifc",
+   "thumb": "library/sanitary/SHD/SHD-PIV-WRM-090/SHD-PIV-WRM-090_thumb.png",
+   "textures": "library/sanitary/SHD/SHD-PIV-WRM-090/textures/"
+  },
+  "web_glb_bytes": 474280,
+  "tris_full": 1888,
+  "tris_web": 1888,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Slim bronze-framed pivot door with transom, wall profiles, pivots and bar handle reads correctly.",
+  "status": "approved"
+ },
+ {
+  "code": "MXB-TAL-WRM-028",
+  "type": "basin_mixer",
+  "section": "sanitary",
+  "form_family": "WRM",
+  "name_en": "Tall single-lever basin mixer for vessel basins, brushed bronze",
+  "name_ar": "خلاط مغسلة مرتفع بذراع واحد للمغاسل السطحية، برونز مصنفر",
+  "styles": [
+   "warm_contemporary",
+   "modern",
+   "modern_classic"
+  ],
+  "rooms": [
+   "bathroom"
+  ],
+  "width_m": 0.05,
+  "depth_m": 0.223,
+  "height_m": 0.28,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.0,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "metal": [
+    "MAT-MET-BBZ-001",
+    "MAT-MET-BRS-007",
+    "MAT-MET-MBK-001",
+    "MAT-MET-CHR-001",
+    "MAT-MET-SST-001"
+   ]
+  },
+  "default_materials": {
+   "metal": "MAT-MET-BBZ-001"
+  },
+  "price_tier": "mid",
+  "price_sar": 1450,
+  "price_estimated": true,
+  "spec_en": "Tall basin mixer, 50 x 225 x 280 mm: solid brass, brushed bronze PVD, 35 mm ceramic cartridge, 5 L/min aerator, curved spout; one-hole deck mounting with flexible tails. Pairs with vessel basins about 140 to 150 mm tall.",
+  "spec_ar": "خلاط مغسلة مرتفع، 50 x 225 x 280 mm: نحاس مصمت، برونز مصنفر PVD، خرطوشة سيراميك 35 مم، ومهوية 5 لتر/دقيقة، ومصب منحنٍ؛ تركيب على السطح بفتحة واحدة مع خراطيم مرنة. يناسب المغاسل السطحية بارتفاع 140 إلى 150 مم تقريبًا.",
+  "source": "Procedural (this library, tools/procedural/bath_modern.py, mixer_basin_tall)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/sanitary/MXB/MXB-TAL-WRM-028/MXB-TAL-WRM-028.blend",
+   "glb": "library/sanitary/MXB/MXB-TAL-WRM-028/MXB-TAL-WRM-028.glb",
+   "web_glb": "library/sanitary/MXB/MXB-TAL-WRM-028/MXB-TAL-WRM-028_web.glb",
+   "plan_svg": "library/sanitary/MXB/MXB-TAL-WRM-028/MXB-TAL-WRM-028_plan.svg",
+   "ifc": "library/sanitary/MXB/MXB-TAL-WRM-028/MXB-TAL-WRM-028.ifc",
+   "thumb": "library/sanitary/MXB/MXB-TAL-WRM-028/MXB-TAL-WRM-028_thumb.png",
+   "textures": "library/sanitary/MXB/MXB-TAL-WRM-028/textures/"
+  },
+  "web_glb_bytes": 428820,
+  "tris_full": 1332,
+  "tris_web": 1332,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Tall brushed-bronze single-lever mixer reads as a real product.",
+  "status": "approved"
+ },
+ {
+  "code": "MXW-CRS-WRM-020",
+  "type": "basin_mixer",
+  "section": "sanitary",
+  "form_family": "WRM",
+  "name_en": "Wall-mounted three-hole basin mixer, cross handles, brushed bronze",
+  "name_ar": "خلاط مغسلة جداري بثلاث فتحات ومقابض متقاطعة، برونز مصنفر",
+  "styles": [
+   "warm_contemporary",
+   "modern_classic",
+   "modern_arabic"
+  ],
+  "rooms": [
+   "bathroom"
+  ],
+  "width_m": 0.258,
+  "depth_m": 0.201,
+  "height_m": 0.084,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.0,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "metal": [
+    "MAT-MET-BBZ-001",
+    "MAT-MET-BRS-007",
+    "MAT-MET-MBK-001",
+    "MAT-MET-CHR-001",
+    "MAT-MET-SST-001"
+   ]
+  },
+  "default_materials": {
+   "metal": "MAT-MET-BBZ-001"
+  },
+  "price_tier": "premium",
+  "price_sar": 1900,
+  "price_estimated": true,
+  "spec_en": "Wall-mounted basin mixer, 260 x 200 x 85 mm: centre spout (190 mm reach) between two quarter-turn cross-handle valves on round plates, 200 mm centres; solid brass, brushed bronze PVD. Concealed valve bodies set in the wall before tiling (included). Spout about 200 to 250 mm above the basin rim.",
+  "spec_ar": "خلاط مغسلة جداري، 260 x 200 x 85 mm: مصب في المنتصف (بروز 190 مم) بين محبسين بمقابض متقاطعة ربع لفة على أغطية دائرية، والمسافة بين المحاور 200 مم؛ نحاس مصمت، برونز مصنفر PVD. أجسام المحابس المخفية تُركَّب في الجدار قبل التبليط (مشمولة). المصب على ارتفاع 200 إلى 250 مم تقريبًا فوق حافة المغسلة.",
+  "source": "Procedural (this library, tools/procedural/bath_warm.py, mixer_wall_cross)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/sanitary/MXW/MXW-CRS-WRM-020/MXW-CRS-WRM-020.blend",
+   "glb": "library/sanitary/MXW/MXW-CRS-WRM-020/MXW-CRS-WRM-020.glb",
+   "web_glb": "library/sanitary/MXW/MXW-CRS-WRM-020/MXW-CRS-WRM-020_web.glb",
+   "plan_svg": "library/sanitary/MXW/MXW-CRS-WRM-020/MXW-CRS-WRM-020_plan.svg",
+   "ifc": "library/sanitary/MXW/MXW-CRS-WRM-020/MXW-CRS-WRM-020.ifc",
+   "thumb": "library/sanitary/MXW/MXW-CRS-WRM-020/MXW-CRS-WRM-020_thumb.png",
+   "textures": "library/sanitary/MXW/MXW-CRS-WRM-020/textures/"
+  },
+  "web_glb_bytes": 581948,
+  "tris_full": 5532,
+  "tris_web": 5532,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Three-hole wall mixer with cross handles and ball ends reads correctly. Minor: the concealed bodies are BoQ only.",
+  "status": "approved"
+ },
+ {
+  "code": "SHW-THM-WRM-250",
+  "type": "shower_system",
+  "section": "sanitary",
+  "form_family": "WRM",
+  "name_en": "Exposed thermostatic shower column, 250 mm head, brushed bronze",
+  "name_ar": "عمود دش ثرموستاتي ظاهر، رأس 250 مم، برونز مصنفر",
+  "styles": [
+   "warm_contemporary",
+   "modern",
+   "modern_classic"
+  ],
+  "rooms": [
+   "bathroom"
+  ],
+  "width_m": 0.39,
+  "depth_m": 0.485,
+  "height_m": 1.295,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.6,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "metal": [
+    "MAT-MET-BBZ-001",
+    "MAT-MET-BRS-007",
+    "MAT-MET-MBK-001",
+    "MAT-MET-CHR-001",
+    "MAT-MET-SST-001"
+   ],
+   "head": [
+    "MAT-MET-BBZ-001",
+    "MAT-MET-BRS-007",
+    "MAT-MET-MBK-001",
+    "MAT-MET-CHR-001",
+    "MAT-MET-SST-001"
+   ]
+  },
+  "default_materials": {
+   "metal": "MAT-MET-BBZ-001",
+   "head": "MAT-MET-BBZ-001"
+  },
+  "price_tier": "premium",
+  "price_sar": 3600,
+  "price_estimated": true,
+  "spec_en": "Exposed thermostatic shower column, 390 x 485 x 1295 mm: bar thermostat with 38 C safety stop and diverter, riser, swivel arm, 250 mm round overhead shower, hand shower on a slider with 1.5 m hose; brushed bronze PVD. Fits standard 150 mm wall supplies; bar at about 1,000 mm.",
+  "spec_ar": "عمود دش ثرموستاتي ظاهر، 390 x 485 x 1295 mm: خلاط ثرموستاتي أفقي بمانع أمان عند 38 درجة ومحوِّل، وعمود رأسي، وذراع دوّار، ودش علوي دائري 250 مم، ودش يدوي على منزلق مع خرطوم 1.5 م؛ برونز مصنفر PVD. يناسب وصلات الجدار القياسية 150 مم؛ الخلاط على ارتفاع 1,000 مم تقريبًا.",
+  "source": "Procedural (this library, tools/procedural/bath_modern.py, shower_thermo)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/sanitary/SHW/SHW-THM-WRM-250/SHW-THM-WRM-250.blend",
+   "glb": "library/sanitary/SHW/SHW-THM-WRM-250/SHW-THM-WRM-250.glb",
+   "web_glb": "library/sanitary/SHW/SHW-THM-WRM-250/SHW-THM-WRM-250_web.glb",
+   "plan_svg": "library/sanitary/SHW/SHW-THM-WRM-250/SHW-THM-WRM-250_plan.svg",
+   "ifc": "library/sanitary/SHW/SHW-THM-WRM-250/SHW-THM-WRM-250.ifc",
+   "thumb": "library/sanitary/SHW/SHW-THM-WRM-250/SHW-THM-WRM-250_thumb.png",
+   "textures": "library/sanitary/SHW/SHW-THM-WRM-250/textures/"
+  },
+  "web_glb_bytes": 671320,
+  "tris_full": 8300,
+  "tris_web": 8300,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Exposed thermostatic column with 250 mm head and hand shower on a slider reads correctly in bronze.",
+  "status": "approved"
+ },
+ {
+  "code": "SHW-CNC-WRM-300",
+  "type": "shower_system",
+  "section": "sanitary",
+  "form_family": "WRM",
+  "name_en": "Concealed thermostatic shower set, wall arm and 300 mm head, brushed bronze",
+  "name_ar": "طقم دش ثرموستاتي مخفي مع ذراع جداري ورأس 300 مم، برونز مصنفر",
+  "styles": [
+   "warm_contemporary",
+   "modern",
+   "modern_classic"
+  ],
+  "rooms": [
+   "bathroom"
+  ],
+  "width_m": 0.3,
+  "depth_m": 0.53,
+  "height_m": 1.167,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.6,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "metal": [
+    "MAT-MET-BBZ-001",
+    "MAT-MET-BRS-007",
+    "MAT-MET-MBK-001",
+    "MAT-MET-CHR-001",
+    "MAT-MET-SST-001"
+   ],
+   "head": [
+    "MAT-MET-BBZ-001",
+    "MAT-MET-BRS-007",
+    "MAT-MET-MBK-001",
+    "MAT-MET-CHR-001",
+    "MAT-MET-SST-001"
+   ]
+  },
+  "default_materials": {
+   "metal": "MAT-MET-BBZ-001",
+   "head": "MAT-MET-BBZ-001"
+  },
+  "price_tier": "premium",
+  "price_sar": 3900,
+  "price_estimated": true,
+  "spec_en": "Concealed shower set, 300 x 530 x 1165 mm: round trim plate with thermostat and flow knobs over a concealed thermostatic body (included, set before tiling), 400 mm wall arm and 300 mm round rain head; brushed bronze PVD. Plate at about 1,050 mm, head at about 2,100 mm.",
+  "spec_ar": "طقم دش مخفي، 300 x 530 x 1165 mm: غطاء دائري بمقبضي الحرارة والتدفق فوق جسم ثرموستاتي مخفي (مشمول، يُركَّب قبل التبليط)، وذراع جداري 400 مم، ورأس مطري دائري 300 مم؛ برونز مصنفر PVD. الغطاء على ارتفاع 1,050 مم تقريبًا والرأس على 2,100 مم تقريبًا.",
+  "source": "Procedural (this library, tools/procedural/bath_warm.py, shower_wall_arm)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/sanitary/SHW/SHW-CNC-WRM-300/SHW-CNC-WRM-300.blend",
+   "glb": "library/sanitary/SHW/SHW-CNC-WRM-300/SHW-CNC-WRM-300.glb",
+   "web_glb": "library/sanitary/SHW/SHW-CNC-WRM-300/SHW-CNC-WRM-300_web.glb",
+   "plan_svg": "library/sanitary/SHW/SHW-CNC-WRM-300/SHW-CNC-WRM-300_plan.svg",
+   "ifc": "library/sanitary/SHW/SHW-CNC-WRM-300/SHW-CNC-WRM-300.ifc",
+   "thumb": "library/sanitary/SHW/SHW-CNC-WRM-300/SHW-CNC-WRM-300_thumb.png",
+   "textures": "library/sanitary/SHW/SHW-CNC-WRM-300/textures/"
+  },
+  "web_glb_bytes": 526704,
+  "tris_full": 4200,
+  "tris_web": 4200,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Round trim plate with two knobs, wall arm and 300 mm head read as a real concealed shower set. The plate and head are one item at their true spacing.",
+  "status": "approved"
+ },
+ {
+  "code": "MXF-FST-WRM-095",
+  "type": "bath_filler",
+  "section": "sanitary",
+  "form_family": "WRM",
+  "name_en": "Floor-standing bath filler with hand shower, brushed bronze",
+  "name_ar": "خلاط بانيو أرضي مع دش يدوي، برونز مصنفر",
+  "styles": [
+   "warm_contemporary",
+   "modern",
+   "modern_classic"
+  ],
+  "rooms": [
+   "bathroom"
+  ],
+  "width_m": 0.116,
+  "depth_m": 0.269,
+  "height_m": 0.952,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.0,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "metal": [
+    "MAT-MET-BBZ-001",
+    "MAT-MET-BRS-007",
+    "MAT-MET-MBK-001",
+    "MAT-MET-CHR-001",
+    "MAT-MET-SST-001"
+   ]
+  },
+  "default_materials": {
+   "metal": "MAT-MET-BBZ-001"
+  },
+  "price_tier": "premium",
+  "price_sar": 4200,
+  "price_estimated": true,
+  "spec_en": "Floor-standing bath filler, 115 x 270 x 950 mm: single-lever column with swan spout and hand shower in a cradle; solid brass, brushed bronze PVD. Floor-mounting kit with concealed supplies is set in the screed before the floor finish.",
+  "spec_ar": "خلاط بانيو أرضي، 115 x 270 x 950 mm: عمود بذراع واحد ومصب منحنٍ ودش يدوي في حامل؛ نحاس مصمت، برونز مصنفر PVD. طقم التثبيت الأرضي بوصلاته المخفية يُركَّب في طبقة التسوية قبل تشطيب الأرضية.",
+  "source": "Procedural (this library, tools/procedural/bath_modern.py, bath_filler)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/sanitary/MXF/MXF-FST-WRM-095/MXF-FST-WRM-095.blend",
+   "glb": "library/sanitary/MXF/MXF-FST-WRM-095/MXF-FST-WRM-095.glb",
+   "web_glb": "library/sanitary/MXF/MXF-FST-WRM-095/MXF-FST-WRM-095_web.glb",
+   "plan_svg": "library/sanitary/MXF/MXF-FST-WRM-095/MXF-FST-WRM-095_plan.svg",
+   "ifc": "library/sanitary/MXF/MXF-FST-WRM-095/MXF-FST-WRM-095.ifc",
+   "thumb": "library/sanitary/MXF/MXF-FST-WRM-095/MXF-FST-WRM-095_thumb.png",
+   "textures": "library/sanitary/MXF/MXF-FST-WRM-095/textures/"
+  },
+  "web_glb_bytes": 504748,
+  "tris_full": 3612,
+  "tris_web": 3612,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Floor-standing filler with swan spout and hand shower reads correctly.",
+  "status": "approved"
+ },
+ {
+  "code": "DRN-SQR-WRM-015",
+  "type": "floor_drain",
+  "section": "sanitary",
+  "form_family": "WRM",
+  "name_en": "Square tile-insert floor drain, brushed bronze frame, 15 cm",
+  "name_ar": "صرف أرضي مربع بغطاء يُبلَّط، إطار برونز مصنفر، 15 سم",
+  "styles": [
+   "warm_contemporary",
+   "modern",
+   "modern_classic"
+  ],
+  "rooms": [
+   "bathroom"
+  ],
+  "width_m": 0.15,
+  "depth_m": 0.15,
+  "height_m": 0.004,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.0,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "metal": [
+    "MAT-MET-BBZ-001",
+    "MAT-MET-BRS-007",
+    "MAT-MET-MBK-001",
+    "MAT-MET-CHR-001",
+    "MAT-MET-SST-001"
+   ],
+   "tile": [
+    "MAT-TIL-TRV-001",
+    "MAT-TIL-GRY-001",
+    "MAT-TIL-SND-001",
+    "MAT-STN-TRV-009"
+   ]
+  },
+  "default_materials": {
+   "metal": "MAT-MET-BBZ-001",
+   "tile": "MAT-TIL-TRV-001"
+  },
+  "price_tier": "economy",
+  "price_sar": 480,
+  "price_estimated": true,
+  "spec_en": "Floor drain, 150 x 150 x 5 mm: stainless body with a 150 x 150 mm tile-insert cover in a brushed bronze frame, so the floor tile continues over the drain and only a thin slot shows; 50 mm outlet, water seal, about 0.6 L/s. Fall the floor 1.5 to 2 % to the drain.",
+  "spec_ar": "صرف أرضي، 150 x 150 x 5 mm: جسم ستانلس مع غطاء 150 × 150 مم يُبلَّط بنفس بلاط الأرضية داخل إطار برونزي مصنفر، فلا يظهر إلا شق رفيع؛ مخرج 50 مم مع حاجز مائي، تصريف 0.6 لتر/ثانية تقريبًا. تُعمل ميول الأرضية 1.5 إلى 2 % باتجاه الصرف.",
+  "source": "Procedural (this library, tools/procedural/bath_warm.py, drain_square)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/sanitary/DRN/DRN-SQR-WRM-015/DRN-SQR-WRM-015.blend",
+   "glb": "library/sanitary/DRN/DRN-SQR-WRM-015/DRN-SQR-WRM-015.glb",
+   "web_glb": "library/sanitary/DRN/DRN-SQR-WRM-015/DRN-SQR-WRM-015_web.glb",
+   "plan_svg": "library/sanitary/DRN/DRN-SQR-WRM-015/DRN-SQR-WRM-015_plan.svg",
+   "ifc": "library/sanitary/DRN/DRN-SQR-WRM-015/DRN-SQR-WRM-015.ifc",
+   "thumb": "library/sanitary/DRN/DRN-SQR-WRM-015/DRN-SQR-WRM-015_thumb.png",
+   "textures": "library/sanitary/DRN/DRN-SQR-WRM-015/textures/"
+  },
+  "web_glb_bytes": 506956,
+  "tris_full": 252,
+  "tris_web": 252,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Bronze-framed tile-insert drain reads correctly. Minor: the insert's tile texture shows joint lines from the 1.2 m tile repeat at this small size.",
+  "status": "approved"
+ },
+ {
+  "code": "SHW-HND-WRM-016",
+  "type": "hand_shower",
+  "section": "sanitary",
+  "form_family": "WRM",
+  "name_en": "Hand shower set with wall outlet holder, brushed bronze",
+  "name_ar": "طقم دش يدوي مع حامل ومخرج جداري، برونز مصنفر",
+  "styles": [
+   "warm_contemporary",
+   "modern",
+   "modern_classic"
+  ],
+  "rooms": [
+   "bathroom"
+  ],
+  "width_m": 0.118,
+  "depth_m": 0.087,
+  "height_m": 0.478,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.0,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "metal": [
+    "MAT-MET-BBZ-001",
+    "MAT-MET-BRS-007",
+    "MAT-MET-MBK-001",
+    "MAT-MET-CHR-001",
+    "MAT-MET-SST-001"
+   ]
+  },
+  "default_materials": {
+   "metal": "MAT-MET-BBZ-001"
+  },
+  "price_tier": "mid",
+  "price_sar": 950,
+  "price_estimated": true,
+  "spec_en": "Hand shower set, 120 x 85 x 480 mm: wall outlet elbow with an integrated holder, 1.5 m smooth hose and round hand shower with anti-limescale nozzles; brushed bronze PVD. Fed from a concealed mixer or thermostat; holder at about 1,100 to 1,200 mm.",
+  "spec_ar": "طقم دش يدوي، 120 x 85 x 480 mm: مخرج جداري مع حامل مدمج، وخرطوم أملس 1.5 م، ودش يدوي دائري بفتحات مقاومة للتكلس؛ برونز مصنفر PVD. يُغذّى من خلاط أو ثرموستات مخفي؛ الحامل على ارتفاع 1,100 إلى 1,200 مم تقريبًا.",
+  "source": "Procedural (this library, tools/procedural/bath_warm.py, hand_shower_set)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/sanitary/SHW/SHW-HND-WRM-016/SHW-HND-WRM-016.blend",
+   "glb": "library/sanitary/SHW/SHW-HND-WRM-016/SHW-HND-WRM-016.glb",
+   "web_glb": "library/sanitary/SHW/SHW-HND-WRM-016/SHW-HND-WRM-016_web.glb",
+   "plan_svg": "library/sanitary/SHW/SHW-HND-WRM-016/SHW-HND-WRM-016_plan.svg",
+   "ifc": "library/sanitary/SHW/SHW-HND-WRM-016/SHW-HND-WRM-016.ifc",
+   "thumb": "library/sanitary/SHW/SHW-HND-WRM-016/SHW-HND-WRM-016_thumb.png",
+   "textures": "library/sanitary/SHW/SHW-HND-WRM-016/textures/"
+  },
+  "web_glb_bytes": 522920,
+  "tris_full": 4208,
+  "tris_web": 4208,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Wall outlet holder, looped hose and hand shower read as a real set. Minor: the flared head is simplified.",
+  "status": "approved"
+ },
+ {
+  "code": "CTR-TRF-TRV-120",
+  "type": "basin_counter",
+  "section": "sanitary",
+  "form_family": "WRM",
+  "name_en": "Floating stone counter with carved trough basin, travertine, 120 cm",
+  "name_ar": "سطح حجري معلّق بحوض مجرى منحوت، ترافرتين، 120 سم",
+  "styles": [
+   "warm_contemporary",
+   "modern_arabic",
+   "modern"
+  ],
+  "rooms": [
+   "bathroom"
+  ],
+  "width_m": 1.2,
+  "depth_m": 0.48,
+  "height_m": 0.16,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.7,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "stone": [
+    "MAT-STN-TRV-009",
+    "MAT-STN-MRB-014",
+    "MAT-STN-WHT-021",
+    "MAT-STN-BLK-016"
+   ],
+   "metal": [
+    "MAT-MET-BBZ-001",
+    "MAT-MET-BRS-007",
+    "MAT-MET-MBK-001",
+    "MAT-MET-CHR-001",
+    "MAT-MET-SST-001"
+   ]
+  },
+  "default_materials": {
+   "stone": "MAT-STN-TRV-009",
+   "metal": "MAT-MET-BBZ-001"
+  },
+  "price_tier": "luxury",
+  "price_sar": 9800,
+  "price_estimated": true,
+  "spec_en": "Basin counter, 1200 x 480 x 160 mm: honed, filled travertine slab 160 mm deep with a carved 900 mm trough basin and one centre waste (brushed bronze); hung on concealed steel brackets in a block wall. Pair with two wall-mounted mixers. Natural stone; reseal yearly. Top at about 850 mm.",
+  "spec_ar": "سطح مغسلة، 1200 x 480 x 160 mm: لوح ترافرتين مصقول معبأ بسماكة 160 مم مع حوض مجرى منحوت بطول 900 مم وصرف واحد في المنتصف (برونز مصنفر)؛ يُعلَّق على كوابيل حديد مخفية في جدار بلوك. يُستخدم مع خلاطين جداريين. حجر طبيعي؛ يُعالج بالعازل سنويًا. السطح على ارتفاع 850 مم تقريبًا.",
+  "source": "Procedural (this library, tools/procedural/bath_warm.py, counter_trough)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/sanitary/CTR/CTR-TRF-TRV-120/CTR-TRF-TRV-120.blend",
+   "glb": "library/sanitary/CTR/CTR-TRF-TRV-120/CTR-TRF-TRV-120.glb",
+   "web_glb": "library/sanitary/CTR/CTR-TRF-TRV-120/CTR-TRF-TRV-120_web.glb",
+   "plan_svg": "library/sanitary/CTR/CTR-TRF-TRV-120/CTR-TRF-TRV-120_plan.svg",
+   "ifc": "library/sanitary/CTR/CTR-TRF-TRV-120/CTR-TRF-TRV-120.ifc",
+   "thumb": "library/sanitary/CTR/CTR-TRF-TRV-120/CTR-TRF-TRV-120_thumb.png",
+   "textures": "library/sanitary/CTR/CTR-TRF-TRV-120/textures/"
+  },
+  "web_glb_bytes": 791860,
+  "tris_full": 7584,
+  "tris_web": 7584,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Floating travertine slab with a carved trough reads convincingly.",
+  "status": "approved"
+ },
+ {
+  "code": "VAN-FLU-WAL-120",
+  "type": "vanity",
+  "section": "furniture",
+  "form_family": "WRM",
+  "name_en": "Wall-hung vanity with fluted walnut fronts, travertine top, 120 cm",
+  "name_ar": "وحدة مغسلة معلّقة بواجهات جوز مضلّعة وسطح ترافرتين، 120 سم",
+  "styles": [
+   "warm_contemporary",
+   "modern_classic",
+   "modern"
+  ],
+  "rooms": [
+   "bathroom"
+  ],
+  "width_m": 1.2,
+  "depth_m": 0.48,
+  "height_m": 0.5,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.7,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "wood": [
+    "MAT-WOD-OAK-068",
+    "MAT-WOD-WAL-066",
+    "MAT-WOD-SMK-068",
+    "MAT-WOD-WOK-068",
+    "MAT-PNT-WHT-001",
+    "MAT-PNT-GRG-001",
+    "MAT-PNT-CHR-001",
+    "MAT-PNT-BLK-001"
+   ],
+   "top": [
+    "MAT-STN-TRV-009",
+    "MAT-STN-MRB-014",
+    "MAT-STN-WHT-021",
+    "MAT-STN-BLK-016",
+    "MAT-TIL-TRV-001"
+   ]
+  },
+  "default_materials": {
+   "wood": "MAT-WOD-WAL-066",
+   "top": "MAT-STN-TRV-009"
+  },
+  "price_tier": "premium",
+  "price_sar": 8900,
+  "price_estimated": true,
+  "spec_en": "Wall-hung vanity, 1200 x 480 x 500 mm: moisture-resistant carcass, two full-width push-to-open drawers with fluted (half-round, 26 mm pitch) walnut fronts in a satin lacquer, 20 mm honed travertine top drilled for one or two vessel basins. Fix to studs or a block wall; top at about 800 mm for vessel basins.",
+  "spec_ar": "وحدة مغسلة معلّقة، 1200 x 480 x 500 mm: هيكل مقاوم للرطوبة، ودرجان بعرض الوحدة بفتح بالضغط وواجهات جوز مضلّعة (أضلاع نصف دائرية بخطوة 26 مم) بورنيش ساتان، وسطح ترافرتين مصقول 20 مم مثقوب لمغسلة سطحية أو اثنتين. تُثبَّت على قوائم أو جدار بلوك؛ السطح على ارتفاع 800 مم تقريبًا مع المغاسل السطحية.",
+  "source": "Procedural (this library, tools/procedural/bath_warm.py, vanity_fluted)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/furniture/VAN/VAN-FLU-WAL-120/VAN-FLU-WAL-120.blend",
+   "glb": "library/furniture/VAN/VAN-FLU-WAL-120/VAN-FLU-WAL-120.glb",
+   "web_glb": "library/furniture/VAN/VAN-FLU-WAL-120/VAN-FLU-WAL-120_web.glb",
+   "plan_svg": "library/furniture/VAN/VAN-FLU-WAL-120/VAN-FLU-WAL-120_plan.svg",
+   "ifc": "library/furniture/VAN/VAN-FLU-WAL-120/VAN-FLU-WAL-120.ifc",
+   "thumb": "library/furniture/VAN/VAN-FLU-WAL-120/VAN-FLU-WAL-120_thumb.png",
+   "textures": "library/furniture/VAN/VAN-FLU-WAL-120/textures/"
+  },
+  "web_glb_bytes": 505108,
+  "tris_full": 11632,
+  "tris_web": 11632,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Fluted walnut drawer fronts with vertical grain under a travertine top read as a real product.",
+  "status": "approved"
+ },
+ {
+  "code": "VAN-OPN-OAK-090",
+  "type": "vanity",
+  "section": "furniture",
+  "form_family": "WRM",
+  "name_en": "Floating oak vanity with open slatted shelf, travertine top, 90 cm",
+  "name_ar": "وحدة مغسلة معلّقة من البلوط برف مفتوح من الشرائح وسطح ترافرتين، 90 سم",
+  "styles": [
+   "warm_contemporary",
+   "scandinavian",
+   "modern"
+  ],
+  "rooms": [
+   "bathroom"
+  ],
+  "width_m": 0.9,
+  "depth_m": 0.464,
+  "height_m": 0.55,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.7,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "wood": [
+    "MAT-WOD-OAK-068",
+    "MAT-WOD-WAL-066",
+    "MAT-WOD-SMK-068",
+    "MAT-WOD-WOK-068"
+   ],
+   "top": [
+    "MAT-STN-TRV-009",
+    "MAT-STN-MRB-014",
+    "MAT-STN-WHT-021",
+    "MAT-STN-BLK-016",
+    "MAT-TIL-TRV-001"
+   ]
+  },
+  "default_materials": {
+   "wood": "MAT-WOD-OAK-068",
+   "top": "MAT-STN-TRV-009"
+  },
+  "price_tier": "premium",
+  "price_sar": 5600,
+  "price_estimated": true,
+  "spec_en": "Floating vanity, 900 x 465 x 550 mm: oak veneer on moisture-resistant board, one drawer with a routed finger pull under a 30 mm honed travertine top, open slatted shelf below for towels or baskets. For one vessel basin; fix to studs or a block wall.",
+  "spec_ar": "وحدة مغسلة معلّقة، 900 x 465 x 550 mm: قشرة بلوط على ألواح مقاومة للرطوبة، ودرج واحد بمقبض محفور تحت سطح ترافرتين مصقول 30 مم، ورف مفتوح من الشرائح في الأسفل للمناشف أو السلال. لمغسلة سطحية واحدة؛ تُثبَّت على قوائم أو جدار بلوك.",
+  "source": "Procedural (this library, tools/procedural/bath_warm.py, vanity_open_shelf)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/furniture/VAN/VAN-OPN-OAK-090/VAN-OPN-OAK-090.blend",
+   "glb": "library/furniture/VAN/VAN-OPN-OAK-090/VAN-OPN-OAK-090.glb",
+   "web_glb": "library/furniture/VAN/VAN-OPN-OAK-090/VAN-OPN-OAK-090_web.glb",
+   "plan_svg": "library/furniture/VAN/VAN-OPN-OAK-090/VAN-OPN-OAK-090_plan.svg",
+   "ifc": "library/furniture/VAN/VAN-OPN-OAK-090/VAN-OPN-OAK-090.ifc",
+   "thumb": "library/furniture/VAN/VAN-OPN-OAK-090/VAN-OPN-OAK-090_thumb.png",
+   "textures": "library/furniture/VAN/VAN-OPN-OAK-090/textures/"
+  },
+  "web_glb_bytes": 522840,
+  "tris_full": 2632,
+  "tris_web": 2632,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Oak box with routed pull, open slatted shelf and travertine top reads correctly.",
+  "status": "approved"
+ },
+ {
+  "code": "COL-FLU-WAL-035",
+  "type": "bath_column",
+  "section": "furniture",
+  "form_family": "WRM",
+  "name_en": "Wall-hung tall column with fluted walnut door, 160 cm",
+  "name_ar": "دولاب طولي معلّق بباب جوز مضلّع، 160 سم",
+  "styles": [
+   "warm_contemporary",
+   "modern_classic"
+  ],
+  "rooms": [
+   "bathroom"
+  ],
+  "width_m": 0.35,
+  "depth_m": 0.322,
+  "height_m": 1.6,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.5,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "wood": [
+    "MAT-WOD-OAK-068",
+    "MAT-WOD-WAL-066",
+    "MAT-WOD-SMK-068",
+    "MAT-WOD-WOK-068",
+    "MAT-PNT-WHT-001",
+    "MAT-PNT-GRG-001",
+    "MAT-PNT-CHR-001",
+    "MAT-PNT-BLK-001"
+   ]
+  },
+  "default_materials": {
+   "wood": "MAT-WOD-WAL-066"
+  },
+  "price_tier": "mid",
+  "price_sar": 3300,
+  "price_estimated": true,
+  "spec_en": "Tall column, 350 x 320 x 1600 mm: moisture-resistant carcass, one full-height push-to-open door with fluted walnut front, four glass shelves inside (not modelled). Wall-hung with the base about 250 to 300 mm above the floor.",
+  "spec_ar": "دولاب طولي، 350 x 320 x 1600 mm: هيكل مقاوم للرطوبة، وباب واحد بكامل الارتفاع بفتح بالضغط وواجهة جوز مضلّعة، وأربعة رفوف زجاجية من الداخل (غير مُنمذجة). يُعلَّق بحيث تكون قاعدته على ارتفاع 250 إلى 300 مم تقريبًا من الأرض.",
+  "source": "Procedural (this library, tools/procedural/bath_warm.py, column_fluted)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/furniture/COL/COL-FLU-WAL-035/COL-FLU-WAL-035.blend",
+   "glb": "library/furniture/COL/COL-FLU-WAL-035/COL-FLU-WAL-035.glb",
+   "web_glb": "library/furniture/COL/COL-FLU-WAL-035/COL-FLU-WAL-035_web.glb",
+   "plan_svg": "library/furniture/COL/COL-FLU-WAL-035/COL-FLU-WAL-035_plan.svg",
+   "ifc": "library/furniture/COL/COL-FLU-WAL-035/COL-FLU-WAL-035.ifc",
+   "thumb": "library/furniture/COL/COL-FLU-WAL-035/COL-FLU-WAL-035_thumb.png",
+   "textures": "library/furniture/COL/COL-FLU-WAL-035/textures/"
+  },
+  "web_glb_bytes": 379592,
+  "tris_full": 1856,
+  "tris_web": 1856,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Full-height fluted walnut door with vertical grain reads correctly. Minor: shelves not modelled.",
+  "status": "approved"
+ },
+ {
+  "code": "SHL-WAL-BBZ-060",
+  "type": "wall_shelf",
+  "section": "furniture",
+  "form_family": "WRM",
+  "name_en": "Walnut wall shelf with towel rail, brushed bronze brackets, 60 cm",
+  "name_ar": "رف جداري من الجوز مع شماعة مناشف وكوابيل برونز مصنفر، 60 سم",
+  "styles": [
+   "warm_contemporary",
+   "modern_classic",
+   "modern"
+  ],
+  "rooms": [
+   "bathroom"
+  ],
+  "width_m": 0.6,
+  "depth_m": 0.22,
+  "height_m": 0.2,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.0,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "wood": [
+    "MAT-WOD-OAK-068",
+    "MAT-WOD-WAL-066",
+    "MAT-WOD-SMK-068",
+    "MAT-WOD-WOK-068"
+   ],
+   "metal": [
+    "MAT-MET-BBZ-001",
+    "MAT-MET-BRS-007",
+    "MAT-MET-MBK-001",
+    "MAT-MET-CHR-001",
+    "MAT-MET-SST-001"
+   ]
+  },
+  "default_materials": {
+   "wood": "MAT-WOD-WAL-066",
+   "metal": "MAT-MET-BBZ-001"
+  },
+  "price_tier": "economy",
+  "price_sar": 520,
+  "price_estimated": true,
+  "spec_en": "Wall shelf, 600 x 220 x 200 mm: solid walnut board, oiled for wet rooms, on two brushed bronze steel brackets with a towel rail below. Shelf at about 1,100 to 1,300 mm.",
+  "spec_ar": "رف جداري، 600 x 220 x 200 mm: لوح جوز صلب مزيّت للأماكن الرطبة، على كابولين من الحديد بلون البرونز المصنفر مع شماعة مناشف أسفله. الرف على ارتفاع 1,100 إلى 1,300 مم تقريبًا.",
+  "source": "Procedural (this library, tools/procedural/bath_modern.py, shelf_towel)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/furniture/SHL/SHL-WAL-BBZ-060/SHL-WAL-BBZ-060.blend",
+   "glb": "library/furniture/SHL/SHL-WAL-BBZ-060/SHL-WAL-BBZ-060.glb",
+   "web_glb": "library/furniture/SHL/SHL-WAL-BBZ-060/SHL-WAL-BBZ-060_web.glb",
+   "plan_svg": "library/furniture/SHL/SHL-WAL-BBZ-060/SHL-WAL-BBZ-060_plan.svg",
+   "ifc": "library/furniture/SHL/SHL-WAL-BBZ-060/SHL-WAL-BBZ-060.ifc",
+   "thumb": "library/furniture/SHL/SHL-WAL-BBZ-060/SHL-WAL-BBZ-060_thumb.png",
+   "textures": "library/furniture/SHL/SHL-WAL-BBZ-060/textures/"
+  },
+  "web_glb_bytes": 694260,
+  "tris_full": 504,
+  "tris_web": 504,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Walnut shelf on bronze brackets with a towel rail reads correctly.",
+  "status": "approved"
+ },
+ {
+  "code": "STL-DRM-TEA-034",
+  "type": "stool",
+  "section": "furniture",
+  "form_family": "WRM",
+  "name_en": "Solid teak drum stool",
+  "name_ar": "كرسي أسطواني من خشب التيك الصلب",
+  "styles": [
+   "warm_contemporary",
+   "bohemian",
+   "modern_arabic"
+  ],
+  "rooms": [
+   "bathroom",
+   "living",
+   "master_bedroom"
+  ],
+  "width_m": 0.34,
+  "depth_m": 0.34,
+  "height_m": 0.45,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.0,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "wood": [
+    "MAT-WOD-TEA-068",
+    "MAT-WOD-OAK-068",
+    "MAT-WOD-WAL-066",
+    "MAT-WOD-SMK-068",
+    "MAT-WOD-WOK-068"
+   ]
+  },
+  "default_materials": {
+   "wood": "MAT-WOD-TEA-068"
+  },
+  "price_tier": "mid",
+  "price_sar": 850,
+  "price_estimated": true,
+  "spec_en": "Drum stool / side table, 340 x 340 x 450 mm: turned from solid teak with an hourglass waist and two carved grooves, oiled; teak's natural oils suit wet rooms. Natural wood: small checks and grain vary.",
+  "spec_ar": "كرسي أسطواني / طاولة جانبية، 340 x 340 x 450 mm: مخروط من خشب التيك الصلب بخصر على شكل ساعة رملية وحزّين محفورين، مزيّت؛ زيوت التيك الطبيعية تناسب الأماكن الرطبة. خشب طبيعي: تختلف العروق والشقوق الصغيرة.",
+  "source": "Procedural (this library, tools/procedural/bath_warm.py, stool_drum)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/furniture/STL/STL-DRM-TEA-034/STL-DRM-TEA-034.blend",
+   "glb": "library/furniture/STL/STL-DRM-TEA-034/STL-DRM-TEA-034.glb",
+   "web_glb": "library/furniture/STL/STL-DRM-TEA-034/STL-DRM-TEA-034_web.glb",
+   "plan_svg": "library/furniture/STL/STL-DRM-TEA-034/STL-DRM-TEA-034_plan.svg",
+   "ifc": "library/furniture/STL/STL-DRM-TEA-034/STL-DRM-TEA-034.ifc",
+   "thumb": "library/furniture/STL/STL-DRM-TEA-034/STL-DRM-TEA-034_thumb.png",
+   "textures": "library/furniture/STL/STL-DRM-TEA-034/textures/"
+  },
+  "web_glb_bytes": 316912,
+  "tris_full": 2880,
+  "tris_web": 2880,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Turned teak hourglass drum with grooves reads as a real stool. Minor: the turned grain rings on the top are slightly regular.",
+  "status": "approved"
+ },
+ {
+  "code": "LDR-TEA-WRM-170",
+  "type": "towel_ladder",
+  "section": "furniture",
+  "form_family": "WRM",
+  "name_en": "Leaning towel ladder, solid teak, 170 cm",
+  "name_ar": "سلّم مناشف مائل، خشب تيك صلب، 170 سم",
+  "styles": [
+   "warm_contemporary",
+   "bohemian",
+   "scandinavian"
+  ],
+  "rooms": [
+   "bathroom",
+   "master_bedroom"
+  ],
+  "width_m": 0.45,
+  "depth_m": 0.343,
+  "height_m": 1.706,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.0,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "wood": [
+    "MAT-WOD-TEA-068",
+    "MAT-WOD-OAK-068",
+    "MAT-WOD-WAL-066",
+    "MAT-WOD-SMK-068",
+    "MAT-WOD-WOK-068"
+   ]
+  },
+  "default_materials": {
+   "wood": "MAT-WOD-TEA-068"
+  },
+  "price_tier": "economy",
+  "price_sar": 650,
+  "price_estimated": true,
+  "spec_en": "Leaning towel ladder, 450 x 345 x 1705 mm: solid teak, two flat rails and five round rungs, oiled; leans about 10 degrees against the wall with rubber feet. Fix the top to the wall with the supplied clip.",
+  "spec_ar": "سلّم مناشف مائل، 450 x 345 x 1705 mm: خشب تيك صلب، بقائمين مسطحين وخمس درجات دائرية، مزيّت؛ يميل 10 درجات تقريبًا على الجدار بأرجل مطاطية. يُثبَّت أعلاه في الجدار بالمشبك المرفق.",
+  "source": "Procedural (this library, tools/procedural/bath_warm.py, ladder_lean)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/furniture/LDR/LDR-TEA-WRM-170/LDR-TEA-WRM-170.blend",
+   "glb": "library/furniture/LDR/LDR-TEA-WRM-170/LDR-TEA-WRM-170.glb",
+   "web_glb": "library/furniture/LDR/LDR-TEA-WRM-170/LDR-TEA-WRM-170_web.glb",
+   "plan_svg": "library/furniture/LDR/LDR-TEA-WRM-170/LDR-TEA-WRM-170_plan.svg",
+   "ifc": "library/furniture/LDR/LDR-TEA-WRM-170/LDR-TEA-WRM-170.ifc",
+   "thumb": "library/furniture/LDR/LDR-TEA-WRM-170/LDR-TEA-WRM-170_thumb.png",
+   "textures": "library/furniture/LDR/LDR-TEA-WRM-170/textures/"
+  },
+  "web_glb_bytes": 254716,
+  "tris_full": 836,
+  "tris_web": 836,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Leaning teak ladder with flat rails and round rungs reads correctly.",
+  "status": "approved"
+ },
+ {
+  "code": "BSK-SEA-WRM-040",
+  "type": "laundry_basket",
+  "section": "furniture",
+  "form_family": "WRM",
+  "name_en": "Woven seagrass laundry basket with lid",
+  "name_ar": "سلة غسيل منسوجة من عشب البحر بغطاء",
+  "styles": [
+   "warm_contemporary",
+   "bohemian",
+   "scandinavian"
+  ],
+  "rooms": [
+   "bathroom",
+   "master_bedroom",
+   "children_bedroom"
+  ],
+  "width_m": 0.428,
+  "depth_m": 0.428,
+  "height_m": 0.521,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.0,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "weave": [
+    "MAT-RTN-SEA-007",
+    "MAT-RTN-NAT-011"
+   ]
+  },
+  "default_materials": {
+   "weave": "MAT-RTN-SEA-007"
+  },
+  "price_tier": "economy",
+  "price_sar": 420,
+  "price_estimated": true,
+  "spec_en": "Laundry basket, 430 x 430 x 520 mm: hand-woven seagrass on a wire frame, slight taper, rolled rim and fitted lid with a knob; removable cotton liner (not modelled). Natural fibre: colour varies.",
+  "spec_ar": "سلة غسيل، 430 x 430 x 520 mm: عشب بحر منسوج يدويًا على هيكل سلكي، بتدرج خفيف وحافة ملفوفة وغطاء مُحكم بمقبض؛ مع بطانة قطنية قابلة للإزالة (غير مُنمذجة). ألياف طبيعية: يختلف اللون.",
+  "source": "Procedural (this library, tools/procedural/bath_warm.py, basket_lidded)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/furniture/BSK/BSK-SEA-WRM-040/BSK-SEA-WRM-040.blend",
+   "glb": "library/furniture/BSK/BSK-SEA-WRM-040/BSK-SEA-WRM-040.glb",
+   "web_glb": "library/furniture/BSK/BSK-SEA-WRM-040/BSK-SEA-WRM-040_web.glb",
+   "plan_svg": "library/furniture/BSK/BSK-SEA-WRM-040/BSK-SEA-WRM-040_plan.svg",
+   "ifc": "library/furniture/BSK/BSK-SEA-WRM-040/BSK-SEA-WRM-040.ifc",
+   "thumb": "library/furniture/BSK/BSK-SEA-WRM-040/BSK-SEA-WRM-040_thumb.png",
+   "textures": "library/furniture/BSK/BSK-SEA-WRM-040/textures/"
+  },
+  "web_glb_bytes": 513892,
+  "tris_full": 3264,
+  "tris_web": 3264,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Tapered seagrass basket with rolled rim and lid reads convincingly. Minor: the weave is in the material only.",
+  "status": "approved"
+ },
+ {
+  "code": "CDY-TEA-WRM-075",
+  "type": "bath_caddy",
+  "section": "furniture",
+  "form_family": "WRM",
+  "name_en": "Teak bath caddy, 75 cm",
+  "name_ar": "صينية بانيو من خشب التيك، 75 سم",
+  "styles": [
+   "warm_contemporary",
+   "bohemian",
+   "modern"
+  ],
+  "rooms": [
+   "bathroom"
+  ],
+  "width_m": 0.75,
+  "depth_m": 0.22,
+  "height_m": 0.066,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.0,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "wood": [
+    "MAT-WOD-TEA-068",
+    "MAT-WOD-OAK-068",
+    "MAT-WOD-WAL-066",
+    "MAT-WOD-SMK-068",
+    "MAT-WOD-WOK-068"
+   ]
+  },
+  "default_materials": {
+   "wood": "MAT-WOD-TEA-068"
+  },
+  "price_tier": "economy",
+  "price_sar": 380,
+  "price_estimated": true,
+  "spec_en": "Bath caddy, 750 x 220 x 65 mm: solid teak slats on two battens that sit inside the bath rim, with a raised lip; spans baths 650 to 800 mm wide. Oiled.",
+  "spec_ar": "صينية بانيو، 750 x 220 x 65 mm: شرائح تيك صلب على عارضتين ترتكزان داخل حافة البانيو، مع حافة مرتفعة؛ تناسب البانيوهات بعرض 650 إلى 800 مم. مزيّتة.",
+  "source": "Procedural (this library, tools/procedural/bath_warm.py, bath_caddy)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/furniture/CDY/CDY-TEA-WRM-075/CDY-TEA-WRM-075.blend",
+   "glb": "library/furniture/CDY/CDY-TEA-WRM-075/CDY-TEA-WRM-075.glb",
+   "web_glb": "library/furniture/CDY/CDY-TEA-WRM-075/CDY-TEA-WRM-075_web.glb",
+   "plan_svg": "library/furniture/CDY/CDY-TEA-WRM-075/CDY-TEA-WRM-075_plan.svg",
+   "ifc": "library/furniture/CDY/CDY-TEA-WRM-075/CDY-TEA-WRM-075.ifc",
+   "thumb": "library/furniture/CDY/CDY-TEA-WRM-075/CDY-TEA-WRM-075_thumb.png",
+   "textures": "library/furniture/CDY/CDY-TEA-WRM-075/textures/"
+  },
+  "web_glb_bytes": 279496,
+  "tris_full": 1316,
+  "tris_web": 1316,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Slatted teak caddy with battens and a raised rest reads correctly.",
+  "status": "approved"
+ },
+ {
+  "code": "BMT-TEA-WRM-080",
+  "type": "bath_mat",
+  "section": "furniture",
+  "form_family": "WRM",
+  "name_en": "Teak duckboard bath mat, 80 x 50",
+  "name_ar": "دواسة حمام من شرائح التيك، 80 × 50",
+  "styles": [
+   "warm_contemporary",
+   "bohemian",
+   "scandinavian",
+   "modern"
+  ],
+  "rooms": [
+   "bathroom"
+  ],
+  "width_m": 0.8,
+  "depth_m": 0.5,
+  "height_m": 0.042,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.0,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "wood": [
+    "MAT-WOD-TEA-068",
+    "MAT-WOD-OAK-068",
+    "MAT-WOD-WAL-066",
+    "MAT-WOD-SMK-068",
+    "MAT-WOD-WOK-068"
+   ]
+  },
+  "default_materials": {
+   "wood": "MAT-WOD-TEA-068"
+  },
+  "price_tier": "economy",
+  "price_sar": 450,
+  "price_estimated": true,
+  "spec_en": "Duckboard bath mat, 800 x 500 x 40 mm: seven solid teak slats on two battens, 10 mm drainage gaps, rubber feet; oiled.",
+  "spec_ar": "دواسة حمام من الشرائح، 800 x 500 x 40 mm: سبع شرائح تيك صلب على عارضتين، بفواصل تصريف 10 مم، وأرجل مطاطية؛ مزيّتة.",
+  "source": "Procedural (this library, tools/procedural/bath_warm.py, duckboard)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/furniture/BMT/BMT-TEA-WRM-080/BMT-TEA-WRM-080.blend",
+   "glb": "library/furniture/BMT/BMT-TEA-WRM-080/BMT-TEA-WRM-080.glb",
+   "web_glb": "library/furniture/BMT/BMT-TEA-WRM-080/BMT-TEA-WRM-080_web.glb",
+   "plan_svg": "library/furniture/BMT/BMT-TEA-WRM-080/BMT-TEA-WRM-080_plan.svg",
+   "ifc": "library/furniture/BMT/BMT-TEA-WRM-080/BMT-TEA-WRM-080.ifc",
+   "thumb": "library/furniture/BMT/BMT-TEA-WRM-080/BMT-TEA-WRM-080_thumb.png",
+   "textures": "library/furniture/BMT/BMT-TEA-WRM-080/textures/"
+  },
+  "web_glb_bytes": 298232,
+  "tris_full": 1692,
+  "tris_web": 1692,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Teak duckboard with battens reads correctly.",
+  "status": "approved"
+ },
+ {
+  "code": "MIR-ARC-BBZ-060",
+  "type": "mirror",
+  "section": "decor",
+  "form_family": "WRM",
+  "name_en": "Arched mirror, slim brushed bronze frame, 60 x 100",
+  "name_ar": "مرآة مقوّسة بإطار رفيع من البرونز المصنفر، 60 × 100",
+  "styles": [
+   "warm_contemporary",
+   "modern_classic",
+   "modern_arabic",
+   "bohemian"
+  ],
+  "rooms": [
+   "bathroom",
+   "entrance",
+   "master_bedroom"
+  ],
+  "width_m": 0.6,
+  "depth_m": 0.028,
+  "height_m": 1.0,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.0,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "glass": [
+    "MAT-GLS-MIR-001"
+   ],
+   "frame": [
+    "MAT-MET-BBZ-001",
+    "MAT-MET-BRS-007",
+    "MAT-MET-MBK-001",
+    "MAT-MET-CHR-001",
+    "MAT-MET-SST-001",
+    "MAT-PNT-BLK-001"
+   ]
+  },
+  "default_materials": {
+   "glass": "MAT-GLS-MIR-001",
+   "frame": "MAT-MET-BBZ-001"
+  },
+  "price_tier": "mid",
+  "price_sar": 1350,
+  "price_estimated": true,
+  "spec_en": "Arched mirror, 600 x 30 x 1000 mm: 5 mm copper-free silver mirror with moisture-resistant edges, round-headed, in a 16 mm brushed bronze aluminium frame; hangs on a concealed French cleat.",
+  "spec_ar": "مرآة مقوّسة، 600 x 30 x 1000 mm: مرآة فضية 5 مم خالية من النحاس بحواف مقاومة للرطوبة، بقمة نصف دائرية، في إطار ألومنيوم 16 مم بلون البرونز المصنفر؛ تُعلَّق على شريحة تثبيت مخفية.",
+  "source": "Procedural (this library, tools/procedural/bath_warm.py, mirror_arch)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/decor/MIR/MIR-ARC-BBZ-060/MIR-ARC-BBZ-060.blend",
+   "glb": "library/decor/MIR/MIR-ARC-BBZ-060/MIR-ARC-BBZ-060.glb",
+   "web_glb": "library/decor/MIR/MIR-ARC-BBZ-060/MIR-ARC-BBZ-060_web.glb",
+   "plan_svg": "library/decor/MIR/MIR-ARC-BBZ-060/MIR-ARC-BBZ-060_plan.svg",
+   "ifc": "library/decor/MIR/MIR-ARC-BBZ-060/MIR-ARC-BBZ-060.ifc",
+   "thumb": "library/decor/MIR/MIR-ARC-BBZ-060/MIR-ARC-BBZ-060_thumb.png",
+   "textures": "library/decor/MIR/MIR-ARC-BBZ-060/textures/"
+  },
+  "web_glb_bytes": 534460,
+  "tris_full": 3136,
+  "tris_web": 3136,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Arched mirror in a slim bronze frame reads correctly.",
+  "status": "approved"
+ },
+ {
+  "code": "MIR-PIL-BBZ-050",
+  "type": "mirror",
+  "section": "decor",
+  "form_family": "WRM",
+  "name_en": "Capsule (pill) mirror, slim brushed bronze frame, 50 x 100",
+  "name_ar": "مرآة كبسولية بإطار رفيع من البرونز المصنفر، 50 × 100",
+  "styles": [
+   "warm_contemporary",
+   "modern",
+   "bohemian"
+  ],
+  "rooms": [
+   "bathroom",
+   "entrance",
+   "master_bedroom",
+   "children_bedroom"
+  ],
+  "width_m": 0.5,
+  "depth_m": 0.028,
+  "height_m": 1.0,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.0,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "glass": [
+    "MAT-GLS-MIR-001"
+   ],
+   "frame": [
+    "MAT-MET-BBZ-001",
+    "MAT-MET-BRS-007",
+    "MAT-MET-MBK-001",
+    "MAT-MET-CHR-001",
+    "MAT-MET-SST-001",
+    "MAT-PNT-BLK-001"
+   ]
+  },
+  "default_materials": {
+   "glass": "MAT-GLS-MIR-001",
+   "frame": "MAT-MET-BBZ-001"
+  },
+  "price_tier": "mid",
+  "price_sar": 1150,
+  "price_estimated": true,
+  "spec_en": "Capsule mirror, 500 x 30 x 1000 mm: 5 mm copper-free silver mirror with fully rounded ends in a 16 mm brushed bronze aluminium frame; hangs on a concealed French cleat.",
+  "spec_ar": "مرآة كبسولية، 500 x 30 x 1000 mm: مرآة فضية 5 مم خالية من النحاس بأطراف دائرية بالكامل في إطار ألومنيوم 16 مم بلون البرونز المصنفر؛ تُعلَّق على شريحة تثبيت مخفية.",
+  "source": "Procedural (this library, tools/procedural/bath_warm.py, mirror_pill)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/decor/MIR/MIR-PIL-BBZ-050/MIR-PIL-BBZ-050.blend",
+   "glb": "library/decor/MIR/MIR-PIL-BBZ-050/MIR-PIL-BBZ-050.glb",
+   "web_glb": "library/decor/MIR/MIR-PIL-BBZ-050/MIR-PIL-BBZ-050_web.glb",
+   "plan_svg": "library/decor/MIR/MIR-PIL-BBZ-050/MIR-PIL-BBZ-050_plan.svg",
+   "ifc": "library/decor/MIR/MIR-PIL-BBZ-050/MIR-PIL-BBZ-050.ifc",
+   "thumb": "library/decor/MIR/MIR-PIL-BBZ-050/MIR-PIL-BBZ-050_thumb.png",
+   "textures": "library/decor/MIR/MIR-PIL-BBZ-050/textures/"
+  },
+  "web_glb_bytes": 673396,
+  "tris_full": 6184,
+  "tris_web": 6184,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Capsule mirror in a slim bronze frame reads correctly.",
+  "status": "approved"
+ },
+ {
+  "code": "ACC-TRV-WRM-028",
+  "type": "vanity_set",
+  "section": "decor",
+  "form_family": "WRM",
+  "name_en": "Travertine bathroom set: soap dispenser, tumbler and soap dish",
+  "name_ar": "طقم حمام من الترافرتين: موزع صابون وكوب وصحن صابون",
+  "styles": [
+   "warm_contemporary",
+   "modern_arabic",
+   "modern_classic"
+  ],
+  "rooms": [
+   "bathroom"
+  ],
+  "width_m": 0.277,
+  "depth_m": 0.09,
+  "height_m": 0.182,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.0,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "stone": [
+    "MAT-STN-TRV-009",
+    "MAT-STN-MRB-014",
+    "MAT-STN-WHT-021",
+    "MAT-STN-BLK-016"
+   ],
+   "metal": [
+    "MAT-MET-BBZ-001",
+    "MAT-MET-BRS-007",
+    "MAT-MET-MBK-001",
+    "MAT-MET-CHR-001",
+    "MAT-MET-SST-001"
+   ]
+  },
+  "default_materials": {
+   "stone": "MAT-STN-TRV-009",
+   "metal": "MAT-MET-BBZ-001"
+  },
+  "price_tier": "economy",
+  "price_sar": 420,
+  "price_estimated": true,
+  "spec_en": "Bathroom set, 275 x 90 x 180 mm (as arranged): turned and carved honed travertine soap dispenser with a brushed bronze pump, tumbler and oval soap dish; sealed. Natural stone: tone varies.",
+  "spec_ar": "طقم حمام، 275 x 90 x 180 mm (كما هو مرتب): موزع صابون مخروط من الترافرتين المصقول بمضخة برونزية مصنفرة، وكوب، وصحن صابون بيضاوي منحوت؛ معالج بالعازل. حجر طبيعي: تختلف الدرجة.",
+  "source": "Procedural (this library, tools/procedural/bath_warm.py, accessory_stone)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/decor/ACC/ACC-TRV-WRM-028/ACC-TRV-WRM-028.blend",
+   "glb": "library/decor/ACC/ACC-TRV-WRM-028/ACC-TRV-WRM-028.glb",
+   "web_glb": "library/decor/ACC/ACC-TRV-WRM-028/ACC-TRV-WRM-028_web.glb",
+   "plan_svg": "library/decor/ACC/ACC-TRV-WRM-028/ACC-TRV-WRM-028_plan.svg",
+   "ifc": "library/decor/ACC/ACC-TRV-WRM-028/ACC-TRV-WRM-028.ifc",
+   "thumb": "library/decor/ACC/ACC-TRV-WRM-028/ACC-TRV-WRM-028_thumb.png",
+   "textures": "library/decor/ACC/ACC-TRV-WRM-028/textures/"
+  },
+  "web_glb_bytes": 680048,
+  "tris_full": 3416,
+  "tris_web": 3416,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Travertine dispenser with bronze pump, tumbler and dish read as a real set.",
+  "status": "approved"
+ },
+ {
+  "code": "CDL-TRV-WRM-023",
+  "type": "candles",
+  "section": "decor",
+  "form_family": "WRM",
+  "name_en": "Set of three travertine pillar candle holders with candles",
+  "name_ar": "طقم ثلاثة حوامل شموع من الترافرتين مع الشموع",
+  "styles": [
+   "warm_contemporary",
+   "modern_arabic",
+   "bohemian",
+   "modern_classic"
+  ],
+  "rooms": [
+   "bathroom",
+   "living",
+   "dining",
+   "master_bedroom"
+  ],
+  "width_m": 0.234,
+  "depth_m": 0.124,
+  "height_m": 0.213,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.0,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "stone": [
+    "MAT-STN-TRV-009",
+    "MAT-STN-MRB-014",
+    "MAT-STN-WHT-021"
+   ],
+   "wax": [
+    "MAT-WAX-IVR-001"
+   ]
+  },
+  "default_materials": {
+   "stone": "MAT-STN-TRV-009",
+   "wax": "MAT-WAX-IVR-001"
+  },
+  "price_tier": "economy",
+  "price_sar": 260,
+  "price_estimated": true,
+  "spec_en": "Candle holders, 235 x 125 x 215 mm (as arranged): three turned honed travertine pillars 80, 110 and 140 mm tall with ivory unscented pillar candles 64 mm in diameter.",
+  "spec_ar": "حوامل شموع، 235 x 125 x 215 mm (كما هي مرتبة): ثلاثة أعمدة مخروطة من الترافرتين المصقول بارتفاعات 80 و110 و140 مم مع شموع عمودية عاجية بدون رائحة بقطر 64 مم.",
+  "source": "Procedural (this library, tools/procedural/bath_warm.py, candle_trio)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/decor/CDL/CDL-TRV-WRM-023/CDL-TRV-WRM-023.blend",
+   "glb": "library/decor/CDL/CDL-TRV-WRM-023/CDL-TRV-WRM-023.glb",
+   "web_glb": "library/decor/CDL/CDL-TRV-WRM-023/CDL-TRV-WRM-023_web.glb",
+   "plan_svg": "library/decor/CDL/CDL-TRV-WRM-023/CDL-TRV-WRM-023_plan.svg",
+   "ifc": "library/decor/CDL/CDL-TRV-WRM-023/CDL-TRV-WRM-023.ifc",
+   "thumb": "library/decor/CDL/CDL-TRV-WRM-023/CDL-TRV-WRM-023_thumb.png",
+   "textures": "library/decor/CDL/CDL-TRV-WRM-023/textures/"
+  },
+  "web_glb_bytes": 399256,
+  "tris_full": 3456,
+  "tris_web": 3456,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Three travertine pillars with ivory pillar candles read correctly. Minor: wicks are not modelled.",
+  "status": "approved"
+ },
+ {
+  "code": "HOK-BBZ-WRM-015",
+  "type": "robe_hooks",
+  "section": "decor",
+  "form_family": "WRM",
+  "name_en": "Pair of robe hooks, brushed bronze",
+  "name_ar": "زوج علّاقات أرواب، برونز مصنفر",
+  "styles": [
+   "warm_contemporary",
+   "modern",
+   "modern_classic"
+  ],
+  "rooms": [
+   "bathroom",
+   "entrance",
+   "master_bedroom"
+  ],
+  "width_m": 0.19,
+  "depth_m": 0.072,
+  "height_m": 0.054,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.0,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "metal": [
+    "MAT-MET-BBZ-001",
+    "MAT-MET-BRS-007",
+    "MAT-MET-MBK-001",
+    "MAT-MET-CHR-001",
+    "MAT-MET-SST-001"
+   ]
+  },
+  "default_materials": {
+   "metal": "MAT-MET-BBZ-001"
+  },
+  "price_tier": "economy",
+  "price_sar": 220,
+  "price_estimated": true,
+  "spec_en": "Robe hooks, pair, 190 x 70 x 55 mm (at 150 mm centres): solid brass, round rose, upturned arm with ball end, brushed bronze PVD; concealed screw fixing. At about 1,700 mm.",
+  "spec_ar": "علّاقات أرواب، زوج، 190 x 70 x 55 mm (بمسافة 150 مم بين المحاور): نحاس مصمت، بقاعدة دائرية وذراع مرفوع ينتهي بكرة، برونز مصنفر PVD؛ تثبيت ببراغي مخفية. على ارتفاع 1,700 مم تقريبًا.",
+  "source": "Procedural (this library, tools/procedural/bath_warm.py, robe_hooks)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/decor/HOK/HOK-BBZ-WRM-015/HOK-BBZ-WRM-015.blend",
+   "glb": "library/decor/HOK/HOK-BBZ-WRM-015/HOK-BBZ-WRM-015.glb",
+   "web_glb": "library/decor/HOK/HOK-BBZ-WRM-015/HOK-BBZ-WRM-015_web.glb",
+   "plan_svg": "library/decor/HOK/HOK-BBZ-WRM-015/HOK-BBZ-WRM-015_plan.svg",
+   "ifc": "library/decor/HOK/HOK-BBZ-WRM-015/HOK-BBZ-WRM-015.ifc",
+   "thumb": "library/decor/HOK/HOK-BBZ-WRM-015/HOK-BBZ-WRM-015_thumb.png",
+   "textures": "library/decor/HOK/HOK-BBZ-WRM-015/textures/"
+  },
+  "web_glb_bytes": 469312,
+  "tris_full": 2560,
+  "tris_web": 2560,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Pair of bronze robe hooks with ball ends reads correctly.",
+  "status": "approved"
+ },
+ {
+  "code": "TRH-ARM-WRM-016",
+  "type": "roll_holder",
+  "section": "decor",
+  "form_family": "WRM",
+  "name_en": "Toilet roll holder, brushed bronze",
+  "name_ar": "حامل ورق تواليت، برونز مصنفر",
+  "styles": [
+   "warm_contemporary",
+   "modern",
+   "modern_classic"
+  ],
+  "rooms": [
+   "bathroom"
+  ],
+  "width_m": 0.15,
+  "depth_m": 0.138,
+  "height_m": 0.116,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.0,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "metal": [
+    "MAT-MET-BBZ-001",
+    "MAT-MET-BRS-007",
+    "MAT-MET-MBK-001",
+    "MAT-MET-CHR-001",
+    "MAT-MET-SST-001"
+   ],
+   "paper": [
+    "MAT-PAP-RIC-001"
+   ]
+  },
+  "default_materials": {
+   "metal": "MAT-MET-BBZ-001",
+   "paper": "MAT-PAP-RIC-001"
+  },
+  "price_tier": "economy",
+  "price_sar": 240,
+  "price_estimated": true,
+  "spec_en": "Toilet roll holder, 150 x 140 x 115 mm: solid brass L-arm on a square rose, brushed bronze PVD; concealed fixing. Beside the WC at about 650 to 750 mm.",
+  "spec_ar": "حامل ورق تواليت، 150 x 140 x 115 mm: ذراع على شكل L من النحاس المصمت على قاعدة مربعة، برونز مصنفر PVD؛ تثبيت مخفي. بجانب المرحاض على ارتفاع 650 إلى 750 مم تقريبًا.",
+  "source": "Procedural (this library, tools/procedural/bath_modern.py, roll_holder)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/decor/TRH/TRH-ARM-WRM-016/TRH-ARM-WRM-016.blend",
+   "glb": "library/decor/TRH/TRH-ARM-WRM-016/TRH-ARM-WRM-016.glb",
+   "web_glb": "library/decor/TRH/TRH-ARM-WRM-016/TRH-ARM-WRM-016_web.glb",
+   "plan_svg": "library/decor/TRH/TRH-ARM-WRM-016/TRH-ARM-WRM-016_plan.svg",
+   "ifc": "library/decor/TRH/TRH-ARM-WRM-016/TRH-ARM-WRM-016.ifc",
+   "thumb": "library/decor/TRH/TRH-ARM-WRM-016/TRH-ARM-WRM-016_thumb.png",
+   "textures": "library/decor/TRH/TRH-ARM-WRM-016/textures/"
+  },
+  "web_glb_bytes": 727772,
+  "tris_full": 884,
+  "tris_web": 884,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Bronze roll holder with roll reads correctly.",
+  "status": "approved"
+ },
+ {
+  "code": "WSC-GLB-BBZ-014",
+  "type": "sconce",
+  "section": "lighting",
+  "form_family": "WRM",
+  "name_en": "IP44 wall light with opal globe, brushed bronze",
+  "name_ar": "إضاءة جدارية IP44 بكرة زجاج أوبال، برونز مصنفر",
+  "styles": [
+   "warm_contemporary",
+   "modern_classic",
+   "modern"
+  ],
+  "rooms": [
+   "bathroom",
+   "entrance",
+   "master_bedroom"
+  ],
+  "width_m": 0.14,
+  "depth_m": 0.19,
+  "height_m": 0.231,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.0,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "metal": [
+    "MAT-MET-BBZ-001",
+    "MAT-MET-BRS-007",
+    "MAT-MET-MBK-001",
+    "MAT-MET-CHR-001",
+    "MAT-MET-SST-001"
+   ],
+   "glass": [
+    "MAT-GLS-OPL-001"
+   ],
+   "bulb": [
+    "MAT-LGT-BLB-001"
+   ]
+  },
+  "default_materials": {
+   "metal": "MAT-MET-BBZ-001",
+   "glass": "MAT-GLS-OPL-001",
+   "bulb": "MAT-LGT-BLB-001"
+  },
+  "price_tier": "mid",
+  "price_sar": 690,
+  "price_estimated": true,
+  "spec_en": "Wall light, 140 x 190 x 230 mm: round back plate and short arm in brushed bronze, 140 mm hand-blown opal glass globe in a gallery, IP44 for bathroom zone 2; G9 LED 3 W, 2700 K (included). Pairs either side of a mirror at about 1,600 to 1,700 mm.",
+  "spec_ar": "إضاءة جدارية، 140 x 190 x 230 mm: قاعدة دائرية وذراع قصير برونزي مصنفر، وكرة زجاج أوبال منفوخ يدويًا 140 مم في حامل، بحماية IP44 للمنطقة 2 في الحمام؛ لمبة G9 LED بقدرة 3 واط و2700 كلفن (مشمولة). تُركَّب زوجًا على جانبي المرآة على ارتفاع 1,600 إلى 1,700 مم تقريبًا.",
+  "source": "Procedural (this library, tools/procedural/bath_warm.py, sconce_globe)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/lighting/WSC/WSC-GLB-BBZ-014/WSC-GLB-BBZ-014.blend",
+   "glb": "library/lighting/WSC/WSC-GLB-BBZ-014/WSC-GLB-BBZ-014.glb",
+   "web_glb": "library/lighting/WSC/WSC-GLB-BBZ-014/WSC-GLB-BBZ-014_web.glb",
+   "plan_svg": "library/lighting/WSC/WSC-GLB-BBZ-014/WSC-GLB-BBZ-014_plan.svg",
+   "ifc": "library/lighting/WSC/WSC-GLB-BBZ-014/WSC-GLB-BBZ-014.ifc",
+   "thumb": "library/lighting/WSC/WSC-GLB-BBZ-014/WSC-GLB-BBZ-014_thumb.png",
+   "textures": "library/lighting/WSC/WSC-GLB-BBZ-014/textures/"
+  },
+  "web_glb_bytes": 525780,
+  "tris_full": 3904,
+  "tris_web": 3904,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Round bronze plate, short arm and opal globe in a gallery read as a real sconce.",
+  "status": "approved"
+ },
+ {
+  "code": "PND-OPL-WRM-020",
+  "type": "pendant",
+  "section": "lighting",
+  "form_family": "WRM",
+  "name_en": "Opal-glass globe pendant, IP44, brushed bronze, 20 cm",
+  "name_ar": "إضاءة معلّقة بكرة زجاج أوبال، IP44، برونز مصنفر، 20 سم",
+  "styles": [
+   "warm_contemporary",
+   "modern_classic",
+   "modern"
+  ],
+  "rooms": [
+   "bathroom",
+   "master_bedroom",
+   "dining",
+   "entrance"
+  ],
+  "width_m": 0.2,
+  "depth_m": 0.2,
+  "height_m": 0.83,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.0,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "metal": [
+    "MAT-MET-BBZ-001",
+    "MAT-MET-BRS-007",
+    "MAT-MET-MBK-001",
+    "MAT-MET-CHR-001",
+    "MAT-MET-SST-001"
+   ],
+   "glass": [
+    "MAT-GLS-OPL-001"
+   ],
+   "bulb": [
+    "MAT-LGT-BLB-001"
+   ]
+  },
+  "default_materials": {
+   "metal": "MAT-MET-BBZ-001",
+   "glass": "MAT-GLS-OPL-001",
+   "bulb": "MAT-LGT-BLB-001"
+  },
+  "price_tier": "mid",
+  "price_sar": 750,
+  "price_estimated": true,
+  "spec_en": "Pendant, 200 x 200 x 830 mm: 200 mm opal glass globe on a fabric cable with a brushed bronze canopy and cap, IP44; E27 LED 6 W, 2700 K (included). In a bathroom, keep out of zones 0 and 1; cable cut to length on site.",
+  "spec_ar": "إضاءة معلّقة، 200 x 200 x 830 mm: كرة زجاج أوبال 200 مم على كابل مكسو بالقماش مع قاعدة سقفية وغطاء برونزي مصنفر، IP44؛ لمبة E27 LED بقدرة 6 واط و2700 كلفن (مشمولة). في الحمام تُبعد عن المنطقتين 0 و1؛ يُقص الكابل بالطول المطلوب في الموقع.",
+  "source": "Procedural (this library, tools/procedural/bath_modern.py, pendant_opal)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/lighting/PND/PND-OPL-WRM-020/PND-OPL-WRM-020.blend",
+   "glb": "library/lighting/PND/PND-OPL-WRM-020/PND-OPL-WRM-020.glb",
+   "web_glb": "library/lighting/PND/PND-OPL-WRM-020/PND-OPL-WRM-020_web.glb",
+   "plan_svg": "library/lighting/PND/PND-OPL-WRM-020/PND-OPL-WRM-020_plan.svg",
+   "ifc": "library/lighting/PND/PND-OPL-WRM-020/PND-OPL-WRM-020.ifc",
+   "thumb": "library/lighting/PND/PND-OPL-WRM-020/PND-OPL-WRM-020_thumb.png",
+   "textures": "library/lighting/PND/PND-OPL-WRM-020/textures/"
+  },
+  "web_glb_bytes": 565388,
+  "tris_full": 5340,
+  "tris_web": 5340,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Opal globe on a cord with bronze canopy reads correctly.",
+  "status": "approved"
+ },
+ {
+  "code": "DLT-REC-WRM-009",
+  "type": "downlight",
+  "section": "lighting",
+  "form_family": "WRM",
+  "name_en": "Recessed IP65 LED downlight, brushed bronze trim, 90 mm",
+  "name_ar": "إضاءة سقفية غاطسة LED بحماية IP65، إطار برونز مصنفر، 90 مم",
+  "styles": [
+   "warm_contemporary",
+   "modern",
+   "modern_classic"
+  ],
+  "rooms": [
+   "bathroom",
+   "entrance",
+   "living",
+   "master_bedroom",
+   "dining"
+  ],
+  "width_m": 0.09,
+  "depth_m": 0.09,
+  "height_m": 0.03,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.0,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "metal": [
+    "MAT-MET-BBZ-001",
+    "MAT-PNT-WHT-001",
+    "MAT-MET-MBK-001",
+    "MAT-MET-CHR-001",
+    "MAT-MET-SST-001"
+   ],
+   "bulb": [
+    "MAT-LGT-BLB-001"
+   ]
+  },
+  "default_materials": {
+   "metal": "MAT-MET-BBZ-001",
+   "bulb": "MAT-LGT-BLB-001"
+  },
+  "price_tier": "economy",
+  "price_sar": 170,
+  "price_estimated": true,
+  "spec_en": "Recessed downlight, 90 x 90 x 30 mm: die-cast aluminium with a brushed bronze trim, frosted lens, IP65 (shower-rated), 7 W LED, 2700 K, CRI 90, 68 mm cut-out; needs about 70 mm ceiling void.",
+  "spec_ar": "إضاءة سقفية غاطسة، 90 x 90 x 30 mm: ألومنيوم مصبوب بإطار برونزي مصنفر، وعدسة مصنفرة، بحماية IP65 (مناسبة للدش)، LED بقدرة 7 واط و2700 كلفن ومؤشر تجسيد لوني 90، فتحة قطع 68 مم؛ تحتاج فراغ سقف 70 مم تقريبًا.",
+  "source": "Procedural (this library, tools/procedural/bath_modern.py, downlight)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/lighting/DLT/DLT-REC-WRM-009/DLT-REC-WRM-009.blend",
+   "glb": "library/lighting/DLT/DLT-REC-WRM-009/DLT-REC-WRM-009.glb",
+   "web_glb": "library/lighting/DLT/DLT-REC-WRM-009/DLT-REC-WRM-009_web.glb",
+   "plan_svg": "library/lighting/DLT/DLT-REC-WRM-009/DLT-REC-WRM-009_plan.svg",
+   "ifc": "library/lighting/DLT/DLT-REC-WRM-009/DLT-REC-WRM-009.ifc",
+   "thumb": "library/lighting/DLT/DLT-REC-WRM-009/DLT-REC-WRM-009_thumb.png",
+   "textures": "library/lighting/DLT/DLT-REC-WRM-009/textures/"
+  },
+  "web_glb_bytes": 455360,
+  "tris_full": 1788,
+  "tris_web": 1788,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Recessed downlight with bronze trim and frosted lens reads as a real product.",
+  "status": "approved"
+ },
+ {
+  "code": "TWL-STK-WRM-036",
+  "type": "towels",
+  "section": "textiles",
+  "form_family": "WRM",
+  "name_en": "Folded cotton towels, warm oat, set of two bath and two hand towels",
+  "name_ar": "مناشف قطنية مطوية، شوفاني دافئ، طقم منشفتين للاستحمام ومنشفتين لليد",
+  "styles": [
+   "warm_contemporary",
+   "bohemian",
+   "scandinavian",
+   "modern_classic"
+  ],
+  "rooms": [
+   "bathroom"
+  ],
+  "width_m": 0.367,
+  "depth_m": 0.266,
+  "height_m": 0.168,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.0,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "fabric": [
+    "MAT-FAB-TRO-001",
+    "MAT-FAB-TRY-001",
+    "MAT-FAB-TRG-001"
+   ]
+  },
+  "default_materials": {
+   "fabric": "MAT-FAB-TRO-001"
+  },
+  "price_tier": "economy",
+  "price_sar": 320,
+  "price_estimated": true,
+  "spec_en": "Towel set, 365 x 265 x 170 mm (folded stack): 600 g/m2 combed-cotton terry, two bath towels 70 x 140 cm and two hand towels 50 x 90 cm, warm oat (also white, stone grey).",
+  "spec_ar": "طقم مناشف، 365 x 265 x 170 mm (مطوية فوق بعضها): قطن ممشط بوبر حلقي 600 جم/م²، منشفتان للاستحمام 70 × 140 سم ومنشفتان لليد 50 × 90 سم، شوفاني دافئ (متوفر أيضًا أبيض ورمادي حجري).",
+  "source": "Procedural (this library, tools/procedural/bath_modern.py, towels_stack)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/textiles/TWL/TWL-STK-WRM-036/TWL-STK-WRM-036.blend",
+   "glb": "library/textiles/TWL/TWL-STK-WRM-036/TWL-STK-WRM-036.glb",
+   "web_glb": "library/textiles/TWL/TWL-STK-WRM-036/TWL-STK-WRM-036_web.glb",
+   "plan_svg": "library/textiles/TWL/TWL-STK-WRM-036/TWL-STK-WRM-036_plan.svg",
+   "ifc": "library/textiles/TWL/TWL-STK-WRM-036/TWL-STK-WRM-036.ifc",
+   "thumb": "library/textiles/TWL/TWL-STK-WRM-036/TWL-STK-WRM-036_thumb.png",
+   "textures": "library/textiles/TWL/TWL-STK-WRM-036/textures/"
+  },
+  "web_glb_bytes": 766704,
+  "tris_full": 152280,
+  "tris_web": 24000,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Folded oat towels with visible fold layers read correctly. Minor: folds are idealised; pile is in the material only.",
+  "status": "approved"
+ },
+ {
+  "code": "BMT-TRO-WRM-090",
+  "type": "bath_mat",
+  "section": "textiles",
+  "form_family": "WRM",
+  "name_en": "Cotton terry bath mat, warm oat, 60 x 90",
+  "name_ar": "دواسة حمام قطن بوبر حلقي، شوفاني دافئ، 60 × 90",
+  "styles": [
+   "warm_contemporary",
+   "bohemian",
+   "scandinavian",
+   "modern_classic"
+  ],
+  "rooms": [
+   "bathroom"
+  ],
+  "width_m": 0.902,
+  "depth_m": 0.602,
+  "height_m": 0.015,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.0,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "fabric": [
+    "MAT-FAB-TRO-001",
+    "MAT-FAB-TRY-001",
+    "MAT-FAB-TRG-001"
+   ]
+  },
+  "default_materials": {
+   "fabric": "MAT-FAB-TRO-001"
+  },
+  "price_tier": "economy",
+  "price_sar": 190,
+  "price_estimated": true,
+  "spec_en": "Bath mat, 900 x 600 x 15 mm: heavy 1,000 g/m2 cotton terry with a non-slip backing, warm oat; machine washable.",
+  "spec_ar": "دواسة حمام، 900 x 600 x 15 mm: قطن ثقيل بوبر حلقي 1,000 جم/م² مع ظهر مانع للانزلاق، شوفاني دافئ؛ قابلة للغسل في الغسالة.",
+  "source": "Procedural (this library, tools/procedural/bath_modern.py, bath_mat)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/textiles/BMT/BMT-TRO-WRM-090/BMT-TRO-WRM-090.blend",
+   "glb": "library/textiles/BMT/BMT-TRO-WRM-090/BMT-TRO-WRM-090.glb",
+   "web_glb": "library/textiles/BMT/BMT-TRO-WRM-090/BMT-TRO-WRM-090_web.glb",
+   "plan_svg": "library/textiles/BMT/BMT-TRO-WRM-090/BMT-TRO-WRM-090_plan.svg",
+   "ifc": "library/textiles/BMT/BMT-TRO-WRM-090/BMT-TRO-WRM-090.ifc",
+   "thumb": "library/textiles/BMT/BMT-TRO-WRM-090/BMT-TRO-WRM-090_thumb.png",
+   "textures": "library/textiles/BMT/BMT-TRO-WRM-090/textures/"
+  },
+  "web_glb_bytes": 700484,
+  "tris_full": 22748,
+  "tris_web": 22748,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Oat terry mat reads correctly. Minor: the loop pile is a normal-map effect.",
+  "status": "approved"
+ },
+ {
+  "code": "NIC-ARC-WRM-040",
+  "type": "niche",
+  "section": "architectural",
+  "form_family": "WRM",
+  "name_en": "Arched shower niche, handmade-look tile, stone sill, 40 x 60",
+  "name_ar": "تجويف دش مقوّس ببلاط بمظهر يدوي وعتبة حجرية، 40 × 60",
+  "styles": [
+   "warm_contemporary",
+   "modern_arabic",
+   "bohemian",
+   "modern_classic"
+  ],
+  "rooms": [
+   "bathroom"
+  ],
+  "width_m": 0.44,
+  "depth_m": 0.12,
+  "height_m": 0.64,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.0,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "tile": [
+    "MAT-TIL-SND-001",
+    "MAT-TIL-TRV-001",
+    "MAT-TIL-GRY-001",
+    "MAT-TIL-WHT-001"
+   ],
+   "stone": [
+    "MAT-STN-TRV-009",
+    "MAT-STN-MRB-014",
+    "MAT-STN-WHT-021"
+   ]
+  },
+  "default_materials": {
+   "tile": "MAT-TIL-SND-001",
+   "stone": "MAT-STN-TRV-009"
+  },
+  "price_tier": "mid",
+  "price_sar": 1300,
+  "price_estimated": true,
+  "spec_en": "Shower niche, 440 x 120 x 640 mm: prefabricated waterproof foam-board arched niche set into the wall, lined with 6.5 x 20 cm handmade-look glazed tile in warm sand and finished with a projecting honed travertine sill. Supply and install, including waterproofing and tiling.",
+  "spec_ar": "تجويف دش، 440 x 120 x 640 mm: صندوق تجويف مقوّس جاهز من ألواح فوم مقاومة للماء يُركَّب داخل الجدار، مبطّن ببلاط مزجج بمظهر يدوي 6.5 × 20 سم بلون رملي دافئ، مع عتبة بارزة من الترافرتين المصقول. شامل التوريد والتركيب، ويشمل العزل المائي والتبليط.",
+  "source": "Procedural (this library, tools/procedural/bath_warm.py, niche_arch)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/architectural/NIC/NIC-ARC-WRM-040/NIC-ARC-WRM-040.blend",
+   "glb": "library/architectural/NIC/NIC-ARC-WRM-040/NIC-ARC-WRM-040.glb",
+   "web_glb": "library/architectural/NIC/NIC-ARC-WRM-040/NIC-ARC-WRM-040_web.glb",
+   "plan_svg": "library/architectural/NIC/NIC-ARC-WRM-040/NIC-ARC-WRM-040_plan.svg",
+   "ifc": "library/architectural/NIC/NIC-ARC-WRM-040/NIC-ARC-WRM-040.ifc",
+   "thumb": "library/architectural/NIC/NIC-ARC-WRM-040/NIC-ARC-WRM-040_thumb.png",
+   "textures": "library/architectural/NIC/NIC-ARC-WRM-040/textures/"
+  },
+  "web_glb_bytes": 559184,
+  "tris_full": 3812,
+  "tris_web": 3812,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Arched niche lined with handmade-look glazed tile and a travertine sill reads convincingly.",
+  "status": "approved"
+ },
+ {
+  "code": "BNC-TRV-WRM-120",
+  "type": "shower_bench",
+  "section": "architectural",
+  "form_family": "WRM",
+  "name_en": "Built-in shower bench, tiled, travertine top, 120 cm",
+  "name_ar": "دكة دش مبنية مبلّطة بسطح ترافرتين، 120 سم",
+  "styles": [
+   "warm_contemporary",
+   "modern",
+   "modern_arabic"
+  ],
+  "rooms": [
+   "bathroom"
+  ],
+  "width_m": 1.2,
+  "depth_m": 0.4,
+  "height_m": 0.45,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.6,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "tile": [
+    "MAT-TIL-TRV-001",
+    "MAT-TIL-SND-001",
+    "MAT-TIL-GRY-001"
+   ],
+   "stone": [
+    "MAT-STN-TRV-009",
+    "MAT-STN-MRB-014",
+    "MAT-STN-WHT-021"
+   ]
+  },
+  "default_materials": {
+   "tile": "MAT-TIL-TRV-001",
+   "stone": "MAT-STN-TRV-009"
+  },
+  "price_tier": "premium",
+  "price_sar": 2400,
+  "price_estimated": true,
+  "spec_en": "Shower bench, 1200 x 400 x 450 mm: block-work or waterproof foam-board body, tanked and tiled in travertine-look porcelain, with a 30 mm honed travertine top overhanging 20 mm at the front and falling slightly to the shower. Supply and install.",
+  "spec_ar": "دكة دش، 1200 x 400 x 450 mm: جسم من البلوك أو ألواح فوم مقاومة للماء، معزول ومبلّط ببورسلين بمظهر الترافرتين، بسطح ترافرتين مصقول 30 مم يبرز 20 مم من الأمام بميل خفيف نحو الدش. شامل التوريد والتركيب.",
+  "source": "Procedural (this library, tools/procedural/bath_warm.py, bench_built)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/architectural/BNC/BNC-TRV-WRM-120/BNC-TRV-WRM-120.blend",
+   "glb": "library/architectural/BNC/BNC-TRV-WRM-120/BNC-TRV-WRM-120.glb",
+   "web_glb": "library/architectural/BNC/BNC-TRV-WRM-120/BNC-TRV-WRM-120_web.glb",
+   "plan_svg": "library/architectural/BNC/BNC-TRV-WRM-120/BNC-TRV-WRM-120_plan.svg",
+   "ifc": "library/architectural/BNC/BNC-TRV-WRM-120/BNC-TRV-WRM-120.ifc",
+   "thumb": "library/architectural/BNC/BNC-TRV-WRM-120/BNC-TRV-WRM-120_thumb.png",
+   "textures": "library/architectural/BNC/BNC-TRV-WRM-120/textures/"
+  },
+  "web_glb_bytes": 311160,
+  "tris_full": 376,
+  "tris_web": 376,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Tiled block bench with a travertine top reads correctly.",
+  "status": "approved"
  }
 ]

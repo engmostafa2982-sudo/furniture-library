@@ -1,0 +1,51 @@
+{
+ "code": "BNC-TRV-WRM-120",
+ "dims_m": [
+  1.2,
+  0.4,
+  0.45
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "tile",
+  "stone"
+ ],
+ "full_tris": 376,
+ "web_tris": 376,
+ "web_bytes": 311160,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "BNC-TRV-WRM-120_TileTravertineLook001_Color_2k.jpg",
+  "BNC-TRV-WRM-120_TileTravertineLook001_NormalGL_2k.jpg",
+  "BNC-TRV-WRM-120_TileTravertineLook001_Roughness_2k.jpg",
+  "BNC-TRV-WRM-120_Travertine009Honed_Color_2k.jpg",
+  "BNC-TRV-WRM-120_Travertine009Honed_NormalGL_2k.jpg",
+  "BNC-TRV-WRM-120_Travertine009Honed_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/bath_warm.py, bench_built)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/architectural/BNC/BNC-TRV-WRM-120/BNC-TRV-WRM-120.blend",
+  "glb": "library/architectural/BNC/BNC-TRV-WRM-120/BNC-TRV-WRM-120.glb",
+  "web_glb": "library/architectural/BNC/BNC-TRV-WRM-120/BNC-TRV-WRM-120_web.glb",
+  "plan_svg": "library/architectural/BNC/BNC-TRV-WRM-120/BNC-TRV-WRM-120_plan.svg",
+  "ifc": "library/architectural/BNC/BNC-TRV-WRM-120/BNC-TRV-WRM-120.ifc",
+  "thumb": "library/architectural/BNC/BNC-TRV-WRM-120/BNC-TRV-WRM-120_thumb.png",
+  "textures": "library/architectural/BNC/BNC-TRV-WRM-120/textures/"
+ },
+ "build_log": [
+  "   0.1s geometry ok dims=[1.2, 0.4, 0.45] faces=196 slots=['tile', 'stone']",
+  "   0.1s seat height None",
+  "   0.7s blend + full glb ok, textures=6",
+  "   0.9s plan svg ok",
+  "   1.0s ifc ok",
+  " 144.9s thumbnail ok",
+  " 146.2s web glb 0.31 MB, tex 1024px q82, tris 376, draco=False"
+ ]
+}

@@ -1,0 +1,51 @@
+{
+ "code": "MIR-PIL-BBZ-050",
+ "dims_m": [
+  0.5,
+  0.028,
+  1.0
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "frame",
+  "glass"
+ ],
+ "full_tris": 6184,
+ "web_tris": 6184,
+ "web_bytes": 673396,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "MIR-PIL-BBZ-050_BronzeBrushed001_Color_2k.jpg",
+  "MIR-PIL-BBZ-050_BronzeBrushed001_NormalGL_2k.jpg",
+  "MIR-PIL-BBZ-050_BronzeBrushed001_Roughness_2k.jpg",
+  "MIR-PIL-BBZ-050_Mirror001_Color_2k.jpg",
+  "MIR-PIL-BBZ-050_Mirror001_NormalGL_2k.jpg",
+  "MIR-PIL-BBZ-050_Mirror001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/bath_warm.py, mirror_pill)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/decor/MIR/MIR-PIL-BBZ-050/MIR-PIL-BBZ-050.blend",
+  "glb": "library/decor/MIR/MIR-PIL-BBZ-050/MIR-PIL-BBZ-050.glb",
+  "web_glb": "library/decor/MIR/MIR-PIL-BBZ-050/MIR-PIL-BBZ-050_web.glb",
+  "plan_svg": "library/decor/MIR/MIR-PIL-BBZ-050/MIR-PIL-BBZ-050_plan.svg",
+  "ifc": "library/decor/MIR/MIR-PIL-BBZ-050/MIR-PIL-BBZ-050.ifc",
+  "thumb": "library/decor/MIR/MIR-PIL-BBZ-050/MIR-PIL-BBZ-050_thumb.png",
+  "textures": "library/decor/MIR/MIR-PIL-BBZ-050/textures/"
+ },
+ "build_log": [
+  "   0.1s geometry ok dims=[0.5, 0.028, 1.0] faces=4120 slots=['frame', 'glass']",
+  "   0.1s seat height None",
+  "   0.3s blend + full glb ok, textures=6",
+  "   1.4s plan svg ok",
+  "   1.5s ifc ok",
+  " 281.7s thumbnail ok",
+  " 281.7s web glb 0.67 MB, tex 1024px q82, tris 6184, draco=False"
+ ]
+}

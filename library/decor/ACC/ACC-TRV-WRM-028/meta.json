@@ -1,0 +1,51 @@
+{
+ "code": "ACC-TRV-WRM-028",
+ "dims_m": [
+  0.277,
+  0.09,
+  0.182
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "stone",
+  "metal"
+ ],
+ "full_tris": 3416,
+ "web_tris": 3416,
+ "web_bytes": 680048,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "ACC-TRV-WRM-028_BronzeBrushed001_Color_2k.jpg",
+  "ACC-TRV-WRM-028_BronzeBrushed001_NormalGL_2k.jpg",
+  "ACC-TRV-WRM-028_BronzeBrushed001_Roughness_2k.jpg",
+  "ACC-TRV-WRM-028_Travertine009Honed_Color_2k.jpg",
+  "ACC-TRV-WRM-028_Travertine009Honed_NormalGL_2k.jpg",
+  "ACC-TRV-WRM-028_Travertine009Honed_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/bath_warm.py, accessory_stone)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/decor/ACC/ACC-TRV-WRM-028/ACC-TRV-WRM-028.blend",
+  "glb": "library/decor/ACC/ACC-TRV-WRM-028/ACC-TRV-WRM-028.glb",
+  "web_glb": "library/decor/ACC/ACC-TRV-WRM-028/ACC-TRV-WRM-028_web.glb",
+  "plan_svg": "library/decor/ACC/ACC-TRV-WRM-028/ACC-TRV-WRM-028_plan.svg",
+  "ifc": "library/decor/ACC/ACC-TRV-WRM-028/ACC-TRV-WRM-028.ifc",
+  "thumb": "library/decor/ACC/ACC-TRV-WRM-028/ACC-TRV-WRM-028_thumb.png",
+  "textures": "library/decor/ACC/ACC-TRV-WRM-028/textures/"
+ },
+ "build_log": [
+  "   0.1s geometry ok dims=[0.277, 0.09, 0.182] faces=1868 slots=['stone', 'metal']",
+  "   0.1s seat height None",
+  "   0.7s blend + full glb ok, textures=6",
+  "   1.7s plan svg ok",
+  "   1.9s ifc ok",
+  " 293.1s thumbnail ok",
+  " 294.0s web glb 0.68 MB, tex 1024px q82, tris 3416, draco=False"
+ ]
+}

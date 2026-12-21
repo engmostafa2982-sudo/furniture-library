@@ -26,6 +26,7 @@ SETS = {
     "Fabric066Oat": {"src": "Fabric066", "color_target": (196, 180, 152), "color_contrast": 0.8,
                      "note": "colour re-centred to warm oat sRGB (196,180,152), contrast x0.8"},
     # white cotton-linen bedding
+    "Wood068Teak": {"src": "Wood068", "color_target": (146, 100, 62), "color_contrast": 1.35, "luma_only": True, "note": "re-toned from luminance to oiled teak sRGB (146,100,62), grain contrast x1.35 (batch 17: bath stool, ladder, caddy, duckboard)"},
     "Wood068Oak": {"src": "Wood068", "color_target": (178, 146, 112), "color_contrast": 1.3, "luma_only": True, "note": "re-toned from luminance to natural light oak sRGB (178,146,112), grain contrast x1.3 (smooth veneer grain for casegoods)"},
     "Fabric066White": {"src": "Fabric066", "color_target": (230, 226, 216), "color_contrast": 0.45,
                        "note": "colour re-centred to off-white sRGB (230,226,216), contrast x0.45 (bedding)"},

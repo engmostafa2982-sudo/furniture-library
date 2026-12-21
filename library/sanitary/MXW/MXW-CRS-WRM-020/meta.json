@@ -1,0 +1,47 @@
+{
+ "code": "MXW-CRS-WRM-020",
+ "dims_m": [
+  0.2577,
+  0.2005,
+  0.0838
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "metal"
+ ],
+ "full_tris": 5532,
+ "web_tris": 5532,
+ "web_bytes": 581948,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "MXW-CRS-WRM-020_BronzeBrushed001_Color_2k.jpg",
+  "MXW-CRS-WRM-020_BronzeBrushed001_NormalGL_2k.jpg",
+  "MXW-CRS-WRM-020_BronzeBrushed001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/bath_warm.py, mixer_wall_cross)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/sanitary/MXW/MXW-CRS-WRM-020/MXW-CRS-WRM-020.blend",
+  "glb": "library/sanitary/MXW/MXW-CRS-WRM-020/MXW-CRS-WRM-020.glb",
+  "web_glb": "library/sanitary/MXW/MXW-CRS-WRM-020/MXW-CRS-WRM-020_web.glb",
+  "plan_svg": "library/sanitary/MXW/MXW-CRS-WRM-020/MXW-CRS-WRM-020_plan.svg",
+  "ifc": "library/sanitary/MXW/MXW-CRS-WRM-020/MXW-CRS-WRM-020.ifc",
+  "thumb": "library/sanitary/MXW/MXW-CRS-WRM-020/MXW-CRS-WRM-020_thumb.png",
+  "textures": "library/sanitary/MXW/MXW-CRS-WRM-020/textures/"
+ },
+ "build_log": [
+  "   0.1s geometry ok dims=[0.2577, 0.2005, 0.0838] faces=2514 slots=['metal']",
+  "   0.1s seat height None",
+  "   0.3s blend + full glb ok, textures=3",
+  "   2.6s plan svg ok",
+  "   2.8s ifc ok",
+  " 243.5s thumbnail ok",
+  " 243.6s web glb 0.58 MB, tex 1024px q82, tris 5532, draco=False"
+ ]
+}

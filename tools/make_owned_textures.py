@@ -1251,3 +1251,85 @@ def terry(name, rgb, seed, desc):
 
 terry("TerryWhite001", (238, 236, 230), 168, "cotton terry towelling (loop pile), white, 0.15 m tile")
 terry("TerryStone001", (150, 146, 138), 169, "cotton terry towelling (loop pile), stone grey, 0.15 m tile")
+
+
+# ================================================================ batch 17 (bathroom, warm contemporary)
+metal_finish("BronzeBrushed001", (120, 97, 74), 0.32, 171, "brushed bronze PVD on brass, warm mid-brown, fine grain along U, 0.2 m tile", brushed=0.55)
+solid_surface("SolidSurfaceSand001", (222, 212, 196), 0.36, 172, "matte warm-sand cast mineral composite (stone resin / solid surface), 0.5 m tile")
+terry("TerryOat001", (204, 190, 166), 173, "cotton terry towelling (loop pile), warm oat, 0.15 m tile")
+
+
+def travertine_tile(name, tw, th, ncol, nrow, grout, rgb, grout_rgb, rough, seed, desc, px_mm=1.0):
+    """Travertine-look porcelain: horizontal sedimentary bands, filled pores (small elongated
+    darker flecks), tile-to-tile tone shift; each tile shows a different part of the vein field."""
+    r_ = np.random.default_rng(seed)
+    W, H = int(tw * ncol / px_mm), int(th * nrow / px_mm)
+    yy_, xx_ = np.mgrid[0:H, 0:W]
+    ci, ri = (xx_ * px_mm // tw).astype(int), (yy_ * px_mm // th).astype(int)
+    u, v = (xx_ * px_mm) % tw, (yy_ * px_mm) % th
+    edge = np.minimum(np.minimum(u, tw - u), np.minimum(v, th - v)); g = edge < grout / 2
+    n = max(W, H)
+    def streak(Lx, Ly):
+        k = (np.exp(-(np.minimum(np.arange(n), n - np.arange(n))[None, :] / Lx) ** 2)
+             * np.exp(-(np.minimum(np.arange(n), n - np.arange(n))[:, None] / Ly) ** 2))
+        s = _fft_conv(r_.normal(0, 1, (n, n)), k)[:H, :W]; return s / s.std()
+    bands = streak(260, 6) + 0.6 * streak(120, 2.5)                       # long horizontal veins
+    cloud = streak(80, 40)
+    pores = streak(6, 1.2); pm = np.clip((pores - 2.3) / 0.8, 0, 1)        # elongated filled pores
+    tone = r_.normal(0, 1, (nrow + 1, ncol + 1))[ri, ci]
+    col = np.zeros((H, W, 3)) + np.array(rgb) * (1 + 0.025 * tone[..., None] + 0.028 * bands[..., None] + 0.025 * cloud[..., None])
+    col = col * (1 - 0.16 * pm[..., None]) + np.array((176, 156, 126)) * 0.16 * pm[..., None]
+    col[g] = grout_rgb
+    bev = np.clip(edge / (grout * 1.2 + 1e-6), 0, 1)
+    hgt = bev - 1.0 * g - 0.08 * pm + 0.01 * r_.normal(0, 1, (H, W))
+    ro = np.where(g, 0.9, rough + 0.03 * cloud + 0.08 * pm)
+    save(name, {"Color": col, "NormalGL": normal_from(hgt, 1.5), "Roughness": ro.clip(0, 1) * 255},
+         {"dimX_cm": tw * ncol / 10, "dimY_cm": th * nrow / 10, "desc": desc})
+
+
+travertine_tile("TileTravertineLook001", 600, 1200, 2, 1, 2.0, (212, 196, 170), (196, 184, 164), 0.58, 174,
+                "rectified porcelain tile 600 x 1200 mm, travertine look (horizontal veins, filled pores), matt, 2 mm grout; texture covers 2 tiles (1.2 x 1.2 m)")
+
+
+def handmade_tile(name, tw, th, ncol, nrow, grout, rgb, grout_rgb, seed, desc, px_mm=0.5):
+    """Handmade-look glazed tile in brick bond: strong tile-to-tile tone shifts, pooled glaze
+    (darker at the edges), gently domed and wavy faces, gloss."""
+    r_ = np.random.default_rng(seed)
+    W, H = int(tw * ncol / px_mm), int(th * nrow / px_mm)
+    yy_, xx_ = np.mgrid[0:H, 0:W]
+    ri = (yy_ * px_mm // th).astype(int)
+    xs = xx_ * px_mm + (ri % 2) * tw / 2                                # brick bond (half offset)
+    ci = (xs // tw).astype(int) % ncol
+    u, v = xs % tw, (yy_ * px_mm) % th
+    edge = np.minimum(np.minimum(u, tw - u), np.minimum(v, th - v)); g = edge < grout / 2
+    tone = r_.normal(0, 1, (nrow + 1, ncol + 1))[ri, ci]
+    hue = r_.normal(0, 1, (nrow + 1, ncol + 1))[ri, ci]
+    n = max(W, H); wav = _fine(r_, n, 18)[:H, :W]; fine = _fine(r_, n, 2)[:H, :W]
+    pool = np.exp(-edge / 4.0)                                          # glaze pools darker at the edges
+    base = np.array(rgb) * (1 + 0.035 * tone[..., None])
+    base = base + np.array((3, 1, -3)) * hue[..., None]
+    col = base * (1 - 0.12 * pool[..., None] + 0.02 * wav[..., None]) + 1.5 * fine[..., None]
+    col[g] = grout_rgb
+    dome = np.sin(np.clip(u / tw, 0, 1) * np.pi) * np.sin(np.clip(v / th, 0, 1) * np.pi)
+    hgt = 0.6 * dome + 0.5 * wav + 0.6 * np.clip(edge / (grout * 1.5 + 1e-6), 0, 1) - 1.2 * g
+    ro = np.where(g, 0.9, 0.08 + 0.02 * wav)
+    save(name, {"Color": col, "NormalGL": normal_from(hgt, 2.2), "Roughness": ro.clip(0, 1) * 255},
+         {"dimX_cm": tw * ncol / 10, "dimY_cm": th * nrow / 10, "desc": desc})
+
+
+handmade_tile("TileHandmadeSand001", 200, 65, 3, 9, 2.0, (214, 196, 168), (206, 196, 180), 175,
+              "handmade-look glazed ceramic tile 65 x 200 mm, warm sand, gloss with pooled glaze, brick bond, 2 mm grout; texture 0.6 x 0.585 m")
+
+
+def fluted_glass(name, pitch_mm, seed, desc):
+    """Reeded (fluted) glass: parallel half-round flutes along V, 10 mm pitch; clear tint."""
+    n = 1024; mm_px = 200.0 / n                                         # 0.2 m tile
+    x = (np.arange(n) * mm_px) % pitch_mm
+    prof = np.sqrt(np.clip(1 - ((x - pitch_mm / 2) / (pitch_mm / 2)) ** 2, 0, 1))
+    hgt = np.tile(prof[None, :], (n, 1)) * 6.0
+    col = np.zeros((n, n, 3)) + (246, 247, 245)
+    save(name, {"Color": col, "NormalGL": normal_from(hgt, 4.0), "Roughness": np.full((n, n), 0.04 * 255)},
+         {"dimX_cm": 20, "dimY_cm": 20, "desc": desc})
+
+
+fluted_glass("GlassFluted001", 10.0, 176, "reeded (fluted) toughened glass, 10 mm half-round flutes running along V (vertical), 0.2 m tile")

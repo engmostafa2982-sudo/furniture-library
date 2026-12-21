@@ -2420,5 +2420,147 @@
   ],
   "price_sar_m2": 60,
   "price_est": true
+ },
+ "MAT-MET-BBZ-001": {
+  "type": "metal",
+  "subtype": "brushed bronze PVD on brass",
+  "name_en": "Brushed bronze (fittings finish)",
+  "name_ar": "برونز مصنفر (تشطيب أدوات)",
+  "src_dir": "_sources/owned/BronzeBrushed001/2K",
+  "acg_id": null,
+  "res": "2K",
+  "repeat_m": 0.2,
+  "tintable": false,
+  "bsdf": {
+   "Metallic": 1.0
+  },
+  "applies_to": [
+   "metal",
+   "handle",
+   "frame"
+  ],
+  "price_sar_m2": 1400,
+  "price_est": true,
+  "owned_id": "BronzeBrushed001"
+ },
+ "MAT-SLD-SND-001": {
+  "type": "solid_surface",
+  "subtype": "cast mineral composite, matt",
+  "name_en": "Matte warm-sand stone resin (solid surface)",
+  "name_ar": "ريزن حجري رملي دافئ مطفي (سوليد سيرفس)",
+  "src_dir": "_sources/owned/SolidSurfaceSand001/2K",
+  "acg_id": null,
+  "res": "2K",
+  "repeat_m": 0.5,
+  "tintable": false,
+  "bsdf": {},
+  "applies_to": [
+   "ceramic",
+   "body",
+   "top"
+  ],
+  "price_sar_m2": 900,
+  "price_est": true,
+  "owned_id": "SolidSurfaceSand001"
+ },
+ "MAT-FAB-TRO-001": {
+  "type": "fabric",
+  "subtype": "cotton terry, loop pile",
+  "name_en": "Cotton terry towelling, warm oat",
+  "name_ar": "قماش مناشف قطني بوبر حلقي، شوفاني دافئ",
+  "src_dir": "_sources/owned/TerryOat001/2K",
+  "acg_id": null,
+  "res": "2K",
+  "repeat_m": 0.15,
+  "tintable": false,
+  "bsdf": {},
+  "applies_to": [
+   "fabric"
+  ],
+  "price_sar_m2": 60,
+  "price_est": true,
+  "owned_id": "TerryOat001"
+ },
+ "MAT-TIL-TRV-001": {
+  "type": "tile",
+  "subtype": "rectified porcelain 600 x 1200 mm, matt",
+  "name_en": "Porcelain tile 60 x 120 cm, travertine look, matt",
+  "name_ar": "بلاط بورسلين 60 × 120 سم بمظهر الترافرتين، مطفي",
+  "src_dir": "_sources/owned/TileTravertineLook001/2K",
+  "acg_id": null,
+  "res": "2K",
+  "repeat_m": 1.2,
+  "tintable": false,
+  "bsdf": {},
+  "applies_to": [
+   "tile",
+   "panel",
+   "top"
+  ],
+  "price_sar_m2": 190,
+  "price_est": true,
+  "owned_id": "TileTravertineLook001"
+ },
+ "MAT-TIL-SND-001": {
+  "type": "tile",
+  "subtype": "handmade-look glazed ceramic 65 x 200 mm, gloss, brick bond",
+  "name_en": "Handmade-look glazed tile 6.5 x 20 cm, warm sand, brick bond",
+  "name_ar": "بلاط سيراميك مزجج بمظهر يدوي 6.5 × 20 سم، رملي دافئ، تركيب طوبي",
+  "src_dir": "_sources/owned/TileHandmadeSand001/2K",
+  "acg_id": null,
+  "res": "2K",
+  "repeat_m": 0.6,
+  "tintable": false,
+  "bsdf": {},
+  "applies_to": [
+   "tile",
+   "panel"
+  ],
+  "price_sar_m2": 320,
+  "price_est": true,
+  "owned_id": "TileHandmadeSand001"
+ },
+ "MAT-GLS-FLT-001": {
+  "type": "glass",
+  "subtype": "reeded (fluted) toughened glass",
+  "name_en": "Fluted (reeded) glass",
+  "name_ar": "زجاج مضلّع (فلوتد)",
+  "src_dir": "_sources/owned/GlassFluted001/2K",
+  "acg_id": null,
+  "res": "2K",
+  "repeat_m": 0.2,
+  "tintable": false,
+  "bsdf": {
+   "Transmission Weight": 1.0,
+   "IOR": 1.5,
+   "Roughness": 0.03
+  },
+  "applies_to": [
+   "glass"
+  ],
+  "price_sar_m2": 520,
+  "price_est": true,
+  "owned_id": "GlassFluted001"
+ },
+ "MAT-WOD-TEA-068": {
+  "type": "wood",
+  "subtype": "oiled solid hardwood, teak tone",
+  "name_en": "Teak, oiled (solid)",
+  "name_ar": "خشب تيك مزيّت (صلب)",
+  "src_dir": "_sources/derived/Wood068Teak/2K",
+  "acg_id": "Wood068",
+  "res": "2K",
+  "repeat_m": 0.8,
+  "tintable": true,
+  "bsdf": {},
+  "applies_to": [
+   "wood",
+   "legs",
+   "frame",
+   "top"
+  ],
+  "price_sar_m2": 520,
+  "price_est": true,
+  "derived": "Wood068Teak"
  }
 }

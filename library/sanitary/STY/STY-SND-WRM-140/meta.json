@@ -1,0 +1,51 @@
+{
+ "code": "STY-SND-WRM-140",
+ "dims_m": [
+  1.4,
+  0.9,
+  0.0333
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "body",
+  "metal"
+ ],
+ "full_tris": 2100,
+ "web_tris": 2100,
+ "web_bytes": 854988,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "STY-SND-WRM-140_BronzeBrushed001_Color_2k.jpg",
+  "STY-SND-WRM-140_BronzeBrushed001_NormalGL_2k.jpg",
+  "STY-SND-WRM-140_BronzeBrushed001_Roughness_2k.jpg",
+  "STY-SND-WRM-140_SolidSurfaceSand001_Color_2k.jpg",
+  "STY-SND-WRM-140_SolidSurfaceSand001_NormalGL_2k.jpg",
+  "STY-SND-WRM-140_SolidSurfaceSand001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/bath_modern.py, shower_tray)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/sanitary/STY/STY-SND-WRM-140/STY-SND-WRM-140.blend",
+  "glb": "library/sanitary/STY/STY-SND-WRM-140/STY-SND-WRM-140.glb",
+  "web_glb": "library/sanitary/STY/STY-SND-WRM-140/STY-SND-WRM-140_web.glb",
+  "plan_svg": "library/sanitary/STY/STY-SND-WRM-140/STY-SND-WRM-140_plan.svg",
+  "ifc": "library/sanitary/STY/STY-SND-WRM-140/STY-SND-WRM-140.ifc",
+  "thumb": "library/sanitary/STY/STY-SND-WRM-140/STY-SND-WRM-140_thumb.png",
+  "textures": "library/sanitary/STY/STY-SND-WRM-140/textures/"
+ },
+ "build_log": [
+  "   0.1s geometry ok dims=[1.4, 0.9, 0.0333] faces=1626 slots=['body', 'metal']",
+  "   0.1s seat height None",
+  "   0.4s blend + full glb ok, textures=6",
+  "   1.2s plan svg ok",
+  "   1.4s ifc ok",
+  " 151.6s thumbnail ok",
+  " 151.7s web glb 0.85 MB, tex 1024px q82, tris 2100, draco=False"
+ ]
+}

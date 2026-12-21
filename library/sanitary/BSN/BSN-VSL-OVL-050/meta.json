@@ -1,0 +1,51 @@
+{
+ "code": "BSN-VSL-OVL-050",
+ "dims_m": [
+  0.5,
+  0.36,
+  0.14
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "ceramic",
+  "metal"
+ ],
+ "full_tris": 5664,
+ "web_tris": 5664,
+ "web_bytes": 918524,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "BSN-VSL-OVL-050_BronzeBrushed001_Color_2k.jpg",
+  "BSN-VSL-OVL-050_BronzeBrushed001_NormalGL_2k.jpg",
+  "BSN-VSL-OVL-050_BronzeBrushed001_Roughness_2k.jpg",
+  "BSN-VSL-OVL-050_SolidSurfaceSand001_Color_2k.jpg",
+  "BSN-VSL-OVL-050_SolidSurfaceSand001_NormalGL_2k.jpg",
+  "BSN-VSL-OVL-050_SolidSurfaceSand001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/bath_warm.py, basin_vessel_oval)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/sanitary/BSN/BSN-VSL-OVL-050/BSN-VSL-OVL-050.blend",
+  "glb": "library/sanitary/BSN/BSN-VSL-OVL-050/BSN-VSL-OVL-050.glb",
+  "web_glb": "library/sanitary/BSN/BSN-VSL-OVL-050/BSN-VSL-OVL-050_web.glb",
+  "plan_svg": "library/sanitary/BSN/BSN-VSL-OVL-050/BSN-VSL-OVL-050_plan.svg",
+  "ifc": "library/sanitary/BSN/BSN-VSL-OVL-050/BSN-VSL-OVL-050.ifc",
+  "thumb": "library/sanitary/BSN/BSN-VSL-OVL-050/BSN-VSL-OVL-050_thumb.png",
+  "textures": "library/sanitary/BSN/BSN-VSL-OVL-050/textures/"
+ },
+ "build_log": [
+  "   0.1s geometry ok dims=[0.5, 0.36, 0.14] faces=3008 slots=['ceramic', 'metal']",
+  "   0.1s seat height None",
+  "   0.5s blend + full glb ok, textures=6",
+  "   2.0s plan svg ok",
+  "   2.1s ifc ok",
+  " 232.2s thumbnail ok",
+  " 232.3s web glb 0.92 MB, tex 1024px q82, tris 5664, draco=False"
+ ]
+}

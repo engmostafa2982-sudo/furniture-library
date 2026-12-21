@@ -1,0 +1,52 @@
+{
+ "code": "WCW-SFT-WRM-052",
+ "dims_m": [
+  0.37,
+  0.522,
+  0.395
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "ceramic",
+  "seat",
+  "metal"
+ ],
+ "full_tris": 10680,
+ "web_tris": 10680,
+ "web_bytes": 780784,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "WCW-SFT-WRM-052_BronzeBrushed001_Color_2k.jpg",
+  "WCW-SFT-WRM-052_BronzeBrushed001_NormalGL_2k.jpg",
+  "WCW-SFT-WRM-052_BronzeBrushed001_Roughness_2k.jpg",
+  "WCW-SFT-WRM-052_Porcelain001_Color_2k.jpg",
+  "WCW-SFT-WRM-052_Porcelain001_NormalGL_2k.jpg",
+  "WCW-SFT-WRM-052_Porcelain001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/bath_warm.py, wc_wall_soft)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/sanitary/WCW/WCW-SFT-WRM-052/WCW-SFT-WRM-052.blend",
+  "glb": "library/sanitary/WCW/WCW-SFT-WRM-052/WCW-SFT-WRM-052.glb",
+  "web_glb": "library/sanitary/WCW/WCW-SFT-WRM-052/WCW-SFT-WRM-052_web.glb",
+  "plan_svg": "library/sanitary/WCW/WCW-SFT-WRM-052/WCW-SFT-WRM-052_plan.svg",
+  "ifc": "library/sanitary/WCW/WCW-SFT-WRM-052/WCW-SFT-WRM-052.ifc",
+  "thumb": "library/sanitary/WCW/WCW-SFT-WRM-052/WCW-SFT-WRM-052_thumb.png",
+  "textures": "library/sanitary/WCW/WCW-SFT-WRM-052/textures/"
+ },
+ "build_log": [
+  "   0.1s geometry ok dims=[0.37, 0.522, 0.395] faces=5556 slots=['ceramic', 'seat', 'metal']",
+  "   0.1s seat height None",
+  "   1.0s blend + full glb ok, textures=6",
+  "   4.2s plan svg ok",
+  "   4.4s ifc ok",
+  " 257.7s thumbnail ok",
+  " 258.8s web glb 0.78 MB, tex 1024px q82, tris 10680, draco=False"
+ ]
+}

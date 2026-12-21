@@ -1,0 +1,48 @@
+{
+ "code": "FLP-RND-WRM-022",
+ "dims_m": [
+  0.22,
+  0.0115,
+  0.15
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "metal",
+  "button"
+ ],
+ "full_tris": 1716,
+ "web_tris": 1716,
+ "web_bytes": 443084,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "FLP-RND-WRM-022_BronzeBrushed001_Color_2k.jpg",
+  "FLP-RND-WRM-022_BronzeBrushed001_NormalGL_2k.jpg",
+  "FLP-RND-WRM-022_BronzeBrushed001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/bath_warm.py, flush_plate_round)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/sanitary/FLP/FLP-RND-WRM-022/FLP-RND-WRM-022.blend",
+  "glb": "library/sanitary/FLP/FLP-RND-WRM-022/FLP-RND-WRM-022.glb",
+  "web_glb": "library/sanitary/FLP/FLP-RND-WRM-022/FLP-RND-WRM-022_web.glb",
+  "plan_svg": "library/sanitary/FLP/FLP-RND-WRM-022/FLP-RND-WRM-022_plan.svg",
+  "ifc": "library/sanitary/FLP/FLP-RND-WRM-022/FLP-RND-WRM-022.ifc",
+  "thumb": "library/sanitary/FLP/FLP-RND-WRM-022/FLP-RND-WRM-022_thumb.png",
+  "textures": "library/sanitary/FLP/FLP-RND-WRM-022/textures/"
+ },
+ "build_log": [
+  "   0.1s geometry ok dims=[0.22, 0.0115, 0.15] faces=742 slots=['metal', 'button']",
+  "   0.1s seat height None",
+  "   0.3s blend + full glb ok, textures=3",
+  "   0.7s plan svg ok",
+  "   0.8s ifc ok",
+  "  74.7s thumbnail ok",
+  "  74.8s web glb 0.44 MB, tex 1024px q82, tris 1716, draco=False"
+ ]
+}

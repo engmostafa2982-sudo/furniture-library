@@ -1,0 +1,47 @@
+{
+ "code": "TWL-STK-WRM-036",
+ "dims_m": [
+  0.367,
+  0.266,
+  0.1682
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "fabric"
+ ],
+ "full_tris": 152280,
+ "web_tris": 24000,
+ "web_bytes": 766704,
+ "web_tex_px": 512,
+ "web_draco": false,
+ "textures": [
+  "TWL-STK-WRM-036_TerryOat001_Color_2k.jpg",
+  "TWL-STK-WRM-036_TerryOat001_NormalGL_2k.jpg",
+  "TWL-STK-WRM-036_TerryOat001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/bath_modern.py, towels_stack)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/textiles/TWL/TWL-STK-WRM-036/TWL-STK-WRM-036.blend",
+  "glb": "library/textiles/TWL/TWL-STK-WRM-036/TWL-STK-WRM-036.glb",
+  "web_glb": "library/textiles/TWL/TWL-STK-WRM-036/TWL-STK-WRM-036_web.glb",
+  "plan_svg": "library/textiles/TWL/TWL-STK-WRM-036/TWL-STK-WRM-036_plan.svg",
+  "ifc": "library/textiles/TWL/TWL-STK-WRM-036/TWL-STK-WRM-036.ifc",
+  "thumb": "library/textiles/TWL/TWL-STK-WRM-036/TWL-STK-WRM-036_thumb.png",
+  "textures": "library/textiles/TWL/TWL-STK-WRM-036/textures/"
+ },
+ "build_log": [
+  "   0.6s geometry ok dims=[0.367, 0.266, 0.1682] faces=79380 slots=['fabric']",
+  "   0.6s seat height None",
+  "   1.0s blend + full glb ok, textures=3",
+  "   8.8s plan svg ok",
+  "   8.9s ifc ok",
+  " 251.6s thumbnail ok",
+  " 254.4s web glb 0.77 MB, tex 512px q75, tris 24000, draco=False"
+ ]
+}

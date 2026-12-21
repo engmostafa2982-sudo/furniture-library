@@ -1,0 +1,51 @@
+{
+ "code": "TUB-FST-SFT-165",
+ "dims_m": [
+  1.65,
+  0.75,
+  0.56
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "ceramic",
+  "metal"
+ ],
+ "full_tris": 7328,
+ "web_tris": 7328,
+ "web_bytes": 962824,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "TUB-FST-SFT-165_BronzeBrushed001_Color_2k.jpg",
+  "TUB-FST-SFT-165_BronzeBrushed001_NormalGL_2k.jpg",
+  "TUB-FST-SFT-165_BronzeBrushed001_Roughness_2k.jpg",
+  "TUB-FST-SFT-165_SolidSurfaceSand001_Color_2k.jpg",
+  "TUB-FST-SFT-165_SolidSurfaceSand001_NormalGL_2k.jpg",
+  "TUB-FST-SFT-165_SolidSurfaceSand001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/bath_warm.py, bath_soft_rect)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/sanitary/TUB/TUB-FST-SFT-165/TUB-FST-SFT-165.blend",
+  "glb": "library/sanitary/TUB/TUB-FST-SFT-165/TUB-FST-SFT-165.glb",
+  "web_glb": "library/sanitary/TUB/TUB-FST-SFT-165/TUB-FST-SFT-165_web.glb",
+  "plan_svg": "library/sanitary/TUB/TUB-FST-SFT-165/TUB-FST-SFT-165_plan.svg",
+  "ifc": "library/sanitary/TUB/TUB-FST-SFT-165/TUB-FST-SFT-165.ifc",
+  "thumb": "library/sanitary/TUB/TUB-FST-SFT-165/TUB-FST-SFT-165_thumb.png",
+  "textures": "library/sanitary/TUB/TUB-FST-SFT-165/textures/"
+ },
+ "build_log": [
+  "   0.1s geometry ok dims=[1.65, 0.75, 0.56] faces=3872 slots=['ceramic', 'metal']",
+  "   0.1s seat height None",
+  "   0.4s blend + full glb ok, textures=6",
+  "   2.7s plan svg ok",
+  "   2.9s ifc ok",
+  " 247.6s thumbnail ok",
+  " 247.7s web glb 0.96 MB, tex 1024px q82, tris 7328, draco=False"
+ ]
+}

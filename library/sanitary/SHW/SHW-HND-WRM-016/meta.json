@@ -1,0 +1,47 @@
+{
+ "code": "SHW-HND-WRM-016",
+ "dims_m": [
+  0.1181,
+  0.087,
+  0.4784
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "metal"
+ ],
+ "full_tris": 4208,
+ "web_tris": 4208,
+ "web_bytes": 522920,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "SHW-HND-WRM-016_BronzeBrushed001_Color_2k.jpg",
+  "SHW-HND-WRM-016_BronzeBrushed001_NormalGL_2k.jpg",
+  "SHW-HND-WRM-016_BronzeBrushed001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/bath_warm.py, hand_shower_set)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/sanitary/SHW/SHW-HND-WRM-016/SHW-HND-WRM-016.blend",
+  "glb": "library/sanitary/SHW/SHW-HND-WRM-016/SHW-HND-WRM-016.glb",
+  "web_glb": "library/sanitary/SHW/SHW-HND-WRM-016/SHW-HND-WRM-016_web.glb",
+  "plan_svg": "library/sanitary/SHW/SHW-HND-WRM-016/SHW-HND-WRM-016_plan.svg",
+  "ifc": "library/sanitary/SHW/SHW-HND-WRM-016/SHW-HND-WRM-016.ifc",
+  "thumb": "library/sanitary/SHW/SHW-HND-WRM-016/SHW-HND-WRM-016_thumb.png",
+  "textures": "library/sanitary/SHW/SHW-HND-WRM-016/textures/"
+ },
+ "build_log": [
+  "   0.1s geometry ok dims=[0.1181, 0.087, 0.4784] faces=2144 slots=['metal']",
+  "   0.1s seat height None",
+  "   0.3s blend + full glb ok, textures=3",
+  "   1.5s plan svg ok",
+  "   1.7s ifc ok",
+  " 167.4s thumbnail ok",
+  " 167.4s web glb 0.52 MB, tex 1024px q82, tris 4208, draco=False"
+ ]
+}

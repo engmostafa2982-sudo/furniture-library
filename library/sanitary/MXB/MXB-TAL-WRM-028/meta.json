@@ -1,0 +1,47 @@
+{
+ "code": "MXB-TAL-WRM-028",
+ "dims_m": [
+  0.05,
+  0.2232,
+  0.28
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "metal"
+ ],
+ "full_tris": 1332,
+ "web_tris": 1332,
+ "web_bytes": 428820,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "MXB-TAL-WRM-028_BronzeBrushed001_Color_2k.jpg",
+  "MXB-TAL-WRM-028_BronzeBrushed001_NormalGL_2k.jpg",
+  "MXB-TAL-WRM-028_BronzeBrushed001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/bath_modern.py, mixer_basin_tall)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/sanitary/MXB/MXB-TAL-WRM-028/MXB-TAL-WRM-028.blend",
+  "glb": "library/sanitary/MXB/MXB-TAL-WRM-028/MXB-TAL-WRM-028.glb",
+  "web_glb": "library/sanitary/MXB/MXB-TAL-WRM-028/MXB-TAL-WRM-028_web.glb",
+  "plan_svg": "library/sanitary/MXB/MXB-TAL-WRM-028/MXB-TAL-WRM-028_plan.svg",
+  "ifc": "library/sanitary/MXB/MXB-TAL-WRM-028/MXB-TAL-WRM-028.ifc",
+  "thumb": "library/sanitary/MXB/MXB-TAL-WRM-028/MXB-TAL-WRM-028_thumb.png",
+  "textures": "library/sanitary/MXB/MXB-TAL-WRM-028/textures/"
+ },
+ "build_log": [
+  "   0.1s geometry ok dims=[0.05, 0.2232, 0.28] faces=670 slots=['metal']",
+  "   0.1s seat height None",
+  "   0.2s blend + full glb ok, textures=3",
+  "   0.6s plan svg ok",
+  "   0.7s ifc ok",
+  "  57.2s thumbnail ok",
+  "  57.2s web glb 0.43 MB, tex 1024px q82, tris 1332, draco=False"
+ ]
+}

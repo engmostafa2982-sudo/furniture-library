@@ -1,0 +1,51 @@
+{
+ "code": "DLT-REC-WRM-009",
+ "dims_m": [
+  0.09,
+  0.09,
+  0.03
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "metal",
+  "bulb"
+ ],
+ "full_tris": 1788,
+ "web_tris": 1788,
+ "web_bytes": 455360,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "DLT-REC-WRM-009_BronzeBrushed001_Color_2k.jpg",
+  "DLT-REC-WRM-009_BronzeBrushed001_NormalGL_2k.jpg",
+  "DLT-REC-WRM-009_BronzeBrushed001_Roughness_2k.jpg",
+  "DLT-REC-WRM-009_BulbWarm001_Color_2k.jpg",
+  "DLT-REC-WRM-009_BulbWarm001_NormalGL_2k.jpg",
+  "DLT-REC-WRM-009_BulbWarm001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/bath_modern.py, downlight)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/lighting/DLT/DLT-REC-WRM-009/DLT-REC-WRM-009.blend",
+  "glb": "library/lighting/DLT/DLT-REC-WRM-009/DLT-REC-WRM-009.glb",
+  "web_glb": "library/lighting/DLT/DLT-REC-WRM-009/DLT-REC-WRM-009_web.glb",
+  "plan_svg": "library/lighting/DLT/DLT-REC-WRM-009/DLT-REC-WRM-009_plan.svg",
+  "ifc": "library/lighting/DLT/DLT-REC-WRM-009/DLT-REC-WRM-009.ifc",
+  "thumb": "library/lighting/DLT/DLT-REC-WRM-009/DLT-REC-WRM-009_thumb.png",
+  "textures": "library/lighting/DLT/DLT-REC-WRM-009/textures/"
+ },
+ "build_log": [
+  "   0.1s geometry ok dims=[0.09, 0.09, 0.03] faces=834 slots=['metal', 'bulb']",
+  "   0.1s seat height None",
+  "   0.2s blend + full glb ok, textures=6",
+  "   0.9s plan svg ok",
+  "   1.0s ifc ok",
+  " 266.4s thumbnail ok",
+  " 266.5s web glb 0.46 MB, tex 1024px q82, tris 1788, draco=False"
+ ]
+}
