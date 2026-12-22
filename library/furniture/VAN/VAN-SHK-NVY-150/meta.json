@@ -1,0 +1,62 @@
+{
+ "code": "VAN-SHK-NVY-150",
+ "dims_m": [
+  1.52,
+  0.575,
+  0.93
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "body",
+  "door",
+  "metal",
+  "legs",
+  "top",
+  "ceramic"
+ ],
+ "full_tris": 22768,
+ "web_tris": 22768,
+ "web_bytes": 837388,
+ "web_tex_px": 1024,
+ "web_draco": true,
+ "textures": [
+  "VAN-SHK-NVY-150_BrassSatin001_Color_2k.jpg",
+  "VAN-SHK-NVY-150_BrassSatin001_NormalGL_2k.jpg",
+  "VAN-SHK-NVY-150_BrassSatin001_Roughness_2k.jpg",
+  "VAN-SHK-NVY-150_Marble021_Color_2k.jpg",
+  "VAN-SHK-NVY-150_Marble021_NormalGL_2k.jpg",
+  "VAN-SHK-NVY-150_Marble021_Roughness_2k.jpg",
+  "VAN-SHK-NVY-150_PaintNavy001_Color_2k.jpg",
+  "VAN-SHK-NVY-150_PaintNavy001_NormalGL_2k.jpg",
+  "VAN-SHK-NVY-150_PaintNavy001_Roughness_2k.jpg",
+  "VAN-SHK-NVY-150_Porcelain001_Color_2k.jpg",
+  "VAN-SHK-NVY-150_Porcelain001_NormalGL_2k.jpg",
+  "VAN-SHK-NVY-150_Porcelain001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/bath_classic.py, vanity_shaker)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/VAN/VAN-SHK-NVY-150/VAN-SHK-NVY-150.blend",
+  "glb": "library/furniture/VAN/VAN-SHK-NVY-150/VAN-SHK-NVY-150.glb",
+  "web_glb": "library/furniture/VAN/VAN-SHK-NVY-150/VAN-SHK-NVY-150_web.glb",
+  "plan_svg": "library/furniture/VAN/VAN-SHK-NVY-150/VAN-SHK-NVY-150_plan.svg",
+  "ifc": "library/furniture/VAN/VAN-SHK-NVY-150/VAN-SHK-NVY-150.ifc",
+  "thumb": "library/furniture/VAN/VAN-SHK-NVY-150/VAN-SHK-NVY-150_thumb.png",
+  "textures": "library/furniture/VAN/VAN-SHK-NVY-150/textures/"
+ },
+ "build_log": [
+  "cleanup: 56 degenerate faces dissolved",
+  "   0.3s geometry ok dims=[1.52, 0.575, 0.93] faces=12430 slots=['body', 'door', 'metal', 'legs', 'top', 'ceramic']",
+  "   0.3s seat height None",
+  "   2.0s blend + full glb ok, textures=12",
+  "  13.2s plan svg ok",
+  "  13.5s ifc ok",
+  " 336.4s thumbnail ok",
+  " 341.3s web glb 0.84 MB, tex 1024px q80, tris 22768, draco=True"
+ ]
+}

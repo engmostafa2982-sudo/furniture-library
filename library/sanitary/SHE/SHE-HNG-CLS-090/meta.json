@@ -1,0 +1,51 @@
+{
+ "code": "SHE-HNG-CLS-090",
+ "dims_m": [
+  0.909,
+  0.955,
+  1.99
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "glass",
+  "metal"
+ ],
+ "full_tris": 2156,
+ "web_tris": 2156,
+ "web_bytes": 451536,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "SHE-HNG-CLS-090_BrassSatin001_Color_2k.jpg",
+  "SHE-HNG-CLS-090_BrassSatin001_NormalGL_2k.jpg",
+  "SHE-HNG-CLS-090_BrassSatin001_Roughness_2k.jpg",
+  "SHE-HNG-CLS-090_GlassClear001_Color_2k.jpg",
+  "SHE-HNG-CLS-090_GlassClear001_NormalGL_2k.jpg",
+  "SHE-HNG-CLS-090_GlassClear001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/bath_modern.py, shower_corner)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/sanitary/SHE/SHE-HNG-CLS-090/SHE-HNG-CLS-090.blend",
+  "glb": "library/sanitary/SHE/SHE-HNG-CLS-090/SHE-HNG-CLS-090.glb",
+  "web_glb": "library/sanitary/SHE/SHE-HNG-CLS-090/SHE-HNG-CLS-090_web.glb",
+  "plan_svg": "library/sanitary/SHE/SHE-HNG-CLS-090/SHE-HNG-CLS-090_plan.svg",
+  "ifc": "library/sanitary/SHE/SHE-HNG-CLS-090/SHE-HNG-CLS-090.ifc",
+  "thumb": "library/sanitary/SHE/SHE-HNG-CLS-090/SHE-HNG-CLS-090_thumb.png",
+  "textures": "library/sanitary/SHE/SHE-HNG-CLS-090/textures/"
+ },
+ "build_log": [
+  "   0.1s geometry ok dims=[0.909, 0.955, 1.99] faces=1058 slots=['glass', 'metal']",
+  "   0.1s seat height None",
+  "   0.3s blend + full glb ok, textures=6",
+  "   1.2s plan svg ok",
+  "   1.4s ifc ok",
+  " 470.5s thumbnail ok",
+  " 470.6s web glb 0.45 MB, tex 1024px q82, tris 2156, draco=False"
+ ]
+}

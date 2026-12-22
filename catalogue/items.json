@@ -47943,5 +47943,2913 @@
   "qa_failed_checks": [],
   "photoreal_review": "Tiled block bench with a travertine top reads correctly.",
   "status": "approved"
+ },
+ {
+  "code": "WCC-CPL-CLS-065",
+  "type": "wc_close_coupled",
+  "section": "sanitary",
+  "form_family": "CLS",
+  "name_en": "Close-coupled WC with cistern, traditional form",
+  "name_ar": "مرحاض أرضي متصل بالسيفون، تصميم كلاسيكي",
+  "styles": [
+   "modern_classic",
+   "modern_arabic"
+  ],
+  "rooms": [
+   "bathroom"
+  ],
+  "width_m": 0.416,
+  "depth_m": 0.668,
+  "height_m": 0.825,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.6,
+   "back": 0.0,
+   "left": 0.2,
+   "right": 0.2
+  },
+  "parts": {
+   "ceramic": [
+    "MAT-CER-WHT-001",
+    "MAT-SLD-WHT-001"
+   ],
+   "seat": [
+    "MAT-CER-WHT-001",
+    "MAT-PNT-WHT-001",
+    "MAT-PNT-NVY-001"
+   ],
+   "metal": [
+    "MAT-MET-BSA-001",
+    "MAT-MET-NKL-001",
+    "MAT-MET-BRS-007",
+    "MAT-MET-CHR-001",
+    "MAT-MET-BBZ-001",
+    "MAT-MET-MBK-001"
+   ]
+  },
+  "default_materials": {
+   "ceramic": "MAT-CER-WHT-001",
+   "seat": "MAT-CER-WHT-001",
+   "metal": "MAT-MET-BSA-001"
+  },
+  "price_tier": "mid",
+  "price_sar": 2600,
+  "price_estimated": true,
+  "spec_en": "Close-coupled floor-standing WC, 415 x 670 x 825 mm: vitreous china, gloss white, traditional pedestal pan with a moulded foot and a rimless bowl, back-to-wall outlet (P-trap, 180 mm set-out); ceramic cistern with a stepped lid, 6/3 L dual flush operated by a lever in aged brass; slim soft-close seat and lid. Pan rim at 400 mm.",
+  "spec_ar": "مرحاض أرضي متصل بالسيفون، 415 x 670 x 825 mm: بورسلين صحي أبيض لامع، قاعدة كلاسيكية بقدم مشغولة وحوض بدون حافة داخلية، مخرج خلفي للحائط (P، بُعد 180 مم)؛ سيفون خزفي بغطاء متدرج، دفق مزدوج 6/3 لتر بذراع نحاسي معتّق؛ مقعد وغطاء رفيعان بإغلاق هادئ. ارتفاع الحافة 400 مم.",
+  "source": "Procedural (this library, tools/procedural/bath_classic.py, wc_close_coupled)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/sanitary/WCC/WCC-CPL-CLS-065/WCC-CPL-CLS-065.blend",
+   "glb": "library/sanitary/WCC/WCC-CPL-CLS-065/WCC-CPL-CLS-065.glb",
+   "web_glb": "library/sanitary/WCC/WCC-CPL-CLS-065/WCC-CPL-CLS-065_web.glb",
+   "plan_svg": "library/sanitary/WCC/WCC-CPL-CLS-065/WCC-CPL-CLS-065_plan.svg",
+   "ifc": "library/sanitary/WCC/WCC-CPL-CLS-065/WCC-CPL-CLS-065.ifc",
+   "thumb": "library/sanitary/WCC/WCC-CPL-CLS-065/WCC-CPL-CLS-065_thumb.png",
+   "textures": "library/sanitary/WCC/WCC-CPL-CLS-065/textures/"
+  },
+  "web_glb_bytes": 823232,
+  "tris_full": 12640,
+  "tris_web": 12640,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Traditional close-coupled pan with moulded foot, stepped-lid cistern, brass lever and slim seat reads as a real product.",
+  "status": "approved"
+ },
+ {
+  "code": "SPR-HND-CLS-030",
+  "type": "shattaf",
+  "section": "sanitary",
+  "form_family": "CLS",
+  "name_en": "Hand bidet sprayer (shattaf) with stop valve, aged brass",
+  "name_ar": "شطاف يدوي مع محبس، نحاسي معتّق",
+  "styles": [
+   "modern_classic",
+   "modern_arabic",
+   "warm_contemporary"
+  ],
+  "rooms": [
+   "bathroom"
+  ],
+  "width_m": 0.138,
+  "depth_m": 0.074,
+  "height_m": 0.302,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.0,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "metal": [
+    "MAT-MET-BSA-001",
+    "MAT-MET-NKL-001",
+    "MAT-MET-BRS-007",
+    "MAT-MET-CHR-001",
+    "MAT-MET-BBZ-001",
+    "MAT-MET-MBK-001"
+   ]
+  },
+  "default_materials": {
+   "metal": "MAT-MET-BSA-001"
+  },
+  "price_tier": "economy",
+  "price_sar": 420,
+  "price_estimated": true,
+  "spec_en": "Bidet sprayer set (shattaf), 140 x 75 x 300 mm: brass angle stop valve with wall flange, 1.2 m double-lock hose, wall holder and brass spray head with trigger, aged brass finish (also polished nickel, chrome). Fix beside the WC at about 450 to 550 mm above the floor.",
+  "spec_ar": "طقم شطاف، 140 x 75 x 300 mm: محبس زاوية نحاسي بغطاء جداري، وخرطوم مزدوج القفل بطول 1.2 م، وحامل جداري، ورأس رش نحاسي بزناد، تشطيب نحاسي معتّق (متوفر أيضًا نيكل لامع وكروم). يُركَّب بجانب المرحاض على ارتفاع 450 إلى 550 مم تقريبًا.",
+  "source": "Procedural (this library, tools/procedural/bath_modern.py, shattaf)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/sanitary/SPR/SPR-HND-CLS-030/SPR-HND-CLS-030.blend",
+   "glb": "library/sanitary/SPR/SPR-HND-CLS-030/SPR-HND-CLS-030.glb",
+   "web_glb": "library/sanitary/SPR/SPR-HND-CLS-030/SPR-HND-CLS-030_web.glb",
+   "plan_svg": "library/sanitary/SPR/SPR-HND-CLS-030/SPR-HND-CLS-030_plan.svg",
+   "ifc": "library/sanitary/SPR/SPR-HND-CLS-030/SPR-HND-CLS-030.ifc",
+   "thumb": "library/sanitary/SPR/SPR-HND-CLS-030/SPR-HND-CLS-030_thumb.png",
+   "textures": "library/sanitary/SPR/SPR-HND-CLS-030/textures/"
+  },
+  "web_glb_bytes": 529476,
+  "tris_full": 5560,
+  "tris_web": 5560,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Stop valve, hose, holder and trigger handset read as a real shattaf in satin brass.",
+  "status": "approved"
+ },
+ {
+  "code": "BSN-PED-CLS-060",
+  "type": "basin",
+  "section": "sanitary",
+  "form_family": "CLS",
+  "name_en": "Traditional pedestal basin, three tap holes, 60 cm",
+  "name_ar": "مغسلة بعمود كلاسيكية بثلاث فتحات خلاط، 60 سم",
+  "styles": [
+   "modern_classic"
+  ],
+  "rooms": [
+   "bathroom"
+  ],
+  "width_m": 0.608,
+  "depth_m": 0.488,
+  "height_m": 0.85,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.7,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "ceramic": [
+    "MAT-CER-WHT-001",
+    "MAT-SLD-WHT-001"
+   ],
+   "metal": [
+    "MAT-MET-BSA-001",
+    "MAT-MET-NKL-001",
+    "MAT-MET-BRS-007",
+    "MAT-MET-CHR-001",
+    "MAT-MET-BBZ-001",
+    "MAT-MET-MBK-001"
+   ]
+  },
+  "default_materials": {
+   "ceramic": "MAT-CER-WHT-001",
+   "metal": "MAT-MET-BSA-001"
+  },
+  "price_tier": "mid",
+  "price_sar": 1450,
+  "price_estimated": true,
+  "spec_en": "Pedestal basin, 610 x 490 x 850 mm: vitreous china, gloss white, wide basin with a rolled front rim and a raised tap deck drilled for a three-hole mixer, overflow; full pedestal hides the trap. Basin rim at 850 mm. Click-clack waste in aged brass.",
+  "spec_ar": "مغسلة بعمود، 610 x 490 x 850 mm: بورسلين صحي أبيض لامع، حوض عريض بحافة أمامية ملفوفة وسطح خلفي مرتفع مثقوب لخلاط ثلاث فتحات، مع فتحة فائض؛ العمود الكامل يخفي السيفون. ارتفاع الحافة 850 مم. صرف كليك كلاك نحاسي معتّق.",
+  "source": "Procedural (this library, tools/procedural/bath_classic.py, basin_pedestal)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/sanitary/BSN/BSN-PED-CLS-060/BSN-PED-CLS-060.blend",
+   "glb": "library/sanitary/BSN/BSN-PED-CLS-060/BSN-PED-CLS-060.glb",
+   "web_glb": "library/sanitary/BSN/BSN-PED-CLS-060/BSN-PED-CLS-060_web.glb",
+   "plan_svg": "library/sanitary/BSN/BSN-PED-CLS-060/BSN-PED-CLS-060_plan.svg",
+   "ifc": "library/sanitary/BSN/BSN-PED-CLS-060/BSN-PED-CLS-060.ifc",
+   "thumb": "library/sanitary/BSN/BSN-PED-CLS-060/BSN-PED-CLS-060_thumb.png",
+   "textures": "library/sanitary/BSN/BSN-PED-CLS-060/textures/"
+  },
+  "web_glb_bytes": 642548,
+  "tris_full": 7764,
+  "tris_web": 7764,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Wide basin with rolled rim, three tap holes and waisted pedestal reads as a real traditional pedestal basin.",
+  "status": "approved"
+ },
+ {
+  "code": "BSN-UND-OVL-050",
+  "type": "basin",
+  "section": "sanitary",
+  "form_family": "CLS",
+  "name_en": "Oval undermount basin, 50 cm",
+  "name_ar": "مغسلة بيضاوية أسفل السطح، 50 سم",
+  "styles": [
+   "modern_classic",
+   "modern",
+   "warm_contemporary",
+   "modern_arabic"
+  ],
+  "rooms": [
+   "bathroom"
+  ],
+  "width_m": 0.54,
+  "depth_m": 0.42,
+  "height_m": 0.19,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.0,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "ceramic": [
+    "MAT-CER-WHT-001",
+    "MAT-SLD-WHT-001"
+   ],
+   "metal": [
+    "MAT-MET-BSA-001",
+    "MAT-MET-NKL-001",
+    "MAT-MET-BRS-007",
+    "MAT-MET-CHR-001",
+    "MAT-MET-BBZ-001",
+    "MAT-MET-MBK-001"
+   ]
+  },
+  "default_materials": {
+   "ceramic": "MAT-CER-WHT-001",
+   "metal": "MAT-MET-BSA-001"
+  },
+  "price_tier": "economy",
+  "price_sar": 650,
+  "price_estimated": true,
+  "spec_en": "Undermount basin, 540 x 420 x 190 mm (with flange): vitreous china, gloss white, oval bowl with overflow, glazed flange for fixing under a stone top with clips and silicone (cut-out templated to the bowl). Click-clack waste in aged brass.",
+  "spec_ar": "مغسلة أسفل السطح، 540 x 420 x 190 mm (مع الحافة): بورسلين صحي أبيض لامع، حوض بيضاوي بفتحة فائض، وحافة مزججة للتثبيت أسفل سطح حجري بمشابك وسيليكون (الفتحة تُقص حسب قالب الحوض). صرف كليك كلاك نحاسي معتّق.",
+  "source": "Procedural (this library, tools/procedural/bath_classic.py, basin_undermount)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/sanitary/BSN/BSN-UND-OVL-050/BSN-UND-OVL-050.blend",
+   "glb": "library/sanitary/BSN/BSN-UND-OVL-050/BSN-UND-OVL-050.glb",
+   "web_glb": "library/sanitary/BSN/BSN-UND-OVL-050/BSN-UND-OVL-050_web.glb",
+   "plan_svg": "library/sanitary/BSN/BSN-UND-OVL-050/BSN-UND-OVL-050_plan.svg",
+   "ifc": "library/sanitary/BSN/BSN-UND-OVL-050/BSN-UND-OVL-050.ifc",
+   "thumb": "library/sanitary/BSN/BSN-UND-OVL-050/BSN-UND-OVL-050_thumb.png",
+   "textures": "library/sanitary/BSN/BSN-UND-OVL-050/textures/"
+  },
+  "web_glb_bytes": 582448,
+  "tris_full": 5920,
+  "tris_web": 5920,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Oval undermount bowl with glazed flange reads correctly. It is a hidden-in-use item: in a room it shows only through a stone cut-out.",
+  "status": "approved"
+ },
+ {
+  "code": "WST-BRS-CLS-090",
+  "type": "washstand",
+  "section": "sanitary",
+  "form_family": "CLS",
+  "name_en": "Marble washstand on brass legs with towel rail, 90 cm",
+  "name_ar": "مغسلة رخام على أرجل نحاسية مع حامل مناشف، 90 سم",
+  "styles": [
+   "modern_classic",
+   "modern_arabic"
+  ],
+  "rooms": [
+   "bathroom"
+  ],
+  "width_m": 0.9,
+  "depth_m": 0.547,
+  "height_m": 0.95,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.7,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "top": [
+    "MAT-STN-WHT-021",
+    "MAT-STN-BLK-016",
+    "MAT-STN-MRB-014",
+    "MAT-STN-TRV-009"
+   ],
+   "metal": [
+    "MAT-MET-BSA-001",
+    "MAT-MET-NKL-001",
+    "MAT-MET-BRS-007",
+    "MAT-MET-CHR-001",
+    "MAT-MET-BBZ-001",
+    "MAT-MET-MBK-001"
+   ],
+   "ceramic": [
+    "MAT-CER-WHT-001"
+   ],
+   "glass": [
+    "MAT-GLS-CLR-001"
+   ]
+  },
+  "default_materials": {
+   "top": "MAT-STN-WHT-021",
+   "metal": "MAT-MET-BSA-001",
+   "ceramic": "MAT-CER-WHT-001",
+   "glass": "MAT-GLS-CLR-001"
+  },
+  "price_tier": "premium",
+  "price_sar": 6800,
+  "price_estimated": true,
+  "spec_en": "Washstand, 900 x 545 x 950 mm: 30 mm honed white marble top with a 100 mm upstand and an undermount china basin; solid brass frame with turned legs, aged brass finish (also polished nickel), front towel rail and a 8 mm toughened glass lower shelf. Top drilled for a wall or three-hole deck mixer. Rim at 850 mm.",
+  "spec_ar": "مغسلة قائمة، 900 x 545 x 950 mm: سطح رخام أبيض مصقول مطفي 30 مم بظهر 100 مم وحوض بورسلين أسفل السطح؛ هيكل نحاس مصمت بأرجل مخروطة، تشطيب نحاسي معتّق (متوفر أيضًا نيكل لامع)، مع حامل مناشف أمامي ورف سفلي زجاج مقسّى 8 مم. السطح مثقوب لخلاط جداري أو خلاط سطحي بثلاث فتحات. ارتفاع الحافة 850 مم.",
+  "source": "Procedural (this library, tools/procedural/bath_classic.py, washstand_brass)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/sanitary/WST/WST-BRS-CLS-090/WST-BRS-CLS-090.blend",
+   "glb": "library/sanitary/WST/WST-BRS-CLS-090/WST-BRS-CLS-090.glb",
+   "web_glb": "library/sanitary/WST/WST-BRS-CLS-090/WST-BRS-CLS-090_web.glb",
+   "plan_svg": "library/sanitary/WST/WST-BRS-CLS-090/WST-BRS-CLS-090_plan.svg",
+   "ifc": "library/sanitary/WST/WST-BRS-CLS-090/WST-BRS-CLS-090.ifc",
+   "thumb": "library/sanitary/WST/WST-BRS-CLS-090/WST-BRS-CLS-090_thumb.png",
+   "textures": "library/sanitary/WST/WST-BRS-CLS-090/textures/"
+  },
+  "web_glb_bytes": 989388,
+  "tris_full": 11736,
+  "tris_web": 11736,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Marble top with a real basin cut-out over an undermount bowl, turned brass legs, front towel rail and glass shelf read as a real washstand.",
+  "status": "approved"
+ },
+ {
+  "code": "TUB-RLT-CLS-170",
+  "type": "bath",
+  "section": "sanitary",
+  "form_family": "CLS",
+  "name_en": "Roll-top slipper bath on feet, 170 x 76",
+  "name_ar": "بانيو كلاسيكي بحافة ملفوفة وظهر مرتفع على أرجل، 170 × 76",
+  "styles": [
+   "modern_classic"
+  ],
+  "rooms": [
+   "bathroom"
+  ],
+  "width_m": 1.724,
+  "depth_m": 0.784,
+  "height_m": 0.736,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.8,
+   "back": 0.0,
+   "left": 0.3,
+   "right": 0.3
+  },
+  "parts": {
+   "ceramic": [
+    "MAT-CER-WHT-001",
+    "MAT-SLD-WHT-001"
+   ],
+   "body": [
+    "MAT-PNT-NVY-001",
+    "MAT-PNT-WHT-001",
+    "MAT-PNT-GRG-001",
+    "MAT-PNT-CHR-001",
+    "MAT-PNT-BLK-001",
+    "MAT-CER-WHT-001"
+   ],
+   "metal": [
+    "MAT-MET-BSA-001",
+    "MAT-MET-NKL-001",
+    "MAT-MET-BRS-007",
+    "MAT-MET-CHR-001",
+    "MAT-MET-BBZ-001",
+    "MAT-MET-MBK-001"
+   ]
+  },
+  "default_materials": {
+   "ceramic": "MAT-CER-WHT-001",
+   "body": "MAT-PNT-NVY-001",
+   "metal": "MAT-MET-BSA-001"
+  },
+  "price_tier": "luxury",
+  "price_sar": 16500,
+  "price_estimated": true,
+  "spec_en": "Freestanding roll-top slipper bath, 1725 x 785 x 735 mm: cast iron, gloss white vitreous enamel inside and over the rolled rim, outside primed and painted in deep navy satin (any paint colour to order), one raised back end, about 200 L to the overflow; four turned feet in aged brass (also polished nickel), centre waste with overflow. Needs a floor waste under the bath; pair with a standpipe or deck mixer.",
+  "spec_ar": "بانيو قائم كلاسيكي بحافة ملفوفة وظهر مرتفع، 1725 x 785 x 735 mm: حديد زهر، مينا زجاجية بيضاء لامعة من الداخل وعلى الحافة الملفوفة، والخارج مدهون بأساس وطلاء ساتان كحلي غامق (أي لون دهان حسب الطلب)، وطرف خلفي مرتفع، سعة نحو 200 لتر حتى الفائض؛ أربع أرجل مخروطة نحاسية معتّقة (متوفرة أيضًا نيكل لامع)، صرف وفائض في المنتصف. يحتاج صرفًا أرضيًا أسفله؛ يُستخدم مع خلاط قائم أو خلاط على الحافة.",
+  "source": "Procedural (this library, tools/procedural/bath_classic.py, bath_roll_top)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/sanitary/TUB/TUB-RLT-CLS-170/TUB-RLT-CLS-170.blend",
+   "glb": "library/sanitary/TUB/TUB-RLT-CLS-170/TUB-RLT-CLS-170.glb",
+   "web_glb": "library/sanitary/TUB/TUB-RLT-CLS-170/TUB-RLT-CLS-170_web.glb",
+   "plan_svg": "library/sanitary/TUB/TUB-RLT-CLS-170/TUB-RLT-CLS-170_plan.svg",
+   "ifc": "library/sanitary/TUB/TUB-RLT-CLS-170/TUB-RLT-CLS-170.ifc",
+   "thumb": "library/sanitary/TUB/TUB-RLT-CLS-170/TUB-RLT-CLS-170_thumb.png",
+   "textures": "library/sanitary/TUB/TUB-RLT-CLS-170/textures/"
+  },
+  "web_glb_bytes": 820592,
+  "tris_full": 6880,
+  "tris_web": 6880,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Slipper bath with rolled rim, enamel inside and navy painted outside on four turned brass feet reads convincingly. Minor: the feet are turned, not cast claw feet.",
+  "status": "approved"
+ },
+ {
+  "code": "TUB-BLT-MRB-170",
+  "type": "bath",
+  "section": "sanitary",
+  "form_family": "CLS",
+  "name_en": "Built-in bath with marble front panel, 170 x 75",
+  "name_ar": "بانيو مدمج بلوح أمامي رخام، 170 × 75",
+  "styles": [
+   "modern_classic",
+   "modern",
+   "modern_arabic"
+  ],
+  "rooms": [
+   "bathroom"
+  ],
+  "width_m": 1.7,
+  "depth_m": 0.75,
+  "height_m": 0.56,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.7,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "ceramic": [
+    "MAT-CER-WHT-001",
+    "MAT-SLD-WHT-001"
+   ],
+   "tile": [
+    "MAT-STN-WHT-021",
+    "MAT-STN-MRB-014",
+    "MAT-TIL-CHK-001",
+    "MAT-STN-BLK-016"
+   ],
+   "metal": [
+    "MAT-MET-BSA-001",
+    "MAT-MET-NKL-001",
+    "MAT-MET-BRS-007",
+    "MAT-MET-CHR-001",
+    "MAT-MET-BBZ-001",
+    "MAT-MET-MBK-001"
+   ]
+  },
+  "default_materials": {
+   "ceramic": "MAT-CER-WHT-001",
+   "tile": "MAT-STN-WHT-021",
+   "metal": "MAT-MET-BSA-001"
+  },
+  "price_tier": "premium",
+  "price_sar": 5600,
+  "price_estimated": true,
+  "spec_en": "Built-in bath for an alcove, 1700 x 750 x 560 mm: 5 mm reinforced sanitary acrylic on an adjustable leg set, gloss white, end waste and overflow; front apron built on site and clad in 20 mm honed white marble. Price includes the bath, leg set, waste and the marble apron; wall tiling priced separately.",
+  "spec_ar": "بانيو مدمج لتجويف، 1700 x 750 x 560 mm: أكريليك صحي مقوّى 5 مم على طقم أرجل قابلة للضبط، أبيض لامع، صرف وفائض طرفي؛ اللوح الأمامي يُبنى في الموقع ويُكسى برخام أبيض مصقول مطفي 20 مم. السعر شامل البانيو وطقم الأرجل والصرف واللوح الرخامي؛ تبليط الجدران يُسعَّر منفصلًا.",
+  "source": "Procedural (this library, tools/procedural/bath_modern.py, bath_built_in)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/sanitary/TUB/TUB-BLT-MRB-170/TUB-BLT-MRB-170.blend",
+   "glb": "library/sanitary/TUB/TUB-BLT-MRB-170/TUB-BLT-MRB-170.glb",
+   "web_glb": "library/sanitary/TUB/TUB-BLT-MRB-170/TUB-BLT-MRB-170_web.glb",
+   "plan_svg": "library/sanitary/TUB/TUB-BLT-MRB-170/TUB-BLT-MRB-170_plan.svg",
+   "ifc": "library/sanitary/TUB/TUB-BLT-MRB-170/TUB-BLT-MRB-170.ifc",
+   "thumb": "library/sanitary/TUB/TUB-BLT-MRB-170/TUB-BLT-MRB-170_thumb.png",
+   "textures": "library/sanitary/TUB/TUB-BLT-MRB-170/textures/"
+  },
+  "web_glb_bytes": 799508,
+  "tris_full": 7516,
+  "tris_web": 7516,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Built-in bath with a white marble apron reads correctly.",
+  "status": "approved"
+ },
+ {
+  "code": "SHS-GRD-CLS-120",
+  "type": "shower_screen",
+  "section": "sanitary",
+  "form_family": "CLS",
+  "name_en": "Walk-in shower screen, grid frame, 120 cm",
+  "name_ar": "حاجز دش مفتوح بإطار شبكي، 120 سم",
+  "styles": [
+   "modern_classic",
+   "modern",
+   "warm_contemporary"
+  ],
+  "rooms": [
+   "bathroom"
+  ],
+  "width_m": 0.915,
+  "depth_m": 1.2,
+  "height_m": 2.0,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.6,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "glass": [
+    "MAT-GLS-CLR-001",
+    "MAT-GLS-BRZ-001",
+    "MAT-GLS-FLT-001"
+   ],
+   "metal": [
+    "MAT-MET-BSA-001",
+    "MAT-MET-NKL-001",
+    "MAT-MET-BRS-007",
+    "MAT-MET-CHR-001",
+    "MAT-MET-BBZ-001",
+    "MAT-MET-MBK-001"
+   ]
+  },
+  "default_materials": {
+   "glass": "MAT-GLS-CLR-001",
+   "metal": "MAT-MET-BSA-001"
+  },
+  "price_tier": "premium",
+  "price_sar": 5200,
+  "price_estimated": true,
+  "spec_en": "Walk-in shower screen, 915 x 1200 x 2000 mm: 8 mm toughened clear glass with easy-clean coating, framed both faces in slim brass profiles divided into a 2 x 3 grid in the steel-window style (aged brass, also polished nickel, matte black); wall channel and stabiliser bar. For a level tiled floor with a linear drain.",
+  "spec_ar": "حاجز دش مفتوح، 915 x 1200 x 2000 mm: زجاج مقسّى شفاف 8 مم بطبقة سهلة التنظيف، بإطار رفيع من النحاس على الوجهين مقسّم إلى شبكة 2 × 3 على طراز النوافذ الحديدية (نحاسي معتّق، ومتوفر نيكل لامع وأسود مطفي)؛ مع قناة جدارية وذراع تثبيت. لأرضية مبلّطة مستوية مع تصريف خطي.",
+  "source": "Procedural (this library, tools/procedural/bath_classic.py, shower_grid_screen)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/sanitary/SHS/SHS-GRD-CLS-120/SHS-GRD-CLS-120.blend",
+   "glb": "library/sanitary/SHS/SHS-GRD-CLS-120/SHS-GRD-CLS-120.glb",
+   "web_glb": "library/sanitary/SHS/SHS-GRD-CLS-120/SHS-GRD-CLS-120_web.glb",
+   "plan_svg": "library/sanitary/SHS/SHS-GRD-CLS-120/SHS-GRD-CLS-120_plan.svg",
+   "ifc": "library/sanitary/SHS/SHS-GRD-CLS-120/SHS-GRD-CLS-120.ifc",
+   "thumb": "library/sanitary/SHS/SHS-GRD-CLS-120/SHS-GRD-CLS-120_thumb.png",
+   "textures": "library/sanitary/SHS/SHS-GRD-CLS-120/textures/"
+  },
+  "web_glb_bytes": 403580,
+  "tris_full": 1048,
+  "tris_web": 1048,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Clear panel with a slim brass grid on both faces, wall channel and stabiliser reads as a steel-window style screen.",
+  "status": "approved"
+ },
+ {
+  "code": "SHE-HNG-CLS-090",
+  "type": "shower_enclosure",
+  "section": "sanitary",
+  "form_family": "CLS",
+  "name_en": "Corner shower enclosure with hinged door, aged brass, 90 x 90",
+  "name_ar": "كابينة دش ركنية بباب مفصلي، نحاسي معتّق، 90 × 90",
+  "styles": [
+   "modern_classic",
+   "warm_contemporary"
+  ],
+  "rooms": [
+   "bathroom"
+  ],
+  "width_m": 0.909,
+  "depth_m": 0.955,
+  "height_m": 1.99,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.6,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "glass": [
+    "MAT-GLS-CLR-001",
+    "MAT-GLS-BRZ-001",
+    "MAT-GLS-FLT-001"
+   ],
+   "metal": [
+    "MAT-MET-BSA-001",
+    "MAT-MET-NKL-001",
+    "MAT-MET-BRS-007",
+    "MAT-MET-CHR-001",
+    "MAT-MET-BBZ-001",
+    "MAT-MET-MBK-001"
+   ]
+  },
+  "default_materials": {
+   "glass": "MAT-GLS-CLR-001",
+   "metal": "MAT-MET-BSA-001"
+  },
+  "price_tier": "premium",
+  "price_sar": 4600,
+  "price_estimated": true,
+  "spec_en": "Corner shower enclosure, 910 x 955 x 1990 mm: 8 mm toughened safety glass with easy-clean coating, 600 mm hinged door with a fixed panel and a fixed 900 mm side panel, solid brass hinges, clamps and 400 mm bar handle in aged brass (also polished nickel, chrome). For a 900 x 900 tray or a level tiled floor.",
+  "spec_ar": "كابينة دش ركنية، 910 x 955 x 1990 mm: زجاج أمان مقسّى 8 مم بطبقة سهلة التنظيف، باب مفصلي 600 مم مع لوح ثابت ولوح جانبي ثابت 900 مم، مفصلات ومشابك ومقبض 400 مم من النحاس المصمت بتشطيب نحاسي معتّق (متوفر أيضًا نيكل لامع وكروم). لقاعدة 900 × 900 أو أرضية مبلّطة مستوية.",
+  "source": "Procedural (this library, tools/procedural/bath_modern.py, shower_corner)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/sanitary/SHE/SHE-HNG-CLS-090/SHE-HNG-CLS-090.blend",
+   "glb": "library/sanitary/SHE/SHE-HNG-CLS-090/SHE-HNG-CLS-090.glb",
+   "web_glb": "library/sanitary/SHE/SHE-HNG-CLS-090/SHE-HNG-CLS-090_web.glb",
+   "plan_svg": "library/sanitary/SHE/SHE-HNG-CLS-090/SHE-HNG-CLS-090_plan.svg",
+   "ifc": "library/sanitary/SHE/SHE-HNG-CLS-090/SHE-HNG-CLS-090.ifc",
+   "thumb": "library/sanitary/SHE/SHE-HNG-CLS-090/SHE-HNG-CLS-090_thumb.png",
+   "textures": "library/sanitary/SHE/SHE-HNG-CLS-090/textures/"
+  },
+  "web_glb_bytes": 451536,
+  "tris_full": 2156,
+  "tris_web": 2156,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Corner enclosure with brass hinges, clamps and bar handle reads correctly.",
+  "status": "approved"
+ },
+ {
+  "code": "STY-WHT-CLS-120",
+  "type": "shower_tray",
+  "section": "sanitary",
+  "form_family": "CLS",
+  "name_en": "Low-profile shower tray, white stone resin, 120 x 90",
+  "name_ar": "قاعدة دش منخفضة، ريزن حجري أبيض، 120 × 90",
+  "styles": [
+   "modern_classic",
+   "modern",
+   "scandinavian"
+  ],
+  "rooms": [
+   "bathroom"
+  ],
+  "width_m": 1.2,
+  "depth_m": 0.9,
+  "height_m": 0.033,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.6,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "body": [
+    "MAT-SLD-WHT-001",
+    "MAT-SLD-SND-001",
+    "MAT-SLD-SLT-001"
+   ],
+   "metal": [
+    "MAT-MET-BSA-001",
+    "MAT-MET-NKL-001",
+    "MAT-MET-BRS-007",
+    "MAT-MET-CHR-001",
+    "MAT-MET-BBZ-001",
+    "MAT-MET-MBK-001"
+   ]
+  },
+  "default_materials": {
+   "body": "MAT-SLD-WHT-001",
+   "metal": "MAT-MET-BSA-001"
+  },
+  "price_tier": "mid",
+  "price_sar": 1750,
+  "price_estimated": true,
+  "spec_en": "Shower tray, 1200 x 900 x 35 mm: 30 mm low-profile cast stone resin, matte white with a fine anti-slip texture, linear grate across the back in aged brass. Cut-to-size on site; set flush with the floor on a levelled screed.",
+  "spec_ar": "قاعدة دش، 1200 x 900 x 35 mm: ريزن حجري مصبوب منخفض 30 مم، أبيض مطفي بملمس ناعم مانع للانزلاق، مع شبكة تصريف خطية في الخلف بتشطيب نحاسي معتّق. يمكن قصّها بالمقاس في الموقع؛ تُركَّب مستوية مع الأرضية على طبقة تسوية.",
+  "source": "Procedural (this library, tools/procedural/bath_modern.py, shower_tray)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/sanitary/STY/STY-WHT-CLS-120/STY-WHT-CLS-120.blend",
+   "glb": "library/sanitary/STY/STY-WHT-CLS-120/STY-WHT-CLS-120.glb",
+   "web_glb": "library/sanitary/STY/STY-WHT-CLS-120/STY-WHT-CLS-120_web.glb",
+   "plan_svg": "library/sanitary/STY/STY-WHT-CLS-120/STY-WHT-CLS-120_plan.svg",
+   "ifc": "library/sanitary/STY/STY-WHT-CLS-120/STY-WHT-CLS-120.ifc",
+   "thumb": "library/sanitary/STY/STY-WHT-CLS-120/STY-WHT-CLS-120_thumb.png",
+   "textures": "library/sanitary/STY/STY-WHT-CLS-120/textures/"
+  },
+  "web_glb_bytes": 799744,
+  "tris_full": 1760,
+  "tris_web": 1760,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Low white stone-resin tray with a brass linear grate reads correctly.",
+  "status": "approved"
+ },
+ {
+  "code": "MXB-3HL-CLS-020",
+  "type": "mixer_basin",
+  "section": "sanitary",
+  "form_family": "CLS",
+  "name_en": "Three-hole basin mixer, lever handles, swan spout, aged brass",
+  "name_ar": "خلاط مغسلة بثلاث فتحات، مقابض ذراع، فوهة منحنية، نحاسي معتّق",
+  "styles": [
+   "modern_classic"
+  ],
+  "rooms": [
+   "bathroom"
+  ],
+  "width_m": 0.252,
+  "depth_m": 0.19,
+  "height_m": 0.18,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.0,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "metal": [
+    "MAT-MET-BSA-001",
+    "MAT-MET-NKL-001",
+    "MAT-MET-BRS-007",
+    "MAT-MET-CHR-001",
+    "MAT-MET-BBZ-001",
+    "MAT-MET-MBK-001"
+   ]
+  },
+  "default_materials": {
+   "metal": "MAT-MET-BSA-001"
+  },
+  "price_tier": "premium",
+  "price_sar": 2300,
+  "price_estimated": true,
+  "spec_en": "Three-hole deck basin mixer, 250 x 190 x 180 mm: solid brass, swan-neck spout between two quarter-turn ceramic-disc lever valves on turned shrouds, 200 mm centres, pop-up waste; aged brass (also polished nickel, chrome). For a basin or top drilled with three holes.",
+  "spec_ar": "خلاط مغسلة بثلاث فتحات، 250 x 190 x 180 mm: نحاس مصمت، فوهة على شكل رقبة البجعة بين محبسين بذراعين يعملان بأقراص سيراميك ربع لفة على قواعد مخروطة، بمسافة 200 مم بين المحابس، مع صرف بالضغط؛ نحاسي معتّق (متوفر أيضًا نيكل لامع وكروم). لمغسلة أو سطح مثقوب بثلاث فتحات.",
+  "source": "Procedural (this library, tools/procedural/bath_classic.py, mixer_three_hole)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/sanitary/MXB/MXB-3HL-CLS-020/MXB-3HL-CLS-020.blend",
+   "glb": "library/sanitary/MXB/MXB-3HL-CLS-020/MXB-3HL-CLS-020.glb",
+   "web_glb": "library/sanitary/MXB/MXB-3HL-CLS-020/MXB-3HL-CLS-020_web.glb",
+   "plan_svg": "library/sanitary/MXB/MXB-3HL-CLS-020/MXB-3HL-CLS-020_plan.svg",
+   "ifc": "library/sanitary/MXB/MXB-3HL-CLS-020/MXB-3HL-CLS-020.ifc",
+   "thumb": "library/sanitary/MXB/MXB-3HL-CLS-020/MXB-3HL-CLS-020_thumb.png",
+   "textures": "library/sanitary/MXB/MXB-3HL-CLS-020/textures/"
+  },
+  "web_glb_bytes": 509496,
+  "tris_full": 4876,
+  "tris_web": 4876,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Swan-neck spout between two lever valves on turned shrouds reads as a real three-hole mixer after the spout was re-meshed smooth.",
+  "status": "approved"
+ },
+ {
+  "code": "MXB-BRG-CLS-020",
+  "type": "mixer_basin",
+  "section": "sanitary",
+  "form_family": "CLS",
+  "name_en": "Bridge basin mixer, cross handles, polished nickel",
+  "name_ar": "خلاط مغسلة بجسر، مقابض صليبية، نيكل لامع",
+  "styles": [
+   "modern_classic"
+  ],
+  "rooms": [
+   "bathroom"
+  ],
+  "width_m": 0.257,
+  "depth_m": 0.201,
+  "height_m": 0.227,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.0,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "metal": [
+    "MAT-MET-BSA-001",
+    "MAT-MET-NKL-001",
+    "MAT-MET-BRS-007",
+    "MAT-MET-CHR-001",
+    "MAT-MET-BBZ-001",
+    "MAT-MET-MBK-001"
+   ]
+  },
+  "default_materials": {
+   "metal": "MAT-MET-NKL-001"
+  },
+  "price_tier": "premium",
+  "price_sar": 2600,
+  "price_estimated": true,
+  "spec_en": "Two-hole bridge basin mixer, (size to follow): solid brass, two cross-handle ceramic-disc valves joined by a bridge, swan-neck spout rising from the centre, 200 mm centres; polished nickel (also aged brass, chrome). For a basin or top drilled with two holes.",
+  "spec_ar": "خلاط مغسلة بجسر بفتحتين، (size to follow): نحاس مصمت، محبسان بمقابض صليبية يعملان بأقراص سيراميك يربطهما جسر، وفوهة على شكل رقبة البجعة تخرج من المنتصف، بمسافة 200 مم؛ نيكل لامع (متوفر أيضًا نحاسي معتّق وكروم). لمغسلة أو سطح مثقوب بفتحتين.",
+  "source": "Procedural (this library, tools/procedural/bath_classic.py, mixer_bridge)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/sanitary/MXB/MXB-BRG-CLS-020/MXB-BRG-CLS-020.blend",
+   "glb": "library/sanitary/MXB/MXB-BRG-CLS-020/MXB-BRG-CLS-020.glb",
+   "web_glb": "library/sanitary/MXB/MXB-BRG-CLS-020/MXB-BRG-CLS-020_web.glb",
+   "plan_svg": "library/sanitary/MXB/MXB-BRG-CLS-020/MXB-BRG-CLS-020_plan.svg",
+   "ifc": "library/sanitary/MXB/MXB-BRG-CLS-020/MXB-BRG-CLS-020.ifc",
+   "thumb": "library/sanitary/MXB/MXB-BRG-CLS-020/MXB-BRG-CLS-020_thumb.png",
+   "textures": "library/sanitary/MXB/MXB-BRG-CLS-020/textures/"
+  },
+  "web_glb_bytes": 300832,
+  "tris_full": 6516,
+  "tris_web": 6516,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Bridge mixer with cross handles and swan spout in polished nickel reads as a real product.",
+  "status": "approved"
+ },
+ {
+  "code": "MXT-TEL-CLS-030",
+  "type": "mixer_bath",
+  "section": "sanitary",
+  "form_family": "CLS",
+  "name_en": "Deck bath-shower mixer with telephone hand shower, aged brass",
+  "name_ar": "خلاط بانيو على الحافة مع دش يدوي على شكل سماعة هاتف، نحاسي معتّق",
+  "styles": [
+   "modern_classic"
+  ],
+  "rooms": [
+   "bathroom"
+  ],
+  "width_m": 0.237,
+  "depth_m": 0.16,
+  "height_m": 0.186,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.0,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "metal": [
+    "MAT-MET-BSA-001",
+    "MAT-MET-NKL-001",
+    "MAT-MET-BRS-007",
+    "MAT-MET-CHR-001",
+    "MAT-MET-BBZ-001",
+    "MAT-MET-MBK-001"
+   ]
+  },
+  "default_materials": {
+   "metal": "MAT-MET-BSA-001"
+  },
+  "price_tier": "premium",
+  "price_sar": 3400,
+  "price_estimated": true,
+  "spec_en": "Deck-mounted bath-shower mixer, (size to follow): solid brass, two pillar valves with cross handles, low spout and diverter, telephone-style hand shower resting in a cradle (1.5 m hose drops through the deck); aged brass (also polished nickel, chrome). For a bath rim or deck drilled with two holes at 180 mm.",
+  "spec_ar": "خلاط بانيو على الحافة، (size to follow): نحاس مصمت، محبسان قائمان بمقابض صليبية، فوهة منخفضة مع محوّل، ودش يدوي على شكل سماعة هاتف على حامل (خرطوم 1.5 م ينزل عبر الحافة)؛ نحاسي معتّق (متوفر أيضًا نيكل لامع وكروم). لحافة بانيو أو سطح مثقوب بفتحتين على بُعد 180 مم.",
+  "source": "Procedural (this library, tools/procedural/bath_classic.py, mixer_bath_telephone)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/sanitary/MXT/MXT-TEL-CLS-030/MXT-TEL-CLS-030.blend",
+   "glb": "library/sanitary/MXT/MXT-TEL-CLS-030/MXT-TEL-CLS-030.glb",
+   "web_glb": "library/sanitary/MXT/MXT-TEL-CLS-030/MXT-TEL-CLS-030_web.glb",
+   "plan_svg": "library/sanitary/MXT/MXT-TEL-CLS-030/MXT-TEL-CLS-030_plan.svg",
+   "ifc": "library/sanitary/MXT/MXT-TEL-CLS-030/MXT-TEL-CLS-030.ifc",
+   "thumb": "library/sanitary/MXT/MXT-TEL-CLS-030/MXT-TEL-CLS-030_thumb.png",
+   "textures": "library/sanitary/MXT/MXT-TEL-CLS-030/textures/"
+  },
+  "web_glb_bytes": 525664,
+  "tris_full": 4844,
+  "tris_web": 4844,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Pillar valves with cross handles, low spout and a telephone handset in a cradle read correctly. Minor: the handset head is simplified (no spray face detail).",
+  "status": "approved"
+ },
+ {
+  "code": "MXF-STP-CLS-090",
+  "type": "bath_filler",
+  "section": "sanitary",
+  "form_family": "CLS",
+  "name_en": "Floor-standing bath mixer on standpipes, telephone hand shower, aged brass",
+  "name_ar": "خلاط بانيو أرضي على أنبوبين قائمين مع دش يدوي سماعة هاتف، نحاسي معتّق",
+  "styles": [
+   "modern_classic"
+  ],
+  "rooms": [
+   "bathroom"
+  ],
+  "width_m": 0.288,
+  "depth_m": 0.303,
+  "height_m": 0.943,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.0,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "metal": [
+    "MAT-MET-BSA-001",
+    "MAT-MET-NKL-001",
+    "MAT-MET-BRS-007",
+    "MAT-MET-CHR-001",
+    "MAT-MET-BBZ-001",
+    "MAT-MET-MBK-001"
+   ]
+  },
+  "default_materials": {
+   "metal": "MAT-MET-BSA-001"
+  },
+  "price_tier": "luxury",
+  "price_sar": 6900,
+  "price_estimated": true,
+  "spec_en": "Freestanding bath-shower mixer, (size to follow): twin solid-brass standpipes with floor flanges and a stay, two cross-handle valves, swan spout, diverter and a telephone-style hand shower on a cradle with hose; aged brass (also polished nickel, chrome). Needs two supplies brought up through the floor beside the bath.",
+  "spec_ar": "خلاط بانيو قائم، (size to follow): أنبوبان قائمان من النحاس المصمت بقواعد أرضية ورابط، محبسان بمقابض صليبية، فوهة منحنية، محوّل، ودش يدوي على شكل سماعة هاتف على حامل مع خرطوم؛ نحاسي معتّق (متوفر أيضًا نيكل لامع وكروم). يحتاج تغذيتين من الأرضية بجانب البانيو.",
+  "source": "Procedural (this library, tools/procedural/bath_classic.py, filler_standpipe)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/sanitary/MXF/MXF-STP-CLS-090/MXF-STP-CLS-090.blend",
+   "glb": "library/sanitary/MXF/MXF-STP-CLS-090/MXF-STP-CLS-090.glb",
+   "web_glb": "library/sanitary/MXF/MXF-STP-CLS-090/MXF-STP-CLS-090_web.glb",
+   "plan_svg": "library/sanitary/MXF/MXF-STP-CLS-090/MXF-STP-CLS-090_plan.svg",
+   "ifc": "library/sanitary/MXF/MXF-STP-CLS-090/MXF-STP-CLS-090.ifc",
+   "thumb": "library/sanitary/MXF/MXF-STP-CLS-090/MXF-STP-CLS-090_thumb.png",
+   "textures": "library/sanitary/MXF/MXF-STP-CLS-090/textures/"
+  },
+  "web_glb_bytes": 618320,
+  "tris_full": 7660,
+  "tris_web": 7660,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Twin standpipes with stay, cross handles, swan spout and telephone handset read as a real floor-standing filler.",
+  "status": "approved"
+ },
+ {
+  "code": "SHW-EXP-CLS-300",
+  "type": "shower_system",
+  "section": "sanitary",
+  "form_family": "CLS",
+  "name_en": "Exposed thermostatic shower, rigid riser, 300 mm rose and telephone hand shower, aged brass",
+  "name_ar": "دش ثرموستاتي ظاهر بأنبوب ثابت ورأس 300 مم ودش يدوي سماعة هاتف، نحاسي معتّق",
+  "styles": [
+   "modern_classic"
+  ],
+  "rooms": [
+   "bathroom"
+  ],
+  "width_m": 0.372,
+  "depth_m": 0.53,
+  "height_m": 1.316,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.6,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "metal": [
+    "MAT-MET-BSA-001",
+    "MAT-MET-NKL-001",
+    "MAT-MET-BRS-007",
+    "MAT-MET-CHR-001",
+    "MAT-MET-BBZ-001",
+    "MAT-MET-MBK-001"
+   ],
+   "head": [
+    "MAT-MET-BSA-001",
+    "MAT-MET-NKL-001",
+    "MAT-MET-BRS-007",
+    "MAT-MET-CHR-001",
+    "MAT-MET-BBZ-001",
+    "MAT-MET-MBK-001"
+   ]
+  },
+  "default_materials": {
+   "metal": "MAT-MET-BSA-001",
+   "head": "MAT-MET-BSA-001"
+  },
+  "price_tier": "premium",
+  "price_sar": 5400,
+  "price_estimated": true,
+  "spec_en": "Exposed shower set, (size to follow): thermostatic bar valve with two cross handles (temperature, flow and diverter) on wall unions, rigid riser with a wall stay, gooseneck arm and 300 mm rose with a domed back, telephone-style hand shower on a hook with hose; solid brass, aged brass finish (also polished nickel). Valve at about 1,050 mm, rose at about 2,100 mm.",
+  "spec_ar": "طقم دش ظاهر، (size to follow): خلاط ثرموستاتي أفقي بمقبضين صليبيين (الحرارة والتدفق والمحوّل) على وصلات جدارية، أنبوب صاعد ثابت مع مثبت جداري، ذراع منحني ورأس 300 مم بظهر مقبّب، ودش يدوي على شكل سماعة هاتف على خطاف مع خرطوم؛ نحاس مصمت بتشطيب نحاسي معتّق (متوفر أيضًا نيكل لامع). الخلاط على ارتفاع 1,050 مم تقريبًا والرأس على 2,100 مم.",
+  "source": "Procedural (this library, tools/procedural/bath_classic.py, shower_classic_exposed)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/sanitary/SHW/SHW-EXP-CLS-300/SHW-EXP-CLS-300.blend",
+   "glb": "library/sanitary/SHW/SHW-EXP-CLS-300/SHW-EXP-CLS-300.glb",
+   "web_glb": "library/sanitary/SHW/SHW-EXP-CLS-300/SHW-EXP-CLS-300_web.glb",
+   "plan_svg": "library/sanitary/SHW/SHW-EXP-CLS-300/SHW-EXP-CLS-300_plan.svg",
+   "ifc": "library/sanitary/SHW/SHW-EXP-CLS-300/SHW-EXP-CLS-300.ifc",
+   "thumb": "library/sanitary/SHW/SHW-EXP-CLS-300/SHW-EXP-CLS-300_thumb.png",
+   "textures": "library/sanitary/SHW/SHW-EXP-CLS-300/textures/"
+  },
+  "web_glb_bytes": 704156,
+  "tris_full": 10048,
+  "tris_web": 10048,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Bar valve with cross handles, rigid riser, gooseneck arm, 300 mm rose and handset on a hook read as a real exposed set. Minor: the hose path is idealised.",
+  "status": "approved"
+ },
+ {
+  "code": "SHW-CNC-CLS-300",
+  "type": "shower_system",
+  "section": "sanitary",
+  "form_family": "CLS",
+  "name_en": "Concealed thermostatic shower set, wall arm and 300 mm head, polished nickel",
+  "name_ar": "طقم دش ثرموستاتي مخفي مع ذراع جداري ورأس 300 مم، نيكل لامع",
+  "styles": [
+   "modern_classic",
+   "modern",
+   "warm_contemporary"
+  ],
+  "rooms": [
+   "bathroom"
+  ],
+  "width_m": 0.3,
+  "depth_m": 0.53,
+  "height_m": 1.167,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.6,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "metal": [
+    "MAT-MET-BSA-001",
+    "MAT-MET-NKL-001",
+    "MAT-MET-BRS-007",
+    "MAT-MET-CHR-001",
+    "MAT-MET-BBZ-001",
+    "MAT-MET-MBK-001"
+   ],
+   "head": [
+    "MAT-MET-BSA-001",
+    "MAT-MET-NKL-001",
+    "MAT-MET-BRS-007",
+    "MAT-MET-CHR-001",
+    "MAT-MET-BBZ-001",
+    "MAT-MET-MBK-001"
+   ]
+  },
+  "default_materials": {
+   "metal": "MAT-MET-NKL-001",
+   "head": "MAT-MET-NKL-001"
+  },
+  "price_tier": "premium",
+  "price_sar": 4100,
+  "price_estimated": true,
+  "spec_en": "Concealed shower set, (size to follow): round trim plate with thermostat and flow knobs over a concealed thermostatic body (included, set before tiling), 400 mm wall arm and 300 mm round rain head; polished nickel (also aged brass, chrome). Plate at about 1,050 mm, head at about 2,100 mm.",
+  "spec_ar": "طقم دش مخفي، (size to follow): لوحة دائرية بمقبضي الحرارة والتدفق فوق جسم ثرموستاتي مخفي (مشمول، يُركَّب قبل التبليط)، ذراع جداري 400 مم ورأس دش مطري دائري 300 مم؛ نيكل لامع (متوفر أيضًا نحاسي معتّق وكروم). اللوحة على 1,050 مم تقريبًا والرأس على 2,100 مم.",
+  "source": "Procedural (this library, tools/procedural/bath_warm.py, shower_wall_arm)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/sanitary/SHW/SHW-CNC-CLS-300/SHW-CNC-CLS-300.blend",
+   "glb": "library/sanitary/SHW/SHW-CNC-CLS-300/SHW-CNC-CLS-300.glb",
+   "web_glb": "library/sanitary/SHW/SHW-CNC-CLS-300/SHW-CNC-CLS-300_web.glb",
+   "plan_svg": "library/sanitary/SHW/SHW-CNC-CLS-300/SHW-CNC-CLS-300_plan.svg",
+   "ifc": "library/sanitary/SHW/SHW-CNC-CLS-300/SHW-CNC-CLS-300.ifc",
+   "thumb": "library/sanitary/SHW/SHW-CNC-CLS-300/SHW-CNC-CLS-300_thumb.png",
+   "textures": "library/sanitary/SHW/SHW-CNC-CLS-300/textures/"
+  },
+  "web_glb_bytes": 206328,
+  "tris_full": 4200,
+  "tris_web": 4200,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Round trim plate, wall arm and 300 mm head in polished nickel read as a real concealed set; plate and head are one item at their true spacing.",
+  "status": "approved"
+ },
+ {
+  "code": "DRN-LIN-CLS-080",
+  "type": "floor_drain",
+  "section": "sanitary",
+  "form_family": "CLS",
+  "name_en": "Linear shower drain, aged brass grate, 80 cm",
+  "name_ar": "تصريف دش خطي بشبكة نحاسية معتّقة، 80 سم",
+  "styles": [
+   "modern_classic",
+   "warm_contemporary"
+  ],
+  "rooms": [
+   "bathroom"
+  ],
+  "width_m": 0.8,
+  "depth_m": 0.07,
+  "height_m": 0.004,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.0,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "metal": [
+    "MAT-MET-BSA-001",
+    "MAT-MET-NKL-001",
+    "MAT-MET-BRS-007",
+    "MAT-MET-CHR-001",
+    "MAT-MET-BBZ-001",
+    "MAT-MET-MBK-001"
+   ]
+  },
+  "default_materials": {
+   "metal": "MAT-MET-BSA-001"
+  },
+  "price_tier": "mid",
+  "price_sar": 780,
+  "price_estimated": true,
+  "spec_en": "Linear shower drain, (size to follow) (grate): stainless channel body with odour trap (about 0.6 L/s) and a slotted grate in aged brass PVD; adjustable feet and waterproofing flange. For walk-in showers with the floor laid to one fall.",
+  "spec_ar": "تصريف دش خطي، (size to follow) (الشبكة): جسم قناة ستانلس مع مانع روائح (نحو 0.6 لتر/ث) وشبكة مشقوقة بتشطيب نحاسي معتّق PVD؛ أرجل قابلة للضبط وحافة للعزل المائي. للدش المفتوح بأرضية بميل واحد.",
+  "source": "Procedural (this library, tools/procedural/bath_modern.py, drain_linear)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/sanitary/DRN/DRN-LIN-CLS-080/DRN-LIN-CLS-080.blend",
+   "glb": "library/sanitary/DRN/DRN-LIN-CLS-080/DRN-LIN-CLS-080.glb",
+   "web_glb": "library/sanitary/DRN/DRN-LIN-CLS-080/DRN-LIN-CLS-080_web.glb",
+   "plan_svg": "library/sanitary/DRN/DRN-LIN-CLS-080/DRN-LIN-CLS-080_plan.svg",
+   "ifc": "library/sanitary/DRN/DRN-LIN-CLS-080/DRN-LIN-CLS-080.ifc",
+   "thumb": "library/sanitary/DRN/DRN-LIN-CLS-080/DRN-LIN-CLS-080_thumb.png",
+   "textures": "library/sanitary/DRN/DRN-LIN-CLS-080/textures/"
+  },
+  "web_glb_bytes": 450156,
+  "tris_full": 1720,
+  "tris_web": 1720,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Slotted brass linear grate reads correctly.",
+  "status": "approved"
+ },
+ {
+  "code": "VAN-SHK-NVY-150",
+  "type": "vanity",
+  "section": "furniture",
+  "form_family": "CLS",
+  "name_en": "Classic double vanity, navy lacquer, marble top, 150 cm",
+  "name_ar": "وحدة مغسلة مزدوجة كلاسيكية، ورنيش كحلي، سطح رخام، 150 سم",
+  "styles": [
+   "modern_classic"
+  ],
+  "rooms": [
+   "bathroom"
+  ],
+  "width_m": 1.52,
+  "depth_m": 0.575,
+  "height_m": 0.93,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.8,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "body": [
+    "MAT-PNT-NVY-001",
+    "MAT-PNT-WHT-001",
+    "MAT-PNT-GRG-001",
+    "MAT-PNT-CHR-001",
+    "MAT-PNT-BLK-001"
+   ],
+   "door": [
+    "MAT-PNT-NVY-001",
+    "MAT-PNT-WHT-001",
+    "MAT-PNT-GRG-001",
+    "MAT-PNT-CHR-001",
+    "MAT-PNT-BLK-001"
+   ],
+   "legs": [
+    "MAT-PNT-NVY-001",
+    "MAT-PNT-WHT-001",
+    "MAT-PNT-GRG-001",
+    "MAT-PNT-CHR-001",
+    "MAT-PNT-BLK-001"
+   ],
+   "top": [
+    "MAT-STN-WHT-021",
+    "MAT-STN-BLK-016",
+    "MAT-STN-MRB-014",
+    "MAT-STN-TRV-009"
+   ],
+   "ceramic": [
+    "MAT-CER-WHT-001"
+   ],
+   "metal": [
+    "MAT-MET-BSA-001",
+    "MAT-MET-NKL-001",
+    "MAT-MET-BRS-007",
+    "MAT-MET-CHR-001",
+    "MAT-MET-BBZ-001",
+    "MAT-MET-MBK-001"
+   ]
+  },
+  "default_materials": {
+   "body": "MAT-PNT-NVY-001",
+   "door": "MAT-PNT-NVY-001",
+   "legs": "MAT-PNT-NVY-001",
+   "top": "MAT-STN-WHT-021",
+   "ceramic": "MAT-CER-WHT-001",
+   "metal": "MAT-MET-BSA-001"
+  },
+  "price_tier": "luxury",
+  "price_sar": 11800,
+  "price_estimated": true,
+  "spec_en": "Freestanding double vanity, (size to follow) (with upstand): moisture-resistant MDF case on turned legs, deep navy satin lacquer, four raised-panel doors and a centre bank of three drawers, aged brass knobs; 30 mm honed white marble top with an 80 mm upstand and two undermount china basins, drilled for three-hole mixers. Top at 850 mm.",
+  "spec_ar": "وحدة مغسلة مزدوجة قائمة، (size to follow) (مع الظهر): هيكل MDF مقاوم للرطوبة على أرجل مخروطة، ورنيش ساتان كحلي غامق، أربعة أبواب بحشوات بارزة ودرج مركزي بثلاثة أدراج، ومقابض نحاسية معتّقة؛ سطح رخام أبيض مصقول مطفي 30 مم بظهر 80 مم وحوضان بورسلين أسفل السطح، مثقوب لخلاطات ثلاث فتحات. ارتفاع السطح 850 مم.",
+  "source": "Procedural (this library, tools/procedural/bath_classic.py, vanity_shaker)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/furniture/VAN/VAN-SHK-NVY-150/VAN-SHK-NVY-150.blend",
+   "glb": "library/furniture/VAN/VAN-SHK-NVY-150/VAN-SHK-NVY-150.glb",
+   "web_glb": "library/furniture/VAN/VAN-SHK-NVY-150/VAN-SHK-NVY-150_web.glb",
+   "plan_svg": "library/furniture/VAN/VAN-SHK-NVY-150/VAN-SHK-NVY-150_plan.svg",
+   "ifc": "library/furniture/VAN/VAN-SHK-NVY-150/VAN-SHK-NVY-150.ifc",
+   "thumb": "library/furniture/VAN/VAN-SHK-NVY-150/VAN-SHK-NVY-150_thumb.png",
+   "textures": "library/furniture/VAN/VAN-SHK-NVY-150/textures/"
+  },
+  "web_glb_bytes": 837388,
+  "tris_full": 22768,
+  "tris_web": 22768,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Navy lacquered case with raised-panel doors, drawer bank, turned legs and a marble top with two real basin cut-outs reads as a real classic vanity.",
+  "status": "approved"
+ },
+ {
+  "code": "VAN-SHK-WHT-090",
+  "type": "vanity",
+  "section": "furniture",
+  "form_family": "CLS",
+  "name_en": "Classic single vanity, white lacquer, marble top, 90 cm",
+  "name_ar": "وحدة مغسلة مفردة كلاسيكية، ورنيش أبيض، سطح رخام، 90 سم",
+  "styles": [
+   "modern_classic",
+   "modern_arabic"
+  ],
+  "rooms": [
+   "bathroom"
+  ],
+  "width_m": 0.92,
+  "depth_m": 0.575,
+  "height_m": 0.93,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.7,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "body": [
+    "MAT-PNT-NVY-001",
+    "MAT-PNT-WHT-001",
+    "MAT-PNT-GRG-001",
+    "MAT-PNT-CHR-001",
+    "MAT-PNT-BLK-001"
+   ],
+   "door": [
+    "MAT-PNT-NVY-001",
+    "MAT-PNT-WHT-001",
+    "MAT-PNT-GRG-001",
+    "MAT-PNT-CHR-001",
+    "MAT-PNT-BLK-001"
+   ],
+   "legs": [
+    "MAT-PNT-NVY-001",
+    "MAT-PNT-WHT-001",
+    "MAT-PNT-GRG-001",
+    "MAT-PNT-CHR-001",
+    "MAT-PNT-BLK-001"
+   ],
+   "top": [
+    "MAT-STN-WHT-021",
+    "MAT-STN-BLK-016",
+    "MAT-STN-MRB-014",
+    "MAT-STN-TRV-009"
+   ],
+   "ceramic": [
+    "MAT-CER-WHT-001"
+   ],
+   "metal": [
+    "MAT-MET-BSA-001",
+    "MAT-MET-NKL-001",
+    "MAT-MET-BRS-007",
+    "MAT-MET-CHR-001",
+    "MAT-MET-BBZ-001",
+    "MAT-MET-MBK-001"
+   ]
+  },
+  "default_materials": {
+   "body": "MAT-PNT-WHT-001",
+   "door": "MAT-PNT-WHT-001",
+   "legs": "MAT-PNT-WHT-001",
+   "top": "MAT-STN-MRB-014",
+   "ceramic": "MAT-CER-WHT-001",
+   "metal": "MAT-MET-NKL-001"
+  },
+  "price_tier": "premium",
+  "price_sar": 6400,
+  "price_estimated": true,
+  "spec_en": "Freestanding single vanity, (size to follow) (with upstand): moisture-resistant MDF case on turned legs, white satin lacquer (also navy, greige), pair of raised-panel doors with polished nickel knobs; 30 mm honed crema marble top with an 80 mm upstand and an undermount china basin, drilled for a three-hole mixer. Top at 850 mm.",
+  "spec_ar": "وحدة مغسلة مفردة قائمة، (size to follow) (مع الظهر): هيكل MDF مقاوم للرطوبة على أرجل مخروطة، ورنيش ساتان أبيض (متوفر أيضًا كحلي وبيج رمادي)، زوج أبواب بحشوات بارزة ومقابض نيكل لامع؛ سطح رخام كريما مصقول مطفي 30 مم بظهر 80 مم وحوض بورسلين أسفل السطح، مثقوب لخلاط ثلاث فتحات. ارتفاع السطح 850 مم.",
+  "source": "Procedural (this library, tools/procedural/bath_classic.py, vanity_shaker)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/furniture/VAN/VAN-SHK-WHT-090/VAN-SHK-WHT-090.blend",
+   "glb": "library/furniture/VAN/VAN-SHK-WHT-090/VAN-SHK-WHT-090.glb",
+   "web_glb": "library/furniture/VAN/VAN-SHK-WHT-090/VAN-SHK-WHT-090_web.glb",
+   "plan_svg": "library/furniture/VAN/VAN-SHK-WHT-090/VAN-SHK-WHT-090_plan.svg",
+   "ifc": "library/furniture/VAN/VAN-SHK-WHT-090/VAN-SHK-WHT-090.ifc",
+   "thumb": "library/furniture/VAN/VAN-SHK-WHT-090/VAN-SHK-WHT-090_thumb.png",
+   "textures": "library/furniture/VAN/VAN-SHK-WHT-090/textures/"
+  },
+  "web_glb_bytes": 683724,
+  "tris_full": 12656,
+  "tris_web": 12656,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Single version in white lacquer with crema marble top and basin cut-out reads correctly.",
+  "status": "approved"
+ },
+ {
+  "code": "CAB-LIN-CLS-055",
+  "type": "cabinet",
+  "section": "furniture",
+  "form_family": "CLS",
+  "name_en": "Tall linen cabinet with glazed upper door, 55 cm",
+  "name_ar": "دولاب مناشف طويل بباب علوي زجاجي، 55 سم",
+  "styles": [
+   "modern_classic"
+  ],
+  "rooms": [
+   "bathroom",
+   "master_bedroom",
+   "entrance"
+  ],
+  "width_m": 0.61,
+  "depth_m": 0.41,
+  "height_m": 1.9,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.6,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "body": [
+    "MAT-PNT-NVY-001",
+    "MAT-PNT-WHT-001",
+    "MAT-PNT-GRG-001",
+    "MAT-PNT-CHR-001",
+    "MAT-PNT-BLK-001"
+   ],
+   "door": [
+    "MAT-PNT-NVY-001",
+    "MAT-PNT-WHT-001",
+    "MAT-PNT-GRG-001",
+    "MAT-PNT-CHR-001",
+    "MAT-PNT-BLK-001"
+   ],
+   "glass": [
+    "MAT-GLS-CLR-001",
+    "MAT-GLS-FLT-001"
+   ],
+   "metal": [
+    "MAT-MET-BSA-001",
+    "MAT-MET-NKL-001",
+    "MAT-MET-BRS-007",
+    "MAT-MET-CHR-001",
+    "MAT-MET-BBZ-001",
+    "MAT-MET-MBK-001"
+   ]
+  },
+  "default_materials": {
+   "body": "MAT-PNT-NVY-001",
+   "door": "MAT-PNT-NVY-001",
+   "glass": "MAT-GLS-CLR-001",
+   "metal": "MAT-MET-BSA-001"
+  },
+  "price_tier": "premium",
+  "price_sar": 4900,
+  "price_estimated": true,
+  "spec_en": "Linen cabinet, (size to follow): moisture-resistant MDF, deep navy satin lacquer, upper door with glazing bars and clear toughened glass over two glass shelves, raised-panel lower door with an adjustable shelf, cornice and turned feet; aged brass knobs. Fix to the wall with the anti-tip bracket supplied.",
+  "spec_ar": "دولاب مناشف، (size to follow): MDF مقاوم للرطوبة بورنيش ساتان كحلي غامق، باب علوي بقضبان زجاج وزجاج مقسّى شفاف فوق رفّين زجاجيين، وباب سفلي بحشوة بارزة مع رف قابل للضبط، وكورنيش وأرجل مخروطة؛ مقابض نحاسية معتّقة. يُثبَّت في الجدار بقطعة منع الانقلاب المرفقة.",
+  "source": "Procedural (this library, tools/procedural/bath_classic.py, cabinet_linen)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/furniture/CAB/CAB-LIN-CLS-055/CAB-LIN-CLS-055.blend",
+   "glb": "library/furniture/CAB/CAB-LIN-CLS-055/CAB-LIN-CLS-055.glb",
+   "web_glb": "library/furniture/CAB/CAB-LIN-CLS-055/CAB-LIN-CLS-055_web.glb",
+   "plan_svg": "library/furniture/CAB/CAB-LIN-CLS-055/CAB-LIN-CLS-055_plan.svg",
+   "ifc": "library/furniture/CAB/CAB-LIN-CLS-055/CAB-LIN-CLS-055.ifc",
+   "thumb": "library/furniture/CAB/CAB-LIN-CLS-055/CAB-LIN-CLS-055_thumb.png",
+   "textures": "library/furniture/CAB/CAB-LIN-CLS-055/textures/"
+  },
+  "web_glb_bytes": 685008,
+  "tris_full": 3120,
+  "tris_web": 3120,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Tall navy cabinet with glazed upper door, panelled lower door, cornice and turned feet reads as a real product.",
+  "status": "approved"
+ },
+ {
+  "code": "STL-VAN-CLS-046",
+  "type": "stool",
+  "section": "furniture",
+  "form_family": "CLS",
+  "name_en": "Upholstered vanity stool on turned legs",
+  "name_ar": "مقعد تسريحة منجّد على أرجل مخروطة",
+  "styles": [
+   "modern_classic"
+  ],
+  "rooms": [
+   "bathroom",
+   "master_bedroom"
+  ],
+  "width_m": 0.472,
+  "depth_m": 0.372,
+  "height_m": 0.492,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.5,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "fabric": [
+    "MAT-FAB-WAF-001",
+    "MAT-FAB-LIN-066",
+    "MAT-FAB-OAT-066"
+   ],
+   "legs": [
+    "MAT-PNT-NVY-001",
+    "MAT-PNT-WHT-001",
+    "MAT-PNT-GRG-001",
+    "MAT-PNT-CHR-001",
+    "MAT-PNT-BLK-001",
+    "MAT-WOD-WAL-066",
+    "MAT-WOD-OAK-068"
+   ]
+  },
+  "default_materials": {
+   "fabric": "MAT-FAB-LIN-066",
+   "legs": "MAT-PNT-NVY-001"
+  },
+  "price_tier": "mid",
+  "price_sar": 1250,
+  "price_estimated": true,
+  "spec_en": "Vanity stool, (size to follow): beech frame with four turned legs and an H-stretcher, lacquered deep navy; seat padded in high-density foam and covered in water-repellent performance linen with self piping. Seat at 480 mm.",
+  "spec_ar": "مقعد تسريحة، (size to follow): هيكل خشب زان بأربع أرجل مخروطة ورابط على شكل H، بورنيش كحلي غامق؛ مقعد محشو بإسفنج عالي الكثافة ومكسو بكتان عملي طارد للماء مع حواف مدرّزة. ارتفاع المقعد 480 مم.",
+  "source": "Procedural (this library, tools/procedural/bath_classic.py, stool_vanity)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/furniture/STL/STL-VAN-CLS-046/STL-VAN-CLS-046.blend",
+   "glb": "library/furniture/STL/STL-VAN-CLS-046/STL-VAN-CLS-046.glb",
+   "web_glb": "library/furniture/STL/STL-VAN-CLS-046/STL-VAN-CLS-046_web.glb",
+   "plan_svg": "library/furniture/STL/STL-VAN-CLS-046/STL-VAN-CLS-046_plan.svg",
+   "ifc": "library/furniture/STL/STL-VAN-CLS-046/STL-VAN-CLS-046.ifc",
+   "thumb": "library/furniture/STL/STL-VAN-CLS-046/STL-VAN-CLS-046_thumb.png",
+   "textures": "library/furniture/STL/STL-VAN-CLS-046/textures/"
+  },
+  "web_glb_bytes": 883408,
+  "tris_full": 20400,
+  "tris_web": 20400,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Piped linen seat on turned navy legs with H-stretcher reads correctly.",
+  "status": "approved"
+ },
+ {
+  "code": "SHL-GLS-CLS-060",
+  "type": "shelf",
+  "section": "furniture",
+  "form_family": "CLS",
+  "name_en": "Glass shelf with brass gallery rail, 60 cm",
+  "name_ar": "رف زجاجي مع حاجز نحاسي، 60 سم",
+  "styles": [
+   "modern_classic"
+  ],
+  "rooms": [
+   "bathroom"
+  ],
+  "width_m": 0.6,
+  "depth_m": 0.15,
+  "height_m": 0.09,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.0,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "glass": [
+    "MAT-GLS-CLR-001",
+    "MAT-GLS-FLT-001"
+   ],
+   "metal": [
+    "MAT-MET-BSA-001",
+    "MAT-MET-NKL-001",
+    "MAT-MET-BRS-007",
+    "MAT-MET-CHR-001",
+    "MAT-MET-BBZ-001",
+    "MAT-MET-MBK-001"
+   ]
+  },
+  "default_materials": {
+   "glass": "MAT-GLS-CLR-001",
+   "metal": "MAT-MET-BSA-001"
+  },
+  "price_tier": "economy",
+  "price_sar": 520,
+  "price_estimated": true,
+  "spec_en": "Wall shelf, (size to follow): 8 mm toughened clear glass on two cast brass brackets with a front gallery rail, aged brass (also polished nickel, chrome). Above a basin at about 1,200 mm or over the WC.",
+  "spec_ar": "رف جداري، (size to follow): زجاج مقسّى شفاف 8 مم على حاملين من النحاس المصبوب مع حاجز أمامي، نحاسي معتّق (متوفر أيضًا نيكل لامع وكروم). فوق المغسلة على ارتفاع 1,200 مم تقريبًا أو فوق المرحاض.",
+  "source": "Procedural (this library, tools/procedural/bath_classic.py, shelf_glass_gallery)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/furniture/SHL/SHL-GLS-CLS-060/SHL-GLS-CLS-060.blend",
+   "glb": "library/furniture/SHL/SHL-GLS-CLS-060/SHL-GLS-CLS-060.glb",
+   "web_glb": "library/furniture/SHL/SHL-GLS-CLS-060/SHL-GLS-CLS-060_web.glb",
+   "plan_svg": "library/furniture/SHL/SHL-GLS-CLS-060/SHL-GLS-CLS-060_plan.svg",
+   "ifc": "library/furniture/SHL/SHL-GLS-CLS-060/SHL-GLS-CLS-060.ifc",
+   "thumb": "library/furniture/SHL/SHL-GLS-CLS-060/SHL-GLS-CLS-060_thumb.png",
+   "textures": "library/furniture/SHL/SHL-GLS-CLS-060/textures/"
+  },
+  "web_glb_bytes": 460280,
+  "tris_full": 3000,
+  "tris_web": 3000,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Glass shelf on brass brackets with a gallery rail reads correctly.",
+  "status": "approved"
+ },
+ {
+  "code": "BSK-RTN-CLS-040",
+  "type": "laundry_basket",
+  "section": "furniture",
+  "form_family": "CLS",
+  "name_en": "Woven rattan laundry basket with lid",
+  "name_ar": "سلة غسيل من الراتان المنسوج بغطاء",
+  "styles": [
+   "modern_classic",
+   "bohemian",
+   "warm_contemporary"
+  ],
+  "rooms": [
+   "bathroom",
+   "master_bedroom"
+  ],
+  "width_m": 0.428,
+  "depth_m": 0.428,
+  "height_m": 0.521,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.0,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "weave": [
+    "MAT-RTN-NAT-011",
+    "MAT-RTN-SEA-007"
+   ]
+  },
+  "default_materials": {
+   "weave": "MAT-RTN-NAT-011"
+  },
+  "price_tier": "economy",
+  "price_sar": 460,
+  "price_estimated": true,
+  "spec_en": "Laundry basket, (size to follow): hand-woven natural rattan on a cane frame, slight taper, rolled rim and fitted lid with a knob; removable cotton liner (not modelled). Natural fibre: colour varies.",
+  "spec_ar": "سلة غسيل، (size to follow): راتان طبيعي منسوج يدويًا على هيكل من الخيزران، بشكل مستدق قليلًا، وحافة ملفوفة وغطاء محكم بمقبض؛ بطانة قطنية قابلة للإزالة (غير ممثلة في النموذج). ألياف طبيعية: يختلف اللون.",
+  "source": "Procedural (this library, tools/procedural/bath_warm.py, basket_lidded)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/furniture/BSK/BSK-RTN-CLS-040/BSK-RTN-CLS-040.blend",
+   "glb": "library/furniture/BSK/BSK-RTN-CLS-040/BSK-RTN-CLS-040.glb",
+   "web_glb": "library/furniture/BSK/BSK-RTN-CLS-040/BSK-RTN-CLS-040_web.glb",
+   "plan_svg": "library/furniture/BSK/BSK-RTN-CLS-040/BSK-RTN-CLS-040_plan.svg",
+   "ifc": "library/furniture/BSK/BSK-RTN-CLS-040/BSK-RTN-CLS-040.ifc",
+   "thumb": "library/furniture/BSK/BSK-RTN-CLS-040/BSK-RTN-CLS-040_thumb.png",
+   "textures": "library/furniture/BSK/BSK-RTN-CLS-040/textures/"
+  },
+  "web_glb_bytes": 755712,
+  "tris_full": 3264,
+  "tris_web": 3264,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Tapered rattan basket with lid reads correctly. Minor: the weave is in the material only.",
+  "status": "approved"
+ },
+ {
+  "code": "MIR-MLD-CLS-070",
+  "type": "mirror",
+  "section": "decor",
+  "form_family": "CLS",
+  "name_en": "Rectangular mirror in a moulded frame, 70 x 100",
+  "name_ar": "مرآة مستطيلة بإطار مشغول، 70 × 100",
+  "styles": [
+   "modern_classic"
+  ],
+  "rooms": [
+   "bathroom",
+   "entrance",
+   "master_bedroom"
+  ],
+  "width_m": 0.7,
+  "depth_m": 0.044,
+  "height_m": 1.0,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.0,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "glass": [
+    "MAT-GLS-MIR-001"
+   ],
+   "frame": [
+    "MAT-PNT-NVY-001",
+    "MAT-PNT-WHT-001",
+    "MAT-PNT-GRG-001",
+    "MAT-PNT-CHR-001",
+    "MAT-PNT-BLK-001",
+    "MAT-MET-BRS-007",
+    "MAT-MET-NKL-001"
+   ]
+  },
+  "default_materials": {
+   "glass": "MAT-GLS-MIR-001",
+   "frame": "MAT-PNT-NVY-001"
+  },
+  "price_tier": "mid",
+  "price_sar": 1350,
+  "price_estimated": true,
+  "spec_en": "Wall mirror, (size to follow): 5 mm silvered copper-free mirror with a bevelled edge, in a 60 mm moulded MDF frame with an inner bead, deep navy satin lacquer (also white, greige, brass leaf). Hang centred over a basin, bottom at about 1,050 mm.",
+  "spec_ar": "مرآة جدارية، (size to follow): مرآة فضية 5 مم خالية من النحاس بحافة مشطوفة، في إطار MDF مشغول 60 مم مع حبّة داخلية، ورنيش ساتان كحلي غامق (متوفر أيضًا أبيض وبيج رمادي وورق ذهبي). تُعلَّق في منتصف المغسلة، والحافة السفلية على 1,050 مم تقريبًا.",
+  "source": "Procedural (this library, tools/procedural/bath_classic.py, mirror_moulded)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/decor/MIR/MIR-MLD-CLS-070/MIR-MLD-CLS-070.blend",
+   "glb": "library/decor/MIR/MIR-MLD-CLS-070/MIR-MLD-CLS-070.glb",
+   "web_glb": "library/decor/MIR/MIR-MLD-CLS-070/MIR-MLD-CLS-070_web.glb",
+   "plan_svg": "library/decor/MIR/MIR-MLD-CLS-070/MIR-MLD-CLS-070_plan.svg",
+   "ifc": "library/decor/MIR/MIR-MLD-CLS-070/MIR-MLD-CLS-070.ifc",
+   "thumb": "library/decor/MIR/MIR-MLD-CLS-070/MIR-MLD-CLS-070_thumb.png",
+   "textures": "library/decor/MIR/MIR-MLD-CLS-070/textures/"
+  },
+  "web_glb_bytes": 207684,
+  "tris_full": 160,
+  "tris_web": 160,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Mirror in a moulded navy frame reads correctly. Minor: the inner bead is subtle at thumbnail size.",
+  "status": "approved"
+ },
+ {
+  "code": "MIR-OVL-BRS-060",
+  "type": "mirror",
+  "section": "decor",
+  "form_family": "CLS",
+  "name_en": "Oval mirror in a slim brass frame, 60 x 85",
+  "name_ar": "مرآة بيضاوية بإطار نحاسي رفيع، 60 × 85",
+  "styles": [
+   "modern_classic",
+   "modern_arabic",
+   "warm_contemporary"
+  ],
+  "rooms": [
+   "bathroom",
+   "entrance"
+  ],
+  "width_m": 0.6,
+  "depth_m": 0.033,
+  "height_m": 0.85,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.0,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "glass": [
+    "MAT-GLS-MIR-001"
+   ],
+   "frame": [
+    "MAT-MET-BSA-001",
+    "MAT-MET-NKL-001",
+    "MAT-MET-BRS-007",
+    "MAT-MET-CHR-001",
+    "MAT-MET-BBZ-001",
+    "MAT-MET-MBK-001"
+   ]
+  },
+  "default_materials": {
+   "glass": "MAT-GLS-MIR-001",
+   "frame": "MAT-MET-BSA-001"
+  },
+  "price_tier": "mid",
+  "price_sar": 1650,
+  "price_estimated": true,
+  "spec_en": "Wall mirror, (size to follow): 5 mm silvered copper-free mirror in a slim moulded solid-brass frame with an inner bead, aged brass (also polished nickel); concealed hanging plate. Hang centred over a basin, bottom at about 1,050 mm.",
+  "spec_ar": "مرآة جدارية، (size to follow): مرآة فضية 5 مم خالية من النحاس في إطار رفيع مشغول من النحاس المصمت مع حبّة داخلية، نحاسي معتّق (متوفر أيضًا نيكل لامع)؛ لوحة تعليق مخفية. تُعلَّق في منتصف المغسلة والحافة السفلية على 1,050 مم تقريبًا.",
+  "source": "Procedural (this library, tools/procedural/bath_classic.py, mirror_oval_brass)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/decor/MIR/MIR-OVL-BRS-060/MIR-OVL-BRS-060.blend",
+   "glb": "library/decor/MIR/MIR-OVL-BRS-060/MIR-OVL-BRS-060.glb",
+   "web_glb": "library/decor/MIR/MIR-OVL-BRS-060/MIR-OVL-BRS-060_web.glb",
+   "plan_svg": "library/decor/MIR/MIR-OVL-BRS-060/MIR-OVL-BRS-060_plan.svg",
+   "ifc": "library/decor/MIR/MIR-OVL-BRS-060/MIR-OVL-BRS-060.ifc",
+   "thumb": "library/decor/MIR/MIR-OVL-BRS-060/MIR-OVL-BRS-060_thumb.png",
+   "textures": "library/decor/MIR/MIR-OVL-BRS-060/textures/"
+  },
+  "web_glb_bytes": 391344,
+  "tris_full": 16376,
+  "tris_web": 16376,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Oval mirror in a slim brass frame reads correctly.",
+  "status": "approved"
+ },
+ {
+  "code": "RAD-COL-CLS-060",
+  "type": "towel_radiator",
+  "section": "decor",
+  "form_family": "CLS",
+  "name_en": "Column radiator with towel rail, 60 cm",
+  "name_ar": "رادياتير أعمدة مع حامل مناشف، 60 سم",
+  "styles": [
+   "modern_classic"
+  ],
+  "rooms": [
+   "bathroom"
+  ],
+  "width_m": 0.75,
+  "depth_m": 0.178,
+  "height_m": 0.916,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.3,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "metal": [
+    "MAT-MET-BSA-001",
+    "MAT-MET-NKL-001",
+    "MAT-MET-BRS-007",
+    "MAT-MET-CHR-001",
+    "MAT-MET-BBZ-001",
+    "MAT-MET-MBK-001",
+    "MAT-PNT-WHT-001"
+   ]
+  },
+  "default_materials": {
+   "metal": "MAT-MET-NKL-001"
+  },
+  "price_tier": "premium",
+  "price_sar": 3900,
+  "price_estimated": true,
+  "spec_en": "Electric towel warmer, (size to follow): traditional three-column steel radiator with a top towel rail and floor feet, polished nickel finish (also aged brass, white), dry-element electric (about 400 W) with a thermostat and timer; the valves shown are dummy covers. Wired by a qualified electrician through a fused spur outside zone 1.",
+  "spec_ar": "مدفأة مناشف كهربائية، (size to follow): رادياتير فولاذي كلاسيكي بثلاثة أعمدة مع حامل مناشف علوي وأرجل أرضية، تشطيب نيكل لامع (متوفر أيضًا نحاسي معتّق وأبيض)، بعنصر تسخين جاف (نحو 400 واط) مع ثرموستات ومؤقت؛ المحابس الظاهرة أغطية شكلية. يوصَّل بواسطة كهربائي مؤهل عبر نقطة بمصهر خارج المنطقة 1.",
+  "source": "Procedural (this library, tools/procedural/bath_classic.py, radiator_column)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/decor/RAD/RAD-COL-CLS-060/RAD-COL-CLS-060.blend",
+   "glb": "library/decor/RAD/RAD-COL-CLS-060/RAD-COL-CLS-060.glb",
+   "web_glb": "library/decor/RAD/RAD-COL-CLS-060/RAD-COL-CLS-060_web.glb",
+   "plan_svg": "library/decor/RAD/RAD-COL-CLS-060/RAD-COL-CLS-060_plan.svg",
+   "ifc": "library/decor/RAD/RAD-COL-CLS-060/RAD-COL-CLS-060.ifc",
+   "thumb": "library/decor/RAD/RAD-COL-CLS-060/RAD-COL-CLS-060_thumb.png",
+   "textures": "library/decor/RAD/RAD-COL-CLS-060/textures/"
+  },
+  "web_glb_bytes": 431464,
+  "tris_full": 8652,
+  "tris_web": 8652,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Three-column radiator with headers, feet, valves and top rail in nickel reads as a real traditional towel warmer.",
+  "status": "approved"
+ },
+ {
+  "code": "TWG-RNG-CLS-020",
+  "type": "towel_ring",
+  "section": "decor",
+  "form_family": "CLS",
+  "name_en": "Towel ring, aged brass",
+  "name_ar": "حلقة مناشف، نحاسي معتّق",
+  "styles": [
+   "modern_classic",
+   "modern_arabic"
+  ],
+  "rooms": [
+   "bathroom"
+  ],
+  "width_m": 0.192,
+  "depth_m": 0.068,
+  "height_m": 0.22,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.0,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "metal": [
+    "MAT-MET-BSA-001",
+    "MAT-MET-NKL-001",
+    "MAT-MET-BRS-007",
+    "MAT-MET-CHR-001",
+    "MAT-MET-BBZ-001",
+    "MAT-MET-MBK-001"
+   ]
+  },
+  "default_materials": {
+   "metal": "MAT-MET-BSA-001"
+  },
+  "price_tier": "economy",
+  "price_sar": 290,
+  "price_estimated": true,
+  "spec_en": "Towel ring, (size to follow): solid brass ring on a round rose with a ball knuckle, aged brass (also polished nickel, chrome); concealed screw fixing. Beside the basin at about 1,100 mm to the rose.",
+  "spec_ar": "حلقة مناشف، (size to follow): حلقة نحاس مصمت على قاعدة دائرية بمفصل كروي، نحاسي معتّق (متوفرة أيضًا نيكل لامع وكروم)؛ تثبيت بمسامير مخفية. بجانب المغسلة على ارتفاع 1,100 مم تقريبًا للقاعدة.",
+  "source": "Procedural (this library, tools/procedural/bath_classic.py, towel_ring)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/decor/TWG/TWG-RNG-CLS-020/TWG-RNG-CLS-020.blend",
+   "glb": "library/decor/TWG/TWG-RNG-CLS-020/TWG-RNG-CLS-020.glb",
+   "web_glb": "library/decor/TWG/TWG-RNG-CLS-020/TWG-RNG-CLS-020_web.glb",
+   "plan_svg": "library/decor/TWG/TWG-RNG-CLS-020/TWG-RNG-CLS-020_plan.svg",
+   "ifc": "library/decor/TWG/TWG-RNG-CLS-020/TWG-RNG-CLS-020.ifc",
+   "thumb": "library/decor/TWG/TWG-RNG-CLS-020/TWG-RNG-CLS-020_thumb.png",
+   "textures": "library/decor/TWG/TWG-RNG-CLS-020/textures/"
+  },
+  "web_glb_bytes": 468288,
+  "tris_full": 4288,
+  "tris_web": 4288,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Brass towel ring on a rose with ball knuckle reads correctly.",
+  "status": "approved"
+ },
+ {
+  "code": "TWB-DBL-CLS-060",
+  "type": "towel_bar",
+  "section": "decor",
+  "form_family": "CLS",
+  "name_en": "Double towel bar, polished nickel, 60 cm",
+  "name_ar": "حامل مناشف مزدوج، نيكل لامع، 60 سم",
+  "styles": [
+   "modern_classic"
+  ],
+  "rooms": [
+   "bathroom"
+  ],
+  "width_m": 0.622,
+  "depth_m": 0.121,
+  "height_m": 0.069,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.0,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "metal": [
+    "MAT-MET-BSA-001",
+    "MAT-MET-NKL-001",
+    "MAT-MET-BRS-007",
+    "MAT-MET-CHR-001",
+    "MAT-MET-BBZ-001",
+    "MAT-MET-MBK-001"
+   ]
+  },
+  "default_materials": {
+   "metal": "MAT-MET-NKL-001"
+  },
+  "price_tier": "economy",
+  "price_sar": 480,
+  "price_estimated": true,
+  "spec_en": "Double towel bar, (size to follow): two solid brass bars on cast posts and round roses, ball ends, polished nickel (also aged brass, chrome). At about 1,100 to 1,200 mm.",
+  "spec_ar": "حامل مناشف مزدوج، (size to follow): قضيبان من النحاس المصمت على حوامل مصبوبة وقواعد دائرية بنهايات كروية، نيكل لامع (متوفر أيضًا نحاسي معتّق وكروم). على ارتفاع 1,100 إلى 1,200 مم تقريبًا.",
+  "source": "Procedural (this library, tools/procedural/bath_classic.py, towel_bar_double)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/decor/TWB/TWB-DBL-CLS-060/TWB-DBL-CLS-060.blend",
+   "glb": "library/decor/TWB/TWB-DBL-CLS-060/TWB-DBL-CLS-060.glb",
+   "web_glb": "library/decor/TWB/TWB-DBL-CLS-060/TWB-DBL-CLS-060_web.glb",
+   "plan_svg": "library/decor/TWB/TWB-DBL-CLS-060/TWB-DBL-CLS-060_plan.svg",
+   "ifc": "library/decor/TWB/TWB-DBL-CLS-060/TWB-DBL-CLS-060.ifc",
+   "thumb": "library/decor/TWB/TWB-DBL-CLS-060/TWB-DBL-CLS-060_thumb.png",
+   "textures": "library/decor/TWB/TWB-DBL-CLS-060/textures/"
+  },
+  "web_glb_bytes": 181468,
+  "tris_full": 3368,
+  "tris_web": 3368,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Double towel bar on cast posts reads correctly.",
+  "status": "approved"
+ },
+ {
+  "code": "HOK-BRS-CLS-015",
+  "type": "robe_hooks",
+  "section": "decor",
+  "form_family": "CLS",
+  "name_en": "Pair of robe hooks, aged brass",
+  "name_ar": "زوج علّاقات أرواب، نحاسي معتّق",
+  "styles": [
+   "modern_classic",
+   "warm_contemporary"
+  ],
+  "rooms": [
+   "bathroom",
+   "entrance",
+   "master_bedroom"
+  ],
+  "width_m": 0.19,
+  "depth_m": 0.072,
+  "height_m": 0.054,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.0,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "metal": [
+    "MAT-MET-BSA-001",
+    "MAT-MET-NKL-001",
+    "MAT-MET-BRS-007",
+    "MAT-MET-CHR-001",
+    "MAT-MET-BBZ-001",
+    "MAT-MET-MBK-001"
+   ]
+  },
+  "default_materials": {
+   "metal": "MAT-MET-BSA-001"
+  },
+  "price_tier": "economy",
+  "price_sar": 240,
+  "price_estimated": true,
+  "spec_en": "Robe hooks, pair, (size to follow) (at 150 mm centres): solid brass, round rose, upturned arm with ball end, aged brass (also polished nickel); concealed screw fixing. At about 1,700 mm.",
+  "spec_ar": "علّاقات أرواب، زوج، (size to follow) (بمسافة 150 مم): نحاس مصمت بقاعدة دائرية وذراع مرفوعة بنهاية كروية، نحاسي معتّق (متوفرة أيضًا نيكل لامع)؛ تثبيت بمسامير مخفية. على ارتفاع 1,700 مم تقريبًا.",
+  "source": "Procedural (this library, tools/procedural/bath_warm.py, robe_hooks)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/decor/HOK/HOK-BRS-CLS-015/HOK-BRS-CLS-015.blend",
+   "glb": "library/decor/HOK/HOK-BRS-CLS-015/HOK-BRS-CLS-015.glb",
+   "web_glb": "library/decor/HOK/HOK-BRS-CLS-015/HOK-BRS-CLS-015_web.glb",
+   "plan_svg": "library/decor/HOK/HOK-BRS-CLS-015/HOK-BRS-CLS-015_plan.svg",
+   "ifc": "library/decor/HOK/HOK-BRS-CLS-015/HOK-BRS-CLS-015.ifc",
+   "thumb": "library/decor/HOK/HOK-BRS-CLS-015/HOK-BRS-CLS-015_thumb.png",
+   "textures": "library/decor/HOK/HOK-BRS-CLS-015/textures/"
+  },
+  "web_glb_bytes": 421596,
+  "tris_full": 2560,
+  "tris_web": 2560,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Pair of brass robe hooks with ball ends reads correctly.",
+  "status": "approved"
+ },
+ {
+  "code": "TRH-CVR-CLS-018",
+  "type": "roll_holder",
+  "section": "decor",
+  "form_family": "CLS",
+  "name_en": "Toilet roll holder with cover plate, aged brass",
+  "name_ar": "حامل مناديل بغطاء، نحاسي معتّق",
+  "styles": [
+   "modern_classic",
+   "modern_arabic"
+  ],
+  "rooms": [
+   "bathroom"
+  ],
+  "width_m": 0.158,
+  "depth_m": 0.139,
+  "height_m": 0.125,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.0,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "metal": [
+    "MAT-MET-BSA-001",
+    "MAT-MET-NKL-001",
+    "MAT-MET-BRS-007",
+    "MAT-MET-CHR-001",
+    "MAT-MET-BBZ-001",
+    "MAT-MET-MBK-001"
+   ],
+   "paper": [
+    "MAT-PAP-RIC-001"
+   ]
+  },
+  "default_materials": {
+   "metal": "MAT-MET-BSA-001",
+   "paper": "MAT-PAP-RIC-001"
+  },
+  "price_tier": "economy",
+  "price_sar": 330,
+  "price_estimated": true,
+  "spec_en": "Toilet roll holder, (size to follow): solid brass with a hinged half-round cover plate, aged brass (also polished nickel, chrome); concealed fixing. Beside the WC at about 700 mm, within reach of the seat.",
+  "spec_ar": "حامل مناديل الحمام، (size to follow): نحاس مصمت بغطاء نصف دائري مفصلي، نحاسي معتّق (متوفر أيضًا نيكل لامع وكروم)؛ تثبيت مخفي. بجانب المرحاض على ارتفاع 700 مم تقريبًا في متناول الجالس.",
+  "source": "Procedural (this library, tools/procedural/bath_classic.py, roll_holder_cover)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/decor/TRH/TRH-CVR-CLS-018/TRH-CVR-CLS-018.blend",
+   "glb": "library/decor/TRH/TRH-CVR-CLS-018/TRH-CVR-CLS-018.glb",
+   "web_glb": "library/decor/TRH/TRH-CVR-CLS-018/TRH-CVR-CLS-018_web.glb",
+   "plan_svg": "library/decor/TRH/TRH-CVR-CLS-018/TRH-CVR-CLS-018_plan.svg",
+   "ifc": "library/decor/TRH/TRH-CVR-CLS-018/TRH-CVR-CLS-018.ifc",
+   "thumb": "library/decor/TRH/TRH-CVR-CLS-018/TRH-CVR-CLS-018_thumb.png",
+   "textures": "library/decor/TRH/TRH-CVR-CLS-018/textures/"
+  },
+  "web_glb_bytes": 705812,
+  "tris_full": 1656,
+  "tris_web": 1656,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Roll holder with half-round cover plate and roll reads correctly.",
+  "status": "approved"
+ },
+ {
+  "code": "TMB-WAL-CLS-010",
+  "type": "tumbler_holder",
+  "section": "decor",
+  "form_family": "CLS",
+  "name_en": "Wall tumbler holder with glass, aged brass",
+  "name_ar": "حامل كوب جداري مع كوب زجاج، نحاسي معتّق",
+  "styles": [
+   "modern_classic"
+  ],
+  "rooms": [
+   "bathroom"
+  ],
+  "width_m": 0.086,
+  "depth_m": 0.143,
+  "height_m": 0.11,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.0,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "metal": [
+    "MAT-MET-BSA-001",
+    "MAT-MET-NKL-001",
+    "MAT-MET-BRS-007",
+    "MAT-MET-CHR-001",
+    "MAT-MET-BBZ-001",
+    "MAT-MET-MBK-001"
+   ],
+   "glass": [
+    "MAT-GLS-CLR-001",
+    "MAT-GLS-FLT-001"
+   ]
+  },
+  "default_materials": {
+   "metal": "MAT-MET-BSA-001",
+   "glass": "MAT-GLS-CLR-001"
+  },
+  "price_tier": "economy",
+  "price_sar": 260,
+  "price_estimated": true,
+  "spec_en": "Tumbler holder, (size to follow): solid brass rose, arm and ring holding a clear glass tumbler, aged brass (also polished nickel, chrome). Beside the basin at about 1,150 mm.",
+  "spec_ar": "حامل كوب، (size to follow): قاعدة وذراع وحلقة من النحاس المصمت تحمل كوبًا زجاجيًا شفافًا، نحاسي معتّق (متوفر أيضًا نيكل لامع وكروم). بجانب المغسلة على ارتفاع 1,150 مم تقريبًا.",
+  "source": "Procedural (this library, tools/procedural/bath_classic.py, tumbler_wall)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/decor/TMB/TMB-WAL-CLS-010/TMB-WAL-CLS-010.blend",
+   "glb": "library/decor/TMB/TMB-WAL-CLS-010/TMB-WAL-CLS-010.glb",
+   "web_glb": "library/decor/TMB/TMB-WAL-CLS-010/TMB-WAL-CLS-010_web.glb",
+   "plan_svg": "library/decor/TMB/TMB-WAL-CLS-010/TMB-WAL-CLS-010_plan.svg",
+   "ifc": "library/decor/TMB/TMB-WAL-CLS-010/TMB-WAL-CLS-010.ifc",
+   "thumb": "library/decor/TMB/TMB-WAL-CLS-010/TMB-WAL-CLS-010_thumb.png",
+   "textures": "library/decor/TMB/TMB-WAL-CLS-010/textures/"
+  },
+  "web_glb_bytes": 459508,
+  "tris_full": 3416,
+  "tris_web": 3416,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Wall rose, arm and ring holding a glass tumbler read correctly. Minor: the thick glass base renders dark from refraction.",
+  "status": "approved"
+ },
+ {
+  "code": "ACC-MRB-CLS-030",
+  "type": "vanity_set",
+  "section": "decor",
+  "form_family": "CLS",
+  "name_en": "Marble vanity tray with apothecary jars and soap dispenser",
+  "name_ar": "صينية رخام للمغسلة مع برطمانات زجاجية وموزع صابون",
+  "styles": [
+   "modern_classic",
+   "modern_arabic"
+  ],
+  "rooms": [
+   "bathroom",
+   "master_bedroom"
+  ],
+  "width_m": 0.3,
+  "depth_m": 0.15,
+  "height_m": 0.206,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.0,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "stone": [
+    "MAT-STN-WHT-021",
+    "MAT-STN-BLK-016",
+    "MAT-STN-MRB-014",
+    "MAT-STN-TRV-009"
+   ],
+   "glass": [
+    "MAT-GLS-CLR-001"
+   ],
+   "metal": [
+    "MAT-MET-BSA-001",
+    "MAT-MET-NKL-001",
+    "MAT-MET-BRS-007",
+    "MAT-MET-CHR-001",
+    "MAT-MET-BBZ-001",
+    "MAT-MET-MBK-001"
+   ]
+  },
+  "default_materials": {
+   "stone": "MAT-STN-WHT-021",
+   "glass": "MAT-GLS-CLR-001",
+   "metal": "MAT-MET-BSA-001"
+  },
+  "price_tier": "economy",
+  "price_sar": 540,
+  "price_estimated": true,
+  "spec_en": "Vanity set, (size to follow): honed white marble tray, two clear glass apothecary jars with brass lids and a glass soap dispenser with a brass pump (aged brass, also polished nickel).",
+  "spec_ar": "طقم مغسلة، (size to follow): صينية رخام أبيض مصقول مطفي، وبرطمانان زجاجيان شفافان بأغطية نحاسية، وموزع صابون زجاجي بمضخة نحاسية (نحاسي معتّق، ومتوفر نيكل لامع).",
+  "source": "Procedural (this library, tools/procedural/bath_classic.py, tray_apothecary)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/decor/ACC/ACC-MRB-CLS-030/ACC-MRB-CLS-030.blend",
+   "glb": "library/decor/ACC/ACC-MRB-CLS-030/ACC-MRB-CLS-030.glb",
+   "web_glb": "library/decor/ACC/ACC-MRB-CLS-030/ACC-MRB-CLS-030_web.glb",
+   "plan_svg": "library/decor/ACC/ACC-MRB-CLS-030/ACC-MRB-CLS-030_plan.svg",
+   "ifc": "library/decor/ACC/ACC-MRB-CLS-030/ACC-MRB-CLS-030.ifc",
+   "thumb": "library/decor/ACC/ACC-MRB-CLS-030/ACC-MRB-CLS-030_thumb.png",
+   "textures": "library/decor/ACC/ACC-MRB-CLS-030/textures/"
+  },
+  "web_glb_bytes": 685108,
+  "tris_full": 4432,
+  "tris_web": 4432,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Marble tray with two apothecary jars and a pump dispenser reads as a real vanity set.",
+  "status": "approved"
+ },
+ {
+  "code": "WSC-BEL-CLS-016",
+  "type": "wall_light",
+  "section": "lighting",
+  "form_family": "CLS",
+  "name_en": "Swan-arm wall light with glass bell shade, IP44",
+  "name_ar": "إضاءة جدارية بذراع منحنية وغطاء زجاجي جرسي، IP44",
+  "styles": [
+   "modern_classic",
+   "modern_arabic"
+  ],
+  "rooms": [
+   "bathroom",
+   "entrance",
+   "master_bedroom"
+  ],
+  "width_m": 0.144,
+  "depth_m": 0.246,
+  "height_m": 0.227,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.0,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "metal": [
+    "MAT-MET-BSA-001",
+    "MAT-MET-NKL-001",
+    "MAT-MET-BRS-007",
+    "MAT-MET-CHR-001",
+    "MAT-MET-BBZ-001",
+    "MAT-MET-MBK-001"
+   ],
+   "glass": [
+    "MAT-GLS-CLR-001",
+    "MAT-GLS-OPL-001",
+    "MAT-GLS-FLT-001"
+   ],
+   "bulb": [
+    "MAT-LGT-BLB-001"
+   ]
+  },
+  "default_materials": {
+   "metal": "MAT-MET-BSA-001",
+   "glass": "MAT-GLS-OPL-001",
+   "bulb": "MAT-LGT-BLB-001"
+  },
+  "price_tier": "mid",
+  "price_sar": 780,
+  "price_estimated": true,
+  "spec_en": "Wall light, (size to follow): solid brass back plate, swan arm and gallery, aged brass (also polished nickel), with an open opal glass bell shade; IP44 for zone 2, E14 LED lamp 4 W 2700 K. One each side of a mirror at about 1,650 mm.",
+  "spec_ar": "إضاءة جدارية، (size to follow): قاعدة وذراع منحنية وحامل من النحاس المصمت، نحاسي معتّق (متوفر أيضًا نيكل لامع)، مع غطاء جرسي مفتوح من الزجاج الأوبال؛ حماية IP44 للمنطقة 2، لمبة LED E14 قدرة 4 واط 2700 كلفن. واحدة على كل جانب من المرآة على ارتفاع 1,650 مم تقريبًا.",
+  "source": "Procedural (this library, tools/procedural/bath_classic.py, sconce_bell)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/lighting/WSC/WSC-BEL-CLS-016/WSC-BEL-CLS-016.blend",
+   "glb": "library/lighting/WSC/WSC-BEL-CLS-016/WSC-BEL-CLS-016.glb",
+   "web_glb": "library/lighting/WSC/WSC-BEL-CLS-016/WSC-BEL-CLS-016_web.glb",
+   "plan_svg": "library/lighting/WSC/WSC-BEL-CLS-016/WSC-BEL-CLS-016_plan.svg",
+   "ifc": "library/lighting/WSC/WSC-BEL-CLS-016/WSC-BEL-CLS-016.ifc",
+   "thumb": "library/lighting/WSC/WSC-BEL-CLS-016/WSC-BEL-CLS-016_thumb.png",
+   "textures": "library/lighting/WSC/WSC-BEL-CLS-016/textures/"
+  },
+  "web_glb_bytes": 475508,
+  "tris_full": 3752,
+  "tris_web": 3752,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Brass plate, swan arm, gallery and opal bell shade read as a real classic wall light.",
+  "status": "approved"
+ },
+ {
+  "code": "CLG-DOM-CLS-030",
+  "type": "ceiling_light",
+  "section": "lighting",
+  "form_family": "CLS",
+  "name_en": "Flush ceiling light, opal glass dome, IP44, 30 cm",
+  "name_ar": "إضاءة سقفية ملاصقة بقبة زجاج أوبال، IP44، 30 سم",
+  "styles": [
+   "modern_classic",
+   "modern_arabic",
+   "warm_contemporary"
+  ],
+  "rooms": [
+   "bathroom",
+   "entrance",
+   "children_bedroom"
+  ],
+  "width_m": 0.33,
+  "depth_m": 0.33,
+  "height_m": 0.16,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.0,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "metal": [
+    "MAT-MET-BSA-001",
+    "MAT-MET-NKL-001",
+    "MAT-MET-BRS-007",
+    "MAT-MET-CHR-001",
+    "MAT-MET-BBZ-001",
+    "MAT-MET-MBK-001"
+   ],
+   "glass": [
+    "MAT-GLS-OPL-001"
+   ],
+   "bulb": [
+    "MAT-LGT-BLB-001"
+   ]
+  },
+  "default_materials": {
+   "metal": "MAT-MET-BSA-001",
+   "glass": "MAT-GLS-OPL-001",
+   "bulb": "MAT-LGT-BLB-001"
+  },
+  "price_tier": "mid",
+  "price_sar": 920,
+  "price_estimated": true,
+  "spec_en": "Flush ceiling light, (size to follow): brass ceiling plate and rim with a finial, aged brass (also polished nickel), holding a hand-blown opal glass dome; IP44, E27 LED lamp 9 W 2700 K. Centre of the bathroom ceiling.",
+  "spec_ar": "إضاءة سقفية ملاصقة، (size to follow): قاعدة وحلقة نحاسية مع زخرفة سفلية، نحاسي معتّق (متوفرة أيضًا نيكل لامع)، تحمل قبة زجاج أوبال منفوخة يدويًا؛ حماية IP44، لمبة LED E27 قدرة 9 واط 2700 كلفن. في منتصف سقف الحمام.",
+  "source": "Procedural (this library, tools/procedural/bath_classic.py, ceiling_flush_dome)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/lighting/CLG/CLG-DOM-CLS-030/CLG-DOM-CLS-030.blend",
+   "glb": "library/lighting/CLG/CLG-DOM-CLS-030/CLG-DOM-CLS-030.glb",
+   "web_glb": "library/lighting/CLG/CLG-DOM-CLS-030/CLG-DOM-CLS-030_web.glb",
+   "plan_svg": "library/lighting/CLG/CLG-DOM-CLS-030/CLG-DOM-CLS-030_plan.svg",
+   "ifc": "library/lighting/CLG/CLG-DOM-CLS-030/CLG-DOM-CLS-030.ifc",
+   "thumb": "library/lighting/CLG/CLG-DOM-CLS-030/CLG-DOM-CLS-030_thumb.png",
+   "textures": "library/lighting/CLG/CLG-DOM-CLS-030/textures/"
+  },
+  "web_glb_bytes": 461876,
+  "tris_full": 3208,
+  "tris_web": 3208,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Brass ceiling rim with opal dome and finial reads correctly.",
+  "status": "approved"
+ },
+ {
+  "code": "DLT-REC-CLS-009",
+  "type": "downlight",
+  "section": "lighting",
+  "form_family": "CLS",
+  "name_en": "Recessed IP65 LED downlight, aged brass trim, 90 mm",
+  "name_ar": "إضاءة سقفية غاطسة LED بحماية IP65، إطار نحاسي معتّق، 90 مم",
+  "styles": [
+   "modern_classic",
+   "warm_contemporary"
+  ],
+  "rooms": [
+   "bathroom",
+   "entrance",
+   "living",
+   "master_bedroom",
+   "dining"
+  ],
+  "width_m": 0.09,
+  "depth_m": 0.09,
+  "height_m": 0.03,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.0,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "metal": [
+    "MAT-MET-BSA-001",
+    "MAT-MET-NKL-001",
+    "MAT-MET-BRS-007",
+    "MAT-MET-CHR-001",
+    "MAT-MET-BBZ-001",
+    "MAT-MET-MBK-001",
+    "MAT-PNT-WHT-001"
+   ],
+   "bulb": [
+    "MAT-LGT-BLB-001"
+   ]
+  },
+  "default_materials": {
+   "metal": "MAT-MET-BSA-001",
+   "bulb": "MAT-LGT-BLB-001"
+  },
+  "price_tier": "economy",
+  "price_sar": 170,
+  "price_estimated": true,
+  "spec_en": "Recessed downlight, (size to follow): die-cast aluminium with an aged brass trim (also nickel, white), frosted lens, IP65 (shower-rated), 7 W LED, 2700 K, CRI 90, 68 mm cut-out; needs about 70 mm ceiling void. (Thumbnail shown face-up.)",
+  "spec_ar": "إضاءة سقفية غاطسة، (size to follow): ألومنيوم مصبوب بإطار نحاسي معتّق (متوفر أيضًا نيكل وأبيض)، عدسة مصنفرة، حماية IP65 (مناسبة لمنطقة الدش)، LED قدرة 7 واط، 2700 كلفن، CRI 90، فتحة 68 مم؛ تحتاج فراغًا سقفيًا نحو 70 مم. (الصورة المصغرة معروضة ووجهها لأعلى.)",
+  "source": "Procedural (this library, tools/procedural/bath_modern.py, downlight)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/lighting/DLT/DLT-REC-CLS-009/DLT-REC-CLS-009.blend",
+   "glb": "library/lighting/DLT/DLT-REC-CLS-009/DLT-REC-CLS-009.glb",
+   "web_glb": "library/lighting/DLT/DLT-REC-CLS-009/DLT-REC-CLS-009_web.glb",
+   "plan_svg": "library/lighting/DLT/DLT-REC-CLS-009/DLT-REC-CLS-009_plan.svg",
+   "ifc": "library/lighting/DLT/DLT-REC-CLS-009/DLT-REC-CLS-009.ifc",
+   "thumb": "library/lighting/DLT/DLT-REC-CLS-009/DLT-REC-CLS-009_thumb.png",
+   "textures": "library/lighting/DLT/DLT-REC-CLS-009/textures/"
+  },
+  "web_glb_bytes": 407640,
+  "tris_full": 1788,
+  "tris_web": 1788,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Recessed downlight with brass trim reads correctly.",
+  "status": "approved"
+ },
+ {
+  "code": "TWL-WAF-CLS-036",
+  "type": "towels",
+  "section": "textiles",
+  "form_family": "CLS",
+  "name_en": "Folded cotton waffle towels, white, set of two bath and two hand towels",
+  "name_ar": "مناشف قطن بنسجة الوافل مطوية، أبيض، طقم منشفتين للاستحمام ومنشفتين لليد",
+  "styles": [
+   "modern_classic",
+   "scandinavian",
+   "modern"
+  ],
+  "rooms": [
+   "bathroom"
+  ],
+  "width_m": 0.367,
+  "depth_m": 0.266,
+  "height_m": 0.168,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.0,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "fabric": [
+    "MAT-FAB-WAF-001",
+    "MAT-FAB-TRY-001",
+    "MAT-FAB-TRO-001"
+   ]
+  },
+  "default_materials": {
+   "fabric": "MAT-FAB-WAF-001"
+  },
+  "price_tier": "economy",
+  "price_sar": 340,
+  "price_estimated": true,
+  "spec_en": "Towel set, (size to follow) (folded stack): 100 % cotton waffle weave (about 350 g/m2), two bath towels 70 x 140 cm and two hand towels 50 x 90 cm, white; light, quick-drying.",
+  "spec_ar": "طقم مناشف، (size to follow) (مكدسة مطوية): قطن 100 % بنسجة الوافل (نحو 350 جم/م2)، منشفتان للاستحمام 70 × 140 سم ومنشفتان لليد 50 × 90 سم، أبيض؛ خفيفة وسريعة الجفاف.",
+  "source": "Procedural (this library, tools/procedural/bath_modern.py, towels_stack)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/textiles/TWL/TWL-WAF-CLS-036/TWL-WAF-CLS-036.blend",
+   "glb": "library/textiles/TWL/TWL-WAF-CLS-036/TWL-WAF-CLS-036.glb",
+   "web_glb": "library/textiles/TWL/TWL-WAF-CLS-036/TWL-WAF-CLS-036_web.glb",
+   "plan_svg": "library/textiles/TWL/TWL-WAF-CLS-036/TWL-WAF-CLS-036_plan.svg",
+   "ifc": "library/textiles/TWL/TWL-WAF-CLS-036/TWL-WAF-CLS-036.ifc",
+   "thumb": "library/textiles/TWL/TWL-WAF-CLS-036/TWL-WAF-CLS-036_thumb.png",
+   "textures": "library/textiles/TWL/TWL-WAF-CLS-036/textures/"
+  },
+  "web_glb_bytes": 784208,
+  "tris_full": 152280,
+  "tris_web": 24000,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Folded white towels read correctly. Minor: the waffle weave is a normal-map effect and folds are idealised.",
+  "status": "approved"
+ },
+ {
+  "code": "BMT-TRY-CLS-080",
+  "type": "bath_mat",
+  "section": "textiles",
+  "form_family": "CLS",
+  "name_en": "Cotton terry bath mat, white, 50 x 80",
+  "name_ar": "دواسة حمام قطن بوبر حلقي، أبيض، 50 × 80",
+  "styles": [
+   "modern_classic",
+   "modern",
+   "scandinavian"
+  ],
+  "rooms": [
+   "bathroom"
+  ],
+  "width_m": 0.802,
+  "depth_m": 0.502,
+  "height_m": 0.015,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.0,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "fabric": [
+    "MAT-FAB-TRY-001",
+    "MAT-FAB-WAF-001",
+    "MAT-FAB-TRG-001",
+    "MAT-FAB-TRO-001"
+   ]
+  },
+  "default_materials": {
+   "fabric": "MAT-FAB-TRY-001"
+  },
+  "price_tier": "economy",
+  "price_sar": 170,
+  "price_estimated": true,
+  "spec_en": "Bath mat, (size to follow): heavy 1,000 g/m2 cotton terry with a non-slip backing, white (also stone grey, oat); machine washable.",
+  "spec_ar": "دواسة حمام، (size to follow): قطن بوبر حلقي ثقيل 1,000 جم/م2 بظهر مانع للانزلاق، أبيض (متوفرة أيضًا رمادي حجري وشوفاني)؛ قابلة للغسل في الغسالة.",
+  "source": "Procedural (this library, tools/procedural/bath_modern.py, bath_mat)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/textiles/BMT/BMT-TRY-CLS-080/BMT-TRY-CLS-080.blend",
+   "glb": "library/textiles/BMT/BMT-TRY-CLS-080/BMT-TRY-CLS-080.glb",
+   "web_glb": "library/textiles/BMT/BMT-TRY-CLS-080/BMT-TRY-CLS-080_web.glb",
+   "plan_svg": "library/textiles/BMT/BMT-TRY-CLS-080/BMT-TRY-CLS-080_plan.svg",
+   "ifc": "library/textiles/BMT/BMT-TRY-CLS-080/BMT-TRY-CLS-080.ifc",
+   "thumb": "library/textiles/BMT/BMT-TRY-CLS-080/BMT-TRY-CLS-080_thumb.png",
+   "textures": "library/textiles/BMT/BMT-TRY-CLS-080/textures/"
+  },
+  "web_glb_bytes": 702620,
+  "tris_full": 22748,
+  "tris_web": 22748,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "White terry mat reads correctly. Minor: the loop pile is a normal-map effect.",
+  "status": "approved"
+ },
+ {
+  "code": "WNS-PNL-CLS-120",
+  "type": "wainscot",
+  "section": "architectural",
+  "form_family": "CLS",
+  "name_en": "Panelled dado with chair rail, paint grade, 120 cm module",
+  "name_ar": "تجليد جداري سفلي بحشوات وكورنيش علوي، للدهان، وحدة 120 سم",
+  "styles": [
+   "modern_classic",
+   "modern_arabic"
+  ],
+  "rooms": [
+   "bathroom",
+   "entrance",
+   "dining",
+   "living"
+  ],
+  "width_m": 1.2,
+  "depth_m": 0.052,
+  "height_m": 1.1,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.0,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "body": [
+    "MAT-PNT-NVY-001",
+    "MAT-PNT-WHT-001",
+    "MAT-PNT-GRG-001",
+    "MAT-PNT-CHR-001",
+    "MAT-PNT-BLK-001"
+   ]
+  },
+  "default_materials": {
+   "body": "MAT-PNT-NVY-001"
+  },
+  "price_tier": "mid",
+  "price_sar": 1100,
+  "price_estimated": true,
+  "spec_en": "Wall panelling (dado), (size to follow) per module: moisture-resistant MDF board with applied bolection mouldings (two panels per module), skirting and a two-step chair rail, primed and finished on site in satin lacquer (shown deep navy). Price per 1.2 m module supplied and installed; outside the shower area only.",
+  "spec_ar": "تجليد جداري سفلي، (size to follow) لكل وحدة: لوح MDF مقاوم للرطوبة مع براويز مشغولة مثبتة (حشوتان لكل وحدة)، ونعلة سفلية، وكورنيش علوي بدرجتين، مع أساس وتشطيب في الموقع بورنيش ساتان (معروض بالكحلي الغامق). السعر لكل وحدة 1.2 م توريدًا وتركيبًا؛ خارج منطقة الدش فقط.",
+  "source": "Procedural (this library, tools/procedural/bath_classic.py, wainscot_panel)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/architectural/WNS/WNS-PNL-CLS-120/WNS-PNL-CLS-120.blend",
+   "glb": "library/architectural/WNS/WNS-PNL-CLS-120/WNS-PNL-CLS-120.glb",
+   "web_glb": "library/architectural/WNS/WNS-PNL-CLS-120/WNS-PNL-CLS-120_web.glb",
+   "plan_svg": "library/architectural/WNS/WNS-PNL-CLS-120/WNS-PNL-CLS-120_plan.svg",
+   "ifc": "library/architectural/WNS/WNS-PNL-CLS-120/WNS-PNL-CLS-120.ifc",
+   "thumb": "library/architectural/WNS/WNS-PNL-CLS-120/WNS-PNL-CLS-120_thumb.png",
+   "textures": "library/architectural/WNS/WNS-PNL-CLS-120/textures/"
+  },
+  "web_glb_bytes": 237472,
+  "tris_full": 880,
+  "tris_web": 880,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Navy dado with applied mouldings, skirting and chair rail reads as real joinery.",
+  "status": "approved"
+ },
+ {
+  "code": "NIC-ARC-MRB-040",
+  "type": "niche",
+  "section": "architectural",
+  "form_family": "CLS",
+  "name_en": "Arched shower niche, marble herringbone mosaic, marble sill, 40 x 60",
+  "name_ar": "تجويف دش مقوّس بموزاييك رخام سنبلة وعتبة رخام، 40 × 60",
+  "styles": [
+   "modern_classic",
+   "modern_arabic"
+  ],
+  "rooms": [
+   "bathroom"
+  ],
+  "width_m": 0.44,
+  "depth_m": 0.12,
+  "height_m": 0.64,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.0,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "tile": [
+    "MAT-TIL-CHK-001",
+    "MAT-TIL-HRB-001",
+    "MAT-STN-WHT-021",
+    "MAT-TIL-WHT-001"
+   ],
+   "stone": [
+    "MAT-STN-WHT-021",
+    "MAT-STN-BLK-016",
+    "MAT-STN-MRB-014",
+    "MAT-STN-TRV-009"
+   ]
+  },
+  "default_materials": {
+   "tile": "MAT-TIL-HRB-001",
+   "stone": "MAT-STN-WHT-021"
+  },
+  "price_tier": "mid",
+  "price_sar": 1450,
+  "price_estimated": true,
+  "spec_en": "Shower niche, (size to follow): prefabricated waterproof foam-board arched niche set into the wall, lined with polished white marble herringbone mosaic (25 x 100 mm) and finished with a projecting honed white marble sill. Supply and install, including waterproofing and tiling.",
+  "spec_ar": "تجويف دش، (size to follow): صندوق تجويف مقوّس جاهز من ألواح فوم مقاومة للماء يُركَّب داخل الجدار، مبطّن بموزاييك رخام أبيض لامع بنقشة السنبلة (25 × 100 مم)، مع عتبة بارزة من الرخام الأبيض المصقول المطفي. شامل التوريد والتركيب، ويشمل العزل المائي والتبليط.",
+  "source": "Procedural (this library, tools/procedural/bath_warm.py, niche_arch)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/architectural/NIC/NIC-ARC-MRB-040/NIC-ARC-MRB-040.blend",
+   "glb": "library/architectural/NIC/NIC-ARC-MRB-040/NIC-ARC-MRB-040.glb",
+   "web_glb": "library/architectural/NIC/NIC-ARC-MRB-040/NIC-ARC-MRB-040_web.glb",
+   "plan_svg": "library/architectural/NIC/NIC-ARC-MRB-040/NIC-ARC-MRB-040_plan.svg",
+   "ifc": "library/architectural/NIC/NIC-ARC-MRB-040/NIC-ARC-MRB-040.ifc",
+   "thumb": "library/architectural/NIC/NIC-ARC-MRB-040/NIC-ARC-MRB-040_thumb.png",
+   "textures": "library/architectural/NIC/NIC-ARC-MRB-040/textures/"
+  },
+  "web_glb_bytes": 583396,
+  "tris_full": 3812,
+  "tris_web": 3812,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Arched niche lined with marble herringbone mosaic and a marble sill reads convincingly.",
+  "status": "approved"
+ },
+ {
+  "code": "THS-MRB-CLS-090",
+  "type": "threshold",
+  "section": "architectural",
+  "form_family": "CLS",
+  "name_en": "Marble door threshold, 90 cm",
+  "name_ar": "عتبة باب رخام، 90 سم",
+  "styles": [
+   "modern_classic",
+   "modern",
+   "modern_arabic",
+   "warm_contemporary"
+  ],
+  "rooms": [
+   "bathroom",
+   "entrance"
+  ],
+  "width_m": 0.9,
+  "depth_m": 0.15,
+  "height_m": 0.02,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.0,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "stone": [
+    "MAT-STN-WHT-021",
+    "MAT-STN-BLK-016",
+    "MAT-STN-MRB-014",
+    "MAT-STN-TRV-009"
+   ]
+  },
+  "default_materials": {
+   "stone": "MAT-STN-BLK-016"
+  },
+  "price_tier": "economy",
+  "price_sar": 260,
+  "price_estimated": true,
+  "spec_en": "Door threshold (saddle), (size to follow): 20 mm honed black marble with eased long edges, set between the bathroom floor and the corridor floor to stop water and hide the change of finish. Supply and install.",
+  "spec_ar": "عتبة باب، (size to follow): رخام أسود مصقول مطفي 20 مم بحواف طولية مدوّرة قليلًا، تُركَّب بين أرضية الحمام وأرضية الممر لمنع تسرب الماء وإخفاء تغيّر التشطيب. شامل التوريد والتركيب.",
+  "source": "Procedural (this library, tools/procedural/bath_classic.py, threshold_marble)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/architectural/THS/THS-MRB-CLS-090/THS-MRB-CLS-090.blend",
+   "glb": "library/architectural/THS/THS-MRB-CLS-090/THS-MRB-CLS-090.glb",
+   "web_glb": "library/architectural/THS/THS-MRB-CLS-090/THS-MRB-CLS-090_web.glb",
+   "plan_svg": "library/architectural/THS/THS-MRB-CLS-090/THS-MRB-CLS-090_plan.svg",
+   "ifc": "library/architectural/THS/THS-MRB-CLS-090/THS-MRB-CLS-090.ifc",
+   "thumb": "library/architectural/THS/THS-MRB-CLS-090/THS-MRB-CLS-090_thumb.png",
+   "textures": "library/architectural/THS/THS-MRB-CLS-090/textures/"
+  },
+  "web_glb_bytes": 290092,
+  "tris_full": 188,
+  "tris_web": 188,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Black marble threshold with eased edges reads correctly.",
+  "status": "approved"
  }
 ]

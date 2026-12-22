@@ -2562,5 +2562,129 @@
   "price_sar_m2": 520,
   "price_est": true,
   "derived": "Wood068Teak"
+ },
+ "MAT-MET-NKL-001": {
+  "type": "metal",
+  "subtype": "polished nickel plating on brass",
+  "name_en": "Polished nickel",
+  "name_ar": "نيكل لامع",
+  "src_dir": "_sources/owned/NickelPolished001/2K",
+  "acg_id": null,
+  "res": "2K",
+  "repeat_m": 0.2,
+  "tintable": false,
+  "bsdf": {
+   "Metallic": 1.0,
+   "Roughness": 0.07
+  },
+  "applies_to": [
+   "metal",
+   "handle",
+   "frame"
+  ],
+  "price_sar_m2": 1500,
+  "price_est": true,
+  "owned_id": "NickelPolished001"
+ },
+ "MAT-PNT-NVY-001": {
+  "type": "paint",
+  "subtype": "satin lacquer",
+  "name_en": "Deep navy satin lacquer",
+  "name_ar": "ورنيش ساتان كحلي غامق",
+  "src_dir": "_sources/owned/PaintNavy001/2K",
+  "acg_id": null,
+  "res": "2K",
+  "repeat_m": 0.5,
+  "tintable": false,
+  "bsdf": {},
+  "applies_to": [
+   "body",
+   "door",
+   "drawer",
+   "frame",
+   "wood"
+  ],
+  "price_sar_m2": 420,
+  "price_est": true,
+  "owned_id": "PaintNavy001"
+ },
+ "MAT-TIL-CHK-001": {
+  "type": "tile",
+  "subtype": "honed marble 300 x 300 mm, checkerboard",
+  "name_en": "Marble checkerboard tile 30 x 30 cm, white and black, honed",
+  "name_ar": "بلاط رخام شطرنج 30 × 30 سم، أبيض وأسود، مصقول مطفي",
+  "src_dir": "_sources/derived/TileMarbleChecker001/2K",
+  "acg_id": "Marble021",
+  "res": "2K",
+  "repeat_m": 1.2,
+  "tintable": false,
+  "bsdf": {},
+  "applies_to": [
+   "tile",
+   "panel",
+   "top"
+  ],
+  "price_sar_m2": 520,
+  "price_est": true,
+  "derived": "TileMarbleChecker001"
+ },
+ "MAT-TIL-HRB-001": {
+  "type": "tile",
+  "subtype": "polished marble mosaic 25 x 100 mm, herringbone",
+  "name_en": "White marble herringbone mosaic, 2.5 x 10 cm",
+  "name_ar": "موزاييك رخام أبيض بنقشة سنبلة، 2.5 × 10 سم",
+  "src_dir": "_sources/derived/MosaicMarbleHerringbone001/2K",
+  "acg_id": "Marble021",
+  "res": "2K",
+  "repeat_m": 0.2,
+  "tintable": false,
+  "bsdf": {},
+  "applies_to": [
+   "tile",
+   "panel"
+  ],
+  "price_sar_m2": 680,
+  "price_est": true,
+  "derived": "MosaicMarbleHerringbone001"
+ },
+ "MAT-FAB-WAF-001": {
+  "type": "fabric",
+  "subtype": "cotton waffle weave",
+  "name_en": "Cotton waffle weave, white",
+  "name_ar": "قماش قطني بنسجة الوافل، أبيض",
+  "src_dir": "_sources/owned/WaffleWhite001/2K",
+  "acg_id": null,
+  "res": "2K",
+  "repeat_m": 0.16,
+  "tintable": false,
+  "bsdf": {},
+  "applies_to": [
+   "fabric"
+  ],
+  "price_sar_m2": 70,
+  "price_est": true,
+  "owned_id": "WaffleWhite001"
+ },
+ "MAT-MET-BSA-001": {
+  "type": "metal",
+  "subtype": "satin aged brass on solid brass (unlacquered look)",
+  "name_en": "Satin aged brass (fittings finish)",
+  "name_ar": "نحاس معتّق ساتان (تشطيب أدوات)",
+  "src_dir": "_sources/owned/BrassSatin001/2K",
+  "acg_id": null,
+  "res": "2K",
+  "repeat_m": 0.2,
+  "tintable": false,
+  "bsdf": {
+   "Metallic": 1.0
+  },
+  "applies_to": [
+   "metal",
+   "handle",
+   "frame"
+  ],
+  "price_sar_m2": 1300,
+  "price_est": true,
+  "owned_id": "BrassSatin001"
  }
 }

@@ -1333,3 +1333,24 @@ def fluted_glass(name, pitch_mm, seed, desc):
 
 
 fluted_glass("GlassFluted001", 10.0, 176, "reeded (fluted) toughened glass, 10 mm half-round flutes running along V (vertical), 0.2 m tile")
+
+
+# ================================================================ batch 18 (bathroom, modern classic)
+metal_finish("NickelPolished001", (214, 206, 192), 0.07, 181, "polished nickel plating on brass, warm silver, 0.2 m tile")
+paint("PaintNavy001", (30, 38, 58), 182, "deep navy satin lacquer, slight orange-peel, 0.5 m tile")
+
+
+def waffle(name, rgb, seed, desc):
+    """Cotton waffle weave: 4 mm square cells with raised borders, matt."""
+    r_ = np.random.default_rng(seed); n = 1024; cell = 1024 / 40           # 0.16 m tile, 40 cells -> 4 mm
+    yy_, xx_ = np.mgrid[0:n, 0:n]
+    u = (xx_ % cell) / cell; v = (yy_ % cell) / cell
+    wall = np.maximum(np.abs(u - 0.5), np.abs(v - 0.5)) * 2           # 0 centre .. 1 border
+    hgt = wall ** 3 + 0.12 * _fine(r_, n, 1.2)
+    col = np.zeros((n, n, 3)) + np.array(rgb) * (1 - 0.05 * (1 - wall)[..., None] + 0.015 * _fine(r_, n, 30)[..., None])
+    save(name, {"Color": col, "NormalGL": normal_from(hgt, 3.0), "Roughness": np.full((n, n), 0.95 * 255)},
+         {"dimX_cm": 16, "dimY_cm": 16, "desc": desc})
+
+
+waffle("WaffleWhite001", (240, 238, 232), 185, "cotton waffle weave, white, 4 mm cells, 0.16 m tile")
+metal_finish("BrassSatin001", (212, 184, 124), 0.2, 186, "satin aged brass (unlacquered look) on solid brass, fine soft brushing, no hammering, 0.2 m tile", brushed=0.35)

@@ -1,0 +1,47 @@
+{
+ "code": "TWG-RNG-CLS-020",
+ "dims_m": [
+  0.192,
+  0.068,
+  0.22
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "metal"
+ ],
+ "full_tris": 4288,
+ "web_tris": 4288,
+ "web_bytes": 468288,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "TWG-RNG-CLS-020_BrassSatin001_Color_2k.jpg",
+  "TWG-RNG-CLS-020_BrassSatin001_NormalGL_2k.jpg",
+  "TWG-RNG-CLS-020_BrassSatin001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/bath_classic.py, towel_ring)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/decor/TWG/TWG-RNG-CLS-020/TWG-RNG-CLS-020.blend",
+  "glb": "library/decor/TWG/TWG-RNG-CLS-020/TWG-RNG-CLS-020.glb",
+  "web_glb": "library/decor/TWG/TWG-RNG-CLS-020/TWG-RNG-CLS-020_web.glb",
+  "plan_svg": "library/decor/TWG/TWG-RNG-CLS-020/TWG-RNG-CLS-020_plan.svg",
+  "ifc": "library/decor/TWG/TWG-RNG-CLS-020/TWG-RNG-CLS-020.ifc",
+  "thumb": "library/decor/TWG/TWG-RNG-CLS-020/TWG-RNG-CLS-020_thumb.png",
+  "textures": "library/decor/TWG/TWG-RNG-CLS-020/textures/"
+ },
+ "build_log": [
+  "   0.1s geometry ok dims=[0.192, 0.068, 0.22] faces=2084 slots=['metal']",
+  "   0.1s seat height None",
+  "   0.4s blend + full glb ok, textures=3",
+  "   2.4s plan svg ok",
+  "   2.5s ifc ok",
+  " 259.3s thumbnail ok",
+  " 259.3s web glb 0.47 MB, tex 1024px q82, tris 4288, draco=False"
+ ]
+}

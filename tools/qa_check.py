@@ -124,7 +124,7 @@ RANGES = {"SOF": ((1.2, 3.8), (0.6, 1.8), (0.6, 1.1), (0.36, 0.50)),
           "WCW": ((0.33, 0.42), (0.48, 0.62), (0.30, 0.45), None),      # wall-hung WC pan incl. seat and lid
           "WCF": ((0.33, 0.42), (0.52, 0.72), (0.38, 0.50), None),
           "BSN": ((0.30, 0.75), (0.30, 0.55), (0.10, 0.95), None),
-          "TUB": ((1.40, 1.90), (0.65, 0.95), (0.45, 0.70), None),
+          "TUB": ((1.40, 1.90), (0.65, 0.95), (0.45, 0.80), None),          # roll-top slipper ends reach ~0.75
           "STY": ((0.70, 1.80), (0.70, 1.20), (0.02, 0.06), None),
           "SHS": ((0.60, 1.20), (0.70, 1.60), (1.90, 2.10), None),
           "SHE": ((0.75, 1.40), (0.75, 1.40), (1.90, 2.10), None),
@@ -132,6 +132,9 @@ RANGES = {"SOF": ((1.2, 3.8), (0.6, 1.8), (0.6, 1.1), (0.36, 0.50)),
           "COL": ((0.30, 0.60), (0.25, 0.40), (1.20, 1.90), None),
           "MRC": ((0.45, 1.40), (0.10, 0.20), (0.55, 0.90), None),
           "TWR": ((0.40, 0.70), (0.08, 0.16), (0.70, 1.80), None),
+          "WCC": ((0.34, 0.45), (0.60, 0.75), (0.75, 0.90), None),          # close-coupled WC (pan + cistern)
+          "WST": ((0.60, 1.20), (0.40, 0.60), (0.80, 1.00), None),          # washstand on legs
+          "RAD": ((0.40, 1.00), (0.10, 0.25), (0.60, 1.00), None),          # column radiator / towel warmer
           "SHD": ((0.70, 1.20), (0.02, 0.15), (1.80, 2.20), None),
           "CTR": ((0.80, 2.00), (0.40, 0.60), (0.10, 0.25), None),
           "LDR": ((0.35, 0.65), (0.25, 0.50), (1.40, 1.90), None),
@@ -165,7 +168,7 @@ if TYPE in RANGES:
 ctr = (mn + mx) / 2
 check("origin_footprint_centre_on_floor", abs(ctr[0]) < 0.003 and abs(ctr[1]) < 0.003 and abs(mn[2]) < 0.002,
       f"centre_xy={np.round(ctr[:2],4)} min_z={mn[2]:.4f}")
-check("z_up_positive", mn[2] > -0.002 and mx[2] > (0.003 if TYPE in ("RUG", "TRN", "PAD", "PLM", "DRN", "BMT") else 0.02),  # rugs, plates, desk mats, bath mats and drain grates are flat
+check("z_up_positive", mn[2] > -0.002 and mx[2] > (0.003 if TYPE in ("RUG", "TRN", "PAD", "PLM", "DRN", "BMT", "THS") else 0.02),  # rugs, plates, desk mats, bath mats drain grates and thresholds are flat
       f"z range {mn[2]:.3f}..{mx[2]:.3f}")
 if TYPE in BACKED:
     top = v[v[:, 2] > mn[2] + 0.75 * (mx[2] - mn[2])]

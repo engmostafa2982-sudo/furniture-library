@@ -1,0 +1,51 @@
+{
+ "code": "SHS-GRD-CLS-120",
+ "dims_m": [
+  0.915,
+  1.2,
+  2.0
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "glass",
+  "metal"
+ ],
+ "full_tris": 1048,
+ "web_tris": 1048,
+ "web_bytes": 403580,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "SHS-GRD-CLS-120_BrassSatin001_Color_2k.jpg",
+  "SHS-GRD-CLS-120_BrassSatin001_NormalGL_2k.jpg",
+  "SHS-GRD-CLS-120_BrassSatin001_Roughness_2k.jpg",
+  "SHS-GRD-CLS-120_GlassClear001_Color_2k.jpg",
+  "SHS-GRD-CLS-120_GlassClear001_NormalGL_2k.jpg",
+  "SHS-GRD-CLS-120_GlassClear001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/bath_classic.py, shower_grid_screen)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/sanitary/SHS/SHS-GRD-CLS-120/SHS-GRD-CLS-120.blend",
+  "glb": "library/sanitary/SHS/SHS-GRD-CLS-120/SHS-GRD-CLS-120.glb",
+  "web_glb": "library/sanitary/SHS/SHS-GRD-CLS-120/SHS-GRD-CLS-120_web.glb",
+  "plan_svg": "library/sanitary/SHS/SHS-GRD-CLS-120/SHS-GRD-CLS-120_plan.svg",
+  "ifc": "library/sanitary/SHS/SHS-GRD-CLS-120/SHS-GRD-CLS-120.ifc",
+  "thumb": "library/sanitary/SHS/SHS-GRD-CLS-120/SHS-GRD-CLS-120_thumb.png",
+  "textures": "library/sanitary/SHS/SHS-GRD-CLS-120/textures/"
+ },
+ "build_log": [
+  "   0.1s geometry ok dims=[0.915, 1.2, 2.0] faces=568 slots=['glass', 'metal']",
+  "   0.1s seat height None",
+  "   0.3s blend + full glb ok, textures=6",
+  "   0.7s plan svg ok",
+  "   0.8s ifc ok",
+  " 349.8s thumbnail ok",
+  " 349.9s web glb 0.40 MB, tex 1024px q82, tris 1048, draco=False"
+ ]
+}

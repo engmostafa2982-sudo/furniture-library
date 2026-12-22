@@ -1,0 +1,47 @@
+{
+ "code": "WNS-PNL-CLS-120",
+ "dims_m": [
+  1.2,
+  0.052,
+  1.1
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "body"
+ ],
+ "full_tris": 880,
+ "web_tris": 880,
+ "web_bytes": 237472,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "WNS-PNL-CLS-120_PaintNavy001_Color_2k.jpg",
+  "WNS-PNL-CLS-120_PaintNavy001_NormalGL_2k.jpg",
+  "WNS-PNL-CLS-120_PaintNavy001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/bath_classic.py, wainscot_panel)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/architectural/WNS/WNS-PNL-CLS-120/WNS-PNL-CLS-120.blend",
+  "glb": "library/architectural/WNS/WNS-PNL-CLS-120/WNS-PNL-CLS-120.glb",
+  "web_glb": "library/architectural/WNS/WNS-PNL-CLS-120/WNS-PNL-CLS-120_web.glb",
+  "plan_svg": "library/architectural/WNS/WNS-PNL-CLS-120/WNS-PNL-CLS-120_plan.svg",
+  "ifc": "library/architectural/WNS/WNS-PNL-CLS-120/WNS-PNL-CLS-120.ifc",
+  "thumb": "library/architectural/WNS/WNS-PNL-CLS-120/WNS-PNL-CLS-120_thumb.png",
+  "textures": "library/architectural/WNS/WNS-PNL-CLS-120/textures/"
+ },
+ "build_log": [
+  "   0.1s geometry ok dims=[1.2, 0.052, 1.1] faces=472 slots=['body']",
+  "   0.1s seat height None",
+  "   0.4s blend + full glb ok, textures=3",
+  "   0.8s plan svg ok",
+  "   1.0s ifc ok",
+  " 252.0s thumbnail ok",
+  " 252.1s web glb 0.24 MB, tex 1024px q82, tris 880, draco=False"
+ ]
+}

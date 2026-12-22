@@ -1,0 +1,47 @@
+{
+ "code": "MXF-STP-CLS-090",
+ "dims_m": [
+  0.2878,
+  0.3032,
+  0.943
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "metal"
+ ],
+ "full_tris": 7660,
+ "web_tris": 7660,
+ "web_bytes": 618320,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "MXF-STP-CLS-090_BrassSatin001_Color_2k.jpg",
+  "MXF-STP-CLS-090_BrassSatin001_NormalGL_2k.jpg",
+  "MXF-STP-CLS-090_BrassSatin001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/bath_classic.py, filler_standpipe)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/sanitary/MXF/MXF-STP-CLS-090/MXF-STP-CLS-090.blend",
+  "glb": "library/sanitary/MXF/MXF-STP-CLS-090/MXF-STP-CLS-090.glb",
+  "web_glb": "library/sanitary/MXF/MXF-STP-CLS-090/MXF-STP-CLS-090_web.glb",
+  "plan_svg": "library/sanitary/MXF/MXF-STP-CLS-090/MXF-STP-CLS-090_plan.svg",
+  "ifc": "library/sanitary/MXF/MXF-STP-CLS-090/MXF-STP-CLS-090.ifc",
+  "thumb": "library/sanitary/MXF/MXF-STP-CLS-090/MXF-STP-CLS-090_thumb.png",
+  "textures": "library/sanitary/MXF/MXF-STP-CLS-090/textures/"
+ },
+ "build_log": [
+  "   0.3s geometry ok dims=[0.2878, 0.3032, 0.943] faces=3778 slots=['metal']",
+  "   0.3s seat height None",
+  "   0.5s blend + full glb ok, textures=3",
+  "   3.9s plan svg ok",
+  "   4.1s ifc ok",
+  " 236.3s thumbnail ok",
+  " 236.4s web glb 0.62 MB, tex 1024px q82, tris 7660, draco=False"
+ ]
+}

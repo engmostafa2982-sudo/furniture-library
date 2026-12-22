@@ -1,0 +1,47 @@
+{
+ "code": "RAD-COL-CLS-060",
+ "dims_m": [
+  0.75,
+  0.178,
+  0.916
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "metal"
+ ],
+ "full_tris": 8652,
+ "web_tris": 8652,
+ "web_bytes": 431464,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "RAD-COL-CLS-060_NickelPolished001_Color_2k.jpg",
+  "RAD-COL-CLS-060_NickelPolished001_NormalGL_2k.jpg",
+  "RAD-COL-CLS-060_NickelPolished001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/bath_classic.py, radiator_column)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/decor/RAD/RAD-COL-CLS-060/RAD-COL-CLS-060.blend",
+  "glb": "library/decor/RAD/RAD-COL-CLS-060/RAD-COL-CLS-060.glb",
+  "web_glb": "library/decor/RAD/RAD-COL-CLS-060/RAD-COL-CLS-060_web.glb",
+  "plan_svg": "library/decor/RAD/RAD-COL-CLS-060/RAD-COL-CLS-060_plan.svg",
+  "ifc": "library/decor/RAD/RAD-COL-CLS-060/RAD-COL-CLS-060.ifc",
+  "thumb": "library/decor/RAD/RAD-COL-CLS-060/RAD-COL-CLS-060_thumb.png",
+  "textures": "library/decor/RAD/RAD-COL-CLS-060/textures/"
+ },
+ "build_log": [
+  "   0.3s geometry ok dims=[0.75, 0.178, 0.916] faces=4974 slots=['metal']",
+  "   0.3s seat height None",
+  "   0.5s blend + full glb ok, textures=3",
+  "   4.0s plan svg ok",
+  "   4.2s ifc ok",
+  " 356.3s thumbnail ok",
+  " 356.4s web glb 0.43 MB, tex 1024px q82, tris 8652, draco=False"
+ ]
+}

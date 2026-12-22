@@ -1,0 +1,47 @@
+{
+ "code": "SPR-HND-CLS-030",
+ "dims_m": [
+  0.138,
+  0.074,
+  0.3025
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "metal"
+ ],
+ "full_tris": 5560,
+ "web_tris": 5560,
+ "web_bytes": 529476,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "SPR-HND-CLS-030_BrassSatin001_Color_2k.jpg",
+  "SPR-HND-CLS-030_BrassSatin001_NormalGL_2k.jpg",
+  "SPR-HND-CLS-030_BrassSatin001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/bath_modern.py, shattaf)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/sanitary/SPR/SPR-HND-CLS-030/SPR-HND-CLS-030.blend",
+  "glb": "library/sanitary/SPR/SPR-HND-CLS-030/SPR-HND-CLS-030.glb",
+  "web_glb": "library/sanitary/SPR/SPR-HND-CLS-030/SPR-HND-CLS-030_web.glb",
+  "plan_svg": "library/sanitary/SPR/SPR-HND-CLS-030/SPR-HND-CLS-030_plan.svg",
+  "ifc": "library/sanitary/SPR/SPR-HND-CLS-030/SPR-HND-CLS-030.ifc",
+  "thumb": "library/sanitary/SPR/SPR-HND-CLS-030/SPR-HND-CLS-030_thumb.png",
+  "textures": "library/sanitary/SPR/SPR-HND-CLS-030/textures/"
+ },
+ "build_log": [
+  "   0.2s geometry ok dims=[0.138, 0.074, 0.3025] faces=2628 slots=['metal']",
+  "   0.2s seat height None",
+  "   0.4s blend + full glb ok, textures=3",
+  "   2.8s plan svg ok",
+  "   3.1s ifc ok",
+  " 233.1s thumbnail ok",
+  " 233.1s web glb 0.53 MB, tex 1024px q82, tris 5560, draco=False"
+ ]
+}

@@ -1,0 +1,62 @@
+{
+ "code": "VAN-SHK-WHT-090",
+ "dims_m": [
+  0.92,
+  0.575,
+  0.93
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "body",
+  "door",
+  "metal",
+  "legs",
+  "top",
+  "ceramic"
+ ],
+ "full_tris": 12656,
+ "web_tris": 12656,
+ "web_bytes": 683724,
+ "web_tex_px": 1024,
+ "web_draco": true,
+ "textures": [
+  "VAN-SHK-WHT-090_Marble014_Color_2k.jpg",
+  "VAN-SHK-WHT-090_Marble014_NormalGL_2k.jpg",
+  "VAN-SHK-WHT-090_Marble014_Roughness_2k.jpg",
+  "VAN-SHK-WHT-090_NickelPolished001_Color_2k.jpg",
+  "VAN-SHK-WHT-090_NickelPolished001_NormalGL_2k.jpg",
+  "VAN-SHK-WHT-090_NickelPolished001_Roughness_2k.jpg",
+  "VAN-SHK-WHT-090_PaintWhite001_Color_2k.jpg",
+  "VAN-SHK-WHT-090_PaintWhite001_NormalGL_2k.jpg",
+  "VAN-SHK-WHT-090_PaintWhite001_Roughness_2k.jpg",
+  "VAN-SHK-WHT-090_Porcelain001_Color_2k.jpg",
+  "VAN-SHK-WHT-090_Porcelain001_NormalGL_2k.jpg",
+  "VAN-SHK-WHT-090_Porcelain001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/bath_classic.py, vanity_shaker)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/VAN/VAN-SHK-WHT-090/VAN-SHK-WHT-090.blend",
+  "glb": "library/furniture/VAN/VAN-SHK-WHT-090/VAN-SHK-WHT-090.glb",
+  "web_glb": "library/furniture/VAN/VAN-SHK-WHT-090/VAN-SHK-WHT-090_web.glb",
+  "plan_svg": "library/furniture/VAN/VAN-SHK-WHT-090/VAN-SHK-WHT-090_plan.svg",
+  "ifc": "library/furniture/VAN/VAN-SHK-WHT-090/VAN-SHK-WHT-090.ifc",
+  "thumb": "library/furniture/VAN/VAN-SHK-WHT-090/VAN-SHK-WHT-090_thumb.png",
+  "textures": "library/furniture/VAN/VAN-SHK-WHT-090/textures/"
+ },
+ "build_log": [
+  "cleanup: 16 degenerate faces dissolved",
+  "   0.2s geometry ok dims=[0.92, 0.575, 0.93] faces=6868 slots=['body', 'door', 'metal', 'legs', 'top', 'ceramic']",
+  "   0.2s seat height None",
+  "   2.0s blend + full glb ok, textures=12",
+  "   8.3s plan svg ok",
+  "   8.6s ifc ok",
+  " 385.0s thumbnail ok",
+  " 389.6s web glb 0.68 MB, tex 1024px q80, tris 12656, draco=True"
+ ]
+}

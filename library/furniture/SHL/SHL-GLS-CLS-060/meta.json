@@ -1,0 +1,51 @@
+{
+ "code": "SHL-GLS-CLS-060",
+ "dims_m": [
+  0.6,
+  0.15,
+  0.09
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "glass",
+  "metal"
+ ],
+ "full_tris": 3000,
+ "web_tris": 3000,
+ "web_bytes": 460280,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "SHL-GLS-CLS-060_BrassSatin001_Color_2k.jpg",
+  "SHL-GLS-CLS-060_BrassSatin001_NormalGL_2k.jpg",
+  "SHL-GLS-CLS-060_BrassSatin001_Roughness_2k.jpg",
+  "SHL-GLS-CLS-060_GlassClear001_Color_2k.jpg",
+  "SHL-GLS-CLS-060_GlassClear001_NormalGL_2k.jpg",
+  "SHL-GLS-CLS-060_GlassClear001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/bath_classic.py, shelf_glass_gallery)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/SHL/SHL-GLS-CLS-060/SHL-GLS-CLS-060.blend",
+  "glb": "library/furniture/SHL/SHL-GLS-CLS-060/SHL-GLS-CLS-060.glb",
+  "web_glb": "library/furniture/SHL/SHL-GLS-CLS-060/SHL-GLS-CLS-060_web.glb",
+  "plan_svg": "library/furniture/SHL/SHL-GLS-CLS-060/SHL-GLS-CLS-060_plan.svg",
+  "ifc": "library/furniture/SHL/SHL-GLS-CLS-060/SHL-GLS-CLS-060.ifc",
+  "thumb": "library/furniture/SHL/SHL-GLS-CLS-060/SHL-GLS-CLS-060_thumb.png",
+  "textures": "library/furniture/SHL/SHL-GLS-CLS-060/textures/"
+ },
+ "build_log": [
+  "   0.1s geometry ok dims=[0.6, 0.15, 0.09] faces=1340 slots=['glass', 'metal']",
+  "   0.1s seat height None",
+  "   0.4s blend + full glb ok, textures=6",
+  "   1.4s plan svg ok",
+  "   1.6s ifc ok",
+  " 267.5s thumbnail ok",
+  " 267.6s web glb 0.46 MB, tex 1024px q82, tris 3000, draco=False"
+ ]
+}

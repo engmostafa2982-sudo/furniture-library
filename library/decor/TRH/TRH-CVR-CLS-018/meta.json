@@ -1,0 +1,51 @@
+{
+ "code": "TRH-CVR-CLS-018",
+ "dims_m": [
+  0.158,
+  0.1392,
+  0.1249
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "metal",
+  "paper"
+ ],
+ "full_tris": 1656,
+ "web_tris": 1656,
+ "web_bytes": 705812,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "TRH-CVR-CLS-018_BrassSatin001_Color_2k.jpg",
+  "TRH-CVR-CLS-018_BrassSatin001_NormalGL_2k.jpg",
+  "TRH-CVR-CLS-018_BrassSatin001_Roughness_2k.jpg",
+  "TRH-CVR-CLS-018_RicePaper001_Color_2k.jpg",
+  "TRH-CVR-CLS-018_RicePaper001_NormalGL_2k.jpg",
+  "TRH-CVR-CLS-018_RicePaper001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/bath_classic.py, roll_holder_cover)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/decor/TRH/TRH-CVR-CLS-018/TRH-CVR-CLS-018.blend",
+  "glb": "library/decor/TRH/TRH-CVR-CLS-018/TRH-CVR-CLS-018.glb",
+  "web_glb": "library/decor/TRH/TRH-CVR-CLS-018/TRH-CVR-CLS-018_web.glb",
+  "plan_svg": "library/decor/TRH/TRH-CVR-CLS-018/TRH-CVR-CLS-018_plan.svg",
+  "ifc": "library/decor/TRH/TRH-CVR-CLS-018/TRH-CVR-CLS-018.ifc",
+  "thumb": "library/decor/TRH/TRH-CVR-CLS-018/TRH-CVR-CLS-018_thumb.png",
+  "textures": "library/decor/TRH/TRH-CVR-CLS-018/textures/"
+ },
+ "build_log": [
+  "   0.1s geometry ok dims=[0.158, 0.1392, 0.1249] faces=751 slots=['metal', 'paper']",
+  "   0.1s seat height None",
+  "   0.6s blend + full glb ok, textures=6",
+  "   1.2s plan svg ok",
+  "   1.4s ifc ok",
+  " 443.5s thumbnail ok",
+  " 443.6s web glb 0.71 MB, tex 1024px q82, tris 1656, draco=False"
+ ]
+}

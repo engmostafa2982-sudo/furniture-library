@@ -1,0 +1,51 @@
+{
+ "code": "BSN-PED-CLS-060",
+ "dims_m": [
+  0.608,
+  0.488,
+  0.8504
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "ceramic",
+  "metal"
+ ],
+ "full_tris": 7764,
+ "web_tris": 7764,
+ "web_bytes": 642548,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "BSN-PED-CLS-060_BrassSatin001_Color_2k.jpg",
+  "BSN-PED-CLS-060_BrassSatin001_NormalGL_2k.jpg",
+  "BSN-PED-CLS-060_BrassSatin001_Roughness_2k.jpg",
+  "BSN-PED-CLS-060_Porcelain001_Color_2k.jpg",
+  "BSN-PED-CLS-060_Porcelain001_NormalGL_2k.jpg",
+  "BSN-PED-CLS-060_Porcelain001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/bath_classic.py, basin_pedestal)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/sanitary/BSN/BSN-PED-CLS-060/BSN-PED-CLS-060.blend",
+  "glb": "library/sanitary/BSN/BSN-PED-CLS-060/BSN-PED-CLS-060.glb",
+  "web_glb": "library/sanitary/BSN/BSN-PED-CLS-060/BSN-PED-CLS-060_web.glb",
+  "plan_svg": "library/sanitary/BSN/BSN-PED-CLS-060/BSN-PED-CLS-060_plan.svg",
+  "ifc": "library/sanitary/BSN/BSN-PED-CLS-060/BSN-PED-CLS-060.ifc",
+  "thumb": "library/sanitary/BSN/BSN-PED-CLS-060/BSN-PED-CLS-060_thumb.png",
+  "textures": "library/sanitary/BSN/BSN-PED-CLS-060/textures/"
+ },
+ "build_log": [
+  "   0.1s geometry ok dims=[0.608, 0.488, 0.8504] faces=4070 slots=['ceramic', 'metal']",
+  "   0.1s seat height None",
+  "   0.9s blend + full glb ok, textures=6",
+  "   3.6s plan svg ok",
+  "   3.8s ifc ok",
+  " 269.4s thumbnail ok",
+  " 270.4s web glb 0.64 MB, tex 1024px q82, tris 7764, draco=False"
+ ]
+}

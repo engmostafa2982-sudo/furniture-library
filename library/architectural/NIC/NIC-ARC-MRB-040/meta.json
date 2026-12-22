@@ -1,0 +1,51 @@
+{
+ "code": "NIC-ARC-MRB-040",
+ "dims_m": [
+  0.44,
+  0.12,
+  0.64
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "tile",
+  "stone"
+ ],
+ "full_tris": 3812,
+ "web_tris": 3812,
+ "web_bytes": 583396,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "NIC-ARC-MRB-040_Marble021_Color_2k.jpg",
+  "NIC-ARC-MRB-040_Marble021_NormalGL_2k.jpg",
+  "NIC-ARC-MRB-040_Marble021_Roughness_2k.jpg",
+  "NIC-ARC-MRB-040_MosaicMarbleHerringbone001_Color_2k.jpg",
+  "NIC-ARC-MRB-040_MosaicMarbleHerringbone001_NormalGL_2k.jpg",
+  "NIC-ARC-MRB-040_MosaicMarbleHerringbone001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/bath_warm.py, niche_arch)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/architectural/NIC/NIC-ARC-MRB-040/NIC-ARC-MRB-040.blend",
+  "glb": "library/architectural/NIC/NIC-ARC-MRB-040/NIC-ARC-MRB-040.glb",
+  "web_glb": "library/architectural/NIC/NIC-ARC-MRB-040/NIC-ARC-MRB-040_web.glb",
+  "plan_svg": "library/architectural/NIC/NIC-ARC-MRB-040/NIC-ARC-MRB-040_plan.svg",
+  "ifc": "library/architectural/NIC/NIC-ARC-MRB-040/NIC-ARC-MRB-040.ifc",
+  "thumb": "library/architectural/NIC/NIC-ARC-MRB-040/NIC-ARC-MRB-040_thumb.png",
+  "textures": "library/architectural/NIC/NIC-ARC-MRB-040/textures/"
+ },
+ "build_log": [
+  "   0.1s geometry ok dims=[0.44, 0.12, 0.64] faces=2815 slots=['tile', 'stone']",
+  "   0.1s seat height None",
+  "   0.8s blend + full glb ok, textures=6",
+  "   1.4s plan svg ok",
+  "   1.6s ifc ok",
+  " 178.6s thumbnail ok",
+  " 179.6s web glb 0.58 MB, tex 1024px q82, tris 3812, draco=False"
+ ]
+}

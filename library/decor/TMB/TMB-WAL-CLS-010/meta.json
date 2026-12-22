@@ -1,0 +1,51 @@
+{
+ "code": "TMB-WAL-CLS-010",
+ "dims_m": [
+  0.086,
+  0.143,
+  0.11
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "metal",
+  "glass"
+ ],
+ "full_tris": 3416,
+ "web_tris": 3416,
+ "web_bytes": 459508,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "TMB-WAL-CLS-010_BrassSatin001_Color_2k.jpg",
+  "TMB-WAL-CLS-010_BrassSatin001_NormalGL_2k.jpg",
+  "TMB-WAL-CLS-010_BrassSatin001_Roughness_2k.jpg",
+  "TMB-WAL-CLS-010_GlassClear001_Color_2k.jpg",
+  "TMB-WAL-CLS-010_GlassClear001_NormalGL_2k.jpg",
+  "TMB-WAL-CLS-010_GlassClear001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/bath_classic.py, tumbler_wall)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/decor/TMB/TMB-WAL-CLS-010/TMB-WAL-CLS-010.blend",
+  "glb": "library/decor/TMB/TMB-WAL-CLS-010/TMB-WAL-CLS-010.glb",
+  "web_glb": "library/decor/TMB/TMB-WAL-CLS-010/TMB-WAL-CLS-010_web.glb",
+  "plan_svg": "library/decor/TMB/TMB-WAL-CLS-010/TMB-WAL-CLS-010_plan.svg",
+  "ifc": "library/decor/TMB/TMB-WAL-CLS-010/TMB-WAL-CLS-010.ifc",
+  "thumb": "library/decor/TMB/TMB-WAL-CLS-010/TMB-WAL-CLS-010_thumb.png",
+  "textures": "library/decor/TMB/TMB-WAL-CLS-010/textures/"
+ },
+ "build_log": [
+  "   0.1s geometry ok dims=[0.086, 0.143, 0.11] faces=1692 slots=['metal', 'glass']",
+  "   0.1s seat height None",
+  "   0.3s blend + full glb ok, textures=6",
+  "   2.0s plan svg ok",
+  "   2.2s ifc ok",
+  " 514.1s thumbnail ok",
+  " 514.2s web glb 0.46 MB, tex 1024px q82, tris 3416, draco=False"
+ ]
+}

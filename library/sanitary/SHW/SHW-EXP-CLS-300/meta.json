@@ -1,0 +1,48 @@
+{
+ "code": "SHW-EXP-CLS-300",
+ "dims_m": [
+  0.372,
+  0.53,
+  1.3161
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "metal",
+  "head"
+ ],
+ "full_tris": 10048,
+ "web_tris": 10048,
+ "web_bytes": 704156,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "SHW-EXP-CLS-300_BrassSatin001_Color_2k.jpg",
+  "SHW-EXP-CLS-300_BrassSatin001_NormalGL_2k.jpg",
+  "SHW-EXP-CLS-300_BrassSatin001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/bath_classic.py, shower_classic_exposed)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/sanitary/SHW/SHW-EXP-CLS-300/SHW-EXP-CLS-300.blend",
+  "glb": "library/sanitary/SHW/SHW-EXP-CLS-300/SHW-EXP-CLS-300.glb",
+  "web_glb": "library/sanitary/SHW/SHW-EXP-CLS-300/SHW-EXP-CLS-300_web.glb",
+  "plan_svg": "library/sanitary/SHW/SHW-EXP-CLS-300/SHW-EXP-CLS-300_plan.svg",
+  "ifc": "library/sanitary/SHW/SHW-EXP-CLS-300/SHW-EXP-CLS-300.ifc",
+  "thumb": "library/sanitary/SHW/SHW-EXP-CLS-300/SHW-EXP-CLS-300_thumb.png",
+  "textures": "library/sanitary/SHW/SHW-EXP-CLS-300/textures/"
+ },
+ "build_log": [
+  "   0.3s geometry ok dims=[0.372, 0.53, 1.3161] faces=4816 slots=['metal', 'head']",
+  "   0.3s seat height None",
+  "   0.8s blend + full glb ok, textures=3",
+  "   5.8s plan svg ok",
+  "   6.0s ifc ok",
+  " 231.8s thumbnail ok",
+  " 231.9s web glb 0.70 MB, tex 1024px q82, tris 10048, draco=False"
+ ]
+}

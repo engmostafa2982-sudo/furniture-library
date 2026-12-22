@@ -46,6 +46,7 @@ python3 -I tools/make_viewer.py .                                     # index.ht
 * Batch 15: living room, modern classic (40 items). Report: `reports/batch_15/REPORT.md`
 * Batch 16: bathroom, modern (40 items; sanitaryware, vanities, mixers, lighting, accessories, tile materials). Report: `reports/batch_16/REPORT.md`
 * Batch 17: bathroom, warm contemporary (40 items; brushed bronze fittings, travertine, walnut, teak). Report: `reports/batch_17/REPORT.md`
+* Batch 18: bathroom, modern classic (40 items; satin brass and polished nickel fittings, navy lacquer, marble checkerboard and herringbone). Report: `reports/batch_18/REPORT.md`
 
 ## Where the files are
 

@@ -3374,5 +3374,172 @@
   "licence": "CC0 1.0",
   "licence_url": "https://docs.ambientcg.com/license/",
   "status": "approved"
+ },
+ {
+  "code": "MAT-MET-NKL-001",
+  "type": "metal",
+  "subtype": "polished nickel plating on brass",
+  "name_en": "Polished nickel",
+  "name_ar": "نيكل لامع",
+  "base_colour_hex": "#d5cdc0",
+  "tintable": false,
+  "repeat_m": 0.2,
+  "texture_res": "2K",
+  "texture_files": [
+   "_sources/owned/NickelPolished001/2K/NickelPolished001_2K-JPG_Color.jpg",
+   "_sources/owned/NickelPolished001/2K/NickelPolished001_2K-JPG_NormalGL.jpg",
+   "_sources/owned/NickelPolished001/2K/NickelPolished001_2K-JPG_Roughness.jpg"
+  ],
+  "applies_to": [
+   "metal",
+   "handle",
+   "frame"
+  ],
+  "price_sar_m2": 1500,
+  "price_estimated": true,
+  "source": "Made for this library (tools/make_owned_textures.py, NickelPolished001)",
+  "source_url": null,
+  "licence": "Owned (made for this library)",
+  "licence_url": null,
+  "status": "approved"
+ },
+ {
+  "code": "MAT-PNT-NVY-001",
+  "type": "paint",
+  "subtype": "satin lacquer",
+  "name_en": "Deep navy satin lacquer",
+  "name_ar": "ورنيش ساتان كحلي غامق",
+  "base_colour_hex": "#1d2538",
+  "tintable": false,
+  "repeat_m": 0.5,
+  "texture_res": "2K",
+  "texture_files": [
+   "_sources/owned/PaintNavy001/2K/PaintNavy001_2K-JPG_Color.jpg",
+   "_sources/owned/PaintNavy001/2K/PaintNavy001_2K-JPG_NormalGL.jpg",
+   "_sources/owned/PaintNavy001/2K/PaintNavy001_2K-JPG_Roughness.jpg"
+  ],
+  "applies_to": [
+   "body",
+   "door",
+   "drawer",
+   "frame",
+   "wood"
+  ],
+  "price_sar_m2": 420,
+  "price_estimated": true,
+  "source": "Made for this library (tools/make_owned_textures.py, PaintNavy001)",
+  "source_url": null,
+  "licence": "Owned (made for this library)",
+  "licence_url": null,
+  "status": "approved"
+ },
+ {
+  "code": "MAT-TIL-CHK-001",
+  "type": "tile",
+  "subtype": "honed marble 300 x 300 mm, checkerboard",
+  "name_en": "Marble checkerboard tile 30 x 30 cm, white and black, honed",
+  "name_ar": "بلاط رخام شطرنج 30 × 30 سم، أبيض وأسود، مصقول مطفي",
+  "base_colour_hex": "#999997",
+  "tintable": false,
+  "repeat_m": 1.2,
+  "texture_res": "2K",
+  "texture_files": [
+   "_sources/derived/TileMarbleChecker001/2K/TileMarbleChecker001_2K-JPG_Color.jpg",
+   "_sources/derived/TileMarbleChecker001/2K/TileMarbleChecker001_2K-JPG_NormalGL.jpg",
+   "_sources/derived/TileMarbleChecker001/2K/TileMarbleChecker001_2K-JPG_Roughness.jpg"
+  ],
+  "applies_to": [
+   "tile",
+   "panel",
+   "top"
+  ],
+  "price_sar_m2": 520,
+  "price_estimated": true,
+  "source": "ambientCG Marble021 (adjusted: honed checkerboard: 300 x 300 mm tiles cut at random from Marble021 (white) and Marble016 (black), 2.0 mm grout, roughness raised to at least 0.30 (honed))",
+  "source_url": "https://ambientcg.com/view?id=Marble021 + https://ambientcg.com/view?id=Marble016",
+  "licence": "CC0 1.0",
+  "licence_url": "https://docs.ambientcg.com/license/",
+  "status": "approved"
+ },
+ {
+  "code": "MAT-TIL-HRB-001",
+  "type": "tile",
+  "subtype": "polished marble mosaic 25 x 100 mm, herringbone",
+  "name_en": "White marble herringbone mosaic, 2.5 x 10 cm",
+  "name_ar": "موزاييك رخام أبيض بنقشة سنبلة، 2.5 × 10 سم",
+  "base_colour_hex": "#f1f0ed",
+  "tintable": false,
+  "repeat_m": 0.2,
+  "texture_res": "2K",
+  "texture_files": [
+   "_sources/derived/MosaicMarbleHerringbone001/2K/MosaicMarbleHerringbone001_2K-JPG_Color.jpg",
+   "_sources/derived/MosaicMarbleHerringbone001/2K/MosaicMarbleHerringbone001_2K-JPG_NormalGL.jpg",
+   "_sources/derived/MosaicMarbleHerringbone001/2K/MosaicMarbleHerringbone001_2K-JPG_Roughness.jpg"
+  ],
+  "applies_to": [
+   "tile",
+   "panel"
+  ],
+  "price_sar_m2": 680,
+  "price_estimated": true,
+  "source": "ambientCG Marble021 (adjusted: herringbone mosaic: 25 x 100 mm pieces cut at random from Marble021, laid 90-degree herringbone, 1.5 mm grout)",
+  "source_url": "https://ambientcg.com/view?id=Marble021",
+  "licence": "CC0 1.0",
+  "licence_url": "https://docs.ambientcg.com/license/",
+  "status": "approved"
+ },
+ {
+  "code": "MAT-FAB-WAF-001",
+  "type": "fabric",
+  "subtype": "cotton waffle weave",
+  "name_en": "Cotton waffle weave, white",
+  "name_ar": "قماش قطني بنسجة الوافل، أبيض",
+  "base_colour_hex": "#eae9e4",
+  "tintable": false,
+  "repeat_m": 0.16,
+  "texture_res": "2K",
+  "texture_files": [
+   "_sources/owned/WaffleWhite001/2K/WaffleWhite001_2K-JPG_Color.jpg",
+   "_sources/owned/WaffleWhite001/2K/WaffleWhite001_2K-JPG_NormalGL.jpg",
+   "_sources/owned/WaffleWhite001/2K/WaffleWhite001_2K-JPG_Roughness.jpg"
+  ],
+  "applies_to": [
+   "fabric"
+  ],
+  "price_sar_m2": 70,
+  "price_estimated": true,
+  "source": "Made for this library (tools/make_owned_textures.py, WaffleWhite001)",
+  "source_url": null,
+  "licence": "Owned (made for this library)",
+  "licence_url": null,
+  "status": "approved"
+ },
+ {
+  "code": "MAT-MET-BSA-001",
+  "type": "metal",
+  "subtype": "satin aged brass on solid brass (unlacquered look)",
+  "name_en": "Satin aged brass (fittings finish)",
+  "name_ar": "نحاس معتّق ساتان (تشطيب أدوات)",
+  "base_colour_hex": "#d4b77b",
+  "tintable": false,
+  "repeat_m": 0.2,
+  "texture_res": "2K",
+  "texture_files": [
+   "_sources/owned/BrassSatin001/2K/BrassSatin001_2K-JPG_Color.jpg",
+   "_sources/owned/BrassSatin001/2K/BrassSatin001_2K-JPG_NormalGL.jpg",
+   "_sources/owned/BrassSatin001/2K/BrassSatin001_2K-JPG_Roughness.jpg"
+  ],
+  "applies_to": [
+   "metal",
+   "handle",
+   "frame"
+  ],
+  "price_sar_m2": 1300,
+  "price_estimated": true,
+  "source": "Made for this library (tools/make_owned_textures.py, BrassSatin001)",
+  "source_url": null,
+  "licence": "Owned (made for this library)",
+  "licence_url": null,
+  "status": "approved"
  }
 ]
