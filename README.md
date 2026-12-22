@@ -44,6 +44,11 @@ Batches are chosen from data, not ad hoc:
   * It never removes a room, never changes styles, and never adds the bathroom.
   * It adds the children's room only for curtains, blinds and enclosed ceiling lights.
   * The result goes to `catalogue/room_retag.json`. `make_catalogue.py` runs it first and adds those rooms on top of the spec rooms.
+* **Per-item review (overrides the rules).** Every item's rooms and styles were reviewed by eye on contact sheets.
+  * The decisions are in `catalogue/tag_review_decisions.txt`, one line per changed item with its reason. Items without a line were kept as they were.
+  * `tools/build_item_tags.py` turns them into `catalogue/item_tags.json`. `make_catalogue.py` uses that file for every item listed in it.
+  * An added style always goes after the existing ones, so an item's primary style never changes.
+  * New batches get their tags reviewed as part of the batch review. Until then they use the spec rooms plus the rules.
 
 ## Batches
 
