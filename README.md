@@ -39,6 +39,11 @@ Batches are chosen from data, not ad hoc:
   * It runs automatically at the end of `tools/make_catalogue.py`.
   * It writes `catalogue/COVERAGE.md`, `catalogue/coverage.json` and `coverage.html` (linked from the catalogue page).
 * Each new batch takes batch 1 of the current plan, unless the client asks for something else.
+* `tools/retag_rooms.py` adds rooms that an item suits beyond the one its batch was made for. Examples: a living-room rug or pendant also tagged for the majlis, office or dining room.
+  * It applies explicit rules by item type, source room and size.
+  * It never removes a room, never changes styles, and never adds the bathroom.
+  * It adds the children's room only for curtains, blinds and enclosed ceiling lights.
+  * The result goes to `catalogue/room_retag.json`. `make_catalogue.py` runs it first and adds those rooms on top of the spec rooms.
 
 ## Batches
 

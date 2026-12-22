@@ -5,6 +5,10 @@ Usage: python3 -I tools/make_catalogue.py catalogue/specs/*.json"""
 import json, csv, os, sys, glob
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+import subprocess
+subprocess.run([sys.executable, "-I", os.path.join(ROOT, "tools", "retag_rooms.py"), ROOT], check=True)   # refresh extra rooms first
+_rt = os.path.join(ROOT, "catalogue", "room_retag.json")             # extra rooms from tools/retag_rooms.py
+RETAG = json.load(open(_rt))["items"] if os.path.exists(_rt) else {}
 reviews = {}
 for p in glob.glob(os.path.join(ROOT, "catalogue", "reviews", "*.json")):
     reviews.update(json.load(open(p)))
@@ -23,7 +27,7 @@ for sp in (sys.argv[1:] or sorted(glob.glob(os.path.join(os.path.dirname(os.path
         rows.append({
             "code": code, "type": S["type"], "section": S["section"], "form_family": S["form_family"],
             "name_en": S["name_en"], "name_ar": S["name_ar"],
-            "styles": S["styles"], "rooms": S["rooms"],
+            "styles": S["styles"], "rooms": S["rooms"] + [r for r in RETAG.get(code, {}).get("add", []) if r not in S["rooms"]],
             "width_m": round(W, 3), "depth_m": round(D_, 3), "height_m": round(H, 3),
             "seat_height_m": meta.get("seat_height_m"), "seats": S.get("seats"),
             "clearance_m": S["clearance"],
