@@ -1,0 +1,1628 @@
+{
+ "_about": {
+  "en": "Required kit per room: the item categories an AI designer needs to compose a complete room in one style. 'min' is the number of distinct items a style needs in that category (choice of size or price). Tiers: core (the room cannot be designed without it, weight 3), complete (a finished room has it, weight 2), finish (styling, weight 1). Market weights are estimates for Saudi homes and can be edited here; tools/coverage.py reads this file.",
+  "ar": "القائمة الإلزامية لكل أوضة: فئات القطع اللي المصمم الآلي محتاجها عشان يصمم أوضة كاملة بستايل واحد. 'min' = عدد القطع المختلفة المطلوبة في الفئة لكل ستايل. المستويات: core أساسي (وزن 3)، complete استكمال (وزن 2)، finish لمسات (وزن 1). أوزان السوق تقديرية للبيوت السعودية وقابلة للتعديل هنا."
+ },
+ "credit": {
+  "primary_style": 1.0,
+  "secondary_style": 0.5,
+  "note": "An item counts fully for its first-listed (primary) style and half for the other styles it is tagged with; rejected items do not count."
+ },
+ "market_weight": {
+  "rooms": {
+   "majlis": 1.0,
+   "living": 0.9,
+   "master_bedroom": 0.9,
+   "dining": 0.8,
+   "bathroom": 0.8,
+   "entrance": 0.7,
+   "children_bedroom": 0.6,
+   "home_office": 0.5
+  },
+  "styles": {
+   "modern_classic": 1.0,
+   "modern_arabic": 1.0,
+   "modern": 0.9,
+   "warm_contemporary": 0.9,
+   "scandinavian": 0.6,
+   "bohemian": 0.5
+  },
+  "estimated": true
+ },
+ "rooms": {
+  "living": {
+   "name_ar": "ليفنج",
+   "categories": [
+    {
+     "id": "sofa",
+     "name_en": "Sofa",
+     "name_ar": "كنبة",
+     "types": [
+      "sofa"
+     ],
+     "min": 2,
+     "tier": "core"
+    },
+    {
+     "id": "armchair",
+     "name_en": "Armchair",
+     "name_ar": "كرسي فوتيه",
+     "types": [
+      "armchair",
+      "chaise_longue"
+     ],
+     "min": 2,
+     "tier": "core"
+    },
+    {
+     "id": "coffee_table",
+     "name_en": "Coffee table",
+     "name_ar": "طاولة وسط",
+     "types": [
+      "coffee_table"
+     ],
+     "min": 2,
+     "tier": "core"
+    },
+    {
+     "id": "side_table",
+     "name_en": "Side table",
+     "name_ar": "طاولة جانبية",
+     "types": [
+      "side_table",
+      "tray_table"
+     ],
+     "min": 2,
+     "tier": "core"
+    },
+    {
+     "id": "tv_unit",
+     "name_en": "TV / media unit",
+     "name_ar": "وحدة تلفزيون",
+     "types": [
+      "tv_unit"
+     ],
+     "min": 1,
+     "tier": "core"
+    },
+    {
+     "id": "rug",
+     "name_en": "Rug",
+     "name_ar": "سجادة",
+     "types": [
+      "rug"
+     ],
+     "min": 2,
+     "tier": "core"
+    },
+    {
+     "id": "curtain",
+     "name_en": "Curtains / blinds",
+     "name_ar": "ستائر",
+     "types": [
+      "curtain",
+      "blind"
+     ],
+     "min": 1,
+     "tier": "core"
+    },
+    {
+     "id": "ceiling_light",
+     "name_en": "Ceiling light",
+     "name_ar": "إضاءة سقف",
+     "types": [
+      "pendant",
+      "chandelier",
+      "ceiling_light",
+      "downlight",
+      "track_light"
+     ],
+     "min": 2,
+     "tier": "core"
+    },
+    {
+     "id": "lamp",
+     "name_en": "Floor / table lamp",
+     "name_ar": "أباجورة",
+     "types": [
+      "table_lamp",
+      "floor_lamp"
+     ],
+     "min": 2,
+     "tier": "core"
+    },
+    {
+     "id": "console",
+     "name_en": "Console / sideboard",
+     "name_ar": "كونسول / بوفيه",
+     "types": [
+      "console",
+      "sideboard",
+      "credenza"
+     ],
+     "min": 1,
+     "tier": "complete"
+    },
+    {
+     "id": "pouf",
+     "name_en": "Pouf / ottoman",
+     "name_ar": "بوف",
+     "types": [
+      "pouf",
+      "ottoman",
+      "footstool"
+     ],
+     "min": 1,
+     "tier": "complete"
+    },
+    {
+     "id": "shelving",
+     "name_en": "Shelving / bookcase",
+     "name_ar": "مكتبة / رفوف",
+     "types": [
+      "bookcase",
+      "shelving",
+      "wall_shelf",
+      "display_cabinet"
+     ],
+     "min": 1,
+     "tier": "complete"
+    },
+    {
+     "id": "cushion",
+     "name_en": "Throw cushions",
+     "name_ar": "خداديات",
+     "types": [
+      "throw_cushion",
+      "cushion"
+     ],
+     "min": 2,
+     "tier": "complete"
+    },
+    {
+     "id": "throw",
+     "name_en": "Throw",
+     "name_ar": "شال كنبة",
+     "types": [
+      "throw"
+     ],
+     "min": 1,
+     "tier": "complete"
+    },
+    {
+     "id": "wall_light",
+     "name_en": "Wall light",
+     "name_ar": "أبليك",
+     "types": [
+      "wall_light",
+      "wall_sconce",
+      "sconce",
+      "wall_lamp"
+     ],
+     "min": 1,
+     "tier": "complete"
+    },
+    {
+     "id": "wall_art",
+     "name_en": "Wall art",
+     "name_ar": "لوحات",
+     "types": [
+      "wall_art",
+      "art"
+     ],
+     "min": 2,
+     "tier": "finish"
+    },
+    {
+     "id": "mirror",
+     "name_en": "Mirror",
+     "name_ar": "مراية",
+     "types": [
+      "mirror"
+     ],
+     "min": 1,
+     "tier": "finish"
+    },
+    {
+     "id": "greenery",
+     "name_en": "Vase / plant",
+     "name_ar": "فازة / نبات",
+     "types": [
+      "vase",
+      "plant",
+      "planter"
+     ],
+     "min": 2,
+     "tier": "finish"
+    },
+    {
+     "id": "decor",
+     "name_en": "Decor objects",
+     "name_ar": "قطع ديكور",
+     "types": [
+      "sculpture",
+      "decor_object",
+      "bowl",
+      "books",
+      "candle_holder",
+      "candleholder",
+      "candles",
+      "lantern",
+      "tray",
+      "clock",
+      "lidded_jar",
+      "photo_frame",
+      "decorative_plate",
+      "pitcher"
+     ],
+     "min": 3,
+     "tier": "finish"
+    }
+   ]
+  },
+  "majlis": {
+   "name_ar": "مجلس",
+   "categories": [
+    {
+     "id": "seating",
+     "name_en": "Majlis seating / sofa",
+     "name_ar": "جلسة مجلس / كنب",
+     "types": [
+      "majlis_seating",
+      "sofa",
+      "banquette",
+      "daybed"
+     ],
+     "min": 2,
+     "tier": "core"
+    },
+    {
+     "id": "cushions",
+     "name_en": "Back and floor cushions",
+     "name_ar": "مساند ومراتب أرضية",
+     "types": [
+      "floor_cushion",
+      "throw_cushion",
+      "cushion"
+     ],
+     "min": 2,
+     "tier": "core"
+    },
+    {
+     "id": "serving_table",
+     "name_en": "Serving tables",
+     "name_ar": "طاولات تقديم",
+     "types": [
+      "coffee_table",
+      "side_table",
+      "tray_table",
+      "serving_trolley"
+     ],
+     "min": 3,
+     "tier": "core"
+    },
+    {
+     "id": "rug",
+     "name_en": "Rug",
+     "name_ar": "سجادة",
+     "types": [
+      "rug"
+     ],
+     "min": 2,
+     "tier": "core"
+    },
+    {
+     "id": "curtain",
+     "name_en": "Curtains",
+     "name_ar": "ستائر",
+     "types": [
+      "curtain",
+      "blind"
+     ],
+     "min": 1,
+     "tier": "core"
+    },
+    {
+     "id": "ceiling_light",
+     "name_en": "Ceiling light",
+     "name_ar": "إضاءة سقف",
+     "types": [
+      "pendant",
+      "chandelier",
+      "ceiling_light",
+      "downlight",
+      "track_light"
+     ],
+     "min": 2,
+     "tier": "core"
+    },
+    {
+     "id": "incense",
+     "name_en": "Incense burner (mabkhara)",
+     "name_ar": "مبخرة",
+     "types": [
+      "incense_burner"
+     ],
+     "min": 1,
+     "tier": "complete"
+    },
+    {
+     "id": "coffee_service",
+     "name_en": "Arabic coffee / tea service",
+     "name_ar": "دلة وطقم ضيافة",
+     "types": [
+      "coffee_pot",
+      "carafe",
+      "tableware",
+      "tray"
+     ],
+     "min": 2,
+     "tier": "complete"
+    },
+    {
+     "id": "wall_light",
+     "name_en": "Wall light",
+     "name_ar": "أبليك",
+     "types": [
+      "wall_light",
+      "wall_sconce",
+      "sconce",
+      "wall_lamp"
+     ],
+     "min": 1,
+     "tier": "complete"
+    },
+    {
+     "id": "storage",
+     "name_en": "Display / storage",
+     "name_ar": "عرض وتخزين",
+     "types": [
+      "display_cabinet",
+      "console",
+      "sideboard",
+      "credenza",
+      "wall_shelf"
+     ],
+     "min": 1,
+     "tier": "complete"
+    },
+    {
+     "id": "lamp",
+     "name_en": "Lantern / lamp",
+     "name_ar": "فانوس / أباجورة",
+     "types": [
+      "lantern",
+      "floor_lamp",
+      "table_lamp"
+     ],
+     "min": 1,
+     "tier": "complete"
+    },
+    {
+     "id": "armchair",
+     "name_en": "Armchair",
+     "name_ar": "كرسي فوتيه",
+     "types": [
+      "armchair"
+     ],
+     "min": 1,
+     "tier": "complete"
+    },
+    {
+     "id": "wall_art",
+     "name_en": "Wall art",
+     "name_ar": "لوحات",
+     "types": [
+      "wall_art",
+      "art"
+     ],
+     "min": 2,
+     "tier": "finish"
+    },
+    {
+     "id": "mirror",
+     "name_en": "Mirror",
+     "name_ar": "مراية",
+     "types": [
+      "mirror"
+     ],
+     "min": 1,
+     "tier": "finish"
+    },
+    {
+     "id": "greenery",
+     "name_en": "Vase / plant",
+     "name_ar": "فازة / نبات",
+     "types": [
+      "vase",
+      "plant",
+      "planter"
+     ],
+     "min": 1,
+     "tier": "finish"
+    },
+    {
+     "id": "decor",
+     "name_en": "Decor objects",
+     "name_ar": "قطع ديكور",
+     "types": [
+      "sculpture",
+      "decor_object",
+      "bowl",
+      "books",
+      "candle_holder",
+      "candleholder",
+      "candles",
+      "lantern",
+      "tray",
+      "clock",
+      "lidded_jar",
+      "photo_frame",
+      "decorative_plate",
+      "pitcher"
+     ],
+     "min": 2,
+     "tier": "finish"
+    },
+    {
+     "id": "joinery",
+     "name_en": "Wall panels / mouldings",
+     "name_ar": "تجاليد وبراويز",
+     "types": [
+      "wall_panel",
+      "wainscot",
+      "cornice",
+      "pilaster",
+      "ceiling_medallion",
+      "room_divider",
+      "joinery"
+     ],
+     "min": 1,
+     "tier": "finish"
+    }
+   ]
+  },
+  "master_bedroom": {
+   "name_ar": "نوم رئيسية",
+   "categories": [
+    {
+     "id": "bed",
+     "name_en": "Bed",
+     "name_ar": "سرير",
+     "types": [
+      "bed",
+      "bed_canopy"
+     ],
+     "min": 2,
+     "tier": "core"
+    },
+    {
+     "id": "nightstand",
+     "name_en": "Nightstand",
+     "name_ar": "كومودينو",
+     "types": [
+      "nightstand",
+      "wall_nightstand"
+     ],
+     "min": 2,
+     "tier": "core"
+    },
+    {
+     "id": "wardrobe",
+     "name_en": "Wardrobe",
+     "name_ar": "دولاب",
+     "types": [
+      "wardrobe"
+     ],
+     "min": 1,
+     "tier": "core"
+    },
+    {
+     "id": "rug",
+     "name_en": "Rug",
+     "name_ar": "سجادة",
+     "types": [
+      "rug"
+     ],
+     "min": 1,
+     "tier": "core"
+    },
+    {
+     "id": "curtain",
+     "name_en": "Curtains",
+     "name_ar": "ستائر",
+     "types": [
+      "curtain",
+      "blind"
+     ],
+     "min": 1,
+     "tier": "core"
+    },
+    {
+     "id": "bedside_light",
+     "name_en": "Bedside light",
+     "name_ar": "إضاءة جانب السرير",
+     "types": [
+      "table_lamp",
+      "wall_light",
+      "wall_sconce",
+      "sconce",
+      "wall_lamp"
+     ],
+     "min": 2,
+     "tier": "core"
+    },
+    {
+     "id": "ceiling_light",
+     "name_en": "Ceiling light",
+     "name_ar": "إضاءة سقف",
+     "types": [
+      "pendant",
+      "chandelier",
+      "ceiling_light",
+      "downlight",
+      "track_light"
+     ],
+     "min": 1,
+     "tier": "core"
+    },
+    {
+     "id": "dresser",
+     "name_en": "Dresser / dressing table",
+     "name_ar": "تسريحة / شوفونيرة",
+     "types": [
+      "dresser",
+      "dressing_table"
+     ],
+     "min": 1,
+     "tier": "complete"
+    },
+    {
+     "id": "bench",
+     "name_en": "Bench / ottoman",
+     "name_ar": "بنش / بوف",
+     "types": [
+      "bench",
+      "ottoman",
+      "pouf",
+      "blanket_chest",
+      "footstool"
+     ],
+     "min": 1,
+     "tier": "complete"
+    },
+    {
+     "id": "chair",
+     "name_en": "Armchair / chaise",
+     "name_ar": "فوتيه / شيزلونج",
+     "types": [
+      "armchair",
+      "chaise_longue",
+      "chair"
+     ],
+     "min": 1,
+     "tier": "complete"
+    },
+    {
+     "id": "mirror",
+     "name_en": "Mirror",
+     "name_ar": "مراية",
+     "types": [
+      "mirror"
+     ],
+     "min": 1,
+     "tier": "complete"
+    },
+    {
+     "id": "textiles",
+     "name_en": "Throws and cushions",
+     "name_ar": "شالات وخداديات",
+     "types": [
+      "throw",
+      "throw_cushion"
+     ],
+     "min": 2,
+     "tier": "complete"
+    },
+    {
+     "id": "wall_art",
+     "name_en": "Wall art",
+     "name_ar": "لوحات",
+     "types": [
+      "wall_art",
+      "art"
+     ],
+     "min": 2,
+     "tier": "finish"
+    },
+    {
+     "id": "greenery",
+     "name_en": "Vase / plant",
+     "name_ar": "فازة / نبات",
+     "types": [
+      "vase",
+      "plant",
+      "planter"
+     ],
+     "min": 1,
+     "tier": "finish"
+    },
+    {
+     "id": "decor",
+     "name_en": "Decor objects",
+     "name_ar": "قطع ديكور",
+     "types": [
+      "sculpture",
+      "decor_object",
+      "bowl",
+      "books",
+      "candle_holder",
+      "candleholder",
+      "candles",
+      "lantern",
+      "tray",
+      "clock",
+      "lidded_jar",
+      "photo_frame",
+      "decorative_plate",
+      "pitcher",
+      "jewellery_box"
+     ],
+     "min": 2,
+     "tier": "finish"
+    }
+   ]
+  },
+  "children_bedroom": {
+   "name_ar": "أوضة أطفال",
+   "categories": [
+    {
+     "id": "bed",
+     "name_en": "Bed / cot",
+     "name_ar": "سرير / سرير بيبي",
+     "types": [
+      "bed",
+      "cot"
+     ],
+     "min": 2,
+     "tier": "core"
+    },
+    {
+     "id": "storage",
+     "name_en": "Clothes and toy storage",
+     "name_ar": "تخزين هدوم ولعب",
+     "types": [
+      "dresser",
+      "wardrobe",
+      "storage_unit",
+      "storage_cabinet",
+      "shelving",
+      "bookcase",
+      "clothes_rail"
+     ],
+     "min": 2,
+     "tier": "core"
+    },
+    {
+     "id": "desk",
+     "name_en": "Desk / play table",
+     "name_ar": "مكتب / ترابيزة لعب",
+     "types": [
+      "desk",
+      "play_table",
+      "wall_desk"
+     ],
+     "min": 1,
+     "tier": "core"
+    },
+    {
+     "id": "seat",
+     "name_en": "Kids seating",
+     "name_ar": "كراسي أطفال",
+     "types": [
+      "kids_chair",
+      "kids_armchair",
+      "chair",
+      "stool",
+      "pouf"
+     ],
+     "min": 1,
+     "tier": "core"
+    },
+    {
+     "id": "rug",
+     "name_en": "Rug",
+     "name_ar": "سجادة",
+     "types": [
+      "rug"
+     ],
+     "min": 1,
+     "tier": "core"
+    },
+    {
+     "id": "curtain",
+     "name_en": "Curtains / blinds",
+     "name_ar": "ستائر",
+     "types": [
+      "curtain",
+      "blind"
+     ],
+     "min": 1,
+     "tier": "core"
+    },
+    {
+     "id": "ceiling_light",
+     "name_en": "Ceiling light",
+     "name_ar": "إضاءة سقف",
+     "types": [
+      "pendant",
+      "chandelier",
+      "ceiling_light",
+      "downlight",
+      "track_light"
+     ],
+     "min": 1,
+     "tier": "core"
+    },
+    {
+     "id": "lamp",
+     "name_en": "Table / floor lamp",
+     "name_ar": "أباجورة",
+     "types": [
+      "table_lamp",
+      "floor_lamp"
+     ],
+     "min": 1,
+     "tier": "core"
+    },
+    {
+     "id": "nightstand",
+     "name_en": "Nightstand",
+     "name_ar": "كومودينو",
+     "types": [
+      "nightstand",
+      "wall_nightstand"
+     ],
+     "min": 1,
+     "tier": "complete"
+    },
+    {
+     "id": "baskets",
+     "name_en": "Baskets / toy boxes",
+     "name_ar": "سلال وصناديق لعب",
+     "types": [
+      "basket",
+      "toy"
+     ],
+     "min": 2,
+     "tier": "complete"
+    },
+    {
+     "id": "wall_shelf",
+     "name_en": "Wall shelf",
+     "name_ar": "رف حائط",
+     "types": [
+      "wall_shelf",
+      "pegboard",
+      "pinboard"
+     ],
+     "min": 1,
+     "tier": "complete"
+    },
+    {
+     "id": "play",
+     "name_en": "Play items",
+     "name_ar": "ألعاب",
+     "types": [
+      "play_tent",
+      "toy",
+      "hanging_chair"
+     ],
+     "min": 1,
+     "tier": "complete"
+    },
+    {
+     "id": "wall_art",
+     "name_en": "Wall art",
+     "name_ar": "لوحات",
+     "types": [
+      "wall_art",
+      "art",
+      "growth_chart"
+     ],
+     "min": 2,
+     "tier": "finish"
+    },
+    {
+     "id": "textiles",
+     "name_en": "Cushions / throws",
+     "name_ar": "خداديات وشالات",
+     "types": [
+      "throw_cushion",
+      "throw",
+      "cushion"
+     ],
+     "min": 1,
+     "tier": "finish"
+    }
+   ]
+  },
+  "dining": {
+   "name_ar": "سفرة",
+   "categories": [
+    {
+     "id": "table",
+     "name_en": "Dining table",
+     "name_ar": "ترابيزة سفرة",
+     "types": [
+      "dining_table"
+     ],
+     "min": 2,
+     "tier": "core"
+    },
+    {
+     "id": "chair",
+     "name_en": "Dining chair",
+     "name_ar": "كرسي سفرة",
+     "types": [
+      "dining_chair",
+      "chair"
+     ],
+     "min": 2,
+     "tier": "core"
+    },
+    {
+     "id": "pendant",
+     "name_en": "Pendant / chandelier",
+     "name_ar": "نجفة / معلقة",
+     "types": [
+      "pendant",
+      "chandelier"
+     ],
+     "min": 2,
+     "tier": "core"
+    },
+    {
+     "id": "rug",
+     "name_en": "Rug",
+     "name_ar": "سجادة",
+     "types": [
+      "rug"
+     ],
+     "min": 1,
+     "tier": "core"
+    },
+    {
+     "id": "sideboard",
+     "name_en": "Sideboard / display",
+     "name_ar": "بوفيه / فاترينة",
+     "types": [
+      "sideboard",
+      "credenza",
+      "console",
+      "display_cabinet"
+     ],
+     "min": 1,
+     "tier": "core"
+    },
+    {
+     "id": "curtain",
+     "name_en": "Curtains",
+     "name_ar": "ستائر",
+     "types": [
+      "curtain",
+      "blind"
+     ],
+     "min": 1,
+     "tier": "core"
+    },
+    {
+     "id": "serving",
+     "name_en": "Serving trolley",
+     "name_ar": "ترولي تقديم",
+     "types": [
+      "serving_trolley",
+      "trolley"
+     ],
+     "min": 1,
+     "tier": "complete"
+    },
+    {
+     "id": "tableware",
+     "name_en": "Table setting",
+     "name_ar": "أدوات سفرة",
+     "types": [
+      "tableware",
+      "placemat",
+      "table_runner",
+      "serving_board",
+      "pitcher",
+      "carafe",
+      "bowl"
+     ],
+     "min": 3,
+     "tier": "complete"
+    },
+    {
+     "id": "wall_light",
+     "name_en": "Wall light",
+     "name_ar": "أبليك",
+     "types": [
+      "wall_light",
+      "wall_sconce",
+      "sconce",
+      "wall_lamp"
+     ],
+     "min": 1,
+     "tier": "complete"
+    },
+    {
+     "id": "mirror",
+     "name_en": "Mirror",
+     "name_ar": "مراية",
+     "types": [
+      "mirror"
+     ],
+     "min": 1,
+     "tier": "complete"
+    },
+    {
+     "id": "wall_art",
+     "name_en": "Wall art",
+     "name_ar": "لوحات",
+     "types": [
+      "wall_art",
+      "art"
+     ],
+     "min": 2,
+     "tier": "finish"
+    },
+    {
+     "id": "greenery",
+     "name_en": "Vase / plant",
+     "name_ar": "فازة / نبات",
+     "types": [
+      "vase",
+      "plant",
+      "planter"
+     ],
+     "min": 2,
+     "tier": "finish"
+    },
+    {
+     "id": "candles",
+     "name_en": "Candles / lanterns",
+     "name_ar": "شموع وفوانيس",
+     "types": [
+      "candle_holder",
+      "candleholder",
+      "candles",
+      "lantern"
+     ],
+     "min": 1,
+     "tier": "finish"
+    }
+   ]
+  },
+  "home_office": {
+   "name_ar": "مكتب منزلي",
+   "categories": [
+    {
+     "id": "desk",
+     "name_en": "Desk",
+     "name_ar": "مكتب",
+     "types": [
+      "desk",
+      "wall_desk",
+      "secretary"
+     ],
+     "min": 2,
+     "tier": "core"
+    },
+    {
+     "id": "chair",
+     "name_en": "Office chair",
+     "name_ar": "كرسي مكتب",
+     "types": [
+      "office_chair"
+     ],
+     "min": 2,
+     "tier": "core"
+    },
+    {
+     "id": "storage",
+     "name_en": "Storage / bookcase",
+     "name_ar": "تخزين / مكتبة",
+     "types": [
+      "bookcase",
+      "shelving",
+      "wall_shelf",
+      "storage_cabinet",
+      "drawer_pedestal",
+      "cabinet"
+     ],
+     "min": 2,
+     "tier": "core"
+    },
+    {
+     "id": "lamp",
+     "name_en": "Desk / floor lamp",
+     "name_ar": "أباجورة مكتب",
+     "types": [
+      "table_lamp",
+      "floor_lamp"
+     ],
+     "min": 1,
+     "tier": "core"
+    },
+    {
+     "id": "ceiling_light",
+     "name_en": "Ceiling light",
+     "name_ar": "إضاءة سقف",
+     "types": [
+      "pendant",
+      "chandelier",
+      "ceiling_light",
+      "downlight",
+      "track_light"
+     ],
+     "min": 1,
+     "tier": "core"
+    },
+    {
+     "id": "curtain",
+     "name_en": "Curtains / blinds",
+     "name_ar": "ستائر",
+     "types": [
+      "curtain",
+      "blind"
+     ],
+     "min": 1,
+     "tier": "core"
+    },
+    {
+     "id": "rug",
+     "name_en": "Rug",
+     "name_ar": "سجادة",
+     "types": [
+      "rug"
+     ],
+     "min": 1,
+     "tier": "complete"
+    },
+    {
+     "id": "armchair",
+     "name_en": "Reading chair",
+     "name_ar": "كرسي قراءة",
+     "types": [
+      "armchair",
+      "chair"
+     ],
+     "min": 1,
+     "tier": "complete"
+    },
+    {
+     "id": "accessories",
+     "name_en": "Desk accessories",
+     "name_ar": "إكسسوارات مكتب",
+     "types": [
+      "desk_pad",
+      "desk_set",
+      "magazine_files",
+      "bookends",
+      "books",
+      "pinboard",
+      "pegboard"
+     ],
+     "min": 3,
+     "tier": "complete"
+    },
+    {
+     "id": "side_table",
+     "name_en": "Side table",
+     "name_ar": "طاولة جانبية",
+     "types": [
+      "side_table"
+     ],
+     "min": 1,
+     "tier": "complete"
+    },
+    {
+     "id": "wall_art",
+     "name_en": "Wall art",
+     "name_ar": "لوحات",
+     "types": [
+      "wall_art",
+      "art"
+     ],
+     "min": 1,
+     "tier": "finish"
+    },
+    {
+     "id": "greenery",
+     "name_en": "Plant",
+     "name_ar": "نبات",
+     "types": [
+      "vase",
+      "plant",
+      "planter"
+     ],
+     "min": 1,
+     "tier": "finish"
+    },
+    {
+     "id": "decor",
+     "name_en": "Clock / decor",
+     "name_ar": "ساعة / ديكور",
+     "types": [
+      "sculpture",
+      "decor_object",
+      "bowl",
+      "books",
+      "candle_holder",
+      "candleholder",
+      "candles",
+      "lantern",
+      "tray",
+      "clock",
+      "lidded_jar",
+      "photo_frame",
+      "decorative_plate",
+      "pitcher"
+     ],
+     "min": 1,
+     "tier": "finish"
+    }
+   ]
+  },
+  "entrance": {
+   "name_ar": "مدخل",
+   "categories": [
+    {
+     "id": "console",
+     "name_en": "Console / foyer table",
+     "name_ar": "كونسول مدخل",
+     "types": [
+      "console",
+      "foyer_table",
+      "wall_console"
+     ],
+     "min": 2,
+     "tier": "core"
+    },
+    {
+     "id": "mirror",
+     "name_en": "Mirror",
+     "name_ar": "مراية",
+     "types": [
+      "mirror"
+     ],
+     "min": 2,
+     "tier": "core"
+    },
+    {
+     "id": "shoe",
+     "name_en": "Shoe storage",
+     "name_ar": "جزامة",
+     "types": [
+      "shoe_cabinet",
+      "hall_tree",
+      "storage_cabinet"
+     ],
+     "min": 1,
+     "tier": "core"
+    },
+    {
+     "id": "coat",
+     "name_en": "Coat hooks / stand",
+     "name_ar": "شماعة",
+     "types": [
+      "coat_hook",
+      "coat_stand",
+      "hall_tree"
+     ],
+     "min": 1,
+     "tier": "core"
+    },
+    {
+     "id": "ceiling_light",
+     "name_en": "Ceiling light",
+     "name_ar": "إضاءة سقف",
+     "types": [
+      "pendant",
+      "chandelier",
+      "ceiling_light",
+      "downlight",
+      "track_light"
+     ],
+     "min": 1,
+     "tier": "core"
+    },
+    {
+     "id": "door",
+     "name_en": "Doors",
+     "name_ar": "أبواب",
+     "types": [
+      "door"
+     ],
+     "min": 2,
+     "tier": "core"
+    },
+    {
+     "id": "bench",
+     "name_en": "Bench / stool",
+     "name_ar": "بنش / مقعد",
+     "types": [
+      "bench",
+      "stool",
+      "pouf"
+     ],
+     "min": 1,
+     "tier": "complete"
+    },
+    {
+     "id": "rug",
+     "name_en": "Rug / runner",
+     "name_ar": "سجادة / ممشى",
+     "types": [
+      "rug"
+     ],
+     "min": 1,
+     "tier": "complete"
+    },
+    {
+     "id": "wall_light",
+     "name_en": "Wall light",
+     "name_ar": "أبليك",
+     "types": [
+      "wall_light",
+      "wall_sconce",
+      "sconce",
+      "wall_lamp"
+     ],
+     "min": 1,
+     "tier": "complete"
+    },
+    {
+     "id": "lamp",
+     "name_en": "Table lamp",
+     "name_ar": "أباجورة",
+     "types": [
+      "table_lamp"
+     ],
+     "min": 1,
+     "tier": "complete"
+    },
+    {
+     "id": "drop",
+     "name_en": "Key tray / umbrella stand",
+     "name_ar": "صينية مفاتيح / حامل شماسي",
+     "types": [
+      "umbrella_stand",
+      "tray",
+      "bowl"
+     ],
+     "min": 1,
+     "tier": "complete"
+    },
+    {
+     "id": "wall_art",
+     "name_en": "Wall art",
+     "name_ar": "لوحات",
+     "types": [
+      "wall_art",
+      "art"
+     ],
+     "min": 1,
+     "tier": "finish"
+    },
+    {
+     "id": "greenery",
+     "name_en": "Vase / plant",
+     "name_ar": "فازة / نبات",
+     "types": [
+      "vase",
+      "plant",
+      "planter"
+     ],
+     "min": 1,
+     "tier": "finish"
+    },
+    {
+     "id": "decor",
+     "name_en": "Decor objects",
+     "name_ar": "قطع ديكور",
+     "types": [
+      "sculpture",
+      "decor_object",
+      "bowl",
+      "books",
+      "candle_holder",
+      "candleholder",
+      "candles",
+      "lantern",
+      "tray",
+      "clock",
+      "lidded_jar",
+      "photo_frame",
+      "decorative_plate",
+      "pitcher"
+     ],
+     "min": 2,
+     "tier": "finish"
+    },
+    {
+     "id": "joinery",
+     "name_en": "Wall panels / mouldings",
+     "name_ar": "تجاليد وبراويز",
+     "types": [
+      "wall_panel",
+      "wainscot",
+      "pilaster",
+      "cornice",
+      "niche",
+      "skirting",
+      "ceiling_medallion"
+     ],
+     "min": 1,
+     "tier": "finish"
+    }
+   ]
+  },
+  "bathroom": {
+   "name_ar": "حمام",
+   "categories": [
+    {
+     "id": "wc",
+     "name_en": "WC",
+     "name_ar": "مرحاض",
+     "types": [
+      "wc_wall_hung",
+      "wc_floor",
+      "wc_close_coupled"
+     ],
+     "min": 1,
+     "tier": "core"
+    },
+    {
+     "id": "shattaf",
+     "name_en": "Shattaf",
+     "name_ar": "شطاف",
+     "types": [
+      "shattaf"
+     ],
+     "min": 1,
+     "tier": "core"
+    },
+    {
+     "id": "basin",
+     "name_en": "Basin / washstand",
+     "name_ar": "مغسلة",
+     "types": [
+      "basin",
+      "basin_counter",
+      "washstand"
+     ],
+     "min": 1,
+     "tier": "core"
+    },
+    {
+     "id": "vanity",
+     "name_en": "Vanity unit",
+     "name_ar": "وحدة مغسلة",
+     "types": [
+      "vanity",
+      "washstand",
+      "basin_counter"
+     ],
+     "min": 1,
+     "tier": "core"
+    },
+    {
+     "id": "basin_mixer",
+     "name_en": "Basin mixer",
+     "name_ar": "خلاط مغسلة",
+     "types": [
+      "basin_mixer",
+      "mixer_basin"
+     ],
+     "min": 1,
+     "tier": "core"
+    },
+    {
+     "id": "shower",
+     "name_en": "Shower set",
+     "name_ar": "طقم دش",
+     "types": [
+      "shower_system",
+      "shower_head"
+     ],
+     "min": 1,
+     "tier": "core"
+    },
+    {
+     "id": "enclosure",
+     "name_en": "Shower screen / enclosure",
+     "name_ar": "حاجز / كابينة دش",
+     "types": [
+      "shower_screen",
+      "shower_enclosure",
+      "shower_door"
+     ],
+     "min": 1,
+     "tier": "core"
+    },
+    {
+     "id": "tray_drain",
+     "name_en": "Shower tray / drain",
+     "name_ar": "قاعدة / صرف دش",
+     "types": [
+      "shower_tray",
+      "floor_drain"
+     ],
+     "min": 1,
+     "tier": "core"
+    },
+    {
+     "id": "mirror",
+     "name_en": "Mirror",
+     "name_ar": "مراية",
+     "types": [
+      "mirror",
+      "mirror_cabinet"
+     ],
+     "min": 1,
+     "tier": "core"
+    },
+    {
+     "id": "lighting",
+     "name_en": "Lighting",
+     "name_ar": "إضاءة",
+     "types": [
+      "downlight",
+      "ceiling_light",
+      "pendant",
+      "wall_light",
+      "wall_sconce",
+      "sconce",
+      "wall_lamp"
+     ],
+     "min": 2,
+     "tier": "core"
+    },
+    {
+     "id": "bath",
+     "name_en": "Bath",
+     "name_ar": "بانيو",
+     "types": [
+      "bath"
+     ],
+     "min": 1,
+     "tier": "complete"
+    },
+    {
+     "id": "bath_mixer",
+     "name_en": "Bath mixer / filler",
+     "name_ar": "خلاط بانيو",
+     "types": [
+      "bath_filler",
+      "mixer_bath"
+     ],
+     "min": 1,
+     "tier": "complete"
+    },
+    {
+     "id": "towel_holder",
+     "name_en": "Towel bar / ring / warmer",
+     "name_ar": "حامل فوط",
+     "types": [
+      "towel_bar",
+      "towel_ring",
+      "towel_radiator",
+      "towel_ladder"
+     ],
+     "min": 1,
+     "tier": "complete"
+    },
+    {
+     "id": "roll_holder",
+     "name_en": "Roll holder",
+     "name_ar": "حامل مناديل",
+     "types": [
+      "roll_holder"
+     ],
+     "min": 1,
+     "tier": "complete"
+    },
+    {
+     "id": "hooks",
+     "name_en": "Robe hooks",
+     "name_ar": "علاقات",
+     "types": [
+      "robe_hooks"
+     ],
+     "min": 1,
+     "tier": "complete"
+    },
+    {
+     "id": "storage",
+     "name_en": "Bathroom storage",
+     "name_ar": "تخزين حمام",
+     "types": [
+      "bath_column",
+      "cabinet",
+      "shelf",
+      "wall_shelf",
+      "mirror_cabinet"
+     ],
+     "min": 1,
+     "tier": "complete"
+    },
+    {
+     "id": "laundry",
+     "name_en": "Laundry basket",
+     "name_ar": "سلة غسيل",
+     "types": [
+      "hamper",
+      "laundry_basket"
+     ],
+     "min": 1,
+     "tier": "complete"
+    },
+    {
+     "id": "towels",
+     "name_en": "Towels",
+     "name_ar": "فوط",
+     "types": [
+      "towels"
+     ],
+     "min": 1,
+     "tier": "finish"
+    },
+    {
+     "id": "bath_mat",
+     "name_en": "Bath mat",
+     "name_ar": "دواسة",
+     "types": [
+      "bath_mat"
+     ],
+     "min": 1,
+     "tier": "finish"
+    },
+    {
+     "id": "accessories",
+     "name_en": "Vanity accessories",
+     "name_ar": "إكسسوارات مغسلة",
+     "types": [
+      "vanity_set",
+      "tumbler_holder"
+     ],
+     "min": 1,
+     "tier": "finish"
+    },
+    {
+     "id": "niche",
+     "name_en": "Shower niche",
+     "name_ar": "تجويف دش",
+     "types": [
+      "niche"
+     ],
+     "min": 1,
+     "tier": "finish"
+    },
+    {
+     "id": "stool",
+     "name_en": "Stool / caddy / bench",
+     "name_ar": "مقعد / حامل بانيو",
+     "types": [
+      "stool",
+      "bath_caddy",
+      "shower_bench"
+     ],
+     "min": 1,
+     "tier": "finish"
+    }
+   ]
+  }
+ }
+}

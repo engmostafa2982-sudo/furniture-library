@@ -21,11 +21,24 @@ python3 tools/build_item.py catalogue/specs/<batch>.json <CODE>       # all deli
 python3 tools/qa_check.py catalogue/specs/<batch>.json <CODE>         # acceptance check
 python3 tools/slot_map.py out.png <blend>...                          # slot review sheet
 python3 tools/render_room.py <layout.json> out.png [samples] [res]    # room render
-python3 -I tools/make_catalogue.py catalogue/specs/*.json             # catalogue
+python3 -I tools/make_catalogue.py catalogue/specs/*.json             # catalogue (also runs tools/coverage.py)
 python3 -I tools/make_licences.py .                                   # licence register
 SUPABASE_URL=.. SUPABASE_KEY=.. python3 -I tools/upload_supabase.py . <batch> <manifest.json> catalogue/specs/<batch spec>.json
 python3 -I tools/make_viewer.py .                                     # index.html (run after every batch)
 ```
+
+## Coverage and batch planning
+
+Batches are chosen from data, not ad hoc:
+
+* `catalogue/room_kits.json` is the required kit for each room (128 categories over 8 rooms). It sets:
+  * a minimum number of distinct items per style for each category;
+  * a tier for each category: core, complete or finish;
+  * estimated market weights for rooms and styles. Edit them there.
+* `tools/coverage.py` scores every style x room cell against its kit and plans the next six 40-item batches.
+  * It runs automatically at the end of `tools/make_catalogue.py`.
+  * It writes `catalogue/COVERAGE.md`, `catalogue/coverage.json` and `coverage.html` (linked from the catalogue page).
+* Each new batch takes batch 1 of the current plan, unless the client asks for something else.
 
 ## Batches
 

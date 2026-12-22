@@ -83,3 +83,7 @@ with open(os.path.join(ROOT, "catalogue", "materials.csv"), "w", newline="", enc
     flatm = [{**r, "texture_files": "|".join(r["texture_files"]), "applies_to": "|".join(r["applies_to"])} for r in mrows]
     w = csv.DictWriter(fh, fieldnames=list(flatm[0])); w.writeheader(); w.writerows(flatm)
 print(f"{len(rows)} items, {len(mrows)} materials;", {s: sum(r['status'] == s for r in rows) for s in ('approved', 'needs_review', 'rejected')})
+
+# coverage matrix and batch plan against catalogue/room_kits.json (catalogue/COVERAGE.md, coverage.html)
+import subprocess
+subprocess.run([sys.executable, "-I", os.path.join(ROOT, "tools", "coverage.py"), ROOT], check=True)
