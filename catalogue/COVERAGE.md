@@ -1,6 +1,6 @@
 # Library coverage against the room kits
 
-Generated 2026-12-22 by `tools/coverage.py` from `catalogue/items.json` (689 items, rejected excluded) and the required kits in `catalogue/room_kits.json`. Updated automatically by `tools/make_catalogue.py` after every batch.
+Generated 2026-12-23 by `tools/coverage.py` from `catalogue/items.json` (689 items, rejected excluded) and the required kits in `catalogue/room_kits.json`. Updated automatically by `tools/make_catalogue.py` after every batch.
 
 How it is scored:
 * Each room has a required kit of categories. Each category has a minimum number of distinct items per style.

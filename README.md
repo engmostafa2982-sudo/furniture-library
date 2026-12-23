@@ -50,6 +50,17 @@ Batches are chosen from data, not ad hoc:
   * An added style always goes after the existing ones, so an item's primary style never changes.
   * New batches get their tags reviewed as part of the batch review. Until then they use the spec rooms plus the rules.
 
+## Style guide
+
+* `catalogue/style_guide.json` holds the design rules for each style. `catalogue/STYLE_GUIDE.md` (Arabic and English) is generated from it.
+  * Each style has an intent, colours, and core, accent and avoid materials (by material code).
+  * It also lists forms, things the style never uses, the boundary with neighbouring styles, and reference pieces.
+* `tools/style_check.py` runs with `make_catalogue.py`. It checks every item part by part.
+  * A piece suits a style if every part has a finish option that the style does not avoid.
+  * It writes `catalogue/style_check.json`, including which finish to use for each part in each style the piece is tagged with.
+* Every new piece is designed and reviewed against its primary style in the guide.
+* `tools/make_style_boards.py` draws `reports/styles/<style>.png`.
+
 ## Batches
 
 * Batch 01: living room, modern (10 items). Report: `reports/batch_01/REPORT.md`

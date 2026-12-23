@@ -1,0 +1,712 @@
+{
+ "_about": {
+  "en": "The design rules for each style. Every new piece is checked against its primary style: materials from 'core' or 'accent', none from 'avoid', and the forms listed. tools/style_check.py flags pieces that break the material rules. Edit here; catalogue/STYLE_GUIDE.md is generated from this file.",
+  "ar": "قواعد التصميم لكل ستايل. أي قطعة جديدة بتتقاس على ستايلها الأساسي: خاماتها من الأساسي أو اللمسات، ومفيش خامة من الممنوع، وأشكالها من المذكورة. الأداة tools/style_check.py بتعلّم على أي قطعة بتكسر قواعد الخامات."
+ },
+ "rules": {
+  "accent_share": "Accent materials may cover at most about a quarter of a piece's visible surface; core materials carry the rest.",
+  "one_statement": "At most one statement element per piece (an arch, a fretwork panel, tufting, a carved leg): pieces read as designed, not decorated.",
+  "secondary_styles": "A piece may also be tagged with other styles only if it breaks none of their 'avoid' rules.",
+  "saudi_context": "Seating and tables are sized for Saudi rooms: majlis seating runs long (2.4 m and more per unit) and low; dining for 6 to 10; large wardrobes (2.4 m) are standard in master bedrooms.",
+  "finishes": "Where a part offers several finishes, a piece suits a style if every part has at least one finish the style allows. catalogue/style_check.json records which finish to use for each style."
+ },
+ "styles": {
+  "modern": {
+   "name_en": "Modern",
+   "name_ar": "مودرن",
+   "intent_en": "Architectural and calm. Straight lines, flat planes and strong contrast between dark and light. Nothing curved unless it is a full geometric circle.",
+   "intent_ar": "معماري وهادي. خطوط مستقيمة وأسطح مسطحة وتباين واضح بين الغامق والفاتح. مفيش انحناءات إلا لو دايرة هندسية كاملة.",
+   "colours": {
+    "base": [
+     "#39393b",
+     "#1e1e20",
+     "#c4beb2",
+     "#ece9e2",
+     "#5f4735"
+    ],
+    "accent": [
+     "#966034",
+     "#3d3f3e"
+    ],
+    "words_en": "charcoal, black, greige, white, smoked oak; cognac leather as the one warm accent",
+    "words_ar": "فحمي، وأسود، ورمادي بيج، وأبيض، وبلوط مدخّن؛ والجلد الكونياك هو اللمسة الدافية الوحيدة"
+   },
+   "materials": {
+    "core": [
+     "MAT-WOD-SMK-068",
+     "MAT-PNT-CHR-001",
+     "MAT-PNT-GRG-001",
+     "MAT-PNT-WHT-001",
+     "MAT-MET-BLK-046",
+     "MAT-PNT-BLK-001",
+     "MAT-MET-MBK-001",
+     "MAT-MET-CHR-001",
+     "MAT-MET-SST-001",
+     "MAT-FAB-CHR-066",
+     "MAT-FAB-STN-066",
+     "MAT-STN-BLK-016",
+     "MAT-SLD-WHT-001",
+     "MAT-SLD-SLT-001",
+     "MAT-TIL-GRY-001",
+     "MAT-TIL-WHT-001",
+     "MAT-GLS-CLR-001",
+     "MAT-GLS-BRZ-001",
+     "MAT-GLS-OPL-001",
+     "MAT-LEA-BLK-029",
+     "MAT-CER-WHT-001",
+     "MAT-FEL-CHR-001",
+     "MAT-FEL-GRY-001"
+    ],
+    "accent": [
+     "MAT-WOD-WAL-066",
+     "MAT-WOD-OAK-068",
+     "MAT-LEA-TAN-029",
+     "MAT-STN-TRV-009",
+     "MAT-STN-WHT-021",
+     "MAT-FAB-LIN-066",
+     "MAT-MET-BRS-007",
+     "MAT-WOD-WOK-068"
+    ],
+    "avoid": [
+     "MAT-RTN-NAT-011",
+     "MAT-RTN-SEA-007",
+     "MAT-CAN-WEB-001",
+     "MAT-ROP-JUT-002",
+     "MAT-ROP-COT-002",
+     "MAT-BMB-SPL-013",
+     "MAT-MET-NKL-001",
+     "MAT-FAB-CHP-084",
+     "MAT-FAB-MUD-001",
+     "MAT-PNT-TER-001",
+     "MAT-PNT-SGE-001",
+     "MAT-PNT-BLS-001",
+     "MAT-FAB-BCL-001"
+    ]
+   },
+   "forms_en": [
+    "Rectangular and square plans; slab tops with a thin visible edge",
+    "Bases: slim metal sled or U frames, recessed plinths with a shadow gap, or a single solid block",
+    "Legs straight and square or thin round steel, never turned or tapered",
+    "Hardware: push-to-open, recessed grips or slim black bar pulls",
+    "Upholstery tight and tailored, straight arms, no buttons, no skirts",
+    "Lighting: cylinders, domes, linear bars, globes; black, chrome or opal"
+   ],
+   "forms_ar": [
+    "مساقط مستطيلة ومربعة؛ أسطح لوح بحافة رفيعة ظاهرة",
+    "القواعد: إطار معدني رفيع على شكل زحافة أو U، أو قاعدة غاطسة بفاصل ظل، أو بلوك واحد مصمت",
+    "الأرجل مستقيمة مربعة أو حديد دايري رفيع، عمرها ما تبقى مخروطة أو مخرطة",
+    "المقابض: فتح بالضغط، أو مقبض غاطس، أو مقبض أسود رفيع",
+    "التنجيد مشدود ومظبوط، والمساند مستقيمة، من غير زراير ولا كشكشة",
+    "الإضاءة: أسطوانات، وقباب، وخطوط مستقيمة، وكرات؛ أسود أو كروم أو زجاج أوبال"
+   ],
+   "never_en": [
+    "Rattan, cane or rope",
+    "Aged brass as the main metal (a brass cap, pull or knob is fine)",
+    "Turned, carved or cabriole legs",
+    "Pastel lacquer",
+    "Boucle (that is warm contemporary)"
+   ],
+   "never_ar": [
+    "راتان أو خوص أو حبال",
+    "النحاس المعتّق كمعدن أساسي (غطا أو مقبض أو زرار نحاس عادي)",
+    "أرجل مخرطة أو محفورة أو مقوّسة",
+    "ألوان لاكيه باستيل",
+    "البوكليه (ده بتاع المعاصر الدافئ)"
+   ],
+   "boundary_en": "Versus warm contemporary: if the piece has rounded or pill-shaped corners, light natural oak, boucle or bronze, it is warm contemporary, not modern.",
+   "boundary_ar": "الفرق عن المعاصر الدافئ: لو القطعة حوافها مدورة أو على شكل كبسولة، أو بلوط فاتح طبيعي، أو بوكليه، أو برونز، تبقى معاصر دافئ مش مودرن.",
+   "examples": [
+    "CRD-SLD-STR-160",
+    "OCH-EXE-CRV-068",
+    "CAB-DSP-STR-100",
+    "NST-CHR-STR-050",
+    "WRD-FLT-STR-240",
+    "VAN-LEG-WAL-100",
+    "MXB-SHT-MOD-016",
+    "BED-CHN-CRV-180"
+   ]
+  },
+  "warm_contemporary": {
+   "name_en": "Warm contemporary",
+   "name_ar": "معاصر دافئ",
+   "intent_en": "Soft minimalism. Simple shapes made friendly with rounded edges, natural light woods, stone and textured fabric. Tactile and quiet, never shiny.",
+   "intent_ar": "مينيمال ناعم. أشكال بسيطة بس ودودة: حواف مدورة، وخشب فاتح طبيعي، وحجر، وقماش ملمسه ظاهر. هادي ومحسوس وعمره ما يلمع.",
+   "colours": {
+    "base": [
+     "#b29170",
+     "#dfcbac",
+     "#c4b397",
+     "#e3dccb",
+     "#d7d3cf"
+    ],
+    "accent": [
+     "#77614a",
+     "#9f5031",
+     "#91704f",
+     "#593413"
+    ],
+    "words_en": "natural oak, sand, oat, ivory, lime plaster; bronze, camel, rust and walnut as accents",
+    "words_ar": "بلوط طبيعي، ورملي، وشوفاني، وأوف وايت، وبياض المحارة؛ واللمسات برونز وكاميل وصدئي وجوز"
+   },
+   "materials": {
+    "core": [
+     "MAT-WOD-OAK-068",
+     "MAT-WOD-OAK-049",
+     "MAT-STN-TRV-009",
+     "MAT-FAB-OAT-066",
+     "MAT-FAB-LIN-066",
+     "MAT-FAB-CML-066",
+     "MAT-FAB-BCL-001",
+     "MAT-MET-BBZ-001",
+     "MAT-SLD-SND-001",
+     "MAT-TIL-TRV-001",
+     "MAT-TIL-SND-001",
+     "MAT-PLS-LIM-001",
+     "MAT-WOD-TEA-068",
+     "MAT-GLS-FLT-001",
+     "MAT-GLS-OPL-001",
+     "MAT-FAB-WHT-066",
+     "MAT-FAB-TRO-001",
+     "MAT-CER-WHT-001"
+    ],
+    "accent": [
+     "MAT-WOD-WAL-066",
+     "MAT-FAB-RST-066",
+     "MAT-FAB-TER-085",
+     "MAT-MET-BRS-007",
+     "MAT-LEA-TAN-029",
+     "MAT-CER-TER-006",
+     "MAT-RTN-SEA-007",
+     "MAT-MET-BLK-046",
+     "MAT-GLS-BRZ-001",
+     "MAT-PNT-GRG-001",
+     "MAT-PNT-WHT-001",
+     "MAT-STN-WHT-021"
+    ],
+    "avoid": [
+     "MAT-MET-CHR-001",
+     "MAT-MET-NKL-001",
+     "MAT-PNT-CHR-001",
+     "MAT-PNT-NVY-001",
+     "MAT-FAB-CHP-084",
+     "MAT-FAB-EMR-084",
+     "MAT-FAB-NVY-084",
+     "MAT-FAB-MUD-001",
+     "MAT-PNT-SGE-001",
+     "MAT-PNT-BLS-001",
+     "MAT-PNT-SKY-001"
+    ]
+   },
+   "forms_en": [
+    "Rounded, pill and racetrack plans; generous radii on tops and cases",
+    "Bases: drums, pedestals, chunky solid legs, plinths with a rounded toe",
+    "Fluted or reeded fronts; arched display cabinets",
+    "Low, deep seating with loose cushions; boucle and linen",
+    "Stone in honed, bullnose or carved block forms",
+    "Hardware: small round knobs, bronze, or none"
+   ],
+   "forms_ar": [
+    "مساقط مدورة أو على شكل كبسولة أو مضمار؛ وأنصاف أقطار كبيرة في الأسطح والأجسام",
+    "القواعد: درام، وعمود في النص، وأرجل مصمتة تخينة، وقواعد بحافة مدورة",
+    "واجهات مضلّعة أو مخدّدة؛ وفتارين مقوّسة",
+    "قعدات واطية وعميقة بمخدات سايبة؛ بوكليه وكتان",
+    "الحجر مطفي، أو بحافة مدورة، أو بلوك منحوت",
+    "المقابض: زراير مدورة صغيرة، أو برونز، أو من غير مقابض"
+   ],
+   "never_en": [
+    "Chrome or polished metal",
+    "Gloss or white satin lacquer on large surfaces",
+    "Jewel-tone velvet",
+    "Tufting, carving or mouldings",
+    "Sharp black-and-white contrast"
+   ],
+   "never_ar": [
+    "كروم أو معدن لامع",
+    "لاكيه لامع أو أبيض ساتان على مساحات كبيرة",
+    "قطيفة بألوان الأحجار الكريمة",
+    "كابتونيه أو حفر أو كرانيش",
+    "تباين حاد أبيض في أسود"
+   ],
+   "boundary_en": "Versus Scandinavian: warm contemporary is heavier and lower, with stone and bronze; Scandinavian is light, leggy, white-oiled and uses pastel colour.",
+   "boundary_ar": "الفرق عن الإسكندنافي: المعاصر الدافئ أتقل وأوطى وفيه حجر وبرونز؛ والإسكندنافي خفيف وعلى أرجل وبلوط مزيّت أبيض وفيه ألوان باستيل.",
+   "examples": [
+    "CNS-PIL-CRV-140",
+    "CTB-NST-CRV-090",
+    "CAB-ARC-CRV-090",
+    "DRS-6DR-STR-160",
+    "TVU-RND-CRV-220",
+    "POF-BCL-CRV-045",
+    "MXB-TAL-WRM-028",
+    "BSN-STN-TRV-045"
+   ]
+  },
+  "modern_classic": {
+   "name_en": "Modern classic",
+   "name_ar": "كلاسيك حديث (نيو كلاسيك)",
+   "intent_en": "The Saudi neo-classic: symmetrical, panelled and polished, but simplified. Classical details (mouldings, fluting, turned legs, tufting) used one at a time on clean pieces.",
+   "intent_ar": "النيو كلاسيك السعودي: متماثل، وفيه حشوات، ومتلمّع، بس مبسّط. التفاصيل الكلاسيكية (كرانيش، وتضليع، وأرجل مخرطة، وكابتونيه) بتتحط واحدة بس في كل قطعة نضيفة.",
+   "colours": {
+    "base": [
+     "#ece9e2",
+     "#c4beb2",
+     "#c3af8d",
+     "#f4f2f0",
+     "#593413"
+    ],
+    "accent": [
+     "#d4b77b",
+     "#1d2538",
+     "#225142",
+     "#5c6872"
+    ],
+    "words_en": "white, ivory, greige, champagne, white marble, walnut; brass throughout; navy, emerald or slate as one deep accent",
+    "words_ar": "أبيض، وأوف وايت، ورمادي بيج، وشمبانيا، ورخام أبيض، وجوز؛ والنحاس في كل حتة؛ وكحلي أو زمردي أو رمادي أزرق كلون غامق واحد"
+   },
+   "materials": {
+    "core": [
+     "MAT-PNT-WHT-001",
+     "MAT-PNT-GRG-001",
+     "MAT-PNT-NVY-001",
+     "MAT-WOD-WAL-066",
+     "MAT-MET-BRS-007",
+     "MAT-MET-BSA-001",
+     "MAT-MET-NKL-001",
+     "MAT-STN-WHT-021",
+     "MAT-STN-MRB-014",
+     "MAT-FAB-CHP-084",
+     "MAT-FAB-TAU-084",
+     "MAT-FAB-IVR-084",
+     "MAT-FAB-NVY-084",
+     "MAT-FAB-SLT-084",
+     "MAT-GLS-CLR-001",
+     "MAT-GLS-MIR-001",
+     "MAT-TIL-CHK-001",
+     "MAT-TIL-HRB-001",
+     "MAT-CER-WHT-001",
+     "MAT-FAB-WAF-001",
+     "MAT-FAB-WHT-066",
+     "MAT-FAB-GAU-001"
+    ],
+    "accent": [
+     "MAT-FAB-EMR-084",
+     "MAT-STN-BLK-016",
+     "MAT-LEA-BLK-029",
+     "MAT-GLS-BRZ-001",
+     "MAT-FAB-OAT-066",
+     "MAT-STN-TRV-009"
+    ],
+    "avoid": [
+     "MAT-RTN-NAT-011",
+     "MAT-RTN-SEA-007",
+     "MAT-CAN-WEB-001",
+     "MAT-ROP-JUT-002",
+     "MAT-ROP-COT-002",
+     "MAT-BMB-SPL-013",
+     "MAT-MET-BLK-046",
+     "MAT-PNT-BLK-001",
+     "MAT-WOD-SMK-068",
+     "MAT-WOD-WOK-068",
+     "MAT-CER-TER-006",
+     "MAT-FAB-MUD-001",
+     "MAT-FAB-RST-066",
+     "MAT-PNT-TER-001",
+     "MAT-FAB-BCL-001",
+     "MAT-FEL-GRY-001",
+     "MAT-FEL-CHR-001"
+    ]
+   },
+   "forms_en": [
+    "Symmetry; raised or moulded panel doors; cornice tops and plinth bases",
+    "Legs: tapered or turned, often with brass sabots; cabriole only on chairs and only sparingly",
+    "Upholstery: scroll or rolled arms, diamond or channel tufting, piping, bergere and wingback shapes",
+    "Fluting, pilasters and arches as the statement detail",
+    "Hardware: brass ring pulls, knobs, backplates and gallery rails",
+    "Lighting: candle chandeliers, drum shades, brass lanterns, bell and urn shapes"
+   ],
+   "forms_ar": [
+    "تماثل؛ أبواب بحشوات بارزة أو بكرانيش؛ وأسطح بكورنيش وقواعد بنعلة",
+    "الأرجل مخروطة أو مخرطة، وغالبًا بلبسة نحاس؛ والرجل المقوّسة للكراسي بس وبقلة",
+    "التنجيد: مساند ملفوفة، وكابتونيه معيّن أو قنوات، وبيبينج، وأشكال برجير وأذن",
+    "التضليع والأعمدة والأقواس هي التفصيلة المميزة",
+    "المقابض: حلقات نحاس، وزراير، وظهور، ودرابزين نحاس",
+    "الإضاءة: نجف شمع، وأباليك درام، وفوانيس نحاس، وأشكال جرس وجرّة"
+   ],
+   "never_en": [
+    "Rattan, jute or rope",
+    "Black steel frames",
+    "Smoked or pale raw oak",
+    "Terracotta, rust or mud-cloth",
+    "Several classical details stacked on one piece (carving plus tufting plus gilding)"
+   ],
+   "never_ar": [
+    "راتان أو جوت أو حبال",
+    "إطارات حديد أسود",
+    "بلوط مدخّن أو بلوط فاتح خام",
+    "تيراكوتا أو صدئي أو قماش طيني",
+    "أكتر من تفصيلة كلاسيكية على نفس القطعة (حفر مع كابتونيه مع تذهيب)"
+   ],
+   "boundary_en": "Versus modern arabic: both use walnut and brass. Classic pieces are panelled, painted and tufted; Arabic pieces use fretwork, arches with geometric infill, low floor seating and earthier textiles.",
+   "boundary_ar": "الفرق عن العربي الحديث: الاتنين فيهم جوز ونحاس. الكلاسيك فيه حشوات ودهان وكابتونيه؛ والعربي فيه مشربية، وأقواس مليانة زخرفة هندسية، وجلسات أرضية واطية، وقماش ألوانه ترابية أكتر.",
+   "examples": [
+    "ARM-BRG-CLS-066",
+    "DRS-MLD-CLS-160",
+    "CAB-VIT-CLS-090",
+    "NST-FLT-CLS-050",
+    "VAN-SHK-NVY-150",
+    "WRD-MIR-CLS-150",
+    "CNS-BRX-STR-150",
+    "MXB-3HL-CLS-020"
+   ]
+  },
+  "modern_arabic": {
+   "name_en": "Modern Arabic",
+   "name_ar": "عربي حديث",
+   "intent_en": "Saudi and Najdi heritage, abstracted for a contemporary home: warm woods, brass and plaster, the arch and the geometric screen, low generous seating. Heritage is quoted, not copied: one motif per piece, clean everywhere else.",
+   "intent_ar": "التراث السعودي والنجدي متبسّط لبيت معاصر: خشب دافي، ونحاس، ومحارة، والقوس والمشربية الهندسية، وجلسات واطية وواسعة. التراث بيتلمّح له مش بيتنسخ: موتيف واحد في كل قطعة، والباقي نضيف.",
+   "colours": {
+    "base": [
+     "#593413",
+     "#dfcbac",
+     "#d7d3cf",
+     "#848274",
+     "#b99258"
+    ],
+    "accent": [
+     "#884828",
+     "#2c585b",
+     "#3d3f3e",
+     "#855e46"
+    ],
+    "words_en": "walnut, sand, lime plaster, natural beige, brass; terracotta, deep teal, black marble and Sadu red as accents",
+    "words_ar": "جوز، ورملي، ومحارة، وبيج طبيعي، ونحاس؛ واللمسات تيراكوتا، وتيل غامق، ورخام أسود، وأحمر السدو"
+   },
+   "materials": {
+    "core": [
+     "MAT-WOD-WAL-066",
+     "MAT-WOD-SMK-068",
+     "MAT-MET-BRS-007",
+     "MAT-MET-BSA-001",
+     "MAT-MET-BBZ-001",
+     "MAT-STN-TRV-009",
+     "MAT-PLS-LIM-001",
+     "MAT-FAB-LIN-066",
+     "MAT-FAB-OAT-066",
+     "MAT-FAB-CML-066",
+     "MAT-LEA-TAN-029",
+     "MAT-TEX-SAD-001",
+     "MAT-TEX-KLM-001",
+     "MAT-TIL-TRV-001",
+     "MAT-TIL-SND-001",
+     "MAT-SLD-SND-001",
+     "MAT-GLS-OPL-001",
+     "MAT-FAB-WHT-066",
+     "MAT-FAB-TRO-001",
+     "MAT-FAB-IVS-001"
+    ],
+    "accent": [
+     "MAT-FAB-TER-085",
+     "MAT-CER-TER-006",
+     "MAT-PNT-TEA-001",
+     "MAT-STN-BLK-016",
+     "MAT-FAB-EMR-084",
+     "MAT-WOD-TEA-068",
+     "MAT-WOD-OAK-049",
+     "MAT-GLS-BRZ-001",
+     "MAT-STN-WHT-021",
+     "MAT-FAB-RST-066",
+     "MAT-PNT-WHT-001"
+    ],
+    "avoid": [
+     "MAT-MET-CHR-001",
+     "MAT-MET-SST-001",
+     "MAT-PNT-SGE-001",
+     "MAT-PNT-BLS-001",
+     "MAT-PNT-SKY-001",
+     "MAT-WOD-WOK-068",
+     "MAT-CAN-WEB-001",
+     "MAT-FAB-MUD-001",
+     "MAT-TEX-BNO-001",
+     "MAT-FEL-GRY-001",
+     "MAT-FEL-CHR-001",
+     "MAT-FAB-BCL-001"
+    ]
+   },
+   "forms_en": [
+    "Arches: round, pointed or the Najdi stepped triangle, on doors, headboards, mirrors, niches and cabinet fronts",
+    "Geometric fretwork (mashrabiya, eight-point star, girih) as a screen or panel, never all over",
+    "Low, long floor and near-floor seating with firm cushions and bolsters; tray tables",
+    "Plinth and stepped bases; chamfered edges; thin brass inlay bands",
+    "Brass in hand-beaten, pierced or engraved finishes on lanterns, trays, dallah and mabkhara",
+    "Textiles: Sadu stripes and diamonds, kilim, plain linen; nothing floral"
+   ],
+   "forms_ar": [
+    "الأقواس: نص دايرة، أو مدببة، أو المثلث النجدي المدرّج، على الأبواب والضهور والمرايات والكُوَش وواجهات الدواليب",
+    "المشربية والزخرفة الهندسية (النجمة التمانية والجيرية) كبرافان أو حشوة، عمرها ما تغطي القطعة كلها",
+    "جلسات أرضية أو قريبة من الأرض، واطية وطويلة، بمخدات جامدة ومساند؛ وطاولات صواني",
+    "قواعد بنعلة أو مدرّجة؛ وحواف مشطوفة؛ وأحزمة نحاس رفيعة مطعّمة",
+    "النحاس مطروق أو مخرّم أو محفور، في الفوانيس والصواني والدلة والمبخرة",
+    "الأقمشة: خطوط ومعيّنات السدو، وكليم، وكتان سادة؛ ومفيش ورد"
+   ],
+   "never_en": [
+    "Chrome or stainless as the main metal",
+    "Pastel or white gloss lacquer",
+    "More than one heritage motif on a piece",
+    "Moroccan or Indian souk clichés used literally (that drifts into bohemian)",
+    "Scandinavian splayed pale-oak legs"
+   ],
+   "never_ar": [
+    "كروم أو ستانلس كمعدن أساسي",
+    "لاكيه باستيل أو أبيض لامع",
+    "أكتر من موتيف تراثي في نفس القطعة",
+    "كليشيهات السوق المغربي أو الهندي بالحرف (دي بتتحول بوهيمي)",
+    "أرجل بلوط فاتح مفرودة على الطريقة الإسكندنافية"
+   ],
+   "boundary_en": "Versus bohemian: Arabic is ordered, symmetrical and refined (walnut, brass, plaster); bohemian is layered, woven and casual (rattan, jute, mixed prints).",
+   "boundary_ar": "الفرق عن البوهيمي: العربي منظم ومتماثل وراقي (جوز ونحاس ومحارة)؛ والبوهيمي طبقات ومنسوج وكاجوال (راتان وجوت وطبعات مختلطة).",
+   "examples": [
+    "BKC-ARC-ARB-090",
+    "CNS-ARC-ARB-140",
+    "STB-MSH-ARB-045",
+    "TVU-MSH-ARB-220",
+    "MJL-3-ARB-240",
+    "SCR-3-ARB-137",
+    "DEC-MBK-ARB-015",
+    "WSC-ARC-ARB-016"
+   ]
+  },
+  "scandinavian": {
+   "name_en": "Scandinavian",
+   "name_ar": "إسكندنافي",
+   "intent_en": "Light, honest and practical. Pale oak and white, visible joinery, slim legs that lift pieces off the floor, soft muted colour.",
+   "intent_ar": "خفيف وصريح وعملي. بلوط فاتح وأبيض، وتعشيقات ظاهرة، وأرجل رفيعة بترفع القطعة عن الأرض، وألوان هادية مطفية.",
+   "colours": {
+    "base": [
+     "#ceb898",
+     "#ece9e2",
+     "#bdbeb9",
+     "#b29170"
+    ],
+    "accent": [
+     "#9fac92",
+     "#debeb2",
+     "#acc6d5",
+     "#1e1e20"
+    ],
+    "words_en": "white-oiled oak, white, fog grey, natural oak; sage, blush, pale sky and a thin black line as accents",
+    "words_ar": "بلوط مزيّت أبيض، وأبيض، ورمادي ضبابي، وبلوط طبيعي؛ واللمسات مريمية، وبلاش، وسماوي فاتح، وخط أسود رفيع"
+   },
+   "materials": {
+    "core": [
+     "MAT-WOD-WOK-068",
+     "MAT-WOD-OAK-068",
+     "MAT-WOD-OAK-049",
+     "MAT-PNT-WHT-001",
+     "MAT-PNT-SGE-001",
+     "MAT-PNT-BLS-001",
+     "MAT-PNT-SKY-001",
+     "MAT-FAB-FOG-066",
+     "MAT-FAB-SGE-066",
+     "MAT-FAB-BLS-066",
+     "MAT-FAB-SKY-066",
+     "MAT-FAB-WHT-066",
+     "MAT-FAB-TCK-001",
+     "MAT-FEL-GRY-001",
+     "MAT-CRD-PAP-001",
+     "MAT-GLS-OPL-001",
+     "MAT-GLS-CLR-001",
+     "MAT-CER-WHT-001",
+     "MAT-PAP-RIC-001",
+     "MAT-CRK-NAT-001"
+    ],
+    "accent": [
+     "MAT-PNT-BLK-001",
+     "MAT-MET-BLK-046",
+     "MAT-FAB-MUS-066",
+     "MAT-FAB-STN-066",
+     "MAT-FEL-CHR-001",
+     "MAT-PNT-CHK-001",
+     "MAT-MET-CHR-001",
+     "MAT-MET-SST-001",
+     "MAT-MET-BRS-007",
+     "MAT-MET-BSA-001",
+     "MAT-RTN-NAT-011"
+    ],
+    "avoid": [
+     "MAT-WOD-WAL-066",
+     "MAT-WOD-SMK-068",
+     "MAT-MET-NKL-001",
+     "MAT-STN-WHT-021",
+     "MAT-STN-BLK-016",
+     "MAT-STN-MRB-014",
+     "MAT-FAB-CHP-084",
+     "MAT-FAB-TAU-084",
+     "MAT-FAB-NVY-084",
+     "MAT-FAB-EMR-084",
+     "MAT-PNT-NVY-001",
+     "MAT-FAB-MUD-001"
+    ]
+   },
+   "forms_en": [
+    "Slim tapered round legs, often splayed; pieces stand clear of the floor",
+    "Small radii on edges; bent plywood; slatted backs and doors",
+    "Visible joinery (through-tenons, finger joints) and simple frames",
+    "Hardware: finger pulls, cut-outs, small wooden knobs",
+    "Upholstery: box cushions on wooden frames, fitted and light",
+    "Lighting: opal globes, paper, small cones and domes in white or pale wood"
+   ],
+   "forms_ar": [
+    "أرجل رفيعة مخروطة دايرية، وغالبًا مفرودة؛ والقطع واقفة بعيد عن الأرض",
+    "أنصاف أقطار صغيرة في الحواف؛ وأبلكاش مثني؛ وضهور وأبواب شرايح",
+    "تعشيقات ظاهرة (لسان نافذ، وتعشيق أصابع) وإطارات بسيطة",
+    "المقابض: فتحة صباع، أو قَطع، أو زراير خشب صغيرة",
+    "التنجيد: مخدات صندوق على إطار خشب، مظبوطة وخفيفة",
+    "الإضاءة: كرات أوبال، وورق، وأقماع وقباب صغيرة أبيض أو خشب فاتح"
+   ],
+   "never_en": [
+    "Dark walnut or smoked oak as the main wood",
+    "Brass as the main metal, polished stone or velvet",
+    "Heavy plinth bases or carved detail",
+    "Busy patterns (one simple geometric at most)"
+   ],
+   "never_ar": [
+    "جوز غامق أو بلوط مدخّن كخشب أساسي",
+    "النحاس كمعدن أساسي، أو حجر لامع، أو قطيفة",
+    "قواعد تقيلة أو حفر",
+    "نقوش كتير (نقشة هندسية بسيطة واحدة بالكتير)"
+   ],
+   "boundary_en": "Versus modern: Scandinavian is pale, leggy and soft-cornered; modern is darker, sits on plinths or metal frames and is hard-edged.",
+   "boundary_ar": "الفرق عن المودرن: الإسكندنافي فاتح وعلى أرجل وحوافه ناعمة؛ والمودرن أغمق وقاعد على قواعد أو إطارات معدن وحوافه حادة.",
+   "examples": [
+    "ARM-RDG-STR-074",
+    "DCH-BNT-CRV-050",
+    "CAB-HIB-STR-100",
+    "DTB-DRP-STR-120",
+    "SCD-OAK-STR-090",
+    "NST-KID-CRV-040",
+    "BED-BNK-STR-090",
+    "CRD-SLT-STR-160"
+   ]
+  },
+  "bohemian": {
+   "name_en": "Bohemian",
+   "name_ar": "بوهيمي",
+   "intent_en": "Relaxed, layered and handmade. Natural fibres, earthy colour, pattern on pattern, low lounging. Collected rather than bought as a set.",
+   "intent_ar": "مريح وطبقات وشغل إيد. ألياف طبيعية، وألوان ترابية، ونقشة فوق نقشة، وقعدات واطية للاسترخاء. شكله متجمّع مش متشتري طقم.",
+   "colours": {
+    "base": [
+     "#997f57",
+     "#b29061",
+     "#ddd6c3",
+     "#b29170"
+    ],
+    "accent": [
+     "#9f5031",
+     "#ac6040",
+     "#cba051",
+     "#3f3b35",
+     "#97614c"
+    ],
+    "words_en": "honey rattan, jute, cream cotton, natural oak; rust, terracotta, mustard, charcoal mud-cloth and indigo as accents",
+    "words_ar": "راتان عسلي، وجوت، وقطن كريمي، وبلوط طبيعي؛ واللمسات صدئي، وتيراكوتا، وخردلي، وقماش طيني فحمي، ونيلي"
+   },
+   "materials": {
+    "core": [
+     "MAT-RTN-NAT-011",
+     "MAT-RTN-SEA-007",
+     "MAT-CAN-WEB-001",
+     "MAT-ROP-JUT-002",
+     "MAT-ROP-COT-002",
+     "MAT-BMB-SPL-013",
+     "MAT-WOD-OAK-068",
+     "MAT-WOD-OAK-049",
+     "MAT-WOD-TEA-068",
+     "MAT-CER-TER-006",
+     "MAT-FAB-RST-066",
+     "MAT-FAB-MUS-066",
+     "MAT-FAB-TER-085",
+     "MAT-FAB-MUD-001",
+     "MAT-FAB-OAT-066",
+     "MAT-FAB-WHT-066",
+     "MAT-TEX-KLM-001",
+     "MAT-TEX-BNO-001",
+     "MAT-TEX-JUT-001",
+     "MAT-TEX-STP-001",
+     "MAT-PAP-RIC-001",
+     "MAT-FAB-GAU-001"
+    ],
+    "accent": [
+     "MAT-MET-BRS-007",
+     "MAT-MET-BBZ-001",
+     "MAT-PNT-TER-001",
+     "MAT-LEA-TAN-029",
+     "MAT-PNT-BLK-001",
+     "MAT-MET-BLK-046",
+     "MAT-WOD-WAL-066",
+     "MAT-PNT-TEA-001"
+    ],
+    "avoid": [
+     "MAT-MET-CHR-001",
+     "MAT-MET-NKL-001",
+     "MAT-MET-SST-001",
+     "MAT-PNT-GRG-001",
+     "MAT-PNT-CHR-001",
+     "MAT-PNT-NVY-001",
+     "MAT-STN-WHT-021",
+     "MAT-STN-BLK-016",
+     "MAT-FAB-CHP-084",
+     "MAT-FAB-TAU-084",
+     "MAT-FAB-NVY-084",
+     "MAT-FAB-SLT-084",
+     "MAT-SLD-SLT-001",
+     "MAT-GLS-BRZ-001"
+    ]
+   },
+   "forms_en": [
+    "Woven and caned surfaces; scalloped, arched and round rattan shapes",
+    "Low seating, floor cushions, poufs, daybeds and hanging chairs",
+    "Handcrafted irregularity: braided, knotted, fringed, tasselled",
+    "Pattern: kilim, mud-cloth, stripes, Beni Ourain lattice; several per room",
+    "Vintage or painted pieces allowed as one accent per room, not as the base",
+    "Lighting: woven baskets, paper, rattan cones and pierced brass"
+   ],
+   "forms_ar": [
+    "أسطح منسوجة وخوص؛ وأشكال راتان مموّجة ومقوّسة ومدورة",
+    "قعدات واطية، ومخدات أرضية، وبوفات، وشيزلونج، وكراسي معلّقة",
+    "عدم انتظام شغل الإيد: مضفور، ومعقود، وبشراشيب، وبشُرّابات",
+    "النقوش: كليم، وقماش طيني، وخطوط، وشبكة بني وارين؛ أكتر من نقشة في الأوضة",
+    "القطع الفينتدج أو المدهونة مسموحة كلمسة واحدة في الأوضة، مش كأساس",
+    "الإضاءة: سلال منسوجة، وورق، وأقماع راتان، ونحاس مخرّم"
+   ],
+   "never_en": [
+    "Chrome, polished nickel or stainless",
+    "Gloss lacquer, greige or navy painted cases",
+    "Polished marble",
+    "Velvet in classic colours",
+    "A matched set (everything from one family)"
+   ],
+   "never_ar": [
+    "كروم أو نيكل لامع أو ستانلس",
+    "أجسام مدهونة لاكيه لامع أو رمادي بيج أو كحلي",
+    "رخام متلمّع",
+    "قطيفة بالألوان الكلاسيك",
+    "طقم متطابق (كل حاجة من عيلة واحدة)"
+   ],
+   "boundary_en": "Versus modern arabic: see there. Versus warm contemporary: warm contemporary is calm and plain; bohemian is patterned, woven and deliberately mixed.",
+   "boundary_ar": "الفرق عن العربي الحديث: شوف هناك. والفرق عن المعاصر الدافئ: المعاصر الدافئ هادي وسادة؛ والبوهيمي منقوش ومنسوج ومتلخبط عن قصد.",
+   "examples": [
+    "ARM-CAN-STR-064",
+    "DRS-CAN-STR-120",
+    "HBD-RTN-CRV-180",
+    "POF-BRD-CRV-050",
+    "SCR-RTN-CRV-150",
+    "HCH-EGG-CRV-092",
+    "PND-BSK-CRV-040",
+    "SOF-LOW-STR-220"
+   ]
+  }
+ },
+ "exceptions": {
+  "FPL-MRB-CLS-160": "The black is the electric firebox insert, not the furniture finish.",
+  "BSK-RTN-CLS-040": "Woven laundry baskets are accessories used with every style."
+ }
+}
