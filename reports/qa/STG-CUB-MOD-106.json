@@ -1,0 +1,147 @@
+{
+ "code": "STG-CUB-MOD-106",
+ "checks": [
+  {
+   "check": "files_present",
+   "pass": true,
+   "detail": "missing=[]"
+  },
+  {
+   "check": "single_mesh_object",
+   "pass": true,
+   "detail": "[('STG-CUB-MOD-106', 'MESH')]"
+  },
+  {
+   "check": "no_parent_identity_transform",
+   "pass": true,
+   "detail": "[array([1., 0., 0., 0.], dtype=float32), array([0., 1., 0., 0.], dtype=float32), array([0., 0., 1., 0.], dtype=float32), array([0., 0., 0., 1.], dtype=float32)]"
+  },
+  {
+   "check": "slot_names",
+   "pass": true,
+   "detail": "['STG-CUB-MOD-106__fabric', 'STG-CUB-MOD-106__wood'] vs ['STG-CUB-MOD-106__fabric', 'STG-CUB-MOD-106__wood']"
+  },
+  {
+   "check": "dims_match_catalogue",
+   "pass": true,
+   "detail": "[1.062  0.3678 0.754 ] vs [1.062  0.3678 0.754 ]"
+  },
+  {
+   "check": "origin_footprint_centre_on_floor",
+   "pass": true,
+   "detail": "centre_xy=[0. 0.] min_z=0.0000"
+  },
+  {
+   "check": "z_up_positive",
+   "pass": true,
+   "detail": "z range 0.000..0.754"
+  },
+  {
+   "check": "front_faces_minus_y",
+   "pass": true,
+   "detail": "not automatically decidable for this type; verified on thumbnail/front render"
+  },
+  {
+   "check": "normals_consistent",
+   "pass": true,
+   "detail": "0.50% of sampled faces point into the solid (20/4000)"
+  },
+  {
+   "check": "no_duplicate_faces",
+   "pass": true,
+   "detail": "0 duplicate faces"
+  },
+  {
+   "check": "no_degenerate_faces",
+   "pass": true,
+   "detail": "0 zero-area faces"
+  },
+  {
+   "check": "uv_maps",
+   "pass": true,
+   "detail": "['UVMap', 'uv_world']"
+  },
+  {
+   "check": "blend_textures_exist_relative",
+   "pass": true,
+   "detail": "missing=[] absolute=[]"
+  },
+  {
+   "check": "glb_pbr_textures",
+   "pass": true,
+   "detail": "[]"
+  },
+  {
+   "check": "glb_no_extra_nodes",
+   "pass": true,
+   "detail": "nodes=1 meshes=1"
+  },
+  {
+   "check": "web_pbr_textures",
+   "pass": true,
+   "detail": "[]"
+  },
+  {
+   "check": "web_no_extra_nodes",
+   "pass": true,
+   "detail": "nodes=1 meshes=1"
+  },
+  {
+   "check": "glb_single_object",
+   "pass": true,
+   "detail": "['STG-CUB-MOD-106']"
+  },
+  {
+   "check": "glb_import_matches_blend",
+   "pass": true,
+   "detail": "slots=['STG-CUB-MOD-106__fabric', 'STG-CUB-MOD-106__wood'] bbox=[-0.531  -0.1839  0.    ]..[0.531  0.1839 0.754 ]"
+  },
+  {
+   "check": "gltf_round_trip",
+   "pass": true,
+   "detail": "tris 29756->29756, slots equal=True"
+  },
+  {
+   "check": "web_glb_under_1MB",
+   "pass": true,
+   "detail": "0.928 MB"
+  },
+  {
+   "check": "web_same_name_slots",
+   "pass": true,
+   "detail": "['STG-CUB-MOD-106'] ['STG-CUB-MOD-106__fabric', 'STG-CUB-MOD-106__wood']"
+  },
+  {
+   "check": "web_same_silhouette_origin",
+   "pass": true,
+   "detail": "bbox diff max 0.0 mm, tris 29756"
+  },
+  {
+   "check": "plan_svg_true_scale",
+   "pass": true,
+   "detail": "1102.0x407.8 mm incl. 20 mm margin"
+  },
+  {
+   "check": "ifc_valid",
+   "pass": true,
+   "detail": "dims [1.062 0.368 0.754]"
+  },
+  {
+   "check": "thumbnail",
+   "pass": true,
+   "detail": "(1024, 1024)"
+  },
+  {
+   "check": "licence_cleared",
+   "pass": true,
+   "detail": "Owned (made for this library); textures CC0 1.0 (ambientCG)"
+  }
+ ],
+ "warnings": [],
+ "review_flags": [],
+ "web_draco": true,
+ "pass": true,
+ "web_bytes": 928280,
+ "tris_full": 29756,
+ "tris_web": 29756
+}

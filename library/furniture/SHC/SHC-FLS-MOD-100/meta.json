@@ -1,0 +1,52 @@
+{
+ "code": "SHC-FLS-MOD-100",
+ "dims_m": [
+  1.0,
+  0.2505,
+  1.2
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "body",
+  "drawer",
+  "handle"
+ ],
+ "full_tris": 608,
+ "web_tris": 608,
+ "web_bytes": 481860,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "SHC-FLS-MOD-100_MatteBlackPVD001_Color_2k.jpg",
+  "SHC-FLS-MOD-100_MatteBlackPVD001_NormalGL_2k.jpg",
+  "SHC-FLS-MOD-100_MatteBlackPVD001_Roughness_2k.jpg",
+  "SHC-FLS-MOD-100_PaintCharcoal001_Color_2k.jpg",
+  "SHC-FLS-MOD-100_PaintCharcoal001_NormalGL_2k.jpg",
+  "SHC-FLS-MOD-100_PaintCharcoal001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/modern_family.py, shoe_cabinet_flush)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/SHC/SHC-FLS-MOD-100/SHC-FLS-MOD-100.blend",
+  "glb": "library/furniture/SHC/SHC-FLS-MOD-100/SHC-FLS-MOD-100.glb",
+  "web_glb": "library/furniture/SHC/SHC-FLS-MOD-100/SHC-FLS-MOD-100_web.glb",
+  "plan_svg": "library/furniture/SHC/SHC-FLS-MOD-100/SHC-FLS-MOD-100_plan.svg",
+  "ifc": "library/furniture/SHC/SHC-FLS-MOD-100/SHC-FLS-MOD-100.ifc",
+  "thumb": "library/furniture/SHC/SHC-FLS-MOD-100/SHC-FLS-MOD-100_thumb.png",
+  "textures": "library/furniture/SHC/SHC-FLS-MOD-100/textures/"
+ },
+ "build_log": [
+  "   0.3s geometry ok dims=[1.0, 0.2505, 1.2] faces=320 slots=['body', 'drawer', 'handle']",
+  "   0.3s seat height None",
+  "   1.8s blend + full glb ok, textures=6",
+  "   3.2s plan svg ok",
+  "   3.9s ifc ok",
+  " 437.1s thumbnail ok",
+  " 437.5s web glb 0.48 MB, tex 1024px q82, tris 608, draco=False"
+ ]
+}

@@ -2686,5 +2686,151 @@
   "price_sar_m2": 1300,
   "price_est": true,
   "owned_id": "BrassSatin001"
+ },
+ "MAT-PNT-GWH-001": {
+  "type": "paint",
+  "subtype": "white high-gloss polyester lacquer, polished",
+  "name_en": "White high-gloss lacquer",
+  "name_ar": "طلاء لاكيه أبيض لامع جدًا",
+  "src_dir": "_sources/owned/GlossWhite001/2K",
+  "acg_id": null,
+  "owned_id": "GlossWhite001",
+  "res": "2K",
+  "repeat_m": 0.5,
+  "tintable": false,
+  "bsdf": {
+   "Coat Weight": 1.0,
+   "Coat Roughness": 0.03
+  },
+  "applies_to": [
+   "body",
+   "door",
+   "drawer",
+   "frame",
+   "legs",
+   "top",
+   "panel",
+   "wood",
+   "shell"
+  ],
+  "price_sar_m2": 260,
+  "price_est": true
+ },
+ "MAT-PNT-GBK-001": {
+  "type": "paint",
+  "subtype": "black high-gloss polyester lacquer (piano finish)",
+  "name_en": "Black high-gloss lacquer (piano finish)",
+  "name_ar": "طلاء لاكيه أسود لامع جدًا (تشطيب بيانو)",
+  "src_dir": "_sources/owned/GlossBlack001/2K",
+  "acg_id": null,
+  "owned_id": "GlossBlack001",
+  "res": "2K",
+  "repeat_m": 0.5,
+  "tintable": false,
+  "bsdf": {
+   "Coat Weight": 1.0,
+   "Coat Roughness": 0.03
+  },
+  "applies_to": [
+   "body",
+   "door",
+   "drawer",
+   "frame",
+   "legs",
+   "top",
+   "panel",
+   "wood",
+   "shell"
+  ],
+  "price_sar_m2": 280,
+  "price_est": true
+ },
+ "MAT-CON-GRY-001": {
+  "type": "stone",
+  "subtype": "cast architectural concrete (GFRC), sealed matt",
+  "name_en": "Cast concrete, grey, sealed matt",
+  "name_ar": "خرسانة مصبوبة رمادي، مطفية ومعزولة",
+  "src_dir": "_sources/owned/ConcreteCast001/2K",
+  "acg_id": null,
+  "owned_id": "ConcreteCast001",
+  "res": "2K",
+  "repeat_m": 1.0,
+  "tintable": false,
+  "bsdf": {},
+  "applies_to": [
+   "top",
+   "stone",
+   "base",
+   "body",
+   "concrete"
+  ],
+  "price_sar_m2": 450,
+  "price_est": true
+ },
+ "MAT-TEX-MNC-001": {
+  "type": "textile",
+  "subtype": "hand-tufted wool rug, cut pile",
+  "name_en": "Monochrome wool rug design, ivory with black arcs and lines (2.0 x 3.0 m)",
+  "name_ar": "تصميم سجادة صوف أبيض وأسود، عاجي بأقواس وخطوط سودا (2.0 × 3.0 م)",
+  "src_dir": "_sources/owned/MonoRug001/2K",
+  "acg_id": null,
+  "owned_id": "MonoRug001",
+  "res": "2K",
+  "repeat_m": 3.0,
+  "tintable": false,
+  "bsdf": {},
+  "applies_to": [
+   "fabric"
+  ],
+  "price_sar_m2": 0,
+  "price_est": true,
+  "repeat_xy": [
+   2.0,
+   3.0
+  ]
+ },
+ "MAT-ART-MNP-001": {
+  "type": "art",
+  "subtype": "giclée print on paper",
+  "name_en": "Original print, Circle and block (50 x 70 cm)",
+  "name_ar": "لوحة أصلية مطبوعة، دايرة ومربع (50 × 70 سم)",
+  "src_dir": "_sources/owned/MonoPrint001/2K",
+  "acg_id": null,
+  "owned_id": "MonoPrint001",
+  "res": "2K",
+  "repeat_m": 0.7,
+  "tintable": false,
+  "bsdf": {},
+  "applies_to": [
+   "panel"
+  ],
+  "price_sar_m2": 0,
+  "price_est": true,
+  "repeat_xy": [
+   0.5,
+   0.7
+  ]
+ },
+ "MAT-ART-MNA-002": {
+  "type": "art",
+  "subtype": "acrylic ink on canvas paper, giclée reproduction",
+  "name_en": "Original painting, Five ink bands (90 x 120 cm)",
+  "name_ar": "لوحة أصلية، خمس ضربات حبر (90 × 120 سم)",
+  "src_dir": "_sources/owned/MonoArt002/2K",
+  "acg_id": null,
+  "owned_id": "MonoArt002",
+  "res": "2K",
+  "repeat_m": 1.2,
+  "tintable": false,
+  "bsdf": {},
+  "applies_to": [
+   "panel"
+  ],
+  "price_sar_m2": 0,
+  "price_est": true,
+  "repeat_xy": [
+   0.9,
+   1.2
+  ]
  }
 }

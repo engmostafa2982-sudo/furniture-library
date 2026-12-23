@@ -93,6 +93,7 @@ print(f"{len(rows)} items, {len(mrows)} materials;", {s: sum(r['status'] == s fo
 
 # coverage matrix and batch plan against catalogue/room_kits.json (catalogue/COVERAGE.md, coverage.html)
 import subprocess
+subprocess.run([sys.executable, "-I", os.path.join(ROOT, "tools", "finish_tags.py")], check=True)        # rule: >=1 of the six styles + finish/colour on every slot; stops the build otherwise
 subprocess.run([sys.executable, "-I", os.path.join(ROOT, "tools", "coverage.py"), ROOT], check=True)
 subprocess.run([sys.executable, "-I", os.path.join(ROOT, "tools", "style_check.py"), ROOT], check=True)        # style_guide.json rules, per-style finishes
 subprocess.run([sys.executable, "-I", os.path.join(ROOT, "tools", "make_style_guide.py"), ROOT], check=True)

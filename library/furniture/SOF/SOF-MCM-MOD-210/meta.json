@@ -1,0 +1,52 @@
+{
+ "code": "SOF-MCM-MOD-210",
+ "dims_m": [
+  2.1,
+  0.8571,
+  0.8178
+ ],
+ "seat_height_m": 0.42,
+ "slots": [
+  "fabric",
+  "cushion",
+  "legs"
+ ],
+ "full_tris": 57568,
+ "web_tris": 24000,
+ "web_bytes": 933224,
+ "web_tex_px": 512,
+ "web_draco": false,
+ "textures": [
+  "SOF-MCM-MOD-210_Fabric066Mustard_Color_2k.jpg",
+  "SOF-MCM-MOD-210_Fabric066Mustard_NormalGL_2k.jpg",
+  "SOF-MCM-MOD-210_Fabric066Mustard_Roughness_2k.jpg",
+  "SOF-MCM-MOD-210_Wood066_Color_2k.jpg",
+  "SOF-MCM-MOD-210_Wood066_NormalGL_2k.jpg",
+  "SOF-MCM-MOD-210_Wood066_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/modern_family.py, sofa_mcm)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/SOF/SOF-MCM-MOD-210/SOF-MCM-MOD-210.blend",
+  "glb": "library/furniture/SOF/SOF-MCM-MOD-210/SOF-MCM-MOD-210.glb",
+  "web_glb": "library/furniture/SOF/SOF-MCM-MOD-210/SOF-MCM-MOD-210_web.glb",
+  "plan_svg": "library/furniture/SOF/SOF-MCM-MOD-210/SOF-MCM-MOD-210_plan.svg",
+  "ifc": "library/furniture/SOF/SOF-MCM-MOD-210/SOF-MCM-MOD-210.ifc",
+  "thumb": "library/furniture/SOF/SOF-MCM-MOD-210/SOF-MCM-MOD-210_thumb.png",
+  "textures": "library/furniture/SOF/SOF-MCM-MOD-210/textures/"
+ },
+ "build_log": [
+  "   2.5s geometry ok dims=[2.1, 0.8571, 0.8178] faces=29896 slots=['fabric', 'cushion', 'legs']",
+  "   2.6s seat height 0.42",
+  "   9.6s blend + full glb ok, textures=6",
+  "  55.9s plan svg ok",
+  "  57.2s ifc ok",
+  " 543.8s thumbnail ok",
+  " 562.3s web glb 0.93 MB, tex 512px q75, tris 24000, draco=False"
+ ]
+}

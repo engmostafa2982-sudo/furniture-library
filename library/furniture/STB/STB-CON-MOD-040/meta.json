@@ -1,0 +1,47 @@
+{
+ "code": "STB-CON-MOD-040",
+ "dims_m": [
+  0.404,
+  0.404,
+  0.5
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "concrete"
+ ],
+ "full_tris": 216,
+ "web_tris": 216,
+ "web_bytes": 285940,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "STB-CON-MOD-040_ConcreteCast001_Color_2k.jpg",
+  "STB-CON-MOD-040_ConcreteCast001_NormalGL_2k.jpg",
+  "STB-CON-MOD-040_ConcreteCast001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/modern_family.py, pedestal_concrete)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/STB/STB-CON-MOD-040/STB-CON-MOD-040.blend",
+  "glb": "library/furniture/STB/STB-CON-MOD-040/STB-CON-MOD-040.glb",
+  "web_glb": "library/furniture/STB/STB-CON-MOD-040/STB-CON-MOD-040_web.glb",
+  "plan_svg": "library/furniture/STB/STB-CON-MOD-040/STB-CON-MOD-040_plan.svg",
+  "ifc": "library/furniture/STB/STB-CON-MOD-040/STB-CON-MOD-040.ifc",
+  "thumb": "library/furniture/STB/STB-CON-MOD-040/STB-CON-MOD-040_thumb.png",
+  "textures": "library/furniture/STB/STB-CON-MOD-040/textures/"
+ },
+ "build_log": [
+  "   0.3s geometry ok dims=[0.404, 0.404, 0.5] faces=108 slots=['concrete']",
+  "   0.3s seat height None",
+  "   1.8s blend + full glb ok, textures=3",
+  "   2.3s plan svg ok",
+  "   2.7s ifc ok",
+  " 338.2s thumbnail ok",
+  " 339.0s web glb 0.29 MB, tex 1024px q82, tris 216, draco=False"
+ ]
+}

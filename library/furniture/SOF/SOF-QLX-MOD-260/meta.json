@@ -1,0 +1,53 @@
+{
+ "code": "SOF-QLX-MOD-260",
+ "dims_m": [
+  2.5997,
+  1.0209,
+  0.69
+ ],
+ "seat_height_m": 0.4,
+ "slots": [
+  "fabric",
+  "cushion",
+  "legs"
+ ],
+ "full_tris": 840204,
+ "web_tris": 100000,
+ "web_bytes": 908716,
+ "web_tex_px": 1024,
+ "web_draco": true,
+ "textures": [
+  "SOF-QLX-MOD-260_Fabric084Taupe_Color_2k.jpg",
+  "SOF-QLX-MOD-260_Fabric084Taupe_NormalGL_2k.jpg",
+  "SOF-QLX-MOD-260_Fabric084Taupe_Roughness_2k.jpg",
+  "SOF-QLX-MOD-260_Wood066_Color_2k.jpg",
+  "SOF-QLX-MOD-260_Wood066_NormalGL_2k.jpg",
+  "SOF-QLX-MOD-260_Wood066_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/sofa_straight.py, build)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/SOF/SOF-QLX-MOD-260/SOF-QLX-MOD-260.blend",
+  "glb": "library/furniture/SOF/SOF-QLX-MOD-260/SOF-QLX-MOD-260.glb",
+  "web_glb": "library/furniture/SOF/SOF-QLX-MOD-260/SOF-QLX-MOD-260_web.glb",
+  "plan_svg": "library/furniture/SOF/SOF-QLX-MOD-260/SOF-QLX-MOD-260_plan.svg",
+  "ifc": "library/furniture/SOF/SOF-QLX-MOD-260/SOF-QLX-MOD-260.ifc",
+  "thumb": "library/furniture/SOF/SOF-QLX-MOD-260/SOF-QLX-MOD-260_thumb.png",
+  "textures": "library/furniture/SOF/SOF-QLX-MOD-260/textures/"
+ },
+ "build_log": [
+  "  13.5s geometry ok dims=[2.5997, 1.0209, 0.69] faces=437478 slots=['fabric', 'cushion', 'legs']",
+  "  13.7s seat height 0.4",
+  "full glb textures re-encoded JPEG q92 (33.1 MB)",
+  "  30.5s blend + full glb ok, textures=6",
+  " 101.0s plan svg ok",
+  " 102.3s ifc ok",
+  " 410.5s thumbnail ok",
+  " 433.6s web glb 0.91 MB, tex 1024px q80, tris 100000, draco=True"
+ ]
+}

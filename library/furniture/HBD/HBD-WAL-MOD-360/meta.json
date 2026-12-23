@@ -1,0 +1,52 @@
+{
+ "code": "HBD-WAL-MOD-360",
+ "dims_m": [
+  3.67,
+  0.176,
+  1.298
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "fabric",
+  "frame"
+ ],
+ "full_tris": 403574,
+ "web_tris": 100000,
+ "web_bytes": 949312,
+ "web_tex_px": 1024,
+ "web_draco": true,
+ "textures": [
+  "HBD-WAL-MOD-360_Fabric084Taupe_Color_2k.jpg",
+  "HBD-WAL-MOD-360_Fabric084Taupe_NormalGL_2k.jpg",
+  "HBD-WAL-MOD-360_Fabric084Taupe_Roughness_2k.jpg",
+  "HBD-WAL-MOD-360_Wood066_Color_2k.jpg",
+  "HBD-WAL-MOD-360_Wood066_NormalGL_2k.jpg",
+  "HBD-WAL-MOD-360_Wood066_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/classic_bed.py, headboard_wall_panels)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/HBD/HBD-WAL-MOD-360/HBD-WAL-MOD-360.blend",
+  "glb": "library/furniture/HBD/HBD-WAL-MOD-360/HBD-WAL-MOD-360.glb",
+  "web_glb": "library/furniture/HBD/HBD-WAL-MOD-360/HBD-WAL-MOD-360_web.glb",
+  "plan_svg": "library/furniture/HBD/HBD-WAL-MOD-360/HBD-WAL-MOD-360_plan.svg",
+  "ifc": "library/furniture/HBD/HBD-WAL-MOD-360/HBD-WAL-MOD-360.ifc",
+  "thumb": "library/furniture/HBD/HBD-WAL-MOD-360/HBD-WAL-MOD-360_thumb.png",
+  "textures": "library/furniture/HBD/HBD-WAL-MOD-360/textures/"
+ },
+ "build_log": [
+  "cleanup: 25 degenerate faces dissolved",
+  " 542.1s geometry ok dims=[3.67, 0.176, 1.298] faces=326055 slots=['fabric', 'frame']",
+  " 542.2s seat height None",
+  " 545.4s blend + full glb ok, textures=6",
+  " 572.2s plan svg ok",
+  " 572.6s ifc ok",
+  " 698.9s thumbnail ok",
+  " 706.8s web glb 0.95 MB, tex 1024px q80, tris 100000, draco=True"
+ ]
+}

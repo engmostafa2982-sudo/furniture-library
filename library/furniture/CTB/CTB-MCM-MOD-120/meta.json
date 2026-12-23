@@ -1,0 +1,47 @@
+{
+ "code": "CTB-MCM-MOD-120",
+ "dims_m": [
+  1.2,
+  0.62,
+  0.4025
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "wood"
+ ],
+ "full_tris": 1900,
+ "web_tris": 1900,
+ "web_bytes": 289904,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "CTB-MCM-MOD-120_Wood068Teak_Color_2k.jpg",
+  "CTB-MCM-MOD-120_Wood068Teak_NormalGL_2k.jpg",
+  "CTB-MCM-MOD-120_Wood068Teak_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/modern_family.py, coffee_mcm)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/CTB/CTB-MCM-MOD-120/CTB-MCM-MOD-120.blend",
+  "glb": "library/furniture/CTB/CTB-MCM-MOD-120/CTB-MCM-MOD-120.glb",
+  "web_glb": "library/furniture/CTB/CTB-MCM-MOD-120/CTB-MCM-MOD-120_web.glb",
+  "plan_svg": "library/furniture/CTB/CTB-MCM-MOD-120/CTB-MCM-MOD-120_plan.svg",
+  "ifc": "library/furniture/CTB/CTB-MCM-MOD-120/CTB-MCM-MOD-120.ifc",
+  "thumb": "library/furniture/CTB/CTB-MCM-MOD-120/CTB-MCM-MOD-120_thumb.png",
+  "textures": "library/furniture/CTB/CTB-MCM-MOD-120/textures/"
+ },
+ "build_log": [
+  "   0.2s geometry ok dims=[1.2, 0.62, 0.4025] faces=1004 slots=['wood']",
+  "   0.2s seat height None",
+  "   2.2s blend + full glb ok, textures=3",
+  "   5.7s plan svg ok",
+  "   6.1s ifc ok",
+  " 471.8s thumbnail ok",
+  " 474.2s web glb 0.29 MB, tex 1024px q82, tris 1900, draco=False"
+ ]
+}

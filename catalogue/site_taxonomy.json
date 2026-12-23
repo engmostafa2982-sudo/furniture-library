@@ -50,7 +50,10 @@
        "MAT-FAB-CHR-066",
        "MAT-LEA-BLK-029",
        "MAT-STN-BLK-016",
-       "MAT-GLS-CLR-001"
+       "MAT-GLS-CLR-001",
+       "MAT-PNT-GWH-001",
+       "MAT-PNT-GBK-001",
+       "MAT-CON-GRY-001"
       ],
       "accent": [
        "MAT-LEA-TAN-029",
@@ -72,8 +75,8 @@
        "MAT-TEX-MED-001"
       ]
      },
-     "needs_ar": "ورنيش لامع أبيض وأسود، وأكريليك، وسطوح منحنية لامعة (للفيوتشرستك)",
-     "needs_en": "White and black high-gloss lacquer, acrylic, glossy curved surfaces (for futuristic)",
+     "needs_ar": "أكريليك شفاف (لقطع فيوتشرستك أكتر)",
+     "needs_en": "Clear acrylic (for more futuristic pieces)",
      "styles": [
       {
        "id": "modern",
@@ -132,6 +135,7 @@
        "shift_ar": "أبيض وأسود ورمادي بس، من غير خشب دافي.",
        "shift_en": "Black, white and grey only; no warm wood.",
        "prefer": [
+        "MAT-PNT-GBK-001",
         "MAT-PNT-CHR-001",
         "MAT-PNT-WHT-001",
         "MAT-MET-BLK-046",
@@ -145,7 +149,7 @@
        "id": "futuristic",
        "name_ar": "فيوتشرستك",
        "name_en": "Futuristic",
-       "fit": "base",
+       "fit": "near",
        "maps_to": "modern",
        "palette": [
         "#f5f5f5",
@@ -153,9 +157,10 @@
         "#1b1b1d",
         "#7fd3ff"
        ],
-       "shift_ar": "سطوح لامعة ومنحنيات ناعمة وإضاءة مخفية؛ محتاج قطع مخصوص.",
-       "shift_en": "Gloss, fluid curves and hidden lighting; needs dedicated pieces.",
+       "shift_ar": "سطوح لامعة ومنحنيات ناعمة وإضاءة مخفية.",
+       "shift_en": "Gloss, fluid curves and hidden lighting.",
        "prefer": [
+        "MAT-PNT-GWH-001",
         "MAT-PNT-WHT-001",
         "MAT-MET-CHR-001",
         "MAT-GLS-CLR-001",
@@ -192,7 +197,8 @@
        "MAT-MET-BBZ-001",
        "MAT-WOD-SMK-068",
        "MAT-FAB-BCL-001",
-       "MAT-CRD-PAP-001"
+       "MAT-CRD-PAP-001",
+       "MAT-CON-GRY-001"
       ],
       "avoid": [
        "MAT-MET-BRS-007",
@@ -308,7 +314,8 @@
        "MAT-GLS-MIR-001",
        "MAT-FAB-EMR-084",
        "MAT-FAB-NVY-084",
-       "MAT-TEX-SLK-001"
+       "MAT-TEX-SLK-001",
+       "MAT-PNT-GBK-001"
       ],
       "avoid": [
        "MAT-RTN-NAT-011",
@@ -408,17 +415,18 @@
      "materials": {
       "core": [
        "MAT-WOD-WAL-066",
-       "MAT-WOD-TEA-068",
        "MAT-WOD-OAK-068",
        "MAT-MET-BLK-046",
        "MAT-MET-CHR-001",
        "MAT-LEA-TAN-029",
        "MAT-LEA-BLK-029",
        "MAT-FAB-STN-066",
-       "MAT-FAB-CHR-066"
+       "MAT-FAB-CHR-066",
+       "MAT-CON-GRY-001",
+       "MAT-FAB-MUS-066",
+       "MAT-WOD-TEA-068"
       ],
       "accent": [
-       "MAT-FAB-MUS-066",
        "MAT-FAB-RST-066",
        "MAT-FAB-SGE-066",
        "MAT-PNT-TEA-001"
@@ -432,14 +440,14 @@
        "MAT-FAB-BCL-001"
       ]
      },
-     "needs_ar": "خرسانة ظاهرة، ومواسير كروم مثنية، وخشب تيك بأرجل مدببة",
-     "needs_en": "Board-formed concrete, bent chrome tube, teak with tapered legs",
+     "needs_ar": "خرسانة بطبعة ألواح الخشب (بروتاليست خشن)",
+     "needs_en": "Board-formed concrete (rougher brutalist)",
      "styles": [
       {
        "id": "mid_century",
        "name_ar": "ميد سنشري مودرن",
        "name_en": "Mid-century modern",
-       "fit": "base",
+       "fit": "near",
        "maps_to": "scandinavian",
        "palette": [
         "#6b4426",
@@ -450,9 +458,9 @@
        "shift_ar": "جوز وتيك، وأرجل مدببة مايلة، وخردلي وأخضر زيتي.",
        "shift_en": "Walnut and teak, splayed tapered legs, mustard and olive.",
        "prefer": [
-        "MAT-WOD-WAL-066",
         "MAT-WOD-TEA-068",
         "MAT-FAB-MUS-066",
+        "MAT-WOD-WAL-066",
         "MAT-LEA-TAN-029"
        ]
       },
@@ -460,7 +468,7 @@
        "id": "bauhaus",
        "name_ar": "باوهاوس",
        "name_en": "Bauhaus",
-       "fit": "base",
+       "fit": "near",
        "maps_to": "modern",
        "palette": [
         "#111111",
@@ -480,7 +488,7 @@
        "id": "brutalist",
        "name_ar": "بروتاليست",
        "name_en": "Brutalist",
-       "fit": "base",
+       "fit": "near",
        "maps_to": "modern",
        "palette": [
         "#8b8a86",
@@ -488,10 +496,10 @@
         "#c9c5bd",
         "#2d2b28"
        ],
-       "shift_ar": "خرسانة وكتل تقيلة؛ محتاج خامة خرسانة.",
-       "shift_en": "Concrete and heavy massing; needs a concrete material.",
+       "shift_ar": "خرسانة وكتل تقيلة.",
+       "shift_en": "Concrete and heavy massing.",
        "prefer": [
-        "MAT-SLD-SLT-001",
+        "MAT-CON-GRY-001",
         "MAT-TIL-GRY-001",
         "MAT-FAB-CHR-066",
         "MAT-MET-BLK-046"
@@ -916,7 +924,8 @@
        "MAT-FAB-CHP-084",
        "MAT-GLS-MIR-001",
        "MAT-WOD-WAL-066",
-       "MAT-PNT-BLK-001"
+       "MAT-PNT-BLK-001",
+       "MAT-PNT-GBK-001"
       ],
       "accent": [
        "MAT-GLS-FLT-001",
@@ -1068,7 +1077,9 @@
        "MAT-FAB-MUD-001",
        "MAT-FAB-BCL-001",
        "MAT-TEX-BNO-001",
-       "MAT-TEX-VNT-001"
+       "MAT-TEX-VNT-001",
+       "MAT-PNT-GWH-001",
+       "MAT-PNT-GBK-001"
       ]
      },
      "needs_ar": "ألوان القط العسيري، وطين مضغوط، وأبواب خشب ملونة (رواشن)",
@@ -1353,7 +1364,9 @@
        "MAT-TEX-BNO-001",
        "MAT-FAB-BCL-001",
        "MAT-TEX-VNT-001",
-       "MAT-FEL-GRY-001"
+       "MAT-FEL-GRY-001",
+       "MAT-PNT-GWH-001",
+       "MAT-PNT-GBK-001"
       ]
      },
      "needs_ar": "زليج، وبلاط إزنيك، وتطعيم صدف، ونحاس مخرّم",
@@ -1590,7 +1603,9 @@
        "MAT-FAB-CHP-084",
        "MAT-TEX-MED-001",
        "MAT-TEX-TRD-001",
-       "MAT-TEX-SAD-001"
+       "MAT-TEX-SAD-001",
+       "MAT-PNT-GWH-001",
+       "MAT-PNT-GBK-001"
       ]
      },
      "needs_ar": "خشب صنوبر وتنوب خام (للكابين)",
@@ -1720,7 +1735,9 @@
        "MAT-MET-CHR-001",
        "MAT-PNT-BLS-001",
        "MAT-PNT-SKY-001",
-       "MAT-GLS-MIR-001"
+       "MAT-GLS-MIR-001",
+       "MAT-PNT-GWH-001",
+       "MAT-PNT-GBK-001"
       ]
      },
      "needs_ar": "تاتامي، وشوجي (ورق على خشب)، وخشب محروق (شو سوجي بان)",
@@ -1852,7 +1869,9 @@
        "MAT-FAB-NVY-084",
        "MAT-FAB-EMR-084",
        "MAT-FAB-CHP-084",
-       "MAT-GLS-MIR-001"
+       "MAT-GLS-MIR-001",
+       "MAT-PNT-GWH-001",
+       "MAT-PNT-GBK-001"
       ]
      },
      "needs_ar": "",
@@ -1985,7 +2004,9 @@
        "MAT-TEX-MED-001",
        "MAT-TEX-TRD-001",
        "MAT-GLS-MIR-001",
-       "MAT-PNT-BLS-001"
+       "MAT-PNT-BLS-001",
+       "MAT-PNT-GWH-001",
+       "MAT-PNT-GBK-001"
       ]
      },
      "needs_ar": "خشب معاد استخدامه (ريكليمد)، وشيبلاب، وحوض فارم هاوس، وحجر خام",
@@ -2084,7 +2105,9 @@
        "MAT-PNT-CHR-001",
        "MAT-MET-BLK-046",
        "MAT-FAB-MUD-001",
-       "MAT-TEX-BNO-001"
+       "MAT-TEX-BNO-001",
+       "MAT-PNT-GWH-001",
+       "MAT-PNT-GBK-001"
       ]
      },
      "needs_ar": "خشب مقشّر مدهون، وتوال دو جوي، وحجر توسكاني، وخشب شاليه",
@@ -2202,7 +2225,9 @@
        "MAT-WOD-SMK-068",
        "MAT-PNT-CHR-001",
        "MAT-FAB-NVY-084",
-       "MAT-MET-BLK-046"
+       "MAT-MET-BLK-046",
+       "MAT-PNT-GWH-001",
+       "MAT-PNT-GBK-001"
       ]
      },
      "needs_ar": "خشب مقشّر أبيض، وأقمشة مورّدة، ودانتيل",
@@ -2316,7 +2341,9 @@
        "MAT-FAB-CHP-084",
        "MAT-FAB-MUD-001",
        "MAT-TEX-KLM-001",
-       "MAT-TEX-BNO-001"
+       "MAT-TEX-BNO-001",
+       "MAT-PNT-GWH-001",
+       "MAT-PNT-GBK-001"
       ]
      },
      "needs_ar": "خشب متعرض للبحر، وحبال بحرية، وكتان أزرق مقلّم",
@@ -2439,7 +2466,9 @@
        "MAT-FAB-NVY-084",
        "MAT-FAB-EMR-084",
        "MAT-FAB-CHP-084",
-       "MAT-GLS-MIR-001"
+       "MAT-GLS-MIR-001",
+       "MAT-PNT-GWH-001",
+       "MAT-PNT-GBK-001"
       ]
      },
      "needs_ar": "بلاط مطلي يدوي، وحديد مشغول، وزيتي",
@@ -2539,7 +2568,9 @@
        "MAT-PNT-NVY-001",
        "MAT-FAB-NVY-084",
        "MAT-FAB-CHP-084",
-       "MAT-GLS-MIR-001"
+       "MAT-GLS-MIR-001",
+       "MAT-PNT-GWH-001",
+       "MAT-PNT-GBK-001"
       ]
      },
      "needs_ar": "خشب تيك محفور بالي، وسقف قش، وحجر بركاني",
@@ -2640,7 +2671,8 @@
       ],
       "accent": [
        "MAT-GLS-BRZ-001",
-       "MAT-GLS-FLT-001"
+       "MAT-GLS-FLT-001",
+       "MAT-PNT-GBK-001"
       ],
       "avoid": [
        "MAT-RTN-NAT-011",
@@ -2861,7 +2893,8 @@
        "MAT-FAB-NVY-084",
        "MAT-FAB-EMR-084",
        "MAT-MET-BBZ-001",
-       "MAT-MET-BRS-007"
+       "MAT-MET-BRS-007",
+       "MAT-PNT-GBK-001"
       ],
       "accent": [
        "MAT-GLS-BRZ-001",
@@ -2967,7 +3000,8 @@
        "MAT-FAB-CHR-066",
        "MAT-FAB-STN-066",
        "MAT-TIL-GRY-001",
-       "MAT-SLD-SLT-001"
+       "MAT-SLD-SLT-001",
+       "MAT-CON-GRY-001"
       ],
       "accent": [
        "MAT-FAB-RST-066",
@@ -3222,7 +3256,9 @@
        "MAT-FAB-CHP-084",
        "MAT-GLS-MIR-001",
        "MAT-PNT-BLS-001",
-       "MAT-PNT-SKY-001"
+       "MAT-PNT-SKY-001",
+       "MAT-PNT-GWH-001",
+       "MAT-PNT-GBK-001"
       ]
      },
      "needs_ar": "بلاط تالافيرا، وحديد مشغول، وكوارتز أمريكي أصلي، وخشب كمرات",
@@ -3323,7 +3359,9 @@
        "MAT-PNT-SKY-001",
        "MAT-PNT-BLS-001",
        "MAT-FAB-CHP-084",
-       "MAT-GLS-MIR-001"
+       "MAT-GLS-MIR-001",
+       "MAT-PNT-GWH-001",
+       "MAT-PNT-GBK-001"
       ]
      },
      "needs_ar": "خشب أفريقي محفور، وخرز، وجلد حيوانات صناعي",

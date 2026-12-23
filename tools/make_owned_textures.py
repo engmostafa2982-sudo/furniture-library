@@ -1354,3 +1354,73 @@ def waffle(name, rgb, seed, desc):
 
 waffle("WaffleWhite001", (240, 238, 232), 185, "cotton waffle weave, white, 4 mm cells, 0.16 m tile")
 metal_finish("BrassSatin001", (212, 184, 124), 0.2, 186, "satin aged brass (unlacquered look) on solid brass, fine soft brushing, no hammering, 0.2 m tile", brushed=0.35)
+
+
+# ================================================================ batch 19 (modern family: futuristic, monochrome, brutalist)
+def gloss(name, rgb, seed, desc):
+    """High-gloss lacquer (polyester / 2K PU, polished): almost no orange-peel, very low roughness."""
+    r_ = np.random.default_rng(seed); n = 1024
+    cloud = _fine(r_, n, 70); fine = _fine(r_, n, 2)
+    col = np.zeros((n, n, 3)) + np.array(rgb) * (1 + 0.002 * cloud[..., None])
+    save(name, {"Color": col, "NormalGL": normal_from(0.05 * cloud + 0.004 * fine, 0.3),
+                "Roughness": (0.06 + 0.008 * cloud).clip(0, 1) * 255},
+         {"dimX_cm": 50, "dimY_cm": 50, "desc": desc})
+
+
+gloss("GlossWhite001", (240, 239, 236), 191, "white high-gloss polyester lacquer, polished, 0.5 m tile")
+gloss("GlossBlack001", (16, 16, 17), 192, "black high-gloss polyester lacquer (piano finish), polished, 0.5 m tile")
+
+# ---------------------------------------------------------------- cast concrete (smooth, architectural, sealed matt), 1.0 m tile
+r_ = np.random.default_rng(193); n = 2048
+cloud = _fine(r_, n, 220); mid = _fine(r_, n, 40); grain = _fine(r_, n, 1.3)
+pores = (r_.random((n, n)) < 0.0012).astype(float)
+pores = _fft_conv(pores, np.outer(*(2 * [np.exp(-((np.minimum(np.arange(n), n - np.arange(n)) / 1.6) ** 2))]))); pores /= pores.max()
+CONC = np.array((168, 164, 156))
+shade = 1 + 0.05 * cloud + 0.025 * mid + 0.02 * grain - 0.35 * pores
+col = CONC * shade[..., None]
+save("ConcreteCast001", {"Color": col, "NormalGL": normal_from(0.25 * grain + 0.6 * mid * 0.1 - 2.0 * pores, 0.8),
+                         "Roughness": (0.78 + 0.05 * cloud + 0.1 * pores).clip(0, 1) * 255},
+     {"dimX_cm": 100, "dimY_cm": 100, "desc": "smooth cast architectural concrete, sealed matt, fine aggregate and pinholes, 1.0 m tile"})
+
+# ---------------------------------------------------------------- monochrome rug, 2.0 x 3.0 m: ivory field, offset black arcs and lines (original)
+W, H = 2000, 3000
+yy, xx = np.mgrid[0:H, 0:W]
+IVORY, INKB = np.array((228, 224, 214)), np.array((28, 28, 29))
+ink = np.zeros((H, W), bool)
+for cx_, cy_, r0_, r1_ in ((520, 900, 300, 380), (1480, 2100, 420, 500), (1480, 2100, 200, 240)):
+    rr = np.hypot(xx - cx_, yy - cy_); ink |= (rr > r0_) & (rr < r1_) & (yy < cy_ + 0)
+ink |= (np.abs(yy - 1500) < 22) & (xx > 200) & (xx < 1300)
+ink |= (np.abs(xx - 1300) < 22) & (yy > 1500) & (yy < 2700)
+ink |= (np.abs(yy - 450) < 14) & (xx > 900) & (xx < 1800)
+d_edge = np.minimum(np.minimum(xx, W - 1 - xx), np.minimum(yy, H - 1 - yy)); ink |= (d_edge >= 60) & (d_edge < 76)
+rng = np.random.default_rng(194)
+fib = rng.normal(0, 1, (H, W)); tuft = rng.normal(0, 1, (H // 3 + 1, W // 3 + 1))[yy // 3, xx // 3]
+col = np.where(ink[..., None], INKB, IVORY) * (1 + 0.04 * tuft[..., None] + 0.02 * fib[..., None])
+save("MonoRug001", {"Color": col, "NormalGL": normal_from(0.5 + 0.25 * tuft + 0.15 * fib, 0.9), "Roughness": (0.94 + 0.03 * fib.clip(-1, 1)) * 255},
+     {"dimX_cm": 200, "dimY_cm": 300, "desc": "original monochrome rug design: ivory field, black arcs and lines, cut-pile wool, 2.0 x 3.0 m, mapped once"})
+
+# ---------------------------------------------------------------- monochrome prints (original)
+W, H = 500, 700
+yy, xx = np.mgrid[0:H, 0:W]; yy = H - 1 - yy
+PAPERW = np.array((242, 240, 235)); BK = np.array((26, 26, 27)); GR = np.array((150, 148, 144))
+col = np.zeros((H, W, 3)) + PAPERW
+col[np.hypot(xx - 190, yy - 430) < 120] = BK                                  # black circle
+col[(xx > 230) & (xx < 400) & (yy > 140) & (yy < 330)] = GR                    # grey block
+col[(np.abs(xx - 120 - (yy - 120) * 0.0) < 6) & (yy > 120) & (yy < 330)] = BK  # thin black bar
+save("MonoPrint001", {"Color": col * (1 + 0.01 * paper(H, W, 195)[..., None]), "NormalGL": normal_from(0.08 * paper(H, W, 195), 1.0),
+                      "Roughness": np.full((H, W), 0.86 * 255)},
+     {"dimX_cm": 50, "dimY_cm": 70, "desc": "original print: black circle, grey block and a thin bar on white, 500 x 700 mm"})
+W, H = 900, 1200
+yy, xx = np.mgrid[0:H, 0:W]; yy = H - 1 - yy
+g = paper(H, W, 196)
+col = np.zeros((H, W, 3)) + PAPERW
+stroke = np.zeros((H, W))
+for k in range(5):                                                              # five broad dry-brush ink bands
+    y0 = 220 + k * 170; wob = 18 * np.sin(xx / 90.0 + k) + 10 * np.sin(xx / 31.0 + 2 * k)
+    band_ = np.abs(yy - y0 - wob) < (38 - 4 * k)
+    dry = (g > -0.6 - 0.15 * k)
+    stroke = np.maximum(stroke, (band_ & dry & (xx > 90 + 30 * k) & (xx < 820 - 25 * k)).astype(float) * (1 - 0.13 * k))
+col = col * (1 - stroke[..., None]) + BK * stroke[..., None]
+save("MonoArt002", {"Color": col * (1 + 0.012 * g[..., None]), "NormalGL": normal_from(0.08 * g + 0.4 * stroke, 1.0),
+                    "Roughness": (0.86 - 0.2 * stroke) * 255},
+     {"dimX_cm": 90, "dimY_cm": 120, "desc": "original painting: five black dry-brush ink bands on white, 900 x 1200 mm"})

@@ -27,6 +27,68 @@ SUPABASE_URL=.. SUPABASE_KEY=.. python3 -I tools/upload_supabase.py . <batch> <m
 python3 -I tools/make_viewer.py .                                     # index.html (run after every batch)
 ```
 
+## Rules every item must meet (checked on every catalogue build)
+
+`tools/finish_tags.py` runs inside `tools/make_catalogue.py`. **It stops the build** if any item breaks either rule:
+
+1. **Style:** every item carries at least one style, and only from the six library styles, spelled exactly:
+   * `modern`
+   * `warm_contemporary`
+   * `scandinavian`
+   * `bohemian`
+   * `modern_classic`
+   * `modern_arabic`
+2. **Finish:** every slot names its material, material type and colour, so the site can filter and pick by colour.
+
+In `items.json`, each item carries:
+
+| Field | Content |
+|---|---|
+| `finish` | Per slot: material code, type, EN/AR name, colour hex, `colour_family`, `colour_ar` |
+| `colours` | Colour families of the default finish |
+| `colour_options` | Every colour the item can take with its listed finish options |
+| `material_types` | Material types of the default finish |
+
+There are 17 colour families:
+
+| Family | Arabic |
+|---|---|
+| `white` | أبيض |
+| `cream` | كريمي |
+| `beige` | بيج |
+| `brown` | بني |
+| `black` | أسود |
+| `grey` | رمادي |
+| `gold` | دهبي |
+| `silver` | فضي |
+| `copper` | نحاسي |
+| `red` | أحمر |
+| `orange` | برتقالي/تراكوتا |
+| `yellow` | أصفر/مستردة |
+| `green` | أخضر |
+| `blue` | أزرق |
+| `pink` | وردي |
+| `purple` | بنفسجي |
+| `clear` | شفاف |
+
+How a material gets its family:
+* From the first colour word in its English name (`ivory with charcoal` gives cream).
+* If the name has no colour word, from its average texture colour.
+* `catalogue/material_colours.json` overrides any material by hand.
+
+Slots that keep a scanned (Poly Haven) texture:
+* Their colour is measured from the texture by `tools/original_finishes.py`, which writes `catalogue/original_finishes.json`.
+* Where one texture covers several slots, or the slot name does not say the material, the slot is set by hand in `catalogue/original_finish_overrides.json`.
+* Run `tools/original_finishes.py` again whenever a scanned item is added.
+
+In Supabase, `items` has `finish` (jsonb) plus `colours`, `colour_options` and `material_types` (text[], GIN-indexed). `materials` has `colour_family`. Filter by colour like this:
+
+```
+select * from items where colours @> '{black}'
+```
+
+The viewer (`index.html`) has a colour filter, with an option to include finish options.
+
 ## Coverage and batch planning
 
 Batches are chosen from data, not ad hoc:

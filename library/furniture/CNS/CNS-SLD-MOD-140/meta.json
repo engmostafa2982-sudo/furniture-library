@@ -1,0 +1,52 @@
+{
+ "code": "CNS-SLD-MOD-140",
+ "dims_m": [
+  1.4,
+  0.38,
+  0.78
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "wood",
+  "metal"
+ ],
+ "full_tris": 1404,
+ "web_tris": 1404,
+ "web_bytes": 427148,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "CNS-SLD-MOD-140_Metal046A_Color_2k.jpg",
+  "CNS-SLD-MOD-140_Metal046A_Metalness_2k.jpg",
+  "CNS-SLD-MOD-140_Metal046A_NormalGL_2k.jpg",
+  "CNS-SLD-MOD-140_Metal046A_Roughness_2k.jpg",
+  "CNS-SLD-MOD-140_Wood068Smoked_Color_2k.jpg",
+  "CNS-SLD-MOD-140_Wood068Smoked_NormalGL_2k.jpg",
+  "CNS-SLD-MOD-140_Wood068Smoked_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/modern_family.py, console_sled)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/CNS/CNS-SLD-MOD-140/CNS-SLD-MOD-140.blend",
+  "glb": "library/furniture/CNS/CNS-SLD-MOD-140/CNS-SLD-MOD-140.glb",
+  "web_glb": "library/furniture/CNS/CNS-SLD-MOD-140/CNS-SLD-MOD-140_web.glb",
+  "plan_svg": "library/furniture/CNS/CNS-SLD-MOD-140/CNS-SLD-MOD-140_plan.svg",
+  "ifc": "library/furniture/CNS/CNS-SLD-MOD-140/CNS-SLD-MOD-140.ifc",
+  "thumb": "library/furniture/CNS/CNS-SLD-MOD-140/CNS-SLD-MOD-140_thumb.png",
+  "textures": "library/furniture/CNS/CNS-SLD-MOD-140/textures/"
+ },
+ "build_log": [
+  "   0.1s geometry ok dims=[1.4, 0.38, 0.78] faces=702 slots=['wood', 'metal']",
+  "   0.1s seat height None",
+  "   1.6s blend + full glb ok, textures=7",
+  "   2.3s plan svg ok",
+  "   2.6s ifc ok",
+  " 425.5s thumbnail ok",
+  " 432.2s web glb 0.43 MB, tex 1024px q82, tris 1404, draco=False"
+ ]
+}

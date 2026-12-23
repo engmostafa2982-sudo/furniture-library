@@ -1,0 +1,55 @@
+{
+ "code": "DEC-CFS-MOD-050",
+ "dims_m": [
+  0.5,
+  0.32,
+  0.315
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "tray",
+  "ceramic",
+  "metal"
+ ],
+ "full_tris": 4764,
+ "web_tris": 4764,
+ "web_bytes": 723712,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "DEC-CFS-MOD-050_MatteBlackPVD001_Color_2k.jpg",
+  "DEC-CFS-MOD-050_MatteBlackPVD001_NormalGL_2k.jpg",
+  "DEC-CFS-MOD-050_MatteBlackPVD001_Roughness_2k.jpg",
+  "DEC-CFS-MOD-050_Porcelain001_Color_2k.jpg",
+  "DEC-CFS-MOD-050_Porcelain001_NormalGL_2k.jpg",
+  "DEC-CFS-MOD-050_Porcelain001_Roughness_2k.jpg",
+  "DEC-CFS-MOD-050_Wood068Smoked_Color_2k.jpg",
+  "DEC-CFS-MOD-050_Wood068Smoked_NormalGL_2k.jpg",
+  "DEC-CFS-MOD-050_Wood068Smoked_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/modern_family.py, coffee_set_tray)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/decor/DEC/DEC-CFS-MOD-050/DEC-CFS-MOD-050.blend",
+  "glb": "library/decor/DEC/DEC-CFS-MOD-050/DEC-CFS-MOD-050.glb",
+  "web_glb": "library/decor/DEC/DEC-CFS-MOD-050/DEC-CFS-MOD-050_web.glb",
+  "plan_svg": "library/decor/DEC/DEC-CFS-MOD-050/DEC-CFS-MOD-050_plan.svg",
+  "ifc": "library/decor/DEC/DEC-CFS-MOD-050/DEC-CFS-MOD-050.ifc",
+  "thumb": "library/decor/DEC/DEC-CFS-MOD-050/DEC-CFS-MOD-050_thumb.png",
+  "textures": "library/decor/DEC/DEC-CFS-MOD-050/textures/"
+ },
+ "build_log": [
+  "   0.3s geometry ok dims=[0.5, 0.32, 0.315] faces=2904 slots=['tray', 'ceramic', 'metal']",
+  "   0.3s seat height None",
+  "   4.5s blend + full glb ok, textures=9",
+  "  11.2s plan svg ok",
+  "  11.6s ifc ok",
+  " 401.7s thumbnail ok",
+  " 407.1s web glb 0.72 MB, tex 1024px q82, tris 4764, draco=False"
+ ]
+}

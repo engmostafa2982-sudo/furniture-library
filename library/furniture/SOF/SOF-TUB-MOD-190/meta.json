@@ -1,0 +1,51 @@
+{
+ "code": "SOF-TUB-MOD-190",
+ "dims_m": [
+  1.9,
+  0.82,
+  0.72
+ ],
+ "seat_height_m": 0.42,
+ "slots": [
+  "leather",
+  "metal"
+ ],
+ "full_tris": 24928,
+ "web_tris": 24928,
+ "web_bytes": 719184,
+ "web_tex_px": 1024,
+ "web_draco": true,
+ "textures": [
+  "SOF-TUB-MOD-190_ChromePolished001_Color_2k.jpg",
+  "SOF-TUB-MOD-190_ChromePolished001_NormalGL_2k.jpg",
+  "SOF-TUB-MOD-190_ChromePolished001_Roughness_2k.jpg",
+  "SOF-TUB-MOD-190_Leather029Black_Color_2k.jpg",
+  "SOF-TUB-MOD-190_Leather029Black_NormalGL_2k.jpg",
+  "SOF-TUB-MOD-190_Leather029Black_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/modern_family.py, sofa_tube)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/SOF/SOF-TUB-MOD-190/SOF-TUB-MOD-190.blend",
+  "glb": "library/furniture/SOF/SOF-TUB-MOD-190/SOF-TUB-MOD-190.glb",
+  "web_glb": "library/furniture/SOF/SOF-TUB-MOD-190/SOF-TUB-MOD-190_web.glb",
+  "plan_svg": "library/furniture/SOF/SOF-TUB-MOD-190/SOF-TUB-MOD-190_plan.svg",
+  "ifc": "library/furniture/SOF/SOF-TUB-MOD-190/SOF-TUB-MOD-190.ifc",
+  "thumb": "library/furniture/SOF/SOF-TUB-MOD-190/SOF-TUB-MOD-190_thumb.png",
+  "textures": "library/furniture/SOF/SOF-TUB-MOD-190/textures/"
+ },
+ "build_log": [
+  "   1.2s geometry ok dims=[1.9, 0.82, 0.72] faces=12840 slots=['leather', 'metal']",
+  "   1.2s seat height 0.42",
+  "   5.3s blend + full glb ok, textures=6",
+  "  45.6s plan svg ok",
+  "  47.0s ifc ok",
+  " 369.2s thumbnail ok",
+  " 371.6s web glb 0.72 MB, tex 1024px q80, tris 24928, draco=True"
+ ]
+}

@@ -1,0 +1,51 @@
+{
+ "code": "BEN-HTL-MOD-150",
+ "dims_m": [
+  1.51,
+  0.43,
+  0.467
+ ],
+ "seat_height_m": 0.46,
+ "slots": [
+  "frame",
+  "fabric"
+ ],
+ "full_tris": 25256,
+ "web_tris": 25256,
+ "web_bytes": 639284,
+ "web_tex_px": 1024,
+ "web_draco": true,
+ "textures": [
+  "BEN-HTL-MOD-150_Fabric084Taupe_Color_2k.jpg",
+  "BEN-HTL-MOD-150_Fabric084Taupe_NormalGL_2k.jpg",
+  "BEN-HTL-MOD-150_Fabric084Taupe_Roughness_2k.jpg",
+  "BEN-HTL-MOD-150_Wood066_Color_2k.jpg",
+  "BEN-HTL-MOD-150_Wood066_NormalGL_2k.jpg",
+  "BEN-HTL-MOD-150_Wood066_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/bedroom.py, bench_upholstered)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/BEN/BEN-HTL-MOD-150/BEN-HTL-MOD-150.blend",
+  "glb": "library/furniture/BEN/BEN-HTL-MOD-150/BEN-HTL-MOD-150.glb",
+  "web_glb": "library/furniture/BEN/BEN-HTL-MOD-150/BEN-HTL-MOD-150_web.glb",
+  "plan_svg": "library/furniture/BEN/BEN-HTL-MOD-150/BEN-HTL-MOD-150_plan.svg",
+  "ifc": "library/furniture/BEN/BEN-HTL-MOD-150/BEN-HTL-MOD-150.ifc",
+  "thumb": "library/furniture/BEN/BEN-HTL-MOD-150/BEN-HTL-MOD-150_thumb.png",
+  "textures": "library/furniture/BEN/BEN-HTL-MOD-150/textures/"
+ },
+ "build_log": [
+  "   1.3s geometry ok dims=[1.51, 0.43, 0.467] faces=13112 slots=['frame', 'fabric']",
+  "   1.3s seat height 0.46",
+  "   5.0s blend + full glb ok, textures=6",
+  "  32.6s plan svg ok",
+  "  33.5s ifc ok",
+  " 384.9s thumbnail ok",
+  " 394.7s web glb 0.64 MB, tex 1024px q80, tris 25256, draco=True"
+ ]
+}

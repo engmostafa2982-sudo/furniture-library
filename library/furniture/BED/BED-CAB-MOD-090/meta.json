@@ -1,0 +1,56 @@
+{
+ "code": "BED-CAB-MOD-090",
+ "dims_m": [
+  0.982,
+  1.96,
+  0.78
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "wood",
+  "drawer",
+  "bedding"
+ ],
+ "full_tris": 26716,
+ "web_tris": 24000,
+ "web_bytes": 870436,
+ "web_tex_px": 512,
+ "web_draco": false,
+ "textures": [
+  "BED-CAB-MOD-090_Fabric066Stone_Color_2k.jpg",
+  "BED-CAB-MOD-090_Fabric066Stone_NormalGL_2k.jpg",
+  "BED-CAB-MOD-090_Fabric066Stone_Roughness_2k.jpg",
+  "BED-CAB-MOD-090_PaintCharcoal001_Color_2k.jpg",
+  "BED-CAB-MOD-090_PaintCharcoal001_NormalGL_2k.jpg",
+  "BED-CAB-MOD-090_PaintCharcoal001_Roughness_2k.jpg",
+  "BED-CAB-MOD-090_PaintWhite001_Color_2k.jpg",
+  "BED-CAB-MOD-090_PaintWhite001_NormalGL_2k.jpg",
+  "BED-CAB-MOD-090_PaintWhite001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/modern_family.py, bed_kid_cabin)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/BED/BED-CAB-MOD-090/BED-CAB-MOD-090.blend",
+  "glb": "library/furniture/BED/BED-CAB-MOD-090/BED-CAB-MOD-090.glb",
+  "web_glb": "library/furniture/BED/BED-CAB-MOD-090/BED-CAB-MOD-090_web.glb",
+  "plan_svg": "library/furniture/BED/BED-CAB-MOD-090/BED-CAB-MOD-090_plan.svg",
+  "ifc": "library/furniture/BED/BED-CAB-MOD-090/BED-CAB-MOD-090.ifc",
+  "thumb": "library/furniture/BED/BED-CAB-MOD-090/BED-CAB-MOD-090_thumb.png",
+  "textures": "library/furniture/BED/BED-CAB-MOD-090/textures/"
+ },
+ "build_log": [
+  "cleanup: 786 degenerate faces dissolved",
+  "   1.1s geometry ok dims=[0.982, 1.96, 0.78] faces=13978 slots=['wood', 'drawer', 'bedding']",
+  "   1.1s seat height None",
+  "   3.2s blend + full glb ok, textures=9",
+  "  27.1s plan svg ok",
+  "  27.7s ifc ok",
+  " 504.0s thumbnail ok",
+  " 515.9s web glb 0.87 MB, tex 512px q75, tris 24000, draco=False"
+ ]
+}

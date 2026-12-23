@@ -1,0 +1,51 @@
+{
+ "code": "BED-SGL-MOD-090",
+ "dims_m": [
+  1.2196,
+  2.0905,
+  0.8
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "wood",
+  "bedding"
+ ],
+ "full_tris": 115684,
+ "web_tris": 24000,
+ "web_bytes": 895084,
+ "web_tex_px": 512,
+ "web_draco": false,
+ "textures": [
+  "BED-SGL-MOD-090_Fabric066Stone_Color_2k.jpg",
+  "BED-SGL-MOD-090_Fabric066Stone_NormalGL_2k.jpg",
+  "BED-SGL-MOD-090_Fabric066Stone_Roughness_2k.jpg",
+  "BED-SGL-MOD-090_PaintGreige001_Color_2k.jpg",
+  "BED-SGL-MOD-090_PaintGreige001_NormalGL_2k.jpg",
+  "BED-SGL-MOD-090_PaintGreige001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/kids.py, bed_single)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/BED/BED-SGL-MOD-090/BED-SGL-MOD-090.blend",
+  "glb": "library/furniture/BED/BED-SGL-MOD-090/BED-SGL-MOD-090.glb",
+  "web_glb": "library/furniture/BED/BED-SGL-MOD-090/BED-SGL-MOD-090_web.glb",
+  "plan_svg": "library/furniture/BED/BED-SGL-MOD-090/BED-SGL-MOD-090_plan.svg",
+  "ifc": "library/furniture/BED/BED-SGL-MOD-090/BED-SGL-MOD-090.ifc",
+  "thumb": "library/furniture/BED/BED-SGL-MOD-090/BED-SGL-MOD-090_thumb.png",
+  "textures": "library/furniture/BED/BED-SGL-MOD-090/textures/"
+ },
+ "build_log": [
+  "   2.1s geometry ok dims=[1.2196, 2.0905, 0.8] faces=58992 slots=['wood', 'bedding']",
+  "   2.1s seat height None",
+  "   7.5s blend + full glb ok, textures=6",
+  "  60.5s plan svg ok",
+  "  62.1s ifc ok",
+  " 543.2s thumbnail ok",
+  " 559.8s web glb 0.90 MB, tex 512px q75, tris 24000, draco=False"
+ ]
+}

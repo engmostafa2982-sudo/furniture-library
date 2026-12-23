@@ -62,6 +62,8 @@ a{color:var(--acc)}
  <select id="ftype"><option value="">All types</option></select>
  <select id="froom"><option value="">All rooms</option></select>
  <select id="fstyle"><option value="">All styles</option></select>
+ <select id="fcol"><option value="">All colours / كل الألوان</option></select>
+ <label style="font-size:12.5px"><input type="checkbox" id="fopt"> incl. finish options</label>
  <select id="fstat"><option value="">All statuses</option><option>approved</option><option>needs_review</option><option>rejected</option></select>
 </div>
 <div class="grid" id="grid"></div>
@@ -78,12 +80,13 @@ $('#stats').innerHTML = [['Models', D.items.length], ['Approved', cnt('approved'
   .map(([k, v]) => `<div class="stat"><b>${v}</b>${k}</div>`).join('');
 const uniq = f => [...new Set(D.items.flatMap(f))].sort();
 const fill = (id, vals) => vals.forEach(v => $(id).insertAdjacentHTML('beforeend', `<option>${esc(v)}</option>`));
-fill('#fsec', uniq(i => [i.section])); fill('#ftype', uniq(i => [i.type])); fill('#froom', uniq(i => i.rooms)); fill('#fstyle', uniq(i => i.styles));
+fill('#fsec', uniq(i => [i.section])); fill('#ftype', uniq(i => [i.type])); fill('#froom', uniq(i => i.rooms)); fill('#fstyle', uniq(i => i.styles)); fill('#fcol', uniq(i => i.colour_options || []));
 function render() {
   const q = $('#q').value.trim().toLowerCase();
-  const f = { s: $('#fsec').value, t: $('#ftype').value, r: $('#froom').value, y: $('#fstyle').value, st: $('#fstat').value };
+  const f = { s: $('#fsec').value, t: $('#ftype').value, r: $('#froom').value, y: $('#fstyle').value, st: $('#fstat').value, c: $('#fcol').value, o: $('#fopt').checked };
   const list = D.items.filter(i => (!f.s || i.section === f.s) && (!f.t || i.type === f.t) && (!f.r || i.rooms.includes(f.r))
     && (!f.y || i.styles.includes(f.y)) && (!f.st || i.status === f.st)
+    && (!f.c || ((f.o ? i.colour_options : i.colours) || []).includes(f.c))
     && (!q || [i.code, i.name_en, i.name_ar, i.type, i.form_family].join(' ').toLowerCase().includes(q)));
   $('#grid').innerHTML = list.map(i => `<div class="card" data-c="${esc(i.code)}">
     <img loading="lazy" src="${esc(i._thumb)}" alt="${esc(i.name_en)}">
@@ -108,6 +111,8 @@ function open_(code) {
     <tr><td>Clearance</td><td>${esc(cl)} m</td></tr>
     <tr><td>Rooms</td><td class="chips">${i.rooms.map(r => `<span>${esc(r)}</span>`).join('')}</td></tr>
     <tr><td>Styles</td><td class="chips">${i.styles.map(r => `<span>${esc(r)}</span>`).join('')}</td></tr>
+    <tr><td>Finish / الخامات</td><td>${Object.entries(i.finish || {}).map(([k, v]) => `<div><span style="display:inline-block;width:12px;height:12px;border-radius:3px;vertical-align:middle;background:${esc(v.colour_hex || '#ccc')}"></span> <b>${esc(k)}</b>: ${esc(v.name_en)} · ${esc(v.colour_family)} / ${esc(v.colour_ar)}</div>`).join('')}</td></tr>
+    <tr><td>Colour options</td><td class="chips">${(i.colour_options || []).map(r => `<span>${esc(r)}</span>`).join('')}</td></tr>
     <tr><td>Price</td><td>${Number(i.price_sar).toLocaleString()} SAR (${esc(i.price_tier)})${i.price_estimated ? ' — estimated' : ''}</td></tr>
     <tr><td>Source</td><td>${i.source_url ? `<a href="${esc(i.source_url)}" target="_blank">${esc(i.source)}</a>` : esc(i.source)}${i.author ? ' · ' + esc(i.author) : ''}</td></tr>
     <tr><td>Licence</td><td>${esc(i.licence)}</td></tr>
@@ -124,7 +129,7 @@ function open_(code) {
 }
 $('#modal').onclick = e => { if (e.target.id === 'modal') $('#modal').classList.remove('on'); };
 document.addEventListener('keydown', e => { if (e.key === 'Escape') $('#modal').classList.remove('on'); });
-['#q', '#fsec', '#ftype', '#froom', '#fstyle', '#fstat'].forEach(s => $(s).addEventListener('input', render));
+['#q', '#fsec', '#ftype', '#froom', '#fstyle', '#fstat', '#fcol', '#fopt'].forEach(s => $(s).addEventListener('input', render));
 $('#mats').innerHTML = '<table><tr><td><b>Code</b></td><td><b>Name</b></td><td><b>Colour</b></td><td><b>Repeat</b></td><td><b>Maps</b></td><td><b>Applies to</b></td><td><b>SAR/m²</b></td><td><b>Licence</b></td><td><b>Status</b></td></tr>' +
   D.materials.map(m => `<tr><td class="code">${esc(m.code)}</td><td>${esc(m.name_en)}<div class="ar">${esc(m.name_ar)}</div></td>
   <td><span style="display:inline-block;width:18px;height:18px;border-radius:4px;vertical-align:middle;background:${esc(m.base_colour_hex)}"></span> ${esc(m.base_colour_hex)}</td>

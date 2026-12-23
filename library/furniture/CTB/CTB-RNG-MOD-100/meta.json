@@ -1,0 +1,47 @@
+{
+ "code": "CTB-RNG-MOD-100",
+ "dims_m": [
+  1.0,
+  1.0,
+  0.34
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "shell"
+ ],
+ "full_tris": 4220,
+ "web_tris": 4220,
+ "web_bytes": 247264,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "CTB-RNG-MOD-100_GlossWhite001_Color_2k.jpg",
+  "CTB-RNG-MOD-100_GlossWhite001_NormalGL_2k.jpg",
+  "CTB-RNG-MOD-100_GlossWhite001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/modern_family.py, coffee_ring)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/CTB/CTB-RNG-MOD-100/CTB-RNG-MOD-100.blend",
+  "glb": "library/furniture/CTB/CTB-RNG-MOD-100/CTB-RNG-MOD-100.glb",
+  "web_glb": "library/furniture/CTB/CTB-RNG-MOD-100/CTB-RNG-MOD-100_web.glb",
+  "plan_svg": "library/furniture/CTB/CTB-RNG-MOD-100/CTB-RNG-MOD-100_plan.svg",
+  "ifc": "library/furniture/CTB/CTB-RNG-MOD-100/CTB-RNG-MOD-100.ifc",
+  "thumb": "library/furniture/CTB/CTB-RNG-MOD-100/CTB-RNG-MOD-100_thumb.png",
+  "textures": "library/furniture/CTB/CTB-RNG-MOD-100/textures/"
+ },
+ "build_log": [
+  "   0.1s geometry ok dims=[1.0, 1.0, 0.34] faces=2530 slots=['shell']",
+  "   0.1s seat height None",
+  "   0.3s blend + full glb ok, textures=3",
+  "   2.1s plan svg ok",
+  "   2.3s ifc ok",
+  " 283.6s thumbnail ok",
+  " 283.7s web glb 0.25 MB, tex 1024px q82, tris 4220, draco=False"
+ ]
+}

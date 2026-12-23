@@ -1,0 +1,47 @@
+{
+ "code": "CTB-CON-MOD-120",
+ "dims_m": [
+  1.2,
+  0.7,
+  0.33
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "concrete"
+ ],
+ "full_tris": 216,
+ "web_tris": 216,
+ "web_bytes": 285312,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "CTB-CON-MOD-120_ConcreteCast001_Color_2k.jpg",
+  "CTB-CON-MOD-120_ConcreteCast001_NormalGL_2k.jpg",
+  "CTB-CON-MOD-120_ConcreteCast001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/modern_family.py, coffee_concrete)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/CTB/CTB-CON-MOD-120/CTB-CON-MOD-120.blend",
+  "glb": "library/furniture/CTB/CTB-CON-MOD-120/CTB-CON-MOD-120.glb",
+  "web_glb": "library/furniture/CTB/CTB-CON-MOD-120/CTB-CON-MOD-120_web.glb",
+  "plan_svg": "library/furniture/CTB/CTB-CON-MOD-120/CTB-CON-MOD-120_plan.svg",
+  "ifc": "library/furniture/CTB/CTB-CON-MOD-120/CTB-CON-MOD-120.ifc",
+  "thumb": "library/furniture/CTB/CTB-CON-MOD-120/CTB-CON-MOD-120_thumb.png",
+  "textures": "library/furniture/CTB/CTB-CON-MOD-120/textures/"
+ },
+ "build_log": [
+  "   0.4s geometry ok dims=[1.2, 0.7, 0.33] faces=108 slots=['concrete']",
+  "   0.4s seat height None",
+  "   1.7s blend + full glb ok, textures=3",
+  "   1.8s plan svg ok",
+  "   2.0s ifc ok",
+  " 406.8s thumbnail ok",
+  " 408.7s web glb 0.29 MB, tex 1024px q82, tris 216, draco=False"
+ ]
+}

@@ -1,0 +1,51 @@
+{
+ "code": "STB-TUB-MOD-046",
+ "dims_m": [
+  0.46,
+  0.46,
+  0.55
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "metal",
+  "glass"
+ ],
+ "full_tris": 4524,
+ "web_tris": 4524,
+ "web_bytes": 218400,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "STB-TUB-MOD-046_ChromePolished001_Color_2k.jpg",
+  "STB-TUB-MOD-046_ChromePolished001_NormalGL_2k.jpg",
+  "STB-TUB-MOD-046_ChromePolished001_Roughness_2k.jpg",
+  "STB-TUB-MOD-046_GlassBronze001_Color_2k.jpg",
+  "STB-TUB-MOD-046_GlassBronze001_NormalGL_2k.jpg",
+  "STB-TUB-MOD-046_GlassBronze001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/modern_family.py, side_tube)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/STB/STB-TUB-MOD-046/STB-TUB-MOD-046.blend",
+  "glb": "library/furniture/STB/STB-TUB-MOD-046/STB-TUB-MOD-046.glb",
+  "web_glb": "library/furniture/STB/STB-TUB-MOD-046/STB-TUB-MOD-046_web.glb",
+  "plan_svg": "library/furniture/STB/STB-TUB-MOD-046/STB-TUB-MOD-046_plan.svg",
+  "ifc": "library/furniture/STB/STB-TUB-MOD-046/STB-TUB-MOD-046.ifc",
+  "thumb": "library/furniture/STB/STB-TUB-MOD-046/STB-TUB-MOD-046_thumb.png",
+  "textures": "library/furniture/STB/STB-TUB-MOD-046/textures/"
+ },
+ "build_log": [
+  "   0.4s geometry ok dims=[0.46, 0.46, 0.55] faces=2122 slots=['metal', 'glass']",
+  "   0.4s seat height None",
+  "   1.1s blend + full glb ok, textures=6",
+  "  10.6s plan svg ok",
+  "  11.3s ifc ok",
+  " 481.7s thumbnail ok",
+  " 481.9s web glb 0.22 MB, tex 1024px q82, tris 4524, draco=False"
+ ]
+}

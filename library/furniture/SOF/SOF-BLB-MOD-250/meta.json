@@ -1,0 +1,51 @@
+{
+ "code": "SOF-BLB-MOD-250",
+ "dims_m": [
+  2.4998,
+  1.03,
+  0.74
+ ],
+ "seat_height_m": 0.4,
+ "slots": [
+  "shell",
+  "cushion"
+ ],
+ "full_tris": 4972,
+ "web_tris": 4972,
+ "web_bytes": 873876,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "SOF-BLB-MOD-250_Fabric066Fog_Color_2k.jpg",
+  "SOF-BLB-MOD-250_Fabric066Fog_NormalGL_2k.jpg",
+  "SOF-BLB-MOD-250_Fabric066Fog_Roughness_2k.jpg",
+  "SOF-BLB-MOD-250_GlossWhite001_Color_2k.jpg",
+  "SOF-BLB-MOD-250_GlossWhite001_NormalGL_2k.jpg",
+  "SOF-BLB-MOD-250_GlossWhite001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/modern_family.py, sofa_blob)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/SOF/SOF-BLB-MOD-250/SOF-BLB-MOD-250.blend",
+  "glb": "library/furniture/SOF/SOF-BLB-MOD-250/SOF-BLB-MOD-250.glb",
+  "web_glb": "library/furniture/SOF/SOF-BLB-MOD-250/SOF-BLB-MOD-250_web.glb",
+  "plan_svg": "library/furniture/SOF/SOF-BLB-MOD-250/SOF-BLB-MOD-250_plan.svg",
+  "ifc": "library/furniture/SOF/SOF-BLB-MOD-250/SOF-BLB-MOD-250.ifc",
+  "thumb": "library/furniture/SOF/SOF-BLB-MOD-250/SOF-BLB-MOD-250_thumb.png",
+  "textures": "library/furniture/SOF/SOF-BLB-MOD-250/textures/"
+ },
+ "build_log": [
+  "   0.1s geometry ok dims=[2.4998, 1.03, 0.74] faces=3016 slots=['shell', 'cushion']",
+  "   0.1s seat height 0.4",
+  "   0.8s blend + full glb ok, textures=6",
+  "   2.8s plan svg ok",
+  "   3.0s ifc ok",
+  " 307.7s thumbnail ok",
+  " 308.5s web glb 0.87 MB, tex 1024px q82, tris 4972, draco=False"
+ ]
+}

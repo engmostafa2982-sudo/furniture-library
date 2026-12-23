@@ -1,0 +1,51 @@
+{
+ "code": "ARM-MCM-MOD-074",
+ "dims_m": [
+  0.73,
+  0.7855,
+  0.8474
+ ],
+ "seat_height_m": 0.4,
+ "slots": [
+  "wood",
+  "cushion"
+ ],
+ "full_tris": 27764,
+ "web_tris": 27764,
+ "web_bytes": 882904,
+ "web_tex_px": 1024,
+ "web_draco": true,
+ "textures": [
+  "ARM-MCM-MOD-074_Fabric066Mustard_Color_2k.jpg",
+  "ARM-MCM-MOD-074_Fabric066Mustard_NormalGL_2k.jpg",
+  "ARM-MCM-MOD-074_Fabric066Mustard_Roughness_2k.jpg",
+  "ARM-MCM-MOD-074_Wood068Teak_Color_2k.jpg",
+  "ARM-MCM-MOD-074_Wood068Teak_NormalGL_2k.jpg",
+  "ARM-MCM-MOD-074_Wood068Teak_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/modern_family.py, armchair_mcm)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/ARM/ARM-MCM-MOD-074/ARM-MCM-MOD-074.blend",
+  "glb": "library/furniture/ARM/ARM-MCM-MOD-074/ARM-MCM-MOD-074.glb",
+  "web_glb": "library/furniture/ARM/ARM-MCM-MOD-074/ARM-MCM-MOD-074_web.glb",
+  "plan_svg": "library/furniture/ARM/ARM-MCM-MOD-074/ARM-MCM-MOD-074_plan.svg",
+  "ifc": "library/furniture/ARM/ARM-MCM-MOD-074/ARM-MCM-MOD-074.ifc",
+  "thumb": "library/furniture/ARM/ARM-MCM-MOD-074/ARM-MCM-MOD-074_thumb.png",
+  "textures": "library/furniture/ARM/ARM-MCM-MOD-074/textures/"
+ },
+ "build_log": [
+  "   2.3s geometry ok dims=[0.73, 0.7855, 0.8474] faces=14430 slots=['wood', 'cushion']",
+  "   2.3s seat height 0.4",
+  "   8.4s blend + full glb ok, textures=6",
+  "  53.5s plan svg ok",
+  "  55.2s ifc ok",
+  " 616.8s thumbnail ok",
+  " 631.2s web glb 0.88 MB, tex 1024px q80, tris 27764, draco=True"
+ ]
+}
