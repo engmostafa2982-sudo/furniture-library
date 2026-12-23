@@ -53,7 +53,7 @@ a{color:var(--acc)}
 </style>
 </head>
 <body>
-<header><h1>Furniture Library Catalogue</h1><span class="sub" id="gen"></span> <a href="coverage.html" style="margin-inline-start:16px">Coverage &amp; batch plan / التغطية وترتيب الدفعات</a> <a href="style_guide.html" style="margin-inline-start:16px">Style guide / دليل الستايل</a></header>
+<header><h1>Furniture Library Catalogue</h1><span class="sub" id="gen"></span> <a href="coverage.html" style="margin-inline-start:16px">Coverage &amp; batch plan / التغطية وترتيب الدفعات</a> <a href="style_guide.html" style="margin-inline-start:16px">Style guide / دليل الستايل</a> <a href="matrix.html" style="margin-inline-start:16px">Piece matrix / مصفوفة القطع</a></header>
 <div class="stats" id="stats"></div>
 <div class="tabs"><button class="tab on" data-t="items">Models</button><button class="tab" data-t="mats">Materials</button></div>
 <div class="bar" id="bar">

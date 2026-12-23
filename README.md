@@ -39,6 +39,7 @@ Batches are chosen from data, not ad hoc:
   * It runs automatically at the end of `tools/make_catalogue.py`.
   * It writes `catalogue/COVERAGE.md`, `catalogue/coverage.json` and `coverage.html` (linked from the catalogue page).
 * Each new batch takes batch 1 of the current plan, unless the client asks for something else.
+* `tools/make_matrix.py` (run by `make_catalogue.py`) writes the piece x style matrix to `matrix.html`, `catalogue/matrix.xlsx` and `catalogue/matrix.csv`. Each cell is done, partial, borrowed or missing against the kit minimum, counting only pieces designed in that style (primary style).
 * `tools/retag_rooms.py` adds rooms that an item suits beyond the one its batch was made for. Examples: a living-room rug or pendant also tagged for the majlis, office or dining room.
   * It applies explicit rules by item type, source room and size.
   * It never removes a room, never changes styles, and never adds the bathroom.
