@@ -96,3 +96,4 @@ import subprocess
 subprocess.run([sys.executable, "-I", os.path.join(ROOT, "tools", "coverage.py"), ROOT], check=True)
 subprocess.run([sys.executable, "-I", os.path.join(ROOT, "tools", "style_check.py"), ROOT], check=True)        # style_guide.json rules, per-style finishes
 subprocess.run([sys.executable, "-I", os.path.join(ROOT, "tools", "make_style_guide.py"), ROOT], check=True)
+subprocess.run([sys.executable, "-I", os.path.join(ROOT, "tools", "make_style_guide_html.py"), ROOT], check=True)

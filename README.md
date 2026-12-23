@@ -59,7 +59,7 @@ Batches are chosen from data, not ad hoc:
   * A piece suits a style if every part has a finish option that the style does not avoid.
   * It writes `catalogue/style_check.json`, including which finish to use for each part in each style the piece is tagged with.
 * Every new piece is designed and reviewed against its primary style in the guide.
-* `tools/make_style_boards.py` draws `reports/styles/<style>.png`.
+* `tools/make_style_boards.py` draws `reports/styles/<style>.png`. `tools/make_style_guide_html.py` (run by `make_catalogue.py`) writes the visual guide `style_guide.html`, linked from the catalogue page.
 
 ## Batches
 
