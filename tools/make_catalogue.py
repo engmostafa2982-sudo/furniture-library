@@ -98,3 +98,4 @@ subprocess.run([sys.executable, "-I", os.path.join(ROOT, "tools", "style_check.p
 subprocess.run([sys.executable, "-I", os.path.join(ROOT, "tools", "make_style_guide.py"), ROOT], check=True)
 subprocess.run([sys.executable, "-I", os.path.join(ROOT, "tools", "make_style_guide_html.py"), ROOT], check=True)
 subprocess.run([sys.executable, "-I", os.path.join(ROOT, "tools", "make_matrix.py"), ROOT], check=True)        # piece x style matrix
+subprocess.run([sys.executable, "-I", os.path.join(ROOT, "tools", "site_styles.py"), ROOT], check=True)        # site taxonomy: 28 groups / 101 styles

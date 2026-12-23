@@ -1,0 +1,3397 @@
+{
+ "_about": {
+  "en": "The Archifai website's style taxonomy (8 families, 28 groups, 101 styles), mapped to the library. The library builds at group level: a group's furniture serves all its styles, and each style shifts colours, finishes and accessories.",
+  "ar": "تصنيف ستايلات موقع اركيفاي (8 عائلات، و28 مجموعة، و101 ستايل) مربوط بالمكتبة. المكتبة بتشتغل على مستوى المجموعة: أثاث المجموعة بيخدم كل ستايلاتها، وكل ستايل بيغيّر الألوان والتشطيبات والإكسسوارات."
+ },
+ "fit_levels": {
+  "direct": [
+   "هو نفس ستايل في المكتبة",
+   "Same as a library style"
+  ],
+  "near": [
+   "قطع المكتبة بتخدمه بتغيير تشطيبات وإكسسوارات",
+   "Library pieces serve it with finish and accessory changes"
+  ],
+  "base": [
+   "قطع المكتبة أساس، بس ناقصه قطع أو خامات مميزة",
+   "Library pieces are a base; signature pieces or materials are missing"
+  ],
+  "none": [
+   "مش متغطي",
+   "Not covered"
+  ]
+ },
+ "families": [
+  {
+   "id": "modern",
+   "name_ar": "مودرن",
+   "name_en": "Modern",
+   "groups": [
+    {
+     "id": "pure_modern",
+     "name_ar": "مودرن صافي",
+     "name_en": "Pure modern",
+     "library_styles": [
+      "modern",
+      "warm_contemporary"
+     ],
+     "intent_ar": "خطوط مستقيمة، وأسطح ساده، وألوان محايدة؛ القطعة بتتقرا من شكلها مش من زخرفتها.",
+     "intent_en": "Straight lines, plain surfaces, neutral colour; pieces read by form, not ornament.",
+     "materials": {
+      "core": [
+       "MAT-WOD-SMK-068",
+       "MAT-WOD-OAK-068",
+       "MAT-PNT-CHR-001",
+       "MAT-PNT-GRG-001",
+       "MAT-PNT-WHT-001",
+       "MAT-MET-BLK-046",
+       "MAT-MET-CHR-001",
+       "MAT-FAB-STN-066",
+       "MAT-FAB-CHR-066",
+       "MAT-LEA-BLK-029",
+       "MAT-STN-BLK-016",
+       "MAT-GLS-CLR-001"
+      ],
+      "accent": [
+       "MAT-LEA-TAN-029",
+       "MAT-STN-WHT-021",
+       "MAT-GLS-BRZ-001",
+       "MAT-MET-BRS-007"
+      ],
+      "avoid": [
+       "MAT-RTN-NAT-011",
+       "MAT-CAN-WEB-001",
+       "MAT-RTN-SEA-007",
+       "MAT-ROP-JUT-002",
+       "MAT-FAB-MUD-001",
+       "MAT-TEX-KLM-001",
+       "MAT-TEX-BNO-001",
+       "MAT-PNT-TER-001",
+       "MAT-PNT-BLS-001",
+       "MAT-TEX-VNT-001",
+       "MAT-TEX-MED-001"
+      ]
+     },
+     "needs_ar": "ورنيش لامع أبيض وأسود، وأكريليك، وسطوح منحنية لامعة (للفيوتشرستك)",
+     "needs_en": "White and black high-gloss lacquer, acrylic, glossy curved surfaces (for futuristic)",
+     "styles": [
+      {
+       "id": "modern",
+       "name_ar": "مودرن",
+       "name_en": "Modern",
+       "fit": "direct",
+       "maps_to": "modern",
+       "palette": [
+        "#39393b",
+        "#c4beb2",
+        "#ece9e2",
+        "#5f4735"
+       ],
+       "shift_ar": "هو ستايل المودرن اللي في المكتبة بالظبط.",
+       "shift_en": "Exactly the library's modern style.",
+       "prefer": [
+        "MAT-WOD-SMK-068",
+        "MAT-PNT-CHR-001",
+        "MAT-MET-BLK-046",
+        "MAT-FAB-STN-066"
+       ]
+      },
+      {
+       "id": "contemporary",
+       "name_ar": "كونتمبوراري",
+       "name_en": "Contemporary",
+       "fit": "near",
+       "maps_to": "warm_contemporary",
+       "palette": [
+        "#d8cfc0",
+        "#a89b88",
+        "#ece9e2",
+        "#6b5a48"
+       ],
+       "shift_ar": "أنعم من المودرن: حواف مدورة وبيج ورمادي فاتح.",
+       "shift_en": "Softer than modern: rounded edges, beige and light grey.",
+       "prefer": [
+        "MAT-WOD-OAK-068",
+        "MAT-FAB-OAT-066",
+        "MAT-FAB-STN-066",
+        "MAT-MET-BBZ-001"
+       ]
+      },
+      {
+       "id": "monochrome",
+       "name_ar": "مونوكروم",
+       "name_en": "Monochrome",
+       "fit": "near",
+       "maps_to": "modern",
+       "palette": [
+        "#111111",
+        "#f2f2f2",
+        "#6e6e6e",
+        "#c9c9c9"
+       ],
+       "shift_ar": "أبيض وأسود ورمادي بس، من غير خشب دافي.",
+       "shift_en": "Black, white and grey only; no warm wood.",
+       "prefer": [
+        "MAT-PNT-CHR-001",
+        "MAT-PNT-WHT-001",
+        "MAT-MET-BLK-046",
+        "MAT-FAB-CHR-066",
+        "MAT-LEA-BLK-029",
+        "MAT-STN-BLK-016",
+        "MAT-STN-WHT-021"
+       ]
+      },
+      {
+       "id": "futuristic",
+       "name_ar": "فيوتشرستك",
+       "name_en": "Futuristic",
+       "fit": "base",
+       "maps_to": "modern",
+       "palette": [
+        "#f5f5f5",
+        "#c0c4c8",
+        "#1b1b1d",
+        "#7fd3ff"
+       ],
+       "shift_ar": "سطوح لامعة ومنحنيات ناعمة وإضاءة مخفية؛ محتاج قطع مخصوص.",
+       "shift_en": "Gloss, fluid curves and hidden lighting; needs dedicated pieces.",
+       "prefer": [
+        "MAT-PNT-WHT-001",
+        "MAT-MET-CHR-001",
+        "MAT-GLS-CLR-001",
+        "MAT-MET-SST-001"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "minimal",
+     "name_ar": "مينيمال",
+     "name_en": "Minimal",
+     "library_styles": [
+      "warm_contemporary",
+      "modern",
+      "scandinavian"
+     ],
+     "intent_ar": "أقل عدد قطع، وتخزين مخفي، وفراغ هادي؛ كل قطعة لازم يكون لها شغل.",
+     "intent_en": "Fewest pieces, hidden storage, calm space; every piece earns its place.",
+     "materials": {
+      "core": [
+       "MAT-WOD-OAK-068",
+       "MAT-WOD-WOK-068",
+       "MAT-PLS-LIM-001",
+       "MAT-PNT-WHT-001",
+       "MAT-PNT-GRG-001",
+       "MAT-FAB-OAT-066",
+       "MAT-FAB-LIN-066",
+       "MAT-FAB-FOG-066",
+       "MAT-FAB-STN-066",
+       "MAT-STN-TRV-009"
+      ],
+      "accent": [
+       "MAT-MET-BBZ-001",
+       "MAT-WOD-SMK-068",
+       "MAT-FAB-BCL-001",
+       "MAT-CRD-PAP-001"
+      ],
+      "avoid": [
+       "MAT-MET-BRS-007",
+       "MAT-FAB-NVY-084",
+       "MAT-FAB-EMR-084",
+       "MAT-TEX-MED-001",
+       "MAT-TEX-TRD-001",
+       "MAT-FAB-MUD-001",
+       "MAT-TEX-KLM-001",
+       "MAT-MET-CHR-001",
+       "MAT-PNT-TER-001",
+       "MAT-FAB-BLS-066",
+       "MAT-TEX-VNT-001"
+      ]
+     },
+     "needs_ar": "",
+     "needs_en": "",
+     "styles": [
+      {
+       "id": "minimalist",
+       "name_ar": "مينيماليست",
+       "name_en": "Minimalist",
+       "fit": "near",
+       "maps_to": "modern",
+       "palette": [
+        "#f2f0eb",
+        "#d9d5cc",
+        "#8a857c",
+        "#2b2b2b"
+       ],
+       "shift_ar": "أبيض ورمادي، ومفيش إكسسوارات تقريبًا.",
+       "shift_en": "White and grey, almost no accessories.",
+       "prefer": [
+        "MAT-PNT-WHT-001",
+        "MAT-PNT-GRG-001",
+        "MAT-FAB-STN-066"
+       ]
+      },
+      {
+       "id": "warm_minimalism",
+       "name_ar": "وارم مينيماليزم",
+       "name_en": "Warm minimalism",
+       "fit": "direct",
+       "maps_to": "warm_contemporary",
+       "palette": [
+        "#efe8dc",
+        "#d7c7ae",
+        "#a8916f",
+        "#6a5642"
+       ],
+       "shift_ar": "هو المعاصر الدافئ بأقل إكسسوارات.",
+       "shift_en": "The library's warm contemporary, pared back.",
+       "prefer": [
+        "MAT-WOD-OAK-068",
+        "MAT-FAB-OAT-066",
+        "MAT-PLS-LIM-001",
+        "MAT-STN-TRV-009"
+       ]
+      },
+      {
+       "id": "organic_modern",
+       "name_ar": "أورجانيك مودرن",
+       "name_en": "Organic modern",
+       "fit": "near",
+       "maps_to": "warm_contemporary",
+       "palette": [
+        "#ece4d6",
+        "#c9b79c",
+        "#8d7b62",
+        "#5b6b4f"
+       ],
+       "shift_ar": "منحنيات طبيعية، وحجر خام، ونباتات، وخشب فاتح.",
+       "shift_en": "Natural curves, raw stone, plants, pale wood.",
+       "prefer": [
+        "MAT-WOD-OAK-068",
+        "MAT-STN-TRV-009",
+        "MAT-FAB-BCL-001",
+        "MAT-PLS-LIM-001"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "modern_luxury",
+     "name_ar": "مودرن لاكشري",
+     "name_en": "Modern luxury",
+     "library_styles": [
+      "modern",
+      "warm_contemporary",
+      "modern_classic"
+     ],
+     "intent_ar": "خامات غالية بخطوط مودرن: رخام، وجلد، ونحاس، وقطيفة، بشغل دقيق.",
+     "intent_en": "Rich materials on modern lines: marble, leather, brass, velvet, fine detailing.",
+     "materials": {
+      "core": [
+       "MAT-WOD-WAL-066",
+       "MAT-WOD-SMK-068",
+       "MAT-STN-BLK-016",
+       "MAT-STN-WHT-021",
+       "MAT-STN-MRB-014",
+       "MAT-LEA-BLK-029",
+       "MAT-LEA-TAN-029",
+       "MAT-FAB-TAU-084",
+       "MAT-FAB-CHP-084",
+       "MAT-FAB-IVR-084",
+       "MAT-PNT-GRG-001",
+       "MAT-MET-BRS-007",
+       "MAT-MET-BBZ-001",
+       "MAT-MET-NKL-001"
+      ],
+      "accent": [
+       "MAT-GLS-BRZ-001",
+       "MAT-GLS-MIR-001",
+       "MAT-FAB-EMR-084",
+       "MAT-FAB-NVY-084",
+       "MAT-TEX-SLK-001"
+      ],
+      "avoid": [
+       "MAT-RTN-NAT-011",
+       "MAT-CAN-WEB-001",
+       "MAT-RTN-SEA-007",
+       "MAT-ROP-JUT-002",
+       "MAT-FAB-MUD-001",
+       "MAT-TEX-KLM-001",
+       "MAT-TEX-BNO-001",
+       "MAT-PNT-TER-001",
+       "MAT-CER-TER-006",
+       "MAT-FEL-GRY-001",
+       "MAT-CRK-NAT-001",
+       "MAT-PNT-BLS-001",
+       "MAT-PNT-SKY-001"
+      ]
+     },
+     "needs_ar": "",
+     "needs_en": "",
+     "styles": [
+      {
+       "id": "modern_luxury",
+       "name_ar": "مودرن لاكشري",
+       "name_en": "Modern luxury",
+       "fit": "near",
+       "maps_to": "modern",
+       "palette": [
+        "#1f1d1b",
+        "#c8b89a",
+        "#e9e4dc",
+        "#8a6a3d"
+       ],
+       "shift_ar": "رخام أسود وجلد وبرونز.",
+       "shift_en": "Black marble, leather, bronze.",
+       "prefer": [
+        "MAT-STN-BLK-016",
+        "MAT-LEA-BLK-029",
+        "MAT-MET-BBZ-001",
+        "MAT-WOD-SMK-068"
+       ]
+      },
+      {
+       "id": "quiet_luxury",
+       "name_ar": "كوايت لاكشري",
+       "name_en": "Quiet luxury",
+       "fit": "near",
+       "maps_to": "warm_contemporary",
+       "palette": [
+        "#efe9df",
+        "#d6cbb8",
+        "#a99a84",
+        "#6e6152"
+       ],
+       "shift_ar": "فخامة هادية: كريمي وتوب وجوز، ومفيش لمعة.",
+       "shift_en": "Understated: cream, taupe, walnut, no shine.",
+       "prefer": [
+        "MAT-WOD-WAL-066",
+        "MAT-FAB-TAU-084",
+        "MAT-FAB-IVR-084",
+        "MAT-STN-TRV-009",
+        "MAT-MET-BBZ-001"
+       ]
+      },
+      {
+       "id": "hotel_luxe",
+       "name_ar": "أوتيل لوكس",
+       "name_en": "Hotel luxe",
+       "fit": "near",
+       "maps_to": "modern",
+       "palette": [
+        "#2b2724",
+        "#b49a6e",
+        "#e7e1d6",
+        "#4a4f55"
+       ],
+       "shift_ar": "لوبي فندق: تماثل، ومرايا، وإضاءة مخفية، وكابتونيه خفيف.",
+       "shift_en": "Hotel lobby: symmetry, mirrors, hidden light, light channelling.",
+       "prefer": [
+        "MAT-WOD-WAL-066",
+        "MAT-FAB-CHP-084",
+        "MAT-MET-BRS-007",
+        "MAT-GLS-MIR-001"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "design_schools",
+     "name_ar": "مدارس التصميم",
+     "name_en": "Design schools",
+     "library_styles": [
+      "modern",
+      "scandinavian"
+     ],
+     "intent_ar": "ستايلات ليها تاريخ وقطع أيقونية؛ الأثاث نفسه هو الهوية.",
+     "intent_en": "Historic movements with iconic pieces; the furniture itself is the identity.",
+     "materials": {
+      "core": [
+       "MAT-WOD-WAL-066",
+       "MAT-WOD-TEA-068",
+       "MAT-WOD-OAK-068",
+       "MAT-MET-BLK-046",
+       "MAT-MET-CHR-001",
+       "MAT-LEA-TAN-029",
+       "MAT-LEA-BLK-029",
+       "MAT-FAB-STN-066",
+       "MAT-FAB-CHR-066"
+      ],
+      "accent": [
+       "MAT-FAB-MUS-066",
+       "MAT-FAB-RST-066",
+       "MAT-FAB-SGE-066",
+       "MAT-PNT-TEA-001"
+      ],
+      "avoid": [
+       "MAT-MET-BRS-007",
+       "MAT-FAB-NVY-084",
+       "MAT-FAB-EMR-084",
+       "MAT-TEX-MED-001",
+       "MAT-TEX-TRD-001",
+       "MAT-FAB-BCL-001"
+      ]
+     },
+     "needs_ar": "خرسانة ظاهرة، ومواسير كروم مثنية، وخشب تيك بأرجل مدببة",
+     "needs_en": "Board-formed concrete, bent chrome tube, teak with tapered legs",
+     "styles": [
+      {
+       "id": "mid_century",
+       "name_ar": "ميد سنشري مودرن",
+       "name_en": "Mid-century modern",
+       "fit": "base",
+       "maps_to": "scandinavian",
+       "palette": [
+        "#6b4426",
+        "#d9a441",
+        "#3f6b5e",
+        "#e9e2d3"
+       ],
+       "shift_ar": "جوز وتيك، وأرجل مدببة مايلة، وخردلي وأخضر زيتي.",
+       "shift_en": "Walnut and teak, splayed tapered legs, mustard and olive.",
+       "prefer": [
+        "MAT-WOD-WAL-066",
+        "MAT-WOD-TEA-068",
+        "MAT-FAB-MUS-066",
+        "MAT-LEA-TAN-029"
+       ]
+      },
+      {
+       "id": "bauhaus",
+       "name_ar": "باوهاوس",
+       "name_en": "Bauhaus",
+       "fit": "base",
+       "maps_to": "modern",
+       "palette": [
+        "#111111",
+        "#f2f2f2",
+        "#c8102e",
+        "#f2c200"
+       ],
+       "shift_ar": "مواسير كروم، وجلد أسود، وألوان أساسية.",
+       "shift_en": "Chrome tube, black leather, primary colours.",
+       "prefer": [
+        "MAT-MET-CHR-001",
+        "MAT-LEA-BLK-029",
+        "MAT-PNT-BLK-001"
+       ]
+      },
+      {
+       "id": "brutalist",
+       "name_ar": "بروتاليست",
+       "name_en": "Brutalist",
+       "fit": "base",
+       "maps_to": "modern",
+       "palette": [
+        "#8b8a86",
+        "#5e5c58",
+        "#c9c5bd",
+        "#2d2b28"
+       ],
+       "shift_ar": "خرسانة وكتل تقيلة؛ محتاج خامة خرسانة.",
+       "shift_en": "Concrete and heavy massing; needs a concrete material.",
+       "prefer": [
+        "MAT-SLD-SLT-001",
+        "MAT-TIL-GRY-001",
+        "MAT-FAB-CHR-066",
+        "MAT-MET-BLK-046"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "classic",
+   "name_ar": "كلاسيك",
+   "name_en": "Classic",
+   "groups": [
+    {
+     "id": "contemporary_classic",
+     "name_ar": "كلاسيك معاصر",
+     "name_en": "Contemporary classic",
+     "library_styles": [
+      "modern_classic"
+     ],
+     "intent_ar": "تماثل، وحشوات، وكرانيش، وقطيفة ونحاس، بدرجات هادية.",
+     "intent_en": "Symmetry, panelling, cornices, velvet and brass, in calm tones.",
+     "materials": {
+      "core": [
+       "MAT-PNT-WHT-001",
+       "MAT-PNT-GRG-001",
+       "MAT-PNT-NVY-001",
+       "MAT-WOD-WAL-066",
+       "MAT-MET-BRS-007",
+       "MAT-MET-BSA-001",
+       "MAT-MET-NKL-001",
+       "MAT-STN-WHT-021",
+       "MAT-STN-MRB-014",
+       "MAT-FAB-IVR-084",
+       "MAT-FAB-CHP-084",
+       "MAT-FAB-TAU-084",
+       "MAT-FAB-NVY-084",
+       "MAT-FAB-SLT-084",
+       "MAT-TEX-MED-001",
+       "MAT-TEX-TRD-001",
+       "MAT-TEX-RUN-001",
+       "MAT-TEX-GKY-001"
+      ],
+      "accent": [
+       "MAT-FAB-EMR-084",
+       "MAT-GLS-MIR-001",
+       "MAT-GLS-FLT-001"
+      ],
+      "avoid": [
+       "MAT-RTN-NAT-011",
+       "MAT-CAN-WEB-001",
+       "MAT-RTN-SEA-007",
+       "MAT-ROP-JUT-002",
+       "MAT-FAB-MUD-001",
+       "MAT-TEX-KLM-001",
+       "MAT-TEX-BNO-001",
+       "MAT-PNT-TER-001",
+       "MAT-CER-TER-006",
+       "MAT-FEL-GRY-001",
+       "MAT-MET-BLK-046",
+       "MAT-WOD-SMK-068",
+       "MAT-WOD-OAK-049"
+      ]
+     },
+     "needs_ar": "",
+     "needs_en": "",
+     "styles": [
+      {
+       "id": "classic",
+       "name_ar": "كلاسيك",
+       "name_en": "Classic",
+       "fit": "near",
+       "maps_to": "modern_classic",
+       "palette": [
+        "#efe7da",
+        "#b89b6a",
+        "#5a4632",
+        "#1f2a44"
+       ],
+       "shift_ar": "حفر أكتر وخشب أغمق.",
+       "shift_en": "More carving, darker wood.",
+       "prefer": [
+        "MAT-WOD-WAL-066",
+        "MAT-MET-BRS-007",
+        "MAT-FAB-CHP-084",
+        "MAT-TEX-MED-001"
+       ]
+      },
+      {
+       "id": "neoclassic",
+       "name_ar": "نيوكلاسيك",
+       "name_en": "Neoclassic",
+       "fit": "direct",
+       "maps_to": "modern_classic",
+       "palette": [
+        "#f1ece4",
+        "#c9bfae",
+        "#1f2a44",
+        "#b8955a"
+       ],
+       "shift_ar": "هو الكلاسيك الحديث اللي في المكتبة بالظبط.",
+       "shift_en": "Exactly the library's modern classic.",
+       "prefer": [
+        "MAT-PNT-WHT-001",
+        "MAT-PNT-NVY-001",
+        "MAT-MET-BRS-007",
+        "MAT-STN-WHT-021"
+       ]
+      },
+      {
+       "id": "transitional",
+       "name_ar": "ترانزيشنال",
+       "name_en": "Transitional",
+       "fit": "near",
+       "maps_to": "modern_classic",
+       "palette": [
+        "#ece8e1",
+        "#b9b2a6",
+        "#6f6a62",
+        "#2f3a4a"
+       ],
+       "shift_ar": "كلاسيك مبسط: حشوات قليلة ونيكل بدل النحاس.",
+       "shift_en": "Simplified classic: few panels, nickel over brass.",
+       "prefer": [
+        "MAT-PNT-GRG-001",
+        "MAT-MET-NKL-001",
+        "MAT-FAB-TAU-084",
+        "MAT-TEX-TRD-001"
+       ]
+      },
+      {
+       "id": "french_parisian",
+       "name_ar": "فرنش باريزيان",
+       "name_en": "French Parisian",
+       "fit": "near",
+       "maps_to": "modern_classic",
+       "palette": [
+        "#f4f1ec",
+        "#d9d0c1",
+        "#b8955a",
+        "#2b2b2b"
+       ],
+       "shift_ar": "باركيه هيرنجبون، وكرانيش بيضا، ومرايا بإطار نحاس.",
+       "shift_en": "Herringbone parquet, white mouldings, brass-framed mirrors.",
+       "prefer": [
+        "MAT-PNT-WHT-001",
+        "MAT-MET-BRS-007",
+        "MAT-FAB-IVR-084",
+        "MAT-GLS-MIR-001"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "royal",
+     "name_ar": "ملكي وقصور",
+     "name_en": "Royal and palatial",
+     "library_styles": [],
+     "intent_ar": "حفر مذهّب، وأقمشة تقيلة، وتماثل كامل؛ مقياس قصور.",
+     "intent_en": "Gilded carving, heavy fabrics, full symmetry; palace scale.",
+     "materials": {
+      "core": [
+       "MAT-WOD-WAL-066",
+       "MAT-MET-BRS-007",
+       "MAT-FAB-IVR-084",
+       "MAT-FAB-CHP-084",
+       "MAT-FAB-NVY-084",
+       "MAT-FAB-EMR-084",
+       "MAT-STN-WHT-021",
+       "MAT-STN-MRB-014",
+       "MAT-TEX-MED-001"
+      ],
+      "accent": [
+       "MAT-GLS-MIR-001"
+      ],
+      "avoid": [
+       "MAT-RTN-NAT-011",
+       "MAT-CAN-WEB-001",
+       "MAT-RTN-SEA-007",
+       "MAT-ROP-JUT-002",
+       "MAT-FAB-MUD-001",
+       "MAT-TEX-KLM-001",
+       "MAT-TEX-BNO-001",
+       "MAT-CER-TER-006",
+       "MAT-FEL-GRY-001",
+       "MAT-MET-BLK-046",
+       "MAT-WOD-SMK-068",
+       "MAT-WOD-OAK-068",
+       "MAT-WOD-WOK-068",
+       "MAT-PNT-CHR-001"
+      ]
+     },
+     "needs_ar": "خشب محفور ومذهّب، وورق دهب، وبروكار وداماسك، ونجف كريستال",
+     "needs_en": "Carved and gilded wood, gold leaf, brocade and damask, crystal chandeliers",
+     "styles": [
+      {
+       "id": "baroque",
+       "name_ar": "باروك",
+       "name_en": "Baroque",
+       "fit": "none",
+       "maps_to": null,
+       "palette": [
+        "#3a1f1a",
+        "#b8913b",
+        "#7a1e24",
+        "#efe2c4"
+       ],
+       "shift_ar": "حفر تقيل ودهب وأحمر غامق.",
+       "shift_en": "Heavy carving, gold, deep red.",
+       "prefer": [
+        "MAT-WOD-WAL-066",
+        "MAT-MET-BRS-007"
+       ]
+      },
+      {
+       "id": "rococo",
+       "name_ar": "روكوكو",
+       "name_en": "Rococo",
+       "fit": "none",
+       "maps_to": null,
+       "palette": [
+        "#f3ebe0",
+        "#d8c3a5",
+        "#c9a2a8",
+        "#b8913b"
+       ],
+       "shift_ar": "منحنيات خفيفة وباستيل ودهب.",
+       "shift_en": "Light curves, pastels and gilt.",
+       "prefer": [
+        "MAT-PNT-BLS-001",
+        "MAT-MET-BRS-007",
+        "MAT-FAB-IVR-084"
+       ]
+      },
+      {
+       "id": "empire",
+       "name_ar": "إمباير",
+       "name_en": "Empire",
+       "fit": "none",
+       "maps_to": null,
+       "palette": [
+        "#1c2c4a",
+        "#b8913b",
+        "#6a2a1f",
+        "#efe6d2"
+       ],
+       "shift_ar": "أعمدة وزخارف رومانية وماهوجني.",
+       "shift_en": "Columns, Roman motifs, mahogany.",
+       "prefer": [
+        "MAT-WOD-WAL-066",
+        "MAT-MET-BRS-007",
+        "MAT-FAB-NVY-084"
+       ]
+      },
+      {
+       "id": "italian_classic",
+       "name_ar": "إيطاليان كلاسيك",
+       "name_en": "Italian classic",
+       "fit": "none",
+       "maps_to": null,
+       "palette": [
+        "#efe6d6",
+        "#c8a76b",
+        "#6b4a2e",
+        "#2c2a28"
+       ],
+       "shift_ar": "رخام كتير وحفر ودهب.",
+       "shift_en": "Abundant marble, carving and gilt.",
+       "prefer": [
+        "MAT-STN-MRB-014",
+        "MAT-STN-WHT-021",
+        "MAT-MET-BRS-007",
+        "MAT-WOD-WAL-066"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "english_classic",
+     "name_ar": "إنجلش كلاسيك",
+     "name_en": "English classic",
+     "library_styles": [
+      "modern_classic"
+     ],
+     "intent_ar": "خشب غامق، وأقمشة منقوشة، ومكتبات؛ دفا البيت الإنجليزي.",
+     "intent_en": "Dark wood, patterned fabrics, libraries; the warmth of the English house.",
+     "materials": {
+      "core": [
+       "MAT-WOD-WAL-066",
+       "MAT-MET-BRS-007",
+       "MAT-FAB-NVY-084",
+       "MAT-FAB-EMR-084",
+       "MAT-LEA-TAN-029",
+       "MAT-FAB-TAU-084",
+       "MAT-PNT-NVY-001",
+       "MAT-PNT-GRG-001",
+       "MAT-TEX-RUN-001",
+       "MAT-TEX-MED-001"
+      ],
+      "accent": [
+       "MAT-FAB-CHP-084",
+       "MAT-GLS-MIR-001"
+      ],
+      "avoid": [
+       "MAT-RTN-NAT-011",
+       "MAT-RTN-SEA-007",
+       "MAT-ROP-JUT-002",
+       "MAT-FAB-MUD-001",
+       "MAT-TEX-BNO-001",
+       "MAT-CER-TER-006",
+       "MAT-FEL-GRY-001",
+       "MAT-MET-BLK-046",
+       "MAT-WOD-SMK-068",
+       "MAT-WOD-WOK-068",
+       "MAT-MET-CHR-001",
+       "MAT-PNT-SKY-001",
+       "MAT-PNT-BLS-001"
+      ]
+     },
+     "needs_ar": "خشب ماهوجني، وتشيسترفيلد، وورق حائط مورد، وتارتان",
+     "needs_en": "Mahogany, Chesterfield leather, floral wallpaper, tartan",
+     "styles": [
+      {
+       "id": "victorian",
+       "name_ar": "فيكتوريان",
+       "name_en": "Victorian",
+       "fit": "none",
+       "maps_to": null,
+       "palette": [
+        "#4a1f1f",
+        "#2f3b2a",
+        "#b8913b",
+        "#e9dcc4"
+       ],
+       "shift_ar": "غامق ومزدحم: قطيفة ونقوش كتير.",
+       "shift_en": "Dark and layered: velvet, many patterns.",
+       "prefer": [
+        "MAT-WOD-WAL-066",
+        "MAT-FAB-EMR-084",
+        "MAT-MET-BRS-007"
+       ]
+      },
+      {
+       "id": "georgian",
+       "name_ar": "جورجيان",
+       "name_en": "Georgian",
+       "fit": "base",
+       "maps_to": "modern_classic",
+       "palette": [
+        "#e9e4d8",
+        "#9fa79a",
+        "#6b5a45",
+        "#2f3a4a"
+       ],
+       "shift_ar": "تماثل وألوان هادية وحشوات بسيطة.",
+       "shift_en": "Symmetry, muted colours, simple panelling.",
+       "prefer": [
+        "MAT-PNT-GRG-001",
+        "MAT-WOD-WAL-066",
+        "MAT-MET-BRS-007"
+       ]
+      },
+      {
+       "id": "regency",
+       "name_ar": "ريجنسي",
+       "name_en": "Regency",
+       "fit": "base",
+       "maps_to": "modern_classic",
+       "palette": [
+        "#f0e9dc",
+        "#2c3e50",
+        "#b8913b",
+        "#7a4a2a"
+       ],
+       "shift_ar": "خطوط رفيعة، وخطوط مقلّمة، ونحاس.",
+       "shift_en": "Slender lines, stripes, brass.",
+       "prefer": [
+        "MAT-PNT-NVY-001",
+        "MAT-MET-BRS-007",
+        "MAT-TEX-STP-001"
+       ]
+      },
+      {
+       "id": "colonial",
+       "name_ar": "كولونيال",
+       "name_en": "Colonial",
+       "fit": "base",
+       "maps_to": "modern_classic",
+       "palette": [
+        "#efe6d6",
+        "#6b4a2e",
+        "#2f4a3a",
+        "#c9b48a"
+       ],
+       "shift_ar": "خشب غامق مع راتان وأبيض.",
+       "shift_en": "Dark wood with rattan and white.",
+       "prefer": [
+        "MAT-WOD-WAL-066",
+        "MAT-CAN-WEB-001",
+        "MAT-PNT-WHT-001"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "art_schools",
+     "name_ar": "مدارس فنية",
+     "name_en": "Art movements",
+     "library_styles": [
+      "modern_classic"
+     ],
+     "intent_ar": "ستايلات فنية جريئة؛ شكل وخامات مميزة جدًا.",
+     "intent_en": "Bold art movements; highly specific forms and materials.",
+     "materials": {
+      "core": [
+       "MAT-MET-BRS-007",
+       "MAT-STN-BLK-016",
+       "MAT-STN-WHT-021",
+       "MAT-FAB-NVY-084",
+       "MAT-FAB-EMR-084",
+       "MAT-FAB-CHP-084",
+       "MAT-GLS-MIR-001",
+       "MAT-WOD-WAL-066",
+       "MAT-PNT-BLK-001"
+      ],
+      "accent": [
+       "MAT-GLS-FLT-001",
+       "MAT-GLS-BRZ-001"
+      ],
+      "avoid": [
+       "MAT-RTN-NAT-011",
+       "MAT-CAN-WEB-001",
+       "MAT-RTN-SEA-007",
+       "MAT-ROP-JUT-002",
+       "MAT-FAB-MUD-001",
+       "MAT-TEX-KLM-001",
+       "MAT-TEX-BNO-001",
+       "MAT-CER-TER-006",
+       "MAT-FEL-GRY-001",
+       "MAT-WOD-OAK-049",
+       "MAT-WOD-WOK-068"
+      ]
+     },
+     "needs_ar": "ورنيش بيانو أسود، وأشكال مروحة، وخشب منحني (نوفو)، وألوان أساسية (دي ستايل)",
+     "needs_en": "Black piano lacquer, fan motifs, bent organic wood (nouveau), primary colours (De Stijl)",
+     "styles": [
+      {
+       "id": "art_deco",
+       "name_ar": "آرت ديكو",
+       "name_en": "Art Deco",
+       "fit": "base",
+       "maps_to": "modern_classic",
+       "palette": [
+        "#111111",
+        "#b8913b",
+        "#1f4a3f",
+        "#e9e0cf"
+       ],
+       "shift_ar": "هندسة، ومراوح، ونحاس، وقطيفة زمردي.",
+       "shift_en": "Geometry, fans, brass, emerald velvet.",
+       "prefer": [
+        "MAT-MET-BRS-007",
+        "MAT-FAB-EMR-084",
+        "MAT-STN-BLK-016",
+        "MAT-GLS-MIR-001"
+       ]
+      },
+      {
+       "id": "art_nouveau",
+       "name_ar": "آرت نوفو",
+       "name_en": "Art Nouveau",
+       "fit": "none",
+       "maps_to": null,
+       "palette": [
+        "#4a5a3a",
+        "#b8913b",
+        "#c9a27a",
+        "#efe6d2"
+       ],
+       "shift_ar": "منحنيات نباتية وزجاج معشق.",
+       "shift_en": "Plant curves, stained glass.",
+       "prefer": [
+        "MAT-WOD-WAL-066",
+        "MAT-MET-BRS-007"
+       ]
+      },
+      {
+       "id": "postmodern",
+       "name_ar": "بوست مودرن",
+       "name_en": "Postmodern",
+       "fit": "none",
+       "maps_to": null,
+       "palette": [
+        "#f2c6c2",
+        "#8fb3c9",
+        "#f2d05e",
+        "#1b1b1b"
+       ],
+       "shift_ar": "أشكال مبالغ فيها وألوان مرحة.",
+       "shift_en": "Exaggerated forms, playful colour.",
+       "prefer": [
+        "MAT-PNT-BLS-001",
+        "MAT-PNT-SKY-001"
+       ]
+      },
+      {
+       "id": "de_stijl",
+       "name_ar": "دي ستايل",
+       "name_en": "De Stijl",
+       "fit": "none",
+       "maps_to": null,
+       "palette": [
+        "#c8102e",
+        "#1d3f9a",
+        "#f2c200",
+        "#111111"
+       ],
+       "shift_ar": "مستطيلات وألوان أساسية بس.",
+       "shift_en": "Rectangles and primary colours only.",
+       "prefer": [
+        "MAT-PNT-BLK-001",
+        "MAT-PNT-WHT-001"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "arabic",
+   "name_ar": "عربي وإقليمي",
+   "name_en": "Arabic and regional",
+   "groups": [
+    {
+     "id": "saudi_heritage",
+     "name_ar": "تراث سعودي",
+     "name_en": "Saudi heritage",
+     "library_styles": [
+      "modern_arabic",
+      "warm_contemporary"
+     ],
+     "intent_ar": "التراث السعودي بلغة معاصرة: طين وجص وخشب وسدو، وموتيف واحد في القطعة.",
+     "intent_en": "Saudi heritage in a contemporary language: earth, plaster, wood and Sadu; one motif per piece.",
+     "materials": {
+      "core": [
+       "MAT-WOD-WAL-066",
+       "MAT-WOD-SMK-068",
+       "MAT-STN-TRV-009",
+       "MAT-PLS-LIM-001",
+       "MAT-MET-BRS-007",
+       "MAT-MET-BBZ-001",
+       "MAT-LEA-TAN-029",
+       "MAT-FAB-OAT-066",
+       "MAT-FAB-CML-066",
+       "MAT-FAB-LIN-066",
+       "MAT-TEX-SAD-001",
+       "MAT-TEX-KLM-001",
+       "MAT-CER-TER-006",
+       "MAT-TIL-SND-001"
+      ],
+      "accent": [
+       "MAT-PNT-TEA-001",
+       "MAT-FAB-TER-085",
+       "MAT-FAB-RST-066"
+      ],
+      "avoid": [
+       "MAT-MET-CHR-001",
+       "MAT-PNT-WHT-001",
+       "MAT-PNT-SKY-001",
+       "MAT-PNT-BLS-001",
+       "MAT-PNT-SGE-001",
+       "MAT-CAN-WEB-001",
+       "MAT-FAB-MUD-001",
+       "MAT-FAB-BCL-001",
+       "MAT-TEX-BNO-001",
+       "MAT-TEX-VNT-001"
+      ]
+     },
+     "needs_ar": "ألوان القط العسيري، وطين مضغوط، وأبواب خشب ملونة (رواشن)",
+     "needs_en": "Al-Qatt Asiri painted patterns, rammed earth, painted timber (rawashin)",
+     "styles": [
+      {
+       "id": "najdi_modern",
+       "name_ar": "نجدي مودرن",
+       "name_en": "Najdi modern",
+       "fit": "direct",
+       "maps_to": "modern_arabic",
+       "palette": [
+        "#c9a77c",
+        "#8b6a4a",
+        "#efe4d0",
+        "#6b3f2a"
+       ],
+       "shift_ar": "هو العربي الحديث اللي في المكتبة: المثلث النجدي وطين وجص.",
+       "shift_en": "The library's modern Arabic: Najdi triangle, earth and plaster.",
+       "prefer": [
+        "MAT-WOD-WAL-066",
+        "MAT-PLS-LIM-001",
+        "MAT-STN-TRV-009",
+        "MAT-MET-BRS-007",
+        "MAT-TEX-SAD-001"
+       ]
+      },
+      {
+       "id": "hijazi_modern",
+       "name_ar": "حجازي مودرن",
+       "name_en": "Hijazi modern",
+       "fit": "near",
+       "maps_to": "modern_arabic",
+       "palette": [
+        "#efe6d6",
+        "#3f6b5e",
+        "#8b5a3c",
+        "#2f4a5a"
+       ],
+       "shift_ar": "رواشن خشب، وأبيض، وأخضر وأزرق غامق.",
+       "shift_en": "Timber rawashin screens, white, deep green and blue.",
+       "prefer": [
+        "MAT-WOD-WAL-066",
+        "MAT-PNT-TEA-001",
+        "MAT-PLS-LIM-001"
+       ]
+      },
+      {
+       "id": "asiri",
+       "name_ar": "عسيري",
+       "name_en": "Asiri",
+       "fit": "base",
+       "maps_to": "modern_arabic",
+       "palette": [
+        "#c8102e",
+        "#f2c200",
+        "#1d6b4a",
+        "#efe6d6"
+       ],
+       "shift_ar": "خطوط القط العسيري الملونة؛ محتاج خامة ألوان القط.",
+       "shift_en": "Coloured Al-Qatt bands; needs an Al-Qatt material.",
+       "prefer": [
+        "MAT-PLS-LIM-001",
+        "MAT-FAB-TER-085",
+        "MAT-PNT-TEA-001"
+       ]
+      },
+      {
+       "id": "alula",
+       "name_ar": "تراث العُلا",
+       "name_en": "AlUla heritage",
+       "fit": "near",
+       "maps_to": "modern_arabic",
+       "palette": [
+        "#c98a5a",
+        "#a5603a",
+        "#e7d2b4",
+        "#5a3a2a"
+       ],
+       "shift_ar": "حجر رملي وألوان الصحرا ونخل.",
+       "shift_en": "Sandstone, desert hues, palm.",
+       "prefer": [
+        "MAT-STN-TRV-009",
+        "MAT-CER-TER-006",
+        "MAT-FAB-CML-066",
+        "MAT-TIL-SND-001"
+       ]
+      },
+      {
+       "id": "bedouin_sadu",
+       "name_ar": "بدوي سدو",
+       "name_en": "Bedouin Sadu",
+       "fit": "near",
+       "maps_to": "modern_arabic",
+       "palette": [
+        "#8b1e1e",
+        "#1b1b1b",
+        "#efe6d6",
+        "#c9a77c"
+       ],
+       "shift_ar": "جلسة أرضية، وسدو أحمر وأسود، وصوف.",
+       "shift_en": "Floor seating, red and black Sadu, wool.",
+       "prefer": [
+        "MAT-TEX-SAD-001",
+        "MAT-TEX-KLM-001",
+        "MAT-LEA-TAN-029",
+        "MAT-FAB-RST-066"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "gulf",
+     "name_ar": "خليجي",
+     "name_en": "Gulf",
+     "library_styles": [
+      "modern_arabic",
+      "modern_classic",
+      "modern"
+     ],
+     "intent_ar": "فخامة خليجية معاصرة: مجالس كبيرة، ورخام، ونحاس، ومشربية مبسطة.",
+     "intent_en": "Contemporary Gulf luxury: large majlis, marble, brass, simplified mashrabiya.",
+     "materials": {
+      "core": [
+       "MAT-WOD-WAL-066",
+       "MAT-WOD-SMK-068",
+       "MAT-STN-TRV-009",
+       "MAT-STN-MRB-014",
+       "MAT-STN-WHT-021",
+       "MAT-MET-BRS-007",
+       "MAT-MET-BSA-001",
+       "MAT-MET-BBZ-001",
+       "MAT-LEA-TAN-029",
+       "MAT-FAB-OAT-066",
+       "MAT-FAB-TAU-084",
+       "MAT-FAB-CHP-084",
+       "MAT-FAB-IVR-084",
+       "MAT-TEX-SAD-001"
+      ],
+      "accent": [
+       "MAT-PNT-TEA-001",
+       "MAT-FAB-EMR-084",
+       "MAT-FAB-NVY-084",
+       "MAT-GLS-BRZ-001"
+      ],
+      "avoid": [
+       "MAT-MET-CHR-001",
+       "MAT-PNT-SKY-001",
+       "MAT-PNT-BLS-001",
+       "MAT-PNT-SGE-001",
+       "MAT-CAN-WEB-001",
+       "MAT-FAB-MUD-001",
+       "MAT-TEX-BNO-001",
+       "MAT-RTN-NAT-011",
+       "MAT-ROP-JUT-002",
+       "MAT-TEX-VNT-001"
+      ]
+     },
+     "needs_ar": "خشب ساج محفور (عُماني)، وفضة عُمانية",
+     "needs_en": "Carved teak (Omani), Omani silverwork",
+     "styles": [
+      {
+       "id": "gulf_modern",
+       "name_ar": "خليجي مودرن",
+       "name_en": "Gulf modern",
+       "fit": "near",
+       "maps_to": "modern_arabic",
+       "palette": [
+        "#e9e1d3",
+        "#b8955a",
+        "#6b4a2e",
+        "#2f2a26"
+       ],
+       "shift_ar": "مجلس واسع، ورخام كريمي، ونحاس.",
+       "shift_en": "Wide majlis, cream marble, brass.",
+       "prefer": [
+        "MAT-STN-MRB-014",
+        "MAT-MET-BRS-007",
+        "MAT-FAB-TAU-084",
+        "MAT-WOD-WAL-066"
+       ]
+      },
+      {
+       "id": "emirati",
+       "name_ar": "إماراتي معاصر",
+       "name_en": "Emirati contemporary",
+       "fit": "near",
+       "maps_to": "modern_arabic",
+       "palette": [
+        "#efe8dc",
+        "#c9b38a",
+        "#6b5a45",
+        "#1f3a3a"
+       ],
+       "shift_ar": "برجيل وجص أبيض وخشب فاتح.",
+       "shift_en": "Barjeel wind-tower forms, white plaster, light wood.",
+       "prefer": [
+        "MAT-PLS-LIM-001",
+        "MAT-WOD-OAK-068",
+        "MAT-MET-BBZ-001"
+       ]
+      },
+      {
+       "id": "arab_contemporary",
+       "name_ar": "عربي معاصر",
+       "name_en": "Arab contemporary",
+       "fit": "direct",
+       "maps_to": "modern_arabic",
+       "palette": [
+        "#d9c7a8",
+        "#8b6a4a",
+        "#3f3a36",
+        "#b8955a"
+       ],
+       "shift_ar": "هو العربي الحديث اللي في المكتبة.",
+       "shift_en": "The library's modern Arabic.",
+       "prefer": [
+        "MAT-WOD-WAL-066",
+        "MAT-MET-BRS-007",
+        "MAT-STN-TRV-009"
+       ]
+      },
+      {
+       "id": "omani",
+       "name_ar": "عُماني",
+       "name_en": "Omani",
+       "fit": "base",
+       "maps_to": "modern_arabic",
+       "palette": [
+        "#efe4d0",
+        "#8b5a3c",
+        "#3f6b5e",
+        "#c0c0c0"
+       ],
+       "shift_ar": "أبواب محفورة وفضة ولُبان؛ محتاج خشب محفور.",
+       "shift_en": "Carved doors, silver, frankincense; needs carved timber.",
+       "prefer": [
+        "MAT-WOD-TEA-068",
+        "MAT-MET-BRS-007",
+        "MAT-PLS-LIM-001"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "islamic",
+     "name_ar": "إسلامي",
+     "name_en": "Islamic",
+     "library_styles": [
+      "modern_arabic",
+      "bohemian"
+     ],
+     "intent_ar": "هندسة إسلامية: نجمة، وأرابيسك، وأقواس، وبلاط، بإيقاع منظم.",
+     "intent_en": "Islamic geometry: stars, arabesque, arches and tile, in ordered rhythm.",
+     "materials": {
+      "core": [
+       "MAT-WOD-WAL-066",
+       "MAT-WOD-TEA-068",
+       "MAT-PLS-LIM-001",
+       "MAT-STN-TRV-009",
+       "MAT-MET-BRS-007",
+       "MAT-MET-BBZ-001",
+       "MAT-LEA-TAN-029",
+       "MAT-TEX-KLM-001",
+       "MAT-TEX-SAD-001",
+       "MAT-CER-TER-006",
+       "MAT-TIL-SND-001",
+       "MAT-PNT-TEA-001"
+      ],
+      "accent": [
+       "MAT-FAB-EMR-084",
+       "MAT-FAB-NVY-084",
+       "MAT-FAB-RST-066",
+       "MAT-FAB-TER-085"
+      ],
+      "avoid": [
+       "MAT-MET-CHR-001",
+       "MAT-PNT-SKY-001",
+       "MAT-PNT-BLS-001",
+       "MAT-PNT-SGE-001",
+       "MAT-FAB-MUD-001",
+       "MAT-TEX-BNO-001",
+       "MAT-FAB-BCL-001",
+       "MAT-TEX-VNT-001",
+       "MAT-FEL-GRY-001"
+      ]
+     },
+     "needs_ar": "زليج، وبلاط إزنيك، وتطعيم صدف، ونحاس مخرّم",
+     "needs_en": "Zellige, Iznik tile, mother-of-pearl inlay, pierced brass",
+     "styles": [
+      {
+       "id": "islamic_modern",
+       "name_ar": "إسلامي مودرن",
+       "name_en": "Islamic modern",
+       "fit": "near",
+       "maps_to": "modern_arabic",
+       "palette": [
+        "#efe6d6",
+        "#b8955a",
+        "#1f4a4a",
+        "#6b4a2e"
+       ],
+       "shift_ar": "نجمة ثمانية مبسطة على سطوح ساده.",
+       "shift_en": "Simplified eight-point star on plain surfaces.",
+       "prefer": [
+        "MAT-WOD-WAL-066",
+        "MAT-MET-BRS-007",
+        "MAT-PLS-LIM-001"
+       ]
+      },
+      {
+       "id": "andalusian",
+       "name_ar": "أندلسي",
+       "name_en": "Andalusian",
+       "fit": "base",
+       "maps_to": "modern_arabic",
+       "palette": [
+        "#efe2c8",
+        "#b8552e",
+        "#1f4a6b",
+        "#3f6b3a"
+       ],
+       "shift_ar": "أقواس حدوة وزليج ونافورة؛ محتاج زليج.",
+       "shift_en": "Horseshoe arches, zellige, fountains; needs zellige.",
+       "prefer": [
+        "MAT-CER-TER-006",
+        "MAT-PLS-LIM-001",
+        "MAT-TIL-SND-001"
+       ]
+      },
+      {
+       "id": "moroccan",
+       "name_ar": "موروكان",
+       "name_en": "Moroccan",
+       "fit": "base",
+       "maps_to": "bohemian",
+       "palette": [
+        "#b8552e",
+        "#1f4a6b",
+        "#c9a27a",
+        "#efe2c8"
+       ],
+       "shift_ar": "فوانيس نحاس، وتادلاكت، وزليج، وسجاد بربري.",
+       "shift_en": "Brass lanterns, tadelakt, zellige, Berber rugs.",
+       "prefer": [
+        "MAT-MET-BRS-007",
+        "MAT-TEX-KLM-001",
+        "MAT-CER-TER-006",
+        "MAT-PLS-LIM-001"
+       ]
+      },
+      {
+       "id": "cairene",
+       "name_ar": "قاهري",
+       "name_en": "Cairene",
+       "fit": "base",
+       "maps_to": "modern_arabic",
+       "palette": [
+        "#6b4a2e",
+        "#b8955a",
+        "#efe2c8",
+        "#2f2a26"
+       ],
+       "shift_ar": "مشربية خشب، وتطعيم، ونحاس.",
+       "shift_en": "Timber mashrabiya, inlay, brass.",
+       "prefer": [
+        "MAT-WOD-WAL-066",
+        "MAT-MET-BRS-007"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "levant_persian_ottoman",
+     "name_ar": "شامي وفارسي وعثماني",
+     "name_en": "Levantine, Persian and Ottoman",
+     "library_styles": [
+      "modern_arabic"
+     ],
+     "intent_ar": "زخرفة غنية: صدف، وسجاد فارسي، وبلاط، وألوان جوهرية.",
+     "intent_en": "Rich ornament: mother-of-pearl, Persian rugs, tile and jewel colours.",
+     "materials": {
+      "core": [
+       "MAT-WOD-WAL-066",
+       "MAT-MET-BRS-007",
+       "MAT-FAB-EMR-084",
+       "MAT-FAB-NVY-084",
+       "MAT-FAB-TER-085",
+       "MAT-LEA-TAN-029",
+       "MAT-TEX-KLM-001",
+       "MAT-TEX-MED-001",
+       "MAT-PLS-LIM-001"
+      ],
+      "accent": [
+       "MAT-WOD-TEA-068",
+       "MAT-PNT-TEA-001"
+      ],
+      "avoid": [
+       "MAT-MET-CHR-001",
+       "MAT-PNT-SKY-001",
+       "MAT-PNT-BLS-001",
+       "MAT-PNT-SGE-001",
+       "MAT-FAB-MUD-001",
+       "MAT-TEX-BNO-001",
+       "MAT-FAB-BCL-001",
+       "MAT-FEL-GRY-001",
+       "MAT-WOD-SMK-068",
+       "MAT-WOD-WOK-068"
+      ]
+     },
+     "needs_ar": "تطعيم صدف دمشقي، وسجاد فارسي، وبلاط إزنيك، وأبلق",
+     "needs_en": "Damascene mother-of-pearl inlay, Persian carpets, Iznik tile, ablaq stone",
+     "styles": [
+      {
+       "id": "damascene",
+       "name_ar": "دمشقي",
+       "name_en": "Damascene",
+       "fit": "base",
+       "maps_to": "modern_arabic",
+       "palette": [
+        "#3a2a1f",
+        "#b8955a",
+        "#efe6d6",
+        "#1f3a2a"
+       ],
+       "shift_ar": "صدف، وأبلق أبيض وأسود، وقاعة.",
+       "shift_en": "Mother-of-pearl, black and white ablaq, qa'a hall.",
+       "prefer": [
+        "MAT-WOD-WAL-066",
+        "MAT-MET-BRS-007"
+       ]
+      },
+      {
+       "id": "ottoman",
+       "name_ar": "عثماني",
+       "name_en": "Ottoman",
+       "fit": "base",
+       "maps_to": "modern_arabic",
+       "palette": [
+        "#7a1e24",
+        "#1f4a6b",
+        "#b8913b",
+        "#efe6d6"
+       ],
+       "shift_ar": "ديوان واطي، وبلاط إزنيك أزرق وأحمر.",
+       "shift_en": "Low divan, blue and red Iznik tile.",
+       "prefer": [
+        "MAT-FAB-EMR-084",
+        "MAT-FAB-NVY-084",
+        "MAT-MET-BRS-007",
+        "MAT-TEX-KLM-001"
+       ]
+      },
+      {
+       "id": "persian",
+       "name_ar": "بيرشن",
+       "name_en": "Persian",
+       "fit": "base",
+       "maps_to": "modern_arabic",
+       "palette": [
+        "#7a1e24",
+        "#1f3a6b",
+        "#c9a27a",
+        "#efe6d6"
+       ],
+       "shift_ar": "سجاد فارسي، ومرايا (آينه كاري)، وتركواز.",
+       "shift_en": "Persian carpets, mirror mosaic, turquoise.",
+       "prefer": [
+        "MAT-TEX-KLM-001",
+        "MAT-PNT-TEA-001",
+        "MAT-MET-BRS-007"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "natural",
+   "name_ar": "ناتشورال",
+   "name_en": "Natural",
+   "groups": [
+    {
+     "id": "scandinavian",
+     "name_ar": "سكاندنافيان",
+     "name_en": "Scandinavian",
+     "library_styles": [
+      "scandinavian"
+     ],
+     "intent_ar": "نور، وخشب فاتح، وصوف، وراحة؛ عملي وبسيط ودافي.",
+     "intent_en": "Light, pale wood, wool and comfort; practical, simple and warm.",
+     "materials": {
+      "core": [
+       "MAT-WOD-WOK-068",
+       "MAT-WOD-OAK-068",
+       "MAT-PNT-WHT-001",
+       "MAT-PNT-SGE-001",
+       "MAT-PNT-SKY-001",
+       "MAT-PNT-BLS-001",
+       "MAT-FAB-FOG-066",
+       "MAT-FAB-LIN-066",
+       "MAT-FEL-GRY-001",
+       "MAT-CRD-PAP-001",
+       "MAT-TEX-SCN-001",
+       "MAT-TEX-NSR-001"
+      ],
+      "accent": [
+       "MAT-RTN-NAT-011",
+       "MAT-FAB-TCK-001",
+       "MAT-FAB-MUS-066"
+      ],
+      "avoid": [
+       "MAT-WOD-WAL-066",
+       "MAT-MET-BRS-007",
+       "MAT-STN-WHT-021",
+       "MAT-STN-BLK-016",
+       "MAT-FAB-NVY-084",
+       "MAT-FAB-EMR-084",
+       "MAT-FAB-CHP-084",
+       "MAT-TEX-MED-001",
+       "MAT-TEX-TRD-001",
+       "MAT-TEX-SAD-001"
+      ]
+     },
+     "needs_ar": "خشب صنوبر وتنوب خام (للكابين)",
+     "needs_en": "Raw pine and spruce (for the cabin)",
+     "styles": [
+      {
+       "id": "scandinavian",
+       "name_ar": "سكاندنافيان",
+       "name_en": "Scandinavian",
+       "fit": "direct",
+       "maps_to": "scandinavian",
+       "palette": [
+        "#f4f1ea",
+        "#d9c7a8",
+        "#a8b5a0",
+        "#6e7a84"
+       ],
+       "shift_ar": "هو الإسكندنافي اللي في المكتبة بالظبط.",
+       "shift_en": "Exactly the library's Scandinavian.",
+       "prefer": [
+        "MAT-WOD-WOK-068",
+        "MAT-PNT-WHT-001",
+        "MAT-FAB-FOG-066"
+       ]
+      },
+      {
+       "id": "hygge",
+       "name_ar": "هوجا",
+       "name_en": "Hygge",
+       "fit": "near",
+       "maps_to": "scandinavian",
+       "palette": [
+        "#efe6d6",
+        "#c9a27a",
+        "#8b6a4a",
+        "#e7d9c3"
+       ],
+       "shift_ar": "صوف وشموع وبطاطين؛ أدفى وأنعم.",
+       "shift_en": "Wool, candles, throws; warmer and softer.",
+       "prefer": [
+        "MAT-WOD-OAK-068",
+        "MAT-FEL-GRY-001",
+        "MAT-FAB-CML-066"
+       ]
+      },
+      {
+       "id": "lagom",
+       "name_ar": "لاجوم",
+       "name_en": "Lagom",
+       "fit": "near",
+       "maps_to": "scandinavian",
+       "palette": [
+        "#f2f0eb",
+        "#c9c5bd",
+        "#9aa59a",
+        "#6b6b6b"
+       ],
+       "shift_ar": "التوازن: مش قليل ومش كتير، ألوان رمادية خضرا.",
+       "shift_en": "Balance: not too little, not too much; grey-green tones.",
+       "prefer": [
+        "MAT-WOD-WOK-068",
+        "MAT-FAB-SGE-066",
+        "MAT-FAB-FOG-066"
+       ]
+      },
+      {
+       "id": "nordic_cabin",
+       "name_ar": "نورديك كابين",
+       "name_en": "Nordic cabin",
+       "fit": "base",
+       "maps_to": "scandinavian",
+       "palette": [
+        "#8b6a4a",
+        "#5a4232",
+        "#efe6d6",
+        "#3f4a3a"
+       ],
+       "shift_ar": "خشب خام تقيل ومدفأة؛ محتاج خشب صنوبر.",
+       "shift_en": "Heavy raw timber and fireplace; needs pine.",
+       "prefer": [
+        "MAT-WOD-OAK-049",
+        "MAT-FEL-CHR-001",
+        "MAT-LEA-TAN-029"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "japanese",
+     "name_ar": "ياباني",
+     "name_en": "Japanese",
+     "library_styles": [
+      "warm_contemporary",
+      "scandinavian"
+     ],
+     "intent_ar": "هدوء وفراغ وخامات طبيعية خام؛ القطعة واطية والأرضية حاضرة.",
+     "intent_en": "Calm, emptiness and raw natural materials; low pieces, floor present.",
+     "materials": {
+      "core": [
+       "MAT-WOD-OAK-068",
+       "MAT-WOD-WOK-068",
+       "MAT-WOD-SMK-068",
+       "MAT-PLS-LIM-001",
+       "MAT-FAB-OAT-066",
+       "MAT-FAB-LIN-066",
+       "MAT-FAB-STN-066",
+       "MAT-PAP-RIC-001",
+       "MAT-BMB-SPL-013",
+       "MAT-CAN-WEB-001",
+       "MAT-STN-TRV-009"
+      ],
+      "accent": [
+       "MAT-PNT-CHR-001",
+       "MAT-CER-TER-006"
+      ],
+      "avoid": [
+       "MAT-MET-BRS-007",
+       "MAT-FAB-NVY-084",
+       "MAT-FAB-EMR-084",
+       "MAT-FAB-CHP-084",
+       "MAT-TEX-MED-001",
+       "MAT-TEX-TRD-001",
+       "MAT-TEX-SAD-001",
+       "MAT-TEX-KLM-001",
+       "MAT-FAB-MUD-001",
+       "MAT-TEX-BNO-001",
+       "MAT-MET-CHR-001",
+       "MAT-PNT-BLS-001",
+       "MAT-PNT-SKY-001",
+       "MAT-GLS-MIR-001"
+      ]
+     },
+     "needs_ar": "تاتامي، وشوجي (ورق على خشب)، وخشب محروق (شو سوجي بان)",
+     "needs_en": "Tatami, shoji paper screens, charred timber (shou sugi ban)",
+     "styles": [
+      {
+       "id": "japandi",
+       "name_ar": "جاباندي",
+       "name_en": "Japandi",
+       "fit": "near",
+       "maps_to": "warm_contemporary",
+       "palette": [
+        "#efe8dc",
+        "#c9b79c",
+        "#5a4a3a",
+        "#2b2b2b"
+       ],
+       "shift_ar": "إسكندنافي + ياباني: بلوط فاتح وفحمي ووطيء.",
+       "shift_en": "Scandinavian meets Japanese: pale oak, charcoal, low.",
+       "prefer": [
+        "MAT-WOD-OAK-068",
+        "MAT-PNT-CHR-001",
+        "MAT-FAB-OAT-066",
+        "MAT-PAP-RIC-001"
+       ]
+      },
+      {
+       "id": "zen",
+       "name_ar": "زِن",
+       "name_en": "Zen",
+       "fit": "base",
+       "maps_to": "warm_contemporary",
+       "palette": [
+        "#efe8dc",
+        "#a89b88",
+        "#5a5a52",
+        "#2b2b2b"
+       ],
+       "shift_ar": "فراغ تام وحجر وماء؛ محتاج شوجي.",
+       "shift_en": "Near emptiness, stone and water; needs shoji.",
+       "prefer": [
+        "MAT-WOD-OAK-068",
+        "MAT-PLS-LIM-001",
+        "MAT-FAB-STN-066"
+       ]
+      },
+      {
+       "id": "wabi_sabi",
+       "name_ar": "وابي سابي",
+       "name_en": "Wabi-sabi",
+       "fit": "near",
+       "maps_to": "warm_contemporary",
+       "palette": [
+        "#e7dccb",
+        "#b8a58a",
+        "#7a6a58",
+        "#4a3f35"
+       ],
+       "shift_ar": "جص خام، وفخار، وخشب متآكل؛ جمال الناقص.",
+       "shift_en": "Raw plaster, clay, weathered wood; beauty of imperfection.",
+       "prefer": [
+        "MAT-PLS-LIM-001",
+        "MAT-CER-TER-006",
+        "MAT-WOD-OAK-068",
+        "MAT-FAB-LIN-066"
+       ]
+      },
+      {
+       "id": "ryokan",
+       "name_ar": "ريوكان",
+       "name_en": "Ryokan",
+       "fit": "base",
+       "maps_to": "warm_contemporary",
+       "palette": [
+        "#d9c7a8",
+        "#8b6a4a",
+        "#3a3a32",
+        "#efe6d6"
+       ],
+       "shift_ar": "تاتامي وفوتون واطي؛ محتاج تاتامي.",
+       "shift_en": "Tatami and low futon; needs tatami.",
+       "prefer": [
+        "MAT-WOD-OAK-068",
+        "MAT-PAP-RIC-001",
+        "MAT-FAB-LIN-066"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "organic",
+     "name_ar": "أورجانيك",
+     "name_en": "Organic",
+     "library_styles": [
+      "warm_contemporary",
+      "bohemian"
+     ],
+     "intent_ar": "طبيعة جوه البيت: نباتات، وخامات منسوجة، وألوان أرض.",
+     "intent_en": "Nature indoors: plants, woven materials, earth colours.",
+     "materials": {
+      "core": [
+       "MAT-WOD-OAK-068",
+       "MAT-WOD-TEA-068",
+       "MAT-STN-TRV-009",
+       "MAT-PLS-LIM-001",
+       "MAT-CER-TER-006",
+       "MAT-RTN-NAT-011",
+       "MAT-RTN-SEA-007",
+       "MAT-ROP-JUT-002",
+       "MAT-CAN-WEB-001",
+       "MAT-FAB-OAT-066",
+       "MAT-FAB-LIN-066",
+       "MAT-FAB-CML-066",
+       "MAT-TEX-JUT-001",
+       "MAT-TEX-WRG-001"
+      ],
+      "accent": [
+       "MAT-FAB-RST-066",
+       "MAT-FAB-TER-085",
+       "MAT-FAB-MUS-066",
+       "MAT-FAB-SGE-066"
+      ],
+      "avoid": [
+       "MAT-MET-CHR-001",
+       "MAT-MET-NKL-001",
+       "MAT-PNT-GRG-001",
+       "MAT-PNT-NVY-001",
+       "MAT-STN-BLK-016",
+       "MAT-FAB-NVY-084",
+       "MAT-FAB-EMR-084",
+       "MAT-FAB-CHP-084",
+       "MAT-GLS-MIR-001"
+      ]
+     },
+     "needs_ar": "",
+     "needs_en": "",
+     "styles": [
+      {
+       "id": "biophilic",
+       "name_ar": "بايوفيليك",
+       "name_en": "Biophilic",
+       "fit": "near",
+       "maps_to": "warm_contemporary",
+       "palette": [
+        "#e9e4d6",
+        "#7a8b5a",
+        "#8b6a4a",
+        "#c9b79c"
+       ],
+       "shift_ar": "نباتات كتير، وخشب، ونور طبيعي، وأخضر.",
+       "shift_en": "Abundant plants, wood, daylight, green.",
+       "prefer": [
+        "MAT-WOD-OAK-068",
+        "MAT-FAB-SGE-066",
+        "MAT-FAB-LIN-066"
+       ]
+      },
+      {
+       "id": "eco",
+       "name_ar": "إيكو",
+       "name_en": "Eco",
+       "fit": "near",
+       "maps_to": "warm_contemporary",
+       "palette": [
+        "#efe8dc",
+        "#c9b79c",
+        "#8b7a5a",
+        "#5a6b4a"
+       ],
+       "shift_ar": "خامات معاد تدويرها وطبيعية خام.",
+       "shift_en": "Recycled and raw natural materials.",
+       "prefer": [
+        "MAT-WOD-OAK-049",
+        "MAT-CRK-NAT-001",
+        "MAT-ROP-JUT-002",
+        "MAT-FAB-LIN-066"
+       ]
+      },
+      {
+       "id": "desert_modern",
+       "name_ar": "ديزرت مودرن",
+       "name_en": "Desert modern",
+       "fit": "near",
+       "maps_to": "warm_contemporary",
+       "palette": [
+        "#e3c9a5",
+        "#c98a5a",
+        "#8b5a3c",
+        "#efe6d6"
+       ],
+       "shift_ar": "ترافرتين وتراكوتا وألوان الصحرا؛ قريب جدًا من السوق السعودي.",
+       "shift_en": "Travertine, terracotta, desert hues; very close to the Saudi market.",
+       "prefer": [
+        "MAT-STN-TRV-009",
+        "MAT-CER-TER-006",
+        "MAT-FAB-CML-066",
+        "MAT-PLS-LIM-001"
+       ]
+      },
+      {
+       "id": "boho",
+       "name_ar": "بوهو",
+       "name_en": "Boho",
+       "fit": "direct",
+       "maps_to": "bohemian",
+       "palette": [
+        "#c98a5a",
+        "#b8552e",
+        "#d9a441",
+        "#efe2c8"
+       ],
+       "shift_ar": "هو البوهيمي اللي في المكتبة بالظبط.",
+       "shift_en": "Exactly the library's bohemian.",
+       "prefer": [
+        "MAT-RTN-NAT-011",
+        "MAT-ROP-JUT-002",
+        "MAT-TEX-KLM-001",
+        "MAT-FAB-MUD-001"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "country",
+   "name_ar": "كنتري وروستيك",
+   "name_en": "Country and rustic",
+   "groups": [
+    {
+     "id": "farmhouse",
+     "name_ar": "فارم هاوس",
+     "name_en": "Farmhouse",
+     "library_styles": [
+      "scandinavian",
+      "warm_contemporary"
+     ],
+     "intent_ar": "بيت ريفي: خشب خام، وشيبلاب أبيض، وحديد أسود، وراحة.",
+     "intent_en": "Farmhouse: raw wood, white shiplap, black iron, comfort.",
+     "materials": {
+      "core": [
+       "MAT-WOD-OAK-049",
+       "MAT-WOD-OAK-068",
+       "MAT-PNT-WHT-001",
+       "MAT-MET-BLK-046",
+       "MAT-FAB-LIN-066",
+       "MAT-FAB-OAT-066",
+       "MAT-TEX-JUT-001",
+       "MAT-TEX-STP-001"
+      ],
+      "accent": [
+       "MAT-LEA-TAN-029",
+       "MAT-RTN-NAT-011"
+      ],
+      "avoid": [
+       "MAT-MET-BRS-007",
+       "MAT-FAB-NVY-084",
+       "MAT-FAB-EMR-084",
+       "MAT-FAB-CHP-084",
+       "MAT-STN-WHT-021",
+       "MAT-STN-BLK-016",
+       "MAT-TEX-MED-001",
+       "MAT-TEX-TRD-001",
+       "MAT-GLS-MIR-001",
+       "MAT-PNT-BLS-001"
+      ]
+     },
+     "needs_ar": "خشب معاد استخدامه (ريكليمد)، وشيبلاب، وحوض فارم هاوس، وحجر خام",
+     "needs_en": "Reclaimed wood, shiplap, farmhouse sink, rubble stone",
+     "styles": [
+      {
+       "id": "modern_farmhouse",
+       "name_ar": "مودرن فارم هاوس",
+       "name_en": "Modern farmhouse",
+       "fit": "base",
+       "maps_to": "scandinavian",
+       "palette": [
+        "#f2f0eb",
+        "#2b2b2b",
+        "#c9b79c",
+        "#8b6a4a"
+       ],
+       "shift_ar": "أبيض وأسود وخشب دافي؛ محتاج شيبلاب وريكليمد.",
+       "shift_en": "White, black and warm wood; needs shiplap and reclaimed.",
+       "prefer": [
+        "MAT-WOD-OAK-068",
+        "MAT-PNT-WHT-001",
+        "MAT-MET-BLK-046"
+       ]
+      },
+      {
+       "id": "modern_rustic",
+       "name_ar": "مودرن روستيك",
+       "name_en": "Modern rustic",
+       "fit": "base",
+       "maps_to": "warm_contemporary",
+       "palette": [
+        "#8b6a4a",
+        "#5a4232",
+        "#d9c7a8",
+        "#3a3a32"
+       ],
+       "shift_ar": "خشب تقيل خام مع خطوط حديثة.",
+       "shift_en": "Heavy raw timber with modern lines.",
+       "prefer": [
+        "MAT-WOD-OAK-049",
+        "MAT-LEA-TAN-029",
+        "MAT-MET-BLK-046"
+       ]
+      },
+      {
+       "id": "rustic",
+       "name_ar": "روستيك",
+       "name_en": "Rustic",
+       "fit": "none",
+       "maps_to": null,
+       "palette": [
+        "#6b4a2e",
+        "#4a3a2a",
+        "#c9b79c",
+        "#2b2b2b"
+       ],
+       "shift_ar": "جذوع وخشب خام وحجر.",
+       "shift_en": "Logs, raw timber, stone.",
+       "prefer": [
+        "MAT-WOD-OAK-049",
+        "MAT-LEA-TAN-029"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "european_country",
+     "name_ar": "ريف أوروبي",
+     "name_en": "European country",
+     "library_styles": [
+      "modern_classic"
+     ],
+     "intent_ar": "دفا الريف الأوروبي: خشب مدهون، وأقمشة مورّدة، وحجر.",
+     "intent_en": "European country warmth: painted wood, florals, stone.",
+     "materials": {
+      "core": [
+       "MAT-WOD-OAK-049",
+       "MAT-PNT-WHT-001",
+       "MAT-PNT-GRG-001",
+       "MAT-FAB-LIN-066",
+       "MAT-FAB-TCK-001",
+       "MAT-TEX-STP-001",
+       "MAT-CER-TER-006",
+       "MAT-PLS-LIM-001"
+      ],
+      "accent": [
+       "MAT-MET-BRS-007",
+       "MAT-FAB-SGE-066",
+       "MAT-FAB-SKY-066"
+      ],
+      "avoid": [
+       "MAT-MET-CHR-001",
+       "MAT-STN-BLK-016",
+       "MAT-WOD-SMK-068",
+       "MAT-PNT-CHR-001",
+       "MAT-MET-BLK-046",
+       "MAT-FAB-MUD-001",
+       "MAT-TEX-BNO-001"
+      ]
+     },
+     "needs_ar": "خشب مقشّر مدهون، وتوال دو جوي، وحجر توسكاني، وخشب شاليه",
+     "needs_en": "Distressed painted wood, toile de Jouy, Tuscan stone, chalet timber",
+     "styles": [
+      {
+       "id": "french_country",
+       "name_ar": "فرنش كنتري",
+       "name_en": "French country",
+       "fit": "base",
+       "maps_to": "modern_classic",
+       "palette": [
+        "#efe6d6",
+        "#a9b5a0",
+        "#8fa9c0",
+        "#c9a27a"
+       ],
+       "shift_ar": "خشب مدهون مقشر، وتوال، ولافندر.",
+       "shift_en": "Distressed painted wood, toile, lavender.",
+       "prefer": [
+        "MAT-PNT-GRG-001",
+        "MAT-FAB-TCK-001",
+        "MAT-FAB-LIN-066"
+       ]
+      },
+      {
+       "id": "english_country",
+       "name_ar": "إنجلش كنتري",
+       "name_en": "English country",
+       "fit": "none",
+       "maps_to": null,
+       "palette": [
+        "#e9dcc4",
+        "#6b7a4a",
+        "#7a1e24",
+        "#3a4a6b"
+       ],
+       "shift_ar": "ورد ومربعات وكنب مريح.",
+       "shift_en": "Florals, checks, comfy sofas.",
+       "prefer": [
+        "MAT-FAB-LIN-066",
+        "MAT-FAB-TCK-001"
+       ]
+      },
+      {
+       "id": "tuscan",
+       "name_ar": "توسكان",
+       "name_en": "Tuscan",
+       "fit": "none",
+       "maps_to": null,
+       "palette": [
+        "#c98a5a",
+        "#8b5a3c",
+        "#d9c7a8",
+        "#6b7a4a"
+       ],
+       "shift_ar": "حجر وتراكوتا وحديد مشغول.",
+       "shift_en": "Stone, terracotta, wrought iron.",
+       "prefer": [
+        "MAT-CER-TER-006",
+        "MAT-PLS-LIM-001"
+       ]
+      },
+      {
+       "id": "alpine_chalet",
+       "name_ar": "ألباين شاليه",
+       "name_en": "Alpine chalet",
+       "fit": "none",
+       "maps_to": null,
+       "palette": [
+        "#6b4a2e",
+        "#efe6d6",
+        "#8b1e1e",
+        "#3a3a32"
+       ],
+       "shift_ar": "خشب تقيل وصوف وفرو.",
+       "shift_en": "Heavy timber, wool, sheepskin.",
+       "prefer": [
+        "MAT-WOD-OAK-049",
+        "MAT-FEL-GRY-001"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "cottage",
+     "name_ar": "كوتيدج",
+     "name_en": "Cottage",
+     "library_styles": [
+      "scandinavian",
+      "bohemian"
+     ],
+     "intent_ar": "بيت صغير حنين: أبيض مكسور، وورد، وخشب مدهون.",
+     "intent_en": "Small and tender: soft white, florals, painted wood.",
+     "materials": {
+      "core": [
+       "MAT-PNT-WHT-001",
+       "MAT-PNT-SGE-001",
+       "MAT-PNT-BLS-001",
+       "MAT-WOD-OAK-049",
+       "MAT-FAB-LIN-066",
+       "MAT-FAB-TCK-001",
+       "MAT-TEX-STP-001",
+       "MAT-TEX-VNT-001",
+       "MAT-RTN-NAT-011",
+       "MAT-CAN-WEB-001"
+      ],
+      "accent": [
+       "MAT-FAB-SKY-066",
+       "MAT-FAB-BLS-066"
+      ],
+      "avoid": [
+       "MAT-STN-BLK-016",
+       "MAT-MET-CHR-001",
+       "MAT-WOD-SMK-068",
+       "MAT-PNT-CHR-001",
+       "MAT-FAB-NVY-084",
+       "MAT-MET-BLK-046"
+      ]
+     },
+     "needs_ar": "خشب مقشّر أبيض، وأقمشة مورّدة، ودانتيل",
+     "needs_en": "Distressed white wood, floral fabrics, lace",
+     "styles": [
+      {
+       "id": "cottage",
+       "name_ar": "كوتيدج",
+       "name_en": "Cottage",
+       "fit": "base",
+       "maps_to": "scandinavian",
+       "palette": [
+        "#efe8dc",
+        "#a9b5a0",
+        "#c9a2a8",
+        "#8b6a4a"
+       ],
+       "shift_ar": "أبيض وأخضر فاتح وخشب مدهون.",
+       "shift_en": "White, pale green, painted wood.",
+       "prefer": [
+        "MAT-PNT-WHT-001",
+        "MAT-PNT-SGE-001",
+        "MAT-FAB-TCK-001"
+       ]
+      },
+      {
+       "id": "shabby_chic",
+       "name_ar": "شابي شيك",
+       "name_en": "Shabby chic",
+       "fit": "none",
+       "maps_to": null,
+       "palette": [
+        "#f4efe8",
+        "#e7c9c9",
+        "#d9d0c1",
+        "#a9b5a0"
+       ],
+       "shift_ar": "أبيض مقشر وورد باهت.",
+       "shift_en": "Distressed white, faded roses.",
+       "prefer": [
+        "MAT-PNT-WHT-001",
+        "MAT-PNT-BLS-001",
+        "MAT-TEX-VNT-001"
+       ]
+      },
+      {
+       "id": "cottagecore",
+       "name_ar": "كوتيدج كور",
+       "name_en": "Cottagecore",
+       "fit": "base",
+       "maps_to": "bohemian",
+       "palette": [
+        "#e9dcc4",
+        "#a9b5a0",
+        "#c98a5a",
+        "#d9a441"
+       ],
+       "shift_ar": "ريف حالم: أعشاب، وخوص، وورد.",
+       "shift_en": "Dreamy country: herbs, wicker, flowers.",
+       "prefer": [
+        "MAT-RTN-NAT-011",
+        "MAT-FAB-LIN-066",
+        "MAT-TEX-STP-001"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "coastal",
+   "name_ar": "كوستال وريزورت",
+   "name_en": "Coastal and resort",
+   "groups": [
+    {
+     "id": "beach_house",
+     "name_ar": "بيت الشاطئ",
+     "name_en": "Beach house",
+     "library_styles": [
+      "scandinavian",
+      "bohemian",
+      "modern_classic"
+     ],
+     "intent_ar": "نور وهوا: أبيض، وأزرق، ورمل، وخامات منسوجة.",
+     "intent_en": "Light and air: white, blue, sand and woven textures.",
+     "materials": {
+      "core": [
+       "MAT-WOD-WOK-068",
+       "MAT-WOD-OAK-068",
+       "MAT-PNT-WHT-001",
+       "MAT-PNT-SKY-001",
+       "MAT-FAB-LIN-066",
+       "MAT-FAB-FOG-066",
+       "MAT-FAB-SKY-066",
+       "MAT-RTN-NAT-011",
+       "MAT-RTN-SEA-007",
+       "MAT-ROP-JUT-002",
+       "MAT-TEX-JUT-001",
+       "MAT-TEX-STP-001"
+      ],
+      "accent": [
+       "MAT-PNT-NVY-001",
+       "MAT-FAB-NVY-084"
+      ],
+      "avoid": [
+       "MAT-STN-BLK-016",
+       "MAT-WOD-SMK-068",
+       "MAT-PNT-CHR-001",
+       "MAT-MET-BLK-046",
+       "MAT-FAB-EMR-084",
+       "MAT-FAB-CHP-084",
+       "MAT-FAB-MUD-001",
+       "MAT-TEX-KLM-001",
+       "MAT-TEX-BNO-001"
+      ]
+     },
+     "needs_ar": "خشب متعرض للبحر، وحبال بحرية، وكتان أزرق مقلّم",
+     "needs_en": "Driftwood, nautical rope, blue-striped linen",
+     "styles": [
+      {
+       "id": "coastal",
+       "name_ar": "كوستال",
+       "name_en": "Coastal",
+       "fit": "near",
+       "maps_to": "scandinavian",
+       "palette": [
+        "#f4f1ea",
+        "#a9c4d4",
+        "#d9c7a8",
+        "#2f4a6b"
+       ],
+       "shift_ar": "أبيض وأزرق فاتح وراتان.",
+       "shift_en": "White, pale blue, rattan.",
+       "prefer": [
+        "MAT-PNT-WHT-001",
+        "MAT-FAB-SKY-066",
+        "MAT-RTN-NAT-011"
+       ]
+      },
+      {
+       "id": "coastal_grandmother",
+       "name_ar": "كوستال جراندمذر",
+       "name_en": "Coastal grandmother",
+       "fit": "near",
+       "maps_to": "modern_classic",
+       "palette": [
+        "#efe9df",
+        "#c9d4d9",
+        "#d9c7a8",
+        "#8b9aa5"
+       ],
+       "shift_ar": "كلاسيك هادي: كتان كريمي، وأزرق باهت، وورد.",
+       "shift_en": "Calm classic: cream linen, faded blue, flowers.",
+       "prefer": [
+        "MAT-FAB-LIN-066",
+        "MAT-PNT-GRG-001",
+        "MAT-FAB-SKY-066"
+       ]
+      },
+      {
+       "id": "nautical",
+       "name_ar": "نوتيكال",
+       "name_en": "Nautical",
+       "fit": "base",
+       "maps_to": "scandinavian",
+       "palette": [
+        "#1f2a44",
+        "#f4f1ea",
+        "#c8102e",
+        "#c9a27a"
+       ],
+       "shift_ar": "كحلي وأبيض وأحمر وحبال.",
+       "shift_en": "Navy, white, red and rope.",
+       "prefer": [
+        "MAT-PNT-NVY-001",
+        "MAT-PNT-WHT-001",
+        "MAT-ROP-JUT-002"
+       ]
+      },
+      {
+       "id": "hamptons",
+       "name_ar": "هامبتونز",
+       "name_en": "Hamptons",
+       "fit": "near",
+       "maps_to": "modern_classic",
+       "palette": [
+        "#f4f1ec",
+        "#1f2a44",
+        "#c9c5bd",
+        "#a9b5a0"
+       ],
+       "shift_ar": "كلاسيك ساحلي: أبيض، وكحلي، وشيبلاب.",
+       "shift_en": "Coastal classic: white, navy, panelling.",
+       "prefer": [
+        "MAT-PNT-WHT-001",
+        "MAT-PNT-NVY-001",
+        "MAT-FAB-NVY-084",
+        "MAT-FAB-LIN-066"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "mediterranean",
+     "name_ar": "ميديترينيان",
+     "name_en": "Mediterranean",
+     "library_styles": [
+      "bohemian",
+      "warm_contemporary"
+     ],
+     "intent_ar": "شمس البحر المتوسط: جص أبيض، وتراكوتا، وأزرق، وخشب خام.",
+     "intent_en": "Mediterranean sun: white plaster, terracotta, blue, raw wood.",
+     "materials": {
+      "core": [
+       "MAT-PLS-LIM-001",
+       "MAT-CER-TER-006",
+       "MAT-PNT-TER-001",
+       "MAT-WOD-OAK-068",
+       "MAT-WOD-TEA-068",
+       "MAT-FAB-LIN-066",
+       "MAT-TEX-JUT-001",
+       "MAT-RTN-NAT-011",
+       "MAT-TIL-SND-001"
+      ],
+      "accent": [
+       "MAT-PNT-SKY-001",
+       "MAT-PNT-TEA-001"
+      ],
+      "avoid": [
+       "MAT-MET-CHR-001",
+       "MAT-STN-BLK-016",
+       "MAT-WOD-SMK-068",
+       "MAT-PNT-CHR-001",
+       "MAT-FAB-NVY-084",
+       "MAT-FAB-EMR-084",
+       "MAT-FAB-CHP-084",
+       "MAT-GLS-MIR-001"
+      ]
+     },
+     "needs_ar": "بلاط مطلي يدوي، وحديد مشغول، وزيتي",
+     "needs_en": "Hand-painted tiles, wrought iron, olive wood",
+     "styles": [
+      {
+       "id": "mediterranean",
+       "name_ar": "ميديترينيان",
+       "name_en": "Mediterranean",
+       "fit": "near",
+       "maps_to": "warm_contemporary",
+       "palette": [
+        "#efe6d6",
+        "#c98a5a",
+        "#3f6b9a",
+        "#8b6a4a"
+       ],
+       "shift_ar": "جص وتراكوتا وأقواس.",
+       "shift_en": "Plaster, terracotta, arches.",
+       "prefer": [
+        "MAT-PLS-LIM-001",
+        "MAT-CER-TER-006",
+        "MAT-WOD-OAK-068"
+       ]
+      },
+      {
+       "id": "santorini",
+       "name_ar": "سانتوريني",
+       "name_en": "Santorini",
+       "fit": "base",
+       "maps_to": "bohemian",
+       "palette": [
+        "#ffffff",
+        "#1f5aa6",
+        "#e9e4d8",
+        "#c9b79c"
+       ],
+       "shift_ar": "أبيض ناصع وأزرق.",
+       "shift_en": "Brilliant white and blue.",
+       "prefer": [
+        "MAT-PLS-LIM-001",
+        "MAT-PNT-SKY-001"
+       ]
+      },
+      {
+       "id": "riviera",
+       "name_ar": "ريفييرا",
+       "name_en": "Riviera",
+       "fit": "base",
+       "maps_to": "modern_classic",
+       "palette": [
+        "#f4efe6",
+        "#1f3a6b",
+        "#d9a441",
+        "#c98a5a"
+       ],
+       "shift_ar": "أناقة ساحلية: مقلم أزرق وأبيض وراتان.",
+       "shift_en": "Coastal chic: blue and white stripes, rattan.",
+       "prefer": [
+        "MAT-TEX-STP-001",
+        "MAT-RTN-NAT-011",
+        "MAT-PNT-WHT-001"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "tropical",
+     "name_ar": "تروبيكال",
+     "name_en": "Tropical",
+     "library_styles": [
+      "bohemian"
+     ],
+     "intent_ar": "ريزورت استوائي: تيك، وراتان، وأخضر، وفتح على الخارج.",
+     "intent_en": "Tropical resort: teak, rattan, green, open to outside.",
+     "materials": {
+      "core": [
+       "MAT-WOD-TEA-068",
+       "MAT-WOD-OAK-068",
+       "MAT-RTN-NAT-011",
+       "MAT-RTN-SEA-007",
+       "MAT-BMB-SPL-013",
+       "MAT-CAN-WEB-001",
+       "MAT-ROP-JUT-002",
+       "MAT-FAB-LIN-066",
+       "MAT-FAB-OAT-066",
+       "MAT-CER-TER-006"
+      ],
+      "accent": [
+       "MAT-FAB-SGE-066",
+       "MAT-FAB-MUS-066"
+      ],
+      "avoid": [
+       "MAT-MET-CHR-001",
+       "MAT-STN-BLK-016",
+       "MAT-PNT-CHR-001",
+       "MAT-PNT-NVY-001",
+       "MAT-FAB-NVY-084",
+       "MAT-FAB-CHP-084",
+       "MAT-GLS-MIR-001"
+      ]
+     },
+     "needs_ar": "خشب تيك محفور بالي، وسقف قش، وحجر بركاني",
+     "needs_en": "Carved Balinese teak, thatch, lava stone",
+     "styles": [
+      {
+       "id": "tropical",
+       "name_ar": "تروبيكال",
+       "name_en": "Tropical",
+       "fit": "near",
+       "maps_to": "bohemian",
+       "palette": [
+        "#efe6d6",
+        "#3f6b3a",
+        "#c98a5a",
+        "#d9a441"
+       ],
+       "shift_ar": "نباتات وأخضر وخامات منسوجة.",
+       "shift_en": "Plants, green, woven materials.",
+       "prefer": [
+        "MAT-RTN-NAT-011",
+        "MAT-WOD-TEA-068",
+        "MAT-FAB-SGE-066"
+       ]
+      },
+      {
+       "id": "balinese",
+       "name_ar": "باليني",
+       "name_en": "Balinese",
+       "fit": "base",
+       "maps_to": "bohemian",
+       "palette": [
+        "#6b4a2e",
+        "#c9a27a",
+        "#3f4a3a",
+        "#efe6d6"
+       ],
+       "shift_ar": "تيك محفور وحجر بركاني.",
+       "shift_en": "Carved teak and lava stone.",
+       "prefer": [
+        "MAT-WOD-TEA-068",
+        "MAT-BMB-SPL-013"
+       ]
+      },
+      {
+       "id": "maldivian_resort",
+       "name_ar": "مالديفيان ريزورت",
+       "name_en": "Maldivian resort",
+       "fit": "near",
+       "maps_to": "bohemian",
+       "palette": [
+        "#f4f1ea",
+        "#c9b79c",
+        "#6bb0c0",
+        "#8b6a4a"
+       ],
+       "shift_ar": "أبيض وخشب فاتح وتيركواز، وهدوء فندقي.",
+       "shift_en": "White, pale wood, turquoise; resort calm.",
+       "prefer": [
+        "MAT-WOD-TEA-068",
+        "MAT-FAB-LIN-066",
+        "MAT-RTN-NAT-011"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bold",
+   "name_ar": "بولد",
+   "name_en": "Bold",
+   "groups": [
+    {
+     "id": "glam",
+     "name_ar": "جلام",
+     "name_en": "Glam",
+     "library_styles": [
+      "modern_classic"
+     ],
+     "intent_ar": "لمعة وفخامة: قطيفة، ونحاس، ومرايا، ورخام.",
+     "intent_en": "Shine and luxury: velvet, brass, mirror and marble.",
+     "materials": {
+      "core": [
+       "MAT-MET-BRS-007",
+       "MAT-MET-BSA-001",
+       "MAT-STN-WHT-021",
+       "MAT-STN-BLK-016",
+       "MAT-GLS-MIR-001",
+       "MAT-FAB-CHP-084",
+       "MAT-FAB-IVR-084",
+       "MAT-FAB-EMR-084",
+       "MAT-FAB-NVY-084",
+       "MAT-FAB-TAU-084",
+       "MAT-PNT-WHT-001",
+       "MAT-PNT-NVY-001",
+       "MAT-TEX-SLK-001"
+      ],
+      "accent": [
+       "MAT-GLS-BRZ-001",
+       "MAT-GLS-FLT-001"
+      ],
+      "avoid": [
+       "MAT-RTN-NAT-011",
+       "MAT-CAN-WEB-001",
+       "MAT-RTN-SEA-007",
+       "MAT-ROP-JUT-002",
+       "MAT-FAB-MUD-001",
+       "MAT-TEX-KLM-001",
+       "MAT-TEX-BNO-001",
+       "MAT-CER-TER-006",
+       "MAT-FEL-GRY-001",
+       "MAT-WOD-OAK-049",
+       "MAT-WOD-WOK-068",
+       "MAT-CRK-NAT-001"
+      ]
+     },
+     "needs_ar": "كريستال، وفرو صناعي، وأكريليك، وورنيش لامع",
+     "needs_en": "Crystal, faux fur, acrylic, high-gloss lacquer",
+     "styles": [
+      {
+       "id": "glam",
+       "name_ar": "جلام",
+       "name_en": "Glam",
+       "fit": "near",
+       "maps_to": "modern_classic",
+       "palette": [
+        "#f4efe8",
+        "#c9b38a",
+        "#1b1b1b",
+        "#e7c9c9"
+       ],
+       "shift_ar": "قطيفة ومرايا ونحاس لامع.",
+       "shift_en": "Velvet, mirror, polished brass.",
+       "prefer": [
+        "MAT-FAB-CHP-084",
+        "MAT-MET-BRS-007",
+        "MAT-GLS-MIR-001",
+        "MAT-STN-WHT-021"
+       ]
+      },
+      {
+       "id": "hollywood_regency",
+       "name_ar": "هوليوود ريجنسي",
+       "name_en": "Hollywood Regency",
+       "fit": "near",
+       "maps_to": "modern_classic",
+       "palette": [
+        "#111111",
+        "#f4f1ec",
+        "#2f5a4a",
+        "#c9a24a"
+       ],
+       "shift_ar": "أبيض وأسود، وأخضر زمردي، ونحاس، ودراما.",
+       "shift_en": "Black and white, emerald, brass, drama.",
+       "prefer": [
+        "MAT-FAB-EMR-084",
+        "MAT-MET-BRS-007",
+        "MAT-STN-BLK-016",
+        "MAT-PNT-WHT-001"
+       ]
+      },
+      {
+       "id": "maximalist",
+       "name_ar": "ماكسيماليست",
+       "name_en": "Maximalist",
+       "fit": "base",
+       "maps_to": "modern_classic",
+       "palette": [
+        "#7a1e24",
+        "#1f4a6b",
+        "#d9a441",
+        "#2f5a4a"
+       ],
+       "shift_ar": "ألوان ونقوش كتير متداخلة.",
+       "shift_en": "Many layered colours and patterns.",
+       "prefer": [
+        "MAT-FAB-EMR-084",
+        "MAT-FAB-NVY-084",
+        "MAT-FAB-MUS-066",
+        "MAT-TEX-KLM-001"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "retro",
+     "name_ar": "ريترو",
+     "name_en": "Retro",
+     "library_styles": [],
+     "intent_ar": "حقب مرحة: ألوان مشبعة، ونقوش، وأشكال جريئة.",
+     "intent_en": "Playful eras: saturated colour, pattern, bold shapes.",
+     "materials": {
+      "core": [
+       "MAT-WOD-WAL-066",
+       "MAT-WOD-TEA-068",
+       "MAT-FAB-MUS-066",
+       "MAT-FAB-RST-066",
+       "MAT-PNT-TER-001",
+       "MAT-LEA-TAN-029"
+      ],
+      "accent": [
+       "MAT-FAB-SKY-066",
+       "MAT-FAB-BLS-066"
+      ],
+      "avoid": [
+       "MAT-STN-BLK-016",
+       "MAT-STN-WHT-021",
+       "MAT-FAB-NVY-084",
+       "MAT-FAB-EMR-084",
+       "MAT-TEX-MED-001",
+       "MAT-TEX-TRD-001"
+      ]
+     },
+     "needs_ar": "فورمايكا، وبلاستيك لامع، ونقوش جيومتري، وشاج",
+     "needs_en": "Formica, glossy plastic, geometric patterns, shag",
+     "styles": [
+      {
+       "id": "retro_50s",
+       "name_ar": "ريترو فيفتيز",
+       "name_en": "Retro fifties",
+       "fit": "none",
+       "maps_to": null,
+       "palette": [
+        "#f2c6c2",
+        "#7fc4c0",
+        "#f2d05e",
+        "#f4f1ea"
+       ],
+       "shift_ar": "باستيل وكروم وفورمايكا.",
+       "shift_en": "Pastels, chrome, Formica.",
+       "prefer": [
+        "MAT-PNT-BLS-001",
+        "MAT-PNT-SKY-001",
+        "MAT-MET-CHR-001"
+       ]
+      },
+      {
+       "id": "retro_70s",
+       "name_ar": "ريترو سفنتيز",
+       "name_en": "Retro seventies",
+       "fit": "base",
+       "maps_to": "bohemian",
+       "palette": [
+        "#c98a2e",
+        "#8b4a1e",
+        "#6b6b2a",
+        "#efe2c8"
+       ],
+       "shift_ar": "خردلي وبرتقالي وبني وشاج.",
+       "shift_en": "Mustard, orange, brown, shag.",
+       "prefer": [
+        "MAT-FAB-MUS-066",
+        "MAT-FAB-RST-066",
+        "MAT-WOD-WAL-066"
+       ]
+      },
+      {
+       "id": "memphis",
+       "name_ar": "ممفيس",
+       "name_en": "Memphis",
+       "fit": "none",
+       "maps_to": null,
+       "palette": [
+        "#f25c8a",
+        "#2fb3c9",
+        "#f2d05e",
+        "#111111"
+       ],
+       "shift_ar": "أشكال هندسية وألوان صارخة.",
+       "shift_en": "Geometric shapes, loud colour.",
+       "prefer": [
+        "MAT-PNT-BLS-001",
+        "MAT-PNT-SKY-001"
+       ]
+      },
+      {
+       "id": "pop_art",
+       "name_ar": "بوب آرت",
+       "name_en": "Pop art",
+       "fit": "none",
+       "maps_to": null,
+       "palette": [
+        "#c8102e",
+        "#f2c200",
+        "#1d3f9a",
+        "#111111"
+       ],
+       "shift_ar": "ألوان أساسية ورسومات.",
+       "shift_en": "Primary colours and graphics.",
+       "prefer": [
+        "MAT-PNT-BLK-001",
+        "MAT-PNT-WHT-001"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "moody",
+     "name_ar": "مودي",
+     "name_en": "Moody",
+     "library_styles": [
+      "modern",
+      "modern_classic"
+     ],
+     "intent_ar": "ألوان غامقة وإضاءة دافية: درامي وحميمي.",
+     "intent_en": "Dark colours, warm light: dramatic and intimate.",
+     "materials": {
+      "core": [
+       "MAT-WOD-SMK-068",
+       "MAT-WOD-WAL-066",
+       "MAT-PNT-CHR-001",
+       "MAT-PNT-NVY-001",
+       "MAT-PNT-TEA-001",
+       "MAT-STN-BLK-016",
+       "MAT-LEA-BLK-029",
+       "MAT-LEA-TAN-029",
+       "MAT-FAB-CHR-066",
+       "MAT-FAB-NVY-084",
+       "MAT-FAB-EMR-084",
+       "MAT-MET-BBZ-001",
+       "MAT-MET-BRS-007"
+      ],
+      "accent": [
+       "MAT-GLS-BRZ-001",
+       "MAT-FAB-TAU-084"
+      ],
+      "avoid": [
+       "MAT-PNT-WHT-001",
+       "MAT-PNT-SKY-001",
+       "MAT-PNT-BLS-001",
+       "MAT-PNT-SGE-001",
+       "MAT-RTN-NAT-011",
+       "MAT-CAN-WEB-001",
+       "MAT-ROP-JUT-002",
+       "MAT-FAB-MUD-001",
+       "MAT-TEX-BNO-001",
+       "MAT-WOD-WOK-068"
+      ]
+     },
+     "needs_ar": "دهان غامق جدًا، وكتب، وقطيفة بورجوندي، وحديد مشغول (جوثيك)",
+     "needs_en": "Very dark paint, books, burgundy velvet, wrought iron (gothic)",
+     "styles": [
+      {
+       "id": "dark_academia",
+       "name_ar": "دارك أكاديميا",
+       "name_en": "Dark academia",
+       "fit": "base",
+       "maps_to": "modern_classic",
+       "palette": [
+        "#2f2a22",
+        "#3f4a2a",
+        "#7a1e24",
+        "#c9a27a"
+       ],
+       "shift_ar": "مكتبة: جوز، وجلد، وأخضر غامق، وكتب.",
+       "shift_en": "Library: walnut, leather, deep green, books.",
+       "prefer": [
+        "MAT-WOD-WAL-066",
+        "MAT-LEA-TAN-029",
+        "MAT-FAB-EMR-084",
+        "MAT-MET-BRS-007"
+       ]
+      },
+      {
+       "id": "gothic",
+       "name_ar": "جوثيك",
+       "name_en": "Gothic",
+       "fit": "none",
+       "maps_to": null,
+       "palette": [
+        "#111111",
+        "#3a1f2a",
+        "#4a4a4a",
+        "#8b1e1e"
+       ],
+       "shift_ar": "أقواس مدببة وأسود وبورجوندي.",
+       "shift_en": "Pointed arches, black and burgundy.",
+       "prefer": [
+        "MAT-PNT-BLK-001",
+        "MAT-STN-BLK-016"
+       ]
+      },
+      {
+       "id": "moody_modern",
+       "name_ar": "مودي مودرن",
+       "name_en": "Moody modern",
+       "fit": "near",
+       "maps_to": "modern",
+       "palette": [
+        "#1f1f21",
+        "#2f3a3a",
+        "#5f4735",
+        "#a89b88"
+       ],
+       "shift_ar": "مودرن غامق: فحمي وتيل وبلوط مدخن.",
+       "shift_en": "Dark modern: charcoal, teal, smoked oak.",
+       "prefer": [
+        "MAT-WOD-SMK-068",
+        "MAT-PNT-CHR-001",
+        "MAT-PNT-TEA-001",
+        "MAT-LEA-BLK-029"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "urban",
+     "name_ar": "أوربان",
+     "name_en": "Urban",
+     "library_styles": [
+      "modern",
+      "bohemian"
+     ],
+     "intent_ar": "روح المدينة: حديد، وطوب، وخرسانة، وقطع متجمعة.",
+     "intent_en": "City spirit: steel, brick, concrete, collected pieces.",
+     "materials": {
+      "core": [
+       "MAT-MET-BLK-046",
+       "MAT-MET-MBK-001",
+       "MAT-WOD-SMK-068",
+       "MAT-WOD-OAK-049",
+       "MAT-LEA-TAN-029",
+       "MAT-LEA-BLK-029",
+       "MAT-FAB-CHR-066",
+       "MAT-FAB-STN-066",
+       "MAT-TIL-GRY-001",
+       "MAT-SLD-SLT-001"
+      ],
+      "accent": [
+       "MAT-FAB-RST-066",
+       "MAT-FAB-MUS-066",
+       "MAT-TEX-KLM-001"
+      ],
+      "avoid": [
+       "MAT-MET-BRS-007",
+       "MAT-MET-NKL-001",
+       "MAT-STN-WHT-021",
+       "MAT-STN-MRB-014",
+       "MAT-PNT-BLS-001",
+       "MAT-PNT-SKY-001",
+       "MAT-FAB-CHP-084",
+       "MAT-FAB-IVR-084",
+       "MAT-TEX-MED-001",
+       "MAT-TEX-TRD-001"
+      ]
+     },
+     "needs_ar": "طوب ظاهر، وخرسانة، وحديد صناعي خام، وجلد معتّق",
+     "needs_en": "Exposed brick, concrete, raw industrial steel, aged leather",
+     "styles": [
+      {
+       "id": "industrial",
+       "name_ar": "إندستريال",
+       "name_en": "Industrial",
+       "fit": "base",
+       "maps_to": "modern",
+       "palette": [
+        "#2b2b2b",
+        "#8b5a3c",
+        "#8b8a86",
+        "#c9b79c"
+       ],
+       "shift_ar": "حديد أسود وخشب خام وطوب؛ محتاج طوب وخرسانة.",
+       "shift_en": "Black steel, raw wood, brick; needs brick and concrete.",
+       "prefer": [
+        "MAT-MET-BLK-046",
+        "MAT-WOD-OAK-049",
+        "MAT-LEA-TAN-029"
+       ]
+      },
+      {
+       "id": "eclectic",
+       "name_ar": "إكلكتيك",
+       "name_en": "Eclectic",
+       "fit": "near",
+       "maps_to": "bohemian",
+       "palette": [
+        "#c98a5a",
+        "#1f4a6b",
+        "#d9a441",
+        "#efe6d6"
+       ],
+       "shift_ar": "خليط مدروس من حقب وستايلات.",
+       "shift_en": "A considered mix of eras and styles.",
+       "prefer": [
+        "MAT-TEX-KLM-001",
+        "MAT-WOD-WAL-066",
+        "MAT-FAB-MUS-066"
+       ]
+      },
+      {
+       "id": "loft",
+       "name_ar": "لوفت",
+       "name_en": "Loft",
+       "fit": "base",
+       "maps_to": "modern",
+       "palette": [
+        "#3a3a3a",
+        "#8b5a3c",
+        "#efe8dc",
+        "#6b6b6b"
+       ],
+       "shift_ar": "مساحة مفتوحة وسقف عالي وحديد.",
+       "shift_en": "Open plan, high ceiling, steel.",
+       "prefer": [
+        "MAT-MET-BLK-046",
+        "MAT-WOD-SMK-068",
+        "MAT-FAB-CHR-066"
+       ]
+      },
+      {
+       "id": "urban_modern",
+       "name_ar": "أوربان مودرن",
+       "name_en": "Urban modern",
+       "fit": "near",
+       "maps_to": "modern",
+       "palette": [
+        "#2b2b2d",
+        "#8a857c",
+        "#e9e4dc",
+        "#5f4735"
+       ],
+       "shift_ar": "مودرن بلمسة صناعية خفيفة.",
+       "shift_en": "Modern with a light industrial edge.",
+       "prefer": [
+        "MAT-WOD-SMK-068",
+        "MAT-MET-BLK-046",
+        "MAT-FAB-STN-066",
+        "MAT-LEA-BLK-029"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "world",
+   "name_ar": "وورلد",
+   "name_en": "World",
+   "groups": [
+    {
+     "id": "asian",
+     "name_ar": "آسيوي",
+     "name_en": "Asian",
+     "library_styles": [],
+     "intent_ar": "ستايلات آسيوية تقليدية بلغة معاصرة.",
+     "intent_en": "Traditional Asian styles in a contemporary language.",
+     "materials": {
+      "core": [
+       "MAT-WOD-WAL-066",
+       "MAT-WOD-TEA-068",
+       "MAT-WOD-OAK-068",
+       "MAT-PLS-LIM-001",
+       "MAT-PAP-RIC-001",
+       "MAT-FAB-LIN-066"
+      ],
+      "accent": [
+       "MAT-PNT-TEA-001",
+       "MAT-FAB-EMR-084"
+      ],
+      "avoid": [
+       "MAT-MET-CHR-001",
+       "MAT-FAB-MUD-001",
+       "MAT-TEX-BNO-001",
+       "MAT-TEX-KLM-001",
+       "MAT-TEX-SAD-001"
+      ]
+     },
+     "needs_ar": "ورنيش صيني أحمر وأسود، وخشب محفور، وحرير، وشوجي كوري",
+     "needs_en": "Chinese red and black lacquer, carved wood, silk, Korean hanji",
+     "styles": [
+      {
+       "id": "chinoiserie",
+       "name_ar": "شينوازري",
+       "name_en": "Chinoiserie",
+       "fit": "none",
+       "maps_to": null,
+       "palette": [
+        "#1f4a6b",
+        "#f4f1ea",
+        "#2f5a4a",
+        "#c9a24a"
+       ],
+       "shift_ar": "ورق حائط مرسوم، وبورسلين أزرق وأبيض.",
+       "shift_en": "Painted wallpaper, blue and white porcelain.",
+       "prefer": [
+        "MAT-PNT-NVY-001",
+        "MAT-PNT-WHT-001"
+       ]
+      },
+      {
+       "id": "korean_hanok",
+       "name_ar": "كوريان هانوك",
+       "name_en": "Korean hanok",
+       "fit": "base",
+       "maps_to": "scandinavian",
+       "palette": [
+        "#efe6d6",
+        "#8b6a4a",
+        "#3a3a32",
+        "#c9b79c"
+       ],
+       "shift_ar": "خشب فاتح وورق وأرضية دافية واطية.",
+       "shift_en": "Pale wood, paper, low warm floor.",
+       "prefer": [
+        "MAT-WOD-OAK-068",
+        "MAT-PAP-RIC-001",
+        "MAT-FAB-LIN-066"
+       ]
+      },
+      {
+       "id": "thai_contemporary",
+       "name_ar": "تاي كونتمبوراري",
+       "name_en": "Thai contemporary",
+       "fit": "base",
+       "maps_to": "bohemian",
+       "palette": [
+        "#6b4a2e",
+        "#c9a24a",
+        "#efe6d6",
+        "#3f6b3a"
+       ],
+       "shift_ar": "تيك، وحرير، ونحاس.",
+       "shift_en": "Teak, silk, brass.",
+       "prefer": [
+        "MAT-WOD-TEA-068",
+        "MAT-MET-BRS-007"
+       ]
+      },
+      {
+       "id": "indian_mughal",
+       "name_ar": "إنديان موغل",
+       "name_en": "Indian Mughal",
+       "fit": "none",
+       "maps_to": null,
+       "palette": [
+        "#7a1e24",
+        "#c9a24a",
+        "#1f4a6b",
+        "#efe2c8"
+       ],
+       "shift_ar": "أقواس مفصصة وتطعيم وألوان جوهرية.",
+       "shift_en": "Cusped arches, inlay, jewel colours.",
+       "prefer": [
+        "MAT-WOD-WAL-066",
+        "MAT-MET-BRS-007",
+        "MAT-FAB-EMR-084"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "american",
+     "name_ar": "أمريكي",
+     "name_en": "American",
+     "library_styles": [
+      "bohemian"
+     ],
+     "intent_ar": "تراث أمريكي جنوبي: جص، وتراكوتا، وخشب غامق، ومنسوجات.",
+     "intent_en": "Southern American heritage: plaster, terracotta, dark wood, textiles.",
+     "materials": {
+      "core": [
+       "MAT-PLS-LIM-001",
+       "MAT-CER-TER-006",
+       "MAT-PNT-TER-001",
+       "MAT-WOD-WAL-066",
+       "MAT-WOD-OAK-049",
+       "MAT-LEA-TAN-029",
+       "MAT-TEX-KLM-001",
+       "MAT-ROP-JUT-002"
+      ],
+      "accent": [
+       "MAT-FAB-RST-066",
+       "MAT-FAB-MUS-066"
+      ],
+      "avoid": [
+       "MAT-MET-CHR-001",
+       "MAT-STN-BLK-016",
+       "MAT-FAB-NVY-084",
+       "MAT-FAB-CHP-084",
+       "MAT-GLS-MIR-001",
+       "MAT-PNT-BLS-001",
+       "MAT-PNT-SKY-001"
+      ]
+     },
+     "needs_ar": "بلاط تالافيرا، وحديد مشغول، وكوارتز أمريكي أصلي، وخشب كمرات",
+     "needs_en": "Talavera tile, wrought iron, Navajo textiles, timber beams",
+     "styles": [
+      {
+       "id": "hacienda",
+       "name_ar": "مكسيكان هاسيندا",
+       "name_en": "Mexican hacienda",
+       "fit": "base",
+       "maps_to": "bohemian",
+       "palette": [
+        "#c98a5a",
+        "#efe6d6",
+        "#3f6b9a",
+        "#6b4a2e"
+       ],
+       "shift_ar": "جص، وتراكوتا، وبلاط ملون، وخشب غامق.",
+       "shift_en": "Plaster, terracotta, painted tile, dark wood.",
+       "prefer": [
+        "MAT-PLS-LIM-001",
+        "MAT-CER-TER-006",
+        "MAT-WOD-WAL-066"
+       ]
+      },
+      {
+       "id": "spanish_revival",
+       "name_ar": "سبانيش ريفايفل",
+       "name_en": "Spanish revival",
+       "fit": "base",
+       "maps_to": "bohemian",
+       "palette": [
+        "#efe6d6",
+        "#b8552e",
+        "#2b2b2b",
+        "#6b4a2e"
+       ],
+       "shift_ar": "أقواس، وحديد مشغول، وبلاط.",
+       "shift_en": "Arches, wrought iron, tile.",
+       "prefer": [
+        "MAT-PLS-LIM-001",
+        "MAT-CER-TER-006",
+        "MAT-MET-BLK-046"
+       ]
+      },
+      {
+       "id": "southwestern",
+       "name_ar": "ساوث ويسترن",
+       "name_en": "Southwestern",
+       "fit": "base",
+       "maps_to": "bohemian",
+       "palette": [
+        "#c98a5a",
+        "#3f6b6b",
+        "#e3c9a5",
+        "#8b1e1e"
+       ],
+       "shift_ar": "ألوان الصحرا الأمريكية ومنسوجات هندسية.",
+       "shift_en": "American desert hues, geometric textiles.",
+       "prefer": [
+        "MAT-TEX-KLM-001",
+        "MAT-CER-TER-006",
+        "MAT-LEA-TAN-029"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "african",
+     "name_ar": "أفريكان",
+     "name_en": "African",
+     "library_styles": [
+      "bohemian"
+     ],
+     "intent_ar": "خامات وحرف أفريقية: طين، وخشب محفور، ومنسوجات قوية.",
+     "intent_en": "African materials and craft: mud-cloth, carved wood, strong textiles.",
+     "materials": {
+      "core": [
+       "MAT-WOD-WAL-066",
+       "MAT-WOD-TEA-068",
+       "MAT-WOD-OAK-049",
+       "MAT-FAB-MUD-001",
+       "MAT-TEX-KLM-001",
+       "MAT-ROP-JUT-002",
+       "MAT-RTN-NAT-011",
+       "MAT-RTN-SEA-007",
+       "MAT-LEA-TAN-029",
+       "MAT-CER-TER-006"
+      ],
+      "accent": [
+       "MAT-FAB-RST-066",
+       "MAT-FAB-MUS-066"
+      ],
+      "avoid": [
+       "MAT-MET-CHR-001",
+       "MAT-MET-NKL-001",
+       "MAT-PNT-WHT-001",
+       "MAT-PNT-SKY-001",
+       "MAT-PNT-BLS-001",
+       "MAT-FAB-CHP-084",
+       "MAT-GLS-MIR-001"
+      ]
+     },
+     "needs_ar": "خشب أفريقي محفور، وخرز، وجلد حيوانات صناعي",
+     "needs_en": "Carved African wood, beadwork, faux animal hide",
+     "styles": [
+      {
+       "id": "african_tribal",
+       "name_ar": "أفريكان ترايبال",
+       "name_en": "African tribal",
+       "fit": "near",
+       "maps_to": "bohemian",
+       "palette": [
+        "#2b2b2b",
+        "#efe6d6",
+        "#8b4a1e",
+        "#c9a27a"
+       ],
+       "shift_ar": "مود كلوث أسود وأبيض وخشب محفور.",
+       "shift_en": "Black and white mud-cloth, carved wood.",
+       "prefer": [
+        "MAT-FAB-MUD-001",
+        "MAT-WOD-WAL-066",
+        "MAT-ROP-JUT-002"
+       ]
+      },
+      {
+       "id": "safari",
+       "name_ar": "سفاري",
+       "name_en": "Safari",
+       "fit": "base",
+       "maps_to": "bohemian",
+       "palette": [
+        "#c9b38a",
+        "#6b5a3a",
+        "#3a3a2a",
+        "#efe6d6"
+       ],
+       "shift_ar": "جلد، وكانفاس، وراتان، وخشب غامق.",
+       "shift_en": "Leather, canvas, rattan, dark wood.",
+       "prefer": [
+        "MAT-LEA-TAN-029",
+        "MAT-RTN-NAT-011",
+        "MAT-WOD-TEA-068"
+       ]
+      },
+      {
+       "id": "afro_modern",
+       "name_ar": "أفرو مودرن",
+       "name_en": "Afro modern",
+       "fit": "near",
+       "maps_to": "bohemian",
+       "palette": [
+        "#2b2b2b",
+        "#c98a5a",
+        "#efe6d6",
+        "#8b6a4a"
+       ],
+       "shift_ar": "خطوط مودرن مع منسوجات وحرف أفريقية.",
+       "shift_en": "Modern lines with African textiles and craft.",
+       "prefer": [
+        "MAT-WOD-SMK-068",
+        "MAT-FAB-MUD-001",
+        "MAT-LEA-TAN-029"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

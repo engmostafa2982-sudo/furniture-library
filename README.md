@@ -62,6 +62,18 @@ Batches are chosen from data, not ad hoc:
 * Every new piece is designed and reviewed against its primary style in the guide.
 * `tools/make_style_boards.py` draws `reports/styles/<style>.png`. `tools/make_style_guide_html.py` (run by `make_catalogue.py`) writes the visual guide `style_guide.html`, linked from the catalogue page.
 
+* `catalogue/site_taxonomy.json` holds the website's style taxonomy: 8 families, 28 groups and 101 styles.
+  * Each group has the library styles that serve it, plus core, accent and avoid materials.
+  * Each group lists the materials the library still lacks.
+  * Each of the 101 styles has a fit level (direct, near, base, none), the nearest library style, a palette, what changes within the group, and preferred finishes.
+* `tools/site_styles.py` runs with `make_catalogue.py` and writes four files:
+  * `catalogue/site_check.json`: which groups each piece serves, with finishes per group and per style.
+  * `site_styles.html`: the guide.
+  * `site_matrix.html`: the piece x group matrix.
+  * `catalogue/site_matrix.xlsx`.
+* The library builds at group level: a group's furniture serves all its styles, and each style shifts colours, finishes and accessories.
+* Groups whose best fit is only "base" show as "base only" in the matrix, never "done".
+
 ## Batches
 
 * Batch 01: living room, modern (10 items). Report: `reports/batch_01/REPORT.md`
