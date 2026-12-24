@@ -1,0 +1,56 @@
+{
+ "code": "MIR-FAN-DCO-090",
+ "dims_m": [
+  0.9,
+  0.034,
+  1.15
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "wood",
+  "mirror",
+  "metal"
+ ],
+ "full_tris": 8042,
+ "web_tris": 8042,
+ "web_bytes": 666072,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "MIR-FAN-DCO-090_GlossBlack001_Color_2k.jpg",
+  "MIR-FAN-DCO-090_GlossBlack001_NormalGL_2k.jpg",
+  "MIR-FAN-DCO-090_GlossBlack001_Roughness_2k.jpg",
+  "MIR-FAN-DCO-090_Metal007Aged_Color_2k.jpg",
+  "MIR-FAN-DCO-090_Metal007Aged_Metalness_2k.jpg",
+  "MIR-FAN-DCO-090_Metal007Aged_NormalGL_2k.jpg",
+  "MIR-FAN-DCO-090_Metal007Aged_Roughness_2k.jpg",
+  "MIR-FAN-DCO-090_Mirror001_Color_2k.jpg",
+  "MIR-FAN-DCO-090_Mirror001_NormalGL_2k.jpg",
+  "MIR-FAN-DCO-090_Mirror001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/classic_family.py, mirror_fan_deco)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/decor/MIR/MIR-FAN-DCO-090/MIR-FAN-DCO-090.blend",
+  "glb": "library/decor/MIR/MIR-FAN-DCO-090/MIR-FAN-DCO-090.glb",
+  "web_glb": "library/decor/MIR/MIR-FAN-DCO-090/MIR-FAN-DCO-090_web.glb",
+  "plan_svg": "library/decor/MIR/MIR-FAN-DCO-090/MIR-FAN-DCO-090_plan.svg",
+  "ifc": "library/decor/MIR/MIR-FAN-DCO-090/MIR-FAN-DCO-090.ifc",
+  "thumb": "library/decor/MIR/MIR-FAN-DCO-090/MIR-FAN-DCO-090_thumb.png",
+  "textures": "library/decor/MIR/MIR-FAN-DCO-090/textures/"
+ },
+ "build_log": [
+  "   0.2s geometry ok dims=[0.9, 0.034, 1.15] faces=5024 slots=['wood', 'mirror', 'metal']",
+  "   0.2s seat height None",
+  "   1.6s blend + full glb ok, textures=10",
+  "   4.6s plan svg ok",
+  "   5.1s ifc ok",
+  " 303.0s thumbnail ok",
+  " 306.6s web glb 0.67 MB, tex 1024px q82, tris 8042, draco=False"
+ ]
+}

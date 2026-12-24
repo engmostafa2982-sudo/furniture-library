@@ -1,0 +1,53 @@
+{
+ "code": "DCH-ROY-ROY-052",
+ "dims_m": [
+  0.512,
+  0.6286,
+  1.1033
+ ],
+ "seat_height_m": 0.48,
+ "slots": [
+  "frame",
+  "cushion",
+  "fabric"
+ ],
+ "full_tris": 30144,
+ "web_tris": 30144,
+ "web_bytes": 234360,
+ "web_tex_px": 512,
+ "web_draco": true,
+ "textures": [
+  "DCH-ROY-ROY-052_DamaskBurgundy001_Color_2k.jpg",
+  "DCH-ROY-ROY-052_DamaskBurgundy001_NormalGL_2k.jpg",
+  "DCH-ROY-ROY-052_DamaskBurgundy001_Roughness_2k.jpg",
+  "DCH-ROY-ROY-052_Wood066_Color_2k.jpg",
+  "DCH-ROY-ROY-052_Wood066_NormalGL_2k.jpg",
+  "DCH-ROY-ROY-052_Wood066_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/classic_family.py, chair_dining_royal)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/DCH/DCH-ROY-ROY-052/DCH-ROY-ROY-052.blend",
+  "glb": "library/furniture/DCH/DCH-ROY-ROY-052/DCH-ROY-ROY-052.glb",
+  "web_glb": "library/furniture/DCH/DCH-ROY-ROY-052/DCH-ROY-ROY-052_web.glb",
+  "plan_svg": "library/furniture/DCH/DCH-ROY-ROY-052/DCH-ROY-ROY-052_plan.svg",
+  "ifc": "library/furniture/DCH/DCH-ROY-ROY-052/DCH-ROY-ROY-052.ifc",
+  "thumb": "library/furniture/DCH/DCH-ROY-ROY-052/DCH-ROY-ROY-052_thumb.png",
+  "textures": "library/furniture/DCH/DCH-ROY-ROY-052/textures/"
+ },
+ "build_log": [
+  "cleanup: 3 degenerate faces dissolved",
+  "   0.5s geometry ok dims=[0.512, 0.6286, 1.1033] faces=16565 slots=['frame', 'cushion', 'fabric']",
+  "   0.5s seat height 0.48",
+  "   1.7s blend + full glb ok, textures=6",
+  "  11.8s plan svg ok",
+  "  12.3s ifc ok",
+  " 253.3s thumbnail ok",
+  " 259.4s web glb 0.23 MB, tex 512px q75, tris 30144, draco=True"
+ ]
+}

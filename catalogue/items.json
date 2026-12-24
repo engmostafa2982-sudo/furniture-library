@@ -83437,5 +83437,4783 @@
   "material_types": [
    "wood"
   ]
+ },
+ {
+  "code": "ARM-FTL-ROY-068",
+  "type": "armchair",
+  "section": "furniture",
+  "form_family": "ROY",
+  "name_en": "Royal armchair, gilded carved frame, oval back, ivory-gold brocade",
+  "name_ar": "فوتيه ملكي، إطار محفور مذهّب، ضهر بيضاوي، بروكار عاجي ودهبي",
+  "styles": [
+   "modern_classic"
+  ],
+  "rooms": [
+   "living",
+   "majlis",
+   "master_bedroom",
+   "home_office"
+  ],
+  "width_m": 0.674,
+  "depth_m": 0.75,
+  "height_m": 1.007,
+  "seat_height_m": 0.46,
+  "seats": 1,
+  "clearance_m": {
+   "front": 0.6,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "frame": [
+    "MAT-MET-GLF-001",
+    "MAT-PNT-DEG-001",
+    "MAT-WOD-WAL-066"
+   ],
+   "fabric": [
+    "MAT-FAB-BRC-001",
+    "MAT-FAB-DMS-001",
+    "MAT-FAB-IVR-084",
+    "MAT-FAB-PWB-084"
+   ],
+   "cushion": [
+    "MAT-FAB-BRC-001",
+    "MAT-FAB-DMS-001",
+    "MAT-FAB-IVR-084",
+    "MAT-FAB-PWB-084"
+   ]
+  },
+  "default_materials": {
+   "frame": "MAT-MET-GLF-001",
+   "fabric": "MAT-FAB-BRC-001",
+   "cushion": "MAT-FAB-BRC-001"
+  },
+  "price_tier": "premium",
+  "price_sar": 6800,
+  "price_estimated": true,
+  "spec_en": "Beech frame carved with a serpentine seat rail and cartouche, cabriole legs with knee rosettes, scrolled arm supports and an oval moulded back with a shell crest; water-gilt finish, sprung seat, 705 x 755 x 1020 mm.",
+  "spec_ar": "إطار زان محفور بحزام مقعد متموج وخرطوشة، ورجول كابريول بوردة على الركبة، ومساند إيد ملفوفة، وضهر بيضاوي بإطار مقولب وتاج صدفة؛ تشطيب تذهيب، قعدة سوست، 705 x 755 x 1020 mm.",
+  "source": "Procedural (this library, tools/procedural/classic_family.py, armchair_royal)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/furniture/ARM/ARM-FTL-ROY-068/ARM-FTL-ROY-068.blend",
+   "glb": "library/furniture/ARM/ARM-FTL-ROY-068/ARM-FTL-ROY-068.glb",
+   "web_glb": "library/furniture/ARM/ARM-FTL-ROY-068/ARM-FTL-ROY-068_web.glb",
+   "plan_svg": "library/furniture/ARM/ARM-FTL-ROY-068/ARM-FTL-ROY-068_plan.svg",
+   "ifc": "library/furniture/ARM/ARM-FTL-ROY-068/ARM-FTL-ROY-068.ifc",
+   "thumb": "library/furniture/ARM/ARM-FTL-ROY-068/ARM-FTL-ROY-068_thumb.png",
+   "textures": "library/furniture/ARM/ARM-FTL-ROY-068/textures/"
+  },
+  "web_glb_bytes": 299884,
+  "tris_full": 58412,
+  "tris_web": 58412,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Gilt fauteuil with an oval brocade back, shell crest, serpentine rail and cabriole legs; the arms are now carved show-wood with scrolls, so it reads as a carved royal chair. Carving is suggested by outlines and rosettes, not sculpted acanthus.",
+  "status": "approved",
+  "finish": {
+   "frame": {
+    "material": "MAT-MET-GLF-001",
+    "type": "metal",
+    "name_en": "Gilded gold leaf, burnished",
+    "name_ar": "تذهيب بورق الدهب، ملمّع",
+    "colour_hex": "#d5ab5d",
+    "colour_family": "gold",
+    "colour_ar": "دهبي / نحاسي",
+    "colour_source": "from the material"
+   },
+   "fabric": {
+    "material": "MAT-FAB-BRC-001",
+    "type": "fabric",
+    "name_en": "Brocade upholstery, ivory and gold",
+    "name_ar": "قماش بروكار، عاجي ودهبي",
+    "colour_hex": "#dacaab",
+    "colour_family": "cream",
+    "colour_ar": "أوف وايت / كريمي",
+    "colour_source": "from the material"
+   },
+   "cushion": {
+    "material": "MAT-FAB-BRC-001",
+    "type": "fabric",
+    "name_en": "Brocade upholstery, ivory and gold",
+    "name_ar": "قماش بروكار، عاجي ودهبي",
+    "colour_hex": "#dacaab",
+    "colour_family": "cream",
+    "colour_ar": "أوف وايت / كريمي",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "gold",
+   "cream"
+  ],
+  "colour_options": [
+   "gold",
+   "blue",
+   "brown",
+   "cream",
+   "red"
+  ],
+  "material_types": [
+   "metal",
+   "fabric"
+  ]
+ },
+ {
+  "code": "ARM-ARC-ROY-068",
+  "type": "armchair",
+  "section": "furniture",
+  "form_family": "ROY",
+  "name_en": "Rococo armchair, duck-egg painted frame, arched back, powder-blue velvet",
+  "name_ar": "فوتيه روكوكو، إطار مدهون أزرق فاتح، ضهر مقوس، مخمل أزرق بودري",
+  "styles": [
+   "modern_classic"
+  ],
+  "rooms": [
+   "living",
+   "majlis",
+   "master_bedroom",
+   "home_office"
+  ],
+  "width_m": 0.674,
+  "depth_m": 0.75,
+  "height_m": 1.007,
+  "seat_height_m": 0.46,
+  "seats": 1,
+  "clearance_m": {
+   "front": 0.6,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "frame": [
+    "MAT-PNT-DEG-001",
+    "MAT-MET-GLF-001",
+    "MAT-PNT-WHT-001"
+   ],
+   "fabric": [
+    "MAT-FAB-PWB-084",
+    "MAT-FAB-IVR-084",
+    "MAT-FAB-CHP-084",
+    "MAT-FAB-DMS-001"
+   ],
+   "cushion": [
+    "MAT-FAB-PWB-084",
+    "MAT-FAB-IVR-084",
+    "MAT-FAB-CHP-084",
+    "MAT-FAB-DMS-001"
+   ]
+  },
+  "default_materials": {
+   "frame": "MAT-PNT-DEG-001",
+   "fabric": "MAT-FAB-PWB-084",
+   "cushion": "MAT-FAB-PWB-084"
+  },
+  "price_tier": "premium",
+  "price_sar": 5600,
+  "price_estimated": true,
+  "spec_en": "Carved beech frame in a chalky duck-egg painted finish, arched upholstered back with a shell crest, cabriole legs, padded arms, powder-blue velvet-look cover, 705 x 755 x 1020 mm.",
+  "spec_ar": "إطار زان محفور بدهان أزرق فاتح مطفي، وضهر مقوس منجّد بتاج صدفة، ورجول كابريول، ومساند إيد منجدة، وقماش مخمل أزرق بودري، 705 x 755 x 1020 mm.",
+  "source": "Procedural (this library, tools/procedural/classic_family.py, armchair_royal)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/furniture/ARM/ARM-ARC-ROY-068/ARM-ARC-ROY-068.blend",
+   "glb": "library/furniture/ARM/ARM-ARC-ROY-068/ARM-ARC-ROY-068.glb",
+   "web_glb": "library/furniture/ARM/ARM-ARC-ROY-068/ARM-ARC-ROY-068_web.glb",
+   "plan_svg": "library/furniture/ARM/ARM-ARC-ROY-068/ARM-ARC-ROY-068_plan.svg",
+   "ifc": "library/furniture/ARM/ARM-ARC-ROY-068/ARM-ARC-ROY-068.ifc",
+   "thumb": "library/furniture/ARM/ARM-ARC-ROY-068/ARM-ARC-ROY-068_thumb.png",
+   "textures": "library/furniture/ARM/ARM-ARC-ROY-068/textures/"
+  },
+  "web_glb_bytes": 896488,
+  "tris_full": 55524,
+  "tris_web": 55524,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Duck-egg painted rococo armchair with arched powder-blue back reads as a real painted French-style chair; same carving limit as the gilt one.",
+  "status": "approved",
+  "finish": {
+   "frame": {
+    "material": "MAT-PNT-DEG-001",
+    "type": "paint",
+    "name_en": "Duck-egg blue painted finish",
+    "name_ar": "طلاء أزرق فاتح (داك إيج) مطفي",
+    "colour_hex": "#bed2c9",
+    "colour_family": "blue",
+    "colour_ar": "أزرق",
+    "colour_source": "from the material"
+   },
+   "fabric": {
+    "material": "MAT-FAB-PWB-084",
+    "type": "fabric",
+    "name_en": "Velvet-look microfibre upholstery, powder blue",
+    "name_ar": "قماش تنجيد مخمل، أزرق بودري",
+    "colour_hex": "#a4b9c5",
+    "colour_family": "blue",
+    "colour_ar": "أزرق",
+    "colour_source": "from the material"
+   },
+   "cushion": {
+    "material": "MAT-FAB-PWB-084",
+    "type": "fabric",
+    "name_en": "Velvet-look microfibre upholstery, powder blue",
+    "name_ar": "قماش تنجيد مخمل، أزرق بودري",
+    "colour_hex": "#a4b9c5",
+    "colour_family": "blue",
+    "colour_ar": "أزرق",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "blue"
+  ],
+  "colour_options": [
+   "blue",
+   "gold",
+   "white",
+   "cream",
+   "beige",
+   "red"
+  ],
+  "material_types": [
+   "paint",
+   "fabric"
+  ]
+ },
+ {
+  "code": "SOF-CNP-ROY-210",
+  "type": "sofa",
+  "section": "furniture",
+  "form_family": "ROY",
+  "name_en": "Royal canape sofa, gilded carved frame, burgundy damask, 210 cm",
+  "name_ar": "كنبة كانابيه ملكي، إطار محفور مذهّب، دمسكو عنابي، 210 سم",
+  "styles": [
+   "modern_classic"
+  ],
+  "rooms": [
+   "living",
+   "majlis"
+  ],
+  "width_m": 2.094,
+  "depth_m": 0.883,
+  "height_m": 1.093,
+  "seat_height_m": 0.46,
+  "seats": 3,
+  "clearance_m": {
+   "front": 0.8,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "frame": [
+    "MAT-MET-GLF-001",
+    "MAT-WOD-WAL-066",
+    "MAT-PNT-DEG-001"
+   ],
+   "fabric": [
+    "MAT-FAB-DMS-001",
+    "MAT-FAB-BRC-001",
+    "MAT-FAB-BRG-084",
+    "MAT-FAB-IVR-084"
+   ],
+   "cushion": [
+    "MAT-FAB-DMS-001",
+    "MAT-FAB-BRC-001",
+    "MAT-FAB-BRG-084",
+    "MAT-FAB-IVR-084"
+   ]
+  },
+  "default_materials": {
+   "frame": "MAT-MET-GLF-001",
+   "fabric": "MAT-FAB-DMS-001",
+   "cushion": "MAT-FAB-DMS-001"
+  },
+  "price_tier": "luxury",
+  "price_sar": 16500,
+  "price_estimated": true,
+  "spec_en": "Three-seat canape: carved serpentine crest with central shell, upholstered back, padded arms on scrolled supports, serpentine seat rail with cartouche, six cabriole legs; gilt finish, burgundy tone-on-tone damask, 2125 x 885 x 1110 mm.",
+  "spec_ar": "كنبة كانابيه تلات مقاعد: تاج محفور متموج بصدفة في النص، وضهر منجّد، ومساند إيد على دعامات ملفوفة، وحزام مقعد متموج بخرطوشة، وست رجول كابريول؛ تذهيب ودمسكو عنابي، 2125 x 885 x 1110 mm.",
+  "source": "Procedural (this library, tools/procedural/classic_family.py, sofa_royal)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/furniture/SOF/SOF-CNP-ROY-210/SOF-CNP-ROY-210.blend",
+   "glb": "library/furniture/SOF/SOF-CNP-ROY-210/SOF-CNP-ROY-210.glb",
+   "web_glb": "library/furniture/SOF/SOF-CNP-ROY-210/SOF-CNP-ROY-210_web.glb",
+   "plan_svg": "library/furniture/SOF/SOF-CNP-ROY-210/SOF-CNP-ROY-210_plan.svg",
+   "ifc": "library/furniture/SOF/SOF-CNP-ROY-210/SOF-CNP-ROY-210.ifc",
+   "thumb": "library/furniture/SOF/SOF-CNP-ROY-210/SOF-CNP-ROY-210_thumb.png",
+   "textures": "library/furniture/SOF/SOF-CNP-ROY-210/textures/"
+  },
+  "web_glb_bytes": 291568,
+  "tris_full": 78776,
+  "tris_web": 78776,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Gilt canape with serpentine crest, damask back and seat, carved arms and six cabriole legs reads as a royal sofa; the damask figure is simple.",
+  "status": "approved",
+  "finish": {
+   "frame": {
+    "material": "MAT-MET-GLF-001",
+    "type": "metal",
+    "name_en": "Gilded gold leaf, burnished",
+    "name_ar": "تذهيب بورق الدهب، ملمّع",
+    "colour_hex": "#d5ab5d",
+    "colour_family": "gold",
+    "colour_ar": "دهبي / نحاسي",
+    "colour_source": "from the material"
+   },
+   "fabric": {
+    "material": "MAT-FAB-DMS-001",
+    "type": "fabric",
+    "name_en": "Damask upholstery, burgundy tone-on-tone",
+    "name_ar": "قماش دمسكو، عنابي على عنابي",
+    "colour_hex": "#671c26",
+    "colour_family": "red",
+    "colour_ar": "أحمر",
+    "colour_source": "from the material"
+   },
+   "cushion": {
+    "material": "MAT-FAB-DMS-001",
+    "type": "fabric",
+    "name_en": "Damask upholstery, burgundy tone-on-tone",
+    "name_ar": "قماش دمسكو، عنابي على عنابي",
+    "colour_hex": "#671c26",
+    "colour_family": "red",
+    "colour_ar": "أحمر",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "gold",
+   "red"
+  ],
+  "colour_options": [
+   "gold",
+   "brown",
+   "blue",
+   "red",
+   "cream"
+  ],
+  "material_types": [
+   "metal",
+   "fabric"
+  ]
+ },
+ {
+  "code": "BEN-CAB-ROY-110",
+  "type": "bench",
+  "section": "furniture",
+  "form_family": "ROY",
+  "name_en": "Royal bench on cabriole legs, gilded, damask seat, 110 cm",
+  "name_ar": "بنش ملكي على رجول كابريول، مذهّب، قعدة دمسكو، 110 سم",
+  "styles": [
+   "modern_classic"
+  ],
+  "rooms": [
+   "living",
+   "majlis",
+   "master_bedroom",
+   "entrance"
+  ],
+  "width_m": 1.096,
+  "depth_m": 0.427,
+  "height_m": 0.495,
+  "seat_height_m": 0.47,
+  "seats": 2,
+  "clearance_m": {
+   "front": 0.5,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "frame": [
+    "MAT-MET-GLF-001",
+    "MAT-PNT-DEG-001",
+    "MAT-WOD-WAL-066"
+   ],
+   "cushion": [
+    "MAT-FAB-DMS-001",
+    "MAT-FAB-BRC-001",
+    "MAT-FAB-PWB-084",
+    "MAT-FAB-BRG-084"
+   ]
+  },
+  "default_materials": {
+   "frame": "MAT-MET-GLF-001",
+   "cushion": "MAT-FAB-DMS-001"
+  },
+  "price_tier": "premium",
+  "price_sar": 4300,
+  "price_estimated": true,
+  "spec_en": "Window or bed-end bench: welted upholstered seat on carved serpentine aprons with cartouches, four cabriole legs with knee rosettes, gilt finish, 1095 x 425 x 495 mm.",
+  "spec_ar": "بنش شباك أو آخر السرير: قعدة منجدة بالبايبينج على أحزمة محفورة متموجة بخراطيش، وأربع رجول كابريول بوردة، تذهيب، 1095 x 425 x 495 mm.",
+  "source": "Procedural (this library, tools/procedural/classic_family.py, bench_royal)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/furniture/BEN/BEN-CAB-ROY-110/BEN-CAB-ROY-110.blend",
+   "glb": "library/furniture/BEN/BEN-CAB-ROY-110/BEN-CAB-ROY-110.glb",
+   "web_glb": "library/furniture/BEN/BEN-CAB-ROY-110/BEN-CAB-ROY-110_web.glb",
+   "plan_svg": "library/furniture/BEN/BEN-CAB-ROY-110/BEN-CAB-ROY-110_plan.svg",
+   "ifc": "library/furniture/BEN/BEN-CAB-ROY-110/BEN-CAB-ROY-110.ifc",
+   "thumb": "library/furniture/BEN/BEN-CAB-ROY-110/BEN-CAB-ROY-110_thumb.png",
+   "textures": "library/furniture/BEN/BEN-CAB-ROY-110/textures/"
+  },
+  "web_glb_bytes": 947240,
+  "tris_full": 47948,
+  "tris_web": 24000,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Welted damask bench on carved aprons and cabriole legs reads as a real royal bench.",
+  "status": "approved",
+  "finish": {
+   "frame": {
+    "material": "MAT-MET-GLF-001",
+    "type": "metal",
+    "name_en": "Gilded gold leaf, burnished",
+    "name_ar": "تذهيب بورق الدهب، ملمّع",
+    "colour_hex": "#d5ab5d",
+    "colour_family": "gold",
+    "colour_ar": "دهبي / نحاسي",
+    "colour_source": "from the material"
+   },
+   "cushion": {
+    "material": "MAT-FAB-DMS-001",
+    "type": "fabric",
+    "name_en": "Damask upholstery, burgundy tone-on-tone",
+    "name_ar": "قماش دمسكو، عنابي على عنابي",
+    "colour_hex": "#671c26",
+    "colour_family": "red",
+    "colour_ar": "أحمر",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "gold",
+   "red"
+  ],
+  "colour_options": [
+   "gold",
+   "blue",
+   "brown",
+   "red",
+   "cream"
+  ],
+  "material_types": [
+   "metal",
+   "fabric"
+  ]
+ },
+ {
+  "code": "CNS-GLT-ROY-130",
+  "type": "console",
+  "section": "furniture",
+  "form_family": "ROY",
+  "name_en": "Gilded console with white marble top, 130 cm",
+  "name_ar": "كونسول مذهّب بسطح رخام أبيض، 130 سم",
+  "styles": [
+   "modern_classic"
+  ],
+  "rooms": [
+   "entrance",
+   "living",
+   "majlis",
+   "dining"
+  ],
+  "width_m": 1.3,
+  "depth_m": 0.45,
+  "height_m": 0.861,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.6,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "top": [
+    "MAT-STN-WHT-021",
+    "MAT-STN-MRB-014",
+    "MAT-STN-BLK-016"
+   ],
+   "frame": [
+    "MAT-MET-GLF-001",
+    "MAT-PNT-DEG-001"
+   ]
+  },
+  "default_materials": {
+   "top": "MAT-STN-WHT-021",
+   "frame": "MAT-MET-GLF-001"
+  },
+  "price_tier": "premium",
+  "price_sar": 7800,
+  "price_estimated": true,
+  "spec_en": "Moulded-edge marble top on a carved apron with shell cartouche and end scrolls, four cabriole legs joined by a curved X-stretcher with a turned urn, gilt finish, 1300 x 450 x 860 mm.",
+  "spec_ar": "سطح رخام بحافة مقولبة على حزام محفور بخرطوشة صدفة ولفات في الأطراف، وأربع رجول كابريول بينهم شداد X مقوس وفازة مخروطة، تذهيب، 1300 x 450 x 860 mm.",
+  "source": "Procedural (this library, tools/procedural/classic_family.py, console_gilt)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/furniture/CNS/CNS-GLT-ROY-130/CNS-GLT-ROY-130.blend",
+   "glb": "library/furniture/CNS/CNS-GLT-ROY-130/CNS-GLT-ROY-130.glb",
+   "web_glb": "library/furniture/CNS/CNS-GLT-ROY-130/CNS-GLT-ROY-130_web.glb",
+   "plan_svg": "library/furniture/CNS/CNS-GLT-ROY-130/CNS-GLT-ROY-130_plan.svg",
+   "ifc": "library/furniture/CNS/CNS-GLT-ROY-130/CNS-GLT-ROY-130.ifc",
+   "thumb": "library/furniture/CNS/CNS-GLT-ROY-130/CNS-GLT-ROY-130_thumb.png",
+   "textures": "library/furniture/CNS/CNS-GLT-ROY-130/textures/"
+  },
+  "web_glb_bytes": 985912,
+  "tris_full": 14012,
+  "tris_web": 14012,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Gilt console with marble top, carved apron, cabriole legs and X-stretcher with urn reads correctly.",
+  "status": "approved",
+  "finish": {
+   "top": {
+    "material": "MAT-STN-WHT-021",
+    "type": "stone",
+    "name_en": "White marble, polished",
+    "name_ar": "رخام أبيض مصقول",
+    "colour_hex": "#f4f2f0",
+    "colour_family": "white",
+    "colour_ar": "أبيض",
+    "colour_source": "from the material"
+   },
+   "frame": {
+    "material": "MAT-MET-GLF-001",
+    "type": "metal",
+    "name_en": "Gilded gold leaf, burnished",
+    "name_ar": "تذهيب بورق الدهب، ملمّع",
+    "colour_hex": "#d5ab5d",
+    "colour_family": "gold",
+    "colour_ar": "دهبي / نحاسي",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "white",
+   "gold"
+  ],
+  "colour_options": [
+   "white",
+   "beige",
+   "black",
+   "gold",
+   "blue"
+  ],
+  "material_types": [
+   "stone",
+   "metal"
+  ]
+ },
+ {
+  "code": "MIR-CRS-ROY-110",
+  "type": "mirror",
+  "section": "decor",
+  "form_family": "ROY",
+  "name_en": "Gilded overmantel mirror with carved crest, 110 x 140 cm",
+  "name_ar": "مراية مذهبة بتاج محفور، 110 × 140 سم",
+  "styles": [
+   "modern_classic"
+  ],
+  "rooms": [
+   "entrance",
+   "living",
+   "majlis",
+   "dining",
+   "master_bedroom"
+  ],
+  "width_m": 1.1,
+  "depth_m": 0.07,
+  "height_m": 1.433,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.0,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "frame": [
+    "MAT-MET-GLF-001",
+    "MAT-PNT-DEG-001"
+   ],
+   "glass": [
+    "MAT-GLS-MIR-001"
+   ]
+  },
+  "default_materials": {
+   "frame": "MAT-MET-GLF-001",
+   "glass": "MAT-GLS-MIR-001"
+  },
+  "price_tier": "premium",
+  "price_sar": 4200,
+  "price_estimated": true,
+  "spec_en": "Deep stepped moulded frame with a bead and corner rosettes, carved shell-and-scroll crest, 5 mm silvered glass, gilt finish, 1100 x 65 x 1435 mm; hangs on a French cleat.",
+  "spec_ar": "إطار مقولب عميق متدرج ببيدة ووردات في الأركان، وتاج محفور صدفة ولفات، ومراية 5 مم، تذهيب، 1100 x 65 x 1435 mm؛ تتعلق على كليت.",
+  "source": "Procedural (this library, tools/procedural/classic_family.py, mirror_crested)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/decor/MIR/MIR-CRS-ROY-110/MIR-CRS-ROY-110.blend",
+   "glb": "library/decor/MIR/MIR-CRS-ROY-110/MIR-CRS-ROY-110.glb",
+   "web_glb": "library/decor/MIR/MIR-CRS-ROY-110/MIR-CRS-ROY-110_web.glb",
+   "plan_svg": "library/decor/MIR/MIR-CRS-ROY-110/MIR-CRS-ROY-110_plan.svg",
+   "ifc": "library/decor/MIR/MIR-CRS-ROY-110/MIR-CRS-ROY-110.ifc",
+   "thumb": "library/decor/MIR/MIR-CRS-ROY-110/MIR-CRS-ROY-110_thumb.png",
+   "textures": "library/decor/MIR/MIR-CRS-ROY-110/textures/"
+  },
+  "web_glb_bytes": 801600,
+  "tris_full": 11900,
+  "tris_web": 11900,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "The stepped gilt frame with bead and rosettes is right, but the crest reads as a smooth lump rather than carved shell-and-scroll work. Either a sculpted crest is needed or the mirror should be offered without one.",
+  "status": "needs_review",
+  "finish": {
+   "frame": {
+    "material": "MAT-MET-GLF-001",
+    "type": "metal",
+    "name_en": "Gilded gold leaf, burnished",
+    "name_ar": "تذهيب بورق الدهب، ملمّع",
+    "colour_hex": "#d5ab5d",
+    "colour_family": "gold",
+    "colour_ar": "دهبي / نحاسي",
+    "colour_source": "from the material"
+   },
+   "glass": {
+    "material": "MAT-GLS-MIR-001",
+    "type": "glass",
+    "name_en": "Mirror glass",
+    "name_ar": "زجاج مرآة",
+    "colour_hex": "#e8eae9",
+    "colour_family": "silver",
+    "colour_ar": "فضي / كروم",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "gold",
+   "silver"
+  ],
+  "colour_options": [
+   "gold",
+   "blue",
+   "silver"
+  ],
+  "material_types": [
+   "metal",
+   "glass"
+  ]
+ },
+ {
+  "code": "PND-CHD-ROY-090",
+  "type": "chandelier",
+  "section": "lighting",
+  "form_family": "ROY",
+  "name_en": "Crystal chandelier, twelve candle arms, gilded, 90 cm",
+  "name_ar": "نجفة كريستال، 12 دراع شمعة، مذهبة، 90 سم",
+  "styles": [
+   "modern_classic"
+  ],
+  "rooms": [
+   "majlis",
+   "living",
+   "dining",
+   "entrance",
+   "master_bedroom"
+  ],
+  "width_m": 0.876,
+  "depth_m": 0.876,
+  "height_m": 1.48,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.0,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "metal": [
+    "MAT-MET-GLF-001",
+    "MAT-MET-BRS-007",
+    "MAT-MET-NKL-001"
+   ],
+   "crystal": [
+    "MAT-GLS-CRY-001"
+   ],
+   "bulb": [
+    "MAT-LGT-BLB-001"
+   ]
+  },
+  "default_materials": {
+   "metal": "MAT-MET-GLF-001",
+   "crystal": "MAT-GLS-CRY-001",
+   "bulb": "MAT-LGT-BLB-001"
+  },
+  "price_tier": "luxury",
+  "price_sar": 9800,
+  "price_estimated": true,
+  "spec_en": "Two tiers of S-scroll arms (8 + 4) on a turned baluster column, candle cups with E14 candle bulbs, crystal bead festoons and faceted drops, crowning ring, chain and canopy; for ceilings over 3 m, 875 x 875 x 1440 mm with 400 mm drop.",
+  "spec_ar": "دورين أدرع S (8 + 4) على عمود مخروط، وكاسات شمع بلمبات E14 شمعة، وسلاسل خرز كريستال ودلايات مقطوعة، وحلقة تاج، وسلسلة وكاب سقف؛ للأسقف أعلى من 3 م، 875 x 875 x 1440 mm مع 400 مم سلسلة.",
+  "source": "Procedural (this library, tools/procedural/classic_family.py, chandelier_crystal)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/lighting/PND/PND-CHD-ROY-090/PND-CHD-ROY-090.blend",
+   "glb": "library/lighting/PND/PND-CHD-ROY-090/PND-CHD-ROY-090.glb",
+   "web_glb": "library/lighting/PND/PND-CHD-ROY-090/PND-CHD-ROY-090_web.glb",
+   "plan_svg": "library/lighting/PND/PND-CHD-ROY-090/PND-CHD-ROY-090_plan.svg",
+   "ifc": "library/lighting/PND/PND-CHD-ROY-090/PND-CHD-ROY-090.ifc",
+   "thumb": "library/lighting/PND/PND-CHD-ROY-090/PND-CHD-ROY-090_thumb.png",
+   "textures": "library/lighting/PND/PND-CHD-ROY-090/textures/"
+  },
+  "web_glb_bytes": 389860,
+  "tris_full": 28880,
+  "tris_web": 28880,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Two-tier gilt candle-arm chandelier with crystal festoons and drops reads as a crystal chandelier at room scale; it is lighter and sparser than a real palace chandelier (fewer drops).",
+  "status": "approved",
+  "finish": {
+   "metal": {
+    "material": "MAT-MET-GLF-001",
+    "type": "metal",
+    "name_en": "Gilded gold leaf, burnished",
+    "name_ar": "تذهيب بورق الدهب، ملمّع",
+    "colour_hex": "#d5ab5d",
+    "colour_family": "gold",
+    "colour_ar": "دهبي / نحاسي",
+    "colour_source": "from the material"
+   },
+   "crystal": {
+    "material": "MAT-GLS-CRY-001",
+    "type": "glass",
+    "name_en": "Cut crystal, clear",
+    "name_ar": "كريستال مقطوع، شفاف",
+    "colour_hex": "#f2f4f3",
+    "colour_family": "clear",
+    "colour_ar": "شفاف",
+    "colour_source": "from the material"
+   },
+   "bulb": {
+    "material": "MAT-LGT-BLB-001",
+    "type": "light",
+    "name_en": "Lamp bulb, warm white (2700 K)",
+    "name_ar": "مصباح أبيض دافئ 2700 كلفن",
+    "colour_hex": "#fee2b2",
+    "colour_family": "white",
+    "colour_ar": "أبيض",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "gold",
+   "clear",
+   "white"
+  ],
+  "colour_options": [
+   "gold",
+   "silver",
+   "clear",
+   "white"
+  ],
+  "material_types": [
+   "metal",
+   "glass",
+   "light"
+  ]
+ },
+ {
+  "code": "DRS-BMB-ROY-110",
+  "type": "dresser",
+  "section": "furniture",
+  "form_family": "ROY",
+  "name_en": "Bombe commode, duck-egg painted, marble top, gilt mounts",
+  "name_ar": "كومود بومبيه، مدهون أزرق فاتح، سطح رخام، إكسسوار مذهب",
+  "styles": [
+   "modern_classic"
+  ],
+  "rooms": [
+   "master_bedroom",
+   "living",
+   "entrance"
+  ],
+  "width_m": 1.1,
+  "depth_m": 0.565,
+  "height_m": 0.86,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.7,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "body": [
+    "MAT-PNT-DEG-001",
+    "MAT-WOD-MAH-066",
+    "MAT-PNT-GBK-001",
+    "MAT-PNT-WHT-001"
+   ],
+   "drawer": [
+    "MAT-PNT-DEG-001",
+    "MAT-WOD-MAH-066",
+    "MAT-PNT-GBK-001",
+    "MAT-PNT-WHT-001"
+   ],
+   "handle": [
+    "MAT-MET-GLF-001",
+    "MAT-MET-BRS-007"
+   ],
+   "top": [
+    "MAT-STN-WHT-021",
+    "MAT-STN-MRB-014",
+    "MAT-STN-BLK-016"
+   ],
+   "frame": [
+    "MAT-MET-GLF-001",
+    "MAT-MET-BRS-007"
+   ]
+  },
+  "default_materials": {
+   "body": "MAT-PNT-DEG-001",
+   "drawer": "MAT-PNT-DEG-001",
+   "handle": "MAT-MET-GLF-001",
+   "top": "MAT-STN-WHT-021",
+   "frame": "MAT-MET-GLF-001"
+  },
+  "price_tier": "luxury",
+  "price_sar": 8900,
+  "price_estimated": true,
+  "spec_en": "Two-drawer commode with a serpentine front and swelling sides, carved apron, short cabriole feet with gilt sabots, bail handles and escutcheons, shaped marble top, 1100 x 565 x 860 mm.",
+  "spec_ar": "كومود درجين بواجهة متموجة وجوانب منتفخة، وحزام محفور، ورجول كابريول قصيرة بحذاء مذهب، ومقابض حلقة ومفاتيح، وسطح رخام مشكّل، 1100 x 565 x 860 mm.",
+  "source": "Procedural (this library, tools/procedural/classic_family.py, commode_bombe)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/furniture/DRS/DRS-BMB-ROY-110/DRS-BMB-ROY-110.blend",
+   "glb": "library/furniture/DRS/DRS-BMB-ROY-110/DRS-BMB-ROY-110.glb",
+   "web_glb": "library/furniture/DRS/DRS-BMB-ROY-110/DRS-BMB-ROY-110_web.glb",
+   "plan_svg": "library/furniture/DRS/DRS-BMB-ROY-110/DRS-BMB-ROY-110_plan.svg",
+   "ifc": "library/furniture/DRS/DRS-BMB-ROY-110/DRS-BMB-ROY-110.ifc",
+   "thumb": "library/furniture/DRS/DRS-BMB-ROY-110/DRS-BMB-ROY-110_thumb.png",
+   "textures": "library/furniture/DRS/DRS-BMB-ROY-110/textures/"
+  },
+  "web_glb_bytes": 722552,
+  "tris_full": 15716,
+  "tris_web": 15716,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Painted bombe commode with gilt bails, escutcheons, sabots and marble top reads correctly; the bombe swell is gentle.",
+  "status": "approved",
+  "finish": {
+   "body": {
+    "material": "MAT-PNT-DEG-001",
+    "type": "paint",
+    "name_en": "Duck-egg blue painted finish",
+    "name_ar": "طلاء أزرق فاتح (داك إيج) مطفي",
+    "colour_hex": "#bed2c9",
+    "colour_family": "blue",
+    "colour_ar": "أزرق",
+    "colour_source": "from the material"
+   },
+   "drawer": {
+    "material": "MAT-PNT-DEG-001",
+    "type": "paint",
+    "name_en": "Duck-egg blue painted finish",
+    "name_ar": "طلاء أزرق فاتح (داك إيج) مطفي",
+    "colour_hex": "#bed2c9",
+    "colour_family": "blue",
+    "colour_ar": "أزرق",
+    "colour_source": "from the material"
+   },
+   "handle": {
+    "material": "MAT-MET-GLF-001",
+    "type": "metal",
+    "name_en": "Gilded gold leaf, burnished",
+    "name_ar": "تذهيب بورق الدهب، ملمّع",
+    "colour_hex": "#d5ab5d",
+    "colour_family": "gold",
+    "colour_ar": "دهبي / نحاسي",
+    "colour_source": "from the material"
+   },
+   "top": {
+    "material": "MAT-STN-WHT-021",
+    "type": "stone",
+    "name_en": "White marble, polished",
+    "name_ar": "رخام أبيض مصقول",
+    "colour_hex": "#f4f2f0",
+    "colour_family": "white",
+    "colour_ar": "أبيض",
+    "colour_source": "from the material"
+   },
+   "frame": {
+    "material": "MAT-MET-GLF-001",
+    "type": "metal",
+    "name_en": "Gilded gold leaf, burnished",
+    "name_ar": "تذهيب بورق الدهب، ملمّع",
+    "colour_hex": "#d5ab5d",
+    "colour_family": "gold",
+    "colour_ar": "دهبي / نحاسي",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "blue",
+   "gold",
+   "white"
+  ],
+  "colour_options": [
+   "blue",
+   "brown",
+   "black",
+   "white",
+   "gold",
+   "beige"
+  ],
+  "material_types": [
+   "paint",
+   "metal",
+   "stone"
+  ]
+ },
+ {
+  "code": "BED-SLG-ROY-180",
+  "type": "bed",
+  "section": "furniture",
+  "form_family": "ROY",
+  "name_en": "Empire sleigh bed, mahogany with gilt mounts, 180 x 200",
+  "name_ar": "سرير مزلقة إمباير، ماهوجني بإكسسوار مذهب، 180 × 200",
+  "styles": [
+   "modern_classic"
+  ],
+  "rooms": [
+   "master_bedroom"
+  ],
+  "width_m": 1.942,
+  "depth_m": 2.41,
+  "height_m": 1.14,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.7,
+   "back": 0.0,
+   "left": 0.6,
+   "right": 0.6
+  },
+  "parts": {
+   "wood": [
+    "MAT-WOD-MAH-066",
+    "MAT-WOD-WAL-066",
+    "MAT-PNT-GBK-001"
+   ],
+   "metal": [
+    "MAT-MET-GLF-001",
+    "MAT-MET-BRS-007"
+   ],
+   "bedding": [
+    "MAT-FAB-WHT-066",
+    "MAT-FAB-IVR-084"
+   ]
+  },
+  "default_materials": {
+   "wood": "MAT-WOD-MAH-066",
+   "metal": "MAT-MET-GLF-001",
+   "bedding": "MAT-FAB-WHT-066"
+  },
+  "price_tier": "luxury",
+  "price_sar": 14500,
+  "price_estimated": true,
+  "spec_en": "Head and foot boards scrolling outward, deep side rails with gilt rosette mounts and star medallions, plinth feet, slatted deck for a 180 x 200 mattress; French-polished mahogany, 1940 x 2410 x 1140 mm.",
+  "spec_ar": "لوح راس ورجل ملفوفين لبرا، وجوانب عميقة بوردات مذهبة ونجمة في النص، ورجول قاعدة، وشرايح لمرتبة 180 × 200؛ ماهوجني تلميع فرنساوي، 1940 x 2410 x 1140 mm.",
+  "source": "Procedural (this library, tools/procedural/classic_family.py, bed_sleigh)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/furniture/BED/BED-SLG-ROY-180/BED-SLG-ROY-180.blend",
+   "glb": "library/furniture/BED/BED-SLG-ROY-180/BED-SLG-ROY-180.glb",
+   "web_glb": "library/furniture/BED/BED-SLG-ROY-180/BED-SLG-ROY-180_web.glb",
+   "plan_svg": "library/furniture/BED/BED-SLG-ROY-180/BED-SLG-ROY-180_plan.svg",
+   "ifc": "library/furniture/BED/BED-SLG-ROY-180/BED-SLG-ROY-180.ifc",
+   "thumb": "library/furniture/BED/BED-SLG-ROY-180/BED-SLG-ROY-180_thumb.png",
+   "textures": "library/furniture/BED/BED-SLG-ROY-180/textures/"
+  },
+  "web_glb_bytes": 433468,
+  "tris_full": 123828,
+  "tris_web": 100000,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Mahogany sleigh bed with outward scrolls, gilt rosette mounts and plinth feet reads as a real Empire bed.",
+  "status": "approved",
+  "finish": {
+   "wood": {
+    "material": "MAT-WOD-MAH-066",
+    "type": "wood",
+    "name_en": "Mahogany, French polish satin",
+    "name_ar": "خشب ماهوجني، تلميع فرنساوي ساتان",
+    "colour_hex": "#5c2c1e",
+    "colour_family": "brown",
+    "colour_ar": "بني",
+    "colour_source": "from the material"
+   },
+   "metal": {
+    "material": "MAT-MET-GLF-001",
+    "type": "metal",
+    "name_en": "Gilded gold leaf, burnished",
+    "name_ar": "تذهيب بورق الدهب، ملمّع",
+    "colour_hex": "#d5ab5d",
+    "colour_family": "gold",
+    "colour_ar": "دهبي / نحاسي",
+    "colour_source": "from the material"
+   },
+   "bedding": {
+    "material": "MAT-FAB-WHT-066",
+    "type": "fabric",
+    "name_en": "Cotton-linen bedding fabric, off-white",
+    "name_ar": "قماش مفارش قطن وكتان، أبيض مائل للعاجي",
+    "colour_hex": "#e5e2d6",
+    "colour_family": "cream",
+    "colour_ar": "أوف وايت / كريمي",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "brown",
+   "gold",
+   "cream"
+  ],
+  "colour_options": [
+   "brown",
+   "black",
+   "gold",
+   "cream"
+  ],
+  "material_types": [
+   "wood",
+   "metal",
+   "fabric"
+  ]
+ },
+ {
+  "code": "STB-GRD-ROY-060",
+  "type": "side_table",
+  "section": "furniture",
+  "form_family": "ROY",
+  "name_en": "Empire gueridon, marble top on mahogany column, 60 cm",
+  "name_ar": "ترابيزة جيريدون إمباير، رخام على عمود ماهوجني، 60 سم",
+  "styles": [
+   "modern_classic"
+  ],
+  "rooms": [
+   "living",
+   "majlis",
+   "master_bedroom",
+   "entrance",
+   "home_office"
+  ],
+  "width_m": 0.608,
+  "depth_m": 0.608,
+  "height_m": 0.73,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.3,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "top": [
+    "MAT-STN-WHT-021",
+    "MAT-STN-BLK-016",
+    "MAT-STN-MRB-014"
+   ],
+   "wood": [
+    "MAT-WOD-MAH-066",
+    "MAT-PNT-GBK-001",
+    "MAT-WOD-WAL-066"
+   ],
+   "metal": [
+    "MAT-MET-GLF-001",
+    "MAT-MET-BRS-007"
+   ]
+  },
+  "default_materials": {
+   "top": "MAT-STN-BLK-016",
+   "wood": "MAT-WOD-MAH-066",
+   "metal": "MAT-MET-GLF-001"
+  },
+  "price_tier": "premium",
+  "price_sar": 3600,
+  "price_estimated": true,
+  "spec_en": "Round marble top on a banded apron, turned column with gilt capital and astragal, concave triangular plinth on three gilt ball feet, 610 x 610 x 730 mm.",
+  "spec_ar": "سطح رخام مدور على حزام بشريط مذهب، وعمود مخروط بتاج وحلقة مذهبة، وقاعدة مثلث مقعرة على تلات رجول كورة مذهبة، 610 x 610 x 730 mm.",
+  "source": "Procedural (this library, tools/procedural/classic_family.py, gueridon)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/furniture/STB/STB-GRD-ROY-060/STB-GRD-ROY-060.blend",
+   "glb": "library/furniture/STB/STB-GRD-ROY-060/STB-GRD-ROY-060.glb",
+   "web_glb": "library/furniture/STB/STB-GRD-ROY-060/STB-GRD-ROY-060_web.glb",
+   "plan_svg": "library/furniture/STB/STB-GRD-ROY-060/STB-GRD-ROY-060_plan.svg",
+   "ifc": "library/furniture/STB/STB-GRD-ROY-060/STB-GRD-ROY-060.ifc",
+   "thumb": "library/furniture/STB/STB-GRD-ROY-060/STB-GRD-ROY-060_thumb.png",
+   "textures": "library/furniture/STB/STB-GRD-ROY-060/textures/"
+  },
+  "web_glb_bytes": 873168,
+  "tris_full": 10352,
+  "tris_web": 10352,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Marble-topped mahogany gueridon on a triangular plinth with gilt ball feet reads correctly.",
+  "status": "approved",
+  "finish": {
+   "top": {
+    "material": "MAT-STN-BLK-016",
+    "type": "stone",
+    "name_en": "Black marble (Nero type), polished",
+    "name_ar": "رخام أسود بعروق بيضاء (نوع نيرو) مصقول",
+    "colour_hex": "#3d3f3e",
+    "colour_family": "black",
+    "colour_ar": "أسود",
+    "colour_source": "from the material"
+   },
+   "wood": {
+    "material": "MAT-WOD-MAH-066",
+    "type": "wood",
+    "name_en": "Mahogany, French polish satin",
+    "name_ar": "خشب ماهوجني، تلميع فرنساوي ساتان",
+    "colour_hex": "#5c2c1e",
+    "colour_family": "brown",
+    "colour_ar": "بني",
+    "colour_source": "from the material"
+   },
+   "metal": {
+    "material": "MAT-MET-GLF-001",
+    "type": "metal",
+    "name_en": "Gilded gold leaf, burnished",
+    "name_ar": "تذهيب بورق الدهب، ملمّع",
+    "colour_hex": "#d5ab5d",
+    "colour_family": "gold",
+    "colour_ar": "دهبي / نحاسي",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "black",
+   "brown",
+   "gold"
+  ],
+  "colour_options": [
+   "white",
+   "black",
+   "beige",
+   "brown",
+   "gold"
+  ],
+  "material_types": [
+   "stone",
+   "wood",
+   "metal"
+  ]
+ },
+ {
+  "code": "DTB-PED-ROY-240",
+  "type": "dining_table",
+  "section": "furniture",
+  "form_family": "ROY",
+  "name_en": "Italian classic dining table, marble on twin pedestals, 240 cm",
+  "name_ar": "سفرة كلاسيك إيطالي، رخام على قاعدتين، 240 سم",
+  "styles": [
+   "modern_classic"
+  ],
+  "rooms": [
+   "dining"
+  ],
+  "width_m": 2.4,
+  "depth_m": 1.1,
+  "height_m": 0.765,
+  "seat_height_m": 0.765,
+  "seats": 8,
+  "clearance_m": {
+   "front": 0.9,
+   "back": 0.9,
+   "left": 0.9,
+   "right": 0.9
+  },
+  "parts": {
+   "top": [
+    "MAT-STN-WHT-021",
+    "MAT-STN-MRB-014",
+    "MAT-STN-BLK-016"
+   ],
+   "wood": [
+    "MAT-WOD-MAH-066",
+    "MAT-WOD-WAL-066",
+    "MAT-PNT-GBK-001"
+   ],
+   "metal": [
+    "MAT-MET-GLF-001",
+    "MAT-MET-BRS-007"
+   ]
+  },
+  "default_materials": {
+   "top": "MAT-STN-WHT-021",
+   "wood": "MAT-WOD-MAH-066",
+   "metal": "MAT-MET-GLF-001"
+  },
+  "price_tier": "luxury",
+  "price_sar": 18500,
+  "price_estimated": true,
+  "spec_en": "40 mm moulded-edge marble top on two turned baluster pedestals with gilt rings, stepped plinths and four scroll feet each, joined by a moulded beam; seats 8, 2400 x 1100 x 765 mm.",
+  "spec_ar": "سطح رخام 40 مم بحافة مقولبة على قاعدتين مخروطتين بحلقات مذهبة، وقواعد متدرجة بأربع رجول ملفوفة لكل واحدة، بينهم كمرة مقولبة؛ 8 أشخاص، 2400 x 1100 x 765 mm.",
+  "source": "Procedural (this library, tools/procedural/classic_family.py, table_pedestal_marble)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/furniture/DTB/DTB-PED-ROY-240/DTB-PED-ROY-240.blend",
+   "glb": "library/furniture/DTB/DTB-PED-ROY-240/DTB-PED-ROY-240.glb",
+   "web_glb": "library/furniture/DTB/DTB-PED-ROY-240/DTB-PED-ROY-240_web.glb",
+   "plan_svg": "library/furniture/DTB/DTB-PED-ROY-240/DTB-PED-ROY-240_plan.svg",
+   "ifc": "library/furniture/DTB/DTB-PED-ROY-240/DTB-PED-ROY-240.ifc",
+   "thumb": "library/furniture/DTB/DTB-PED-ROY-240/DTB-PED-ROY-240_thumb.png",
+   "textures": "library/furniture/DTB/DTB-PED-ROY-240/textures/"
+  },
+  "web_glb_bytes": 776244,
+  "tris_full": 14300,
+  "tris_web": 14300,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Marble top on twin turned pedestals with scroll feet reads as a classic pedestal dining table; the pedestals are turned, not carved.",
+  "status": "approved",
+  "finish": {
+   "top": {
+    "material": "MAT-STN-WHT-021",
+    "type": "stone",
+    "name_en": "White marble, polished",
+    "name_ar": "رخام أبيض مصقول",
+    "colour_hex": "#f4f2f0",
+    "colour_family": "white",
+    "colour_ar": "أبيض",
+    "colour_source": "from the material"
+   },
+   "wood": {
+    "material": "MAT-WOD-MAH-066",
+    "type": "wood",
+    "name_en": "Mahogany, French polish satin",
+    "name_ar": "خشب ماهوجني، تلميع فرنساوي ساتان",
+    "colour_hex": "#5c2c1e",
+    "colour_family": "brown",
+    "colour_ar": "بني",
+    "colour_source": "from the material"
+   },
+   "metal": {
+    "material": "MAT-MET-GLF-001",
+    "type": "metal",
+    "name_en": "Gilded gold leaf, burnished",
+    "name_ar": "تذهيب بورق الدهب، ملمّع",
+    "colour_hex": "#d5ab5d",
+    "colour_family": "gold",
+    "colour_ar": "دهبي / نحاسي",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "white",
+   "brown",
+   "gold"
+  ],
+  "colour_options": [
+   "white",
+   "beige",
+   "black",
+   "brown",
+   "gold"
+  ],
+  "material_types": [
+   "stone",
+   "wood",
+   "metal"
+  ]
+ },
+ {
+  "code": "DCH-ROY-ROY-052",
+  "type": "dining_chair",
+  "section": "furniture",
+  "form_family": "ROY",
+  "name_en": "Royal dining chair, carved walnut, damask back and seat",
+  "name_ar": "كرسي سفرة ملكي، جوز محفور، ضهر وقعدة دمسكو",
+  "styles": [
+   "modern_classic"
+  ],
+  "rooms": [
+   "dining"
+  ],
+  "width_m": 0.512,
+  "depth_m": 0.629,
+  "height_m": 1.103,
+  "seat_height_m": 0.48,
+  "seats": 1,
+  "clearance_m": {
+   "front": 0.5,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "frame": [
+    "MAT-WOD-WAL-066",
+    "MAT-MET-GLF-001",
+    "MAT-PNT-DEG-001",
+    "MAT-WOD-MAH-066"
+   ],
+   "fabric": [
+    "MAT-FAB-DMS-001",
+    "MAT-FAB-BRC-001",
+    "MAT-FAB-BRG-084",
+    "MAT-FAB-PWB-084"
+   ],
+   "cushion": [
+    "MAT-FAB-DMS-001",
+    "MAT-FAB-BRC-001",
+    "MAT-FAB-BRG-084",
+    "MAT-FAB-PWB-084"
+   ]
+  },
+  "default_materials": {
+   "frame": "MAT-WOD-WAL-066",
+   "fabric": "MAT-FAB-DMS-001",
+   "cushion": "MAT-FAB-DMS-001"
+  },
+  "price_tier": "premium",
+  "price_sar": 2900,
+  "price_estimated": true,
+  "spec_en": "High upholstered back in a carved frame with shell crest, serpentine seat rail with cartouche, cabriole front legs with knee rosettes, raked back legs, 510 x 630 x 1115 mm.",
+  "spec_ar": "ضهر عالي منجد في إطار محفور بتاج صدفة، وحزام مقعد متموج بخرطوشة، ورجول كابريول قدام بوردة، ورجول ورا مايلة، 510 x 630 x 1115 mm.",
+  "source": "Procedural (this library, tools/procedural/classic_family.py, chair_dining_royal)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/furniture/DCH/DCH-ROY-ROY-052/DCH-ROY-ROY-052.blend",
+   "glb": "library/furniture/DCH/DCH-ROY-ROY-052/DCH-ROY-ROY-052.glb",
+   "web_glb": "library/furniture/DCH/DCH-ROY-ROY-052/DCH-ROY-ROY-052_web.glb",
+   "plan_svg": "library/furniture/DCH/DCH-ROY-ROY-052/DCH-ROY-ROY-052_plan.svg",
+   "ifc": "library/furniture/DCH/DCH-ROY-ROY-052/DCH-ROY-ROY-052.ifc",
+   "thumb": "library/furniture/DCH/DCH-ROY-ROY-052/DCH-ROY-ROY-052_thumb.png",
+   "textures": "library/furniture/DCH/DCH-ROY-ROY-052/textures/"
+  },
+  "web_glb_bytes": 234360,
+  "tris_full": 30144,
+  "tris_web": 30144,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "High-back damask dining chair with carved crest and cabriole front legs reads correctly.",
+  "status": "approved",
+  "finish": {
+   "frame": {
+    "material": "MAT-WOD-WAL-066",
+    "type": "wood",
+    "name_en": "Walnut, satin lacquer",
+    "name_ar": "خشب الجوز بورنيش ساتان",
+    "colour_hex": "#593413",
+    "colour_family": "brown",
+    "colour_ar": "بني",
+    "colour_source": "from the material"
+   },
+   "fabric": {
+    "material": "MAT-FAB-DMS-001",
+    "type": "fabric",
+    "name_en": "Damask upholstery, burgundy tone-on-tone",
+    "name_ar": "قماش دمسكو، عنابي على عنابي",
+    "colour_hex": "#671c26",
+    "colour_family": "red",
+    "colour_ar": "أحمر",
+    "colour_source": "from the material"
+   },
+   "cushion": {
+    "material": "MAT-FAB-DMS-001",
+    "type": "fabric",
+    "name_en": "Damask upholstery, burgundy tone-on-tone",
+    "name_ar": "قماش دمسكو، عنابي على عنابي",
+    "colour_hex": "#671c26",
+    "colour_family": "red",
+    "colour_ar": "أحمر",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "brown",
+   "red"
+  ],
+  "colour_options": [
+   "brown",
+   "gold",
+   "blue",
+   "red",
+   "cream"
+  ],
+  "material_types": [
+   "wood",
+   "fabric"
+  ]
+ },
+ {
+  "code": "CDL-CND-ROY-055",
+  "type": "candle_holder",
+  "section": "decor",
+  "form_family": "ROY",
+  "name_en": "Gilded five-light candelabra with ivory candles",
+  "name_ar": "شمعدان مذهب خمس شمعات بشمع عاجي",
+  "styles": [
+   "modern_classic"
+  ],
+  "rooms": [
+   "dining",
+   "majlis",
+   "living",
+   "master_bedroom"
+  ],
+  "width_m": 0.312,
+  "depth_m": 0.312,
+  "height_m": 0.575,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.0,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "metal": [
+    "MAT-MET-GLF-001",
+    "MAT-MET-BRS-007",
+    "MAT-MET-NKL-001"
+   ],
+   "wax": [
+    "MAT-WAX-IVR-001"
+   ]
+  },
+  "default_materials": {
+   "metal": "MAT-MET-GLF-001",
+   "wax": "MAT-WAX-IVR-001"
+  },
+  "price_tier": "mid",
+  "price_sar": 1100,
+  "price_estimated": true,
+  "spec_en": "Stepped round foot, turned baluster stem, four S-scroll arms and a central light with drip pans and 22 mm ivory candles, 310 x 310 x 575 mm.",
+  "spec_ar": "قاعدة مدورة متدرجة، وساق مخروطة، وأربع أدرع S ونور في النص بأطباق شمع وشمع عاجي 22 مم، 310 x 310 x 575 mm.",
+  "source": "Procedural (this library, tools/procedural/classic_family.py, candelabra)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/decor/CDL/CDL-CND-ROY-055/CDL-CND-ROY-055.blend",
+   "glb": "library/decor/CDL/CDL-CND-ROY-055/CDL-CND-ROY-055.glb",
+   "web_glb": "library/decor/CDL/CDL-CND-ROY-055/CDL-CND-ROY-055_web.glb",
+   "plan_svg": "library/decor/CDL/CDL-CND-ROY-055/CDL-CND-ROY-055_plan.svg",
+   "ifc": "library/decor/CDL/CDL-CND-ROY-055/CDL-CND-ROY-055.ifc",
+   "thumb": "library/decor/CDL/CDL-CND-ROY-055/CDL-CND-ROY-055_thumb.png",
+   "textures": "library/decor/CDL/CDL-CND-ROY-055/textures/"
+  },
+  "web_glb_bytes": 508848,
+  "tris_full": 4800,
+  "tris_web": 4800,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Gilt five-light candelabra reads correctly; the arms are plain round section.",
+  "status": "approved",
+  "finish": {
+   "metal": {
+    "material": "MAT-MET-GLF-001",
+    "type": "metal",
+    "name_en": "Gilded gold leaf, burnished",
+    "name_ar": "تذهيب بورق الدهب، ملمّع",
+    "colour_hex": "#d5ab5d",
+    "colour_family": "gold",
+    "colour_ar": "دهبي / نحاسي",
+    "colour_source": "from the material"
+   },
+   "wax": {
+    "material": "MAT-WAX-IVR-001",
+    "type": "wax",
+    "name_en": "Candle wax, ivory (soft satin)",
+    "name_ar": "شمع الشموع، عاجي (نصف لامع ناعم)",
+    "colour_hex": "#ebe1c8",
+    "colour_family": "cream",
+    "colour_ar": "أوف وايت / كريمي",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "gold",
+   "cream"
+  ],
+  "colour_options": [
+   "gold",
+   "silver",
+   "cream"
+  ],
+  "material_types": [
+   "metal",
+   "wax"
+  ]
+ },
+ {
+  "code": "PED-COL-ROY-110",
+  "type": "pedestal",
+  "section": "decor",
+  "form_family": "ROY",
+  "name_en": "Fluted marble display column, 110 cm",
+  "name_ar": "عمود عرض رخام محزز، 110 سم",
+  "styles": [
+   "modern_classic"
+  ],
+  "rooms": [
+   "entrance",
+   "living",
+   "majlis"
+  ],
+  "width_m": 0.36,
+  "depth_m": 0.36,
+  "height_m": 1.1,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.0,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "stone": [
+    "MAT-STN-WHT-021",
+    "MAT-STN-MRB-014",
+    "MAT-STN-BLK-016"
+   ],
+   "metal": [
+    "MAT-MET-GLF-001",
+    "MAT-MET-BRS-007"
+   ]
+  },
+  "default_materials": {
+   "stone": "MAT-STN-WHT-021",
+   "metal": "MAT-MET-GLF-001"
+  },
+  "price_tier": "premium",
+  "price_sar": 3400,
+  "price_estimated": true,
+  "spec_en": "Stepped square plinth, torus base, fluted round shaft with gilt astragal, echinus and square top slab for an urn or sculpture, 360 x 360 x 1100 mm; solid stone, about 95 kg.",
+  "spec_ar": "قاعدة مربعة متدرجة، وحلقة، وجسم مدور محزز بحلقة مذهبة، وتاج وبلاطة مربعة فوق لفازة أو تمثال، 360 x 360 x 1100 mm؛ حجر مصمت حوالي 95 كجم.",
+  "source": "Procedural (this library, tools/procedural/classic_family.py, column_pedestal)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/decor/PED/PED-COL-ROY-110/PED-COL-ROY-110.blend",
+   "glb": "library/decor/PED/PED-COL-ROY-110/PED-COL-ROY-110.glb",
+   "web_glb": "library/decor/PED/PED-COL-ROY-110/PED-COL-ROY-110_web.glb",
+   "plan_svg": "library/decor/PED/PED-COL-ROY-110/PED-COL-ROY-110_plan.svg",
+   "ifc": "library/decor/PED/PED-COL-ROY-110/PED-COL-ROY-110.ifc",
+   "thumb": "library/decor/PED/PED-COL-ROY-110/PED-COL-ROY-110_thumb.png",
+   "textures": "library/decor/PED/PED-COL-ROY-110/textures/"
+  },
+  "web_glb_bytes": 578488,
+  "tris_full": 4352,
+  "tris_web": 4352,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Fluted white-marble display column with gilt astragal reads correctly.",
+  "status": "approved",
+  "finish": {
+   "stone": {
+    "material": "MAT-STN-WHT-021",
+    "type": "stone",
+    "name_en": "White marble, polished",
+    "name_ar": "رخام أبيض مصقول",
+    "colour_hex": "#f4f2f0",
+    "colour_family": "white",
+    "colour_ar": "أبيض",
+    "colour_source": "from the material"
+   },
+   "metal": {
+    "material": "MAT-MET-GLF-001",
+    "type": "metal",
+    "name_en": "Gilded gold leaf, burnished",
+    "name_ar": "تذهيب بورق الدهب، ملمّع",
+    "colour_hex": "#d5ab5d",
+    "colour_family": "gold",
+    "colour_ar": "دهبي / نحاسي",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "white",
+   "gold"
+  ],
+  "colour_options": [
+   "white",
+   "beige",
+   "black",
+   "gold"
+  ],
+  "material_types": [
+   "stone",
+   "metal"
+  ]
+ },
+ {
+  "code": "CUS-DMS-ROY-050",
+  "type": "throw_cushion",
+  "section": "textiles",
+  "form_family": "ROY",
+  "name_en": "Damask cushion trio: two squares and a bolster",
+  "name_ar": "طقم خداديات دمسكو: اتنين مربع ومسند أسطواني",
+  "styles": [
+   "modern_classic"
+  ],
+  "rooms": [
+   "living",
+   "majlis",
+   "master_bedroom"
+  ],
+  "width_m": 1.053,
+  "depth_m": 0.446,
+  "height_m": 0.511,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.0,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "cushion": [
+    "MAT-FAB-DMS-001",
+    "MAT-FAB-BRC-001",
+    "MAT-FAB-BRG-084"
+   ],
+   "fabric": [
+    "MAT-FAB-BRC-001",
+    "MAT-FAB-DMS-001",
+    "MAT-FAB-IVR-084"
+   ]
+  },
+  "default_materials": {
+   "cushion": "MAT-FAB-DMS-001",
+   "fabric": "MAT-FAB-BRC-001"
+  },
+  "price_tier": "mid",
+  "price_sar": 650,
+  "price_estimated": true,
+  "spec_en": "Two 50 x 50 cm piped damask squares and a gathered brocade bolster with covered buttons, feather-pad inners, 1055 x 445 x 510 mm as placed.",
+  "spec_ar": "خداديتين 50 × 50 سم دمسكو بالبايبينج، ومسند أسطواني بروكار مكشكش بزراير مكسوة، حشو ريش، 1055 x 445 x 510 mm زي ما هي متحطة.",
+  "source": "Procedural (this library, tools/procedural/classic_bed.py, cushions_classic)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/textiles/CUS/CUS-DMS-ROY-050/CUS-DMS-ROY-050.blend",
+   "glb": "library/textiles/CUS/CUS-DMS-ROY-050/CUS-DMS-ROY-050.glb",
+   "web_glb": "library/textiles/CUS/CUS-DMS-ROY-050/CUS-DMS-ROY-050_web.glb",
+   "plan_svg": "library/textiles/CUS/CUS-DMS-ROY-050/CUS-DMS-ROY-050_plan.svg",
+   "ifc": "library/textiles/CUS/CUS-DMS-ROY-050/CUS-DMS-ROY-050.ifc",
+   "thumb": "library/textiles/CUS/CUS-DMS-ROY-050/CUS-DMS-ROY-050_thumb.png",
+   "textures": "library/textiles/CUS/CUS-DMS-ROY-050/textures/"
+  },
+  "web_glb_bytes": 880132,
+  "tris_full": 69236,
+  "tris_web": 24000,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Damask squares and brocade bolster read correctly; the damask figure is simpler than a real jacquard.",
+  "status": "approved",
+  "finish": {
+   "cushion": {
+    "material": "MAT-FAB-DMS-001",
+    "type": "fabric",
+    "name_en": "Damask upholstery, burgundy tone-on-tone",
+    "name_ar": "قماش دمسكو، عنابي على عنابي",
+    "colour_hex": "#671c26",
+    "colour_family": "red",
+    "colour_ar": "أحمر",
+    "colour_source": "from the material"
+   },
+   "fabric": {
+    "material": "MAT-FAB-BRC-001",
+    "type": "fabric",
+    "name_en": "Brocade upholstery, ivory and gold",
+    "name_ar": "قماش بروكار، عاجي ودهبي",
+    "colour_hex": "#dacaab",
+    "colour_family": "cream",
+    "colour_ar": "أوف وايت / كريمي",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "red",
+   "cream"
+  ],
+  "colour_options": [
+   "red",
+   "cream"
+  ],
+  "material_types": [
+   "fabric"
+  ]
+ },
+ {
+  "code": "RUG-AUB-ROY-250",
+  "type": "rug",
+  "section": "textiles",
+  "form_family": "ROY",
+  "name_en": "Aubusson-style flat-weave rug, cream and dusty rose, 250 x 350",
+  "name_ar": "سجادة منسوجة على طريقة أوبيسون، كريمي ووردي، 250 × 350",
+  "styles": [
+   "modern_classic"
+  ],
+  "rooms": [
+   "living",
+   "majlis",
+   "master_bedroom",
+   "dining",
+   "entrance",
+   "home_office"
+  ],
+  "width_m": 2.5,
+  "depth_m": 3.5,
+  "height_m": 0.008,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.0,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "fabric": [
+    "MAT-TEX-AUB-001"
+   ]
+  },
+  "default_materials": {
+   "fabric": "MAT-TEX-AUB-001"
+  },
+  "price_tier": "premium",
+  "price_sar": 5200,
+  "price_estimated": true,
+  "spec_en": "Flat-weave wool rug in the Aubusson manner: cream field, dusty-rose oval medallion and wreath, blue-grey border with a rose vine; original pattern, 2500 x 3500 x 10 mm.",
+  "spec_ar": "سجادة صوف منسوجة على طريقة أوبيسون: أرضية كريمي، وميدالية بيضاوي وردي وإكليل، وبرواز أزرق رمادي بفرع ورد؛ تصميم أصلي، 2500 x 3500 x 10 mm.",
+  "source": "Procedural (this library, tools/procedural/bedroom.py, rug_plain)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/textiles/RUG/RUG-AUB-ROY-250/RUG-AUB-ROY-250.blend",
+   "glb": "library/textiles/RUG/RUG-AUB-ROY-250/RUG-AUB-ROY-250.glb",
+   "web_glb": "library/textiles/RUG/RUG-AUB-ROY-250/RUG-AUB-ROY-250_web.glb",
+   "plan_svg": "library/textiles/RUG/RUG-AUB-ROY-250/RUG-AUB-ROY-250_plan.svg",
+   "ifc": "library/textiles/RUG/RUG-AUB-ROY-250/RUG-AUB-ROY-250.ifc",
+   "thumb": "library/textiles/RUG/RUG-AUB-ROY-250/RUG-AUB-ROY-250_thumb.png",
+   "textures": "library/textiles/RUG/RUG-AUB-ROY-250/textures/"
+  },
+  "web_glb_bytes": 339288,
+  "tris_full": 156,
+  "tris_web": 156,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "The geometry is fine, but the drawn Aubusson-style pattern reads simple and graphic, not the dense floral of a real Aubusson. It needs a richer pattern (or a licensed rug design) before it is client-ready.",
+  "status": "needs_review",
+  "finish": {
+   "fabric": {
+    "material": "MAT-TEX-AUB-001",
+    "type": "textile",
+    "name_en": "Aubusson-style flat-weave rug design, cream and dusty rose (2.5 x 3.5 m)",
+    "name_ar": "تصميم سجادة منسوجة على طريقة أوبيسون، كريمي ووردي (2.5 × 3.5 م)",
+    "colour_hex": "#c7bba9",
+    "colour_family": "cream",
+    "colour_ar": "أوف وايت / كريمي",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "cream"
+  ],
+  "colour_options": [
+   "cream"
+  ],
+  "material_types": [
+   "textile"
+  ]
+ },
+ {
+  "code": "SOF-CHS-ENG-220",
+  "type": "sofa",
+  "section": "furniture",
+  "form_family": "ENG",
+  "name_en": "Chesterfield sofa, oxblood leather, 220 cm",
+  "name_ar": "كنبة تشسترفيلد، جلد أوكسبلود، 220 سم",
+  "styles": [
+   "modern_classic"
+  ],
+  "rooms": [
+   "living",
+   "majlis",
+   "home_office"
+  ],
+  "width_m": 2.2,
+  "depth_m": 0.927,
+  "height_m": 0.764,
+  "seat_height_m": 0.46,
+  "seats": 3,
+  "clearance_m": {
+   "front": 0.8,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "fabric": [
+    "MAT-LEA-OXB-029",
+    "MAT-LEA-TAN-029",
+    "MAT-LEA-BLK-029",
+    "MAT-FAB-EMR-084"
+   ],
+   "cushion": [
+    "MAT-LEA-OXB-029",
+    "MAT-LEA-TAN-029",
+    "MAT-LEA-BLK-029",
+    "MAT-FAB-EMR-084"
+   ],
+   "legs": [
+    "MAT-WOD-MAH-066",
+    "MAT-WOD-WAL-066"
+   ]
+  },
+  "default_materials": {
+   "fabric": "MAT-LEA-OXB-029",
+   "cushion": "MAT-LEA-OXB-029",
+   "legs": "MAT-WOD-MAH-066"
+  },
+  "price_tier": "luxury",
+  "price_sar": 15800,
+  "price_estimated": true,
+  "spec_en": "Back and arms at one height with deep diamond buttoning and a rolled top edge, two loose welted seat cushions, turned bun feet; full-grain aniline leather in oxblood, (size to follow).",
+  "spec_ar": "ضهر ومساند بنفس الارتفاع بتنجيد زراير ماسي عميق وحافة ملفوفة، وخدادتين قعدة بالبايبينج، ورجول كورة مخروطة؛ جلد طبيعي أوكسبلود، (size to follow).",
+  "source": "Procedural (this library, tools/procedural/classic_living.py, sofa_chesterfield)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/furniture/SOF/SOF-CHS-ENG-220/SOF-CHS-ENG-220.blend",
+   "glb": "library/furniture/SOF/SOF-CHS-ENG-220/SOF-CHS-ENG-220.glb",
+   "web_glb": "library/furniture/SOF/SOF-CHS-ENG-220/SOF-CHS-ENG-220_web.glb",
+   "plan_svg": "library/furniture/SOF/SOF-CHS-ENG-220/SOF-CHS-ENG-220_plan.svg",
+   "ifc": "library/furniture/SOF/SOF-CHS-ENG-220/SOF-CHS-ENG-220.ifc",
+   "thumb": "library/furniture/SOF/SOF-CHS-ENG-220/SOF-CHS-ENG-220_thumb.png",
+   "textures": "library/furniture/SOF/SOF-CHS-ENG-220/textures/"
+  },
+  "web_glb_bytes": 540948,
+  "tris_full": 213830,
+  "tris_web": 100000,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Oxblood leather Chesterfield with deep buttoning and rolled arms reads correctly.",
+  "status": "approved",
+  "finish": {
+   "fabric": {
+    "material": "MAT-LEA-OXB-029",
+    "type": "leather",
+    "name_en": "Full-grain leather, oxblood",
+    "name_ar": "جلد طبيعي، أحمر دموي غامق (أوكسبلود)",
+    "colour_hex": "#5b231e",
+    "colour_family": "red",
+    "colour_ar": "أحمر",
+    "colour_source": "from the material"
+   },
+   "cushion": {
+    "material": "MAT-LEA-OXB-029",
+    "type": "leather",
+    "name_en": "Full-grain leather, oxblood",
+    "name_ar": "جلد طبيعي، أحمر دموي غامق (أوكسبلود)",
+    "colour_hex": "#5b231e",
+    "colour_family": "red",
+    "colour_ar": "أحمر",
+    "colour_source": "from the material"
+   },
+   "legs": {
+    "material": "MAT-WOD-MAH-066",
+    "type": "wood",
+    "name_en": "Mahogany, French polish satin",
+    "name_ar": "خشب ماهوجني، تلميع فرنساوي ساتان",
+    "colour_hex": "#5c2c1e",
+    "colour_family": "brown",
+    "colour_ar": "بني",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "red",
+   "brown"
+  ],
+  "colour_options": [
+   "red",
+   "brown",
+   "black",
+   "green"
+  ],
+  "material_types": [
+   "leather",
+   "wood"
+  ]
+ },
+ {
+  "code": "ARM-WNG-ENG-080",
+  "type": "armchair",
+  "section": "furniture",
+  "form_family": "ENG",
+  "name_en": "Wingback armchair, tartan wool, cabriole legs",
+  "name_ar": "فوتيه بجناحين، صوف تارتان، رجول كابريول",
+  "styles": [
+   "modern_classic"
+  ],
+  "rooms": [
+   "living",
+   "majlis",
+   "home_office",
+   "master_bedroom"
+  ],
+  "width_m": 0.854,
+  "depth_m": 0.921,
+  "height_m": 1.098,
+  "seat_height_m": 0.46,
+  "seats": 1,
+  "clearance_m": {
+   "front": 0.7,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "fabric": [
+    "MAT-FAB-TRT-001",
+    "MAT-LEA-OXB-029",
+    "MAT-FAB-EMR-084",
+    "MAT-FAB-BRG-084"
+   ],
+   "cushion": [
+    "MAT-FAB-TRT-001",
+    "MAT-LEA-OXB-029",
+    "MAT-FAB-EMR-084",
+    "MAT-FAB-BRG-084"
+   ],
+   "legs": [
+    "MAT-WOD-MAH-066",
+    "MAT-WOD-WAL-066"
+   ]
+  },
+  "default_materials": {
+   "fabric": "MAT-FAB-TRT-001",
+   "cushion": "MAT-FAB-TRT-001",
+   "legs": "MAT-WOD-MAH-066"
+  },
+  "price_tier": "premium",
+  "price_sar": 5400,
+  "price_estimated": true,
+  "spec_en": "Tall back with shaped wings sweeping into rolled arms, deep loose seat cushion, short cabriole front legs and raked back legs in mahogany, tartan wool cover, 855 x 920 x 1100 mm.",
+  "spec_ar": "ضهر عالي بجناحين مشكّلين نازلين على مساند ملفوفة، وخدادة قعدة عميقة، ورجول كابريول قصيرة قدام ومايلة ورا من الماهوجني، قماش صوف تارتان، 855 x 920 x 1100 mm.",
+  "source": "Procedural (this library, tools/procedural/classic_family.py, chair_wing)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/furniture/ARM/ARM-WNG-ENG-080/ARM-WNG-ENG-080.blend",
+   "glb": "library/furniture/ARM/ARM-WNG-ENG-080/ARM-WNG-ENG-080.glb",
+   "web_glb": "library/furniture/ARM/ARM-WNG-ENG-080/ARM-WNG-ENG-080_web.glb",
+   "plan_svg": "library/furniture/ARM/ARM-WNG-ENG-080/ARM-WNG-ENG-080_plan.svg",
+   "ifc": "library/furniture/ARM/ARM-WNG-ENG-080/ARM-WNG-ENG-080.ifc",
+   "thumb": "library/furniture/ARM/ARM-WNG-ENG-080/ARM-WNG-ENG-080_thumb.png",
+   "textures": "library/furniture/ARM/ARM-WNG-ENG-080/textures/"
+  },
+  "web_glb_bytes": 962592,
+  "tris_full": 47532,
+  "tris_web": 24000,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Tartan wingback with shaped wings, rolled arms and cabriole legs reads as a real English wing chair.",
+  "status": "approved",
+  "finish": {
+   "fabric": {
+    "material": "MAT-FAB-TRT-001",
+    "type": "fabric",
+    "name_en": "Tartan wool, forest green and navy",
+    "name_ar": "قماش صوف كاروهات تارتان، أخضر غامق وكحلي",
+    "colour_hex": "#283834",
+    "colour_family": "green",
+    "colour_ar": "أخضر",
+    "colour_source": "from the material"
+   },
+   "cushion": {
+    "material": "MAT-FAB-TRT-001",
+    "type": "fabric",
+    "name_en": "Tartan wool, forest green and navy",
+    "name_ar": "قماش صوف كاروهات تارتان، أخضر غامق وكحلي",
+    "colour_hex": "#283834",
+    "colour_family": "green",
+    "colour_ar": "أخضر",
+    "colour_source": "from the material"
+   },
+   "legs": {
+    "material": "MAT-WOD-MAH-066",
+    "type": "wood",
+    "name_en": "Mahogany, French polish satin",
+    "name_ar": "خشب ماهوجني، تلميع فرنساوي ساتان",
+    "colour_hex": "#5c2c1e",
+    "colour_family": "brown",
+    "colour_ar": "بني",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "green",
+   "brown"
+  ],
+  "colour_options": [
+   "green",
+   "red",
+   "brown"
+  ],
+  "material_types": [
+   "fabric",
+   "wood"
+  ]
+ },
+ {
+  "code": "BKC-BRK-ENG-180",
+  "type": "bookcase",
+  "section": "furniture",
+  "form_family": "ENG",
+  "name_en": "Victorian breakfront bookcase, mahogany, glazed, 180 cm",
+  "name_ar": "مكتبة فيكتوري بارزة من النص، ماهوجني، بزجاج، 180 سم",
+  "styles": [
+   "modern_classic"
+  ],
+  "rooms": [
+   "home_office",
+   "living",
+   "majlis"
+  ],
+  "width_m": 1.804,
+  "depth_m": 0.484,
+  "height_m": 2.2,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.8,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "wood": [
+    "MAT-WOD-MAH-066",
+    "MAT-WOD-WAL-066"
+   ],
+   "door": [
+    "MAT-WOD-MAH-066",
+    "MAT-WOD-WAL-066"
+   ],
+   "glass": [
+    "MAT-GLS-CLR-001"
+   ],
+   "handle": [
+    "MAT-MET-BRS-007",
+    "MAT-MET-BBZ-001"
+   ]
+  },
+  "default_materials": {
+   "wood": "MAT-WOD-MAH-066",
+   "door": "MAT-WOD-MAH-066",
+   "glass": "MAT-GLS-CLR-001",
+   "handle": "MAT-MET-BRS-007"
+  },
+  "price_tier": "luxury",
+  "price_sar": 16000,
+  "price_estimated": true,
+  "spec_en": "Three-section breakfront: projecting centre, raised-panel cupboard base, glazed upper doors with glazing bars, adjustable shelves, moulded waist, frieze and cornice, plinth base; wall-fixed, 1805 x 485 x 2200 mm.",
+  "spec_ar": "مكتبة تلات أجزاء بالنص بارز: قاعدة دواليب بحشوات بارزة، وأبواب علوية زجاج بقواطيع، ورفوف متحركة، وكرانيش مقولبة وقاعدة؛ تتثبت في الحيطة، 1805 x 485 x 2200 mm.",
+  "source": "Procedural (this library, tools/procedural/classic_family.py, bookcase_breakfront)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/furniture/BKC/BKC-BRK-ENG-180/BKC-BRK-ENG-180.blend",
+   "glb": "library/furniture/BKC/BKC-BRK-ENG-180/BKC-BRK-ENG-180.glb",
+   "web_glb": "library/furniture/BKC/BKC-BRK-ENG-180/BKC-BRK-ENG-180_web.glb",
+   "plan_svg": "library/furniture/BKC/BKC-BRK-ENG-180/BKC-BRK-ENG-180_plan.svg",
+   "ifc": "library/furniture/BKC/BKC-BRK-ENG-180/BKC-BRK-ENG-180.ifc",
+   "thumb": "library/furniture/BKC/BKC-BRK-ENG-180/BKC-BRK-ENG-180_thumb.png",
+   "textures": "library/furniture/BKC/BKC-BRK-ENG-180/textures/"
+  },
+  "web_glb_bytes": 862464,
+  "tris_full": 7824,
+  "tris_web": 7824,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Mahogany breakfront bookcase with glazing bars, panelled base and cornice reads correctly.",
+  "status": "approved",
+  "finish": {
+   "wood": {
+    "material": "MAT-WOD-MAH-066",
+    "type": "wood",
+    "name_en": "Mahogany, French polish satin",
+    "name_ar": "خشب ماهوجني، تلميع فرنساوي ساتان",
+    "colour_hex": "#5c2c1e",
+    "colour_family": "brown",
+    "colour_ar": "بني",
+    "colour_source": "from the material"
+   },
+   "door": {
+    "material": "MAT-WOD-MAH-066",
+    "type": "wood",
+    "name_en": "Mahogany, French polish satin",
+    "name_ar": "خشب ماهوجني، تلميع فرنساوي ساتان",
+    "colour_hex": "#5c2c1e",
+    "colour_family": "brown",
+    "colour_ar": "بني",
+    "colour_source": "from the material"
+   },
+   "glass": {
+    "material": "MAT-GLS-CLR-001",
+    "type": "glass",
+    "name_en": "Clear glass",
+    "name_ar": "زجاج شفاف",
+    "colour_hex": "#f2f4f3",
+    "colour_family": "clear",
+    "colour_ar": "شفاف",
+    "colour_source": "from the material"
+   },
+   "handle": {
+    "material": "MAT-MET-BRS-007",
+    "type": "metal",
+    "name_en": "Aged brass, satin finish",
+    "name_ar": "نحاس أصفر معتّق بلمسة ساتان",
+    "colour_hex": "#b99258",
+    "colour_family": "gold",
+    "colour_ar": "دهبي / نحاسي",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "brown",
+   "clear",
+   "gold"
+  ],
+  "colour_options": [
+   "brown",
+   "clear",
+   "gold"
+  ],
+  "material_types": [
+   "wood",
+   "glass",
+   "metal"
+  ]
+ },
+ {
+  "code": "DSK-PED-ENG-150",
+  "type": "desk",
+  "section": "furniture",
+  "form_family": "ENG",
+  "name_en": "Georgian pedestal desk, mahogany with leather inset, 150 cm",
+  "name_ar": "مكتب جورجي بقاعدتين، ماهوجني بسطح جلد، 150 سم",
+  "styles": [
+   "modern_classic"
+  ],
+  "rooms": [
+   "home_office"
+  ],
+  "width_m": 1.5,
+  "depth_m": 0.765,
+  "height_m": 0.764,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.9,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "wood": [
+    "MAT-WOD-MAH-066",
+    "MAT-WOD-WAL-066"
+   ],
+   "drawer": [
+    "MAT-WOD-MAH-066",
+    "MAT-WOD-WAL-066"
+   ],
+   "handle": [
+    "MAT-MET-BRS-007",
+    "MAT-MET-BBZ-001"
+   ],
+   "leather": [
+    "MAT-LEA-OXB-029",
+    "MAT-LEA-TAN-029",
+    "MAT-LEA-BLK-029"
+   ]
+  },
+  "default_materials": {
+   "wood": "MAT-WOD-MAH-066",
+   "drawer": "MAT-WOD-MAH-066",
+   "handle": "MAT-MET-BRS-007",
+   "leather": "MAT-LEA-OXB-029"
+  },
+  "price_tier": "luxury",
+  "price_sar": 11500,
+  "price_estimated": true,
+  "spec_en": "Moulded top with a tooled leather writing inset, kneehole frieze drawer, two pedestals of three graduated cock-beaded drawers with brass bail handles, plinth bases, 1500 x 765 x 760 mm.",
+  "spec_ar": "سطح مقولب بجلد كتابة، ودرج في النص فوق مكان الرجلين، وقاعدتين كل واحدة تلات أدراج متدرجة ببيدة ومقابض حلقة نحاس، 1500 x 765 x 760 mm.",
+  "source": "Procedural (this library, tools/procedural/classic_family.py, desk_pedestal)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/furniture/DSK/DSK-PED-ENG-150/DSK-PED-ENG-150.blend",
+   "glb": "library/furniture/DSK/DSK-PED-ENG-150/DSK-PED-ENG-150.glb",
+   "web_glb": "library/furniture/DSK/DSK-PED-ENG-150/DSK-PED-ENG-150_web.glb",
+   "plan_svg": "library/furniture/DSK/DSK-PED-ENG-150/DSK-PED-ENG-150_plan.svg",
+   "ifc": "library/furniture/DSK/DSK-PED-ENG-150/DSK-PED-ENG-150.ifc",
+   "thumb": "library/furniture/DSK/DSK-PED-ENG-150/DSK-PED-ENG-150_thumb.png",
+   "textures": "library/furniture/DSK/DSK-PED-ENG-150/textures/"
+  },
+  "web_glb_bytes": 633608,
+  "tris_full": 10668,
+  "tris_web": 10668,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Mahogany pedestal desk with leather inset, graduated drawers and brass bails reads correctly.",
+  "status": "approved",
+  "finish": {
+   "wood": {
+    "material": "MAT-WOD-MAH-066",
+    "type": "wood",
+    "name_en": "Mahogany, French polish satin",
+    "name_ar": "خشب ماهوجني، تلميع فرنساوي ساتان",
+    "colour_hex": "#5c2c1e",
+    "colour_family": "brown",
+    "colour_ar": "بني",
+    "colour_source": "from the material"
+   },
+   "drawer": {
+    "material": "MAT-WOD-MAH-066",
+    "type": "wood",
+    "name_en": "Mahogany, French polish satin",
+    "name_ar": "خشب ماهوجني، تلميع فرنساوي ساتان",
+    "colour_hex": "#5c2c1e",
+    "colour_family": "brown",
+    "colour_ar": "بني",
+    "colour_source": "from the material"
+   },
+   "handle": {
+    "material": "MAT-MET-BRS-007",
+    "type": "metal",
+    "name_en": "Aged brass, satin finish",
+    "name_ar": "نحاس أصفر معتّق بلمسة ساتان",
+    "colour_hex": "#b99258",
+    "colour_family": "gold",
+    "colour_ar": "دهبي / نحاسي",
+    "colour_source": "from the material"
+   },
+   "leather": {
+    "material": "MAT-LEA-OXB-029",
+    "type": "leather",
+    "name_en": "Full-grain leather, oxblood",
+    "name_ar": "جلد طبيعي، أحمر دموي غامق (أوكسبلود)",
+    "colour_hex": "#5b231e",
+    "colour_family": "red",
+    "colour_ar": "أحمر",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "brown",
+   "gold",
+   "red"
+  ],
+  "colour_options": [
+   "brown",
+   "gold",
+   "red",
+   "black"
+  ],
+  "material_types": [
+   "wood",
+   "metal",
+   "leather"
+  ]
+ },
+ {
+  "code": "DCH-SBR-ENG-048",
+  "type": "chair",
+  "section": "furniture",
+  "form_family": "ENG",
+  "name_en": "Regency sabre-leg chair, mahogany, burgundy seat",
+  "name_ar": "كرسي ريجنسي برجول سيف، ماهوجني، قعدة عنابي",
+  "styles": [
+   "modern_classic"
+  ],
+  "rooms": [
+   "dining",
+   "home_office",
+   "living"
+  ],
+  "width_m": 0.497,
+  "depth_m": 0.607,
+  "height_m": 0.842,
+  "seat_height_m": 0.46,
+  "seats": 1,
+  "clearance_m": {
+   "front": 0.5,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "wood": [
+    "MAT-WOD-MAH-066",
+    "MAT-PNT-GBK-001",
+    "MAT-WOD-WAL-066"
+   ],
+   "fabric": [
+    "MAT-FAB-BRG-084",
+    "MAT-FAB-TRT-001",
+    "MAT-FAB-EMR-084",
+    "MAT-FAB-DMS-001"
+   ],
+   "metal": [
+    "MAT-MET-BRS-007"
+   ]
+  },
+  "default_materials": {
+   "wood": "MAT-WOD-MAH-066",
+   "fabric": "MAT-FAB-BRG-084",
+   "metal": "MAT-MET-BRS-007"
+  },
+  "price_tier": "mid",
+  "price_sar": 2400,
+  "price_estimated": true,
+  "spec_en": "Sabre legs front and back, broad curved top rail with an inlaid brass line, carved middle bar with rosette, drop-in upholstered seat, 495 x 605 x 840 mm.",
+  "spec_ar": "رجول سيف قدام وورا، ودراع ضهر عريض مقوس بخط نحاس مطعّم، وعارضة محفورة بوردة، وقعدة منجدة بتتركب، 495 x 605 x 840 mm.",
+  "source": "Procedural (this library, tools/procedural/classic_family.py, chair_regency)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/furniture/DCH/DCH-SBR-ENG-048/DCH-SBR-ENG-048.blend",
+   "glb": "library/furniture/DCH/DCH-SBR-ENG-048/DCH-SBR-ENG-048.glb",
+   "web_glb": "library/furniture/DCH/DCH-SBR-ENG-048/DCH-SBR-ENG-048_web.glb",
+   "plan_svg": "library/furniture/DCH/DCH-SBR-ENG-048/DCH-SBR-ENG-048_plan.svg",
+   "ifc": "library/furniture/DCH/DCH-SBR-ENG-048/DCH-SBR-ENG-048.ifc",
+   "thumb": "library/furniture/DCH/DCH-SBR-ENG-048/DCH-SBR-ENG-048_thumb.png",
+   "textures": "library/furniture/DCH/DCH-SBR-ENG-048/textures/"
+  },
+  "web_glb_bytes": 985716,
+  "tris_full": 23004,
+  "tris_web": 23004,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Regency sabre-leg chair with brass-lined top rail reads correctly.",
+  "status": "approved",
+  "finish": {
+   "wood": {
+    "material": "MAT-WOD-MAH-066",
+    "type": "wood",
+    "name_en": "Mahogany, French polish satin",
+    "name_ar": "خشب ماهوجني، تلميع فرنساوي ساتان",
+    "colour_hex": "#5c2c1e",
+    "colour_family": "brown",
+    "colour_ar": "بني",
+    "colour_source": "from the material"
+   },
+   "fabric": {
+    "material": "MAT-FAB-BRG-084",
+    "type": "fabric",
+    "name_en": "Velvet-look microfibre upholstery, burgundy",
+    "name_ar": "قماش تنجيد مخمل، عنابي",
+    "colour_hex": "#671d28",
+    "colour_family": "red",
+    "colour_ar": "أحمر",
+    "colour_source": "from the material"
+   },
+   "metal": {
+    "material": "MAT-MET-BRS-007",
+    "type": "metal",
+    "name_en": "Aged brass, satin finish",
+    "name_ar": "نحاس أصفر معتّق بلمسة ساتان",
+    "colour_hex": "#b99258",
+    "colour_family": "gold",
+    "colour_ar": "دهبي / نحاسي",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "brown",
+   "red",
+   "gold"
+  ],
+  "colour_options": [
+   "brown",
+   "black",
+   "red",
+   "green",
+   "gold"
+  ],
+  "material_types": [
+   "wood",
+   "fabric",
+   "metal"
+  ]
+ },
+ {
+  "code": "ARM-PLN-ENG-066",
+  "type": "armchair",
+  "section": "furniture",
+  "form_family": "ENG",
+  "name_en": "Colonial planter's chair, teak and cane",
+  "name_ar": "كرسي بلانتر كولونيال، تيك وخوص",
+  "styles": [
+   "modern_classic",
+   "warm_contemporary"
+  ],
+  "rooms": [
+   "living",
+   "majlis",
+   "home_office",
+   "master_bedroom"
+  ],
+  "width_m": 0.74,
+  "depth_m": 1.356,
+  "height_m": 0.857,
+  "seat_height_m": 0.36,
+  "seats": 1,
+  "clearance_m": {
+   "front": 0.9,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "wood": [
+    "MAT-WOD-TEA-068",
+    "MAT-WOD-MAH-066"
+   ],
+   "cane": [
+    "MAT-CAN-WEB-001"
+   ]
+  },
+  "default_materials": {
+   "wood": "MAT-WOD-TEA-068",
+   "cane": "MAT-CAN-WEB-001"
+  },
+  "price_tier": "premium",
+  "price_sar": 3900,
+  "price_estimated": true,
+  "spec_en": "Low reclined teak frame with cane-webbed seat and back, long flat arms that extend forward as leg rests, turned front legs, 740 x 1355 x 855 mm.",
+  "spec_ar": "إطار تيك واطي مايل بقعدة وضهر خوص، ومساند إيد طويلة بتطلع لقدام تتحط عليها الرجلين، ورجول قدام مخروطة، 740 x 1355 x 855 mm.",
+  "source": "Procedural (this library, tools/procedural/classic_family.py, chair_planter)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/furniture/ARM/ARM-PLN-ENG-066/ARM-PLN-ENG-066.blend",
+   "glb": "library/furniture/ARM/ARM-PLN-ENG-066/ARM-PLN-ENG-066.glb",
+   "web_glb": "library/furniture/ARM/ARM-PLN-ENG-066/ARM-PLN-ENG-066_web.glb",
+   "plan_svg": "library/furniture/ARM/ARM-PLN-ENG-066/ARM-PLN-ENG-066_plan.svg",
+   "ifc": "library/furniture/ARM/ARM-PLN-ENG-066/ARM-PLN-ENG-066.ifc",
+   "thumb": "library/furniture/ARM/ARM-PLN-ENG-066/ARM-PLN-ENG-066_thumb.png",
+   "textures": "library/furniture/ARM/ARM-PLN-ENG-066/textures/"
+  },
+  "web_glb_bytes": 735524,
+  "tris_full": 2684,
+  "tris_web": 2684,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Teak and cane planter's chair with extending arms reads correctly; the seat frame is simple.",
+  "status": "approved",
+  "finish": {
+   "wood": {
+    "material": "MAT-WOD-TEA-068",
+    "type": "wood",
+    "name_en": "Teak, oiled (solid)",
+    "name_ar": "خشب تيك مزيّت (صلب)",
+    "colour_hex": "#91633d",
+    "colour_family": "brown",
+    "colour_ar": "بني",
+    "colour_source": "from the material"
+   },
+   "cane": {
+    "material": "MAT-CAN-WEB-001",
+    "type": "rattan",
+    "name_en": "Rattan cane webbing, natural (open Vienna weave)",
+    "name_ar": "شبكة قش الراتان (نسج فييني مفتوح)، طبيعي",
+    "colour_hex": "#917650",
+    "colour_family": "beige",
+    "colour_ar": "بيج",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "brown",
+   "beige"
+  ],
+  "colour_options": [
+   "brown",
+   "beige"
+  ],
+  "material_types": [
+   "wood",
+   "rattan"
+  ]
+ },
+ {
+  "code": "STB-BTL-ENG-076",
+  "type": "tray_table",
+  "section": "furniture",
+  "form_family": "ENG",
+  "name_en": "Butler's tray table, mahogany on folding stand",
+  "name_ar": "ترابيزة صينية بتلر، ماهوجني على حامل بيتطبق",
+  "styles": [
+   "modern_classic"
+  ],
+  "rooms": [
+   "living",
+   "majlis",
+   "home_office"
+  ],
+  "width_m": 0.76,
+  "depth_m": 0.538,
+  "height_m": 0.517,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.4,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "wood": [
+    "MAT-WOD-MAH-066",
+    "MAT-PNT-GBK-001",
+    "MAT-WOD-WAL-066"
+   ],
+   "leather": [
+    "MAT-LEA-OXB-029",
+    "MAT-LEA-TAN-029"
+   ],
+   "metal": [
+    "MAT-MET-BRS-007"
+   ]
+  },
+  "default_materials": {
+   "wood": "MAT-WOD-MAH-066",
+   "leather": "MAT-LEA-TAN-029",
+   "metal": "MAT-MET-BRS-007"
+  },
+  "price_tier": "mid",
+  "price_sar": 1900,
+  "price_estimated": true,
+  "spec_en": "Lift-off tray with four gallery sides and hand-holds, brass hinges, on a folding X stand with leather straps, 760 x 540 x 515 mm.",
+  "spec_ar": "صينية بتتشال بأربع جوانب ومسكات، ومفصلات نحاس، على حامل X بيتطبق بأحزمة جلد، 760 x 540 x 515 mm.",
+  "source": "Procedural (this library, tools/procedural/classic_family.py, butler_tray)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/furniture/STB/STB-BTL-ENG-076/STB-BTL-ENG-076.blend",
+   "glb": "library/furniture/STB/STB-BTL-ENG-076/STB-BTL-ENG-076.glb",
+   "web_glb": "library/furniture/STB/STB-BTL-ENG-076/STB-BTL-ENG-076_web.glb",
+   "plan_svg": "library/furniture/STB/STB-BTL-ENG-076/STB-BTL-ENG-076_plan.svg",
+   "ifc": "library/furniture/STB/STB-BTL-ENG-076/STB-BTL-ENG-076.ifc",
+   "thumb": "library/furniture/STB/STB-BTL-ENG-076/STB-BTL-ENG-076_thumb.png",
+   "textures": "library/furniture/STB/STB-BTL-ENG-076/textures/"
+  },
+  "web_glb_bytes": 642152,
+  "tris_full": 9140,
+  "tris_web": 9140,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Mahogany butler's tray on a folding X stand with straps reads correctly.",
+  "status": "approved",
+  "finish": {
+   "wood": {
+    "material": "MAT-WOD-MAH-066",
+    "type": "wood",
+    "name_en": "Mahogany, French polish satin",
+    "name_ar": "خشب ماهوجني، تلميع فرنساوي ساتان",
+    "colour_hex": "#5c2c1e",
+    "colour_family": "brown",
+    "colour_ar": "بني",
+    "colour_source": "from the material"
+   },
+   "leather": {
+    "material": "MAT-LEA-TAN-029",
+    "type": "leather",
+    "name_en": "Full-grain leather, tan",
+    "name_ar": "جلد طبيعي كامل الحبيبات، لون عسلي",
+    "colour_hex": "#966034",
+    "colour_family": "brown",
+    "colour_ar": "بني",
+    "colour_source": "from the material"
+   },
+   "metal": {
+    "material": "MAT-MET-BRS-007",
+    "type": "metal",
+    "name_en": "Aged brass, satin finish",
+    "name_ar": "نحاس أصفر معتّق بلمسة ساتان",
+    "colour_hex": "#b99258",
+    "colour_family": "gold",
+    "colour_ar": "دهبي / نحاسي",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "brown",
+   "gold"
+  ],
+  "colour_options": [
+   "brown",
+   "black",
+   "red",
+   "gold"
+  ],
+  "material_types": [
+   "wood",
+   "leather",
+   "metal"
+  ]
+ },
+ {
+  "code": "FLP-LIB-ENG-155",
+  "type": "floor_lamp",
+  "section": "lighting",
+  "form_family": "ENG",
+  "name_en": "Library floor lamp, reeded brass, pleated shade",
+  "name_ar": "أباجورة أرضي مكتبة، نحاس محزز، شيد بليسيه",
+  "styles": [
+   "modern_classic"
+  ],
+  "rooms": [
+   "living",
+   "majlis",
+   "home_office",
+   "master_bedroom"
+  ],
+  "width_m": 0.431,
+  "depth_m": 0.431,
+  "height_m": 1.567,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.0,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "metal": [
+    "MAT-MET-BRS-007",
+    "MAT-MET-BBZ-001",
+    "MAT-MET-NKL-001"
+   ],
+   "shade": [
+    "MAT-FAB-LIN-066",
+    "MAT-FAB-IVR-084",
+    "MAT-FAB-EMR-084"
+   ],
+   "bulb": [
+    "MAT-LGT-BLB-001"
+   ]
+  },
+  "default_materials": {
+   "metal": "MAT-MET-BRS-007",
+   "shade": "MAT-FAB-LIN-066",
+   "bulb": "MAT-LGT-BLB-001"
+  },
+  "price_tier": "mid",
+  "price_sar": 2300,
+  "price_estimated": true,
+  "spec_en": "Weighted stepped base, reeded brass column with turned collar, harp and finial, knife-pleated linen-look shade, E27, 430 x 430 x 1565 mm.",
+  "spec_ar": "قاعدة تقيلة متدرجة، وعمود نحاس محزز بطوق مخروط، وهارب وتاج، وشيد بليسيه، E27، 430 x 430 x 1565 mm.",
+  "source": "Procedural (this library, tools/procedural/classic_family.py, floor_lamp_library)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/lighting/FLP/FLP-LIB-ENG-155/FLP-LIB-ENG-155.blend",
+   "glb": "library/lighting/FLP/FLP-LIB-ENG-155/FLP-LIB-ENG-155.glb",
+   "web_glb": "library/lighting/FLP/FLP-LIB-ENG-155/FLP-LIB-ENG-155_web.glb",
+   "plan_svg": "library/lighting/FLP/FLP-LIB-ENG-155/FLP-LIB-ENG-155_plan.svg",
+   "ifc": "library/lighting/FLP/FLP-LIB-ENG-155/FLP-LIB-ENG-155.ifc",
+   "thumb": "library/lighting/FLP/FLP-LIB-ENG-155/FLP-LIB-ENG-155_thumb.png",
+   "textures": "library/lighting/FLP/FLP-LIB-ENG-155/textures/"
+  },
+  "web_glb_bytes": 899540,
+  "tris_full": 9524,
+  "tris_web": 9524,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Reeded brass library lamp with pleated shade reads correctly.",
+  "status": "approved",
+  "finish": {
+   "metal": {
+    "material": "MAT-MET-BRS-007",
+    "type": "metal",
+    "name_en": "Aged brass, satin finish",
+    "name_ar": "نحاس أصفر معتّق بلمسة ساتان",
+    "colour_hex": "#b99258",
+    "colour_family": "gold",
+    "colour_ar": "دهبي / نحاسي",
+    "colour_source": "from the material"
+   },
+   "shade": {
+    "material": "MAT-FAB-LIN-066",
+    "type": "fabric",
+    "name_en": "Linen-look woven upholstery, natural beige",
+    "name_ar": "قماش تنجيد منسوج بمظهر الكتان، بيج طبيعي",
+    "colour_hex": "#848274",
+    "colour_family": "beige",
+    "colour_ar": "بيج",
+    "colour_source": "from the material"
+   },
+   "bulb": {
+    "material": "MAT-LGT-BLB-001",
+    "type": "light",
+    "name_en": "Lamp bulb, warm white (2700 K)",
+    "name_ar": "مصباح أبيض دافئ 2700 كلفن",
+    "colour_hex": "#fee2b2",
+    "colour_family": "white",
+    "colour_ar": "أبيض",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "gold",
+   "beige",
+   "white"
+  ],
+  "colour_options": [
+   "gold",
+   "silver",
+   "beige",
+   "cream",
+   "green",
+   "white"
+  ],
+  "material_types": [
+   "metal",
+   "fabric",
+   "light"
+  ]
+ },
+ {
+  "code": "POF-BTN-ENG-056",
+  "type": "pouf",
+  "section": "furniture",
+  "form_family": "ENG",
+  "name_en": "Victorian buttoned pouf, tartan wool",
+  "name_ar": "بوف فيكتوري بزراير، صوف تارتان",
+  "styles": [
+   "modern_classic"
+  ],
+  "rooms": [
+   "living",
+   "majlis",
+   "master_bedroom",
+   "home_office",
+   "entrance"
+  ],
+  "width_m": 0.591,
+  "depth_m": 0.591,
+  "height_m": 0.428,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.0,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "fabric": [
+    "MAT-FAB-TRT-001",
+    "MAT-LEA-OXB-029",
+    "MAT-FAB-BRG-084",
+    "MAT-FAB-EMR-084"
+   ],
+   "legs": [
+    "MAT-WOD-MAH-066",
+    "MAT-WOD-WAL-066"
+   ]
+  },
+  "default_materials": {
+   "fabric": "MAT-FAB-TRT-001",
+   "legs": "MAT-WOD-MAH-066"
+  },
+  "price_tier": "mid",
+  "price_sar": 1800,
+  "price_estimated": true,
+  "spec_en": "Round domed deep-buttoned top, pleated skirt with corded edge, four turned mahogany bun feet, 590 x 590 x 430 mm.",
+  "spec_ar": "سطح مدور مقبب بزراير عميقة، وجيبة بليسيه بحبل على الحافة، وأربع رجول كورة ماهوجني، 590 x 590 x 430 mm.",
+  "source": "Procedural (this library, tools/procedural/classic_family.py, pouf_victorian)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/furniture/POF/POF-BTN-ENG-056/POF-BTN-ENG-056.blend",
+   "glb": "library/furniture/POF/POF-BTN-ENG-056/POF-BTN-ENG-056.glb",
+   "web_glb": "library/furniture/POF/POF-BTN-ENG-056/POF-BTN-ENG-056_web.glb",
+   "plan_svg": "library/furniture/POF/POF-BTN-ENG-056/POF-BTN-ENG-056_plan.svg",
+   "ifc": "library/furniture/POF/POF-BTN-ENG-056/POF-BTN-ENG-056.ifc",
+   "thumb": "library/furniture/POF/POF-BTN-ENG-056/POF-BTN-ENG-056_thumb.png",
+   "textures": "library/furniture/POF/POF-BTN-ENG-056/textures/"
+  },
+  "web_glb_bytes": 778060,
+  "tris_full": 16968,
+  "tris_web": 16968,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Buttoned tartan pouf reads correctly; the skirt pleats are a little regular and the buttons small.",
+  "status": "approved",
+  "finish": {
+   "fabric": {
+    "material": "MAT-FAB-TRT-001",
+    "type": "fabric",
+    "name_en": "Tartan wool, forest green and navy",
+    "name_ar": "قماش صوف كاروهات تارتان، أخضر غامق وكحلي",
+    "colour_hex": "#283834",
+    "colour_family": "green",
+    "colour_ar": "أخضر",
+    "colour_source": "from the material"
+   },
+   "legs": {
+    "material": "MAT-WOD-MAH-066",
+    "type": "wood",
+    "name_en": "Mahogany, French polish satin",
+    "name_ar": "خشب ماهوجني، تلميع فرنساوي ساتان",
+    "colour_hex": "#5c2c1e",
+    "colour_family": "brown",
+    "colour_ar": "بني",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "green",
+   "brown"
+  ],
+  "colour_options": [
+   "green",
+   "red",
+   "brown"
+  ],
+  "material_types": [
+   "fabric",
+   "wood"
+  ]
+ },
+ {
+  "code": "CUS-TRT-ENG-050",
+  "type": "throw_cushion",
+  "section": "textiles",
+  "form_family": "ENG",
+  "name_en": "Tartan cushion trio: two squares and a bolster",
+  "name_ar": "طقم خداديات تارتان: اتنين مربع ومسند أسطواني",
+  "styles": [
+   "modern_classic"
+  ],
+  "rooms": [
+   "living",
+   "majlis",
+   "master_bedroom",
+   "home_office"
+  ],
+  "width_m": 1.053,
+  "depth_m": 0.446,
+  "height_m": 0.511,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.0,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "cushion": [
+    "MAT-FAB-TRT-001",
+    "MAT-FAB-BRG-084",
+    "MAT-FAB-EMR-084"
+   ],
+   "fabric": [
+    "MAT-FAB-BRG-084",
+    "MAT-FAB-TRT-001",
+    "MAT-LEA-OXB-029"
+   ]
+  },
+  "default_materials": {
+   "cushion": "MAT-FAB-TRT-001",
+   "fabric": "MAT-FAB-BRG-084"
+  },
+  "price_tier": "economy",
+  "price_sar": 550,
+  "price_estimated": true,
+  "spec_en": "Two 50 x 50 cm piped tartan wool squares and a gathered burgundy velvet bolster with covered buttons, 1055 x 445 x 510 mm as placed.",
+  "spec_ar": "خداديتين 50 × 50 سم صوف تارتان بالبايبينج، ومسند أسطواني مخمل عنابي بزراير، 1055 x 445 x 510 mm زي ما هي متحطة.",
+  "source": "Procedural (this library, tools/procedural/classic_bed.py, cushions_classic)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/textiles/CUS/CUS-TRT-ENG-050/CUS-TRT-ENG-050.blend",
+   "glb": "library/textiles/CUS/CUS-TRT-ENG-050/CUS-TRT-ENG-050.glb",
+   "web_glb": "library/textiles/CUS/CUS-TRT-ENG-050/CUS-TRT-ENG-050_web.glb",
+   "plan_svg": "library/textiles/CUS/CUS-TRT-ENG-050/CUS-TRT-ENG-050_plan.svg",
+   "ifc": "library/textiles/CUS/CUS-TRT-ENG-050/CUS-TRT-ENG-050.ifc",
+   "thumb": "library/textiles/CUS/CUS-TRT-ENG-050/CUS-TRT-ENG-050_thumb.png",
+   "textures": "library/textiles/CUS/CUS-TRT-ENG-050/textures/"
+  },
+  "web_glb_bytes": 922892,
+  "tris_full": 69236,
+  "tris_web": 24000,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Tartan squares and burgundy bolster read correctly.",
+  "status": "approved",
+  "finish": {
+   "cushion": {
+    "material": "MAT-FAB-TRT-001",
+    "type": "fabric",
+    "name_en": "Tartan wool, forest green and navy",
+    "name_ar": "قماش صوف كاروهات تارتان، أخضر غامق وكحلي",
+    "colour_hex": "#283834",
+    "colour_family": "green",
+    "colour_ar": "أخضر",
+    "colour_source": "from the material"
+   },
+   "fabric": {
+    "material": "MAT-FAB-BRG-084",
+    "type": "fabric",
+    "name_en": "Velvet-look microfibre upholstery, burgundy",
+    "name_ar": "قماش تنجيد مخمل، عنابي",
+    "colour_hex": "#671d28",
+    "colour_family": "red",
+    "colour_ar": "أحمر",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "green",
+   "red"
+  ],
+  "colour_options": [
+   "green",
+   "red"
+  ],
+  "material_types": [
+   "fabric"
+  ]
+ },
+ {
+  "code": "MIR-CNV-ENG-060",
+  "type": "mirror",
+  "section": "decor",
+  "form_family": "ENG",
+  "name_en": "Regency convex mirror, gilded ball frame, 60 cm",
+  "name_ar": "مراية محدبة ريجنسي، إطار مذهب بكور، 60 سم",
+  "styles": [
+   "modern_classic"
+  ],
+  "rooms": [
+   "entrance",
+   "living",
+   "dining",
+   "home_office",
+   "majlis",
+   "master_bedroom"
+  ],
+  "width_m": 0.628,
+  "depth_m": 0.062,
+  "height_m": 0.707,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.0,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "frame": [
+    "MAT-MET-GLF-001",
+    "MAT-MET-BRS-007"
+   ],
+   "slip": [
+    "MAT-PNT-GBK-001",
+    "MAT-MET-GLF-001"
+   ],
+   "mirror": [
+    "MAT-GLS-MIR-001"
+   ]
+  },
+  "default_materials": {
+   "frame": "MAT-MET-GLF-001",
+   "slip": "MAT-PNT-GBK-001",
+   "mirror": "MAT-GLS-MIR-001"
+  },
+  "price_tier": "mid",
+  "price_sar": 2100,
+  "price_estimated": true,
+  "spec_en": "Domed convex glass inside an ebonised slip, deep gilt frame with a moulded outer edge and a concave cove set with applied balls, turned finial, 600 x 75 x 655 mm.",
+  "spec_ar": "مراية محدبة جوه شريط أسود، وإطار مذهب عميق بحافة مقولبة ومجرى مقعر فيه كور متركبة، وتاج مخروط فوق، 600 x 75 x 655 mm.",
+  "source": "Procedural (this library, tools/procedural/classic_family.py, mirror_convex)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/decor/MIR/MIR-CNV-ENG-060/MIR-CNV-ENG-060.blend",
+   "glb": "library/decor/MIR/MIR-CNV-ENG-060/MIR-CNV-ENG-060.glb",
+   "web_glb": "library/decor/MIR/MIR-CNV-ENG-060/MIR-CNV-ENG-060_web.glb",
+   "plan_svg": "library/decor/MIR/MIR-CNV-ENG-060/MIR-CNV-ENG-060_plan.svg",
+   "ifc": "library/decor/MIR/MIR-CNV-ENG-060/MIR-CNV-ENG-060.ifc",
+   "thumb": "library/decor/MIR/MIR-CNV-ENG-060/MIR-CNV-ENG-060_thumb.png",
+   "textures": "library/decor/MIR/MIR-CNV-ENG-060/textures/"
+  },
+  "web_glb_bytes": 714488,
+  "tris_full": 10624,
+  "tris_web": 10624,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Convex mirror with ebonised slip, gilt cove and balls reads as a Regency convex mirror; the glass dome reflects plainly in a studio render.",
+  "status": "approved",
+  "finish": {
+   "frame": {
+    "material": "MAT-MET-GLF-001",
+    "type": "metal",
+    "name_en": "Gilded gold leaf, burnished",
+    "name_ar": "تذهيب بورق الدهب، ملمّع",
+    "colour_hex": "#d5ab5d",
+    "colour_family": "gold",
+    "colour_ar": "دهبي / نحاسي",
+    "colour_source": "from the material"
+   },
+   "slip": {
+    "material": "MAT-PNT-GBK-001",
+    "type": "paint",
+    "name_en": "Black high-gloss lacquer (piano finish)",
+    "name_ar": "طلاء لاكيه أسود لامع جدًا (تشطيب بيانو)",
+    "colour_hex": "#101010",
+    "colour_family": "black",
+    "colour_ar": "أسود",
+    "colour_source": "from the material"
+   },
+   "mirror": {
+    "material": "MAT-GLS-MIR-001",
+    "type": "glass",
+    "name_en": "Mirror glass",
+    "name_ar": "زجاج مرآة",
+    "colour_hex": "#e8eae9",
+    "colour_family": "silver",
+    "colour_ar": "فضي / كروم",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "gold",
+   "black",
+   "silver"
+  ],
+  "colour_options": [
+   "gold",
+   "black",
+   "silver"
+  ],
+  "material_types": [
+   "metal",
+   "paint",
+   "glass"
+  ]
+ },
+ {
+  "code": "ARM-SHL-DCO-080",
+  "type": "armchair",
+  "section": "furniture",
+  "form_family": "DCO",
+  "name_en": "Art Deco shell chair, emerald velvet channels, brass plinth",
+  "name_ar": "كرسي صدفة آرت ديكو، مخمل زمردي بقنوات، قاعدة نحاس",
+  "styles": [
+   "modern_classic",
+   "modern"
+  ],
+  "rooms": [
+   "living",
+   "majlis",
+   "master_bedroom",
+   "home_office"
+  ],
+  "width_m": 0.976,
+  "depth_m": 0.725,
+  "height_m": 0.802,
+  "seat_height_m": 0.44,
+  "seats": 1,
+  "clearance_m": {
+   "front": 0.6,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "fabric": [
+    "MAT-FAB-EMR-084",
+    "MAT-FAB-NVY-084",
+    "MAT-FAB-BRG-084",
+    "MAT-FAB-PWB-084",
+    "MAT-FAB-CHP-084"
+   ],
+   "cushion": [
+    "MAT-FAB-EMR-084",
+    "MAT-FAB-NVY-084",
+    "MAT-FAB-BRG-084",
+    "MAT-FAB-PWB-084",
+    "MAT-FAB-CHP-084"
+   ],
+   "metal": [
+    "MAT-MET-BRS-007",
+    "MAT-MET-NKL-001"
+   ]
+  },
+  "default_materials": {
+   "fabric": "MAT-FAB-EMR-084",
+   "cushion": "MAT-FAB-EMR-084",
+   "metal": "MAT-MET-BRS-007"
+  },
+  "price_tier": "premium",
+  "price_sar": 6200,
+  "price_estimated": true,
+  "spec_en": "Fan back of nine padded channels radiating like a scallop shell, upholstered base with welted seat cushion, stepped round brass plinth, emerald velvet-look cover, (size to follow).",
+  "spec_ar": "ضهر مروحة من تسع قنوات منجدة طالعة زي الصدفة، وقاعدة منجدة بخدادة بالبايبينج، على قاعدة مدورة نحاس متدرجة، مخمل زمردي، (size to follow).",
+  "source": "Procedural (this library, tools/procedural/classic_family.py, chair_shell_deco)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/furniture/ARM/ARM-SHL-DCO-080/ARM-SHL-DCO-080.blend",
+   "glb": "library/furniture/ARM/ARM-SHL-DCO-080/ARM-SHL-DCO-080.glb",
+   "web_glb": "library/furniture/ARM/ARM-SHL-DCO-080/ARM-SHL-DCO-080_web.glb",
+   "plan_svg": "library/furniture/ARM/ARM-SHL-DCO-080/ARM-SHL-DCO-080_plan.svg",
+   "ifc": "library/furniture/ARM/ARM-SHL-DCO-080/ARM-SHL-DCO-080.ifc",
+   "thumb": "library/furniture/ARM/ARM-SHL-DCO-080/ARM-SHL-DCO-080_thumb.png",
+   "textures": "library/furniture/ARM/ARM-SHL-DCO-080/textures/"
+  },
+  "web_glb_bytes": 626724,
+  "tris_full": 35784,
+  "tris_web": 35784,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Emerald shell chair with nine padded channels on a brass plinth reads as an Art Deco scallop chair.",
+  "status": "approved",
+  "finish": {
+   "fabric": {
+    "material": "MAT-FAB-EMR-084",
+    "type": "fabric",
+    "name_en": "Velvet-look microfibre upholstery, emerald",
+    "name_ar": "قماش تنجيد ميكروفايبر بمظهر المخمل، أخضر زمردي",
+    "colour_hex": "#225142",
+    "colour_family": "green",
+    "colour_ar": "أخضر",
+    "colour_source": "from the material"
+   },
+   "cushion": {
+    "material": "MAT-FAB-EMR-084",
+    "type": "fabric",
+    "name_en": "Velvet-look microfibre upholstery, emerald",
+    "name_ar": "قماش تنجيد ميكروفايبر بمظهر المخمل، أخضر زمردي",
+    "colour_hex": "#225142",
+    "colour_family": "green",
+    "colour_ar": "أخضر",
+    "colour_source": "from the material"
+   },
+   "metal": {
+    "material": "MAT-MET-BRS-007",
+    "type": "metal",
+    "name_en": "Aged brass, satin finish",
+    "name_ar": "نحاس أصفر معتّق بلمسة ساتان",
+    "colour_hex": "#b99258",
+    "colour_family": "gold",
+    "colour_ar": "دهبي / نحاسي",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "green",
+   "gold"
+  ],
+  "colour_options": [
+   "green",
+   "blue",
+   "red",
+   "beige",
+   "gold",
+   "silver"
+  ],
+  "material_types": [
+   "fabric",
+   "metal"
+  ]
+ },
+ {
+  "code": "SBD-FAN-DCO-180",
+  "type": "sideboard",
+  "section": "furniture",
+  "form_family": "DCO",
+  "name_en": "Art Deco sideboard, piano black with brass sunray inlay, 180 cm",
+  "name_ar": "بوفيه آرت ديكو، أسود بيانو بتطعيم نحاس شمسي، 180 سم",
+  "styles": [
+   "modern_classic",
+   "modern"
+  ],
+  "rooms": [
+   "dining",
+   "living",
+   "majlis"
+  ],
+  "width_m": 1.824,
+  "depth_m": 0.512,
+  "height_m": 0.8,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.7,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "body": [
+    "MAT-PNT-GBK-001",
+    "MAT-WOD-WAL-066",
+    "MAT-WOD-MAH-066"
+   ],
+   "door": [
+    "MAT-PNT-GBK-001",
+    "MAT-WOD-WAL-066",
+    "MAT-WOD-MAH-066"
+   ],
+   "metal": [
+    "MAT-MET-BRS-007",
+    "MAT-MET-NKL-001"
+   ],
+   "top": [
+    "MAT-PNT-GBK-001",
+    "MAT-STN-BLK-016",
+    "MAT-WOD-WAL-066"
+   ]
+  },
+  "default_materials": {
+   "body": "MAT-PNT-GBK-001",
+   "door": "MAT-PNT-GBK-001",
+   "metal": "MAT-MET-BRS-007",
+   "top": "MAT-PNT-GBK-001"
+  },
+  "price_tier": "luxury",
+  "price_sar": 9800,
+  "price_estimated": true,
+  "spec_en": "Quarter-round ends, four flush doors with slim vertical brass pulls, inlaid brass sunray fan across the centre doors, stepped recessed brass plinth, high-gloss piano lacquer, (size to follow).",
+  "spec_ar": "أطراف ربع دايرة، وأربع ضلف مستوية بمقابض نحاس رفيعة، وتطعيم نحاس على شكل شمس على الضلفتين اللي في النص، وقاعدة نحاس داخلة متدرجة، لاكيه بيانو لامع، (size to follow).",
+  "source": "Procedural (this library, tools/procedural/classic_family.py, sideboard_deco)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/furniture/SBD/SBD-FAN-DCO-180/SBD-FAN-DCO-180.blend",
+   "glb": "library/furniture/SBD/SBD-FAN-DCO-180/SBD-FAN-DCO-180.glb",
+   "web_glb": "library/furniture/SBD/SBD-FAN-DCO-180/SBD-FAN-DCO-180_web.glb",
+   "plan_svg": "library/furniture/SBD/SBD-FAN-DCO-180/SBD-FAN-DCO-180_plan.svg",
+   "ifc": "library/furniture/SBD/SBD-FAN-DCO-180/SBD-FAN-DCO-180.ifc",
+   "thumb": "library/furniture/SBD/SBD-FAN-DCO-180/SBD-FAN-DCO-180_thumb.png",
+   "textures": "library/furniture/SBD/SBD-FAN-DCO-180/textures/"
+  },
+  "web_glb_bytes": 491936,
+  "tris_full": 4856,
+  "tris_web": 4856,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Piano-black sideboard with brass sunray inlay and stepped brass plinth reads correctly.",
+  "status": "approved",
+  "finish": {
+   "body": {
+    "material": "MAT-PNT-GBK-001",
+    "type": "paint",
+    "name_en": "Black high-gloss lacquer (piano finish)",
+    "name_ar": "طلاء لاكيه أسود لامع جدًا (تشطيب بيانو)",
+    "colour_hex": "#101010",
+    "colour_family": "black",
+    "colour_ar": "أسود",
+    "colour_source": "from the material"
+   },
+   "door": {
+    "material": "MAT-PNT-GBK-001",
+    "type": "paint",
+    "name_en": "Black high-gloss lacquer (piano finish)",
+    "name_ar": "طلاء لاكيه أسود لامع جدًا (تشطيب بيانو)",
+    "colour_hex": "#101010",
+    "colour_family": "black",
+    "colour_ar": "أسود",
+    "colour_source": "from the material"
+   },
+   "metal": {
+    "material": "MAT-MET-BRS-007",
+    "type": "metal",
+    "name_en": "Aged brass, satin finish",
+    "name_ar": "نحاس أصفر معتّق بلمسة ساتان",
+    "colour_hex": "#b99258",
+    "colour_family": "gold",
+    "colour_ar": "دهبي / نحاسي",
+    "colour_source": "from the material"
+   },
+   "top": {
+    "material": "MAT-PNT-GBK-001",
+    "type": "paint",
+    "name_en": "Black high-gloss lacquer (piano finish)",
+    "name_ar": "طلاء لاكيه أسود لامع جدًا (تشطيب بيانو)",
+    "colour_hex": "#101010",
+    "colour_family": "black",
+    "colour_ar": "أسود",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "black",
+   "gold"
+  ],
+  "colour_options": [
+   "black",
+   "brown",
+   "gold",
+   "silver"
+  ],
+  "material_types": [
+   "paint",
+   "metal"
+  ]
+ },
+ {
+  "code": "CTB-DRM-DCO-100",
+  "type": "coffee_table",
+  "section": "furniture",
+  "form_family": "DCO",
+  "name_en": "Art Deco cocktail table, piano black and reeded brass, 100 cm",
+  "name_ar": "ترابيزة وسط آرت ديكو، أسود بيانو ونحاس محزز، 100 سم",
+  "styles": [
+   "modern_classic",
+   "modern"
+  ],
+  "rooms": [
+   "living",
+   "majlis"
+  ],
+  "width_m": 1.008,
+  "depth_m": 1.008,
+  "height_m": 0.402,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.5,
+   "back": 0.5,
+   "left": 0.5,
+   "right": 0.5
+  },
+  "parts": {
+   "top": [
+    "MAT-PNT-GBK-001",
+    "MAT-STN-BLK-016",
+    "MAT-WOD-WAL-066"
+   ],
+   "body": [
+    "MAT-PNT-GBK-001",
+    "MAT-WOD-WAL-066"
+   ],
+   "metal": [
+    "MAT-MET-BRS-007",
+    "MAT-MET-NKL-001"
+   ]
+  },
+  "default_materials": {
+   "top": "MAT-PNT-GBK-001",
+   "body": "MAT-PNT-GBK-001",
+   "metal": "MAT-MET-BRS-007"
+  },
+  "price_tier": "premium",
+  "price_sar": 5600,
+  "price_estimated": true,
+  "spec_en": "Round lacquered top with a brass edge band, recessed drum dressed with vertical brass reeds, stepped round plinth, (size to follow).",
+  "spec_ar": "سطح مدور لاكيه بشريط نحاس على الحافة، وأسطوانة داخلة عليها عيدان نحاس رأسية، وقاعدة مدورة متدرجة، (size to follow).",
+  "source": "Procedural (this library, tools/procedural/classic_family.py, coffee_deco)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/furniture/CTB/CTB-DRM-DCO-100/CTB-DRM-DCO-100.blend",
+   "glb": "library/furniture/CTB/CTB-DRM-DCO-100/CTB-DRM-DCO-100.glb",
+   "web_glb": "library/furniture/CTB/CTB-DRM-DCO-100/CTB-DRM-DCO-100_web.glb",
+   "plan_svg": "library/furniture/CTB/CTB-DRM-DCO-100/CTB-DRM-DCO-100_plan.svg",
+   "ifc": "library/furniture/CTB/CTB-DRM-DCO-100/CTB-DRM-DCO-100.ifc",
+   "thumb": "library/furniture/CTB/CTB-DRM-DCO-100/CTB-DRM-DCO-100_thumb.png",
+   "textures": "library/furniture/CTB/CTB-DRM-DCO-100/textures/"
+  },
+  "web_glb_bytes": 703876,
+  "tris_full": 10928,
+  "tris_web": 10928,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Lacquered drum cocktail table with brass reeds reads correctly.",
+  "status": "approved",
+  "finish": {
+   "top": {
+    "material": "MAT-PNT-GBK-001",
+    "type": "paint",
+    "name_en": "Black high-gloss lacquer (piano finish)",
+    "name_ar": "طلاء لاكيه أسود لامع جدًا (تشطيب بيانو)",
+    "colour_hex": "#101010",
+    "colour_family": "black",
+    "colour_ar": "أسود",
+    "colour_source": "from the material"
+   },
+   "body": {
+    "material": "MAT-PNT-GBK-001",
+    "type": "paint",
+    "name_en": "Black high-gloss lacquer (piano finish)",
+    "name_ar": "طلاء لاكيه أسود لامع جدًا (تشطيب بيانو)",
+    "colour_hex": "#101010",
+    "colour_family": "black",
+    "colour_ar": "أسود",
+    "colour_source": "from the material"
+   },
+   "metal": {
+    "material": "MAT-MET-BRS-007",
+    "type": "metal",
+    "name_en": "Aged brass, satin finish",
+    "name_ar": "نحاس أصفر معتّق بلمسة ساتان",
+    "colour_hex": "#b99258",
+    "colour_family": "gold",
+    "colour_ar": "دهبي / نحاسي",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "black",
+   "gold"
+  ],
+  "colour_options": [
+   "black",
+   "brown",
+   "gold",
+   "silver"
+  ],
+  "material_types": [
+   "paint",
+   "metal"
+  ]
+ },
+ {
+  "code": "PND-TRD-DCO-052",
+  "type": "pendant",
+  "section": "lighting",
+  "form_family": "DCO",
+  "name_en": "Art Deco tiered pendant, opal glass and brass, 52 cm",
+  "name_ar": "دلاية آرت ديكو متدرجة، زجاج أوبال ونحاس، 52 سم",
+  "styles": [
+   "modern_classic",
+   "modern"
+  ],
+  "rooms": [
+   "dining",
+   "living",
+   "entrance",
+   "majlis",
+   "master_bedroom",
+   "home_office"
+  ],
+  "width_m": 0.532,
+  "depth_m": 0.532,
+  "height_m": 0.92,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.0,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "glass": [
+    "MAT-GLS-OPL-001"
+   ],
+   "metal": [
+    "MAT-MET-BRS-007",
+    "MAT-MET-NKL-001"
+   ],
+   "bulb": [
+    "MAT-LGT-BLB-001"
+   ]
+  },
+  "default_materials": {
+   "glass": "MAT-GLS-OPL-001",
+   "metal": "MAT-MET-BRS-007",
+   "bulb": "MAT-LGT-BLB-001"
+  },
+  "price_tier": "premium",
+  "price_sar": 3200,
+  "price_estimated": true,
+  "spec_en": "Three stepped opal-glass tiers held by brass bands and spokes over a stepped glass bowl, central stem and ceiling canopy, 3 x E27, (size to follow) with 550 mm drop.",
+  "spec_ar": "تلات أدوار زجاج أوبال متدرجة ماسكاها أشرطة ودعامات نحاس فوق طاسة زجاج متدرجة، وعمود في النص وكاب سقف، 3 × E27، (size to follow) مع 550 مم تدلي.",
+  "source": "Procedural (this library, tools/procedural/classic_family.py, pendant_tiered_deco)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/lighting/PND/PND-TRD-DCO-052/PND-TRD-DCO-052.blend",
+   "glb": "library/lighting/PND/PND-TRD-DCO-052/PND-TRD-DCO-052.glb",
+   "web_glb": "library/lighting/PND/PND-TRD-DCO-052/PND-TRD-DCO-052_web.glb",
+   "plan_svg": "library/lighting/PND/PND-TRD-DCO-052/PND-TRD-DCO-052_plan.svg",
+   "ifc": "library/lighting/PND/PND-TRD-DCO-052/PND-TRD-DCO-052.ifc",
+   "thumb": "library/lighting/PND/PND-TRD-DCO-052/PND-TRD-DCO-052_thumb.png",
+   "textures": "library/lighting/PND/PND-TRD-DCO-052/textures/"
+  },
+  "web_glb_bytes": 309656,
+  "tris_full": 24908,
+  "tris_web": 24908,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Tiered opal-glass and brass pendant reads correctly.",
+  "status": "approved",
+  "finish": {
+   "glass": {
+    "material": "MAT-GLS-OPL-001",
+    "type": "glass",
+    "name_en": "Opal (frosted white) glass",
+    "name_ar": "زجاج أوبال أبيض مصنفر",
+    "colour_hex": "#ebeae5",
+    "colour_family": "white",
+    "colour_ar": "أبيض",
+    "colour_source": "from the material"
+   },
+   "metal": {
+    "material": "MAT-MET-BRS-007",
+    "type": "metal",
+    "name_en": "Aged brass, satin finish",
+    "name_ar": "نحاس أصفر معتّق بلمسة ساتان",
+    "colour_hex": "#b99258",
+    "colour_family": "gold",
+    "colour_ar": "دهبي / نحاسي",
+    "colour_source": "from the material"
+   },
+   "bulb": {
+    "material": "MAT-LGT-BLB-001",
+    "type": "light",
+    "name_en": "Lamp bulb, warm white (2700 K)",
+    "name_ar": "مصباح أبيض دافئ 2700 كلفن",
+    "colour_hex": "#fee2b2",
+    "colour_family": "white",
+    "colour_ar": "أبيض",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "white",
+   "gold"
+  ],
+  "colour_options": [
+   "white",
+   "gold",
+   "silver"
+  ],
+  "material_types": [
+   "glass",
+   "metal",
+   "light"
+  ]
+ },
+ {
+  "code": "MIR-FAN-DCO-090",
+  "type": "mirror",
+  "section": "decor",
+  "form_family": "DCO",
+  "name_en": "Art Deco fan mirror, bevelled segments and brass fillets",
+  "name_ar": "مراية مروحة آرت ديكو، قطع مشطوفة وفواصل نحاس",
+  "styles": [
+   "modern_classic",
+   "modern"
+  ],
+  "rooms": [
+   "entrance",
+   "living",
+   "dining",
+   "master_bedroom",
+   "majlis"
+  ],
+  "width_m": 0.9,
+  "depth_m": 0.034,
+  "height_m": 1.15,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.0,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "mirror": [
+    "MAT-GLS-MIR-001"
+   ],
+   "metal": [
+    "MAT-MET-BRS-007",
+    "MAT-MET-NKL-001"
+   ],
+   "wood": [
+    "MAT-PNT-GBK-001",
+    "MAT-WOD-MAH-066"
+   ]
+  },
+  "default_materials": {
+   "mirror": "MAT-GLS-MIR-001",
+   "metal": "MAT-MET-BRS-007",
+   "wood": "MAT-PNT-GBK-001"
+  },
+  "price_tier": "premium",
+  "price_sar": 3800,
+  "price_estimated": true,
+  "spec_en": "Round-topped centre mirror ringed by bevelled mirror segments, sunray in the arch and panels at the sides, divided by slim brass fillets on a lacquered backing, (size to follow).",
+  "spec_ar": "مراية في النص راسها مدور حواليها قطع مراية مشطوفة، شكل شمس في القوس وألواح على الجناب، مفصولين بفواصل نحاس رفيعة على ضهر لاكيه، (size to follow).",
+  "source": "Procedural (this library, tools/procedural/classic_family.py, mirror_fan_deco)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/decor/MIR/MIR-FAN-DCO-090/MIR-FAN-DCO-090.blend",
+   "glb": "library/decor/MIR/MIR-FAN-DCO-090/MIR-FAN-DCO-090.glb",
+   "web_glb": "library/decor/MIR/MIR-FAN-DCO-090/MIR-FAN-DCO-090_web.glb",
+   "plan_svg": "library/decor/MIR/MIR-FAN-DCO-090/MIR-FAN-DCO-090_plan.svg",
+   "ifc": "library/decor/MIR/MIR-FAN-DCO-090/MIR-FAN-DCO-090.ifc",
+   "thumb": "library/decor/MIR/MIR-FAN-DCO-090/MIR-FAN-DCO-090_thumb.png",
+   "textures": "library/decor/MIR/MIR-FAN-DCO-090/textures/"
+  },
+  "web_glb_bytes": 666072,
+  "tris_full": 8042,
+  "tris_web": 8042,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Arched mirror with bevelled sunray segments and brass fillets reads correctly at room scale; in a studio render the segments are subtle.",
+  "status": "approved",
+  "finish": {
+   "mirror": {
+    "material": "MAT-GLS-MIR-001",
+    "type": "glass",
+    "name_en": "Mirror glass",
+    "name_ar": "زجاج مرآة",
+    "colour_hex": "#e8eae9",
+    "colour_family": "silver",
+    "colour_ar": "فضي / كروم",
+    "colour_source": "from the material"
+   },
+   "metal": {
+    "material": "MAT-MET-BRS-007",
+    "type": "metal",
+    "name_en": "Aged brass, satin finish",
+    "name_ar": "نحاس أصفر معتّق بلمسة ساتان",
+    "colour_hex": "#b99258",
+    "colour_family": "gold",
+    "colour_ar": "دهبي / نحاسي",
+    "colour_source": "from the material"
+   },
+   "wood": {
+    "material": "MAT-PNT-GBK-001",
+    "type": "paint",
+    "name_en": "Black high-gloss lacquer (piano finish)",
+    "name_ar": "طلاء لاكيه أسود لامع جدًا (تشطيب بيانو)",
+    "colour_hex": "#101010",
+    "colour_family": "black",
+    "colour_ar": "أسود",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "silver",
+   "gold",
+   "black"
+  ],
+  "colour_options": [
+   "silver",
+   "gold",
+   "black",
+   "brown"
+  ],
+  "material_types": [
+   "glass",
+   "metal",
+   "paint"
+  ]
+ },
+ {
+  "code": "RUG-DCO-DCO-200",
+  "type": "rug",
+  "section": "textiles",
+  "form_family": "DCO",
+  "name_en": "Art Deco rug, navy with gold fans, 200 x 300",
+  "name_ar": "سجادة آرت ديكو، كحلي بمراوح دهبي، 200 × 300",
+  "styles": [
+   "modern_classic",
+   "modern"
+  ],
+  "rooms": [
+   "living",
+   "majlis",
+   "master_bedroom",
+   "dining",
+   "entrance",
+   "home_office"
+  ],
+  "width_m": 2.0,
+  "depth_m": 3.0,
+  "height_m": 0.012,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.0,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "fabric": [
+    "MAT-TEX-DCO-001"
+   ]
+  },
+  "default_materials": {
+   "fabric": "MAT-TEX-DCO-001"
+  },
+  "price_tier": "premium",
+  "price_sar": 4200,
+  "price_estimated": true,
+  "spec_en": "Hand-tufted wool rug: navy field, gold corner fans and a stepped central diamond in gold and ivory; original pattern, (size to follow).",
+  "spec_ar": "سجادة صوف تافتد يدوي: أرضية كحلي، ومراوح دهبي في الأركان، ومعين متدرج في النص دهبي وعاجي؛ تصميم أصلي، (size to follow).",
+  "source": "Procedural (this library, tools/procedural/bedroom.py, rug_plain)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/textiles/RUG/RUG-DCO-DCO-200/RUG-DCO-DCO-200.blend",
+   "glb": "library/textiles/RUG/RUG-DCO-DCO-200/RUG-DCO-DCO-200.glb",
+   "web_glb": "library/textiles/RUG/RUG-DCO-DCO-200/RUG-DCO-DCO-200_web.glb",
+   "plan_svg": "library/textiles/RUG/RUG-DCO-DCO-200/RUG-DCO-DCO-200_plan.svg",
+   "ifc": "library/textiles/RUG/RUG-DCO-DCO-200/RUG-DCO-DCO-200.ifc",
+   "thumb": "library/textiles/RUG/RUG-DCO-DCO-200/RUG-DCO-DCO-200_thumb.png",
+   "textures": "library/textiles/RUG/RUG-DCO-DCO-200/textures/"
+  },
+  "web_glb_bytes": 125528,
+  "tris_full": 188,
+  "tris_web": 188,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Navy and gold Deco rug reads correctly.",
+  "status": "approved",
+  "finish": {
+   "fabric": {
+    "material": "MAT-TEX-DCO-001",
+    "type": "textile",
+    "name_en": "Art Deco rug design, navy and gold (2.0 x 3.0 m)",
+    "name_ar": "تصميم سجادة آرت ديكو، كحلي ودهبي (2.0 × 3.0 م)",
+    "colour_hex": "#323742",
+    "colour_family": "blue",
+    "colour_ar": "أزرق",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "blue"
+  ],
+  "colour_options": [
+   "blue"
+  ],
+  "material_types": [
+   "textile"
+  ]
+ },
+ {
+  "code": "CNS-WHP-NVO-120",
+  "type": "console",
+  "section": "furniture",
+  "form_family": "NVO",
+  "name_en": "Art Nouveau console, walnut whiplash stems, 120 cm",
+  "name_ar": "كونسول آرت نوفو، سيقان جوز متموجة، 120 سم",
+  "styles": [
+   "modern_classic"
+  ],
+  "rooms": [
+   "entrance",
+   "living",
+   "majlis",
+   "dining"
+  ],
+  "width_m": 1.2,
+  "depth_m": 0.406,
+  "height_m": 0.801,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.6,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "top": [
+    "MAT-WOD-WAL-066",
+    "MAT-WOD-MAH-066",
+    "MAT-STN-MRB-014"
+   ],
+   "wood": [
+    "MAT-WOD-WAL-066",
+    "MAT-WOD-MAH-066"
+   ]
+  },
+  "default_materials": {
+   "top": "MAT-WOD-WAL-066",
+   "wood": "MAT-WOD-WAL-066"
+  },
+  "price_tier": "premium",
+  "price_sar": 6400,
+  "price_estimated": true,
+  "spec_en": "Top with an undulating front edge on two end frames of twin whiplash stems that swell into the top and root into the floor, undulating apron, low pill-shaped shelf, solid walnut, (size to follow).",
+  "spec_ar": "سطح بحافة قدام متموجة على إطارين كل واحد ساقين متموجين بيتخنوا ناحية السطح وبيتفرعوا على الأرض، وحزام متموج، ورف واطي بيضاوي، جوز مصمت، (size to follow).",
+  "source": "Procedural (this library, tools/procedural/classic_family.py, console_whiplash)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/furniture/CNS/CNS-WHP-NVO-120/CNS-WHP-NVO-120.blend",
+   "glb": "library/furniture/CNS/CNS-WHP-NVO-120/CNS-WHP-NVO-120.glb",
+   "web_glb": "library/furniture/CNS/CNS-WHP-NVO-120/CNS-WHP-NVO-120_web.glb",
+   "plan_svg": "library/furniture/CNS/CNS-WHP-NVO-120/CNS-WHP-NVO-120_plan.svg",
+   "ifc": "library/furniture/CNS/CNS-WHP-NVO-120/CNS-WHP-NVO-120.ifc",
+   "thumb": "library/furniture/CNS/CNS-WHP-NVO-120/CNS-WHP-NVO-120_thumb.png",
+   "textures": "library/furniture/CNS/CNS-WHP-NVO-120/textures/"
+  },
+  "web_glb_bytes": 694196,
+  "tris_full": 10332,
+  "tris_web": 10332,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Walnut console with whiplash stems, undulating apron and pill shelf reads as Art Nouveau.",
+  "status": "approved",
+  "finish": {
+   "top": {
+    "material": "MAT-WOD-WAL-066",
+    "type": "wood",
+    "name_en": "Walnut, satin lacquer",
+    "name_ar": "خشب الجوز بورنيش ساتان",
+    "colour_hex": "#593413",
+    "colour_family": "brown",
+    "colour_ar": "بني",
+    "colour_source": "from the material"
+   },
+   "wood": {
+    "material": "MAT-WOD-WAL-066",
+    "type": "wood",
+    "name_en": "Walnut, satin lacquer",
+    "name_ar": "خشب الجوز بورنيش ساتان",
+    "colour_hex": "#593413",
+    "colour_family": "brown",
+    "colour_ar": "بني",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "brown"
+  ],
+  "colour_options": [
+   "brown",
+   "beige"
+  ],
+  "material_types": [
+   "wood"
+  ]
+ },
+ {
+  "code": "TLP-STG-NVO-040",
+  "type": "table_lamp",
+  "section": "lighting",
+  "form_family": "NVO",
+  "name_en": "Leaded stained-glass dome lamp, bronze base",
+  "name_ar": "أباجورة قبة زجاج معشق، قاعدة برونز",
+  "styles": [
+   "modern_classic",
+   "bohemian"
+  ],
+  "rooms": [
+   "living",
+   "majlis",
+   "home_office",
+   "master_bedroom",
+   "entrance"
+  ],
+  "width_m": 0.408,
+  "depth_m": 0.408,
+  "height_m": 0.612,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.0,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "shade": [
+    "MAT-GLS-STN-001"
+   ],
+   "metal": [
+    "MAT-MET-BBZ-001",
+    "MAT-MET-BRS-007"
+   ],
+   "bulb": [
+    "MAT-LGT-BLB-001"
+   ]
+  },
+  "default_materials": {
+   "shade": "MAT-GLS-STN-001",
+   "metal": "MAT-MET-BBZ-001",
+   "bulb": "MAT-LGT-BLB-001"
+  },
+  "price_tier": "premium",
+  "price_sar": 2600,
+  "price_estimated": true,
+  "spec_en": "Dome shade of amber and green glass panes divided by lead cames (ribs and rings), bronze-finish base with a swelling stem and domed foot, 2 x E14, (size to follow).",
+  "spec_ar": "شيد قبة من زجاج كهرماني وأخضر مقسوم بشرايح رصاص، وقاعدة برونز بساق منتفخة ورجل مقببة، 2 × E14، (size to follow).",
+  "source": "Procedural (this library, tools/procedural/classic_family.py, lamp_stained_dome)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/lighting/TLP/TLP-STG-NVO-040/TLP-STG-NVO-040.blend",
+   "glb": "library/lighting/TLP/TLP-STG-NVO-040/TLP-STG-NVO-040.glb",
+   "web_glb": "library/lighting/TLP/TLP-STG-NVO-040/TLP-STG-NVO-040_web.glb",
+   "plan_svg": "library/lighting/TLP/TLP-STG-NVO-040/TLP-STG-NVO-040_plan.svg",
+   "ifc": "library/lighting/TLP/TLP-STG-NVO-040/TLP-STG-NVO-040.ifc",
+   "thumb": "library/lighting/TLP/TLP-STG-NVO-040/TLP-STG-NVO-040_thumb.png",
+   "textures": "library/lighting/TLP/TLP-STG-NVO-040/textures/"
+  },
+  "web_glb_bytes": 841076,
+  "tris_full": 21216,
+  "tris_web": 21216,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Leaded stained-glass dome lamp on a bronze base reads correctly.",
+  "status": "approved",
+  "finish": {
+   "shade": {
+    "material": "MAT-GLS-STN-001",
+    "type": "glass",
+    "name_en": "Leaded stained glass, amber and green",
+    "name_ar": "زجاج معشق بالرصاص، كهرماني وأخضر",
+    "colour_hex": "#8b7c45",
+    "colour_family": "orange",
+    "colour_ar": "برتقالي / تراكوتا",
+    "colour_source": "from the material"
+   },
+   "metal": {
+    "material": "MAT-MET-BBZ-001",
+    "type": "metal",
+    "name_en": "Brushed bronze (fittings finish)",
+    "name_ar": "برونز مصنفر (تشطيب أدوات)",
+    "colour_hex": "#77614a",
+    "colour_family": "gold",
+    "colour_ar": "دهبي / نحاسي",
+    "colour_source": "from the material"
+   },
+   "bulb": {
+    "material": "MAT-LGT-BLB-001",
+    "type": "light",
+    "name_en": "Lamp bulb, warm white (2700 K)",
+    "name_ar": "مصباح أبيض دافئ 2700 كلفن",
+    "colour_hex": "#fee2b2",
+    "colour_family": "white",
+    "colour_ar": "أبيض",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "orange",
+   "gold",
+   "white"
+  ],
+  "colour_options": [
+   "orange",
+   "gold",
+   "white"
+  ],
+  "material_types": [
+   "glass",
+   "metal",
+   "light"
+  ]
+ },
+ {
+  "code": "MIR-ORG-NVO-070",
+  "type": "mirror",
+  "section": "decor",
+  "form_family": "NVO",
+  "name_en": "Art Nouveau mirror, organic carved walnut frame",
+  "name_ar": "مراية آرت نوفو، إطار جوز محفور عضوي",
+  "styles": [
+   "modern_classic",
+   "bohemian"
+  ],
+  "rooms": [
+   "entrance",
+   "living",
+   "master_bedroom",
+   "majlis",
+   "dining"
+  ],
+  "width_m": 0.674,
+  "depth_m": 0.045,
+  "height_m": 1.039,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.0,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "frame": [
+    "MAT-WOD-WAL-066",
+    "MAT-WOD-MAH-066",
+    "MAT-MET-GLF-001",
+    "MAT-MET-BBZ-001"
+   ],
+   "mirror": [
+    "MAT-GLS-MIR-001"
+   ]
+  },
+  "default_materials": {
+   "frame": "MAT-WOD-WAL-066",
+   "mirror": "MAT-GLS-MIR-001"
+  },
+  "price_tier": "mid",
+  "price_sar": 2200,
+  "price_estimated": true,
+  "spec_en": "Tall organic outline with a pointed crown flowing into swelling sides, softly carved frame with curling tendrils at the crown and base, (size to follow).",
+  "spec_ar": "شكل عضوي طويل براس مدببة نازلة على جوانب منتفخة، وإطار محفور ناعم بفروع ملفوفة فوق وتحت، (size to follow).",
+  "source": "Procedural (this library, tools/procedural/classic_family.py, mirror_organic)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/decor/MIR/MIR-ORG-NVO-070/MIR-ORG-NVO-070.blend",
+   "glb": "library/decor/MIR/MIR-ORG-NVO-070/MIR-ORG-NVO-070.glb",
+   "web_glb": "library/decor/MIR/MIR-ORG-NVO-070/MIR-ORG-NVO-070_web.glb",
+   "plan_svg": "library/decor/MIR/MIR-ORG-NVO-070/MIR-ORG-NVO-070_plan.svg",
+   "ifc": "library/decor/MIR/MIR-ORG-NVO-070/MIR-ORG-NVO-070.ifc",
+   "thumb": "library/decor/MIR/MIR-ORG-NVO-070/MIR-ORG-NVO-070_thumb.png",
+   "textures": "library/decor/MIR/MIR-ORG-NVO-070/textures/"
+  },
+  "web_glb_bytes": 355296,
+  "tris_full": 15884,
+  "tris_web": 15884,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Organic walnut mirror with carved leaves along the shoulders and base reads as Art Nouveau.",
+  "status": "approved",
+  "finish": {
+   "frame": {
+    "material": "MAT-WOD-WAL-066",
+    "type": "wood",
+    "name_en": "Walnut, satin lacquer",
+    "name_ar": "خشب الجوز بورنيش ساتان",
+    "colour_hex": "#593413",
+    "colour_family": "brown",
+    "colour_ar": "بني",
+    "colour_source": "from the material"
+   },
+   "mirror": {
+    "material": "MAT-GLS-MIR-001",
+    "type": "glass",
+    "name_en": "Mirror glass",
+    "name_ar": "زجاج مرآة",
+    "colour_hex": "#e8eae9",
+    "colour_family": "silver",
+    "colour_ar": "فضي / كروم",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "brown",
+   "silver"
+  ],
+  "colour_options": [
+   "brown",
+   "gold",
+   "silver"
+  ],
+  "material_types": [
+   "wood",
+   "glass"
+  ]
+ },
+ {
+  "code": "STB-COL-PMO-046",
+  "type": "side_table",
+  "section": "furniture",
+  "form_family": "PMO",
+  "name_en": "Postmodern column side table, blush and teal",
+  "name_ar": "ترابيزة جنب بوست مودرن عمود، بينك وتيل",
+  "styles": [
+   "modern",
+   "modern_classic"
+  ],
+  "rooms": [
+   "living",
+   "master_bedroom",
+   "entrance",
+   "majlis",
+   "home_office"
+  ],
+  "width_m": 0.46,
+  "depth_m": 0.46,
+  "height_m": 0.56,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.3,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "body": [
+    "MAT-PNT-BLS-001",
+    "MAT-PNT-YEL-001",
+    "MAT-PNT-DEG-001",
+    "MAT-PNT-WHT-001"
+   ],
+   "accent": [
+    "MAT-PNT-TEA-001",
+    "MAT-PNT-BLU-001",
+    "MAT-PNT-RED-001",
+    "MAT-PNT-GBK-001"
+   ],
+   "top": [
+    "MAT-STN-WHT-021",
+    "MAT-STN-MRB-014",
+    "MAT-STN-BLK-016"
+   ]
+  },
+  "default_materials": {
+   "body": "MAT-PNT-BLS-001",
+   "accent": "MAT-PNT-TEA-001",
+   "top": "MAT-STN-WHT-021"
+  },
+  "price_tier": "mid",
+  "price_sar": 1900,
+  "price_estimated": true,
+  "spec_en": "Fat painted column with a contrasting torus band and flared capital, stepped square base, round marble top; a playful classical quotation, (size to follow).",
+  "spec_ar": "عمود مدهون تخين بحلقة بلون مختلف وتاج مفتوح، وقاعدة مربعة متدرجة، وسطح رخام مدور؛ اقتباس كلاسيكي مرح، (size to follow).",
+  "source": "Procedural (this library, tools/procedural/classic_family.py, side_column_pomo)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/furniture/STB/STB-COL-PMO-046/STB-COL-PMO-046.blend",
+   "glb": "library/furniture/STB/STB-COL-PMO-046/STB-COL-PMO-046.glb",
+   "web_glb": "library/furniture/STB/STB-COL-PMO-046/STB-COL-PMO-046_web.glb",
+   "plan_svg": "library/furniture/STB/STB-COL-PMO-046/STB-COL-PMO-046_plan.svg",
+   "ifc": "library/furniture/STB/STB-COL-PMO-046/STB-COL-PMO-046.ifc",
+   "thumb": "library/furniture/STB/STB-COL-PMO-046/STB-COL-PMO-046_thumb.png",
+   "textures": "library/furniture/STB/STB-COL-PMO-046/textures/"
+  },
+  "web_glb_bytes": 805216,
+  "tris_full": 6352,
+  "tris_web": 6352,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Blush column table with teal torus and marble top reads as a postmodern piece.",
+  "status": "approved",
+  "finish": {
+   "body": {
+    "material": "MAT-PNT-BLS-001",
+    "type": "paint",
+    "name_en": "Dusty blush satin lacquer",
+    "name_ar": "طلاء لاكيه وردي هادئ نصف لامع",
+    "colour_hex": "#debeb2",
+    "colour_family": "pink",
+    "colour_ar": "وردي",
+    "colour_source": "from the material"
+   },
+   "accent": {
+    "material": "MAT-PNT-TEA-001",
+    "type": "paint",
+    "name_en": "Deep teal satin enamel",
+    "name_ar": "طلاء مينا أزرق مخضر داكن نصف لامع",
+    "colour_hex": "#2c585b",
+    "colour_family": "blue",
+    "colour_ar": "أزرق",
+    "colour_source": "from the material"
+   },
+   "top": {
+    "material": "MAT-STN-WHT-021",
+    "type": "stone",
+    "name_en": "White marble, polished",
+    "name_ar": "رخام أبيض مصقول",
+    "colour_hex": "#f4f2f0",
+    "colour_family": "white",
+    "colour_ar": "أبيض",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "pink",
+   "blue",
+   "white"
+  ],
+  "colour_options": [
+   "pink",
+   "yellow",
+   "blue",
+   "white",
+   "red",
+   "black",
+   "beige"
+  ],
+  "material_types": [
+   "paint",
+   "stone"
+  ]
+ },
+ {
+  "code": "DCH-ARC-PMO-056",
+  "type": "chair",
+  "section": "furniture",
+  "form_family": "PMO",
+  "name_en": "Postmodern arch chair, teal frame, blush back",
+  "name_ar": "كرسي بوست مودرن بقوس، إطار تيل، ضهر بينك",
+  "styles": [
+   "modern"
+  ],
+  "rooms": [
+   "dining",
+   "home_office",
+   "living"
+  ],
+  "width_m": 0.57,
+  "depth_m": 0.552,
+  "height_m": 0.925,
+  "seat_height_m": 0.47,
+  "seats": 1,
+  "clearance_m": {
+   "front": 0.5,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "frame": [
+    "MAT-PNT-TEA-001",
+    "MAT-PNT-BLU-001",
+    "MAT-PNT-GBK-001",
+    "MAT-PNT-WHT-001"
+   ],
+   "accent": [
+    "MAT-PNT-BLS-001",
+    "MAT-PNT-YEL-001",
+    "MAT-PNT-RED-001",
+    "MAT-PNT-WHT-001"
+   ],
+   "fabric": [
+    "MAT-FAB-EMR-084",
+    "MAT-FAB-BRG-084",
+    "MAT-FAB-CHP-084",
+    "MAT-FAB-NVY-084"
+   ]
+  },
+  "default_materials": {
+   "frame": "MAT-PNT-TEA-001",
+   "accent": "MAT-PNT-BLS-001",
+   "fabric": "MAT-FAB-CHP-084"
+  },
+  "price_tier": "mid",
+  "price_sar": 2200,
+  "price_estimated": true,
+  "spec_en": "Chunky lacquered frame of block legs, flat back panel cut with a large semicircular arch, ball finials, upholstered seat pad, (size to follow).",
+  "spec_ar": "إطار لاكيه تقيل برجول بلوك، وضهر مسطح مقصوص منه قوس نص دايرة كبير، وكور فوق، وقعدة منجدة، (size to follow).",
+  "source": "Procedural (this library, tools/procedural/classic_family.py, chair_arch_pomo)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/furniture/DCH/DCH-ARC-PMO-056/DCH-ARC-PMO-056.blend",
+   "glb": "library/furniture/DCH/DCH-ARC-PMO-056/DCH-ARC-PMO-056.glb",
+   "web_glb": "library/furniture/DCH/DCH-ARC-PMO-056/DCH-ARC-PMO-056_web.glb",
+   "plan_svg": "library/furniture/DCH/DCH-ARC-PMO-056/DCH-ARC-PMO-056_plan.svg",
+   "ifc": "library/furniture/DCH/DCH-ARC-PMO-056/DCH-ARC-PMO-056.ifc",
+   "thumb": "library/furniture/DCH/DCH-ARC-PMO-056/DCH-ARC-PMO-056_thumb.png",
+   "textures": "library/furniture/DCH/DCH-ARC-PMO-056/textures/"
+  },
+  "web_glb_bytes": 792636,
+  "tris_full": 19820,
+  "tris_web": 19820,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Teal and blush arch chair reads as a postmodern piece.",
+  "status": "approved",
+  "finish": {
+   "frame": {
+    "material": "MAT-PNT-TEA-001",
+    "type": "paint",
+    "name_en": "Deep teal satin enamel",
+    "name_ar": "طلاء مينا أزرق مخضر داكن نصف لامع",
+    "colour_hex": "#2c585b",
+    "colour_family": "blue",
+    "colour_ar": "أزرق",
+    "colour_source": "from the material"
+   },
+   "accent": {
+    "material": "MAT-PNT-BLS-001",
+    "type": "paint",
+    "name_en": "Dusty blush satin lacquer",
+    "name_ar": "طلاء لاكيه وردي هادئ نصف لامع",
+    "colour_hex": "#debeb2",
+    "colour_family": "pink",
+    "colour_ar": "وردي",
+    "colour_source": "from the material"
+   },
+   "fabric": {
+    "material": "MAT-FAB-CHP-084",
+    "type": "fabric",
+    "name_en": "Velvet-look microfibre upholstery, champagne",
+    "name_ar": "قماش تنجيد ميكروفايبر بمظهر المخمل، شمباني",
+    "colour_hex": "#c3af8d",
+    "colour_family": "beige",
+    "colour_ar": "بيج",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "blue",
+   "pink",
+   "beige"
+  ],
+  "colour_options": [
+   "blue",
+   "black",
+   "white",
+   "pink",
+   "yellow",
+   "red",
+   "green",
+   "beige"
+  ],
+  "material_types": [
+   "paint",
+   "fabric"
+  ]
+ },
+ {
+  "code": "BKC-GRD-NPL-120",
+  "type": "bookcase",
+  "section": "furniture",
+  "form_family": "NPL",
+  "name_en": "Primary-colour grid bookcase, black frame, 120 cm",
+  "name_ar": "مكتبة شبكة ألوان أساسية، إطار أسود، 120 سم",
+  "styles": [
+   "modern"
+  ],
+  "rooms": [
+   "children_bedroom",
+   "home_office",
+   "living"
+  ],
+  "width_m": 1.335,
+  "depth_m": 0.35,
+  "height_m": 1.6,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.6,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "frame": [
+    "MAT-PNT-BLK-001",
+    "MAT-PNT-GBK-001"
+   ],
+   "red": [
+    "MAT-PNT-RED-001"
+   ],
+   "yellow": [
+    "MAT-PNT-YEL-001"
+   ],
+   "blue": [
+    "MAT-PNT-BLU-001"
+   ],
+   "white": [
+    "MAT-PNT-WHT-001"
+   ]
+  },
+  "default_materials": {
+   "frame": "MAT-PNT-BLK-001",
+   "red": "MAT-PNT-RED-001",
+   "yellow": "MAT-PNT-YEL-001",
+   "blue": "MAT-PNT-BLU-001",
+   "white": "MAT-PNT-WHT-001"
+  },
+  "price_tier": "premium",
+  "price_sar": 4800,
+  "price_estimated": true,
+  "spec_en": "Asymmetric grid of matt-black slabs whose shelves overshoot the sides, cells closed by red, yellow, blue and white back panels and one blue door; an original neoplastic composition, wall-fixed, (size to follow).",
+  "spec_ar": "شبكة غير متماثلة من ألواح أسود مطفي والرفوف طالعة عن الجناب، وخانات مقفولة بضهر أحمر وأصفر وأزرق وأبيض وضلفة زرقا؛ تكوين أصلي، تتثبت في الحيطة، (size to follow).",
+  "source": "Procedural (this library, tools/procedural/classic_family.py, bookcase_destijl)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/furniture/BKC/BKC-GRD-NPL-120/BKC-GRD-NPL-120.blend",
+   "glb": "library/furniture/BKC/BKC-GRD-NPL-120/BKC-GRD-NPL-120.glb",
+   "web_glb": "library/furniture/BKC/BKC-GRD-NPL-120/BKC-GRD-NPL-120_web.glb",
+   "plan_svg": "library/furniture/BKC/BKC-GRD-NPL-120/BKC-GRD-NPL-120_plan.svg",
+   "ifc": "library/furniture/BKC/BKC-GRD-NPL-120/BKC-GRD-NPL-120.ifc",
+   "thumb": "library/furniture/BKC/BKC-GRD-NPL-120/BKC-GRD-NPL-120_thumb.png",
+   "textures": "library/furniture/BKC/BKC-GRD-NPL-120/textures/"
+  },
+  "web_glb_bytes": 254108,
+  "tris_full": 1772,
+  "tris_web": 1772,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Black grid bookcase with primary panels reads as a neoplastic piece.",
+  "status": "approved",
+  "finish": {
+   "frame": {
+    "material": "MAT-PNT-BLK-001",
+    "type": "metal",
+    "name_en": "Black matt powder coat",
+    "name_ar": "طلاء بودرة أسود مطفي",
+    "colour_hex": "#1e1e20",
+    "colour_family": "black",
+    "colour_ar": "أسود",
+    "colour_source": "from the material"
+   },
+   "red": {
+    "material": "MAT-PNT-RED-001",
+    "type": "paint",
+    "name_en": "Signal red satin lacquer",
+    "name_ar": "طلاء لاكيه أحمر ساتان",
+    "colour_hex": "#b0221e",
+    "colour_family": "red",
+    "colour_ar": "أحمر",
+    "colour_source": "from the material"
+   },
+   "yellow": {
+    "material": "MAT-PNT-YEL-001",
+    "type": "paint",
+    "name_en": "Primary yellow satin lacquer",
+    "name_ar": "طلاء لاكيه أصفر ساتان",
+    "colour_hex": "#e5b61d",
+    "colour_family": "yellow",
+    "colour_ar": "أصفر / مستردة",
+    "colour_source": "from the material"
+   },
+   "blue": {
+    "material": "MAT-PNT-BLU-001",
+    "type": "paint",
+    "name_en": "Primary blue satin lacquer",
+    "name_ar": "طلاء لاكيه أزرق ساتان",
+    "colour_hex": "#1c3d89",
+    "colour_family": "blue",
+    "colour_ar": "أزرق",
+    "colour_source": "from the material"
+   },
+   "white": {
+    "material": "MAT-PNT-WHT-001",
+    "type": "paint",
+    "name_en": "White satin lacquer",
+    "name_ar": "طلاء لاكيه أبيض نصف لامع",
+    "colour_hex": "#ece9e2",
+    "colour_family": "white",
+    "colour_ar": "أبيض",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "black",
+   "red",
+   "yellow",
+   "blue",
+   "white"
+  ],
+  "colour_options": [
+   "black",
+   "red",
+   "yellow",
+   "blue",
+   "white"
+  ],
+  "material_types": [
+   "metal",
+   "paint"
+  ]
+ },
+ {
+  "code": "STB-PLN-NPL-045",
+  "type": "side_table",
+  "section": "furniture",
+  "form_family": "NPL",
+  "name_en": "Primary-plane side table, red, yellow and blue",
+  "name_ar": "ترابيزة جنب ألواح ألوان أساسية، أحمر وأصفر وأزرق",
+  "styles": [
+   "modern"
+  ],
+  "rooms": [
+   "living",
+   "children_bedroom",
+   "home_office",
+   "majlis"
+  ],
+  "width_m": 0.469,
+  "depth_m": 0.45,
+  "height_m": 0.45,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.3,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "frame": [
+    "MAT-PNT-WHT-001",
+    "MAT-PNT-BLK-001"
+   ],
+   "red": [
+    "MAT-PNT-RED-001"
+   ],
+   "yellow": [
+    "MAT-PNT-YEL-001"
+   ],
+   "blue": [
+    "MAT-PNT-BLU-001"
+   ]
+  },
+  "default_materials": {
+   "frame": "MAT-PNT-WHT-001",
+   "red": "MAT-PNT-RED-001",
+   "yellow": "MAT-PNT-YEL-001",
+   "blue": "MAT-PNT-BLU-001"
+  },
+  "price_tier": "mid",
+  "price_sar": 1600,
+  "price_estimated": true,
+  "spec_en": "Interlocking lacquered planes: white base and block, blue and yellow uprights, red top, each offset like a small composition, (size to follow).",
+  "spec_ar": "ألواح لاكيه متداخلة: قاعدة وبلوك أبيض، وقوايم أزرق وأصفر، وسطح أحمر، كل واحد مزاح زي تكوين صغير، (size to follow).",
+  "source": "Procedural (this library, tools/procedural/classic_family.py, side_planes)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/furniture/STB/STB-PLN-NPL-045/STB-PLN-NPL-045.blend",
+   "glb": "library/furniture/STB/STB-PLN-NPL-045/STB-PLN-NPL-045.glb",
+   "web_glb": "library/furniture/STB/STB-PLN-NPL-045/STB-PLN-NPL-045_web.glb",
+   "plan_svg": "library/furniture/STB/STB-PLN-NPL-045/STB-PLN-NPL-045_plan.svg",
+   "ifc": "library/furniture/STB/STB-PLN-NPL-045/STB-PLN-NPL-045.ifc",
+   "thumb": "library/furniture/STB/STB-PLN-NPL-045/STB-PLN-NPL-045_thumb.png",
+   "textures": "library/furniture/STB/STB-PLN-NPL-045/textures/"
+  },
+  "web_glb_bytes": 926220,
+  "tris_full": 540,
+  "tris_web": 540,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Primary-plane side table reads as a neoplastic piece.",
+  "status": "approved",
+  "finish": {
+   "frame": {
+    "material": "MAT-PNT-WHT-001",
+    "type": "paint",
+    "name_en": "White satin lacquer",
+    "name_ar": "طلاء لاكيه أبيض نصف لامع",
+    "colour_hex": "#ece9e2",
+    "colour_family": "white",
+    "colour_ar": "أبيض",
+    "colour_source": "from the material"
+   },
+   "red": {
+    "material": "MAT-PNT-RED-001",
+    "type": "paint",
+    "name_en": "Signal red satin lacquer",
+    "name_ar": "طلاء لاكيه أحمر ساتان",
+    "colour_hex": "#b0221e",
+    "colour_family": "red",
+    "colour_ar": "أحمر",
+    "colour_source": "from the material"
+   },
+   "yellow": {
+    "material": "MAT-PNT-YEL-001",
+    "type": "paint",
+    "name_en": "Primary yellow satin lacquer",
+    "name_ar": "طلاء لاكيه أصفر ساتان",
+    "colour_hex": "#e5b61d",
+    "colour_family": "yellow",
+    "colour_ar": "أصفر / مستردة",
+    "colour_source": "from the material"
+   },
+   "blue": {
+    "material": "MAT-PNT-BLU-001",
+    "type": "paint",
+    "name_en": "Primary blue satin lacquer",
+    "name_ar": "طلاء لاكيه أزرق ساتان",
+    "colour_hex": "#1c3d89",
+    "colour_family": "blue",
+    "colour_ar": "أزرق",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "white",
+   "red",
+   "yellow",
+   "blue"
+  ],
+  "colour_options": [
+   "white",
+   "black",
+   "red",
+   "yellow",
+   "blue"
+  ],
+  "material_types": [
+   "paint"
+  ]
  }
 ]

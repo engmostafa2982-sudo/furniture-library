@@ -1,0 +1,58 @@
+{
+ "code": "BKC-BRK-ENG-180",
+ "dims_m": [
+  1.804,
+  0.484,
+  2.2
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "wood",
+  "door",
+  "handle",
+  "glass"
+ ],
+ "full_tris": 7824,
+ "web_tris": 7824,
+ "web_bytes": 862464,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "BKC-BRK-ENG-180_GlassClear001_Color_2k.jpg",
+  "BKC-BRK-ENG-180_GlassClear001_NormalGL_2k.jpg",
+  "BKC-BRK-ENG-180_GlassClear001_Roughness_2k.jpg",
+  "BKC-BRK-ENG-180_Metal007Aged_Color_2k.jpg",
+  "BKC-BRK-ENG-180_Metal007Aged_Metalness_2k.jpg",
+  "BKC-BRK-ENG-180_Metal007Aged_NormalGL_2k.jpg",
+  "BKC-BRK-ENG-180_Metal007Aged_Roughness_2k.jpg",
+  "BKC-BRK-ENG-180_Wood066Mahogany_Color_2k.jpg",
+  "BKC-BRK-ENG-180_Wood066Mahogany_NormalGL_2k.jpg",
+  "BKC-BRK-ENG-180_Wood066Mahogany_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/classic_family.py, bookcase_breakfront)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/BKC/BKC-BRK-ENG-180/BKC-BRK-ENG-180.blend",
+  "glb": "library/furniture/BKC/BKC-BRK-ENG-180/BKC-BRK-ENG-180.glb",
+  "web_glb": "library/furniture/BKC/BKC-BRK-ENG-180/BKC-BRK-ENG-180_web.glb",
+  "plan_svg": "library/furniture/BKC/BKC-BRK-ENG-180/BKC-BRK-ENG-180_plan.svg",
+  "ifc": "library/furniture/BKC/BKC-BRK-ENG-180/BKC-BRK-ENG-180.ifc",
+  "thumb": "library/furniture/BKC/BKC-BRK-ENG-180/BKC-BRK-ENG-180_thumb.png",
+  "textures": "library/furniture/BKC/BKC-BRK-ENG-180/textures/"
+ },
+ "build_log": [
+  "cleanup: 32 degenerate faces dissolved",
+  "   0.5s geometry ok dims=[1.804, 0.484, 2.2] faces=4160 slots=['wood', 'door', 'handle', 'glass']",
+  "   0.5s seat height None",
+  "   4.0s blend + full glb ok, textures=10",
+  "  11.1s plan svg ok",
+  "  11.5s ifc ok",
+  " 542.7s thumbnail ok",
+  " 553.1s web glb 0.86 MB, tex 1024px q82, tris 7824, draco=False"
+ ]
+}

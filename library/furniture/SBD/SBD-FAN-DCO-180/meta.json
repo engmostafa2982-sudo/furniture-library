@@ -1,0 +1,54 @@
+{
+ "code": "SBD-FAN-DCO-180",
+ "dims_m": [
+  1.824,
+  0.512,
+  0.8
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "body",
+  "top",
+  "metal",
+  "door"
+ ],
+ "full_tris": 4856,
+ "web_tris": 4856,
+ "web_bytes": 491936,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "SBD-FAN-DCO-180_GlossBlack001_Color_2k.jpg",
+  "SBD-FAN-DCO-180_GlossBlack001_NormalGL_2k.jpg",
+  "SBD-FAN-DCO-180_GlossBlack001_Roughness_2k.jpg",
+  "SBD-FAN-DCO-180_Metal007Aged_Color_2k.jpg",
+  "SBD-FAN-DCO-180_Metal007Aged_Metalness_2k.jpg",
+  "SBD-FAN-DCO-180_Metal007Aged_NormalGL_2k.jpg",
+  "SBD-FAN-DCO-180_Metal007Aged_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/classic_family.py, sideboard_deco)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/SBD/SBD-FAN-DCO-180/SBD-FAN-DCO-180.blend",
+  "glb": "library/furniture/SBD/SBD-FAN-DCO-180/SBD-FAN-DCO-180.glb",
+  "web_glb": "library/furniture/SBD/SBD-FAN-DCO-180/SBD-FAN-DCO-180_web.glb",
+  "plan_svg": "library/furniture/SBD/SBD-FAN-DCO-180/SBD-FAN-DCO-180_plan.svg",
+  "ifc": "library/furniture/SBD/SBD-FAN-DCO-180/SBD-FAN-DCO-180.ifc",
+  "thumb": "library/furniture/SBD/SBD-FAN-DCO-180/SBD-FAN-DCO-180_thumb.png",
+  "textures": "library/furniture/SBD/SBD-FAN-DCO-180/textures/"
+ },
+ "build_log": [
+  "   0.3s geometry ok dims=[1.824, 0.512, 0.8] faces=2678 slots=['body', 'top', 'metal', 'door']",
+  "   0.3s seat height None",
+  "   2.2s blend + full glb ok, textures=7",
+  "   7.9s plan svg ok",
+  "   8.3s ifc ok",
+  " 270.2s thumbnail ok",
+  " 271.5s web glb 0.49 MB, tex 1024px q82, tris 4856, draco=False"
+ ]
+}

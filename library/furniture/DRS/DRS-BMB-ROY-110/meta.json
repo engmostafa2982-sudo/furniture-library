@@ -1,0 +1,58 @@
+{
+ "code": "DRS-BMB-ROY-110",
+ "dims_m": [
+  1.1,
+  0.565,
+  0.86
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "body",
+  "drawer",
+  "handle",
+  "frame",
+  "top"
+ ],
+ "full_tris": 15716,
+ "web_tris": 15716,
+ "web_bytes": 722552,
+ "web_tex_px": 1024,
+ "web_draco": true,
+ "textures": [
+  "DRS-BMB-ROY-110_GoldLeaf001_Color_2k.jpg",
+  "DRS-BMB-ROY-110_GoldLeaf001_NormalGL_2k.jpg",
+  "DRS-BMB-ROY-110_GoldLeaf001_Roughness_2k.jpg",
+  "DRS-BMB-ROY-110_Marble021_Color_2k.jpg",
+  "DRS-BMB-ROY-110_Marble021_NormalGL_2k.jpg",
+  "DRS-BMB-ROY-110_Marble021_Roughness_2k.jpg",
+  "DRS-BMB-ROY-110_PaintDuckEgg001_Color_2k.jpg",
+  "DRS-BMB-ROY-110_PaintDuckEgg001_NormalGL_2k.jpg",
+  "DRS-BMB-ROY-110_PaintDuckEgg001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/classic_family.py, commode_bombe)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/DRS/DRS-BMB-ROY-110/DRS-BMB-ROY-110.blend",
+  "glb": "library/furniture/DRS/DRS-BMB-ROY-110/DRS-BMB-ROY-110.glb",
+  "web_glb": "library/furniture/DRS/DRS-BMB-ROY-110/DRS-BMB-ROY-110_web.glb",
+  "plan_svg": "library/furniture/DRS/DRS-BMB-ROY-110/DRS-BMB-ROY-110_plan.svg",
+  "ifc": "library/furniture/DRS/DRS-BMB-ROY-110/DRS-BMB-ROY-110.ifc",
+  "thumb": "library/furniture/DRS/DRS-BMB-ROY-110/DRS-BMB-ROY-110_thumb.png",
+  "textures": "library/furniture/DRS/DRS-BMB-ROY-110/textures/"
+ },
+ "build_log": [
+  "cleanup: 3 degenerate faces dissolved",
+  "   0.9s geometry ok dims=[1.1, 0.565, 0.86] faces=8624 slots=['body', 'drawer', 'handle', 'frame', 'top']",
+  "   0.9s seat height None",
+  "   3.3s blend + full glb ok, textures=9",
+  "  20.6s plan svg ok",
+  "  21.3s ifc ok",
+  " 495.7s thumbnail ok",
+  " 503.5s web glb 0.72 MB, tex 1024px q80, tris 15716, draco=True"
+ ]
+}

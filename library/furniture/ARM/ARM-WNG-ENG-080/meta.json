@@ -1,0 +1,52 @@
+{
+ "code": "ARM-WNG-ENG-080",
+ "dims_m": [
+  0.854,
+  0.9212,
+  1.0979
+ ],
+ "seat_height_m": 0.46,
+ "slots": [
+  "fabric",
+  "cushion",
+  "legs"
+ ],
+ "full_tris": 47532,
+ "web_tris": 24000,
+ "web_bytes": 962592,
+ "web_tex_px": 512,
+ "web_draco": false,
+ "textures": [
+  "ARM-WNG-ENG-080_Tartan001_Color_2k.jpg",
+  "ARM-WNG-ENG-080_Tartan001_NormalGL_2k.jpg",
+  "ARM-WNG-ENG-080_Tartan001_Roughness_2k.jpg",
+  "ARM-WNG-ENG-080_Wood066Mahogany_Color_2k.jpg",
+  "ARM-WNG-ENG-080_Wood066Mahogany_NormalGL_2k.jpg",
+  "ARM-WNG-ENG-080_Wood066Mahogany_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/classic_family.py, chair_wing)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/ARM/ARM-WNG-ENG-080/ARM-WNG-ENG-080.blend",
+  "glb": "library/furniture/ARM/ARM-WNG-ENG-080/ARM-WNG-ENG-080.glb",
+  "web_glb": "library/furniture/ARM/ARM-WNG-ENG-080/ARM-WNG-ENG-080_web.glb",
+  "plan_svg": "library/furniture/ARM/ARM-WNG-ENG-080/ARM-WNG-ENG-080_plan.svg",
+  "ifc": "library/furniture/ARM/ARM-WNG-ENG-080/ARM-WNG-ENG-080.ifc",
+  "thumb": "library/furniture/ARM/ARM-WNG-ENG-080/ARM-WNG-ENG-080_thumb.png",
+  "textures": "library/furniture/ARM/ARM-WNG-ENG-080/textures/"
+ },
+ "build_log": [
+  "   0.5s geometry ok dims=[0.854, 0.9212, 1.0979] faces=24856 slots=['fabric', 'cushion', 'legs']",
+  "   0.5s seat height 0.46",
+  "   2.6s blend + full glb ok, textures=6",
+  "  16.5s plan svg ok",
+  "  16.8s ifc ok",
+  " 348.2s thumbnail ok",
+  " 361.9s web glb 0.96 MB, tex 512px q75, tris 24000, draco=False"
+ ]
+}

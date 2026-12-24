@@ -2832,5 +2832,403 @@
    0.9,
    1.2
   ]
+ },
+ "MAT-WOD-MAH-066": {
+  "type": "wood",
+  "subtype": "mahogany veneer and solid, French polish satin",
+  "name_en": "Mahogany, French polish satin",
+  "name_ar": "خشب ماهوجني، تلميع فرنساوي ساتان",
+  "src_dir": "_sources/derived/Wood066Mahogany/2K",
+  "acg_id": "Wood066",
+  "res": "2K",
+  "repeat_m": 0.8,
+  "tintable": true,
+  "bsdf": {
+   "Coat Weight": 0.5,
+   "Coat Roughness": 0.15
+  },
+  "applies_to": [
+   "legs",
+   "frame",
+   "body",
+   "door",
+   "drawer",
+   "top",
+   "wood",
+   "panel",
+   "base"
+  ],
+  "price_sar_m2": 650,
+  "price_est": true,
+  "derived": "Wood066Mahogany"
+ },
+ "MAT-FAB-BRG-084": {
+  "type": "fabric",
+  "subtype": "short-pile microfibre (velvet look)",
+  "name_en": "Velvet-look microfibre upholstery, burgundy",
+  "name_ar": "قماش تنجيد مخمل، عنابي",
+  "src_dir": "_sources/derived/Fabric084Burgundy/2K",
+  "acg_id": "Fabric084",
+  "res": "2K",
+  "repeat_m": 0.4,
+  "tintable": true,
+  "bsdf": {
+   "Sheen Weight": 0.25
+  },
+  "applies_to": [
+   "fabric",
+   "cushion",
+   "seat"
+  ],
+  "price_sar_m2": 150,
+  "price_est": true,
+  "derived": "Fabric084Burgundy"
+ },
+ "MAT-FAB-PWB-084": {
+  "type": "fabric",
+  "subtype": "short-pile microfibre (velvet look)",
+  "name_en": "Velvet-look microfibre upholstery, powder blue",
+  "name_ar": "قماش تنجيد مخمل، أزرق بودري",
+  "src_dir": "_sources/derived/Fabric084PowderBlue/2K",
+  "acg_id": "Fabric084",
+  "res": "2K",
+  "repeat_m": 0.4,
+  "tintable": true,
+  "bsdf": {
+   "Sheen Weight": 0.25
+  },
+  "applies_to": [
+   "fabric",
+   "cushion",
+   "seat"
+  ],
+  "price_sar_m2": 150,
+  "price_est": true,
+  "derived": "Fabric084PowderBlue"
+ },
+ "MAT-LEA-OXB-029": {
+  "type": "leather",
+  "subtype": "full-grain aniline-dyed leather",
+  "name_en": "Full-grain leather, oxblood",
+  "name_ar": "جلد طبيعي، أحمر دموي غامق (أوكسبلود)",
+  "src_dir": "_sources/derived/Leather029Oxblood/2K",
+  "acg_id": "Leather029",
+  "res": "2K",
+  "repeat_m": 0.5,
+  "tintable": true,
+  "bsdf": {},
+  "applies_to": [
+   "leather",
+   "seat",
+   "cushion",
+   "fabric",
+   "top"
+  ],
+  "price_sar_m2": 780,
+  "price_est": true,
+  "derived": "Leather029Oxblood"
+ },
+ "MAT-FAB-DMS-001": {
+  "type": "fabric",
+  "subtype": "silk-look damask, jacquard woven",
+  "name_en": "Damask upholstery, burgundy tone-on-tone",
+  "name_ar": "قماش دمسكو، عنابي على عنابي",
+  "src_dir": "_sources/owned/DamaskBurgundy001/2K",
+  "acg_id": null,
+  "owned_id": "DamaskBurgundy001",
+  "res": "2K",
+  "repeat_m": 0.45,
+  "tintable": false,
+  "bsdf": {},
+  "applies_to": [
+   "fabric",
+   "cushion",
+   "seat",
+   "panel"
+  ],
+  "price_sar_m2": 260,
+  "price_est": true
+ },
+ "MAT-FAB-BRC-001": {
+  "type": "fabric",
+  "subtype": "brocade, jacquard woven with gold-look thread",
+  "name_en": "Brocade upholstery, ivory and gold",
+  "name_ar": "قماش بروكار، عاجي ودهبي",
+  "src_dir": "_sources/owned/BrocadeIvoryGold001/2K",
+  "acg_id": null,
+  "owned_id": "BrocadeIvoryGold001",
+  "res": "2K",
+  "repeat_m": 0.45,
+  "tintable": false,
+  "bsdf": {
+   "Sheen Weight": 0.15
+  },
+  "applies_to": [
+   "fabric",
+   "cushion",
+   "seat",
+   "panel"
+  ],
+  "price_sar_m2": 320,
+  "price_est": true
+ },
+ "MAT-FAB-TRT-001": {
+  "type": "fabric",
+  "subtype": "woven wool 2/2 twill, original sett",
+  "name_en": "Tartan wool, forest green and navy",
+  "name_ar": "قماش صوف كاروهات تارتان، أخضر غامق وكحلي",
+  "src_dir": "_sources/owned/Tartan001/2K",
+  "acg_id": null,
+  "owned_id": "Tartan001",
+  "res": "2K",
+  "repeat_m": 0.18,
+  "tintable": false,
+  "bsdf": {},
+  "applies_to": [
+   "fabric",
+   "cushion",
+   "seat",
+   "throw"
+  ],
+  "price_sar_m2": 220,
+  "price_est": true
+ },
+ "MAT-PNT-RED-001": {
+  "type": "paint",
+  "subtype": "satin lacquer",
+  "name_en": "Signal red satin lacquer",
+  "name_ar": "طلاء لاكيه أحمر ساتان",
+  "src_dir": "_sources/owned/PaintRed001/2K",
+  "acg_id": null,
+  "owned_id": "PaintRed001",
+  "res": "2K",
+  "repeat_m": 0.5,
+  "tintable": false,
+  "bsdf": {},
+  "applies_to": [
+   "body",
+   "door",
+   "drawer",
+   "frame",
+   "legs",
+   "top",
+   "panel",
+   "wood",
+   "shell"
+  ],
+  "price_sar_m2": 190,
+  "price_est": true
+ },
+ "MAT-PNT-YEL-001": {
+  "type": "paint",
+  "subtype": "satin lacquer",
+  "name_en": "Primary yellow satin lacquer",
+  "name_ar": "طلاء لاكيه أصفر ساتان",
+  "src_dir": "_sources/owned/PaintYellow001/2K",
+  "acg_id": null,
+  "owned_id": "PaintYellow001",
+  "res": "2K",
+  "repeat_m": 0.5,
+  "tintable": false,
+  "bsdf": {},
+  "applies_to": [
+   "body",
+   "door",
+   "drawer",
+   "frame",
+   "legs",
+   "top",
+   "panel",
+   "wood",
+   "shell"
+  ],
+  "price_sar_m2": 190,
+  "price_est": true
+ },
+ "MAT-PNT-BLU-001": {
+  "type": "paint",
+  "subtype": "satin lacquer",
+  "name_en": "Primary blue satin lacquer",
+  "name_ar": "طلاء لاكيه أزرق ساتان",
+  "src_dir": "_sources/owned/PaintBlue001/2K",
+  "acg_id": null,
+  "owned_id": "PaintBlue001",
+  "res": "2K",
+  "repeat_m": 0.5,
+  "tintable": false,
+  "bsdf": {},
+  "applies_to": [
+   "body",
+   "door",
+   "drawer",
+   "frame",
+   "legs",
+   "top",
+   "panel",
+   "wood",
+   "shell"
+  ],
+  "price_sar_m2": 190,
+  "price_est": true
+ },
+ "MAT-PNT-DEG-001": {
+  "type": "paint",
+  "subtype": "chalky satin paint on beech",
+  "name_en": "Duck-egg blue painted finish",
+  "name_ar": "طلاء أزرق فاتح (داك إيج) مطفي",
+  "src_dir": "_sources/owned/PaintDuckEgg001/2K",
+  "acg_id": null,
+  "owned_id": "PaintDuckEgg001",
+  "res": "2K",
+  "repeat_m": 0.5,
+  "tintable": false,
+  "bsdf": {},
+  "applies_to": [
+   "body",
+   "door",
+   "drawer",
+   "frame",
+   "legs",
+   "top",
+   "panel",
+   "wood",
+   "shell"
+  ],
+  "price_sar_m2": 170,
+  "price_est": true
+ },
+ "MAT-GLS-STN-001": {
+  "type": "glass",
+  "subtype": "leaded stained glass, cathedral and opalescent",
+  "name_en": "Leaded stained glass, amber and green",
+  "name_ar": "زجاج معشق بالرصاص، كهرماني وأخضر",
+  "src_dir": "_sources/owned/StainedGlass001/2K",
+  "acg_id": null,
+  "owned_id": "StainedGlass001",
+  "res": "2K",
+  "repeat_m": 0.3,
+  "tintable": false,
+  "bsdf": {
+   "Transmission Weight": 0.35,
+   "Roughness": 0.15
+  },
+  "applies_to": [
+   "glass",
+   "shade"
+  ],
+  "price_sar_m2": 1800,
+  "price_est": true
+ },
+ "MAT-GLS-CRY-001": {
+  "type": "glass",
+  "subtype": "cut crystal (K9 lead-free), faceted",
+  "name_en": "Cut crystal, clear",
+  "name_ar": "كريستال مقطوع، شفاف",
+  "src_dir": "_sources/owned/GlassClear001/2K",
+  "acg_id": null,
+  "owned_id": "GlassClear001",
+  "res": "2K",
+  "repeat_m": 0.5,
+  "tintable": false,
+  "bsdf": {
+   "Transmission Weight": 1.0,
+   "IOR": 1.56,
+   "Roughness": 0.01
+  },
+  "applies_to": [
+   "glass",
+   "crystal"
+  ],
+  "price_sar_m2": 0,
+  "price_est": true
+ },
+ "MAT-WPP-FLR-001": {
+  "type": "wallcovering",
+  "subtype": "non-woven printed wallpaper",
+  "name_en": "Floral wallpaper, ivory flowers on sage",
+  "name_ar": "ورق حائط ورد، ورد عاجي على أخضر سيج",
+  "src_dir": "_sources/owned/WallpaperFloral001/2K",
+  "acg_id": null,
+  "owned_id": "WallpaperFloral001",
+  "res": "2K",
+  "repeat_m": 0.53,
+  "tintable": false,
+  "bsdf": {},
+  "applies_to": [
+   "wall",
+   "panel"
+  ],
+  "price_sar_m2": 120,
+  "price_est": true
+ },
+ "MAT-TEX-AUB-001": {
+  "type": "textile",
+  "subtype": "flat-weave wool rug",
+  "name_en": "Aubusson-style flat-weave rug design, cream and dusty rose (2.5 x 3.5 m)",
+  "name_ar": "تصميم سجادة منسوجة على طريقة أوبيسون، كريمي ووردي (2.5 × 3.5 م)",
+  "src_dir": "_sources/owned/AubussonRug001/2K",
+  "acg_id": null,
+  "owned_id": "AubussonRug001",
+  "res": "2K",
+  "repeat_m": 3.5,
+  "tintable": false,
+  "bsdf": {},
+  "applies_to": [
+   "fabric"
+  ],
+  "price_sar_m2": 0,
+  "price_est": true,
+  "repeat_xy": [
+   2.5,
+   3.5
+  ]
+ },
+ "MAT-TEX-DCO-001": {
+  "type": "textile",
+  "subtype": "hand-tufted wool rug, cut pile",
+  "name_en": "Art Deco rug design, navy and gold (2.0 x 3.0 m)",
+  "name_ar": "تصميم سجادة آرت ديكو، كحلي ودهبي (2.0 × 3.0 م)",
+  "src_dir": "_sources/owned/DecoRug001/2K",
+  "acg_id": null,
+  "owned_id": "DecoRug001",
+  "res": "2K",
+  "repeat_m": 3.0,
+  "tintable": false,
+  "bsdf": {},
+  "applies_to": [
+   "fabric"
+  ],
+  "price_sar_m2": 0,
+  "price_est": true,
+  "repeat_xy": [
+   2.0,
+   3.0
+  ]
+ },
+ "MAT-MET-GLF-001": {
+  "type": "metal",
+  "subtype": "water-gilded gold leaf on gesso, burnished",
+  "name_en": "Gilded gold leaf, burnished",
+  "name_ar": "تذهيب بورق الدهب، ملمّع",
+  "src_dir": "_sources/owned/GoldLeaf001/2K",
+  "acg_id": null,
+  "owned_id": "GoldLeaf001",
+  "res": "2K",
+  "repeat_m": 0.32,
+  "tintable": false,
+  "bsdf": {
+   "Metallic": 1.0
+  },
+  "applies_to": [
+   "frame",
+   "legs",
+   "metal",
+   "wood",
+   "body",
+   "base",
+   "carving"
+  ],
+  "price_sar_m2": 2400,
+  "price_est": true
  }
 }

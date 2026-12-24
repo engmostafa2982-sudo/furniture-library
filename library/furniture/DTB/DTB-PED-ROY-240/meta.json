@@ -1,0 +1,56 @@
+{
+ "code": "DTB-PED-ROY-240",
+ "dims_m": [
+  2.4,
+  1.1,
+  0.7646
+ ],
+ "seat_height_m": 0.765,
+ "slots": [
+  "top",
+  "wood",
+  "metal"
+ ],
+ "full_tris": 14300,
+ "web_tris": 14300,
+ "web_bytes": 776244,
+ "web_tex_px": 1024,
+ "web_draco": true,
+ "textures": [
+  "DTB-PED-ROY-240_GoldLeaf001_Color_2k.jpg",
+  "DTB-PED-ROY-240_GoldLeaf001_NormalGL_2k.jpg",
+  "DTB-PED-ROY-240_GoldLeaf001_Roughness_2k.jpg",
+  "DTB-PED-ROY-240_Marble021_Color_2k.jpg",
+  "DTB-PED-ROY-240_Marble021_NormalGL_2k.jpg",
+  "DTB-PED-ROY-240_Marble021_Roughness_2k.jpg",
+  "DTB-PED-ROY-240_Wood066Mahogany_Color_2k.jpg",
+  "DTB-PED-ROY-240_Wood066Mahogany_NormalGL_2k.jpg",
+  "DTB-PED-ROY-240_Wood066Mahogany_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/classic_family.py, table_pedestal_marble)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/DTB/DTB-PED-ROY-240/DTB-PED-ROY-240.blend",
+  "glb": "library/furniture/DTB/DTB-PED-ROY-240/DTB-PED-ROY-240.glb",
+  "web_glb": "library/furniture/DTB/DTB-PED-ROY-240/DTB-PED-ROY-240_web.glb",
+  "plan_svg": "library/furniture/DTB/DTB-PED-ROY-240/DTB-PED-ROY-240_plan.svg",
+  "ifc": "library/furniture/DTB/DTB-PED-ROY-240/DTB-PED-ROY-240.ifc",
+  "thumb": "library/furniture/DTB/DTB-PED-ROY-240/DTB-PED-ROY-240_thumb.png",
+  "textures": "library/furniture/DTB/DTB-PED-ROY-240/textures/"
+ },
+ "build_log": [
+  "cleanup: 40 degenerate faces dissolved",
+  "   0.2s geometry ok dims=[2.4, 1.1, 0.7646] faces=7338 slots=['top', 'wood', 'metal']",
+  "   0.2s seat height 0.765",
+  "   1.3s blend + full glb ok, textures=9",
+  "  12.0s plan svg ok",
+  "  12.5s ifc ok",
+  " 272.2s thumbnail ok",
+  " 276.0s web glb 0.78 MB, tex 1024px q80, tris 14300, draco=True"
+ ]
+}

@@ -77,6 +77,15 @@ SETS = {
     "Fabric066Fog": {"src": "Fabric066", "color_target": (190, 190, 186), "color_contrast": 0.7,
                      "note": "colour re-centred to light fog grey sRGB (190,190,186), contrast x0.7"},
     # batch 15: living, modern classic, velvet-look microfibre
+    # batch 20 (classic family): royal / English classic / art schools
+    "Wood066Mahogany": {"src": "Wood066", "color_target": (92, 44, 30), "color_contrast": 1.15, "luma_only": True,
+                        "note": "walnut scan re-toned from luminance to French-polished mahogany sRGB (112,52,36), grain contrast x1.25"},
+    "Fabric084Burgundy": {"src": "Fabric084", "color_target": (104, 30, 40), "color_contrast": 0.9,
+                          "note": "colour re-centred to burgundy sRGB (104,30,40), contrast x0.9 (royal and Victorian velvet)"},
+    "Fabric084PowderBlue": {"src": "Fabric084", "color_target": (164, 186, 198), "color_contrast": 0.8,
+                            "note": "colour re-centred to powder blue sRGB (164,186,198), contrast x0.8 (rococo velvet)"},
+    "Leather029Oxblood": {"src": "Leather029", "color_target": (92, 36, 30), "color_contrast": 1.3, "luma_only": True,
+                          "note": "re-toned from luminance to oxblood sRGB (92,36,30), grain contrast x1.3 (Chesterfield, desk inset)"},
     "Fabric084Ivory": {"src": "Fabric084", "color_target": (214, 204, 186), "color_contrast": 0.75,
                        "normal_keep": 0.3, "note": "colour re-centred to ivory sRGB (214,204,186), contrast x0.75; normal map flattened to 30% (smooth velvet pile)"},
     "Fabric084Slate": {"src": "Fabric084", "color_target": (92, 104, 114), "color_contrast": 0.85,
@@ -90,7 +99,9 @@ def load(p): return np.asarray(Image.open(p).convert("RGB"), dtype=np.float64)
 def save(a, p): Image.fromarray(np.clip(a, 0, 255).astype(np.uint8)).save(p, quality=95)
 
 
+ONLY = set(os.environ.get("ONLY", "").split(",")) - {""}          # optional: re-derive only these sets
 for name, cfg in SETS.items():
+    if ONLY and name not in ONLY: continue
     sdir = os.path.join(ROOT, "_sources", "ambientcg", cfg["src"], "2K")
     odir = os.path.join(ROOT, "_sources", "derived", name, "2K"); os.makedirs(odir, exist_ok=True)
     for f in glob.glob(os.path.join(sdir, f"{cfg['src']}_2K-JPG_*.jpg")):

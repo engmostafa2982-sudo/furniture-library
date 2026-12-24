@@ -1,0 +1,149 @@
+{
+ "code": "DRS-BMB-ROY-110",
+ "checks": [
+  {
+   "check": "files_present",
+   "pass": true,
+   "detail": "missing=[]"
+  },
+  {
+   "check": "single_mesh_object",
+   "pass": true,
+   "detail": "[('DRS-BMB-ROY-110', 'MESH')]"
+  },
+  {
+   "check": "no_parent_identity_transform",
+   "pass": true,
+   "detail": "[array([1., 0., 0., 0.], dtype=float32), array([0., 1., 0., 0.], dtype=float32), array([0., 0., 1., 0.], dtype=float32), array([0., 0., 0., 1.], dtype=float32)]"
+  },
+  {
+   "check": "slot_names",
+   "pass": true,
+   "detail": "['DRS-BMB-ROY-110__body', 'DRS-BMB-ROY-110__drawer', 'DRS-BMB-ROY-110__frame', 'DRS-BMB-ROY-110__handle', 'DRS-BMB-ROY-110__top'] vs ['DRS-BMB-ROY-110__body', 'DRS-BMB-ROY-110__drawer', 'DRS-BMB-ROY-110__frame', 'DRS-BMB-ROY-110__handle', 'DRS-BMB-ROY-110__top']"
+  },
+  {
+   "check": "dims_match_catalogue",
+   "pass": true,
+   "detail": "[1.1   0.565 0.86 ] vs [1.1   0.565 0.86 ]"
+  },
+  {
+   "check": "origin_footprint_centre_on_floor",
+   "pass": true,
+   "detail": "centre_xy=[0. 0.] min_z=0.0000"
+  },
+  {
+   "check": "z_up_positive",
+   "pass": true,
+   "detail": "z range 0.000..0.860"
+  },
+  {
+   "check": "front_faces_minus_y",
+   "pass": true,
+   "detail": "not automatically decidable for this type; verified on thumbnail/front render"
+  },
+  {
+   "check": "normals_consistent",
+   "pass": true,
+   "detail": "0.70% of sampled faces point into the solid (28/4000)"
+  },
+  {
+   "check": "no_duplicate_faces",
+   "pass": true,
+   "detail": "0 duplicate faces"
+  },
+  {
+   "check": "no_degenerate_faces",
+   "pass": true,
+   "detail": "0 zero-area faces"
+  },
+  {
+   "check": "uv_maps",
+   "pass": true,
+   "detail": "['UVMap', 'uv_world']"
+  },
+  {
+   "check": "blend_textures_exist_relative",
+   "pass": true,
+   "detail": "missing=[] absolute=[]"
+  },
+  {
+   "check": "glb_pbr_textures",
+   "pass": true,
+   "detail": "[]"
+  },
+  {
+   "check": "glb_no_extra_nodes",
+   "pass": true,
+   "detail": "nodes=1 meshes=1"
+  },
+  {
+   "check": "web_pbr_textures",
+   "pass": true,
+   "detail": "[]"
+  },
+  {
+   "check": "web_no_extra_nodes",
+   "pass": true,
+   "detail": "nodes=1 meshes=1"
+  },
+  {
+   "check": "glb_single_object",
+   "pass": true,
+   "detail": "['DRS-BMB-ROY-110']"
+  },
+  {
+   "check": "glb_import_matches_blend",
+   "pass": true,
+   "detail": "slots=['DRS-BMB-ROY-110__body', 'DRS-BMB-ROY-110__drawer', 'DRS-BMB-ROY-110__frame', 'DRS-BMB-ROY-110__handle', 'DRS-BMB-ROY-110__top'] bbox=[-0.55   -0.2825  0.    ]..[0.55   0.2825 0.86  ]"
+  },
+  {
+   "check": "gltf_round_trip",
+   "pass": true,
+   "detail": "tris 15716->15716, slots equal=True"
+  },
+  {
+   "check": "web_glb_under_1MB",
+   "pass": true,
+   "detail": "0.723 MB"
+  },
+  {
+   "check": "web_same_name_slots",
+   "pass": true,
+   "detail": "['DRS-BMB-ROY-110'] ['DRS-BMB-ROY-110__body', 'DRS-BMB-ROY-110__drawer', 'DRS-BMB-ROY-110__frame', 'DRS-BMB-ROY-110__handle', 'DRS-BMB-ROY-110__top']"
+  },
+  {
+   "check": "web_same_silhouette_origin",
+   "pass": true,
+   "detail": "bbox diff max 0.0 mm, tris 15716"
+  },
+  {
+   "check": "plan_svg_true_scale",
+   "pass": true,
+   "detail": "1140.0x605.0 mm incl. 20 mm margin"
+  },
+  {
+   "check": "ifc_valid",
+   "pass": true,
+   "detail": "dims [1.1   0.565 0.86 ]"
+  },
+  {
+   "check": "thumbnail",
+   "pass": true,
+   "detail": "(1024, 1024)"
+  },
+  {
+   "check": "licence_cleared",
+   "pass": true,
+   "detail": "Owned (made for this library); textures CC0 1.0 (ambientCG)"
+  }
+ ],
+ "warnings": [
+  "0.70% sampled faces look inward-facing (thin shells / interpenetrating parts)"
+ ],
+ "review_flags": [],
+ "web_draco": true,
+ "pass": true,
+ "web_bytes": 722552,
+ "tris_full": 15716,
+ "tris_web": 15716
+}

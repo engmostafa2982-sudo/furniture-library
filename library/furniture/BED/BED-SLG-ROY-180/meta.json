@@ -1,0 +1,55 @@
+{
+ "code": "BED-SLG-ROY-180",
+ "dims_m": [
+  1.9416,
+  2.41,
+  1.14
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "wood",
+  "metal",
+  "bedding"
+ ],
+ "full_tris": 123828,
+ "web_tris": 100000,
+ "web_bytes": 433468,
+ "web_tex_px": 512,
+ "web_draco": true,
+ "textures": [
+  "BED-SLG-ROY-180_Fabric066White_Color_2k.jpg",
+  "BED-SLG-ROY-180_Fabric066White_NormalGL_2k.jpg",
+  "BED-SLG-ROY-180_Fabric066White_Roughness_2k.jpg",
+  "BED-SLG-ROY-180_GoldLeaf001_Color_2k.jpg",
+  "BED-SLG-ROY-180_GoldLeaf001_NormalGL_2k.jpg",
+  "BED-SLG-ROY-180_GoldLeaf001_Roughness_2k.jpg",
+  "BED-SLG-ROY-180_Wood066Mahogany_Color_2k.jpg",
+  "BED-SLG-ROY-180_Wood066Mahogany_NormalGL_2k.jpg",
+  "BED-SLG-ROY-180_Wood066Mahogany_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/classic_family.py, bed_sleigh)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/BED/BED-SLG-ROY-180/BED-SLG-ROY-180.blend",
+  "glb": "library/furniture/BED/BED-SLG-ROY-180/BED-SLG-ROY-180.glb",
+  "web_glb": "library/furniture/BED/BED-SLG-ROY-180/BED-SLG-ROY-180_web.glb",
+  "plan_svg": "library/furniture/BED/BED-SLG-ROY-180/BED-SLG-ROY-180_plan.svg",
+  "ifc": "library/furniture/BED/BED-SLG-ROY-180/BED-SLG-ROY-180.ifc",
+  "thumb": "library/furniture/BED/BED-SLG-ROY-180/BED-SLG-ROY-180_thumb.png",
+  "textures": "library/furniture/BED/BED-SLG-ROY-180/textures/"
+ },
+ "build_log": [
+  "   1.8s geometry ok dims=[1.9416, 2.41, 1.14] faces=65628 slots=['wood', 'metal', 'bedding']",
+  "   1.8s seat height None",
+  "   4.6s blend + full glb ok, textures=9",
+  "  19.1s plan svg ok",
+  "  19.5s ifc ok",
+  " 397.6s thumbnail ok",
+  " 425.5s web glb 0.43 MB, tex 512px q75, tris 100000, draco=True"
+ ]
+}

@@ -1,0 +1,51 @@
+{
+ "code": "MIR-ORG-NVO-070",
+ "dims_m": [
+  0.6742,
+  0.045,
+  1.0391
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "frame",
+  "mirror"
+ ],
+ "full_tris": 15884,
+ "web_tris": 15884,
+ "web_bytes": 355296,
+ "web_tex_px": 1024,
+ "web_draco": true,
+ "textures": [
+  "MIR-ORG-NVO-070_Mirror001_Color_2k.jpg",
+  "MIR-ORG-NVO-070_Mirror001_NormalGL_2k.jpg",
+  "MIR-ORG-NVO-070_Mirror001_Roughness_2k.jpg",
+  "MIR-ORG-NVO-070_Wood066_Color_2k.jpg",
+  "MIR-ORG-NVO-070_Wood066_NormalGL_2k.jpg",
+  "MIR-ORG-NVO-070_Wood066_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/classic_family.py, mirror_organic)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/decor/MIR/MIR-ORG-NVO-070/MIR-ORG-NVO-070.blend",
+  "glb": "library/decor/MIR/MIR-ORG-NVO-070/MIR-ORG-NVO-070.glb",
+  "web_glb": "library/decor/MIR/MIR-ORG-NVO-070/MIR-ORG-NVO-070_web.glb",
+  "plan_svg": "library/decor/MIR/MIR-ORG-NVO-070/MIR-ORG-NVO-070_plan.svg",
+  "ifc": "library/decor/MIR/MIR-ORG-NVO-070/MIR-ORG-NVO-070.ifc",
+  "thumb": "library/decor/MIR/MIR-ORG-NVO-070/MIR-ORG-NVO-070_thumb.png",
+  "textures": "library/decor/MIR/MIR-ORG-NVO-070/textures/"
+ },
+ "build_log": [
+  "   0.2s geometry ok dims=[0.6742, 0.045, 1.0391] faces=10020 slots=['frame', 'mirror']",
+  "   0.2s seat height None",
+  "   1.0s blend + full glb ok, textures=6",
+  "   5.3s plan svg ok",
+  "   5.5s ifc ok",
+  " 180.8s thumbnail ok",
+  " 183.0s web glb 0.36 MB, tex 1024px q80, tris 15884, draco=True"
+ ]
+}

@@ -1,0 +1,56 @@
+{
+ "code": "STB-BTL-ENG-076",
+ "dims_m": [
+  0.76,
+  0.538,
+  0.5168
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "wood",
+  "metal",
+  "leather"
+ ],
+ "full_tris": 9140,
+ "web_tris": 9140,
+ "web_bytes": 642152,
+ "web_tex_px": 512,
+ "web_draco": false,
+ "textures": [
+  "STB-BTL-ENG-076_Leather029Cognac_Color_2k.jpg",
+  "STB-BTL-ENG-076_Leather029Cognac_NormalGL_2k.jpg",
+  "STB-BTL-ENG-076_Leather029Cognac_Roughness_2k.jpg",
+  "STB-BTL-ENG-076_Metal007Aged_Color_2k.jpg",
+  "STB-BTL-ENG-076_Metal007Aged_Metalness_2k.jpg",
+  "STB-BTL-ENG-076_Metal007Aged_NormalGL_2k.jpg",
+  "STB-BTL-ENG-076_Metal007Aged_Roughness_2k.jpg",
+  "STB-BTL-ENG-076_Wood066Mahogany_Color_2k.jpg",
+  "STB-BTL-ENG-076_Wood066Mahogany_NormalGL_2k.jpg",
+  "STB-BTL-ENG-076_Wood066Mahogany_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/classic_family.py, butler_tray)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/STB/STB-BTL-ENG-076/STB-BTL-ENG-076.blend",
+  "glb": "library/furniture/STB/STB-BTL-ENG-076/STB-BTL-ENG-076.glb",
+  "web_glb": "library/furniture/STB/STB-BTL-ENG-076/STB-BTL-ENG-076_web.glb",
+  "plan_svg": "library/furniture/STB/STB-BTL-ENG-076/STB-BTL-ENG-076_plan.svg",
+  "ifc": "library/furniture/STB/STB-BTL-ENG-076/STB-BTL-ENG-076.ifc",
+  "thumb": "library/furniture/STB/STB-BTL-ENG-076/STB-BTL-ENG-076_thumb.png",
+  "textures": "library/furniture/STB/STB-BTL-ENG-076/textures/"
+ },
+ "build_log": [
+  "   0.4s geometry ok dims=[0.76, 0.538, 0.5168] faces=5398 slots=['wood', 'metal', 'leather']",
+  "   0.4s seat height None",
+  "   4.0s blend + full glb ok, textures=10",
+  "  10.6s plan svg ok",
+  "  11.1s ifc ok",
+  " 294.8s thumbnail ok",
+  " 309.1s web glb 0.64 MB, tex 512px q75, tris 9140, draco=False"
+ ]
+}

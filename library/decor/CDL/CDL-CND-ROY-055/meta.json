@@ -1,0 +1,51 @@
+{
+ "code": "CDL-CND-ROY-055",
+ "dims_m": [
+  0.3124,
+  0.3124,
+  0.575
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "metal",
+  "wax"
+ ],
+ "full_tris": 4800,
+ "web_tris": 4800,
+ "web_bytes": 508848,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "CDL-CND-ROY-055_CandleWax001_Color_2k.jpg",
+  "CDL-CND-ROY-055_CandleWax001_NormalGL_2k.jpg",
+  "CDL-CND-ROY-055_CandleWax001_Roughness_2k.jpg",
+  "CDL-CND-ROY-055_GoldLeaf001_Color_2k.jpg",
+  "CDL-CND-ROY-055_GoldLeaf001_NormalGL_2k.jpg",
+  "CDL-CND-ROY-055_GoldLeaf001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/classic_family.py, candelabra)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/decor/CDL/CDL-CND-ROY-055/CDL-CND-ROY-055.blend",
+  "glb": "library/decor/CDL/CDL-CND-ROY-055/CDL-CND-ROY-055.glb",
+  "web_glb": "library/decor/CDL/CDL-CND-ROY-055/CDL-CND-ROY-055_web.glb",
+  "plan_svg": "library/decor/CDL/CDL-CND-ROY-055/CDL-CND-ROY-055_plan.svg",
+  "ifc": "library/decor/CDL/CDL-CND-ROY-055/CDL-CND-ROY-055.ifc",
+  "thumb": "library/decor/CDL/CDL-CND-ROY-055/CDL-CND-ROY-055_thumb.png",
+  "textures": "library/decor/CDL/CDL-CND-ROY-055/textures/"
+ },
+ "build_log": [
+  "   0.3s geometry ok dims=[0.3124, 0.3124, 0.575] faces=2704 slots=['metal', 'wax']",
+  "   0.3s seat height None",
+  "   0.9s blend + full glb ok, textures=6",
+  "   7.3s plan svg ok",
+  "   7.8s ifc ok",
+  " 266.2s thumbnail ok",
+  " 266.4s web glb 0.51 MB, tex 1024px q82, tris 4800, draco=False"
+ ]
+}

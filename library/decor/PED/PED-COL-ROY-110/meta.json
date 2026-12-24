@@ -1,0 +1,51 @@
+{
+ "code": "PED-COL-ROY-110",
+ "dims_m": [
+  0.36,
+  0.36,
+  1.1
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "stone",
+  "metal"
+ ],
+ "full_tris": 4352,
+ "web_tris": 4352,
+ "web_bytes": 578488,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "PED-COL-ROY-110_GoldLeaf001_Color_2k.jpg",
+  "PED-COL-ROY-110_GoldLeaf001_NormalGL_2k.jpg",
+  "PED-COL-ROY-110_GoldLeaf001_Roughness_2k.jpg",
+  "PED-COL-ROY-110_Marble021_Color_2k.jpg",
+  "PED-COL-ROY-110_Marble021_NormalGL_2k.jpg",
+  "PED-COL-ROY-110_Marble021_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/classic_family.py, column_pedestal)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/decor/PED/PED-COL-ROY-110/PED-COL-ROY-110.blend",
+  "glb": "library/decor/PED/PED-COL-ROY-110/PED-COL-ROY-110.glb",
+  "web_glb": "library/decor/PED/PED-COL-ROY-110/PED-COL-ROY-110_web.glb",
+  "plan_svg": "library/decor/PED/PED-COL-ROY-110/PED-COL-ROY-110_plan.svg",
+  "ifc": "library/decor/PED/PED-COL-ROY-110/PED-COL-ROY-110.ifc",
+  "thumb": "library/decor/PED/PED-COL-ROY-110/PED-COL-ROY-110_thumb.png",
+  "textures": "library/decor/PED/PED-COL-ROY-110/textures/"
+ },
+ "build_log": [
+  "   0.3s geometry ok dims=[0.36, 0.36, 1.1] faces=2638 slots=['stone', 'metal']",
+  "   0.3s seat height None",
+  "   2.2s blend + full glb ok, textures=6",
+  "   9.4s plan svg ok",
+  "  10.0s ifc ok",
+  " 274.5s thumbnail ok",
+  " 276.3s web glb 0.58 MB, tex 1024px q82, tris 4352, draco=False"
+ ]
+}

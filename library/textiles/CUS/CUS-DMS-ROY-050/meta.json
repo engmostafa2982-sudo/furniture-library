@@ -1,0 +1,51 @@
+{
+ "code": "CUS-DMS-ROY-050",
+ "dims_m": [
+  1.0527,
+  0.446,
+  0.5106
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "cushion",
+  "fabric"
+ ],
+ "full_tris": 69236,
+ "web_tris": 24000,
+ "web_bytes": 880132,
+ "web_tex_px": 512,
+ "web_draco": false,
+ "textures": [
+  "CUS-DMS-ROY-050_BrocadeIvoryGold001_Color_2k.jpg",
+  "CUS-DMS-ROY-050_BrocadeIvoryGold001_NormalGL_2k.jpg",
+  "CUS-DMS-ROY-050_BrocadeIvoryGold001_Roughness_2k.jpg",
+  "CUS-DMS-ROY-050_DamaskBurgundy001_Color_2k.jpg",
+  "CUS-DMS-ROY-050_DamaskBurgundy001_NormalGL_2k.jpg",
+  "CUS-DMS-ROY-050_DamaskBurgundy001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/classic_bed.py, cushions_classic)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/textiles/CUS/CUS-DMS-ROY-050/CUS-DMS-ROY-050.blend",
+  "glb": "library/textiles/CUS/CUS-DMS-ROY-050/CUS-DMS-ROY-050.glb",
+  "web_glb": "library/textiles/CUS/CUS-DMS-ROY-050/CUS-DMS-ROY-050_web.glb",
+  "plan_svg": "library/textiles/CUS/CUS-DMS-ROY-050/CUS-DMS-ROY-050_plan.svg",
+  "ifc": "library/textiles/CUS/CUS-DMS-ROY-050/CUS-DMS-ROY-050.ifc",
+  "thumb": "library/textiles/CUS/CUS-DMS-ROY-050/CUS-DMS-ROY-050_thumb.png",
+  "textures": "library/textiles/CUS/CUS-DMS-ROY-050/textures/"
+ },
+ "build_log": [
+  "   0.4s geometry ok dims=[1.0527, 0.446, 0.5106] faces=36046 slots=['cushion', 'fabric']",
+  "   0.4s seat height None",
+  "   1.0s blend + full glb ok, textures=6",
+  "  30.5s plan svg ok",
+  "  31.1s ifc ok",
+  " 282.4s thumbnail ok",
+  " 286.5s web glb 0.88 MB, tex 512px q75, tris 24000, draco=False"
+ ]
+}

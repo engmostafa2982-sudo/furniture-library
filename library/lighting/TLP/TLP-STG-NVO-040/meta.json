@@ -1,0 +1,55 @@
+{
+ "code": "TLP-STG-NVO-040",
+ "dims_m": [
+  0.4084,
+  0.4084,
+  0.612
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "shade",
+  "metal",
+  "bulb"
+ ],
+ "full_tris": 21216,
+ "web_tris": 21216,
+ "web_bytes": 841076,
+ "web_tex_px": 512,
+ "web_draco": false,
+ "textures": [
+  "TLP-STG-NVO-040_BronzeBrushed001_Color_2k.jpg",
+  "TLP-STG-NVO-040_BronzeBrushed001_NormalGL_2k.jpg",
+  "TLP-STG-NVO-040_BronzeBrushed001_Roughness_2k.jpg",
+  "TLP-STG-NVO-040_BulbWarm001_Color_2k.jpg",
+  "TLP-STG-NVO-040_BulbWarm001_NormalGL_2k.jpg",
+  "TLP-STG-NVO-040_BulbWarm001_Roughness_2k.jpg",
+  "TLP-STG-NVO-040_StainedGlass001_Color_2k.jpg",
+  "TLP-STG-NVO-040_StainedGlass001_NormalGL_2k.jpg",
+  "TLP-STG-NVO-040_StainedGlass001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/classic_family.py, lamp_stained_dome)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/lighting/TLP/TLP-STG-NVO-040/TLP-STG-NVO-040.blend",
+  "glb": "library/lighting/TLP/TLP-STG-NVO-040/TLP-STG-NVO-040.glb",
+  "web_glb": "library/lighting/TLP/TLP-STG-NVO-040/TLP-STG-NVO-040_web.glb",
+  "plan_svg": "library/lighting/TLP/TLP-STG-NVO-040/TLP-STG-NVO-040_plan.svg",
+  "ifc": "library/lighting/TLP/TLP-STG-NVO-040/TLP-STG-NVO-040.ifc",
+  "thumb": "library/lighting/TLP/TLP-STG-NVO-040/TLP-STG-NVO-040_thumb.png",
+  "textures": "library/lighting/TLP/TLP-STG-NVO-040/textures/"
+ },
+ "build_log": [
+  "   0.6s geometry ok dims=[0.4084, 0.4084, 0.612] faces=10720 slots=['shade', 'metal', 'bulb']",
+  "   0.6s seat height None",
+  "   1.6s blend + full glb ok, textures=9",
+  "  27.1s plan svg ok",
+  "  27.7s ifc ok",
+  " 344.3s thumbnail ok",
+  " 347.6s web glb 0.84 MB, tex 512px q75, tris 21216, draco=False"
+ ]
+}

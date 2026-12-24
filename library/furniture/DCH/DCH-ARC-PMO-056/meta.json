@@ -1,0 +1,55 @@
+{
+ "code": "DCH-ARC-PMO-056",
+ "dims_m": [
+  0.57,
+  0.5525,
+  0.925
+ ],
+ "seat_height_m": 0.47,
+ "slots": [
+  "frame",
+  "accent",
+  "fabric"
+ ],
+ "full_tris": 19820,
+ "web_tris": 19820,
+ "web_bytes": 792636,
+ "web_tex_px": 1024,
+ "web_draco": true,
+ "textures": [
+  "DCH-ARC-PMO-056_Fabric084Champagne_Color_2k.jpg",
+  "DCH-ARC-PMO-056_Fabric084Champagne_NormalGL_2k.jpg",
+  "DCH-ARC-PMO-056_Fabric084Champagne_Roughness_2k.jpg",
+  "DCH-ARC-PMO-056_PaintBlush001_Color_2k.jpg",
+  "DCH-ARC-PMO-056_PaintBlush001_NormalGL_2k.jpg",
+  "DCH-ARC-PMO-056_PaintBlush001_Roughness_2k.jpg",
+  "DCH-ARC-PMO-056_PaintTeal001_Color_2k.jpg",
+  "DCH-ARC-PMO-056_PaintTeal001_NormalGL_2k.jpg",
+  "DCH-ARC-PMO-056_PaintTeal001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/classic_family.py, chair_arch_pomo)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/DCH/DCH-ARC-PMO-056/DCH-ARC-PMO-056.blend",
+  "glb": "library/furniture/DCH/DCH-ARC-PMO-056/DCH-ARC-PMO-056.glb",
+  "web_glb": "library/furniture/DCH/DCH-ARC-PMO-056/DCH-ARC-PMO-056_web.glb",
+  "plan_svg": "library/furniture/DCH/DCH-ARC-PMO-056/DCH-ARC-PMO-056_plan.svg",
+  "ifc": "library/furniture/DCH/DCH-ARC-PMO-056/DCH-ARC-PMO-056.ifc",
+  "thumb": "library/furniture/DCH/DCH-ARC-PMO-056/DCH-ARC-PMO-056_thumb.png",
+  "textures": "library/furniture/DCH/DCH-ARC-PMO-056/textures/"
+ },
+ "build_log": [
+  "   0.6s geometry ok dims=[0.57, 0.5525, 0.925] faces=10351 slots=['frame', 'accent', 'fabric']",
+  "   0.6s seat height 0.47",
+  "   2.8s blend + full glb ok, textures=9",
+  "  25.1s plan svg ok",
+  "  25.8s ifc ok",
+  " 311.8s thumbnail ok",
+  " 314.5s web glb 0.79 MB, tex 1024px q80, tris 19820, draco=True"
+ ]
+}

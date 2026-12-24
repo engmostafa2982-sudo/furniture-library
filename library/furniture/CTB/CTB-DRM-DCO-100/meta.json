@@ -1,0 +1,53 @@
+{
+ "code": "CTB-DRM-DCO-100",
+ "dims_m": [
+  1.008,
+  1.008,
+  0.4015
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "top",
+  "metal",
+  "body"
+ ],
+ "full_tris": 10928,
+ "web_tris": 10928,
+ "web_bytes": 703876,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "CTB-DRM-DCO-100_GlossBlack001_Color_2k.jpg",
+  "CTB-DRM-DCO-100_GlossBlack001_NormalGL_2k.jpg",
+  "CTB-DRM-DCO-100_GlossBlack001_Roughness_2k.jpg",
+  "CTB-DRM-DCO-100_Metal007Aged_Color_2k.jpg",
+  "CTB-DRM-DCO-100_Metal007Aged_Metalness_2k.jpg",
+  "CTB-DRM-DCO-100_Metal007Aged_NormalGL_2k.jpg",
+  "CTB-DRM-DCO-100_Metal007Aged_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/classic_family.py, coffee_deco)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/CTB/CTB-DRM-DCO-100/CTB-DRM-DCO-100.blend",
+  "glb": "library/furniture/CTB/CTB-DRM-DCO-100/CTB-DRM-DCO-100.glb",
+  "web_glb": "library/furniture/CTB/CTB-DRM-DCO-100/CTB-DRM-DCO-100_web.glb",
+  "plan_svg": "library/furniture/CTB/CTB-DRM-DCO-100/CTB-DRM-DCO-100_plan.svg",
+  "ifc": "library/furniture/CTB/CTB-DRM-DCO-100/CTB-DRM-DCO-100.ifc",
+  "thumb": "library/furniture/CTB/CTB-DRM-DCO-100/CTB-DRM-DCO-100_thumb.png",
+  "textures": "library/furniture/CTB/CTB-DRM-DCO-100/textures/"
+ },
+ "build_log": [
+  "   0.6s geometry ok dims=[1.008, 1.008, 0.4015] faces=5688 slots=['top', 'metal', 'body']",
+  "   0.6s seat height None",
+  "   2.2s blend + full glb ok, textures=7",
+  "  11.6s plan svg ok",
+  "  12.1s ifc ok",
+  " 251.6s thumbnail ok",
+  " 253.4s web glb 0.70 MB, tex 1024px q82, tris 10928, draco=False"
+ ]
+}

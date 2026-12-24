@@ -1,0 +1,53 @@
+{
+ "code": "SOF-CNP-ROY-210",
+ "dims_m": [
+  2.094,
+  0.8835,
+  1.0926
+ ],
+ "seat_height_m": 0.46,
+ "slots": [
+  "frame",
+  "cushion",
+  "fabric"
+ ],
+ "full_tris": 78776,
+ "web_tris": 78776,
+ "web_bytes": 291568,
+ "web_tex_px": 512,
+ "web_draco": true,
+ "textures": [
+  "SOF-CNP-ROY-210_DamaskBurgundy001_Color_2k.jpg",
+  "SOF-CNP-ROY-210_DamaskBurgundy001_NormalGL_2k.jpg",
+  "SOF-CNP-ROY-210_DamaskBurgundy001_Roughness_2k.jpg",
+  "SOF-CNP-ROY-210_GoldLeaf001_Color_2k.jpg",
+  "SOF-CNP-ROY-210_GoldLeaf001_NormalGL_2k.jpg",
+  "SOF-CNP-ROY-210_GoldLeaf001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/classic_family.py, sofa_royal)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/SOF/SOF-CNP-ROY-210/SOF-CNP-ROY-210.blend",
+  "glb": "library/furniture/SOF/SOF-CNP-ROY-210/SOF-CNP-ROY-210.glb",
+  "web_glb": "library/furniture/SOF/SOF-CNP-ROY-210/SOF-CNP-ROY-210_web.glb",
+  "plan_svg": "library/furniture/SOF/SOF-CNP-ROY-210/SOF-CNP-ROY-210_plan.svg",
+  "ifc": "library/furniture/SOF/SOF-CNP-ROY-210/SOF-CNP-ROY-210.ifc",
+  "thumb": "library/furniture/SOF/SOF-CNP-ROY-210/SOF-CNP-ROY-210_thumb.png",
+  "textures": "library/furniture/SOF/SOF-CNP-ROY-210/textures/"
+ },
+ "build_log": [
+  "cleanup: 25 degenerate faces dissolved",
+  "   0.6s geometry ok dims=[2.094, 0.8835, 1.0926] faces=42717 slots=['frame', 'cushion', 'fabric']",
+  "   0.6s seat height 0.46",
+  "   1.2s blend + full glb ok, textures=6",
+  "  12.4s plan svg ok",
+  "  13.0s ifc ok",
+  " 378.3s thumbnail ok",
+  " 382.6s web glb 0.29 MB, tex 512px q75, tris 78776, draco=True"
+ ]
+}

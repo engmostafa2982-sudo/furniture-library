@@ -1,0 +1,54 @@
+{
+ "code": "ARM-SHL-DCO-080",
+ "dims_m": [
+  0.9758,
+  0.7252,
+  0.8022
+ ],
+ "seat_height_m": 0.44,
+ "slots": [
+  "metal",
+  "fabric",
+  "cushion"
+ ],
+ "full_tris": 35784,
+ "web_tris": 35784,
+ "web_bytes": 626724,
+ "web_tex_px": 1024,
+ "web_draco": true,
+ "textures": [
+  "ARM-SHL-DCO-080_Fabric084Emerald_Color_2k.jpg",
+  "ARM-SHL-DCO-080_Fabric084Emerald_NormalGL_2k.jpg",
+  "ARM-SHL-DCO-080_Fabric084Emerald_Roughness_2k.jpg",
+  "ARM-SHL-DCO-080_Metal007Aged_Color_2k.jpg",
+  "ARM-SHL-DCO-080_Metal007Aged_Metalness_2k.jpg",
+  "ARM-SHL-DCO-080_Metal007Aged_NormalGL_2k.jpg",
+  "ARM-SHL-DCO-080_Metal007Aged_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/classic_family.py, chair_shell_deco)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/ARM/ARM-SHL-DCO-080/ARM-SHL-DCO-080.blend",
+  "glb": "library/furniture/ARM/ARM-SHL-DCO-080/ARM-SHL-DCO-080.glb",
+  "web_glb": "library/furniture/ARM/ARM-SHL-DCO-080/ARM-SHL-DCO-080_web.glb",
+  "plan_svg": "library/furniture/ARM/ARM-SHL-DCO-080/ARM-SHL-DCO-080_plan.svg",
+  "ifc": "library/furniture/ARM/ARM-SHL-DCO-080/ARM-SHL-DCO-080.ifc",
+  "thumb": "library/furniture/ARM/ARM-SHL-DCO-080/ARM-SHL-DCO-080_thumb.png",
+  "textures": "library/furniture/ARM/ARM-SHL-DCO-080/textures/"
+ },
+ "build_log": [
+  "cleanup: 2 degenerate faces dissolved",
+  "   0.7s geometry ok dims=[0.9758, 0.7252, 0.8022] faces=18732 slots=['metal', 'fabric', 'cushion']",
+  "   0.7s seat height 0.44",
+  "   4.8s blend + full glb ok, textures=7",
+  "  30.5s plan svg ok",
+  "  31.6s ifc ok",
+  " 425.2s thumbnail ok",
+  " 437.7s web glb 0.63 MB, tex 1024px q80, tris 35784, draco=True"
+ ]
+}

@@ -1,0 +1,52 @@
+{
+ "code": "BEN-CAB-ROY-110",
+ "dims_m": [
+  1.096,
+  0.4274,
+  0.495
+ ],
+ "seat_height_m": 0.47,
+ "slots": [
+  "frame",
+  "cushion"
+ ],
+ "full_tris": 47948,
+ "web_tris": 24000,
+ "web_bytes": 947240,
+ "web_tex_px": 512,
+ "web_draco": false,
+ "textures": [
+  "BEN-CAB-ROY-110_DamaskBurgundy001_Color_2k.jpg",
+  "BEN-CAB-ROY-110_DamaskBurgundy001_NormalGL_2k.jpg",
+  "BEN-CAB-ROY-110_DamaskBurgundy001_Roughness_2k.jpg",
+  "BEN-CAB-ROY-110_GoldLeaf001_Color_2k.jpg",
+  "BEN-CAB-ROY-110_GoldLeaf001_NormalGL_2k.jpg",
+  "BEN-CAB-ROY-110_GoldLeaf001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/classic_family.py, bench_royal)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/BEN/BEN-CAB-ROY-110/BEN-CAB-ROY-110.blend",
+  "glb": "library/furniture/BEN/BEN-CAB-ROY-110/BEN-CAB-ROY-110.glb",
+  "web_glb": "library/furniture/BEN/BEN-CAB-ROY-110/BEN-CAB-ROY-110_web.glb",
+  "plan_svg": "library/furniture/BEN/BEN-CAB-ROY-110/BEN-CAB-ROY-110_plan.svg",
+  "ifc": "library/furniture/BEN/BEN-CAB-ROY-110/BEN-CAB-ROY-110.ifc",
+  "thumb": "library/furniture/BEN/BEN-CAB-ROY-110/BEN-CAB-ROY-110_thumb.png",
+  "textures": "library/furniture/BEN/BEN-CAB-ROY-110/textures/"
+ },
+ "build_log": [
+  "cleanup: 8 degenerate faces dissolved",
+  "   0.4s geometry ok dims=[1.096, 0.4274, 0.495] faces=25714 slots=['frame', 'cushion']",
+  "   0.4s seat height 0.47",
+  "   0.8s blend + full glb ok, textures=6",
+  "  14.9s plan svg ok",
+  "  15.7s ifc ok",
+  " 275.4s thumbnail ok",
+  " 276.4s web glb 0.95 MB, tex 512px q75, tris 24000, draco=False"
+ ]
+}

@@ -1,0 +1,48 @@
+{
+ "code": "RUG-AUB-ROY-250",
+ "dims_m": [
+  2.5,
+  3.5,
+  0.008
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "fabric"
+ ],
+ "full_tris": 156,
+ "web_tris": 156,
+ "web_bytes": 339288,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "RUG-AUB-ROY-250_AubussonRug001_Color_2k.jpg",
+  "RUG-AUB-ROY-250_AubussonRug001_NormalGL_2k.jpg",
+  "RUG-AUB-ROY-250_AubussonRug001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/bedroom.py, rug_plain)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/textiles/RUG/RUG-AUB-ROY-250/RUG-AUB-ROY-250.blend",
+  "glb": "library/textiles/RUG/RUG-AUB-ROY-250/RUG-AUB-ROY-250.glb",
+  "web_glb": "library/textiles/RUG/RUG-AUB-ROY-250/RUG-AUB-ROY-250_web.glb",
+  "plan_svg": "library/textiles/RUG/RUG-AUB-ROY-250/RUG-AUB-ROY-250_plan.svg",
+  "ifc": "library/textiles/RUG/RUG-AUB-ROY-250/RUG-AUB-ROY-250.ifc",
+  "thumb": "library/textiles/RUG/RUG-AUB-ROY-250/RUG-AUB-ROY-250_thumb.png",
+  "textures": "library/textiles/RUG/RUG-AUB-ROY-250/textures/"
+ },
+ "build_log": [
+  "cleanup: 16 degenerate faces dissolved",
+  "   0.1s geometry ok dims=[2.5, 3.5, 0.008] faces=82 slots=['fabric']",
+  "   0.1s seat height None",
+  "   1.5s blend + full glb ok, textures=3",
+  "   1.9s plan svg ok",
+  "   2.5s ifc ok",
+  " 196.1s thumbnail ok",
+  " 198.1s web glb 0.34 MB, tex 1024px q82, tris 156, draco=False"
+ ]
+}

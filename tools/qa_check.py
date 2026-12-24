@@ -78,10 +78,10 @@ if rng:
 # plausibility: real-world ranges per type (W, D, H, seat). Out of range -> review flag
 # (blocks approval but is not a hard failure: the source may be right and the range wrong).
 RANGES = {"SOF": ((1.2, 3.8), (0.6, 1.8), (0.6, 1.1), (0.36, 0.50)),
-          "ARM": ((0.55, 1.10), (0.60, 1.10), (0.65, 1.50), (0.36, 0.50)),        # up to 1.5 m for fan-back / peacock rattan chairs
+          "ARM": ((0.55, 1.10), (0.60, 1.45), (0.65, 1.50), (0.34, 0.50)),        # up to 1.5 m for fan-back / peacock rattan chairs; 1.45 m deep for planter's chairs with extended arms
           "POF": ((0.35, 1.30), (0.35, 1.30), (0.30, 0.50), None),
           "CTB": ((0.50, 1.80), (0.40, 1.40), (0.28, 0.50), None),
-          "STB": ((0.30, 0.70), (0.30, 0.70), (0.40, 0.70), None),
+          "STB": ((0.30, 0.80), (0.30, 0.70), (0.40, 0.76), None),          # butler's tray 0.8 m wide; gueridon / centre tables to 0.76 m
           "TVU": ((1.20, 3.00), (0.30, 0.60), (0.35, 0.80), None),
           "BKC": ((0.40, 2.40), (0.25, 0.50), (0.70, 2.40), None),
           "MJL": ((1.20, 4.00), (0.60, 1.10), (0.50, 0.90), (0.25, 0.40)),
@@ -89,18 +89,18 @@ RANGES = {"SOF": ((1.2, 3.8), (0.6, 1.8), (0.6, 1.1), (0.36, 0.50)),
           "SCR": ((0.90, 2.40), (0.05, 0.60), (1.50, 2.10), None),
           "RUG": ((0.60, 4.00), (0.50, 5.00), (0.004, 0.03), None),
           "CUR": ((0.60, 3.00), (0.03, 0.25), (2.00, 3.50), None),
-          "BED": ((0.95, 3.20), (1.95, 2.40), (0.70, 2.30), None),          # from 0.7 m for low-headboard kids cabin beds; up to 1.9 m for bunk / house-frame kids' beds, 2.3 m for four-poster beds; 3.2 m wide with built-in bedside ledges
+          "BED": ((0.95, 3.20), (1.95, 2.50), (0.70, 2.30), None),          # 2.5 m long for scrolled sleigh beds; from 0.7 m for low-headboard kids cabin beds; up to 1.9 m for bunk / house-frame kids' beds, 2.3 m for four-poster beds; 3.2 m wide with built-in bedside ledges
           "NST": ((0.35, 0.70), (0.30, 0.55), (0.40, 0.75), None),
           "DRS": ((0.80, 2.00), (0.40, 0.60), (0.70, 1.30), None),
           "WRD": ((0.80, 3.60), (0.50, 0.75), (1.80, 2.70), None),
           "BEN": ((0.80, 1.80), (0.30, 0.55), (0.40, 0.95), (0.40, 0.52)),       # up to 0.95 for settles with a back
           "VNT": ((0.80, 1.40), (0.35, 0.60), (0.70, 0.80), None),
           "DTB": ((0.80, 3.20), (0.80, 1.30), (0.72, 0.78), None),
-          "DCH": ((0.40, 0.70), (0.45, 0.70), (0.72, 1.05), (0.43, 0.50)),
+          "DCH": ((0.40, 0.70), (0.45, 0.70), (0.72, 1.15), (0.43, 0.50)),        # high-back royal dining chairs to 1.15 m
           "SBD": ((1.20, 2.40), (0.38, 0.55), (0.65, 0.95), None),
           "CAB": ((0.60, 1.60), (0.35, 0.65), (1.10, 2.20), None),
           "DSK": ((1.00, 2.20), (0.55, 1.60), (0.55, 0.78), None),          # 0.55-0.65 kids' desks; depth up to 1.6 m for L-shaped corner desks
-          "PED": ((0.35, 0.50), (0.45, 0.65), (0.50, 0.75), None),
+          "PED": ((0.30, 0.50), (0.30, 0.65), (0.50, 1.20), None),          # display columns 0.9-1.2 m
           "CRD": ((1.00, 2.20), (0.35, 0.55), (0.55, 0.85), None),
           "OCH": ((0.55, 0.80), (0.55, 0.80), (0.85, 1.35), (0.42, 0.55)),
           "CRB": ((1.00, 1.50), (0.60, 0.85), (0.80, 1.05), None),

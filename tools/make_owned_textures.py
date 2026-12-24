@@ -1424,3 +1424,184 @@ col = col * (1 - stroke[..., None]) + BK * stroke[..., None]
 save("MonoArt002", {"Color": col * (1 + 0.012 * g[..., None]), "NormalGL": normal_from(0.08 * g + 0.4 * stroke, 1.0),
                     "Roughness": (0.86 - 0.2 * stroke) * 255},
      {"dimX_cm": 90, "dimY_cm": 120, "desc": "original painting: five black dry-brush ink bands on white, 900 x 1200 mm"})
+
+# ================================================================ batch 20 (classic family: royal, English classic, art schools)
+# ---------------------------------------------------------------- gold leaf (water gilding, burnished), 0.32 m tile: 80 mm leaves in staggered rows
+r_ = np.random.default_rng(201); n = 1024
+yy, xx = np.mgrid[0:n, 0:n]
+leaf = 256                                                                    # 80 mm at 3.2 px/mm
+row = yy // leaf; xs = (xx + (row % 2) * leaf // 2) % n
+lx, ly = xs % leaf, yy % leaf
+seam = ((lx < 5) | (ly < 4)).astype(float)                                    # 1.5 mm overlaps, slightly brighter and raised
+tone = r_.normal(0, 1, (n // leaf + 1, n // leaf + 2))[row, xs // leaf]        # each leaf a touch different
+cloud = _fine(r_, n, 40); fine = _fine(r_, n, 1.5)
+bole = np.clip((_fine(r_, n, 6) - 2.9) * 2, 0, 1) * 0.35                       # very rare, small worn spots showing red bole
+GOLD, BOLE = np.array((214, 172, 94)), np.array((150, 74, 52))
+col = GOLD * (1 + 0.012 * tone[..., None] + 0.015 * cloud[..., None] + 0.015 * seam[..., None])
+col = col * (1 - bole[..., None] * 0.6) + BOLE * bole[..., None] * 0.6
+save("GoldLeaf001", {"Color": col, "NormalGL": normal_from(0.15 * cloud + 0.15 * seam + 0.05 * fine, 0.5),
+                     "Roughness": (0.24 + 0.04 * cloud - 0.03 * seam + 0.25 * bole).clip(0, 1) * 255},
+     {"dimX_cm": 32, "dimY_cm": 32, "desc": "water-gilded 23.5 ct gold leaf on gesso and red bole, burnished, lightly antiqued; 80 mm leaves in staggered rows, 0.32 m tile"})
+
+
+# ---------------------------------------------------------------- damask / brocade (original ogee and flower motif), 0.64 m repeat, half-drop
+def damask(name, ground, figure, seed, desc, figure_rough=0.32, ground_rough=0.78, metallic_fig=False):
+    r_ = np.random.default_rng(seed); n = 1024
+    yy, xx = np.mgrid[0:n, 0:n] / n                                           # one tile = two motifs (half drop)
+    m = np.zeros((n, n), bool)
+    for ox, oy in ((0.25, 0.25), (0.75, 0.75)):
+        for dx in (-1, 0, 1):
+            for dy in (-1, 0, 1):
+                u, v = xx - ox - dx, yy - oy - dy
+                th = np.arctan2(v, u); rr = np.hypot(u, v * 0.8)
+                m |= rr < 0.11 * (0.55 + 0.45 * np.abs(np.cos(3 * th)))       # six-petal flower
+                m |= (rr > 0.138) & (rr < 0.146) & (rr * (0.55 + 0.45 * np.abs(np.cos(9 * th))) > 0.09)   # scalloped ring
+                for k in range(8):                                            # eight pointed acanthus leaves, curling
+                    a = np.pi / 8 + k * np.pi / 4; L = 0.085 if k % 2 == 0 else 0.06
+                    lu, lv = u * np.cos(a) + v * np.sin(a) - 0.155, -u * np.sin(a) + v * np.cos(a)
+                    lv = lv - 0.25 * lu ** 2 / L                               # gentle curl
+                    m |= (lu > 0) & (lu < L) & (np.abs(lv) < 0.018 * np.sin(np.pi * np.clip(lu / L, 0, 1)) ** 0.8)
+    ogee = np.minimum(np.abs(xx - 0.5 - 0.22 * np.sin(2 * np.pi * yy)), np.abs(xx - 0.22 * np.sin(2 * np.pi * yy + np.pi)))
+    ogee = np.minimum(ogee, np.abs(xx - 1 - 0.22 * np.sin(2 * np.pi * yy + np.pi)))
+    m |= (ogee < 0.008)
+    tw = np.sin((np.arange(n)[None, :] + np.arange(n)[:, None]) * 2 * np.pi / 6)   # warp-faced satin twill
+    tw2 = np.sin((np.arange(n)[None, :] - np.arange(n)[:, None]) * 2 * np.pi / 6)  # weft-faced figure
+    f = m.astype(float); fine = _fine(r_, n, 1.2)
+    col = (np.array(ground) * (1 - f[..., None]) + np.array(figure) * f[..., None]) * (1 + 0.03 * fine[..., None] + 0.02 * np.where(m, tw2, tw)[..., None])
+    rough = np.where(m, figure_rough, ground_rough) + 0.03 * fine
+    save(name, {"Color": col, "NormalGL": normal_from(0.25 * np.where(m, tw2, tw) + 0.3 * f + 0.1 * fine, 0.6),
+                "Roughness": rough.clip(0, 1) * 255}, {"dimX_cm": 64, "dimY_cm": 64, "desc": desc})
+
+
+damask("DamaskBurgundy001", (98, 26, 36), (132, 42, 50), 202,
+       "original silk-look damask: tone-on-tone burgundy, satin figure (six-petal flower, leaves and ogee lattice) on a matt twill ground, 0.64 m half-drop repeat")
+damask("BrocadeIvoryGold001", (222, 210, 186), (198, 160, 92), 203,
+       "original brocade: gold-thread figure (six-petal flower, leaves and ogee lattice) on an ivory satin ground, 0.64 m half-drop repeat", figure_rough=0.35, ground_rough=0.55)
+
+# ---------------------------------------------------------------- tartan (original sett, not a registered tartan), 0.18 m repeat, 2/2 twill wool
+r_ = np.random.default_rng(204); n = 1024
+G, K, N, R, Y = (34, 70, 50), (22, 22, 24), (30, 38, 64), (132, 32, 38), (198, 152, 62)
+half = [(G, 26), (K, 4), (N, 18), (R, 3), (N, 18), (K, 4), (G, 26), (Y, 3)]
+sett = half + half[::-1]
+tot = sum(c for _, c in sett); px = []
+for c, w in sett: px += [c] * int(round(w * n / tot))
+px = (px + [px[-1]] * n)[:n]
+stripe = np.array(px, float)
+yy, xx = np.mgrid[0:n, 0:n]
+twill = (((xx + yy) // 3) % 2).astype(bool)                                     # 2/2 twill: warp shows on half the cells
+col = np.where(twill[..., None], stripe[xx], stripe[yy])
+fuzz = _fine(r_, n, 1.0); cl = _fine(r_, n, 20)
+col = col * (1 + 0.06 * fuzz[..., None] + 0.03 * cl[..., None])
+save("Tartan001", {"Color": col, "NormalGL": normal_from(0.5 * twill + 0.3 * fuzz, 0.7), "Roughness": (0.9 + 0.03 * fuzz).clip(0, 1) * 255},
+     {"dimX_cm": 18, "dimY_cm": 18, "desc": "original tartan sett (forest green, navy and black with burgundy and ochre overchecks), woven wool 2/2 twill, 0.18 m repeat"})
+
+# ---------------------------------------------------------------- satin lacquers: De Stijl primaries and a rococo duck-egg
+paint("PaintRed001", (176, 34, 30), 205, "signal red satin lacquer, slight orange-peel, 0.5 m tile")
+paint("PaintYellow001", (230, 182, 30), 206, "primary yellow satin lacquer, slight orange-peel, 0.5 m tile")
+paint("PaintBlue001", (28, 62, 138), 207, "primary blue satin lacquer, slight orange-peel, 0.5 m tile")
+paint("PaintDuckEgg001", (190, 210, 202), 208, "duck-egg blue chalky satin paint (painted French furniture), 0.5 m tile")
+
+# ---------------------------------------------------------------- leaded stained glass (original cells), 0.30 m tile
+r_ = np.random.default_rng(209); n = 1024
+pts = r_.random((26, 2)) * n
+PAL = np.array([(200, 136, 44), (118, 136, 56), (224, 180, 84), (56, 96, 64), (232, 216, 174), (170, 96, 40)], float)
+cc = PAL[r_.integers(0, len(PAL), len(pts))]
+yy, xx = np.mgrid[0:n, 0:n].astype(float)
+d1 = np.full((n, n), 1e9); d2 = np.full((n, n), 1e9); idx = np.zeros((n, n), int)
+for k, (px_, py_) in enumerate(pts):
+    for ox in (-n, 0, n):
+        for oy in (-n, 0, n):
+            d = np.hypot(xx - px_ - ox, yy - py_ - oy)
+            closer = d < d1
+            d2 = np.where(closer, d1, np.minimum(d2, d)); idx = np.where(closer, k, idx); d1 = np.minimum(d1, d)
+lead = (d2 - d1) < 9                                                           # ~2.6 mm came
+mott = _fine(r_, n, 14); seed_ = _fine(r_, n, 2)
+col = cc[idx] * (1 + 0.08 * mott[..., None] + 0.02 * seed_[..., None])
+col[lead] = (44, 42, 38)
+save("StainedGlass001", {"Color": col, "NormalGL": normal_from(1.2 * lead + 0.15 * mott, 0.8),
+                         "Roughness": np.where(lead, 0.55, 0.12 + 0.03 * mott).clip(0, 1) * 255},
+     {"dimX_cm": 30, "dimY_cm": 30, "desc": "original leaded stained glass: amber, honey, olive, deep green and opal cream cells in lead came, 0.30 m tile"})
+
+# ---------------------------------------------------------------- floral wallpaper (original trail), 0.53 m straight repeat
+r_ = np.random.default_rng(210); n = 1024
+yy, xx = np.mgrid[0:n, 0:n].astype(float); yy = n - 1 - yy
+SAGEG, STEM, LEAF, PET, CEN = np.array((188, 196, 172)), np.array((112, 124, 92)), np.array((140, 152, 112)), np.array((236, 226, 210)), np.array((204, 150, 120))
+col = np.zeros((n, n, 3)) + SAGEG
+for k, x0 in enumerate((180, 690)):
+    sx = x0 + 60 * np.sin(yy / n * 2 * np.pi + k * 2)
+    col[np.abs(xx - sx) < 3.5] = STEM
+    for j in range(6):
+        y0 = (j + 0.5) * n / 6 + k * 40; s = 1 if j % 2 else -1
+        cx = x0 + 60 * np.sin(y0 / n * 2 * np.pi + k * 2) + s * 46
+        lu, lv = xx - cx, yy - y0
+        a = np.radians(35 * s); u = lu * np.cos(a) + lv * np.sin(a); v = -lu * np.sin(a) + lv * np.cos(a)
+        col[(u / 42) ** 2 + (v / 15) ** 2 < 1] = LEAF
+    for y0 in (n * 0.18 + k * 300, n * 0.68 + k * 300):
+        y0 %= n; cx = x0 + 60 * np.sin(y0 / n * 2 * np.pi + k * 2)
+        for ddx in (-n, 0, n):
+            for ddy in (-n, 0, n):
+                u, v = xx - cx - ddx, yy - y0 - ddy; th = np.arctan2(v, u); rr = np.hypot(u, v)
+                col[rr < 40 * (0.6 + 0.4 * np.abs(np.cos(2.5 * th)))] = PET
+                col[rr < 11] = CEN
+g = _fine(r_, n, 1.2)
+save("WallpaperFloral001", {"Color": col * (1 + 0.012 * g[..., None]), "NormalGL": normal_from(0.06 * g, 1.0),
+                            "Roughness": np.full((n, n), 0.72 * 255) + 4 * g},
+     {"dimX_cm": 53, "dimY_cm": 53, "desc": "original trailing-flower wallpaper: ivory blooms and sage leaves on a soft sage ground, printed paper, 0.53 m straight repeat"})
+
+# ---------------------------------------------------------------- Aubusson-style flat-weave rug, 2.5 x 3.5 m (original design, 1 px = 2 mm)
+r_ = np.random.default_rng(211)
+W, H = 1250, 1750
+yy, xx = np.mgrid[0:H, 0:W].astype(float)
+CRM, ROSE, DROSE, SAGE2, GOLD2, BLU2 = (np.array(c, float) for c in ((222, 208, 186), (196, 140, 128), (150, 88, 82), (138, 152, 112), (204, 164, 98), (126, 142, 152)))
+col = np.zeros((H, W, 3)) + CRM
+dx = np.minimum(xx, W - 1 - xx); dy = np.minimum(yy, H - 1 - yy); d = np.minimum(dx, dy)
+col[(d >= 30) & (d < 140)] = BLU2                                                 # border ground
+col[((d >= 22) & (d < 30)) | ((d >= 140) & (d < 148))] = GOLD2
+t = np.where(dy < dx, xx, yy)                                                     # border vine with leaves and roses
+vine = np.abs(d - 85 - 30 * np.sin(t / 70.0)) < 4
+col[vine & (d >= 30) & (d < 140)] = SAGE2
+bud = (np.hypot(((t % 140) - 70), d - 85 - 30 * np.sin(np.floor(t / 140) * 140 / 70.0 + 1.0)) < 18) & (d >= 30) & (d < 140)
+col[bud] = ROSE
+cx, cy = W / 2, H / 2
+e = np.hypot((xx - cx) / 300, (yy - cy) / 420)                                     # central oval medallion
+col[e < 1.0] = DROSE
+col[e < 0.93] = CRM
+th = np.arctan2(yy - cy, xx - cx)
+wreath = (e > 0.70) & (e < 0.86)
+col[wreath & (np.cos(16 * th) > 0.2)] = SAGE2
+col[wreath & (np.cos(16 * th) < -0.6)] = ROSE
+col[e < 0.32] = GOLD2
+col[(e < 0.26) & (np.cos(5 * th) > 0.3)] = ROSE
+for sx in (0, 1):                                                                 # corner spandrels: quarter ovals
+    for sy in (0, 1):
+        ex = np.hypot((xx - sx * (W - 1)) / 260, (yy - sy * (H - 1)) / 260)
+        col[(ex < 1.0) & (d >= 148)] = np.where(((ex < 0.9) & (ex > 0.75))[..., None], SAGE2, DROSE)[(ex < 1.0) & (d >= 148)]
+weave = np.sin(xx * np.pi / 1.5) * 0.5 + 0.5; fib = r_.normal(0, 1, (H, W)); ab = _blur(r_.normal(0, 1, (H, W)), 30)
+col = col * (1 + 0.03 * weave[..., None] + 0.025 * fib[..., None] + 0.03 * ab[..., None])
+save("AubussonRug001", {"Color": col, "NormalGL": normal_from(0.4 * weave + 0.2 * fib, 0.6), "Roughness": (0.9 + 0.03 * fib.clip(-1, 1)) * 255},
+     {"dimX_cm": 250, "dimY_cm": 350, "desc": "original Aubusson-style flat-weave wool rug: cream field, dusty-rose oval medallion with a sage and rose wreath, blue-grey border with a rose vine, 2.5 x 3.5 m, mapped once"})
+
+# ---------------------------------------------------------------- Art Deco rug, 2.0 x 3.0 m (original fans and steps, 1 px = 2 mm)
+r_ = np.random.default_rng(212)
+W, H = 1000, 1500
+yy, xx = np.mgrid[0:H, 0:W].astype(float)
+NV, GD, IV = np.array((28, 38, 60), float), np.array((196, 156, 84), float), np.array((214, 204, 184), float)
+col = np.zeros((H, W, 3)) + NV
+d = np.minimum(np.minimum(xx, W - 1 - xx), np.minimum(yy, H - 1 - yy))
+col[((d >= 40) & (d < 46)) | ((d >= 60) & (d < 64))] = GD
+for sx in (0, 1):                                                                 # corner fans
+    for sy in (0, 1):
+        ox, oy = 70 + sx * (W - 141), 70 + sy * (H - 141)
+        u, v = np.abs(xx - ox), np.abs(yy - oy); rr = np.hypot(u, v); th = np.arctan2(v, u)
+        inq = ((xx - ox) * (1 - 2 * sx) >= 0) & ((yy - oy) * (1 - 2 * sy) >= 0)
+        col[inq & (rr < 230) & (np.cos(th * 18) > 0.6)] = GD
+        col[inq & (np.abs(rr - 236) < 4)] = GD
+cx, cy = W / 2, H / 2
+dm = np.abs(xx - cx) / 300 + np.abs(yy - cy) / 450                                # stepped central diamond
+for k, c in enumerate((GD, NV, IV, NV, GD)):
+    col[np.floor(dm * 10) == 9 - 2 * k] = c
+col[dm < 0.12] = GD
+tuft = r_.normal(0, 1, (H // 2 + 1, W // 2 + 1))[(yy // 2).astype(int), (xx // 2).astype(int)]; fib = r_.normal(0, 1, (H, W))
+col = col * (1 + 0.035 * tuft[..., None] + 0.02 * fib[..., None])
+save("DecoRug001", {"Color": col, "NormalGL": normal_from(0.5 + 0.25 * tuft + 0.15 * fib, 0.9), "Roughness": (0.92 + 0.03 * fib.clip(-1, 1)) * 255},
+     {"dimX_cm": 200, "dimY_cm": 300, "desc": "original Art Deco cut-pile wool rug: navy field, gold corner fans and double border, stepped gold and ivory central diamond, 2.0 x 3.0 m, mapped once"})

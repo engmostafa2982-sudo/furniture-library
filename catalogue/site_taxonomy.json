@@ -658,7 +658,9 @@
      "id": "royal",
      "name_ar": "ملكي وقصور",
      "name_en": "Royal and palatial",
-     "library_styles": [],
+     "library_styles": [
+      "modern_classic"
+     ],
      "intent_ar": "حفر مذهّب، وأقمشة تقيلة، وتماثل كامل؛ مقياس قصور.",
      "intent_en": "Gilded carving, heavy fabrics, full symmetry; palace scale.",
      "materials": {
@@ -671,7 +673,17 @@
        "MAT-FAB-EMR-084",
        "MAT-STN-WHT-021",
        "MAT-STN-MRB-014",
-       "MAT-TEX-MED-001"
+       "MAT-TEX-MED-001",
+       "MAT-MET-GLF-001",
+       "MAT-WOD-MAH-066",
+       "MAT-FAB-DMS-001",
+       "MAT-FAB-BRC-001",
+       "MAT-FAB-BRG-084",
+       "MAT-FAB-PWB-084",
+       "MAT-PNT-DEG-001",
+       "MAT-GLS-CRY-001",
+       "MAT-TEX-AUB-001",
+       "MAT-STN-BLK-016"
       ],
       "accent": [
        "MAT-GLS-MIR-001"
@@ -693,87 +705,91 @@
        "MAT-PNT-CHR-001"
       ]
      },
-     "needs_ar": "خشب محفور ومذهّب، وورق دهب، وبروكار وداماسك، ونجف كريستال",
-     "needs_en": "Carved and gilded wood, gold leaf, brocade and damask, crystal chandeliers",
+     "needs_ar": "الحفر معمول بخطوط وأشكال مقولبة ولفات ووردات، مش نحت أكانتس حقيقي؛ ده الناقص لمستوى القصور الكامل",
+     "needs_en": "Carving is suggested by modelled outlines, scrolls and rosettes, not sculpted acanthus; that is the gap to true palace level",
      "styles": [
       {
        "id": "baroque",
        "name_ar": "باروك",
        "name_en": "Baroque",
-       "fit": "none",
-       "maps_to": null,
+       "fit": "near",
+       "maps_to": "modern_classic",
        "palette": [
         "#3a1f1a",
         "#b8913b",
         "#7a1e24",
         "#efe2c4"
        ],
-       "shift_ar": "حفر تقيل ودهب وأحمر غامق.",
-       "shift_en": "Heavy carving, gold, deep red.",
+       "shift_ar": "حفر مذهّب، ودمسكو عنابي، ونجف كريستال، ورخام.",
+       "shift_en": "Gilt carved frames, burgundy damask, crystal chandelier, marble.",
        "prefer": [
-        "MAT-WOD-WAL-066",
-        "MAT-MET-BRS-007"
+        "MAT-MET-GLF-001",
+        "MAT-FAB-DMS-001",
+        "MAT-GLS-CRY-001",
+        "MAT-STN-WHT-021"
        ]
       },
       {
        "id": "rococo",
        "name_ar": "روكوكو",
        "name_en": "Rococo",
-       "fit": "none",
-       "maps_to": null,
+       "fit": "near",
+       "maps_to": "modern_classic",
        "palette": [
         "#f3ebe0",
         "#d8c3a5",
         "#c9a2a8",
         "#b8913b"
        ],
-       "shift_ar": "منحنيات خفيفة وباستيل ودهب.",
-       "shift_en": "Light curves, pastels and gilt.",
+       "shift_ar": "أزرق فاتح مطفي، ومخمل بودري، وكومود بومبيه، ودهب خفيف.",
+       "shift_en": "Duck-egg paint, powder-blue velvet, bombe commode, light gilding.",
        "prefer": [
-        "MAT-PNT-BLS-001",
-        "MAT-MET-BRS-007",
-        "MAT-FAB-IVR-084"
+        "MAT-PNT-DEG-001",
+        "MAT-FAB-PWB-084",
+        "MAT-MET-GLF-001",
+        "MAT-TEX-AUB-001"
        ]
       },
       {
        "id": "empire",
        "name_ar": "إمباير",
        "name_en": "Empire",
-       "fit": "none",
-       "maps_to": null,
+       "fit": "near",
+       "maps_to": "modern_classic",
        "palette": [
         "#1c2c4a",
         "#b8913b",
         "#6a2a1f",
         "#efe6d2"
        ],
-       "shift_ar": "أعمدة وزخارف رومانية وماهوجني.",
-       "shift_en": "Columns, Roman motifs, mahogany.",
+       "shift_ar": "ماهوجني مع إكسسوار مذهب، وسرير مزلقة، وجيريدون على عمود.",
+       "shift_en": "Mahogany with gilt mounts, sleigh bed, column gueridon.",
        "prefer": [
-        "MAT-WOD-WAL-066",
-        "MAT-MET-BRS-007",
-        "MAT-FAB-NVY-084"
+        "MAT-WOD-MAH-066",
+        "MAT-MET-GLF-001",
+        "MAT-STN-BLK-016",
+        "MAT-FAB-BRG-084"
        ]
       },
       {
        "id": "italian_classic",
        "name_ar": "إيطاليان كلاسيك",
        "name_en": "Italian classic",
-       "fit": "none",
-       "maps_to": null,
+       "fit": "near",
+       "maps_to": "modern_classic",
        "palette": [
         "#efe6d6",
         "#c8a76b",
         "#6b4a2e",
         "#2c2a28"
        ],
-       "shift_ar": "رخام كتير وحفر ودهب.",
-       "shift_en": "Abundant marble, carving and gilt.",
+       "shift_ar": "رخام أبيض، وقواعد مخروطة، وأعمدة محززة، ونحاس.",
+       "shift_en": "White marble, turned pedestals, fluted columns, brass.",
        "prefer": [
-        "MAT-STN-MRB-014",
         "MAT-STN-WHT-021",
-        "MAT-MET-BRS-007",
-        "MAT-WOD-WAL-066"
+        "MAT-WOD-MAH-066",
+        "MAT-MET-GLF-001",
+        "MAT-FAB-BRC-001"
        ]
       }
      ]
@@ -798,11 +814,18 @@
        "MAT-PNT-NVY-001",
        "MAT-PNT-GRG-001",
        "MAT-TEX-RUN-001",
-       "MAT-TEX-MED-001"
+       "MAT-TEX-MED-001",
+       "MAT-WOD-MAH-066",
+       "MAT-LEA-OXB-029",
+       "MAT-FAB-TRT-001",
+       "MAT-FAB-BRG-084",
+       "MAT-WPP-FLR-001"
       ],
       "accent": [
        "MAT-FAB-CHP-084",
-       "MAT-GLS-MIR-001"
+       "MAT-GLS-MIR-001",
+       "MAT-CAN-WEB-001",
+       "MAT-WOD-TEA-068"
       ],
       "avoid": [
        "MAT-RTN-NAT-011",
@@ -820,34 +843,35 @@
        "MAT-PNT-BLS-001"
       ]
      },
-     "needs_ar": "خشب ماهوجني، وتشيسترفيلد، وورق حائط مورد، وتارتان",
-     "needs_en": "Mahogany, Chesterfield leather, floral wallpaper, tartan",
+     "needs_ar": "",
+     "needs_en": "",
      "styles": [
       {
        "id": "victorian",
        "name_ar": "فيكتوريان",
        "name_en": "Victorian",
-       "fit": "none",
-       "maps_to": null,
+       "fit": "near",
+       "maps_to": "modern_classic",
        "palette": [
         "#4a1f1f",
         "#2f3b2a",
         "#b8913b",
         "#e9dcc4"
        ],
-       "shift_ar": "غامق ومزدحم: قطيفة ونقوش كتير.",
-       "shift_en": "Dark and layered: velvet, many patterns.",
+       "shift_ar": "ماهوجني، وتشسترفيلد، ومكتبة بزجاج، وورق حائط ورد، وتارتان.",
+       "shift_en": "Mahogany, Chesterfield, glazed bookcase, floral wallpaper, tartan.",
        "prefer": [
-        "MAT-WOD-WAL-066",
-        "MAT-FAB-EMR-084",
-        "MAT-MET-BRS-007"
+        "MAT-WOD-MAH-066",
+        "MAT-LEA-OXB-029",
+        "MAT-FAB-TRT-001",
+        "MAT-WPP-FLR-001"
        ]
       },
       {
        "id": "georgian",
        "name_ar": "جورجيان",
        "name_en": "Georgian",
-       "fit": "base",
+       "fit": "near",
        "maps_to": "modern_classic",
        "palette": [
         "#e9e4d8",
@@ -855,19 +879,20 @@
         "#6b5a45",
         "#2f3a4a"
        ],
-       "shift_ar": "تماثل وألوان هادية وحشوات بسيطة.",
-       "shift_en": "Symmetry, muted colours, simple panelling.",
+       "shift_ar": "ماهوجني بسطح جلد، ونسب متزنة، ونحاس.",
+       "shift_en": "Mahogany with leather, balanced proportions, brass.",
        "prefer": [
-        "MAT-PNT-GRG-001",
-        "MAT-WOD-WAL-066",
-        "MAT-MET-BRS-007"
+        "MAT-WOD-MAH-066",
+        "MAT-LEA-OXB-029",
+        "MAT-MET-BRS-007",
+        "MAT-FAB-BRG-084"
        ]
       },
       {
        "id": "regency",
        "name_ar": "ريجنسي",
        "name_en": "Regency",
-       "fit": "base",
+       "fit": "near",
        "maps_to": "modern_classic",
        "palette": [
         "#f0e9dc",
@@ -875,19 +900,20 @@
         "#b8913b",
         "#7a4a2a"
        ],
-       "shift_ar": "خطوط رفيعة، وخطوط مقلّمة، ونحاس.",
-       "shift_en": "Slender lines, stripes, brass.",
+       "shift_ar": "رجول سيف، وخطوط نحاس، ومرايا محدبة، وماهوجني.",
+       "shift_en": "Sabre legs, brass lines, convex mirrors, mahogany.",
        "prefer": [
-        "MAT-PNT-NVY-001",
-        "MAT-MET-BRS-007",
-        "MAT-TEX-STP-001"
+        "MAT-WOD-MAH-066",
+        "MAT-MET-GLF-001",
+        "MAT-FAB-BRG-084",
+        "MAT-MET-BRS-007"
        ]
       },
       {
        "id": "colonial",
        "name_ar": "كولونيال",
        "name_en": "Colonial",
-       "fit": "base",
+       "fit": "near",
        "maps_to": "modern_classic",
        "palette": [
         "#efe6d6",
@@ -895,12 +921,13 @@
         "#2f4a3a",
         "#c9b48a"
        ],
-       "shift_ar": "خشب غامق مع راتان وأبيض.",
-       "shift_en": "Dark wood with rattan and white.",
+       "shift_ar": "تيك وخوص، وصواني بتلر، وجلد.",
+       "shift_en": "Teak and cane, butler's trays, leather.",
        "prefer": [
-        "MAT-WOD-WAL-066",
+        "MAT-WOD-TEA-068",
         "MAT-CAN-WEB-001",
-        "MAT-PNT-WHT-001"
+        "MAT-WOD-MAH-066",
+        "MAT-LEA-TAN-029"
        ]
       }
      ]
@@ -910,7 +937,8 @@
      "name_ar": "مدارس فنية",
      "name_en": "Art movements",
      "library_styles": [
-      "modern_classic"
+      "modern_classic",
+      "modern"
      ],
      "intent_ar": "ستايلات فنية جريئة؛ شكل وخامات مميزة جدًا.",
      "intent_en": "Bold art movements; highly specific forms and materials.",
@@ -925,11 +953,20 @@
        "MAT-GLS-MIR-001",
        "MAT-WOD-WAL-066",
        "MAT-PNT-BLK-001",
-       "MAT-PNT-GBK-001"
+       "MAT-PNT-GBK-001",
+       "MAT-PNT-RED-001",
+       "MAT-PNT-YEL-001",
+       "MAT-PNT-BLU-001",
+       "MAT-TEX-DCO-001",
+       "MAT-GLS-OPL-001",
+       "MAT-PNT-DEG-001"
       ],
       "accent": [
        "MAT-GLS-FLT-001",
-       "MAT-GLS-BRZ-001"
+       "MAT-GLS-BRZ-001",
+       "MAT-GLS-STN-001",
+       "MAT-PNT-BLS-001",
+       "MAT-PNT-TEA-001"
       ],
       "avoid": [
        "MAT-RTN-NAT-011",
@@ -945,14 +982,14 @@
        "MAT-WOD-WOK-068"
       ]
      },
-     "needs_ar": "ورنيش بيانو أسود، وأشكال مروحة، وخشب منحني (نوفو)، وألوان أساسية (دي ستايل)",
-     "needs_en": "Black piano lacquer, fan motifs, bent organic wood (nouveau), primary colours (De Stijl)",
+     "needs_ar": "الآرت نوفو والبوست مودرن والدي ستايل لسه قطعهم قليلة (2 لـ 3 قطع لكل واحد)",
+     "needs_en": "Art Nouveau, postmodern and De Stijl still have few pieces (2 to 3 each)",
      "styles": [
       {
        "id": "art_deco",
        "name_ar": "آرت ديكو",
        "name_en": "Art Deco",
-       "fit": "base",
+       "fit": "near",
        "maps_to": "modern_classic",
        "palette": [
         "#111111",
@@ -960,70 +997,76 @@
         "#1f4a3f",
         "#e9e0cf"
        ],
-       "shift_ar": "هندسة، ومراوح، ونحاس، وقطيفة زمردي.",
-       "shift_en": "Geometry, fans, brass, emerald velvet.",
+       "shift_ar": "لاكيه أسود بيانو، ومراوح نحاس، ومخمل زمردي، ومرايا مشطوفة.",
+       "shift_en": "Piano-black lacquer, brass fans, emerald velvet, bevelled mirrors.",
        "prefer": [
+        "MAT-PNT-GBK-001",
         "MAT-MET-BRS-007",
         "MAT-FAB-EMR-084",
-        "MAT-STN-BLK-016",
-        "MAT-GLS-MIR-001"
+        "MAT-TEX-DCO-001"
        ]
       },
       {
        "id": "art_nouveau",
        "name_ar": "آرت نوفو",
        "name_en": "Art Nouveau",
-       "fit": "none",
-       "maps_to": null,
+       "fit": "base",
+       "maps_to": "modern_classic",
        "palette": [
         "#4a5a3a",
         "#b8913b",
         "#c9a27a",
         "#efe6d2"
        ],
-       "shift_ar": "منحنيات نباتية وزجاج معشق.",
-       "shift_en": "Plant curves, stained glass.",
+       "shift_ar": "خشب منحني عضوي، وزجاج معشق، وبرونز.",
+       "shift_en": "Bent organic wood, stained glass, bronze.",
        "prefer": [
         "MAT-WOD-WAL-066",
-        "MAT-MET-BRS-007"
+        "MAT-GLS-STN-001",
+        "MAT-MET-BBZ-001",
+        "MAT-WOD-MAH-066"
        ]
       },
       {
        "id": "postmodern",
        "name_ar": "بوست مودرن",
        "name_en": "Postmodern",
-       "fit": "none",
-       "maps_to": null,
+       "fit": "base",
+       "maps_to": "modern",
        "palette": [
         "#f2c6c2",
         "#8fb3c9",
         "#f2d05e",
         "#1b1b1b"
        ],
-       "shift_ar": "أشكال مبالغ فيها وألوان مرحة.",
-       "shift_en": "Exaggerated forms, playful colour.",
+       "shift_ar": "ألوان باستيل، وأعمدة واقواس مرحة.",
+       "shift_en": "Pastels, playful columns and arches.",
        "prefer": [
         "MAT-PNT-BLS-001",
-        "MAT-PNT-SKY-001"
+        "MAT-PNT-TEA-001",
+        "MAT-PNT-YEL-001",
+        "MAT-STN-WHT-021"
        ]
       },
       {
        "id": "de_stijl",
        "name_ar": "دي ستايل",
        "name_en": "De Stijl",
-       "fit": "none",
-       "maps_to": null,
+       "fit": "base",
+       "maps_to": "modern",
        "palette": [
         "#c8102e",
         "#1d3f9a",
         "#f2c200",
         "#111111"
        ],
-       "shift_ar": "مستطيلات وألوان أساسية بس.",
-       "shift_en": "Rectangles and primary colours only.",
+       "shift_ar": "أحمر وأصفر وأزرق مع أسود وأبيض في ألواح.",
+       "shift_en": "Red, yellow and blue with black and white planes.",
        "prefer": [
-        "MAT-PNT-BLK-001",
-        "MAT-PNT-WHT-001"
+        "MAT-PNT-RED-001",
+        "MAT-PNT-YEL-001",
+        "MAT-PNT-BLU-001",
+        "MAT-PNT-BLK-001"
        ]
       }
      ]

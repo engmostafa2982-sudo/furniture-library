@@ -1,0 +1,53 @@
+{
+ "code": "ARM-FTL-ROY-068",
+ "dims_m": [
+  0.674,
+  0.7503,
+  1.0071
+ ],
+ "seat_height_m": 0.46,
+ "slots": [
+  "frame",
+  "cushion",
+  "fabric"
+ ],
+ "full_tris": 58412,
+ "web_tris": 58412,
+ "web_bytes": 299884,
+ "web_tex_px": 512,
+ "web_draco": true,
+ "textures": [
+  "ARM-FTL-ROY-068_BrocadeIvoryGold001_Color_2k.jpg",
+  "ARM-FTL-ROY-068_BrocadeIvoryGold001_NormalGL_2k.jpg",
+  "ARM-FTL-ROY-068_BrocadeIvoryGold001_Roughness_2k.jpg",
+  "ARM-FTL-ROY-068_GoldLeaf001_Color_2k.jpg",
+  "ARM-FTL-ROY-068_GoldLeaf001_NormalGL_2k.jpg",
+  "ARM-FTL-ROY-068_GoldLeaf001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/classic_family.py, armchair_royal)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/ARM/ARM-FTL-ROY-068/ARM-FTL-ROY-068.blend",
+  "glb": "library/furniture/ARM/ARM-FTL-ROY-068/ARM-FTL-ROY-068.glb",
+  "web_glb": "library/furniture/ARM/ARM-FTL-ROY-068/ARM-FTL-ROY-068_web.glb",
+  "plan_svg": "library/furniture/ARM/ARM-FTL-ROY-068/ARM-FTL-ROY-068_plan.svg",
+  "ifc": "library/furniture/ARM/ARM-FTL-ROY-068/ARM-FTL-ROY-068.ifc",
+  "thumb": "library/furniture/ARM/ARM-FTL-ROY-068/ARM-FTL-ROY-068_thumb.png",
+  "textures": "library/furniture/ARM/ARM-FTL-ROY-068/textures/"
+ },
+ "build_log": [
+  "cleanup: 9 degenerate faces dissolved",
+  "   0.5s geometry ok dims=[0.674, 0.7503, 1.0071] faces=32322 slots=['frame', 'cushion', 'fabric']",
+  "   0.5s seat height 0.46",
+  "   1.0s blend + full glb ok, textures=6",
+  "  11.3s plan svg ok",
+  "  11.7s ifc ok",
+  " 404.4s thumbnail ok",
+  " 406.8s web glb 0.30 MB, tex 512px q75, tris 58412, draco=True"
+ ]
+}
