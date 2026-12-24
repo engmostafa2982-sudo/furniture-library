@@ -1,0 +1,51 @@
+{
+ "code": "WPN-ARS-EMR-090",
+ "dims_m": [
+  0.9,
+  0.04,
+  1.2
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "frame",
+  "fibre"
+ ],
+ "full_tris": 2080,
+ "web_tris": 2080,
+ "web_bytes": 981724,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "WPN-ARS-EMR-090_PalmWeave001_Color_2k.jpg",
+  "WPN-ARS-EMR-090_PalmWeave001_NormalGL_2k.jpg",
+  "WPN-ARS-EMR-090_PalmWeave001_Roughness_2k.jpg",
+  "WPN-ARS-EMR-090_Wood068Teak_Color_2k.jpg",
+  "WPN-ARS-EMR-090_Wood068Teak_NormalGL_2k.jpg",
+  "WPN-ARS-EMR-090_Wood068Teak_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/arabic_family.py, arish_panel)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/architectural/WPN/WPN-ARS-EMR-090/WPN-ARS-EMR-090.blend",
+  "glb": "library/architectural/WPN/WPN-ARS-EMR-090/WPN-ARS-EMR-090.glb",
+  "web_glb": "library/architectural/WPN/WPN-ARS-EMR-090/WPN-ARS-EMR-090_web.glb",
+  "plan_svg": "library/architectural/WPN/WPN-ARS-EMR-090/WPN-ARS-EMR-090_plan.svg",
+  "ifc": "library/architectural/WPN/WPN-ARS-EMR-090/WPN-ARS-EMR-090.ifc",
+  "thumb": "library/architectural/WPN/WPN-ARS-EMR-090/WPN-ARS-EMR-090_thumb.png",
+  "textures": "library/architectural/WPN/WPN-ARS-EMR-090/textures/"
+ },
+ "build_log": [
+  "   0.6s geometry ok dims=[0.9, 0.04, 1.2] faces=820 slots=['frame', 'fibre']",
+  "   0.6s seat height None",
+  "   3.4s blend + full glb ok, textures=6",
+  "  18.1s plan svg ok",
+  "  18.7s ifc ok",
+  " 486.0s thumbnail ok",
+  " 489.6s web glb 0.98 MB, tex 1024px q82, tris 2080, draco=False"
+ ]
+}

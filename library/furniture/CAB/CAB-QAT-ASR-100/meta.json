@@ -1,0 +1,55 @@
+{
+ "code": "CAB-QAT-ASR-100",
+ "dims_m": [
+  1.024,
+  0.495,
+  1.2
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "body",
+  "panel",
+  "metal"
+ ],
+ "full_tris": 2500,
+ "web_tris": 2500,
+ "web_bytes": 973524,
+ "web_tex_px": 1024,
+ "web_draco": true,
+ "textures": [
+  "CAB-QAT-ASR-100_AlQatt001_Color_2k.jpg",
+  "CAB-QAT-ASR-100_AlQatt001_NormalGL_2k.jpg",
+  "CAB-QAT-ASR-100_AlQatt001_Roughness_2k.jpg",
+  "CAB-QAT-ASR-100_PaintBlack001_Color_2k.jpg",
+  "CAB-QAT-ASR-100_PaintBlack001_NormalGL_2k.jpg",
+  "CAB-QAT-ASR-100_PaintBlack001_Roughness_2k.jpg",
+  "CAB-QAT-ASR-100_Wood068Teak_Color_2k.jpg",
+  "CAB-QAT-ASR-100_Wood068Teak_NormalGL_2k.jpg",
+  "CAB-QAT-ASR-100_Wood068Teak_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/arabic_family.py, cabinet_qatt)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/CAB/CAB-QAT-ASR-100/CAB-QAT-ASR-100.blend",
+  "glb": "library/furniture/CAB/CAB-QAT-ASR-100/CAB-QAT-ASR-100.glb",
+  "web_glb": "library/furniture/CAB/CAB-QAT-ASR-100/CAB-QAT-ASR-100_web.glb",
+  "plan_svg": "library/furniture/CAB/CAB-QAT-ASR-100/CAB-QAT-ASR-100_plan.svg",
+  "ifc": "library/furniture/CAB/CAB-QAT-ASR-100/CAB-QAT-ASR-100.ifc",
+  "thumb": "library/furniture/CAB/CAB-QAT-ASR-100/CAB-QAT-ASR-100_thumb.png",
+  "textures": "library/furniture/CAB/CAB-QAT-ASR-100/textures/"
+ },
+ "build_log": [
+  "   0.1s geometry ok dims=[1.024, 0.495, 1.2] faces=1238 slots=['body', 'panel', 'metal']",
+  "   0.1s seat height None",
+  "   2.1s blend + full glb ok, textures=9",
+  "   4.5s plan svg ok",
+  "   4.8s ifc ok",
+  " 391.4s thumbnail ok",
+  " 397.0s web glb 0.97 MB, tex 1024px q80, tris 2500, draco=True"
+ ]
+}

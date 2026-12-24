@@ -1605,3 +1605,284 @@ tuft = r_.normal(0, 1, (H // 2 + 1, W // 2 + 1))[(yy // 2).astype(int), (xx // 2
 col = col * (1 + 0.035 * tuft[..., None] + 0.02 * fib[..., None])
 save("DecoRug001", {"Color": col, "NormalGL": normal_from(0.5 + 0.25 * tuft + 0.15 * fib, 0.9), "Roughness": (0.92 + 0.03 * fib.clip(-1, 1)) * 255},
      {"dimX_cm": 200, "dimY_cm": 300, "desc": "original Art Deco cut-pile wool rug: navy field, gold corner fans and double border, stepped gold and ivory central diamond, 2.0 x 3.0 m, mapped once"})
+
+# ================================================================ batch 21 (Arabic family: Saudi heritage, Gulf, Islamic, Levant / Persian / Ottoman)
+def _wob(r_, n, sigma, amp):
+    return amp * _fine(r_, n, sigma)
+
+
+# ---------------------------------------------------------------- Asiri Al-Qatt hand-painted bands (original composition), 0.60 m tile
+r_ = np.random.default_rng(301); n = 1024
+yy, xx = np.mgrid[0:n, 0:n].astype(float)
+yw = yy + _wob(r_, n, 40, 3.0); xw = xx + _wob(r_, n, 40, 2.0)                   # hand-drawn wobble
+RD, YL, GN, BL, BK, WH, OR = (np.array(c, float) for c in ((176, 36, 40), (232, 186, 40), (34, 112, 72), (40, 76, 140), (30, 28, 30), (236, 228, 212), (214, 110, 42)))
+col = np.zeros((n, n, 3)) + WH
+bands = [(0, 18, BK), (18, 120, "tri_r"), (120, 134, BK), (134, 250, "dia_g"), (250, 262, BK), (262, 330, "chk_b"),
+         (330, 342, BK), (342, 470, "zig_y"), (470, 482, BK), (482, 560, OR), (560, 572, BK), (572, 700, "tri_g"),
+         (700, 712, BK), (712, 830, "dia_r"), (830, 842, BK), (842, 940, "chk_y"), (940, 952, BK), (952, 1024, BL)]
+for y0, y1, kind in bands:
+    m = (yw >= y0) & (yw < y1)
+    if not isinstance(kind, str):
+        col[m] = kind; continue
+    ry = (yw - y0) / (y1 - y0)
+    if kind.startswith("tri"):
+        p = 128; ph = (xw % p) / p; tri = np.abs(ph - 0.5) * 2 < ry
+        col[m] = YL if kind == "tri_r" else WH; col[m & tri] = RD if kind == "tri_r" else GN
+    elif kind.startswith("dia"):
+        p = 116; ph = (xw % p) / p; dia = np.abs(ph - 0.5) * 2 + np.abs(ry - 0.5) * 2 < 0.9
+        col[m] = GN if kind == "dia_g" else RD; col[m & dia] = YL if kind == "dia_g" else WH
+        col[m & (np.abs(ph - 0.5) * 2 + np.abs(ry - 0.5) * 2 < 0.35)] = RD if kind == "dia_g" else BL
+    elif kind.startswith("chk"):
+        p = 64; c = ((xw // p) + (ry > 0.5)) % 2 == 0
+        col[m] = BL if kind == "chk_b" else YL; col[m & c] = WH if kind == "chk_b" else RD
+    elif kind == "zig_y":
+        p = 128; ph = (xw % p) / p; z = np.abs(np.abs(ph - 0.5) * 2 - ry) < 0.22
+        col[m] = RD; col[m & z] = YL
+brush = _blur(r_.normal(0, 1, (n, n)), 1) * 0.6 + _wob(r_, n, 6, 0.6)
+lime = _fine(r_, n, 25)
+col = col * (1 + 0.04 * brush[..., None] + 0.03 * lime[..., None])
+save("AlQatt001", {"Color": col, "NormalGL": normal_from(0.25 * lime + 0.12 * brush, 0.6),
+                   "Roughness": (0.78 + 0.05 * brush).clip(0, 1) * 255},
+     {"dimX_cm": 60, "dimY_cm": 60, "desc": "original Al-Qatt Al-Asiri style hand-painted bands (red triangles, green diamonds, blue checks, yellow zigzags with black rules) in matt mineral paint on lime plaster, 0.60 m tile"})
+
+# ---------------------------------------------------------------- zellige: eight-point stars and crosses, hand-cut glazed terracotta, 0.20 m repeat
+r_ = np.random.default_rng(302); n = 1024
+yy, xx = np.mgrid[0:n, 0:n].astype(float)
+u, v = (xx % 256) - 128, (yy % 256) - 128                                         # one star per 5 cm cell (cell = 256 px)
+sq1 = np.maximum(np.abs(u), np.abs(v)); sq2 = (np.abs(u) + np.abs(v)) / np.sqrt(2)
+star = np.minimum(sq1, sq2) < 76                                                 # union of two squares = eight-point star
+G1, G2, WHt, CB = np.array((32, 104, 82), float), np.array((44, 124, 98), float), np.array((232, 228, 214), float), np.array((34, 66, 120), float)
+cell = (xx // 256 + yy // 256) % 2
+tone_s = r_.normal(0, 1, (4, 4))[(yy // 256).astype(int) % 4, (xx // 256).astype(int) % 4]
+col = np.where(star[..., None], np.where(cell[..., None] == 0, G1, CB), WHt)
+gr = (np.abs(np.minimum(sq1, sq2) - 76) < 4) | (np.abs(np.abs(u) - 128) < 3) & (np.minimum(sq1, sq2) > 120) | (np.abs(np.abs(v) - 128) < 3) & (np.minimum(sq1, sq2) > 120)                                   # grout round each star
+col[gr] = (176, 168, 152)
+glz = _fine(r_, n, 18); pit = (np.abs(_fine(r_, n, 1.2)) > 2.6)
+col = col * (1 + np.where(star, 0.07, 0.025)[..., None] * glz[..., None] + 0.03 * tone_s[..., None])
+col[pit & star] *= 0.85
+hgt = 0.6 * glz + (~gr) * 1.0 - 0.3 * pit
+save("ZelligeStar001", {"Color": col, "NormalGL": normal_from(hgt, 0.9),
+                        "Roughness": np.where(gr, 0.85, 0.12 + 0.05 * np.abs(glz)).clip(0, 1) * 255},
+     {"dimX_cm": 20, "dimY_cm": 20, "desc": "hand-cut zellige: emerald and cobalt eight-point stars on white, uneven glossy glaze with pitting, sand grout, 0.20 m repeat"})
+
+# ---------------------------------------------------------------- tadelakt (burnished lime plaster), warm blush, 0.8 m tile
+r_ = np.random.default_rng(303); n = 1024
+cloud = _fine(r_, n, 60); mid = _fine(r_, n, 14)
+yy, xx = np.mgrid[0:n, 0:n].astype(float)
+trowel = np.zeros((n, n))
+for k in range(40):                                                               # burnishing arcs
+    cx, cy, rr = r_.random() * n, r_.random() * n, 80 + r_.random() * 160
+    d = np.hypot(((xx - cx + n / 2) % n) - n / 2, ((yy - cy + n / 2) % n) - n / 2)
+    trowel += np.exp(-((d - rr) / 6) ** 2) * 0.5
+col = np.zeros((n, n, 3)) + np.array((198, 164, 140)) * (1 + 0.025 * cloud[..., None] + 0.012 * mid[..., None] - 0.02 * trowel[..., None])
+save("Tadelakt001", {"Color": col, "NormalGL": normal_from(0.2 * cloud + 0.15 * trowel, 0.4),
+                     "Roughness": (0.30 + 0.06 * cloud - 0.05 * trowel).clip(0, 1) * 255},
+     {"dimX_cm": 80, "dimY_cm": 80, "desc": "tadelakt: lime plaster burnished with stone and black soap, warm blush clay tone with soft cloud and trowel arcs, satin sheen, 0.8 m tile"})
+
+# ---------------------------------------------------------------- mother-of-pearl and bone inlay on dark walnut (original star-and-cross field), 0.24 m repeat
+r_ = np.random.default_rng(304); n = 1024
+yy, xx = np.mgrid[0:n, 0:n].astype(float)
+WAL = np.array((66, 42, 28), float)
+grain = _fine(r_, n, 3) + 0.6 * np.sin((yy + 30 * _fine(r_, n, 60)) / 5.0)
+col = np.zeros((n, n, 3)) + WAL * (1 + 0.08 * grain[..., None])
+u, v = (xx % 256) - 128, (yy % 256) - 128                                         # star every 4 cm (0.16 m repeat)
+sq1 = np.maximum(np.abs(u), np.abs(v)); sq2 = (np.abs(u) + np.abs(v)) / np.sqrt(2)
+st = np.minimum(sq1, sq2)
+u2, v2 = ((xx + 128) % 256) - 128, ((yy + 128) % 256) - 128                        # small crosses between
+cross = ((np.abs(u2) < 8) & (np.abs(v2) < 26)) | ((np.abs(v2) < 8) & (np.abs(u2) < 26))
+mop = (st < 46) | cross
+bone = (np.abs(st - 58) < 3) | (np.abs(sq1 - 125) < 2.5)                             # bone fillets
+iri = np.dstack([np.sin(_fine(r_, n, 8) * 2.0 + p) for p in (0, 2.1, 4.2)])        # iridescent shimmer
+pearl = 228 + 14 * iri + 6 * _fine(r_, n, 1.5)[..., None]
+col[mop] = pearl[mop]
+col[bone] = (222, 212, 186)
+save("MotherOfPearlInlay001", {"Color": col, "NormalGL": normal_from(0.2 * grain + 0.4 * mop + 0.3 * bone, 0.5),
+                               "Roughness": np.where(mop, 0.12, np.where(bone, 0.35, 0.32 + 0.04 * grain)).clip(0, 1) * 255},
+     {"dimX_cm": 16, "dimY_cm": 16, "desc": "Damascene-style inlay: small mother-of-pearl eight-point stars and crosses with bone fillets set in dark walnut, French-polished, 0.16 m repeat (original layout)"})
+
+# ---------------------------------------------------------------- Iznik-style tile (original tulip, carnation and saz-leaf composition), 0.25 m tile with grout
+r_ = np.random.default_rng(305); n = 1024
+yy, xx = np.mgrid[0:n, 0:n].astype(float) / n
+W_, CO, TQ, RD2, GR2 = (np.array(c, float) for c in ((240, 238, 230), (28, 62, 150), (40, 150, 160), (176, 44, 40), (52, 120, 72)))
+col = np.zeros((n, n, 3)) + W_
+cx, cy = xx - 0.5, yy - 0.5
+th = np.arctan2(cy, cx); rr = np.hypot(cx, cy)
+col[np.abs(rr - 0.20) < 0.010] = TQ                                                # turquoise vine ring
+for ox in np.linspace(0.06, 0.94, 6):                                              # small cobalt florets in the ground
+    for oy in np.linspace(0.06, 0.94, 6):
+        if abs(ox - 0.5) + abs(oy - 0.5) < 0.38 or min(ox, oy, 1 - ox, 1 - oy) < 0.1: continue
+        fr = np.hypot(xx - ox, yy - oy); ft = np.arctan2(yy - oy, xx - ox)
+        col[fr < 0.022 * (0.6 + 0.4 * np.abs(np.cos(2.5 * ft)))] = CO
+        col[fr < 0.007] = RD2
+col[(rr < 0.11)] = CO                                                              # central rosette
+col[(rr < 0.11) & (np.cos(8 * th) > 0.3) & (rr > 0.05)] = TQ
+col[rr < 0.035] = RD2
+for k in range(4):                                                                # four saz leaves (serrated, curved) on the diagonals
+    a = np.pi / 4 + k * np.pi / 2
+    lu = cx * np.cos(a) + cy * np.sin(a) - 0.14; lv = -cx * np.sin(a) + cy * np.cos(a)
+    lv2 = lv - 0.6 * lu ** 2
+    w = 0.07 * np.sin(np.pi * np.clip(lu / 0.30, 0, 1)) ** 0.8 * (1 + 0.12 * np.sin(lu * 90))
+    leaf = (lu > 0) & (lu < 0.30) & (np.abs(lv2) < w)
+    col[leaf] = CO; col[leaf & (np.abs(lv2) < w * 0.25)] = TQ
+for k in range(4):                                                                # four tulips on the axes
+    a = k * np.pi / 2
+    lu = cx * np.cos(a) + cy * np.sin(a) - 0.30; lv = -cx * np.sin(a) + cy * np.cos(a)
+    cup = (lu > -0.04) & (lu < 0.06) & (np.abs(lv) < 0.045 * (1 - ((lu - 0.01) / 0.06) ** 2) + 0.005)
+    col[cup] = RD2
+    col[cup & (np.abs(lv) < 0.008) & (lu > 0.0)] = W_
+    col[(lu < -0.04) & (lu > -0.16) & (np.abs(lv + 0.01 * np.sin(lu * 40)) < 0.006)] = GR2   # stem
+    col[(lu > -0.12) & (lu < -0.05) & (np.abs(np.abs(lv) - 0.03 - 0.3 * (lu + 0.12)) < 0.01)] = GR2
+corner = np.minimum(np.minimum(np.hypot(xx, yy), np.hypot(1 - xx, yy)), np.minimum(np.hypot(xx, 1 - yy), np.hypot(1 - xx, 1 - yy)))
+col[corner < 0.12] = CO; col[(corner < 0.08)] = W_; col[corner < 0.05] = RD2       # quarter-rosettes meet at tile corners
+border = np.minimum(np.minimum(xx, 1 - xx), np.minimum(yy, 1 - yy))
+grout = border < 0.006
+gl = _fine(r_, n, 20); run = _fine(r_, n, 3)
+col = col * (1 + 0.03 * gl[..., None] + 0.02 * run[..., None])
+col[grout] = (196, 190, 176)
+rl = lambda a: np.roll(a, 819, axis=0)                                            # shift so the tile joint sits 5 cm above the panel base (frame width)
+save("IznikTile001", {"Color": rl(col), "NormalGL": rl(normal_from(0.3 * gl + 1.2 * (~grout) + 0.1 * (col[..., 2] < 160), 0.6)),
+                      "Roughness": rl(np.where(grout, 0.85, 0.10 + 0.04 * np.abs(gl)).clip(0, 1) * 255)},
+     {"dimX_cm": 25, "dimY_cm": 25, "desc": "original Iznik-style fritware tile: cobalt saz leaves, coral-red tulips, turquoise rosette and green stems on white slip under clear glaze, 25 cm tile with 1.5 mm grout"})
+
+# ---------------------------------------------------------------- Ottoman-style crimson and gold silk velvet (catma-like), same ogee/flower generator
+damask("OttomanVelvet001", (128, 22, 30), (198, 156, 84), 306,
+       "original Ottoman-style voided silk velvet: crimson pile with a gold-thread flower, leaves and ogee lattice, 0.64 m half-drop repeat", figure_rough=0.38, ground_rough=0.72)
+
+# ---------------------------------------------------------------- Sadu upholstery fabric (tileable bands), 0.40 m repeat
+r_ = np.random.default_rng(307); n = 1024
+yy, xx = np.mgrid[0:n, 0:n].astype(float)
+K2, R3, W3, C3, O3 = (np.array(c, float) for c in ((30, 26, 24), (150, 36, 32), (228, 218, 198), (176, 132, 86), (198, 106, 48)))
+col = np.zeros((n, n, 3)) + R3
+def rows(y0, y1, c): col[(yy >= y0) & (yy < y1)] = c
+rows(0, 60, K2); rows(60, 70, W3); rows(70, 180, R3); rows(180, 190, W3); rows(190, 330, K2); rows(330, 340, W3)
+ry = (yy - 70) / 110; ph = (xx % 64) / 64
+col[(yy >= 70) & (yy < 180) & (np.abs(ph - 0.5) * 2 < ry)] = W3                      # white triangles
+ry = (yy - 190) / 140; ph = (xx % 128) / 128
+col[(yy >= 190) & (yy < 330) & ((np.abs(ph - 0.5) * 2 + np.abs(ry - 0.5) * 2) < 0.8)] = R3   # red diamonds on black
+col[(yy >= 190) & (yy < 330) & ((np.abs(ph - 0.5) * 2 + np.abs(ry - 0.5) * 2) < 0.3)] = W3
+rows(340, 520, C3); rows(520, 530, K2)
+col[(yy >= 340) & (yy < 520) & (((xx // 16) + (yy // 16)) % 2 == 0)] = O3                # camel and orange checks (warp-faced)
+rows(530, 700, R3); rows(700, 712, W3); rows(712, 840, K2); rows(840, 852, W3); rows(852, 1024, R3)
+ph = (xx % 96) / 96; ry = (yy - 712) / 128
+col[(yy >= 712) & (yy < 840) & (np.abs(np.abs(ph - 0.5) * 2 - ry) < 0.18)] = W3       # white zigzag on black
+warp = np.sin(xx * np.pi / 2.0) * 0.5 + 0.5; fib = r_.normal(0, 1, (n, n)); ab = _blur(r_.normal(0, 1, (n, n)), 12)
+col = col * (1 + 0.05 * warp[..., None] + 0.04 * fib[..., None] + 0.05 * ab[..., None])
+save("SaduFabric001", {"Color": col, "NormalGL": normal_from(0.6 * warp + 0.3 * fib, 0.7), "Roughness": (0.92 + 0.03 * fib.clip(-1, 1)) * 255},
+     {"dimX_cm": 40, "dimY_cm": 40, "desc": "Sadu-style warp-faced wool upholstery: black, red, white, camel and orange bands with triangles, diamonds, checks and zigzag, 0.40 m repeat (original arrangement)"})
+
+# ---------------------------------------------------------------- AlUla red sandstone (honed), bedded, 0.6 m tile
+r_ = np.random.default_rng(308); n = 1024
+yy, xx = np.mgrid[0:n, 0:n].astype(float)
+bed = yy + 25 * _fine(r_, n, 120) + 6 * _fine(r_, n, 30)
+layers = np.sin(bed / 18.0) * 0.5 + np.sin(bed / 7.3) * 0.25
+grain = r_.normal(0, 1, (n, n)); cl = _fine(r_, n, 50)
+base = np.array((158, 102, 68), float)
+speck = (r_.random((n, n)) > 0.985) * r_.choice([-1, 1], (n, n))
+col = base * (1 + 0.07 * layers[..., None] + 0.015 * cl[..., None] + 0.10 * grain[..., None] + 0.12 * speck[..., None])
+col[..., 2] *= (1 - 0.03 * layers)
+save("SandstoneRed001", {"Color": col, "NormalGL": normal_from(0.25 * grain + 0.3 * layers, 0.5),
+                         "Roughness": (0.86 + 0.03 * grain.clip(-2, 2)) * 255},
+     {"dimX_cm": 60, "dimY_cm": 60, "desc": "honed desert sandstone, warm red-ochre with faint cross-bedding, fine grain, sealed, 0.6 m tile"})
+
+# ---------------------------------------------------------------- khoos: plaited palm-leaf strips with dyed bands, 0.30 m repeat
+r_ = np.random.default_rng(309); n = 1024
+yy, xx = np.mgrid[0:n, 0:n].astype(float)
+w = 68                                                                            # 20 mm strips, herringbone plait
+a = ((xx + yy) // w) % 2; b = ((xx - yy) // w) % 2
+over = ((xx // w + yy // w) % 2).astype(bool)
+s = np.where(over, (xx + yy) % w, (xx - yy) % w) / w
+NAT, MAG, GRN = np.array((206, 178, 120), float), np.array((150, 40, 80), float), np.array((50, 110, 70), float)
+dye = np.where((yy % 512 > 200) & (yy % 512 < 260), 1, np.where((yy % 512 > 300) & (yy % 512 < 340), 2, 0))
+c0 = np.where((dye == 1)[..., None], MAG, np.where((dye == 2)[..., None], GRN, NAT))
+vein = np.sin(np.where(over, xx - yy, xx + yy) * np.pi / 3.0) * 0.5 + 0.5
+col = c0 * (0.8 + 0.25 * np.sin(np.pi * s)[..., None]) * (1 + 0.05 * vein[..., None] + 0.04 * _fine(r_, n, 10)[..., None])
+save("PalmWeave001", {"Color": col, "NormalGL": normal_from(1.2 * np.sin(np.pi * s) + 0.15 * vein + 0.3 * over, 0.8),
+                      "Roughness": (0.62 + 0.06 * vein).clip(0, 1) * 255},
+     {"dimX_cm": 30, "dimY_cm": 30, "desc": "khoos: plaited date-palm leaf strips, 12 mm, natural straw with magenta and green dyed bands, 0.30 m repeat"})
+
+# ---------------------------------------------------------------- glazes, paints and silver
+gloss("TurquoiseGlaze001", (38, 150, 156), 310, "Persian turquoise alkaline glaze on fritware, glossy, faint pooling, 0.5 m tile")
+paint("PaintHijaziGreen001", (36, 86, 66), 311, "deep Hijazi green oil-based enamel on hardwood (rawashin), satin, 0.5 m tile")
+metal_finish("SilverEngraved001", (206, 204, 198), 0.22, 312, "sterling silver, lightly polished with soft tarnish in the hollows, 0.2 m tile", speck=0.03)
+
+# ---------------------------------------------------------------- Persian-style medallion carpet, 2.5 x 3.5 m (original design, 1 px = 2 mm)
+r_ = np.random.default_rng(313)
+W, H = 1250, 1750
+yy, xx = np.mgrid[0:H, 0:W].astype(float)
+RED, NAVY, IVO, GOLDp, GRN, SKY, BRN = (np.array(c, float) for c in ((142, 30, 34), (26, 34, 64), (226, 214, 188), (200, 150, 70), (64, 104, 72), (110, 140, 168), (70, 40, 30)))
+col = np.zeros((H, W, 3)) + RED
+# field: all-over small-scale diamond lattice with rosettes at nodes and leaves in the cells (herati-like but original)
+P = 56
+lu, lv = (xx % P) - P / 2, (yy % P) - P / 2
+lat = np.abs(np.abs(lu) + np.abs(lv) - P / 2) < 1.6
+col[lat] = NAVY
+node = np.hypot(((xx + P / 2) % P) - P / 2, ((yy + P / 2) % P) - P / 2)
+col[node < 7] = IVO; col[node < 3] = NAVY
+ce = np.hypot(lu, lv); cth = np.arctan2(lv, lu)
+col[(ce < 9) & (np.cos(4 * cth) > 0.2)] = GOLDp
+col[ce < 3] = RED
+for a in (0.25, 1.25, 2.25, 3.25):                                             # four tiny curved leaves per cell
+    ang = a * np.pi / 2 + np.pi / 4
+    pu = lu * np.cos(ang) + lv * np.sin(ang) - 14; pv = -lu * np.sin(ang) + lv * np.cos(ang) - 0.05 * pu ** 2
+    col[(np.abs(pu) < 6) & (np.abs(pv) < 2.4 * np.sqrt(np.clip(1 - (pu / 6) ** 2, 0, 1)))] = GRN
+# medallion: 16-lobed, navy ground, ivory outline, red core with a star
+cx, cy = W / 2, H / 2
+dx_, dy_ = (xx - cx) / 300, (yy - cy) / 300
+rr = np.hypot(dx_, dy_ * 0.86); th = np.arctan2(dy_, dx_)
+lob = 1 + 0.07 * np.abs(np.cos(8 * th))
+med = rr < lob
+col[med] = NAVY
+col[np.abs(rr - lob) < 0.018] = IVO
+col[(rr < lob - 0.05) & (np.abs(rr - (lob - 0.12)) < 0.008)] = GOLDp
+vine = (rr < 0.86) & (rr > 0.46) & (np.abs(np.sin(6 * th + 10 * rr)) < 0.2)     # spiralling vine in the medallion
+col[vine] = SKY
+fl = (rr < 0.86) & (rr > 0.46) & (np.hypot(((th * 6 / np.pi) % 1) - 0.5, (rr - 0.66) * 4) < 0.24)
+col[fl] = IVO
+col[fl & (np.hypot(((th * 6 / np.pi) % 1) - 0.5, (rr - 0.66) * 4) < 0.12)] = RED
+fl2 = (np.hypot(((th * 12 / np.pi + 0.5) % 1) - 0.5, (rr - 0.92) * 9) < 0.28) & med
+col[fl2] = GOLDp
+core = rr < 0.42
+col[core] = RED
+st = np.minimum(np.maximum(np.abs(dx_), np.abs(dy_)), (np.abs(dx_) + np.abs(dy_)) / np.sqrt(2))
+col[st < 0.22] = GOLDp; col[st < 0.15] = NAVY; col[st < 0.07] = IVO
+for sgn in (-1, 1):                                                            # pendants
+    pdy = (yy - cy - sgn * 395) / 60
+    pend = (np.abs(xx - cx) / 80 + np.abs(pdy) < 1)
+    col[pend] = NAVY; col[pend & (np.abs(xx - cx) / 80 + np.abs(pdy) > 0.82)] = IVO
+    col[(np.abs(xx - cx) / 80 + np.abs(pdy) < 0.35)] = GOLDp
+# corners: quarter medallions
+for sx in (0, 1):
+    for sy in (0, 1):
+        ox, oy = 150 + sx * (W - 301), 150 + sy * (H - 301)
+        q = np.hypot((xx - ox) / 230, (yy - oy) / 230)
+        inq = ((xx - ox) * (1 - 2 * sx) >= 0) & ((yy - oy) * (1 - 2 * sy) >= 0)
+        col[inq & (q < 1.0)] = NAVY
+        col[inq & (np.abs(q - 1.0) < 0.02)] = IVO
+        col[inq & (q < 0.8) & (np.abs(np.sin(5 * np.arctan2(yy - oy, xx - ox) + 8 * q)) < 0.14)] = SKY
+        col[inq & (q < 0.3)] = GOLDp
+# borders (outside in): outer guard, main border with cartouches and rosettes, inner guard
+d = np.minimum(np.minimum(xx, W - 1 - xx), np.minimum(yy, H - 1 - yy))
+t = np.where(np.minimum(xx, W - 1 - xx) < np.minimum(yy, H - 1 - yy), yy, xx)
+col[d < 150] = NAVY
+g1 = (d >= 8) & (d < 30); col[g1] = IVO
+col[g1 & ((((t + d) // 8) % 2) == 0) & (((t - d) // 8) % 2 == 0)] = RED          # reciprocal small checks
+main = (d >= 38) & (d < 116)
+dm = d - 77; tm = (t % 120) - 60
+cart = main & (np.abs(tm) / 52 + np.abs(dm) / 34 < 1)                            # cartouches
+col[cart] = RED
+col[cart & (np.hypot(tm, dm) < 14)] = IVO
+col[cart & (np.hypot(tm, dm) < 6)] = GOLDp
+ros = main & (np.hypot(((t + 60) % 120) - 60, dm) < 18)
+col[ros] = GOLDp; col[ros & (np.hypot(((t + 60) % 120) - 60, dm) < 8)] = RED
+col[main & (np.abs(np.abs(dm) - 37) < 2)] = GOLDp
+g2 = (d >= 124) & (d < 144); col[g2] = GOLDp
+col[g2 & ((t // 14) % 2 == 0) & (np.abs(d - 134) < 4)] = NAVY
+col[(d >= 0) & (d < 6)] = BRN                                                   # overcast selvedge
+col[((d >= 30) & (d < 38)) | ((d >= 116) & (d < 124)) | (d >= 144) & (d < 150)] = RED
+# pile, knots, abrash and wear
+knot = (np.sin(xx * np.pi / 1.0) * np.sin(yy * np.pi / 1.0)) * 0.5
+ab = (_blur(r_.normal(0, 1, (H // 25 + 1, 1)), 1)[(yy // 25).astype(int), 0]) * 0.035   # horizontal abrash bands
+fib = r_.normal(0, 1, (H, W)); cl = _blur(r_.normal(0, 1, (H // 4 + 1, W // 4 + 1)), 6)[(yy // 4).astype(int), (xx // 4).astype(int)]
+col = col * (1 + ab[..., None] + 0.03 * fib[..., None] + 0.04 * cl[..., None] + 0.02 * knot[..., None])
+save("PersianRug001", {"Color": col, "NormalGL": normal_from(0.5 + 0.3 * fib + 0.15 * knot, 0.8), "Roughness": (0.93 + 0.03 * fib.clip(-1, 1)) * 255},
+     {"dimX_cm": 250, "dimY_cm": 350, "desc": "original Persian-style hand-knotted wool carpet: red field with a dense lattice of rosettes and leaves, 16-lobed navy medallion with pendants, quarter-medallion corners, navy main border with cartouches and rosettes, guard stripes, abrash, 2.5 x 3.5 m, mapped once"})

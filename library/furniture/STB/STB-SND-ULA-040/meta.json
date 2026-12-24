@@ -1,0 +1,47 @@
+{
+ "code": "STB-SND-ULA-040",
+ "dims_m": [
+  0.44,
+  0.44,
+  0.52
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "stone"
+ ],
+ "full_tris": 972,
+ "web_tris": 972,
+ "web_bytes": 96628,
+ "web_tex_px": 512,
+ "web_draco": false,
+ "textures": [
+  "STB-SND-ULA-040_SandstoneRed001_Color_2k.jpg",
+  "STB-SND-ULA-040_SandstoneRed001_NormalGL_2k.jpg",
+  "STB-SND-ULA-040_SandstoneRed001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/arabic_family.py, side_sandstone)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/STB/STB-SND-ULA-040/STB-SND-ULA-040.blend",
+  "glb": "library/furniture/STB/STB-SND-ULA-040/STB-SND-ULA-040.glb",
+  "web_glb": "library/furniture/STB/STB-SND-ULA-040/STB-SND-ULA-040_web.glb",
+  "plan_svg": "library/furniture/STB/STB-SND-ULA-040/STB-SND-ULA-040_plan.svg",
+  "ifc": "library/furniture/STB/STB-SND-ULA-040/STB-SND-ULA-040.ifc",
+  "thumb": "library/furniture/STB/STB-SND-ULA-040/STB-SND-ULA-040_thumb.png",
+  "textures": "library/furniture/STB/STB-SND-ULA-040/textures/"
+ },
+ "build_log": [
+  "   0.3s geometry ok dims=[0.44, 0.44, 0.52] faces=486 slots=['stone']",
+  "   0.3s seat height None",
+  "   1.1s blend + full glb ok, textures=3",
+  "   2.6s plan svg ok",
+  "   3.0s ifc ok",
+  " 203.6s thumbnail ok",
+  " 204.0s web glb 0.10 MB, tex 512px q75, tris 972, draco=False"
+ ]
+}

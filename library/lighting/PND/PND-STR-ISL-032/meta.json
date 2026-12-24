@@ -1,0 +1,57 @@
+{
+ "code": "PND-STR-ISL-032",
+ "dims_m": [
+  0.32,
+  0.163,
+  0.626
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "metal",
+  "glass",
+  "bulb"
+ ],
+ "full_tris": 7380,
+ "web_tris": 7380,
+ "web_bytes": 647700,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "PND-STR-ISL-032_BulbWarm001_Color_2k.jpg",
+  "PND-STR-ISL-032_BulbWarm001_NormalGL_2k.jpg",
+  "PND-STR-ISL-032_BulbWarm001_Roughness_2k.jpg",
+  "PND-STR-ISL-032_GlassOpal001_Color_2k.jpg",
+  "PND-STR-ISL-032_GlassOpal001_NormalGL_2k.jpg",
+  "PND-STR-ISL-032_GlassOpal001_Roughness_2k.jpg",
+  "PND-STR-ISL-032_Metal007Aged_Color_2k.jpg",
+  "PND-STR-ISL-032_Metal007Aged_Metalness_2k.jpg",
+  "PND-STR-ISL-032_Metal007Aged_NormalGL_2k.jpg",
+  "PND-STR-ISL-032_Metal007Aged_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/arabic_family.py, pendant_star)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/lighting/PND/PND-STR-ISL-032/PND-STR-ISL-032.blend",
+  "glb": "library/lighting/PND/PND-STR-ISL-032/PND-STR-ISL-032.glb",
+  "web_glb": "library/lighting/PND/PND-STR-ISL-032/PND-STR-ISL-032_web.glb",
+  "plan_svg": "library/lighting/PND/PND-STR-ISL-032/PND-STR-ISL-032_plan.svg",
+  "ifc": "library/lighting/PND/PND-STR-ISL-032/PND-STR-ISL-032.ifc",
+  "thumb": "library/lighting/PND/PND-STR-ISL-032/PND-STR-ISL-032_thumb.png",
+  "textures": "library/lighting/PND/PND-STR-ISL-032/textures/"
+ },
+ "build_log": [
+  "cleanup: 10 degenerate faces dissolved",
+  "   0.6s geometry ok dims=[0.32, 0.163, 0.626] faces=5324 slots=['metal', 'glass', 'bulb']",
+  "   0.6s seat height None",
+  "   3.3s blend + full glb ok, textures=10",
+  "  11.1s plan svg ok",
+  "  11.9s ifc ok",
+  " 365.9s thumbnail ok",
+  " 368.9s web glb 0.65 MB, tex 1024px q82, tris 7380, draco=False"
+ ]
+}

@@ -1,0 +1,51 @@
+{
+ "code": "ART-IZN-OTM-110",
+ "dims_m": [
+  1.1,
+  0.035,
+  0.85
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "frame",
+  "tile"
+ ],
+ "full_tris": 1372,
+ "web_tris": 1372,
+ "web_bytes": 728620,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "ART-IZN-OTM-110_IznikTile001_Color_2k.jpg",
+  "ART-IZN-OTM-110_IznikTile001_NormalGL_2k.jpg",
+  "ART-IZN-OTM-110_IznikTile001_Roughness_2k.jpg",
+  "ART-IZN-OTM-110_Wood066_Color_2k.jpg",
+  "ART-IZN-OTM-110_Wood066_NormalGL_2k.jpg",
+  "ART-IZN-OTM-110_Wood066_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/arabic_family.py, iznik_panel)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/decor/ART/ART-IZN-OTM-110/ART-IZN-OTM-110.blend",
+  "glb": "library/decor/ART/ART-IZN-OTM-110/ART-IZN-OTM-110.glb",
+  "web_glb": "library/decor/ART/ART-IZN-OTM-110/ART-IZN-OTM-110_web.glb",
+  "plan_svg": "library/decor/ART/ART-IZN-OTM-110/ART-IZN-OTM-110_plan.svg",
+  "ifc": "library/decor/ART/ART-IZN-OTM-110/ART-IZN-OTM-110.ifc",
+  "thumb": "library/decor/ART/ART-IZN-OTM-110/ART-IZN-OTM-110_thumb.png",
+  "textures": "library/decor/ART/ART-IZN-OTM-110/textures/"
+ },
+ "build_log": [
+  "   0.5s geometry ok dims=[1.1, 0.035, 0.85] faces=694 slots=['frame', 'tile']",
+  "   0.5s seat height None",
+  "   4.7s blend + full glb ok, textures=6",
+  "   8.5s plan svg ok",
+  "   9.5s ifc ok",
+  " 216.3s thumbnail ok",
+  " 217.3s web glb 0.73 MB, tex 1024px q82, tris 1372, draco=False"
+ ]
+}

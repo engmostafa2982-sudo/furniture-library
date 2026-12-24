@@ -3230,5 +3230,314 @@
   ],
   "price_sar_m2": 2400,
   "price_est": true
+ },
+ "MAT-PNT-QAT-001": {
+  "type": "paint",
+  "subtype": "hand-painted mineral paint bands on lime plaster or primed timber (Al-Qatt Al-Asiri style)",
+  "name_en": "Al-Qatt Asiri hand-painted bands, red, yellow, green and blue",
+  "name_ar": "نقش القط العسيري، رسم يدوي بألوان أحمر وأصفر وأخضر وأزرق",
+  "src_dir": "_sources/owned/AlQatt001/2K",
+  "acg_id": null,
+  "owned_id": "AlQatt001",
+  "res": "2K",
+  "repeat_m": 0.6,
+  "tintable": false,
+  "bsdf": {},
+  "applies_to": [
+   "body",
+   "door",
+   "drawer",
+   "frame",
+   "legs",
+   "top",
+   "panel",
+   "wood",
+   "shell",
+   "wall",
+   "plinth"
+  ],
+  "price_sar_m2": 650,
+  "price_est": true
+ },
+ "MAT-TIL-ZLG-001": {
+  "type": "tile",
+  "subtype": "hand-cut glazed terracotta mosaic (zellige)",
+  "name_en": "Zellige, emerald and cobalt stars on white",
+  "name_ar": "زليج مقطوع يدوي، نجوم زمردي وكوبالت على أبيض",
+  "src_dir": "_sources/owned/ZelligeStar001/2K",
+  "acg_id": null,
+  "owned_id": "ZelligeStar001",
+  "res": "2K",
+  "repeat_m": 0.2,
+  "tintable": false,
+  "bsdf": {
+   "Roughness": 0.12
+  },
+  "applies_to": [
+   "top",
+   "panel",
+   "tile",
+   "body",
+   "frame"
+  ],
+  "price_sar_m2": 1400,
+  "price_est": true
+ },
+ "MAT-PLS-TDL-001": {
+  "type": "plaster",
+  "subtype": "tadelakt (burnished lime plaster, sealed with black soap)",
+  "name_en": "Tadelakt, warm blush",
+  "name_ar": "تدلاكت (جير ملمّع)، وردي ترابي",
+  "src_dir": "_sources/owned/Tadelakt001/2K",
+  "acg_id": null,
+  "owned_id": "Tadelakt001",
+  "res": "2K",
+  "repeat_m": 0.8,
+  "tintable": false,
+  "bsdf": {},
+  "applies_to": [
+   "body",
+   "shell",
+   "panel",
+   "wall",
+   "top",
+   "base"
+  ],
+  "price_sar_m2": 420,
+  "price_est": true
+ },
+ "MAT-INL-MOP-001": {
+  "type": "wood",
+  "subtype": "dark walnut with mother-of-pearl and bone inlay, French polished",
+  "name_en": "Mother-of-pearl and bone inlay on dark walnut",
+  "name_ar": "تطعيم صدف وعظم على خشب جوز غامق",
+  "src_dir": "_sources/owned/MotherOfPearlInlay001/2K",
+  "acg_id": null,
+  "owned_id": "MotherOfPearlInlay001",
+  "res": "2K",
+  "repeat_m": 0.16,
+  "tintable": false,
+  "bsdf": {
+   "Coat Weight": 0.4,
+   "Coat Roughness": 0.12
+  },
+  "applies_to": [
+   "legs",
+   "frame",
+   "body",
+   "door",
+   "drawer",
+   "top",
+   "wood",
+   "panel",
+   "base",
+   "inlay"
+  ],
+  "price_sar_m2": 3800,
+  "price_est": true
+ },
+ "MAT-TIL-IZN-001": {
+  "type": "tile",
+  "subtype": "glazed fritware tile, hand-painted (Iznik style)",
+  "name_en": "Iznik-style tile, cobalt, turquoise and coral red on white",
+  "name_ar": "بلاط على طراز إزنيك، كوبالت وفيروزي وأحمر مرجاني على أبيض",
+  "src_dir": "_sources/owned/IznikTile001/2K",
+  "acg_id": null,
+  "owned_id": "IznikTile001",
+  "res": "2K",
+  "repeat_m": 0.25,
+  "tintable": false,
+  "bsdf": {},
+  "applies_to": [
+   "tile",
+   "panel",
+   "top",
+   "body"
+  ],
+  "price_sar_m2": 1600,
+  "price_est": true
+ },
+ "MAT-FAB-OTV-001": {
+  "type": "fabric",
+  "subtype": "voided silk-look velvet, jacquard",
+  "name_en": "Ottoman-style velvet, crimson and gold",
+  "name_ar": "قماش قطيفة على الطراز العثماني، أحمر قرمزي ودهبي",
+  "src_dir": "_sources/owned/OttomanVelvet001/2K",
+  "acg_id": null,
+  "owned_id": "OttomanVelvet001",
+  "res": "2K",
+  "repeat_m": 0.45,
+  "tintable": false,
+  "bsdf": {
+   "Sheen Weight": 0.25
+  },
+  "applies_to": [
+   "fabric",
+   "cushion",
+   "seat",
+   "panel"
+  ],
+  "price_sar_m2": 340,
+  "price_est": true
+ },
+ "MAT-FAB-SDU-001": {
+  "type": "fabric",
+  "subtype": "warp-faced wool weave (Sadu style)",
+  "name_en": "Sadu-style wool upholstery, red, black and white",
+  "name_ar": "قماش صوف على طريقة السدو، أحمر وأسود وأبيض",
+  "src_dir": "_sources/owned/SaduFabric001/2K",
+  "acg_id": null,
+  "owned_id": "SaduFabric001",
+  "res": "2K",
+  "repeat_m": 0.4,
+  "tintable": false,
+  "bsdf": {},
+  "applies_to": [
+   "fabric",
+   "cushion",
+   "seat",
+   "panel",
+   "throw"
+  ],
+  "price_sar_m2": 280,
+  "price_est": true
+ },
+ "MAT-STN-SND-001": {
+  "type": "stone",
+  "subtype": "desert sandstone, honed and sealed",
+  "name_en": "Red desert sandstone, honed",
+  "name_ar": "حجر رملي أحمر صحراوي، مصقول مطفي",
+  "src_dir": "_sources/owned/SandstoneRed001/2K",
+  "acg_id": null,
+  "owned_id": "SandstoneRed001",
+  "res": "2K",
+  "repeat_m": 0.6,
+  "tintable": false,
+  "bsdf": {},
+  "applies_to": [
+   "top",
+   "base",
+   "body",
+   "stone"
+  ],
+  "price_sar_m2": 900,
+  "price_est": true
+ },
+ "MAT-PLM-WVN-001": {
+  "type": "fibre",
+  "subtype": "plaited date-palm leaf (khoos / sa'af)",
+  "name_en": "Plaited palm leaf (khoos), natural with dyed bands",
+  "name_ar": "خوص سعف نخيل مضفور، طبيعي بشرايط ملونة",
+  "src_dir": "_sources/owned/PalmWeave001/2K",
+  "acg_id": null,
+  "owned_id": "PalmWeave001",
+  "res": "2K",
+  "repeat_m": 0.3,
+  "tintable": false,
+  "bsdf": {},
+  "applies_to": [
+   "body",
+   "basket",
+   "panel",
+   "seat",
+   "shade",
+   "lid"
+  ],
+  "price_sar_m2": 180,
+  "price_est": true
+ },
+ "MAT-CER-TRQ-001": {
+  "type": "ceramic",
+  "subtype": "fritware with alkaline turquoise glaze",
+  "name_en": "Persian turquoise glaze",
+  "name_ar": "خزف بطلاء فيروزي فارسي لامع",
+  "src_dir": "_sources/owned/TurquoiseGlaze001/2K",
+  "acg_id": null,
+  "owned_id": "TurquoiseGlaze001",
+  "res": "2K",
+  "repeat_m": 0.5,
+  "tintable": false,
+  "bsdf": {},
+  "applies_to": [
+   "body",
+   "base",
+   "top",
+   "shell"
+  ],
+  "price_sar_m2": 450,
+  "price_est": true
+ },
+ "MAT-PNT-HJG-001": {
+  "type": "paint",
+  "subtype": "oil-based enamel on hardwood",
+  "name_en": "Hijazi deep green enamel",
+  "name_ar": "طلاء زيتي أخضر حجازي غامق",
+  "src_dir": "_sources/owned/PaintHijaziGreen001/2K",
+  "acg_id": null,
+  "owned_id": "PaintHijaziGreen001",
+  "res": "2K",
+  "repeat_m": 0.5,
+  "tintable": false,
+  "bsdf": {},
+  "applies_to": [
+   "body",
+   "door",
+   "drawer",
+   "frame",
+   "legs",
+   "top",
+   "panel",
+   "wood",
+   "shell",
+   "lattice"
+  ],
+  "price_sar_m2": 210,
+  "price_est": true
+ },
+ "MAT-MET-SLV-001": {
+  "type": "metal",
+  "subtype": "sterling silver (or silver-plated brass), lightly polished",
+  "name_en": "Silver, soft polish",
+  "name_ar": "فضة، تلميع خفيف",
+  "src_dir": "_sources/owned/SilverEngraved001/2K",
+  "acg_id": null,
+  "owned_id": "SilverEngraved001",
+  "res": "2K",
+  "repeat_m": 0.2,
+  "tintable": false,
+  "bsdf": {
+   "Metallic": 1.0
+  },
+  "applies_to": [
+   "metal",
+   "body",
+   "frame",
+   "handle",
+   "lid"
+  ],
+  "price_sar_m2": 0,
+  "price_est": true
+ },
+ "MAT-TEX-PRS-001": {
+  "type": "textile",
+  "subtype": "hand-knotted wool carpet, cut pile",
+  "name_en": "Persian-style medallion carpet design, red, navy and ivory (2.5 x 3.5 m)",
+  "name_ar": "تصميم سجادة فارسية بميدالية، أحمر وكحلي وعاجي (2.5 × 3.5 م)",
+  "src_dir": "_sources/owned/PersianRug001/2K",
+  "acg_id": null,
+  "owned_id": "PersianRug001",
+  "res": "2K",
+  "repeat_m": 3.5,
+  "tintable": false,
+  "bsdf": {},
+  "applies_to": [
+   "fabric"
+  ],
+  "price_sar_m2": 0,
+  "price_est": true,
+  "repeat_xy": [
+   2.5,
+   3.5
+  ]
  }
 }

@@ -1,0 +1,57 @@
+{
+ "code": "ARM-MJL-GLF-092",
+ "dims_m": [
+  0.928,
+  0.89,
+  0.8377
+ ],
+ "seat_height_m": 0.44,
+ "slots": [
+  "base",
+  "metal",
+  "fabric",
+  "cushion"
+ ],
+ "full_tris": 76280,
+ "web_tris": 76280,
+ "web_bytes": 966272,
+ "web_tex_px": 1024,
+ "web_draco": true,
+ "textures": [
+  "ARM-MJL-GLF-092_Fabric084Taupe_Color_2k.jpg",
+  "ARM-MJL-GLF-092_Fabric084Taupe_NormalGL_2k.jpg",
+  "ARM-MJL-GLF-092_Fabric084Taupe_Roughness_2k.jpg",
+  "ARM-MJL-GLF-092_Metal007Aged_Color_2k.jpg",
+  "ARM-MJL-GLF-092_Metal007Aged_Metalness_2k.jpg",
+  "ARM-MJL-GLF-092_Metal007Aged_NormalGL_2k.jpg",
+  "ARM-MJL-GLF-092_Metal007Aged_Roughness_2k.jpg",
+  "ARM-MJL-GLF-092_Wood066_Color_2k.jpg",
+  "ARM-MJL-GLF-092_Wood066_NormalGL_2k.jpg",
+  "ARM-MJL-GLF-092_Wood066_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/arabic_family.py, armchair_gulf)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/ARM/ARM-MJL-GLF-092/ARM-MJL-GLF-092.blend",
+  "glb": "library/furniture/ARM/ARM-MJL-GLF-092/ARM-MJL-GLF-092.glb",
+  "web_glb": "library/furniture/ARM/ARM-MJL-GLF-092/ARM-MJL-GLF-092_web.glb",
+  "plan_svg": "library/furniture/ARM/ARM-MJL-GLF-092/ARM-MJL-GLF-092_plan.svg",
+  "ifc": "library/furniture/ARM/ARM-MJL-GLF-092/ARM-MJL-GLF-092.ifc",
+  "thumb": "library/furniture/ARM/ARM-MJL-GLF-092/ARM-MJL-GLF-092_thumb.png",
+  "textures": "library/furniture/ARM/ARM-MJL-GLF-092/textures/"
+ },
+ "build_log": [
+  "   1.4s geometry ok dims=[0.928, 0.89, 0.8377] faces=39640 slots=['base', 'metal', 'fabric', 'cushion']",
+  "   1.4s seat height 0.44",
+  "   5.0s blend + full glb ok, textures=10",
+  "  18.8s plan svg ok",
+  "  20.1s ifc ok",
+  " 435.9s thumbnail ok",
+  " 456.7s web glb 0.97 MB, tex 1024px q80, tris 76280, draco=True"
+ ]
+}

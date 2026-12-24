@@ -1,0 +1,60 @@
+{
+ "code": "MIR-HRS-AND-072",
+ "dims_m": [
+  0.72,
+  0.032,
+  1.144
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "tile",
+  "frame",
+  "metal",
+  "mirror"
+ ],
+ "full_tris": 5804,
+ "web_tris": 5804,
+ "web_bytes": 505512,
+ "web_tex_px": 512,
+ "web_draco": false,
+ "textures": [
+  "MIR-HRS-AND-072_Metal007Aged_Color_2k.jpg",
+  "MIR-HRS-AND-072_Metal007Aged_Metalness_2k.jpg",
+  "MIR-HRS-AND-072_Metal007Aged_NormalGL_2k.jpg",
+  "MIR-HRS-AND-072_Metal007Aged_Roughness_2k.jpg",
+  "MIR-HRS-AND-072_Mirror001_Color_2k.jpg",
+  "MIR-HRS-AND-072_Mirror001_NormalGL_2k.jpg",
+  "MIR-HRS-AND-072_Mirror001_Roughness_2k.jpg",
+  "MIR-HRS-AND-072_Wood066_Color_2k.jpg",
+  "MIR-HRS-AND-072_Wood066_NormalGL_2k.jpg",
+  "MIR-HRS-AND-072_Wood066_Roughness_2k.jpg",
+  "MIR-HRS-AND-072_ZelligeStar001_Color_2k.jpg",
+  "MIR-HRS-AND-072_ZelligeStar001_NormalGL_2k.jpg",
+  "MIR-HRS-AND-072_ZelligeStar001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/arabic_family.py, mirror_horseshoe)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/decor/MIR/MIR-HRS-AND-072/MIR-HRS-AND-072.blend",
+  "glb": "library/decor/MIR/MIR-HRS-AND-072/MIR-HRS-AND-072.glb",
+  "web_glb": "library/decor/MIR/MIR-HRS-AND-072/MIR-HRS-AND-072_web.glb",
+  "plan_svg": "library/decor/MIR/MIR-HRS-AND-072/MIR-HRS-AND-072_plan.svg",
+  "ifc": "library/decor/MIR/MIR-HRS-AND-072/MIR-HRS-AND-072.ifc",
+  "thumb": "library/decor/MIR/MIR-HRS-AND-072/MIR-HRS-AND-072_thumb.png",
+  "textures": "library/decor/MIR/MIR-HRS-AND-072/textures/"
+ },
+ "build_log": [
+  "   0.4s geometry ok dims=[0.72, 0.032, 1.144] faces=3690 slots=['tile', 'frame', 'metal', 'mirror']",
+  "   0.4s seat height None",
+  "   5.1s blend + full glb ok, textures=13",
+  "  10.1s plan svg ok",
+  "  10.8s ifc ok",
+  " 428.8s thumbnail ok",
+  " 445.2s web glb 0.51 MB, tex 512px q75, tris 5804, draco=False"
+ ]
+}

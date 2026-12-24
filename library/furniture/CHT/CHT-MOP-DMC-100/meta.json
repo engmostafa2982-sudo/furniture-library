@@ -1,0 +1,56 @@
+{
+ "code": "CHT-MOP-DMC-100",
+ "dims_m": [
+  1.026,
+  0.48,
+  0.56
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "wood",
+  "body",
+  "metal"
+ ],
+ "full_tris": 3204,
+ "web_tris": 3204,
+ "web_bytes": 354636,
+ "web_tex_px": 512,
+ "web_draco": false,
+ "textures": [
+  "CHT-MOP-DMC-100_Metal007Aged_Color_2k.jpg",
+  "CHT-MOP-DMC-100_Metal007Aged_Metalness_2k.jpg",
+  "CHT-MOP-DMC-100_Metal007Aged_NormalGL_2k.jpg",
+  "CHT-MOP-DMC-100_Metal007Aged_Roughness_2k.jpg",
+  "CHT-MOP-DMC-100_MotherOfPearlInlay001_Color_2k.jpg",
+  "CHT-MOP-DMC-100_MotherOfPearlInlay001_NormalGL_2k.jpg",
+  "CHT-MOP-DMC-100_MotherOfPearlInlay001_Roughness_2k.jpg",
+  "CHT-MOP-DMC-100_Wood066_Color_2k.jpg",
+  "CHT-MOP-DMC-100_Wood066_NormalGL_2k.jpg",
+  "CHT-MOP-DMC-100_Wood066_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/arabic_family.py, chest_mop)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/CHT/CHT-MOP-DMC-100/CHT-MOP-DMC-100.blend",
+  "glb": "library/furniture/CHT/CHT-MOP-DMC-100/CHT-MOP-DMC-100.glb",
+  "web_glb": "library/furniture/CHT/CHT-MOP-DMC-100/CHT-MOP-DMC-100_web.glb",
+  "plan_svg": "library/furniture/CHT/CHT-MOP-DMC-100/CHT-MOP-DMC-100_plan.svg",
+  "ifc": "library/furniture/CHT/CHT-MOP-DMC-100/CHT-MOP-DMC-100.ifc",
+  "thumb": "library/furniture/CHT/CHT-MOP-DMC-100/CHT-MOP-DMC-100_thumb.png",
+  "textures": "library/furniture/CHT/CHT-MOP-DMC-100/textures/"
+ },
+ "build_log": [
+  "   0.1s geometry ok dims=[1.026, 0.48, 0.56] faces=1594 slots=['wood', 'body', 'metal']",
+  "   0.1s seat height None",
+  "   2.0s blend + full glb ok, textures=10",
+  "   4.7s plan svg ok",
+  "   5.1s ifc ok",
+  " 865.0s thumbnail ok",
+  " 879.0s web glb 0.35 MB, tex 512px q75, tris 3204, draco=False"
+ ]
+}

@@ -1,0 +1,53 @@
+{
+ "code": "CHT-MND-OMN-090",
+ "dims_m": [
+  1.0012,
+  0.536,
+  0.65
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "wood",
+  "metal"
+ ],
+ "full_tris": 8776,
+ "web_tris": 8776,
+ "web_bytes": 805140,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "CHT-MND-OMN-090_Metal007Aged_Color_2k.jpg",
+  "CHT-MND-OMN-090_Metal007Aged_Metalness_2k.jpg",
+  "CHT-MND-OMN-090_Metal007Aged_NormalGL_2k.jpg",
+  "CHT-MND-OMN-090_Metal007Aged_Roughness_2k.jpg",
+  "CHT-MND-OMN-090_Wood068Teak_Color_2k.jpg",
+  "CHT-MND-OMN-090_Wood068Teak_NormalGL_2k.jpg",
+  "CHT-MND-OMN-090_Wood068Teak_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/arabic_family.py, mandoos)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/CHT/CHT-MND-OMN-090/CHT-MND-OMN-090.blend",
+  "glb": "library/furniture/CHT/CHT-MND-OMN-090/CHT-MND-OMN-090.glb",
+  "web_glb": "library/furniture/CHT/CHT-MND-OMN-090/CHT-MND-OMN-090_web.glb",
+  "plan_svg": "library/furniture/CHT/CHT-MND-OMN-090/CHT-MND-OMN-090_plan.svg",
+  "ifc": "library/furniture/CHT/CHT-MND-OMN-090/CHT-MND-OMN-090.ifc",
+  "thumb": "library/furniture/CHT/CHT-MND-OMN-090/CHT-MND-OMN-090_thumb.png",
+  "textures": "library/furniture/CHT/CHT-MND-OMN-090/textures/"
+ },
+ "build_log": [
+  "cleanup: 48 degenerate faces dissolved",
+  "   2.0s geometry ok dims=[1.0012, 0.536, 0.65] faces=5188 slots=['wood', 'metal']",
+  "   2.0s seat height None",
+  "   6.4s blend + full glb ok, textures=7",
+  "  22.1s plan svg ok",
+  "  22.9s ifc ok",
+  " 456.3s thumbnail ok",
+  " 463.5s web glb 0.81 MB, tex 1024px q82, tris 8776, draco=False"
+ ]
+}

@@ -1,0 +1,59 @@
+{
+ "code": "BEN-RWS-HJZ-160",
+ "dims_m": [
+  1.6,
+  0.54,
+  0.94
+ ],
+ "seat_height_m": 0.43,
+ "slots": [
+  "wood",
+  "fabric",
+  "lattice",
+  "cushion"
+ ],
+ "full_tris": 46224,
+ "web_tris": 46224,
+ "web_bytes": 396308,
+ "web_tex_px": 512,
+ "web_draco": true,
+ "textures": [
+  "BEN-RWS-HJZ-160_Fabric066Oat_Color_2k.jpg",
+  "BEN-RWS-HJZ-160_Fabric066Oat_NormalGL_2k.jpg",
+  "BEN-RWS-HJZ-160_Fabric066Oat_Roughness_2k.jpg",
+  "BEN-RWS-HJZ-160_Fabric084Emerald_Color_2k.jpg",
+  "BEN-RWS-HJZ-160_Fabric084Emerald_NormalGL_2k.jpg",
+  "BEN-RWS-HJZ-160_Fabric084Emerald_Roughness_2k.jpg",
+  "BEN-RWS-HJZ-160_PaintHijaziGreen001_Color_2k.jpg",
+  "BEN-RWS-HJZ-160_PaintHijaziGreen001_NormalGL_2k.jpg",
+  "BEN-RWS-HJZ-160_PaintHijaziGreen001_Roughness_2k.jpg",
+  "BEN-RWS-HJZ-160_Wood068Teak_Color_2k.jpg",
+  "BEN-RWS-HJZ-160_Wood068Teak_NormalGL_2k.jpg",
+  "BEN-RWS-HJZ-160_Wood068Teak_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/arabic_family.py, bench_rawashin)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/BEN/BEN-RWS-HJZ-160/BEN-RWS-HJZ-160.blend",
+  "glb": "library/furniture/BEN/BEN-RWS-HJZ-160/BEN-RWS-HJZ-160.glb",
+  "web_glb": "library/furniture/BEN/BEN-RWS-HJZ-160/BEN-RWS-HJZ-160_web.glb",
+  "plan_svg": "library/furniture/BEN/BEN-RWS-HJZ-160/BEN-RWS-HJZ-160_plan.svg",
+  "ifc": "library/furniture/BEN/BEN-RWS-HJZ-160/BEN-RWS-HJZ-160.ifc",
+  "thumb": "library/furniture/BEN/BEN-RWS-HJZ-160/BEN-RWS-HJZ-160_thumb.png",
+  "textures": "library/furniture/BEN/BEN-RWS-HJZ-160/textures/"
+ },
+ "build_log": [
+  "   3.7s geometry ok dims=[1.6, 0.54, 0.94] faces=23902 slots=['wood', 'fabric', 'lattice', 'cushion']",
+  "   3.7s seat height 0.43",
+  "  11.5s blend + full glb ok, textures=12",
+  "  54.8s plan svg ok",
+  "  56.1s ifc ok",
+  " 402.3s thumbnail ok",
+  " 423.2s web glb 0.40 MB, tex 512px q75, tris 46224, draco=True"
+ ]
+}

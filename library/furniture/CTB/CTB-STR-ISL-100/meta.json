@@ -1,0 +1,52 @@
+{
+ "code": "CTB-STR-ISL-100",
+ "dims_m": [
+  1.0,
+  1.0,
+  0.3615
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "wood",
+  "metal"
+ ],
+ "full_tris": 1816,
+ "web_tris": 1816,
+ "web_bytes": 589764,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "CTB-STR-ISL-100_Metal007Aged_Color_2k.jpg",
+  "CTB-STR-ISL-100_Metal007Aged_Metalness_2k.jpg",
+  "CTB-STR-ISL-100_Metal007Aged_NormalGL_2k.jpg",
+  "CTB-STR-ISL-100_Metal007Aged_Roughness_2k.jpg",
+  "CTB-STR-ISL-100_Wood066_Color_2k.jpg",
+  "CTB-STR-ISL-100_Wood066_NormalGL_2k.jpg",
+  "CTB-STR-ISL-100_Wood066_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/arabic_family.py, coffee_star)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/CTB/CTB-STR-ISL-100/CTB-STR-ISL-100.blend",
+  "glb": "library/furniture/CTB/CTB-STR-ISL-100/CTB-STR-ISL-100.glb",
+  "web_glb": "library/furniture/CTB/CTB-STR-ISL-100/CTB-STR-ISL-100_web.glb",
+  "plan_svg": "library/furniture/CTB/CTB-STR-ISL-100/CTB-STR-ISL-100_plan.svg",
+  "ifc": "library/furniture/CTB/CTB-STR-ISL-100/CTB-STR-ISL-100.ifc",
+  "thumb": "library/furniture/CTB/CTB-STR-ISL-100/CTB-STR-ISL-100_thumb.png",
+  "textures": "library/furniture/CTB/CTB-STR-ISL-100/textures/"
+ },
+ "build_log": [
+  "   0.2s geometry ok dims=[1.0, 1.0, 0.3615] faces=1256 slots=['wood', 'metal']",
+  "   0.2s seat height None",
+  "   4.2s blend + full glb ok, textures=7",
+  "   7.8s plan svg ok",
+  "   8.2s ifc ok",
+  " 335.8s thumbnail ok",
+  " 342.8s web glb 0.59 MB, tex 1024px q82, tris 1816, draco=False"
+ ]
+}

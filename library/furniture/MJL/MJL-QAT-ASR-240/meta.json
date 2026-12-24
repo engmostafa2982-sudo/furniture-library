@@ -1,0 +1,55 @@
+{
+ "code": "MJL-QAT-ASR-240",
+ "dims_m": [
+  2.412,
+  0.8395,
+  0.7382
+ ],
+ "seat_height_m": 0.3,
+ "slots": [
+  "base",
+  "fabric",
+  "cushion"
+ ],
+ "full_tris": 56724,
+ "web_tris": 56724,
+ "web_bytes": 457080,
+ "web_tex_px": 512,
+ "web_draco": true,
+ "textures": [
+  "MJL-QAT-ASR-240_AlQatt001_Color_2k.jpg",
+  "MJL-QAT-ASR-240_AlQatt001_NormalGL_2k.jpg",
+  "MJL-QAT-ASR-240_AlQatt001_Roughness_2k.jpg",
+  "MJL-QAT-ASR-240_Fabric066Oat_Color_2k.jpg",
+  "MJL-QAT-ASR-240_Fabric066Oat_NormalGL_2k.jpg",
+  "MJL-QAT-ASR-240_Fabric066Oat_Roughness_2k.jpg",
+  "MJL-QAT-ASR-240_Fabric085Terracotta_Color_2k.jpg",
+  "MJL-QAT-ASR-240_Fabric085Terracotta_NormalGL_2k.jpg",
+  "MJL-QAT-ASR-240_Fabric085Terracotta_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/arabic.py, majlis)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/MJL/MJL-QAT-ASR-240/MJL-QAT-ASR-240.blend",
+  "glb": "library/furniture/MJL/MJL-QAT-ASR-240/MJL-QAT-ASR-240.glb",
+  "web_glb": "library/furniture/MJL/MJL-QAT-ASR-240/MJL-QAT-ASR-240_web.glb",
+  "plan_svg": "library/furniture/MJL/MJL-QAT-ASR-240/MJL-QAT-ASR-240_plan.svg",
+  "ifc": "library/furniture/MJL/MJL-QAT-ASR-240/MJL-QAT-ASR-240.ifc",
+  "thumb": "library/furniture/MJL/MJL-QAT-ASR-240/MJL-QAT-ASR-240_thumb.png",
+  "textures": "library/furniture/MJL/MJL-QAT-ASR-240/textures/"
+ },
+ "build_log": [
+  "   1.0s geometry ok dims=[2.412, 0.8395, 0.7382] faces=29458 slots=['base', 'fabric', 'cushion']",
+  "   1.0s seat height 0.3",
+  "   4.3s blend + full glb ok, textures=9",
+  "  28.0s plan svg ok",
+  "  29.2s ifc ok",
+  " 392.7s thumbnail ok",
+  " 403.0s web glb 0.46 MB, tex 512px q75, tris 56724, draco=True"
+ ]
+}

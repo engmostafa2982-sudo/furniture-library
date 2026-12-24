@@ -1,0 +1,53 @@
+{
+ "code": "CAB-MSH-CRN-100",
+ "dims_m": [
+  1.07,
+  0.465,
+  1.65
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "wood",
+  "lattice",
+  "metal"
+ ],
+ "full_tris": 40408,
+ "web_tris": 40408,
+ "web_bytes": 706852,
+ "web_tex_px": 1024,
+ "web_draco": true,
+ "textures": [
+  "CAB-MSH-CRN-100_Metal007Aged_Color_2k.jpg",
+  "CAB-MSH-CRN-100_Metal007Aged_Metalness_2k.jpg",
+  "CAB-MSH-CRN-100_Metal007Aged_NormalGL_2k.jpg",
+  "CAB-MSH-CRN-100_Metal007Aged_Roughness_2k.jpg",
+  "CAB-MSH-CRN-100_Wood066_Color_2k.jpg",
+  "CAB-MSH-CRN-100_Wood066_NormalGL_2k.jpg",
+  "CAB-MSH-CRN-100_Wood066_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/arabic_family.py, cabinet_turned_mashrabiya)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/CAB/CAB-MSH-CRN-100/CAB-MSH-CRN-100.blend",
+  "glb": "library/furniture/CAB/CAB-MSH-CRN-100/CAB-MSH-CRN-100.glb",
+  "web_glb": "library/furniture/CAB/CAB-MSH-CRN-100/CAB-MSH-CRN-100_web.glb",
+  "plan_svg": "library/furniture/CAB/CAB-MSH-CRN-100/CAB-MSH-CRN-100_plan.svg",
+  "ifc": "library/furniture/CAB/CAB-MSH-CRN-100/CAB-MSH-CRN-100.ifc",
+  "thumb": "library/furniture/CAB/CAB-MSH-CRN-100/CAB-MSH-CRN-100_thumb.png",
+  "textures": "library/furniture/CAB/CAB-MSH-CRN-100/textures/"
+ },
+ "build_log": [
+  "  98.8s geometry ok dims=[1.07, 0.465, 1.65] faces=26208 slots=['wood', 'lattice', 'metal']",
+  "  98.8s seat height None",
+  " 104.3s blend + full glb ok, textures=7",
+  " 165.5s plan svg ok",
+  " 166.7s ifc ok",
+  " 616.9s thumbnail ok",
+  " 638.2s web glb 0.71 MB, tex 1024px q80, tris 40408, draco=True"
+ ]
+}

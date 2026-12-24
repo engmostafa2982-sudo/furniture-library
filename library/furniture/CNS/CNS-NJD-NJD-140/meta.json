@@ -1,0 +1,51 @@
+{
+ "code": "CNS-NJD-NJD-140",
+ "dims_m": [
+  1.4,
+  0.38,
+  0.93
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "body",
+  "top"
+ ],
+ "full_tris": 728,
+ "web_tris": 728,
+ "web_bytes": 664500,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "CNS-NJD-NJD-140_Plaster001_Color_2k.jpg",
+  "CNS-NJD-NJD-140_Plaster001_NormalGL_2k.jpg",
+  "CNS-NJD-NJD-140_Plaster001_Roughness_2k.jpg",
+  "CNS-NJD-NJD-140_Wood066_Color_2k.jpg",
+  "CNS-NJD-NJD-140_Wood066_NormalGL_2k.jpg",
+  "CNS-NJD-NJD-140_Wood066_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/arabic_family.py, console_najdi)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/CNS/CNS-NJD-NJD-140/CNS-NJD-NJD-140.blend",
+  "glb": "library/furniture/CNS/CNS-NJD-NJD-140/CNS-NJD-NJD-140.glb",
+  "web_glb": "library/furniture/CNS/CNS-NJD-NJD-140/CNS-NJD-NJD-140_web.glb",
+  "plan_svg": "library/furniture/CNS/CNS-NJD-NJD-140/CNS-NJD-NJD-140_plan.svg",
+  "ifc": "library/furniture/CNS/CNS-NJD-NJD-140/CNS-NJD-NJD-140.ifc",
+  "thumb": "library/furniture/CNS/CNS-NJD-NJD-140/CNS-NJD-NJD-140_thumb.png",
+  "textures": "library/furniture/CNS/CNS-NJD-NJD-140/textures/"
+ },
+ "build_log": [
+  "   0.3s geometry ok dims=[1.4, 0.38, 0.93] faces=407 slots=['body', 'top']",
+  "   0.3s seat height None",
+  "   4.9s blend + full glb ok, textures=6",
+  "   6.3s plan svg ok",
+  "   7.0s ifc ok",
+  " 431.8s thumbnail ok",
+  " 438.7s web glb 0.66 MB, tex 1024px q82, tris 728, draco=False"
+ ]
+}

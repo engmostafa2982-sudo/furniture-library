@@ -1,0 +1,55 @@
+{
+ "code": "ART-QAT-ASR-120",
+ "dims_m": [
+  1.23,
+  0.047,
+  0.95
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "frame",
+  "panel",
+  "plaster"
+ ],
+ "full_tris": 480,
+ "web_tris": 480,
+ "web_bytes": 231860,
+ "web_tex_px": 512,
+ "web_draco": false,
+ "textures": [
+  "ART-QAT-ASR-120_AlQatt001_Color_2k.jpg",
+  "ART-QAT-ASR-120_AlQatt001_NormalGL_2k.jpg",
+  "ART-QAT-ASR-120_AlQatt001_Roughness_2k.jpg",
+  "ART-QAT-ASR-120_Plaster001_Color_2k.jpg",
+  "ART-QAT-ASR-120_Plaster001_NormalGL_2k.jpg",
+  "ART-QAT-ASR-120_Plaster001_Roughness_2k.jpg",
+  "ART-QAT-ASR-120_Wood068Teak_Color_2k.jpg",
+  "ART-QAT-ASR-120_Wood068Teak_NormalGL_2k.jpg",
+  "ART-QAT-ASR-120_Wood068Teak_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/arabic_family.py, panel_qatt)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/decor/ART/ART-QAT-ASR-120/ART-QAT-ASR-120.blend",
+  "glb": "library/decor/ART/ART-QAT-ASR-120/ART-QAT-ASR-120.glb",
+  "web_glb": "library/decor/ART/ART-QAT-ASR-120/ART-QAT-ASR-120_web.glb",
+  "plan_svg": "library/decor/ART/ART-QAT-ASR-120/ART-QAT-ASR-120_plan.svg",
+  "ifc": "library/decor/ART/ART-QAT-ASR-120/ART-QAT-ASR-120.ifc",
+  "thumb": "library/decor/ART/ART-QAT-ASR-120/ART-QAT-ASR-120_thumb.png",
+  "textures": "library/decor/ART/ART-QAT-ASR-120/textures/"
+ },
+ "build_log": [
+  "   0.7s geometry ok dims=[1.23, 0.047, 0.95] faces=258 slots=['frame', 'panel', 'plaster']",
+  "   0.7s seat height None",
+  "   5.4s blend + full glb ok, textures=9",
+  "   6.0s plan svg ok",
+  "   6.6s ifc ok",
+  " 361.3s thumbnail ok",
+  " 378.4s web glb 0.23 MB, tex 512px q75, tris 480, draco=False"
+ ]
+}

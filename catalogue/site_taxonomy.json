@@ -1108,7 +1108,12 @@
       "accent": [
        "MAT-PNT-TEA-001",
        "MAT-FAB-TER-085",
-       "MAT-FAB-RST-066"
+       "MAT-FAB-RST-066",
+       "MAT-PNT-QAT-001",
+       "MAT-PNT-HJG-001",
+       "MAT-STN-SND-001",
+       "MAT-PLM-WVN-001",
+       "MAT-FAB-SDU-001"
       ],
       "avoid": [
        "MAT-MET-CHR-001",
@@ -1125,8 +1130,8 @@
        "MAT-PNT-GBK-001"
       ]
      },
-     "needs_ar": "ألوان القط العسيري، وطين مضغوط، وأبواب خشب ملونة (رواشن)",
-     "needs_en": "Al-Qatt Asiri painted patterns, rammed earth, painted timber (rawashin)",
+     "needs_ar": "الطين المضغوط (لسه مفيش خامة)؛ القط والرواشن بقى ليهم 3 قطع لكل واحد",
+     "needs_en": "Rammed earth (no material yet); Al-Qatt and rawashin now have 3 pieces each",
      "styles": [
       {
        "id": "najdi_modern",
@@ -1167,14 +1172,16 @@
        "prefer": [
         "MAT-WOD-WAL-066",
         "MAT-PNT-TEA-001",
-        "MAT-PLS-LIM-001"
+        "MAT-PLS-LIM-001",
+        "MAT-PNT-HJG-001",
+        "MAT-WOD-TEA-068"
        ]
       },
       {
        "id": "asiri",
        "name_ar": "عسيري",
        "name_en": "Asiri",
-       "fit": "base",
+       "fit": "near",
        "maps_to": "modern_arabic",
        "palette": [
         "#c8102e",
@@ -1182,12 +1189,14 @@
         "#1d6b4a",
         "#efe6d6"
        ],
-       "shift_ar": "خطوط القط العسيري الملونة؛ محتاج خامة ألوان القط.",
-       "shift_en": "Coloured Al-Qatt bands; needs an Al-Qatt material.",
+       "shift_ar": "خطوط القط الملونة على القواعد وحشوات الضلف ولوحات الحيطة (MAT-PNT-QAT-001).",
+       "shift_en": "Al-Qatt painted bands on plinths, door panels and wall panels (MAT-PNT-QAT-001).",
        "prefer": [
         "MAT-PLS-LIM-001",
         "MAT-FAB-TER-085",
-        "MAT-PNT-TEA-001"
+        "MAT-PNT-TEA-001",
+        "MAT-PNT-QAT-001",
+        "MAT-WOD-TEA-068"
        ]
       },
       {
@@ -1208,7 +1217,9 @@
         "MAT-STN-TRV-009",
         "MAT-CER-TER-006",
         "MAT-FAB-CML-066",
-        "MAT-TIL-SND-001"
+        "MAT-TIL-SND-001",
+        "MAT-STN-SND-001",
+        "MAT-PLM-WVN-001"
        ]
       },
       {
@@ -1229,7 +1240,8 @@
         "MAT-TEX-SAD-001",
         "MAT-TEX-KLM-001",
         "MAT-LEA-TAN-029",
-        "MAT-FAB-RST-066"
+        "MAT-FAB-RST-066",
+        "MAT-FAB-SDU-001"
        ]
       }
      ]
@@ -1266,7 +1278,10 @@
        "MAT-PNT-TEA-001",
        "MAT-FAB-EMR-084",
        "MAT-FAB-NVY-084",
-       "MAT-GLS-BRZ-001"
+       "MAT-GLS-BRZ-001",
+       "MAT-MET-SLV-001",
+       "MAT-WOD-TEA-068",
+       "MAT-PLM-WVN-001"
       ],
       "avoid": [
        "MAT-MET-CHR-001",
@@ -1281,8 +1296,8 @@
        "MAT-TEX-VNT-001"
       ]
      },
-     "needs_ar": "خشب ساج محفور (عُماني)، وفضة عُمانية",
-     "needs_en": "Carved teak (Omani), Omani silverwork",
+     "needs_ar": "أبواب عمانية محفورة حفر عميق (الحفر البارز لسه مش منحوت)",
+     "needs_en": "Deep-carved Omani doors (relief carving is not sculpted yet)",
      "styles": [
       {
        "id": "gulf_modern",
@@ -1322,7 +1337,8 @@
        "prefer": [
         "MAT-PLS-LIM-001",
         "MAT-WOD-OAK-068",
-        "MAT-MET-BBZ-001"
+        "MAT-MET-BBZ-001",
+        "MAT-PLM-WVN-001"
        ]
       },
       {
@@ -1349,7 +1365,7 @@
        "id": "omani",
        "name_ar": "عُماني",
        "name_en": "Omani",
-       "fit": "base",
+       "fit": "near",
        "maps_to": "modern_arabic",
        "palette": [
         "#efe4d0",
@@ -1357,12 +1373,13 @@
         "#3f6b5e",
         "#c0c0c0"
        ],
-       "shift_ar": "أبواب محفورة وفضة ولُبان؛ محتاج خشب محفور.",
-       "shift_en": "Carved doors, silver, frankincense; needs carved timber.",
+       "shift_ar": "صناديق مندوس بمسامير نحاس، وساج وفضة.",
+       "shift_en": "Mandoos chests with brass studs, teak and silver.",
        "prefer": [
         "MAT-WOD-TEA-068",
         "MAT-MET-BRS-007",
-        "MAT-PLS-LIM-001"
+        "MAT-PLS-LIM-001",
+        "MAT-MET-SLV-001"
        ]
       }
      ]
@@ -1396,7 +1413,11 @@
        "MAT-FAB-EMR-084",
        "MAT-FAB-NVY-084",
        "MAT-FAB-RST-066",
-       "MAT-FAB-TER-085"
+       "MAT-FAB-TER-085",
+       "MAT-TIL-ZLG-001",
+       "MAT-PLS-TDL-001",
+       "MAT-INL-MOP-001",
+       "MAT-TIL-IZN-001"
       ],
       "avoid": [
        "MAT-MET-CHR-001",
@@ -1412,8 +1433,8 @@
        "MAT-PNT-GBK-001"
       ]
      },
-     "needs_ar": "زليج، وبلاط إزنيك، وتطعيم صدف، ونحاس مخرّم",
-     "needs_en": "Zellige, Iznik tile, mother-of-pearl inlay, pierced brass",
+     "needs_ar": "جبس محفور ولوحات جيريه بمقاس أكبر",
+     "needs_en": "Carved stucco (gebs) and girih panels at larger scale",
      "styles": [
       {
        "id": "islamic_modern",
@@ -1439,7 +1460,7 @@
        "id": "andalusian",
        "name_ar": "أندلسي",
        "name_en": "Andalusian",
-       "fit": "base",
+       "fit": "near",
        "maps_to": "modern_arabic",
        "palette": [
         "#efe2c8",
@@ -1447,19 +1468,20 @@
         "#1f4a6b",
         "#3f6b3a"
        ],
-       "shift_ar": "أقواس حدوة وزليج ونافورة؛ محتاج زليج.",
-       "shift_en": "Horseshoe arches, zellige, fountains; needs zellige.",
+       "shift_ar": "أقواس حدوة وزليج (MAT-TIL-ZLG-001).",
+       "shift_en": "Horseshoe arches and zellige (MAT-TIL-ZLG-001).",
        "prefer": [
         "MAT-CER-TER-006",
         "MAT-PLS-LIM-001",
-        "MAT-TIL-SND-001"
+        "MAT-TIL-SND-001",
+        "MAT-TIL-ZLG-001"
        ]
       },
       {
        "id": "moroccan",
        "name_ar": "موروكان",
        "name_en": "Moroccan",
-       "fit": "base",
+       "fit": "near",
        "maps_to": "bohemian",
        "palette": [
         "#b8552e",
@@ -1467,20 +1489,22 @@
         "#c9a27a",
         "#efe2c8"
        ],
-       "shift_ar": "فوانيس نحاس، وتادلاكت، وزليج، وسجاد بربري.",
-       "shift_en": "Brass lanterns, tadelakt, zellige, Berber rugs.",
+       "shift_ar": "أسطح زليج على حديد مشغول، وتدلاكت، وسداري، وفوانيس نحاس.",
+       "shift_en": "Zellige tops on wrought iron, tadelakt, sedari, brass lanterns.",
        "prefer": [
         "MAT-MET-BRS-007",
         "MAT-TEX-KLM-001",
         "MAT-CER-TER-006",
-        "MAT-PLS-LIM-001"
+        "MAT-PLS-LIM-001",
+        "MAT-TIL-ZLG-001",
+        "MAT-PLS-TDL-001"
        ]
       },
       {
        "id": "cairene",
        "name_ar": "قاهري",
        "name_en": "Cairene",
-       "fit": "base",
+       "fit": "near",
        "maps_to": "modern_arabic",
        "palette": [
         "#6b4a2e",
@@ -1488,11 +1512,12 @@
         "#efe2c8",
         "#2f2a26"
        ],
-       "shift_ar": "مشربية خشب، وتطعيم، ونحاس.",
-       "shift_en": "Timber mashrabiya, inlay, brass.",
+       "shift_ar": "مشربية خرط، وترابيزات كرسي، وتطعيم صدف.",
+       "shift_en": "Turned mashrabiya, kursi tables, mother-of-pearl inlay.",
        "prefer": [
         "MAT-WOD-WAL-066",
-        "MAT-MET-BRS-007"
+        "MAT-MET-BRS-007",
+        "MAT-INL-MOP-001"
        ]
       }
      ]
@@ -1502,7 +1527,9 @@
      "name_ar": "شامي وفارسي وعثماني",
      "name_en": "Levantine, Persian and Ottoman",
      "library_styles": [
-      "modern_arabic"
+      "modern_arabic",
+      "modern_classic",
+      "bohemian"
      ],
      "intent_ar": "زخرفة غنية: صدف، وسجاد فارسي، وبلاط، وألوان جوهرية.",
      "intent_en": "Rich ornament: mother-of-pearl, Persian rugs, tile and jewel colours.",
@@ -1520,7 +1547,15 @@
       ],
       "accent": [
        "MAT-WOD-TEA-068",
-       "MAT-PNT-TEA-001"
+       "MAT-PNT-TEA-001",
+       "MAT-INL-MOP-001",
+       "MAT-TIL-IZN-001",
+       "MAT-FAB-OTV-001",
+       "MAT-TEX-PRS-001",
+       "MAT-CER-TRQ-001",
+       "MAT-STN-WHT-021",
+       "MAT-STN-BLK-016",
+       "MAT-GLS-MIR-001"
       ],
       "avoid": [
        "MAT-MET-CHR-001",
@@ -1535,14 +1570,14 @@
        "MAT-WOD-WOK-068"
       ]
      },
-     "needs_ar": "تطعيم صدف دمشقي، وسجاد فارسي، وبلاط إزنيك، وأبلق",
-     "needs_en": "Damascene mother-of-pearl inlay, Persian carpets, Iznik tile, ablaq stone",
+     "needs_ar": "كل ستايل ليه 3 لـ4 قطع؛ والسجادة الفارسي تصميم مرسوم (مش مسح مرخّص)",
+     "needs_en": "Each style has 3 to 4 pieces; Persian carpet is a drawn design (not a licensed scan)",
      "styles": [
       {
        "id": "damascene",
        "name_ar": "دمشقي",
        "name_en": "Damascene",
-       "fit": "base",
+       "fit": "near",
        "maps_to": "modern_arabic",
        "palette": [
         "#3a2a1f",
@@ -1550,18 +1585,21 @@
         "#efe6d6",
         "#1f3a2a"
        ],
-       "shift_ar": "صدف، وأبلق أبيض وأسود، وقاعة.",
-       "shift_en": "Mother-of-pearl, black and white ablaq, qa'a hall.",
+       "shift_ar": "تطعيم صدف وصفوف رخام أبلق.",
+       "shift_en": "Mother-of-pearl inlay and ablaq marble courses.",
        "prefer": [
         "MAT-WOD-WAL-066",
-        "MAT-MET-BRS-007"
+        "MAT-MET-BRS-007",
+        "MAT-INL-MOP-001",
+        "MAT-STN-WHT-021",
+        "MAT-STN-BLK-016"
        ]
       },
       {
        "id": "ottoman",
        "name_ar": "عثماني",
        "name_en": "Ottoman",
-       "fit": "base",
+       "fit": "near",
        "maps_to": "modern_arabic",
        "palette": [
         "#7a1e24",
@@ -1569,20 +1607,22 @@
         "#b8913b",
         "#efe6d6"
        ],
-       "shift_ar": "ديوان واطي، وبلاط إزنيك أزرق وأحمر.",
-       "shift_en": "Low divan, blue and red Iznik tile.",
+       "shift_ar": "ديوان واطي بقطيفة قرمزي ودهبي، وبلاط على طراز إزنيك.",
+       "shift_en": "Low divan in crimson-and-gold velvet, Iznik-style tile.",
        "prefer": [
         "MAT-FAB-EMR-084",
         "MAT-FAB-NVY-084",
         "MAT-MET-BRS-007",
-        "MAT-TEX-KLM-001"
+        "MAT-TEX-KLM-001",
+        "MAT-FAB-OTV-001",
+        "MAT-TIL-IZN-001"
        ]
       },
       {
        "id": "persian",
        "name_ar": "بيرشن",
        "name_en": "Persian",
-       "fit": "base",
+       "fit": "near",
        "maps_to": "modern_arabic",
        "palette": [
         "#7a1e24",
@@ -1590,12 +1630,15 @@
         "#c9a27a",
         "#efe6d6"
        ],
-       "shift_ar": "سجاد فارسي، ومرايا (آينه كاري)، وتركواز.",
-       "shift_en": "Persian carpets, mirror mosaic, turquoise.",
+       "shift_ar": "سجادة بميدالية، وموزاييك مرايات (آينه كاري)، وطلاء فيروزي.",
+       "shift_en": "Medallion carpet, aineh-kari mirror mosaic, turquoise glaze.",
        "prefer": [
         "MAT-TEX-KLM-001",
         "MAT-PNT-TEA-001",
-        "MAT-MET-BRS-007"
+        "MAT-MET-BRS-007",
+        "MAT-TEX-PRS-001",
+        "MAT-CER-TRQ-001",
+        "MAT-GLS-MIR-001"
        ]
       }
      ]

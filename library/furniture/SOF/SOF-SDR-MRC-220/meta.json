@@ -1,0 +1,55 @@
+{
+ "code": "SOF-SDR-MRC-220",
+ "dims_m": [
+  2.202,
+  0.799,
+  0.7865
+ ],
+ "seat_height_m": 0.41,
+ "slots": [
+  "base",
+  "fabric",
+  "cushion"
+ ],
+ "full_tris": 59184,
+ "web_tris": 59184,
+ "web_bytes": 371080,
+ "web_tex_px": 512,
+ "web_draco": true,
+ "textures": [
+  "SOF-SDR-MRC-220_Fabric084Emerald_Color_2k.jpg",
+  "SOF-SDR-MRC-220_Fabric084Emerald_NormalGL_2k.jpg",
+  "SOF-SDR-MRC-220_Fabric084Emerald_Roughness_2k.jpg",
+  "SOF-SDR-MRC-220_Fabric085Terracotta_Color_2k.jpg",
+  "SOF-SDR-MRC-220_Fabric085Terracotta_NormalGL_2k.jpg",
+  "SOF-SDR-MRC-220_Fabric085Terracotta_Roughness_2k.jpg",
+  "SOF-SDR-MRC-220_Wood068Teak_Color_2k.jpg",
+  "SOF-SDR-MRC-220_Wood068Teak_NormalGL_2k.jpg",
+  "SOF-SDR-MRC-220_Wood068Teak_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/arabic_family.py, sedari)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/SOF/SOF-SDR-MRC-220/SOF-SDR-MRC-220.blend",
+  "glb": "library/furniture/SOF/SOF-SDR-MRC-220/SOF-SDR-MRC-220.glb",
+  "web_glb": "library/furniture/SOF/SOF-SDR-MRC-220/SOF-SDR-MRC-220_web.glb",
+  "plan_svg": "library/furniture/SOF/SOF-SDR-MRC-220/SOF-SDR-MRC-220_plan.svg",
+  "ifc": "library/furniture/SOF/SOF-SDR-MRC-220/SOF-SDR-MRC-220.ifc",
+  "thumb": "library/furniture/SOF/SOF-SDR-MRC-220/SOF-SDR-MRC-220_thumb.png",
+  "textures": "library/furniture/SOF/SOF-SDR-MRC-220/textures/"
+ },
+ "build_log": [
+  "   2.3s geometry ok dims=[2.202, 0.799, 0.7865] faces=30926 slots=['base', 'fabric', 'cushion']",
+  "   2.3s seat height 0.41",
+  "   6.2s blend + full glb ok, textures=9",
+  "  24.4s plan svg ok",
+  "  25.5s ifc ok",
+  " 402.7s thumbnail ok",
+  " 418.4s web glb 0.37 MB, tex 512px q75, tris 59184, draco=True"
+ ]
+}

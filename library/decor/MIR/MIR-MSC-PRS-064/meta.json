@@ -1,0 +1,52 @@
+{
+ "code": "MIR-MSC-PRS-064",
+ "dims_m": [
+  0.664,
+  0.039,
+  0.664
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "base",
+  "mirror"
+ ],
+ "full_tris": 12088,
+ "web_tris": 12088,
+ "web_bytes": 423668,
+ "web_tex_px": 1024,
+ "web_draco": true,
+ "textures": [
+  "MIR-MSC-PRS-064_Mirror001_Color_2k.jpg",
+  "MIR-MSC-PRS-064_Mirror001_NormalGL_2k.jpg",
+  "MIR-MSC-PRS-064_Mirror001_Roughness_2k.jpg",
+  "MIR-MSC-PRS-064_Plaster001_Color_2k.jpg",
+  "MIR-MSC-PRS-064_Plaster001_NormalGL_2k.jpg",
+  "MIR-MSC-PRS-064_Plaster001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/arabic_family.py, mirror_mosaic)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/decor/MIR/MIR-MSC-PRS-064/MIR-MSC-PRS-064.blend",
+  "glb": "library/decor/MIR/MIR-MSC-PRS-064/MIR-MSC-PRS-064.glb",
+  "web_glb": "library/decor/MIR/MIR-MSC-PRS-064/MIR-MSC-PRS-064_web.glb",
+  "plan_svg": "library/decor/MIR/MIR-MSC-PRS-064/MIR-MSC-PRS-064_plan.svg",
+  "ifc": "library/decor/MIR/MIR-MSC-PRS-064/MIR-MSC-PRS-064.ifc",
+  "thumb": "library/decor/MIR/MIR-MSC-PRS-064/MIR-MSC-PRS-064_thumb.png",
+  "textures": "library/decor/MIR/MIR-MSC-PRS-064/textures/"
+ },
+ "build_log": [
+  "cleanup: 2 degenerate faces dissolved",
+  "   7.9s geometry ok dims=[0.664, 0.039, 0.664] faces=7050 slots=['base', 'mirror']",
+  "   7.9s seat height None",
+  "   9.9s blend + full glb ok, textures=6",
+  "  28.1s plan svg ok",
+  "  28.7s ifc ok",
+  " 363.7s thumbnail ok",
+  " 367.7s web glb 0.42 MB, tex 1024px q80, tris 12088, draco=True"
+ ]
+}

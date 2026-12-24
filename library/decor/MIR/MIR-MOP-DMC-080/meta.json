@@ -1,0 +1,55 @@
+{
+ "code": "MIR-MOP-DMC-080",
+ "dims_m": [
+  0.83,
+  0.041,
+  1.119
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "frame",
+  "wood",
+  "mirror"
+ ],
+ "full_tris": 3012,
+ "web_tris": 3012,
+ "web_bytes": 967400,
+ "web_tex_px": 1024,
+ "web_draco": true,
+ "textures": [
+  "MIR-MOP-DMC-080_Mirror001_Color_2k.jpg",
+  "MIR-MOP-DMC-080_Mirror001_NormalGL_2k.jpg",
+  "MIR-MOP-DMC-080_Mirror001_Roughness_2k.jpg",
+  "MIR-MOP-DMC-080_MotherOfPearlInlay001_Color_2k.jpg",
+  "MIR-MOP-DMC-080_MotherOfPearlInlay001_NormalGL_2k.jpg",
+  "MIR-MOP-DMC-080_MotherOfPearlInlay001_Roughness_2k.jpg",
+  "MIR-MOP-DMC-080_Wood066_Color_2k.jpg",
+  "MIR-MOP-DMC-080_Wood066_NormalGL_2k.jpg",
+  "MIR-MOP-DMC-080_Wood066_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/arabic_family.py, mirror_mop)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/decor/MIR/MIR-MOP-DMC-080/MIR-MOP-DMC-080.blend",
+  "glb": "library/decor/MIR/MIR-MOP-DMC-080/MIR-MOP-DMC-080.glb",
+  "web_glb": "library/decor/MIR/MIR-MOP-DMC-080/MIR-MOP-DMC-080_web.glb",
+  "plan_svg": "library/decor/MIR/MIR-MOP-DMC-080/MIR-MOP-DMC-080_plan.svg",
+  "ifc": "library/decor/MIR/MIR-MOP-DMC-080/MIR-MOP-DMC-080.ifc",
+  "thumb": "library/decor/MIR/MIR-MOP-DMC-080/MIR-MOP-DMC-080_thumb.png",
+  "textures": "library/decor/MIR/MIR-MOP-DMC-080/textures/"
+ },
+ "build_log": [
+  "   0.1s geometry ok dims=[0.83, 0.041, 1.119] faces=1876 slots=['frame', 'wood', 'mirror']",
+  "   0.1s seat height None",
+  "   1.3s blend + full glb ok, textures=9",
+  "   2.0s plan svg ok",
+  "   2.3s ifc ok",
+  " 818.4s thumbnail ok",
+  " 834.9s web glb 0.97 MB, tex 1024px q80, tris 3012, draco=True"
+ ]
+}

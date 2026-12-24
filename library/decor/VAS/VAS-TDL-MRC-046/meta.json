@@ -1,0 +1,47 @@
+{
+ "code": "VAS-TDL-MRC-046",
+ "dims_m": [
+  0.735,
+  0.43,
+  0.46
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "body"
+ ],
+ "full_tris": 4096,
+ "web_tris": 4096,
+ "web_bytes": 286588,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "VAS-TDL-MRC-046_Tadelakt001_Color_2k.jpg",
+  "VAS-TDL-MRC-046_Tadelakt001_NormalGL_2k.jpg",
+  "VAS-TDL-MRC-046_Tadelakt001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/arabic_family.py, vases_tadelakt)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/decor/VAS/VAS-TDL-MRC-046/VAS-TDL-MRC-046.blend",
+  "glb": "library/decor/VAS/VAS-TDL-MRC-046/VAS-TDL-MRC-046.glb",
+  "web_glb": "library/decor/VAS/VAS-TDL-MRC-046/VAS-TDL-MRC-046_web.glb",
+  "plan_svg": "library/decor/VAS/VAS-TDL-MRC-046/VAS-TDL-MRC-046_plan.svg",
+  "ifc": "library/decor/VAS/VAS-TDL-MRC-046/VAS-TDL-MRC-046.ifc",
+  "thumb": "library/decor/VAS/VAS-TDL-MRC-046/VAS-TDL-MRC-046_thumb.png",
+  "textures": "library/decor/VAS/VAS-TDL-MRC-046/textures/"
+ },
+ "build_log": [
+  "   0.4s geometry ok dims=[0.735, 0.43, 0.46] faces=2240 slots=['body']",
+  "   0.4s seat height None",
+  "   1.0s blend + full glb ok, textures=3",
+  "   6.4s plan svg ok",
+  "   6.9s ifc ok",
+  " 380.2s thumbnail ok",
+  " 380.4s web glb 0.29 MB, tex 1024px q82, tris 4096, draco=False"
+ ]
+}

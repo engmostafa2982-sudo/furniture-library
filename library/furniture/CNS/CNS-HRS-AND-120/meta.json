@@ -1,0 +1,51 @@
+{
+ "code": "CNS-HRS-AND-120",
+ "dims_m": [
+  1.2,
+  0.36,
+  0.8
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "wood",
+  "tile"
+ ],
+ "full_tris": 7092,
+ "web_tris": 7092,
+ "web_bytes": 900876,
+ "web_tex_px": 1024,
+ "web_draco": true,
+ "textures": [
+  "CNS-HRS-AND-120_Wood066_Color_2k.jpg",
+  "CNS-HRS-AND-120_Wood066_NormalGL_2k.jpg",
+  "CNS-HRS-AND-120_Wood066_Roughness_2k.jpg",
+  "CNS-HRS-AND-120_ZelligeStar001_Color_2k.jpg",
+  "CNS-HRS-AND-120_ZelligeStar001_NormalGL_2k.jpg",
+  "CNS-HRS-AND-120_ZelligeStar001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/arabic_family.py, console_horseshoe)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/CNS/CNS-HRS-AND-120/CNS-HRS-AND-120.blend",
+  "glb": "library/furniture/CNS/CNS-HRS-AND-120/CNS-HRS-AND-120.glb",
+  "web_glb": "library/furniture/CNS/CNS-HRS-AND-120/CNS-HRS-AND-120_web.glb",
+  "plan_svg": "library/furniture/CNS/CNS-HRS-AND-120/CNS-HRS-AND-120_plan.svg",
+  "ifc": "library/furniture/CNS/CNS-HRS-AND-120/CNS-HRS-AND-120.ifc",
+  "thumb": "library/furniture/CNS/CNS-HRS-AND-120/CNS-HRS-AND-120_thumb.png",
+  "textures": "library/furniture/CNS/CNS-HRS-AND-120/textures/"
+ },
+ "build_log": [
+  "   0.2s geometry ok dims=[1.2, 0.36, 0.8] faces=4493 slots=['wood', 'tile']",
+  "   0.2s seat height None",
+  "   1.3s blend + full glb ok, textures=6",
+  "   4.1s plan svg ok",
+  "   4.4s ifc ok",
+  " 712.5s thumbnail ok",
+  " 727.3s web glb 0.90 MB, tex 1024px q80, tris 7092, draco=True"
+ ]
+}
