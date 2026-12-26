@@ -1,0 +1,130 @@
+{
+ "code": "SOF-HWR-BLD-220",
+ "dims_m": [
+  2.208,
+  0.929,
+  0.84
+ ],
+ "seat_height_m": 0.45,
+ "slots": [
+  "upholstery",
+  "accent",
+  "metal"
+ ],
+ "full_tris": 182412,
+ "web_tris": 24000,
+ "web_bytes": 972504,
+ "web_tex_px": 512,
+ "web_draco": false,
+ "textures": [
+  "SOF-HWR-BLD-220_Fabric084Black_Color_2k.jpg",
+  "SOF-HWR-BLD-220_Fabric084Black_NormalGL_2k.jpg",
+  "SOF-HWR-BLD-220_Fabric084Black_Roughness_2k.jpg",
+  "SOF-HWR-BLD-220_Fabric084Emerald_Color_2k.jpg",
+  "SOF-HWR-BLD-220_Fabric084Emerald_NormalGL_2k.jpg",
+  "SOF-HWR-BLD-220_Fabric084Emerald_Roughness_2k.jpg",
+  "SOF-HWR-BLD-220_Metal007Aged_Color_2k.jpg",
+  "SOF-HWR-BLD-220_Metal007Aged_Metalness_2k.jpg",
+  "SOF-HWR-BLD-220_Metal007Aged_NormalGL_2k.jpg",
+  "SOF-HWR-BLD-220_Metal007Aged_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/sofa_kit.py, sofa)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/SOF/SOF-HWR-BLD-220/SOF-HWR-BLD-220.blend",
+  "glb": "library/furniture/SOF/SOF-HWR-BLD-220/SOF-HWR-BLD-220.glb",
+  "web_glb": "library/furniture/SOF/SOF-HWR-BLD-220/SOF-HWR-BLD-220_web.glb",
+  "plan_svg": "library/furniture/SOF/SOF-HWR-BLD-220/SOF-HWR-BLD-220_plan.svg",
+  "ifc": "library/furniture/SOF/SOF-HWR-BLD-220/SOF-HWR-BLD-220.ifc",
+  "thumb": "library/furniture/SOF/SOF-HWR-BLD-220/SOF-HWR-BLD-220_thumb.png",
+  "textures": "library/furniture/SOF/SOF-HWR-BLD-220/textures/",
+  "colourways_strip": "library/furniture/SOF/SOF-HWR-BLD-220/SOF-HWR-BLD-220_colourways.jpg"
+ },
+ "build_log": [
+  "cleanup: 15 degenerate faces dissolved",
+  "  88.9s geometry ok dims=[2.208, 0.929, 0.84] faces=138626 slots=['upholstery', 'accent', 'metal']",
+  "  88.9s seat height 0.45",
+  "  93.2s blend + full glb ok, textures=10",
+  " 124.0s plan svg ok",
+  " 124.6s ifc ok",
+  " 345.8s thumbnail ok",
+  " 355.3s web glb 0.97 MB, tex 512px q75, tris 24000, draco=False"
+ ],
+ "colourways": [
+  {
+   "material": "MAT-FAB-EMR-084",
+   "name_en": "Velvet-look microfibre upholstery, emerald",
+   "name_ar": "قماش تنجيد ميكروفايبر بمظهر المخمل، أخضر زمردي",
+   "colour": null,
+   "image": "library/furniture/SOF/SOF-HWR-BLD-220/colourways/SOF-HWR-BLD-220_cw_MAT-FAB-EMR-084.jpg"
+  },
+  {
+   "material": "MAT-FAB-BLK-084",
+   "name_en": "Velvet-look microfibre upholstery, black",
+   "name_ar": "قماش تنجيد قطيفة مايكروفايبر، أسود",
+   "colour": null,
+   "image": "library/furniture/SOF/SOF-HWR-BLD-220/colourways/SOF-HWR-BLD-220_cw_MAT-FAB-BLK-084.jpg"
+  },
+  {
+   "material": "MAT-FAB-IVR-084",
+   "name_en": "Velvet-look microfibre upholstery, ivory",
+   "name_ar": "قماش تنجيد مايكروفايبر بمظهر المخمل، عاجي",
+   "colour": null,
+   "image": "library/furniture/SOF/SOF-HWR-BLD-220/colourways/SOF-HWR-BLD-220_cw_MAT-FAB-IVR-084.jpg"
+  },
+  {
+   "material": "MAT-FAB-SAP-084",
+   "name_en": "Velvet-look microfibre upholstery, sapphire blue",
+   "name_ar": "قماش تنجيد قطيفة مايكروفايبر، أزرق ياقوتي",
+   "colour": "blue",
+   "image": "library/furniture/SOF/SOF-HWR-BLD-220/colourways/SOF-HWR-BLD-220_cw_MAT-FAB-SAP-084.jpg"
+  },
+  {
+   "material": "MAT-FAB-PNK-084",
+   "name_en": "Velvet-look microfibre upholstery, pink",
+   "name_ar": "قماش تنجيد قطيفة مايكروفايبر، بينك",
+   "colour": null,
+   "image": "library/furniture/SOF/SOF-HWR-BLD-220/colourways/SOF-HWR-BLD-220_cw_MAT-FAB-PNK-084.jpg"
+  },
+  {
+   "material": "MAT-FAB-OGD-084",
+   "name_en": "Velvet-look microfibre upholstery, old gold",
+   "name_ar": "قماش تنجيد قطيفة مايكروفايبر، دهبي قديم",
+   "colour": "yellow",
+   "image": "library/furniture/SOF/SOF-HWR-BLD-220/colourways/SOF-HWR-BLD-220_cw_MAT-FAB-OGD-084.jpg"
+  },
+  {
+   "material": "MAT-FAB-BTL-084",
+   "name_en": "Velvet-look microfibre upholstery, bottle green",
+   "name_ar": "قماش تنجيد قطيفة مايكروفايبر، أخضر زجاجي",
+   "colour": null,
+   "image": "library/furniture/SOF/SOF-HWR-BLD-220/colourways/SOF-HWR-BLD-220_cw_MAT-FAB-BTL-084.jpg"
+  },
+  {
+   "material": "MAT-LEA-WHT-029",
+   "name_en": "Full-grain leather, white",
+   "name_ar": "جلد طبيعي فل جرين، أبيض",
+   "colour": null,
+   "image": "library/furniture/SOF/SOF-HWR-BLD-220/colourways/SOF-HWR-BLD-220_cw_MAT-LEA-WHT-029.jpg"
+  },
+  {
+   "material": "MAT-LEA-BLK-029",
+   "name_en": "Full-grain leather, black",
+   "name_ar": "جلد طبيعي كامل الحبيبات، أسود",
+   "colour": null,
+   "image": "library/furniture/SOF/SOF-HWR-BLD-220/colourways/SOF-HWR-BLD-220_cw_MAT-LEA-BLK-029.jpg"
+  },
+  {
+   "material": "MAT-FAB-CHP-084",
+   "name_en": "Velvet-look microfibre upholstery, champagne",
+   "name_ar": "قماش تنجيد ميكروفايبر بمظهر المخمل، شمباني",
+   "colour": null,
+   "image": "library/furniture/SOF/SOF-HWR-BLD-220/colourways/SOF-HWR-BLD-220_cw_MAT-FAB-CHP-084.jpg"
+  }
+ ]
+}

@@ -1,0 +1,129 @@
+{
+ "code": "SOF-SHB-CTY-210",
+ "dims_m": [
+  2.128,
+  0.928,
+  0.92
+ ],
+ "seat_height_m": 0.46,
+ "slots": [
+  "upholstery",
+  "wood",
+  "accent"
+ ],
+ "full_tris": 167052,
+ "web_tris": 100000,
+ "web_bytes": 593956,
+ "web_tex_px": 512,
+ "web_draco": true,
+ "textures": [
+  "SOF-SHB-CTY-210_Fabric066Blush_Color_2k.jpg",
+  "SOF-SHB-CTY-210_Fabric066Blush_NormalGL_2k.jpg",
+  "SOF-SHB-CTY-210_Fabric066Blush_Roughness_2k.jpg",
+  "SOF-SHB-CTY-210_Fabric066DustyRose_Color_2k.jpg",
+  "SOF-SHB-CTY-210_Fabric066DustyRose_NormalGL_2k.jpg",
+  "SOF-SHB-CTY-210_Fabric066DustyRose_Roughness_2k.jpg",
+  "SOF-SHB-CTY-210_Wood066_Color_2k.jpg",
+  "SOF-SHB-CTY-210_Wood066_NormalGL_2k.jpg",
+  "SOF-SHB-CTY-210_Wood066_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/sofa_kit.py, sofa)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/SOF/SOF-SHB-CTY-210/SOF-SHB-CTY-210.blend",
+  "glb": "library/furniture/SOF/SOF-SHB-CTY-210/SOF-SHB-CTY-210.glb",
+  "web_glb": "library/furniture/SOF/SOF-SHB-CTY-210/SOF-SHB-CTY-210_web.glb",
+  "plan_svg": "library/furniture/SOF/SOF-SHB-CTY-210/SOF-SHB-CTY-210_plan.svg",
+  "ifc": "library/furniture/SOF/SOF-SHB-CTY-210/SOF-SHB-CTY-210.ifc",
+  "thumb": "library/furniture/SOF/SOF-SHB-CTY-210/SOF-SHB-CTY-210_thumb.png",
+  "textures": "library/furniture/SOF/SOF-SHB-CTY-210/textures/",
+  "colourways_strip": "library/furniture/SOF/SOF-SHB-CTY-210/SOF-SHB-CTY-210_colourways.jpg"
+ },
+ "build_log": [
+  "   2.6s geometry ok dims=[2.128, 0.928, 0.92] faces=87346 slots=['upholstery', 'wood', 'accent']",
+  "   2.6s seat height 0.46",
+  "full glb textures re-encoded JPEG q92 (18.2 MB)",
+  "  12.2s blend + full glb ok, textures=9",
+  "  33.3s plan svg ok",
+  "  33.8s ifc ok",
+  " 358.9s thumbnail ok",
+  " 383.3s web glb 0.59 MB, tex 512px q75, tris 100000, draco=True"
+ ],
+ "colourways": [
+  {
+   "material": "MAT-FAB-BLS-066",
+   "name_en": "Linen-look fabric, dusty blush",
+   "name_ar": "قماش بمظهر الكتان، وردي هادئ",
+   "colour": null,
+   "image": "library/furniture/SOF/SOF-SHB-CTY-210/colourways/SOF-SHB-CTY-210_cw_MAT-FAB-BLS-066.jpg"
+  },
+  {
+   "material": "MAT-FAB-LIN-066",
+   "name_en": "Linen-look woven upholstery, natural beige",
+   "name_ar": "قماش تنجيد منسوج بمظهر الكتان، بيج طبيعي",
+   "colour": null,
+   "image": "library/furniture/SOF/SOF-SHB-CTY-210/colourways/SOF-SHB-CTY-210_cw_MAT-FAB-LIN-066.jpg"
+  },
+  {
+   "material": "MAT-FAB-ROS-066",
+   "name_en": "Linen-look upholstery fabric, dusty rose pink",
+   "name_ar": "قماش تنجيد بمظهر الكتان، وردي باهت",
+   "colour": "pink",
+   "image": "library/furniture/SOF/SOF-SHB-CTY-210/colourways/SOF-SHB-CTY-210_cw_MAT-FAB-ROS-066.jpg"
+  },
+  {
+   "material": "MAT-FAB-SKY-066",
+   "name_en": "Linen-look fabric, sky blue",
+   "name_ar": "قماش بمظهر الكتان، أزرق سماوي فاتح",
+   "colour": null,
+   "image": "library/furniture/SOF/SOF-SHB-CTY-210/colourways/SOF-SHB-CTY-210_cw_MAT-FAB-SKY-066.jpg"
+  },
+  {
+   "material": "MAT-FAB-MNT-066",
+   "name_en": "Linen-look upholstery fabric, mint green",
+   "name_ar": "قماش تنجيد بمظهر الكتان، أخضر نعناعي",
+   "colour": "green",
+   "image": "library/furniture/SOF/SOF-SHB-CTY-210/colourways/SOF-SHB-CTY-210_cw_MAT-FAB-MNT-066.jpg"
+  },
+  {
+   "material": "MAT-FAB-LAV-066",
+   "name_en": "Linen-look upholstery fabric, lavender",
+   "name_ar": "قماش تنجيد بمظهر الكتان، لافندر",
+   "colour": "purple",
+   "image": "library/furniture/SOF/SOF-SHB-CTY-210/colourways/SOF-SHB-CTY-210_cw_MAT-FAB-LAV-066.jpg"
+  },
+  {
+   "material": "MAT-FAB-OAT-066",
+   "name_en": "Linen-look upholstery fabric, warm oat",
+   "name_ar": "قماش تنجيد بمظهر الكتان، لون الشوفان الدافئ",
+   "colour": null,
+   "image": "library/furniture/SOF/SOF-SHB-CTY-210/colourways/SOF-SHB-CTY-210_cw_MAT-FAB-OAT-066.jpg"
+  },
+  {
+   "material": "MAT-FAB-BLS-084",
+   "name_en": "Velvet-look microfibre upholstery, blush pink",
+   "name_ar": "قماش تنجيد قطيفة مايكروفايبر، وردي بلاش",
+   "colour": "pink",
+   "image": "library/furniture/SOF/SOF-SHB-CTY-210/colourways/SOF-SHB-CTY-210_cw_MAT-FAB-BLS-084.jpg"
+  },
+  {
+   "material": "MAT-FAB-PNK-084",
+   "name_en": "Velvet-look microfibre upholstery, pink",
+   "name_ar": "قماش تنجيد قطيفة مايكروفايبر، بينك",
+   "colour": null,
+   "image": "library/furniture/SOF/SOF-SHB-CTY-210/colourways/SOF-SHB-CTY-210_cw_MAT-FAB-PNK-084.jpg"
+  },
+  {
+   "material": "MAT-FAB-FOG-066",
+   "name_en": "Linen-look fabric, light fog grey",
+   "name_ar": "قماش بمظهر الكتان، رمادي فاتح ضبابي",
+   "colour": null,
+   "image": "library/furniture/SOF/SOF-SHB-CTY-210/colourways/SOF-SHB-CTY-210_cw_MAT-FAB-FOG-066.jpg"
+  }
+ ]
+}

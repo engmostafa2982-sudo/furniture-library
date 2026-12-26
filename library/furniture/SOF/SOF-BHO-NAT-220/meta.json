@@ -1,0 +1,128 @@
+{
+ "code": "SOF-BHO-NAT-220",
+ "dims_m": [
+  2.2,
+  0.978,
+  0.858
+ ],
+ "seat_height_m": 0.43,
+ "slots": [
+  "upholstery",
+  "wood",
+  "accent"
+ ],
+ "full_tris": 244720,
+ "web_tris": 100000,
+ "web_bytes": 600120,
+ "web_tex_px": 512,
+ "web_draco": true,
+ "textures": [
+  "SOF-BHO-NAT-220_Fabric066Rust_Color_2k.jpg",
+  "SOF-BHO-NAT-220_Fabric066Rust_NormalGL_2k.jpg",
+  "SOF-BHO-NAT-220_Fabric066Rust_Roughness_2k.jpg",
+  "SOF-BHO-NAT-220_KilimRug001_Color_2k.jpg",
+  "SOF-BHO-NAT-220_KilimRug001_NormalGL_2k.jpg",
+  "SOF-BHO-NAT-220_KilimRug001_Roughness_2k.jpg",
+  "SOF-BHO-NAT-220_Wood068Teak_Color_2k.jpg",
+  "SOF-BHO-NAT-220_Wood068Teak_NormalGL_2k.jpg",
+  "SOF-BHO-NAT-220_Wood068Teak_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/sofa_kit.py, sofa)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/SOF/SOF-BHO-NAT-220/SOF-BHO-NAT-220.blend",
+  "glb": "library/furniture/SOF/SOF-BHO-NAT-220/SOF-BHO-NAT-220.glb",
+  "web_glb": "library/furniture/SOF/SOF-BHO-NAT-220/SOF-BHO-NAT-220_web.glb",
+  "plan_svg": "library/furniture/SOF/SOF-BHO-NAT-220/SOF-BHO-NAT-220_plan.svg",
+  "ifc": "library/furniture/SOF/SOF-BHO-NAT-220/SOF-BHO-NAT-220.ifc",
+  "thumb": "library/furniture/SOF/SOF-BHO-NAT-220/SOF-BHO-NAT-220_thumb.png",
+  "textures": "library/furniture/SOF/SOF-BHO-NAT-220/textures/",
+  "colourways_strip": "library/furniture/SOF/SOF-BHO-NAT-220/SOF-BHO-NAT-220_colourways.jpg"
+ },
+ "build_log": [
+  "   3.5s geometry ok dims=[2.2, 0.978, 0.858] faces=127524 slots=['upholstery', 'wood', 'accent']",
+  "   3.6s seat height 0.43",
+  "   7.8s blend + full glb ok, textures=9",
+  "  29.0s plan svg ok",
+  "  29.7s ifc ok",
+  " 328.9s thumbnail ok",
+  " 361.0s web glb 0.60 MB, tex 512px q75, tris 100000, draco=True"
+ ],
+ "colourways": [
+  {
+   "material": "MAT-FAB-RST-066",
+   "name_en": "Linen-look fabric, rust",
+   "name_ar": "قماش بمظهر الكتان، صدئي (قرميدي)",
+   "colour": null,
+   "image": "library/furniture/SOF/SOF-BHO-NAT-220/colourways/SOF-BHO-NAT-220_cw_MAT-FAB-RST-066.jpg"
+  },
+  {
+   "material": "MAT-FAB-MUS-066",
+   "name_en": "Linen-look fabric, mustard",
+   "name_ar": "قماش بمظهر الكتان، خردلي",
+   "colour": null,
+   "image": "library/furniture/SOF/SOF-BHO-NAT-220/colourways/SOF-BHO-NAT-220_cw_MAT-FAB-MUS-066.jpg"
+  },
+  {
+   "material": "MAT-FAB-OCH-066",
+   "name_en": "Linen-look upholstery fabric, ochre",
+   "name_ar": "قماش تنجيد بمظهر الكتان، أصفر أوكر",
+   "colour": null,
+   "image": "library/furniture/SOF/SOF-BHO-NAT-220/colourways/SOF-BHO-NAT-220_cw_MAT-FAB-OCH-066.jpg"
+  },
+  {
+   "material": "MAT-FAB-TER-085",
+   "name_en": "Woven upholstery fabric, terracotta",
+   "name_ar": "قماش تنجيد منسوج، لون طيني",
+   "colour": null,
+   "image": "library/furniture/SOF/SOF-BHO-NAT-220/colourways/SOF-BHO-NAT-220_cw_MAT-FAB-TER-085.jpg"
+  },
+  {
+   "material": "MAT-FAB-OLV-066",
+   "name_en": "Linen-look upholstery fabric, olive green",
+   "name_ar": "قماش تنجيد بمظهر الكتان، زيتوني",
+   "colour": null,
+   "image": "library/furniture/SOF/SOF-BHO-NAT-220/colourways/SOF-BHO-NAT-220_cw_MAT-FAB-OLV-066.jpg"
+  },
+  {
+   "material": "MAT-FAB-CML-066",
+   "name_en": "Linen-look upholstery fabric, camel",
+   "name_ar": "قماش تنجيد بمظهر الكتان، لون الجمل",
+   "colour": null,
+   "image": "library/furniture/SOF/SOF-BHO-NAT-220/colourways/SOF-BHO-NAT-220_cw_MAT-FAB-CML-066.jpg"
+  },
+  {
+   "material": "MAT-FAB-CRL-066",
+   "name_en": "Linen-look upholstery fabric, coral",
+   "name_ar": "قماش تنجيد بمظهر الكتان، مرجاني",
+   "colour": "orange",
+   "image": "library/furniture/SOF/SOF-BHO-NAT-220/colourways/SOF-BHO-NAT-220_cw_MAT-FAB-CRL-066.jpg"
+  },
+  {
+   "material": "MAT-FAB-PLM-084",
+   "name_en": "Velvet-look microfibre upholstery, plum",
+   "name_ar": "قماش تنجيد قطيفة مايكروفايبر، برقوقي",
+   "colour": "purple",
+   "image": "library/furniture/SOF/SOF-BHO-NAT-220/colourways/SOF-BHO-NAT-220_cw_MAT-FAB-PLM-084.jpg"
+  },
+  {
+   "material": "MAT-FAB-TEA-066",
+   "name_en": "Linen-look upholstery fabric, teal",
+   "name_ar": "قماش تنجيد بمظهر الكتان، تيل",
+   "colour": null,
+   "image": "library/furniture/SOF/SOF-BHO-NAT-220/colourways/SOF-BHO-NAT-220_cw_MAT-FAB-TEA-066.jpg"
+  },
+  {
+   "material": "MAT-FAB-MUD-001",
+   "name_en": "Mud-cloth style cotton, charcoal and cream",
+   "name_ar": "قطن بنقشة القماش الطيني (مَد كلوث)، فحمي وكريمي",
+   "colour": null,
+   "image": "library/furniture/SOF/SOF-BHO-NAT-220/colourways/SOF-BHO-NAT-220_cw_MAT-FAB-MUD-001.jpg"
+  }
+ ]
+}

@@ -1,0 +1,124 @@
+{
+ "code": "SOF-MRS-CTY-230",
+ "dims_m": [
+  2.3,
+  0.966,
+  0.8224
+ ],
+ "seat_height_m": 0.45,
+ "slots": [
+  "wood",
+  "upholstery"
+ ],
+ "full_tris": 158160,
+ "web_tris": 100000,
+ "web_bytes": 490100,
+ "web_tex_px": 512,
+ "web_draco": true,
+ "textures": [
+  "SOF-MRS-CTY-230_Leather029Cognac_Color_2k.jpg",
+  "SOF-MRS-CTY-230_Leather029Cognac_NormalGL_2k.jpg",
+  "SOF-MRS-CTY-230_Leather029Cognac_Roughness_2k.jpg",
+  "SOF-MRS-CTY-230_Wood049_Color_2k.jpg",
+  "SOF-MRS-CTY-230_Wood049_NormalGL_2k.jpg",
+  "SOF-MRS-CTY-230_Wood049_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/sofa_kit.py, sofa)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/SOF/SOF-MRS-CTY-230/SOF-MRS-CTY-230.blend",
+  "glb": "library/furniture/SOF/SOF-MRS-CTY-230/SOF-MRS-CTY-230.glb",
+  "web_glb": "library/furniture/SOF/SOF-MRS-CTY-230/SOF-MRS-CTY-230_web.glb",
+  "plan_svg": "library/furniture/SOF/SOF-MRS-CTY-230/SOF-MRS-CTY-230_plan.svg",
+  "ifc": "library/furniture/SOF/SOF-MRS-CTY-230/SOF-MRS-CTY-230.ifc",
+  "thumb": "library/furniture/SOF/SOF-MRS-CTY-230/SOF-MRS-CTY-230_thumb.png",
+  "textures": "library/furniture/SOF/SOF-MRS-CTY-230/textures/",
+  "colourways_strip": "library/furniture/SOF/SOF-MRS-CTY-230/SOF-MRS-CTY-230_colourways.jpg"
+ },
+ "build_log": [
+  "   4.8s geometry ok dims=[2.3, 0.966, 0.8224] faces=82176 slots=['wood', 'upholstery']",
+  "   4.8s seat height 0.45",
+  "   8.4s blend + full glb ok, textures=6",
+  "  36.0s plan svg ok",
+  "  36.6s ifc ok",
+  " 333.8s thumbnail ok",
+  " 346.6s web glb 0.49 MB, tex 512px q75, tris 100000, draco=True"
+ ],
+ "colourways": [
+  {
+   "material": "MAT-LEA-TAN-029",
+   "name_en": "Full-grain leather, tan",
+   "name_ar": "جلد طبيعي كامل الحبيبات، لون عسلي",
+   "colour": null,
+   "image": "library/furniture/SOF/SOF-MRS-CTY-230/colourways/SOF-MRS-CTY-230_cw_MAT-LEA-TAN-029.jpg"
+  },
+  {
+   "material": "MAT-LEA-SDL-029",
+   "name_en": "Full-grain leather, saddle brown",
+   "name_ar": "جلد طبيعي فل جرين، بني سرج",
+   "colour": "brown",
+   "image": "library/furniture/SOF/SOF-MRS-CTY-230/colourways/SOF-MRS-CTY-230_cw_MAT-LEA-SDL-029.jpg"
+  },
+  {
+   "material": "MAT-LEA-CHC-029",
+   "name_en": "Full-grain leather, chocolate brown",
+   "name_ar": "جلد طبيعي فل جرين، بني شوكولاتة",
+   "colour": null,
+   "image": "library/furniture/SOF/SOF-MRS-CTY-230/colourways/SOF-MRS-CTY-230_cw_MAT-LEA-CHC-029.jpg"
+  },
+  {
+   "material": "MAT-LEA-CAR-029",
+   "name_en": "Full-grain leather, caramel",
+   "name_ar": "جلد طبيعي فل جرين، كراميل",
+   "colour": null,
+   "image": "library/furniture/SOF/SOF-MRS-CTY-230/colourways/SOF-MRS-CTY-230_cw_MAT-LEA-CAR-029.jpg"
+  },
+  {
+   "material": "MAT-FAB-CML-066",
+   "name_en": "Linen-look upholstery fabric, camel",
+   "name_ar": "قماش تنجيد بمظهر الكتان، لون الجمل",
+   "colour": null,
+   "image": "library/furniture/SOF/SOF-MRS-CTY-230/colourways/SOF-MRS-CTY-230_cw_MAT-FAB-CML-066.jpg"
+  },
+  {
+   "material": "MAT-FAB-CHR-066",
+   "name_en": "Wool-look upholstery fabric, charcoal",
+   "name_ar": "قماش تنجيد بمظهر الصوف، لون فحمي",
+   "colour": null,
+   "image": "library/furniture/SOF/SOF-MRS-CTY-230/colourways/SOF-MRS-CTY-230_cw_MAT-FAB-CHR-066.jpg"
+  },
+  {
+   "material": "MAT-FAB-OAT-066",
+   "name_en": "Linen-look upholstery fabric, warm oat",
+   "name_ar": "قماش تنجيد بمظهر الكتان، لون الشوفان الدافئ",
+   "colour": null,
+   "image": "library/furniture/SOF/SOF-MRS-CTY-230/colourways/SOF-MRS-CTY-230_cw_MAT-FAB-OAT-066.jpg"
+  },
+  {
+   "material": "MAT-FAB-COC-066",
+   "name_en": "Linen-look upholstery fabric, cocoa brown",
+   "name_ar": "قماش تنجيد بمظهر الكتان، بني كاكاو",
+   "colour": "brown",
+   "image": "library/furniture/SOF/SOF-MRS-CTY-230/colourways/SOF-MRS-CTY-230_cw_MAT-FAB-COC-066.jpg"
+  },
+  {
+   "material": "MAT-FAB-OLV-066",
+   "name_en": "Linen-look upholstery fabric, olive green",
+   "name_ar": "قماش تنجيد بمظهر الكتان، زيتوني",
+   "colour": null,
+   "image": "library/furniture/SOF/SOF-MRS-CTY-230/colourways/SOF-MRS-CTY-230_cw_MAT-FAB-OLV-066.jpg"
+  },
+  {
+   "material": "MAT-FAB-RST-066",
+   "name_en": "Linen-look fabric, rust",
+   "name_ar": "قماش بمظهر الكتان، صدئي (قرميدي)",
+   "colour": null,
+   "image": "library/furniture/SOF/SOF-MRS-CTY-230/colourways/SOF-MRS-CTY-230_cw_MAT-FAB-RST-066.jpg"
+  }
+ ]
+}

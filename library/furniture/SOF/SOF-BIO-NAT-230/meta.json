@@ -1,0 +1,134 @@
+{
+ "code": "SOF-BIO-NAT-230",
+ "dims_m": [
+  2.312,
+  0.946,
+  0.8878
+ ],
+ "seat_height_m": 0.44,
+ "slots": [
+  "wood",
+  "upholstery",
+  "cane",
+  "accent"
+ ],
+ "full_tris": 254364,
+ "web_tris": 12000,
+ "web_bytes": 967324,
+ "web_tex_px": 512,
+ "web_draco": true,
+ "textures": [
+  "SOF-BIO-NAT-230_CaneWebbing001_Color_2k.jpg",
+  "SOF-BIO-NAT-230_CaneWebbing001_NormalGL_2k.jpg",
+  "SOF-BIO-NAT-230_CaneWebbing001_Opacity_2k.jpg",
+  "SOF-BIO-NAT-230_CaneWebbing001_Roughness_2k.jpg",
+  "SOF-BIO-NAT-230_Fabric066Moss_Color_2k.jpg",
+  "SOF-BIO-NAT-230_Fabric066Moss_NormalGL_2k.jpg",
+  "SOF-BIO-NAT-230_Fabric066Moss_Roughness_2k.jpg",
+  "SOF-BIO-NAT-230_Fabric066Sage_Color_2k.jpg",
+  "SOF-BIO-NAT-230_Fabric066Sage_NormalGL_2k.jpg",
+  "SOF-BIO-NAT-230_Fabric066Sage_Roughness_2k.jpg",
+  "SOF-BIO-NAT-230_Wood068Oak_Color_2k.jpg",
+  "SOF-BIO-NAT-230_Wood068Oak_NormalGL_2k.jpg",
+  "SOF-BIO-NAT-230_Wood068Oak_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/sofa_kit.py, sofa)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/SOF/SOF-BIO-NAT-230/SOF-BIO-NAT-230.blend",
+  "glb": "library/furniture/SOF/SOF-BIO-NAT-230/SOF-BIO-NAT-230.glb",
+  "web_glb": "library/furniture/SOF/SOF-BIO-NAT-230/SOF-BIO-NAT-230_web.glb",
+  "plan_svg": "library/furniture/SOF/SOF-BIO-NAT-230/SOF-BIO-NAT-230_plan.svg",
+  "ifc": "library/furniture/SOF/SOF-BIO-NAT-230/SOF-BIO-NAT-230.ifc",
+  "thumb": "library/furniture/SOF/SOF-BIO-NAT-230/SOF-BIO-NAT-230_thumb.png",
+  "textures": "library/furniture/SOF/SOF-BIO-NAT-230/textures/",
+  "colourways_strip": "library/furniture/SOF/SOF-BIO-NAT-230/SOF-BIO-NAT-230_colourways.jpg"
+ },
+ "build_log": [
+  "   4.1s geometry ok dims=[2.312, 0.946, 0.8878] faces=132450 slots=['wood', 'upholstery', 'cane', 'accent']",
+  "   4.1s seat height 0.44",
+  "full glb textures re-encoded JPEG q92 (21.9 MB)",
+  "  12.6s blend + full glb ok, textures=13",
+  "  25.4s plan svg ok",
+  "  25.6s ifc ok",
+  " 343.9s thumbnail ok",
+  " 376.6s web glb 0.97 MB, tex 512px q70, tris 12000, draco=True"
+ ],
+ "colourways": [
+  {
+   "material": "MAT-FAB-SGE-066",
+   "name_en": "Linen-look fabric, sage green",
+   "name_ar": "قماش بمظهر الكتان، أخضر مريمي",
+   "colour": null,
+   "image": "library/furniture/SOF/SOF-BIO-NAT-230/colourways/SOF-BIO-NAT-230_cw_MAT-FAB-SGE-066.jpg"
+  },
+  {
+   "material": "MAT-FAB-MOS-066",
+   "name_en": "Linen-look upholstery fabric, moss green",
+   "name_ar": "قماش تنجيد بمظهر الكتان، أخضر طحلبي",
+   "colour": null,
+   "image": "library/furniture/SOF/SOF-BIO-NAT-230/colourways/SOF-BIO-NAT-230_cw_MAT-FAB-MOS-066.jpg"
+  },
+  {
+   "material": "MAT-FAB-OLV-066",
+   "name_en": "Linen-look upholstery fabric, olive green",
+   "name_ar": "قماش تنجيد بمظهر الكتان، زيتوني",
+   "colour": null,
+   "image": "library/furniture/SOF/SOF-BIO-NAT-230/colourways/SOF-BIO-NAT-230_cw_MAT-FAB-OLV-066.jpg"
+  },
+  {
+   "material": "MAT-FAB-BTL-084",
+   "name_en": "Velvet-look microfibre upholstery, bottle green",
+   "name_ar": "قماش تنجيد قطيفة مايكروفايبر، أخضر زجاجي",
+   "colour": null,
+   "image": "library/furniture/SOF/SOF-BIO-NAT-230/colourways/SOF-BIO-NAT-230_cw_MAT-FAB-BTL-084.jpg"
+  },
+  {
+   "material": "MAT-FAB-MNT-066",
+   "name_en": "Linen-look upholstery fabric, mint green",
+   "name_ar": "قماش تنجيد بمظهر الكتان، أخضر نعناعي",
+   "colour": "green",
+   "image": "library/furniture/SOF/SOF-BIO-NAT-230/colourways/SOF-BIO-NAT-230_cw_MAT-FAB-MNT-066.jpg"
+  },
+  {
+   "material": "MAT-FAB-LIN-066",
+   "name_en": "Linen-look woven upholstery, natural beige",
+   "name_ar": "قماش تنجيد منسوج بمظهر الكتان، بيج طبيعي",
+   "colour": null,
+   "image": "library/furniture/SOF/SOF-BIO-NAT-230/colourways/SOF-BIO-NAT-230_cw_MAT-FAB-LIN-066.jpg"
+  },
+  {
+   "material": "MAT-FAB-OAT-066",
+   "name_en": "Linen-look upholstery fabric, warm oat",
+   "name_ar": "قماش تنجيد بمظهر الكتان، لون الشوفان الدافئ",
+   "colour": null,
+   "image": "library/furniture/SOF/SOF-BIO-NAT-230/colourways/SOF-BIO-NAT-230_cw_MAT-FAB-OAT-066.jpg"
+  },
+  {
+   "material": "MAT-FAB-OLV-084",
+   "name_en": "Velvet-look microfibre upholstery, olive green",
+   "name_ar": "قماش تنجيد قطيفة مايكروفايبر، زيتوني",
+   "colour": null,
+   "image": "library/furniture/SOF/SOF-BIO-NAT-230/colourways/SOF-BIO-NAT-230_cw_MAT-FAB-OLV-084.jpg"
+  },
+  {
+   "material": "MAT-FAB-TEA-066",
+   "name_en": "Linen-look upholstery fabric, teal",
+   "name_ar": "قماش تنجيد بمظهر الكتان، تيل",
+   "colour": null,
+   "image": "library/furniture/SOF/SOF-BIO-NAT-230/colourways/SOF-BIO-NAT-230_cw_MAT-FAB-TEA-066.jpg"
+  },
+  {
+   "material": "MAT-FAB-SND-066",
+   "name_en": "Linen-look upholstery fabric, sand",
+   "name_ar": "قماش تنجيد بمظهر الكتان، رملي",
+   "colour": null,
+   "image": "library/furniture/SOF/SOF-BIO-NAT-230/colourways/SOF-BIO-NAT-230_cw_MAT-FAB-SND-066.jpg"
+  }
+ ]
+}

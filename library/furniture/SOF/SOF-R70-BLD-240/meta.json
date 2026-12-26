@@ -1,0 +1,47 @@
+{
+ "code": "SOF-R70-BLD-240",
+ "dims_m": [
+  2.4,
+  1.0,
+  0.72
+ ],
+ "seat_height_m": 0.4,
+ "slots": [
+  "upholstery"
+ ],
+ "full_tris": 146540,
+ "web_tris": 100000,
+ "web_bytes": 853820,
+ "web_tex_px": 1024,
+ "web_draco": true,
+ "textures": [
+  "SOF-R70-BLD-240_Fabric066Mustard_Color_2k.jpg",
+  "SOF-R70-BLD-240_Fabric066Mustard_NormalGL_2k.jpg",
+  "SOF-R70-BLD-240_Fabric066Mustard_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/sofa_kit.py, sofa)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/SOF/SOF-R70-BLD-240/SOF-R70-BLD-240.blend",
+  "glb": "library/furniture/SOF/SOF-R70-BLD-240/SOF-R70-BLD-240.glb",
+  "web_glb": "library/furniture/SOF/SOF-R70-BLD-240/SOF-R70-BLD-240_web.glb",
+  "plan_svg": "library/furniture/SOF/SOF-R70-BLD-240/SOF-R70-BLD-240_plan.svg",
+  "ifc": "library/furniture/SOF/SOF-R70-BLD-240/SOF-R70-BLD-240.ifc",
+  "thumb": "library/furniture/SOF/SOF-R70-BLD-240/SOF-R70-BLD-240_thumb.png",
+  "textures": "library/furniture/SOF/SOF-R70-BLD-240/textures/"
+ },
+ "build_log": [
+  "   2.1s geometry ok dims=[2.4, 1.0, 0.72] faces=76294 slots=['upholstery']",
+  "   2.1s seat height 0.4",
+  "   3.3s blend + full glb ok, textures=3",
+  "  12.6s plan svg ok",
+  "  12.8s ifc ok",
+  " 343.9s thumbnail ok",
+  " 351.5s web glb 0.85 MB, tex 1024px q80, tris 100000, draco=True"
+ ]
+}

@@ -1,0 +1,55 @@
+{
+ "code": "SOF-MPH-BLD-210",
+ "dims_m": [
+  2.1,
+  0.91,
+  0.8878
+ ],
+ "seat_height_m": 0.44,
+ "slots": [
+  "upholstery",
+  "wood",
+  "accent"
+ ],
+ "full_tris": 132772,
+ "web_tris": 100000,
+ "web_bytes": 531080,
+ "web_tex_px": 512,
+ "web_draco": true,
+ "textures": [
+  "SOF-MPH-BLD-210_Fabric066Pink_Color_2k.jpg",
+  "SOF-MPH-BLD-210_Fabric066Pink_NormalGL_2k.jpg",
+  "SOF-MPH-BLD-210_Fabric066Pink_Roughness_2k.jpg",
+  "SOF-MPH-BLD-210_Fabric066Yellow_Color_2k.jpg",
+  "SOF-MPH-BLD-210_Fabric066Yellow_NormalGL_2k.jpg",
+  "SOF-MPH-BLD-210_Fabric066Yellow_Roughness_2k.jpg",
+  "SOF-MPH-BLD-210_PaintYellow001_Color_2k.jpg",
+  "SOF-MPH-BLD-210_PaintYellow001_NormalGL_2k.jpg",
+  "SOF-MPH-BLD-210_PaintYellow001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/sofa_kit.py, sofa)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/SOF/SOF-MPH-BLD-210/SOF-MPH-BLD-210.blend",
+  "glb": "library/furniture/SOF/SOF-MPH-BLD-210/SOF-MPH-BLD-210.glb",
+  "web_glb": "library/furniture/SOF/SOF-MPH-BLD-210/SOF-MPH-BLD-210_web.glb",
+  "plan_svg": "library/furniture/SOF/SOF-MPH-BLD-210/SOF-MPH-BLD-210_plan.svg",
+  "ifc": "library/furniture/SOF/SOF-MPH-BLD-210/SOF-MPH-BLD-210.ifc",
+  "thumb": "library/furniture/SOF/SOF-MPH-BLD-210/SOF-MPH-BLD-210_thumb.png",
+  "textures": "library/furniture/SOF/SOF-MPH-BLD-210/textures/"
+ },
+ "build_log": [
+  "   1.9s geometry ok dims=[2.1, 0.91, 0.8878] faces=69182 slots=['upholstery', 'wood', 'accent']",
+  "   1.9s seat height 0.44",
+  "   4.0s blend + full glb ok, textures=9",
+  "  16.6s plan svg ok",
+  "  17.4s ifc ok",
+  " 358.8s thumbnail ok",
+  " 371.6s web glb 0.53 MB, tex 512px q75, tris 100000, draco=True"
+ ]
+}

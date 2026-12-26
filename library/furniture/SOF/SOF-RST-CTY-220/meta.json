@@ -1,0 +1,124 @@
+{
+ "code": "SOF-RST-CTY-220",
+ "dims_m": [
+  2.208,
+  0.94,
+  0.88
+ ],
+ "seat_height_m": 0.45,
+ "slots": [
+  "wood",
+  "upholstery"
+ ],
+ "full_tris": 102952,
+ "web_tris": 100000,
+ "web_bytes": 425180,
+ "web_tex_px": 512,
+ "web_draco": true,
+ "textures": [
+  "SOF-RST-CTY-220_Leather029Saddle_Color_2k.jpg",
+  "SOF-RST-CTY-220_Leather029Saddle_NormalGL_2k.jpg",
+  "SOF-RST-CTY-220_Leather029Saddle_Roughness_2k.jpg",
+  "SOF-RST-CTY-220_Wood049_Color_2k.jpg",
+  "SOF-RST-CTY-220_Wood049_NormalGL_2k.jpg",
+  "SOF-RST-CTY-220_Wood049_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/sofa_kit.py, sofa)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/SOF/SOF-RST-CTY-220/SOF-RST-CTY-220.blend",
+  "glb": "library/furniture/SOF/SOF-RST-CTY-220/SOF-RST-CTY-220.glb",
+  "web_glb": "library/furniture/SOF/SOF-RST-CTY-220/SOF-RST-CTY-220_web.glb",
+  "plan_svg": "library/furniture/SOF/SOF-RST-CTY-220/SOF-RST-CTY-220_plan.svg",
+  "ifc": "library/furniture/SOF/SOF-RST-CTY-220/SOF-RST-CTY-220.ifc",
+  "thumb": "library/furniture/SOF/SOF-RST-CTY-220/SOF-RST-CTY-220_thumb.png",
+  "textures": "library/furniture/SOF/SOF-RST-CTY-220/textures/",
+  "colourways_strip": "library/furniture/SOF/SOF-RST-CTY-220/SOF-RST-CTY-220_colourways.jpg"
+ },
+ "build_log": [
+  "   3.4s geometry ok dims=[2.208, 0.94, 0.88] faces=53444 slots=['wood', 'upholstery']",
+  "   3.4s seat height 0.45",
+  "   7.6s blend + full glb ok, textures=6",
+  "  39.0s plan svg ok",
+  "  39.8s ifc ok",
+  " 331.4s thumbnail ok",
+  " 346.2s web glb 0.43 MB, tex 512px q75, tris 100000, draco=True"
+ ],
+ "colourways": [
+  {
+   "material": "MAT-LEA-SDL-029",
+   "name_en": "Full-grain leather, saddle brown",
+   "name_ar": "جلد طبيعي فل جرين، بني سرج",
+   "colour": "brown",
+   "image": "library/furniture/SOF/SOF-RST-CTY-220/colourways/SOF-RST-CTY-220_cw_MAT-LEA-SDL-029.jpg"
+  },
+  {
+   "material": "MAT-LEA-TAN-029",
+   "name_en": "Full-grain leather, tan",
+   "name_ar": "جلد طبيعي كامل الحبيبات، لون عسلي",
+   "colour": null,
+   "image": "library/furniture/SOF/SOF-RST-CTY-220/colourways/SOF-RST-CTY-220_cw_MAT-LEA-TAN-029.jpg"
+  },
+  {
+   "material": "MAT-LEA-CHC-029",
+   "name_en": "Full-grain leather, chocolate brown",
+   "name_ar": "جلد طبيعي فل جرين، بني شوكولاتة",
+   "colour": null,
+   "image": "library/furniture/SOF/SOF-RST-CTY-220/colourways/SOF-RST-CTY-220_cw_MAT-LEA-CHC-029.jpg"
+  },
+  {
+   "material": "MAT-FAB-CML-066",
+   "name_en": "Linen-look upholstery fabric, camel",
+   "name_ar": "قماش تنجيد بمظهر الكتان، لون الجمل",
+   "colour": null,
+   "image": "library/furniture/SOF/SOF-RST-CTY-220/colourways/SOF-RST-CTY-220_cw_MAT-FAB-CML-066.jpg"
+  },
+  {
+   "material": "MAT-FAB-RST-066",
+   "name_en": "Linen-look fabric, rust",
+   "name_ar": "قماش بمظهر الكتان، صدئي (قرميدي)",
+   "colour": null,
+   "image": "library/furniture/SOF/SOF-RST-CTY-220/colourways/SOF-RST-CTY-220_cw_MAT-FAB-RST-066.jpg"
+  },
+  {
+   "material": "MAT-FAB-OLV-066",
+   "name_en": "Linen-look upholstery fabric, olive green",
+   "name_ar": "قماش تنجيد بمظهر الكتان، زيتوني",
+   "colour": null,
+   "image": "library/furniture/SOF/SOF-RST-CTY-220/colourways/SOF-RST-CTY-220_cw_MAT-FAB-OLV-066.jpg"
+  },
+  {
+   "material": "MAT-FAB-COC-066",
+   "name_en": "Linen-look upholstery fabric, cocoa brown",
+   "name_ar": "قماش تنجيد بمظهر الكتان، بني كاكاو",
+   "colour": "brown",
+   "image": "library/furniture/SOF/SOF-RST-CTY-220/colourways/SOF-RST-CTY-220_cw_MAT-FAB-COC-066.jpg"
+  },
+  {
+   "material": "MAT-FAB-MOS-066",
+   "name_en": "Linen-look upholstery fabric, moss green",
+   "name_ar": "قماش تنجيد بمظهر الكتان، أخضر طحلبي",
+   "colour": null,
+   "image": "library/furniture/SOF/SOF-RST-CTY-220/colourways/SOF-RST-CTY-220_cw_MAT-FAB-MOS-066.jpg"
+  },
+  {
+   "material": "MAT-FAB-CHR-066",
+   "name_en": "Wool-look upholstery fabric, charcoal",
+   "name_ar": "قماش تنجيد بمظهر الصوف، لون فحمي",
+   "colour": null,
+   "image": "library/furniture/SOF/SOF-RST-CTY-220/colourways/SOF-RST-CTY-220_cw_MAT-FAB-CHR-066.jpg"
+  },
+  {
+   "material": "MAT-FAB-OCH-066",
+   "name_en": "Linen-look upholstery fabric, ochre",
+   "name_ar": "قماش تنجيد بمظهر الكتان، أصفر أوكر",
+   "colour": null,
+   "image": "library/furniture/SOF/SOF-RST-CTY-220/colourways/SOF-RST-CTY-220_cw_MAT-FAB-OCH-066.jpg"
+  }
+ ]
+}

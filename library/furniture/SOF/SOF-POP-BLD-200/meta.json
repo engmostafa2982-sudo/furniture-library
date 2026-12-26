@@ -1,0 +1,51 @@
+{
+ "code": "SOF-POP-BLD-200",
+ "dims_m": [
+  2.0,
+  0.93,
+  0.74
+ ],
+ "seat_height_m": 0.42,
+ "slots": [
+  "wood",
+  "upholstery"
+ ],
+ "full_tris": 65624,
+ "web_tris": 65624,
+ "web_bytes": 974056,
+ "web_tex_px": 1024,
+ "web_draco": true,
+ "textures": [
+  "SOF-POP-BLD-200_Fabric066Red_Color_2k.jpg",
+  "SOF-POP-BLD-200_Fabric066Red_NormalGL_2k.jpg",
+  "SOF-POP-BLD-200_Fabric066Red_Roughness_2k.jpg",
+  "SOF-POP-BLD-200_PaintWhite001_Color_2k.jpg",
+  "SOF-POP-BLD-200_PaintWhite001_NormalGL_2k.jpg",
+  "SOF-POP-BLD-200_PaintWhite001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/sofa_kit.py, sofa)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/SOF/SOF-POP-BLD-200/SOF-POP-BLD-200.blend",
+  "glb": "library/furniture/SOF/SOF-POP-BLD-200/SOF-POP-BLD-200.glb",
+  "web_glb": "library/furniture/SOF/SOF-POP-BLD-200/SOF-POP-BLD-200_web.glb",
+  "plan_svg": "library/furniture/SOF/SOF-POP-BLD-200/SOF-POP-BLD-200_plan.svg",
+  "ifc": "library/furniture/SOF/SOF-POP-BLD-200/SOF-POP-BLD-200.ifc",
+  "thumb": "library/furniture/SOF/SOF-POP-BLD-200/SOF-POP-BLD-200_thumb.png",
+  "textures": "library/furniture/SOF/SOF-POP-BLD-200/textures/"
+ },
+ "build_log": [
+  "   2.0s geometry ok dims=[2.0, 0.93, 0.74] faces=34172 slots=['wood', 'upholstery']",
+  "   2.0s seat height 0.42",
+  "   2.9s blend + full glb ok, textures=6",
+  "  11.6s plan svg ok",
+  "  12.5s ifc ok",
+  " 338.5s thumbnail ok",
+  " 347.1s web glb 0.97 MB, tex 1024px q80, tris 65624, draco=True"
+ ]
+}

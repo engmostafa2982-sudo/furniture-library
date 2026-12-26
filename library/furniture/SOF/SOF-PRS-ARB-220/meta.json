@@ -1,0 +1,129 @@
+{
+ "code": "SOF-PRS-ARB-220",
+ "dims_m": [
+  2.2,
+  0.9092,
+  0.9
+ ],
+ "seat_height_m": 0.45,
+ "slots": [
+  "upholstery",
+  "wood",
+  "accent"
+ ],
+ "full_tris": 191308,
+ "web_tris": 100000,
+ "web_bytes": 556968,
+ "web_tex_px": 512,
+ "web_draco": true,
+ "textures": [
+  "SOF-PRS-ARB-220_Fabric084Burgundy_Color_2k.jpg",
+  "SOF-PRS-ARB-220_Fabric084Burgundy_NormalGL_2k.jpg",
+  "SOF-PRS-ARB-220_Fabric084Burgundy_Roughness_2k.jpg",
+  "SOF-PRS-ARB-220_KilimRug001_Color_2k.jpg",
+  "SOF-PRS-ARB-220_KilimRug001_NormalGL_2k.jpg",
+  "SOF-PRS-ARB-220_KilimRug001_Roughness_2k.jpg",
+  "SOF-PRS-ARB-220_Wood066_Color_2k.jpg",
+  "SOF-PRS-ARB-220_Wood066_NormalGL_2k.jpg",
+  "SOF-PRS-ARB-220_Wood066_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/sofa_kit.py, sofa)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/SOF/SOF-PRS-ARB-220/SOF-PRS-ARB-220.blend",
+  "glb": "library/furniture/SOF/SOF-PRS-ARB-220/SOF-PRS-ARB-220.glb",
+  "web_glb": "library/furniture/SOF/SOF-PRS-ARB-220/SOF-PRS-ARB-220_web.glb",
+  "plan_svg": "library/furniture/SOF/SOF-PRS-ARB-220/SOF-PRS-ARB-220_plan.svg",
+  "ifc": "library/furniture/SOF/SOF-PRS-ARB-220/SOF-PRS-ARB-220.ifc",
+  "thumb": "library/furniture/SOF/SOF-PRS-ARB-220/SOF-PRS-ARB-220_thumb.png",
+  "textures": "library/furniture/SOF/SOF-PRS-ARB-220/textures/",
+  "colourways_strip": "library/furniture/SOF/SOF-PRS-ARB-220/SOF-PRS-ARB-220_colourways.jpg"
+ },
+ "build_log": [
+  "   1.9s geometry ok dims=[2.2, 0.9092, 0.9] faces=99734 slots=['upholstery', 'wood', 'accent']",
+  "   1.9s seat height 0.45",
+  "full glb textures re-encoded JPEG q92 (17.3 MB)",
+  "   8.7s blend + full glb ok, textures=9",
+  "  25.8s plan svg ok",
+  "  26.7s ifc ok",
+  " 469.2s thumbnail ok",
+  " 497.0s web glb 0.56 MB, tex 512px q75, tris 100000, draco=True"
+ ],
+ "colourways": [
+  {
+   "material": "MAT-FAB-BRG-084",
+   "name_en": "Velvet-look microfibre upholstery, burgundy",
+   "name_ar": "قماش تنجيد مخمل، عنابي",
+   "colour": null,
+   "image": "library/furniture/SOF/SOF-PRS-ARB-220/colourways/SOF-PRS-ARB-220_cw_MAT-FAB-BRG-084.jpg"
+  },
+  {
+   "material": "MAT-FAB-NVY-084",
+   "name_en": "Velvet-look microfibre upholstery, deep navy",
+   "name_ar": "قماش تنجيد ميكروفايبر بمظهر المخمل، كحلي غامق",
+   "colour": null,
+   "image": "library/furniture/SOF/SOF-PRS-ARB-220/colourways/SOF-PRS-ARB-220_cw_MAT-FAB-NVY-084.jpg"
+  },
+  {
+   "material": "MAT-FAB-TEA-084",
+   "name_en": "Velvet-look microfibre upholstery, teal",
+   "name_ar": "قماش تنجيد قطيفة مايكروفايبر، تيل",
+   "colour": null,
+   "image": "library/furniture/SOF/SOF-PRS-ARB-220/colourways/SOF-PRS-ARB-220_cw_MAT-FAB-TEA-084.jpg"
+  },
+  {
+   "material": "MAT-FAB-TRQ-066",
+   "name_en": "Linen-look upholstery fabric, turquoise",
+   "name_ar": "قماش تنجيد بمظهر الكتان، فيروزي",
+   "colour": "blue",
+   "image": "library/furniture/SOF/SOF-PRS-ARB-220/colourways/SOF-PRS-ARB-220_cw_MAT-FAB-TRQ-066.jpg"
+  },
+  {
+   "material": "MAT-FAB-SAP-084",
+   "name_en": "Velvet-look microfibre upholstery, sapphire blue",
+   "name_ar": "قماش تنجيد قطيفة مايكروفايبر، أزرق ياقوتي",
+   "colour": "blue",
+   "image": "library/furniture/SOF/SOF-PRS-ARB-220/colourways/SOF-PRS-ARB-220_cw_MAT-FAB-SAP-084.jpg"
+  },
+  {
+   "material": "MAT-FAB-OGD-084",
+   "name_en": "Velvet-look microfibre upholstery, old gold",
+   "name_ar": "قماش تنجيد قطيفة مايكروفايبر، دهبي قديم",
+   "colour": "yellow",
+   "image": "library/furniture/SOF/SOF-PRS-ARB-220/colourways/SOF-PRS-ARB-220_cw_MAT-FAB-OGD-084.jpg"
+  },
+  {
+   "material": "MAT-FAB-RST-084",
+   "name_en": "Velvet-look microfibre upholstery, rust",
+   "name_ar": "قماش تنجيد قطيفة مايكروفايبر، صدئي",
+   "colour": null,
+   "image": "library/furniture/SOF/SOF-PRS-ARB-220/colourways/SOF-PRS-ARB-220_cw_MAT-FAB-RST-084.jpg"
+  },
+  {
+   "material": "MAT-FAB-EMR-084",
+   "name_en": "Velvet-look microfibre upholstery, emerald",
+   "name_ar": "قماش تنجيد ميكروفايبر بمظهر المخمل، أخضر زمردي",
+   "colour": null,
+   "image": "library/furniture/SOF/SOF-PRS-ARB-220/colourways/SOF-PRS-ARB-220_cw_MAT-FAB-EMR-084.jpg"
+  },
+  {
+   "material": "MAT-FAB-RED-066",
+   "name_en": "Linen-look upholstery fabric, red",
+   "name_ar": "قماش تنجيد بمظهر الكتان، أحمر",
+   "colour": null,
+   "image": "library/furniture/SOF/SOF-PRS-ARB-220/colourways/SOF-PRS-ARB-220_cw_MAT-FAB-RED-066.jpg"
+  },
+  {
+   "material": "MAT-FAB-CHP-084",
+   "name_en": "Velvet-look microfibre upholstery, champagne",
+   "name_ar": "قماش تنجيد ميكروفايبر بمظهر المخمل، شمباني",
+   "colour": null,
+   "image": "library/furniture/SOF/SOF-PRS-ARB-220/colourways/SOF-PRS-ARB-220_cw_MAT-FAB-CHP-084.jpg"
+  }
+ ]
+}

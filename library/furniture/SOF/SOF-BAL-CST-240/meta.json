@@ -1,0 +1,129 @@
+{
+ "code": "SOF-BAL-CST-240",
+ "dims_m": [
+  2.408,
+  0.96,
+  0.8678
+ ],
+ "seat_height_m": 0.42,
+ "slots": [
+  "wood",
+  "upholstery",
+  "accent"
+ ],
+ "full_tris": 240428,
+ "web_tris": 100000,
+ "web_bytes": 638192,
+ "web_tex_px": 512,
+ "web_draco": true,
+ "textures": [
+  "SOF-BAL-CST-240_Fabric066Ochre_Color_2k.jpg",
+  "SOF-BAL-CST-240_Fabric066Ochre_NormalGL_2k.jpg",
+  "SOF-BAL-CST-240_Fabric066Ochre_Roughness_2k.jpg",
+  "SOF-BAL-CST-240_Fabric066_Color_2k.jpg",
+  "SOF-BAL-CST-240_Fabric066_NormalGL_2k.jpg",
+  "SOF-BAL-CST-240_Fabric066_Roughness_2k.jpg",
+  "SOF-BAL-CST-240_Wood068Teak_Color_2k.jpg",
+  "SOF-BAL-CST-240_Wood068Teak_NormalGL_2k.jpg",
+  "SOF-BAL-CST-240_Wood068Teak_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/sofa_kit.py, sofa)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/SOF/SOF-BAL-CST-240/SOF-BAL-CST-240.blend",
+  "glb": "library/furniture/SOF/SOF-BAL-CST-240/SOF-BAL-CST-240.glb",
+  "web_glb": "library/furniture/SOF/SOF-BAL-CST-240/SOF-BAL-CST-240_web.glb",
+  "plan_svg": "library/furniture/SOF/SOF-BAL-CST-240/SOF-BAL-CST-240_plan.svg",
+  "ifc": "library/furniture/SOF/SOF-BAL-CST-240/SOF-BAL-CST-240.ifc",
+  "thumb": "library/furniture/SOF/SOF-BAL-CST-240/SOF-BAL-CST-240_thumb.png",
+  "textures": "library/furniture/SOF/SOF-BAL-CST-240/textures/",
+  "colourways_strip": "library/furniture/SOF/SOF-BAL-CST-240/SOF-BAL-CST-240_colourways.jpg"
+ },
+ "build_log": [
+  "   5.0s geometry ok dims=[2.408, 0.96, 0.8678] faces=125018 slots=['wood', 'upholstery', 'accent']",
+  "   5.1s seat height 0.42",
+  "full glb textures re-encoded JPEG q92 (20.7 MB)",
+  "  17.2s blend + full glb ok, textures=9",
+  "  51.6s plan svg ok",
+  "  52.6s ifc ok",
+  " 341.2s thumbnail ok",
+  " 372.7s web glb 0.64 MB, tex 512px q75, tris 100000, draco=True"
+ ],
+ "colourways": [
+  {
+   "material": "MAT-FAB-LIN-066",
+   "name_en": "Linen-look woven upholstery, natural beige",
+   "name_ar": "قماش تنجيد منسوج بمظهر الكتان، بيج طبيعي",
+   "colour": null,
+   "image": "library/furniture/SOF/SOF-BAL-CST-240/colourways/SOF-BAL-CST-240_cw_MAT-FAB-LIN-066.jpg"
+  },
+  {
+   "material": "MAT-FAB-OAT-066",
+   "name_en": "Linen-look upholstery fabric, warm oat",
+   "name_ar": "قماش تنجيد بمظهر الكتان، لون الشوفان الدافئ",
+   "colour": null,
+   "image": "library/furniture/SOF/SOF-BAL-CST-240/colourways/SOF-BAL-CST-240_cw_MAT-FAB-OAT-066.jpg"
+  },
+  {
+   "material": "MAT-FAB-SND-066",
+   "name_en": "Linen-look upholstery fabric, sand",
+   "name_ar": "قماش تنجيد بمظهر الكتان، رملي",
+   "colour": null,
+   "image": "library/furniture/SOF/SOF-BAL-CST-240/colourways/SOF-BAL-CST-240_cw_MAT-FAB-SND-066.jpg"
+  },
+  {
+   "material": "MAT-FAB-CML-066",
+   "name_en": "Linen-look upholstery fabric, camel",
+   "name_ar": "قماش تنجيد بمظهر الكتان، لون الجمل",
+   "colour": null,
+   "image": "library/furniture/SOF/SOF-BAL-CST-240/colourways/SOF-BAL-CST-240_cw_MAT-FAB-CML-066.jpg"
+  },
+  {
+   "material": "MAT-FAB-OCH-066",
+   "name_en": "Linen-look upholstery fabric, ochre",
+   "name_ar": "قماش تنجيد بمظهر الكتان، أصفر أوكر",
+   "colour": null,
+   "image": "library/furniture/SOF/SOF-BAL-CST-240/colourways/SOF-BAL-CST-240_cw_MAT-FAB-OCH-066.jpg"
+  },
+  {
+   "material": "MAT-FAB-RST-066",
+   "name_en": "Linen-look fabric, rust",
+   "name_ar": "قماش بمظهر الكتان، صدئي (قرميدي)",
+   "colour": null,
+   "image": "library/furniture/SOF/SOF-BAL-CST-240/colourways/SOF-BAL-CST-240_cw_MAT-FAB-RST-066.jpg"
+  },
+  {
+   "material": "MAT-FAB-MOS-066",
+   "name_en": "Linen-look upholstery fabric, moss green",
+   "name_ar": "قماش تنجيد بمظهر الكتان، أخضر طحلبي",
+   "colour": null,
+   "image": "library/furniture/SOF/SOF-BAL-CST-240/colourways/SOF-BAL-CST-240_cw_MAT-FAB-MOS-066.jpg"
+  },
+  {
+   "material": "MAT-FAB-COC-066",
+   "name_en": "Linen-look upholstery fabric, cocoa brown",
+   "name_ar": "قماش تنجيد بمظهر الكتان، بني كاكاو",
+   "colour": "brown",
+   "image": "library/furniture/SOF/SOF-BAL-CST-240/colourways/SOF-BAL-CST-240_cw_MAT-FAB-COC-066.jpg"
+  },
+  {
+   "material": "MAT-FAB-OLV-066",
+   "name_en": "Linen-look upholstery fabric, olive green",
+   "name_ar": "قماش تنجيد بمظهر الكتان، زيتوني",
+   "colour": null,
+   "image": "library/furniture/SOF/SOF-BAL-CST-240/colourways/SOF-BAL-CST-240_cw_MAT-FAB-OLV-066.jpg"
+  },
+  {
+   "material": "MAT-FAB-TER-085",
+   "name_en": "Woven upholstery fabric, terracotta",
+   "name_ar": "قماش تنجيد منسوج، لون طيني",
+   "colour": null,
+   "image": "library/furniture/SOF/SOF-BAL-CST-240/colourways/SOF-BAL-CST-240_cw_MAT-FAB-TER-085.jpg"
+  }
+ ]
+}
