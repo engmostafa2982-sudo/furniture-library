@@ -1,6 +1,6 @@
 # Style sofas / كنبة لكل ستايل
 
-83 of 101 site styles exported. Each file is named after its site style; the catalogue code is in the table.
+101 of 101 site styles exported. Each file is named after its site style; the catalogue code is in the table.
 
 | Site style | Code | Name | Family | W x D x H (m) | Price SAR (est.) | Colourways |
 |---|---|---|---|---|---|---|
@@ -84,6 +84,24 @@
 | `glam` | SOF-GLM-BLD-230 | Glam sofa, 230 cm / كنبة جلام، 230 سم | bold | 2.30 x 0.94 x 0.89 | 15,600 | 10 |
 | `hollywood_regency` | SOF-HWR-BLD-220 | Hollywood Regency sofa, 220 cm / كنبة هوليوود ريجنسي، 220 سم | bold | 2.21 x 0.93 x 0.84 | 16,200 | 10 |
 | `maximalist` | SOF-MAX-BLD-240 | Maximalist sofa, 240 cm / كنبة ماكسيماليست، 240 سم | bold | 2.41 x 0.98 x 0.92 | 12,400 | 10 |
-| `retro_50s` | SOF-R50-BLD-190 | Retro fifties sofa, 190 cm / كنبة ريترو فيفتيز، 190 سم | bold | 1.90 x 0.85 x 0.80 | 6,200 | 0 |
-| `retro_70s` | SOF-R70-BLD-240 | Retro seventies sofa, 240 cm / كنبة ريترو سفنتيز، 240 سم | bold | 2.40 x 1.00 x 0.72 | 6,900 | 0 |
-| `pop_art` | SOF-POP-BLD-200 | Pop art sofa, 200 cm / كنبة بوب آرت، 200 سم | bold | 2.00 x 0.93 x 0.74 | 6,800 | 0 |
+| `retro_50s` | SOF-R50-BLD-190 | Retro fifties sofa, 190 cm / كنبة ريترو فيفتيز، 190 سم | bold | 1.90 x 0.85 x 0.80 | 6,200 | 10 |
+| `retro_70s` | SOF-R70-BLD-240 | Retro seventies sofa, 240 cm / كنبة ريترو سفنتيز، 240 سم | bold | 2.40 x 1.00 x 0.72 | 6,900 | 10 |
+| `memphis` | SOF-MPH-BLD-210 | Memphis sofa, 210 cm / كنبة ممفيس، 210 سم | bold | 2.10 x 0.91 x 0.89 | 7,400 | 10 |
+| `pop_art` | SOF-POP-BLD-200 | Pop art sofa, 200 cm / كنبة بوب آرت، 200 سم | bold | 2.00 x 0.93 x 0.74 | 6,800 | 10 |
+| `dark_academia` | SOF-DKA-BLD-210 | Dark academia sofa, 210 cm / كنبة دارك أكاديميا، 210 سم | bold | 2.10 x 0.93 x 0.80 | 12,200 | 10 |
+| `gothic` | SOF-GTH-BLD-220 | Gothic sofa, 220 cm / كنبة جوثيك، 220 سم | bold | 2.25 x 0.95 x 1.04 | 13,400 | 10 |
+| `moody_modern` | SOF-MDY-BLD-250 | Moody modern sofa, 250 cm / كنبة مودي مودرن، 250 سم | bold | 2.50 x 1.01 x 0.76 | 9,800 | 10 |
+| `industrial` | SOF-IND-BLD-220 | Industrial sofa, 220 cm / كنبة إندستريال، 220 سم | bold | 2.20 x 0.94 x 0.80 | 7,800 | 10 |
+| `eclectic` | SOF-ECL-BLD-220 | Eclectic sofa, 220 cm / كنبة إكلكتيك، 220 سم | bold | 2.25 x 0.92 x 0.86 | 8,200 | 10 |
+| `loft` | SOF-LFT-BLD-280 | Loft sofa, 280 cm / كنبة لوفت، 280 سم | bold | 2.80 x 1.03 x 0.87 | 9,400 | 10 |
+| `urban_modern` | SOF-URB-BLD-230 | Urban modern sofa, 230 cm / كنبة أوربان مودرن، 230 سم | bold | 2.30 x 0.94 x 0.76 | 7,200 | 10 |
+| `chinoiserie` | SOF-CHN-WLD-210 | Chinoiserie sofa, 210 cm / كنبة شينوازري، 210 سم | world | 2.11 x 0.88 x 0.90 | 11,800 | 10 |
+| `korean_hanok` | SOF-HNK-WLD-220 | Korean hanok sofa, 220 cm / كنبة كوريان هانوك، 220 سم | world | 2.21 x 0.90 x 0.66 | 6,600 | 10 |
+| `thai_contemporary` | SOF-THA-WLD-240 | Thai contemporary sofa, 240 cm / كنبة تاي كونتمبوراري، 240 سم | world | 2.41 x 0.95 x 0.87 | 9,400 | 10 |
+| `indian_mughal` | SOF-MGH-WLD-240 | Indian Mughal sofa, 240 cm / كنبة إنديان موغل، 240 سم | world | 2.41 x 0.95 x 0.90 | 11,200 | 10 |
+| `hacienda` | SOF-HCD-WLD-230 | Mexican hacienda sofa, 230 cm / كنبة مكسيكان هاسيندا، 230 سم | world | 2.32 x 0.96 x 0.90 | 9,200 | 10 |
+| `spanish_revival` | SOF-SPR-WLD-230 | Spanish revival sofa, 230 cm / كنبة سبانيش ريفايفل، 230 سم | world | 2.30 x 0.93 x 0.90 | 9,800 | 10 |
+| `southwestern` | SOF-SWS-WLD-230 | Southwestern sofa, 230 cm / كنبة ساوث ويسترن، 230 سم | world | 2.30 x 0.97 x 0.89 | 7,400 | 10 |
+| `african_tribal` | SOF-AFT-WLD-220 | African tribal sofa, 220 cm / كنبة أفريكان ترايبال، 220 سم | world | 2.20 x 0.93 x 0.88 | 7,600 | 10 |
+| `safari` | SOF-SAF-WLD-220 | Safari sofa, 220 cm / كنبة سفاري، 220 سم | world | 2.21 x 0.93 x 0.90 | 9,600 | 10 |
+| `afro_modern` | SOF-AFM-WLD-240 | Afro modern sofa, 240 cm / كنبة أفرو مودرن، 240 سم | world | 2.40 x 0.97 x 0.88 | 9,200 | 10 |

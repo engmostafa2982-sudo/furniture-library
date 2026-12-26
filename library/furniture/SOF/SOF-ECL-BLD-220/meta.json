@@ -1,0 +1,128 @@
+{
+ "code": "SOF-ECL-BLD-220",
+ "dims_m": [
+  2.2496,
+  0.919,
+  0.8614
+ ],
+ "seat_height_m": 0.45,
+ "slots": [
+  "upholstery",
+  "wood",
+  "accent"
+ ],
+ "full_tris": 194848,
+ "web_tris": 100000,
+ "web_bytes": 507860,
+ "web_tex_px": 512,
+ "web_draco": true,
+ "textures": [
+  "SOF-ECL-BLD-220_Fabric084Mustard_Color_2k.jpg",
+  "SOF-ECL-BLD-220_Fabric084Mustard_NormalGL_2k.jpg",
+  "SOF-ECL-BLD-220_Fabric084Mustard_Roughness_2k.jpg",
+  "SOF-ECL-BLD-220_KilimRug001_Color_2k.jpg",
+  "SOF-ECL-BLD-220_KilimRug001_NormalGL_2k.jpg",
+  "SOF-ECL-BLD-220_KilimRug001_Roughness_2k.jpg",
+  "SOF-ECL-BLD-220_Wood066_Color_2k.jpg",
+  "SOF-ECL-BLD-220_Wood066_NormalGL_2k.jpg",
+  "SOF-ECL-BLD-220_Wood066_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/sofa_kit.py, sofa)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/SOF/SOF-ECL-BLD-220/SOF-ECL-BLD-220.blend",
+  "glb": "library/furniture/SOF/SOF-ECL-BLD-220/SOF-ECL-BLD-220.glb",
+  "web_glb": "library/furniture/SOF/SOF-ECL-BLD-220/SOF-ECL-BLD-220_web.glb",
+  "plan_svg": "library/furniture/SOF/SOF-ECL-BLD-220/SOF-ECL-BLD-220_plan.svg",
+  "ifc": "library/furniture/SOF/SOF-ECL-BLD-220/SOF-ECL-BLD-220.ifc",
+  "thumb": "library/furniture/SOF/SOF-ECL-BLD-220/SOF-ECL-BLD-220_thumb.png",
+  "textures": "library/furniture/SOF/SOF-ECL-BLD-220/textures/",
+  "colourways_strip": "library/furniture/SOF/SOF-ECL-BLD-220/SOF-ECL-BLD-220_colourways.jpg"
+ },
+ "build_log": [
+  "   1.4s geometry ok dims=[2.2496, 0.919, 0.8614] faces=101522 slots=['upholstery', 'wood', 'accent']",
+  "   1.4s seat height 0.45",
+  "   5.4s blend + full glb ok, textures=9",
+  "  18.7s plan svg ok",
+  "  18.9s ifc ok",
+  " 273.7s thumbnail ok",
+  " 300.0s web glb 0.51 MB, tex 512px q75, tris 100000, draco=True"
+ ],
+ "colourways": [
+  {
+   "material": "MAT-FAB-MUS-084",
+   "name_en": "Velvet-look microfibre upholstery, mustard",
+   "name_ar": "قماش تنجيد قطيفة مايكروفايبر، مستردة",
+   "colour": null,
+   "image": "library/furniture/SOF/SOF-ECL-BLD-220/colourways/SOF-ECL-BLD-220_cw_MAT-FAB-MUS-084.jpg"
+  },
+  {
+   "material": "MAT-FAB-TEA-084",
+   "name_en": "Velvet-look microfibre upholstery, teal",
+   "name_ar": "قماش تنجيد قطيفة مايكروفايبر، تيل",
+   "colour": null,
+   "image": "library/furniture/SOF/SOF-ECL-BLD-220/colourways/SOF-ECL-BLD-220_cw_MAT-FAB-TEA-084.jpg"
+  },
+  {
+   "material": "MAT-FAB-PLM-084",
+   "name_en": "Velvet-look microfibre upholstery, plum",
+   "name_ar": "قماش تنجيد قطيفة مايكروفايبر، برقوقي",
+   "colour": "purple",
+   "image": "library/furniture/SOF/SOF-ECL-BLD-220/colourways/SOF-ECL-BLD-220_cw_MAT-FAB-PLM-084.jpg"
+  },
+  {
+   "material": "MAT-FAB-EMR-084",
+   "name_en": "Velvet-look microfibre upholstery, emerald",
+   "name_ar": "قماش تنجيد ميكروفايبر بمظهر المخمل، أخضر زمردي",
+   "colour": null,
+   "image": "library/furniture/SOF/SOF-ECL-BLD-220/colourways/SOF-ECL-BLD-220_cw_MAT-FAB-EMR-084.jpg"
+  },
+  {
+   "material": "MAT-FAB-RST-066",
+   "name_en": "Linen-look fabric, rust",
+   "name_ar": "قماش بمظهر الكتان، صدئي (قرميدي)",
+   "colour": null,
+   "image": "library/furniture/SOF/SOF-ECL-BLD-220/colourways/SOF-ECL-BLD-220_cw_MAT-FAB-RST-066.jpg"
+  },
+  {
+   "material": "MAT-FAB-CPR-084",
+   "name_en": "Velvet-look microfibre upholstery, copper",
+   "name_ar": "قماش تنجيد قطيفة مايكروفايبر، نحاسي",
+   "colour": "orange",
+   "image": "library/furniture/SOF/SOF-ECL-BLD-220/colourways/SOF-ECL-BLD-220_cw_MAT-FAB-CPR-084.jpg"
+  },
+  {
+   "material": "MAT-FAB-BLS-084",
+   "name_en": "Velvet-look microfibre upholstery, blush pink",
+   "name_ar": "قماش تنجيد قطيفة مايكروفايبر، وردي بلاش",
+   "colour": "pink",
+   "image": "library/furniture/SOF/SOF-ECL-BLD-220/colourways/SOF-ECL-BLD-220_cw_MAT-FAB-BLS-084.jpg"
+  },
+  {
+   "material": "MAT-FAB-OCH-066",
+   "name_en": "Linen-look upholstery fabric, ochre",
+   "name_ar": "قماش تنجيد بمظهر الكتان، أصفر أوكر",
+   "colour": null,
+   "image": "library/furniture/SOF/SOF-ECL-BLD-220/colourways/SOF-ECL-BLD-220_cw_MAT-FAB-OCH-066.jpg"
+  },
+  {
+   "material": "MAT-FAB-SAP-084",
+   "name_en": "Velvet-look microfibre upholstery, sapphire blue",
+   "name_ar": "قماش تنجيد قطيفة مايكروفايبر، أزرق ياقوتي",
+   "colour": "blue",
+   "image": "library/furniture/SOF/SOF-ECL-BLD-220/colourways/SOF-ECL-BLD-220_cw_MAT-FAB-SAP-084.jpg"
+  },
+  {
+   "material": "MAT-FAB-MUD-001",
+   "name_en": "Mud-cloth style cotton, charcoal and cream",
+   "name_ar": "قطن بنقشة القماش الطيني (مَد كلوث)، فحمي وكريمي",
+   "colour": null,
+   "image": "library/furniture/SOF/SOF-ECL-BLD-220/colourways/SOF-ECL-BLD-220_cw_MAT-FAB-MUD-001.jpg"
+  }
+ ]
+}

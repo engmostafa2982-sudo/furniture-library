@@ -1,0 +1,125 @@
+{
+ "code": "SOF-AFT-WLD-220",
+ "dims_m": [
+  2.2,
+  0.926,
+  0.8778
+ ],
+ "seat_height_m": 0.43,
+ "slots": [
+  "upholstery",
+  "wood",
+  "accent"
+ ],
+ "full_tris": 211164,
+ "web_tris": 24000,
+ "web_bytes": 904924,
+ "web_tex_px": 512,
+ "web_draco": false,
+ "textures": [
+  "SOF-AFT-WLD-220_MudCloth001_Color_2k.jpg",
+  "SOF-AFT-WLD-220_MudCloth001_NormalGL_2k.jpg",
+  "SOF-AFT-WLD-220_MudCloth001_Roughness_2k.jpg",
+  "SOF-AFT-WLD-220_Wood068Smoked_Color_2k.jpg",
+  "SOF-AFT-WLD-220_Wood068Smoked_NormalGL_2k.jpg",
+  "SOF-AFT-WLD-220_Wood068Smoked_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/sofa_kit.py, sofa)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/SOF/SOF-AFT-WLD-220/SOF-AFT-WLD-220.blend",
+  "glb": "library/furniture/SOF/SOF-AFT-WLD-220/SOF-AFT-WLD-220.glb",
+  "web_glb": "library/furniture/SOF/SOF-AFT-WLD-220/SOF-AFT-WLD-220_web.glb",
+  "plan_svg": "library/furniture/SOF/SOF-AFT-WLD-220/SOF-AFT-WLD-220_plan.svg",
+  "ifc": "library/furniture/SOF/SOF-AFT-WLD-220/SOF-AFT-WLD-220.ifc",
+  "thumb": "library/furniture/SOF/SOF-AFT-WLD-220/SOF-AFT-WLD-220_thumb.png",
+  "textures": "library/furniture/SOF/SOF-AFT-WLD-220/textures/",
+  "colourways_strip": "library/furniture/SOF/SOF-AFT-WLD-220/SOF-AFT-WLD-220_colourways.jpg"
+ },
+ "build_log": [
+  "   2.9s geometry ok dims=[2.2, 0.926, 0.8778] faces=109882 slots=['upholstery', 'wood', 'accent']",
+  "   3.0s seat height 0.43",
+  "   4.8s blend + full glb ok, textures=6",
+  "  30.0s plan svg ok",
+  "  30.8s ifc ok",
+  " 320.5s thumbnail ok",
+  " 331.7s web glb 0.90 MB, tex 512px q75, tris 24000, draco=False"
+ ],
+ "colourways": [
+  {
+   "material": "MAT-FAB-MUD-001",
+   "name_en": "Mud-cloth style cotton, charcoal and cream",
+   "name_ar": "قطن بنقشة القماش الطيني (مَد كلوث)، فحمي وكريمي",
+   "colour": null,
+   "image": "library/furniture/SOF/SOF-AFT-WLD-220/colourways/SOF-AFT-WLD-220_cw_MAT-FAB-MUD-001.jpg"
+  },
+  {
+   "material": "MAT-FAB-BLK-066",
+   "name_en": "Linen-look upholstery fabric, black",
+   "name_ar": "قماش تنجيد بمظهر الكتان، أسود",
+   "colour": null,
+   "image": "library/furniture/SOF/SOF-AFT-WLD-220/colourways/SOF-AFT-WLD-220_cw_MAT-FAB-BLK-066.jpg"
+  },
+  {
+   "material": "MAT-FAB-OAT-066",
+   "name_en": "Linen-look upholstery fabric, warm oat",
+   "name_ar": "قماش تنجيد بمظهر الكتان، لون الشوفان الدافئ",
+   "colour": null,
+   "image": "library/furniture/SOF/SOF-AFT-WLD-220/colourways/SOF-AFT-WLD-220_cw_MAT-FAB-OAT-066.jpg"
+  },
+  {
+   "material": "MAT-FAB-RST-066",
+   "name_en": "Linen-look fabric, rust",
+   "name_ar": "قماش بمظهر الكتان، صدئي (قرميدي)",
+   "colour": null,
+   "image": "library/furniture/SOF/SOF-AFT-WLD-220/colourways/SOF-AFT-WLD-220_cw_MAT-FAB-RST-066.jpg"
+  },
+  {
+   "material": "MAT-FAB-OCH-066",
+   "name_en": "Linen-look upholstery fabric, ochre",
+   "name_ar": "قماش تنجيد بمظهر الكتان، أصفر أوكر",
+   "colour": null,
+   "image": "library/furniture/SOF/SOF-AFT-WLD-220/colourways/SOF-AFT-WLD-220_cw_MAT-FAB-OCH-066.jpg"
+  },
+  {
+   "material": "MAT-FAB-COC-066",
+   "name_en": "Linen-look upholstery fabric, cocoa brown",
+   "name_ar": "قماش تنجيد بمظهر الكتان، بني كاكاو",
+   "colour": "brown",
+   "image": "library/furniture/SOF/SOF-AFT-WLD-220/colourways/SOF-AFT-WLD-220_cw_MAT-FAB-COC-066.jpg"
+  },
+  {
+   "material": "MAT-FAB-CML-066",
+   "name_en": "Linen-look upholstery fabric, camel",
+   "name_ar": "قماش تنجيد بمظهر الكتان، لون الجمل",
+   "colour": null,
+   "image": "library/furniture/SOF/SOF-AFT-WLD-220/colourways/SOF-AFT-WLD-220_cw_MAT-FAB-CML-066.jpg"
+  },
+  {
+   "material": "MAT-LEA-TAN-029",
+   "name_en": "Full-grain leather, tan",
+   "name_ar": "جلد طبيعي كامل الحبيبات، لون عسلي",
+   "colour": null,
+   "image": "library/furniture/SOF/SOF-AFT-WLD-220/colourways/SOF-AFT-WLD-220_cw_MAT-LEA-TAN-029.jpg"
+  },
+  {
+   "material": "MAT-LEA-CHC-029",
+   "name_en": "Full-grain leather, chocolate brown",
+   "name_ar": "جلد طبيعي فل جرين، بني شوكولاتة",
+   "colour": null,
+   "image": "library/furniture/SOF/SOF-AFT-WLD-220/colourways/SOF-AFT-WLD-220_cw_MAT-LEA-CHC-029.jpg"
+  },
+  {
+   "material": "MAT-FAB-MUS-066",
+   "name_en": "Linen-look fabric, mustard",
+   "name_ar": "قماش بمظهر الكتان، خردلي",
+   "colour": null,
+   "image": "library/furniture/SOF/SOF-AFT-WLD-220/colourways/SOF-AFT-WLD-220_cw_MAT-FAB-MUS-066.jpg"
+  }
+ ]
+}

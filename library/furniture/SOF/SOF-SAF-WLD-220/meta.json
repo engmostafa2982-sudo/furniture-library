@@ -1,0 +1,133 @@
+{
+ "code": "SOF-SAF-WLD-220",
+ "dims_m": [
+  2.212,
+  0.926,
+  0.8955
+ ],
+ "seat_height_m": 0.44,
+ "slots": [
+  "wood",
+  "upholstery",
+  "cane",
+  "accent"
+ ],
+ "full_tris": 179552,
+ "web_tris": 100000,
+ "web_bytes": 738940,
+ "web_tex_px": 512,
+ "web_draco": true,
+ "textures": [
+  "SOF-SAF-WLD-220_Fabric066Olive_Color_2k.jpg",
+  "SOF-SAF-WLD-220_Fabric066Olive_NormalGL_2k.jpg",
+  "SOF-SAF-WLD-220_Fabric066Olive_Roughness_2k.jpg",
+  "SOF-SAF-WLD-220_Leather029Cognac_Color_2k.jpg",
+  "SOF-SAF-WLD-220_Leather029Cognac_NormalGL_2k.jpg",
+  "SOF-SAF-WLD-220_Leather029Cognac_Roughness_2k.jpg",
+  "SOF-SAF-WLD-220_Wicker011A_Color_2k.jpg",
+  "SOF-SAF-WLD-220_Wicker011A_NormalGL_2k.jpg",
+  "SOF-SAF-WLD-220_Wicker011A_Roughness_2k.jpg",
+  "SOF-SAF-WLD-220_Wood068Teak_Color_2k.jpg",
+  "SOF-SAF-WLD-220_Wood068Teak_NormalGL_2k.jpg",
+  "SOF-SAF-WLD-220_Wood068Teak_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/sofa_kit.py, sofa)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/SOF/SOF-SAF-WLD-220/SOF-SAF-WLD-220.blend",
+  "glb": "library/furniture/SOF/SOF-SAF-WLD-220/SOF-SAF-WLD-220.glb",
+  "web_glb": "library/furniture/SOF/SOF-SAF-WLD-220/SOF-SAF-WLD-220_web.glb",
+  "plan_svg": "library/furniture/SOF/SOF-SAF-WLD-220/SOF-SAF-WLD-220_plan.svg",
+  "ifc": "library/furniture/SOF/SOF-SAF-WLD-220/SOF-SAF-WLD-220.ifc",
+  "thumb": "library/furniture/SOF/SOF-SAF-WLD-220/SOF-SAF-WLD-220_thumb.png",
+  "textures": "library/furniture/SOF/SOF-SAF-WLD-220/textures/",
+  "colourways_strip": "library/furniture/SOF/SOF-SAF-WLD-220/SOF-SAF-WLD-220_colourways.jpg"
+ },
+ "build_log": [
+  "   4.0s geometry ok dims=[2.212, 0.926, 0.8955] faces=93372 slots=['wood', 'upholstery', 'cane', 'accent']",
+  "   4.0s seat height 0.44",
+  "full glb textures re-encoded JPEG q92 (21.6 MB)",
+  "  21.4s blend + full glb ok, textures=12",
+  "  60.1s plan svg ok",
+  "  61.2s ifc ok",
+  " 351.0s thumbnail ok",
+  " 366.5s web glb 0.74 MB, tex 512px q75, tris 100000, draco=True"
+ ],
+ "colourways": [
+  {
+   "material": "MAT-LEA-TAN-029",
+   "name_en": "Full-grain leather, tan",
+   "name_ar": "جلد طبيعي كامل الحبيبات، لون عسلي",
+   "colour": null,
+   "image": "library/furniture/SOF/SOF-SAF-WLD-220/colourways/SOF-SAF-WLD-220_cw_MAT-LEA-TAN-029.jpg"
+  },
+  {
+   "material": "MAT-LEA-SDL-029",
+   "name_en": "Full-grain leather, saddle brown",
+   "name_ar": "جلد طبيعي فل جرين، بني سرج",
+   "colour": "brown",
+   "image": "library/furniture/SOF/SOF-SAF-WLD-220/colourways/SOF-SAF-WLD-220_cw_MAT-LEA-SDL-029.jpg"
+  },
+  {
+   "material": "MAT-LEA-CHC-029",
+   "name_en": "Full-grain leather, chocolate brown",
+   "name_ar": "جلد طبيعي فل جرين، بني شوكولاتة",
+   "colour": null,
+   "image": "library/furniture/SOF/SOF-SAF-WLD-220/colourways/SOF-SAF-WLD-220_cw_MAT-LEA-CHC-029.jpg"
+  },
+  {
+   "material": "MAT-LEA-CAR-029",
+   "name_en": "Full-grain leather, caramel",
+   "name_ar": "جلد طبيعي فل جرين، كراميل",
+   "colour": null,
+   "image": "library/furniture/SOF/SOF-SAF-WLD-220/colourways/SOF-SAF-WLD-220_cw_MAT-LEA-CAR-029.jpg"
+  },
+  {
+   "material": "MAT-FAB-CML-066",
+   "name_en": "Linen-look upholstery fabric, camel",
+   "name_ar": "قماش تنجيد بمظهر الكتان، لون الجمل",
+   "colour": null,
+   "image": "library/furniture/SOF/SOF-SAF-WLD-220/colourways/SOF-SAF-WLD-220_cw_MAT-FAB-CML-066.jpg"
+  },
+  {
+   "material": "MAT-FAB-OLV-066",
+   "name_en": "Linen-look upholstery fabric, olive green",
+   "name_ar": "قماش تنجيد بمظهر الكتان، زيتوني",
+   "colour": null,
+   "image": "library/furniture/SOF/SOF-SAF-WLD-220/colourways/SOF-SAF-WLD-220_cw_MAT-FAB-OLV-066.jpg"
+  },
+  {
+   "material": "MAT-FAB-SND-066",
+   "name_en": "Linen-look upholstery fabric, sand",
+   "name_ar": "قماش تنجيد بمظهر الكتان، رملي",
+   "colour": null,
+   "image": "library/furniture/SOF/SOF-SAF-WLD-220/colourways/SOF-SAF-WLD-220_cw_MAT-FAB-SND-066.jpg"
+  },
+  {
+   "material": "MAT-FAB-MOS-066",
+   "name_en": "Linen-look upholstery fabric, moss green",
+   "name_ar": "قماش تنجيد بمظهر الكتان، أخضر طحلبي",
+   "colour": null,
+   "image": "library/furniture/SOF/SOF-SAF-WLD-220/colourways/SOF-SAF-WLD-220_cw_MAT-FAB-MOS-066.jpg"
+  },
+  {
+   "material": "MAT-FAB-OAT-066",
+   "name_en": "Linen-look upholstery fabric, warm oat",
+   "name_ar": "قماش تنجيد بمظهر الكتان، لون الشوفان الدافئ",
+   "colour": null,
+   "image": "library/furniture/SOF/SOF-SAF-WLD-220/colourways/SOF-SAF-WLD-220_cw_MAT-FAB-OAT-066.jpg"
+  },
+  {
+   "material": "MAT-FAB-COC-066",
+   "name_en": "Linen-look upholstery fabric, cocoa brown",
+   "name_ar": "قماش تنجيد بمظهر الكتان، بني كاكاو",
+   "colour": "brown",
+   "image": "library/furniture/SOF/SOF-SAF-WLD-220/colourways/SOF-SAF-WLD-220_cw_MAT-FAB-COC-066.jpg"
+  }
+ ]
+}

@@ -1,0 +1,134 @@
+{
+ "code": "SOF-HCD-WLD-230",
+ "dims_m": [
+  2.32,
+  0.9615,
+  0.8978
+ ],
+ "seat_height_m": 0.45,
+ "slots": [
+  "wood",
+  "upholstery",
+  "accent",
+  "metal"
+ ],
+ "full_tris": 161400,
+ "web_tris": 99998,
+ "web_bytes": 593888,
+ "web_tex_px": 512,
+ "web_draco": true,
+ "textures": [
+  "SOF-HCD-WLD-230_KilimRug001_Color_2k.jpg",
+  "SOF-HCD-WLD-230_KilimRug001_NormalGL_2k.jpg",
+  "SOF-HCD-WLD-230_KilimRug001_Roughness_2k.jpg",
+  "SOF-HCD-WLD-230_Leather029Saddle_Color_2k.jpg",
+  "SOF-HCD-WLD-230_Leather029Saddle_NormalGL_2k.jpg",
+  "SOF-HCD-WLD-230_Leather029Saddle_Roughness_2k.jpg",
+  "SOF-HCD-WLD-230_Metal046A_Color_2k.jpg",
+  "SOF-HCD-WLD-230_Metal046A_Metalness_2k.jpg",
+  "SOF-HCD-WLD-230_Metal046A_NormalGL_2k.jpg",
+  "SOF-HCD-WLD-230_Metal046A_Roughness_2k.jpg",
+  "SOF-HCD-WLD-230_Wood066_Color_2k.jpg",
+  "SOF-HCD-WLD-230_Wood066_NormalGL_2k.jpg",
+  "SOF-HCD-WLD-230_Wood066_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/sofa_kit.py, sofa)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/SOF/SOF-HCD-WLD-230/SOF-HCD-WLD-230.blend",
+  "glb": "library/furniture/SOF/SOF-HCD-WLD-230/SOF-HCD-WLD-230.glb",
+  "web_glb": "library/furniture/SOF/SOF-HCD-WLD-230/SOF-HCD-WLD-230_web.glb",
+  "plan_svg": "library/furniture/SOF/SOF-HCD-WLD-230/SOF-HCD-WLD-230_plan.svg",
+  "ifc": "library/furniture/SOF/SOF-HCD-WLD-230/SOF-HCD-WLD-230.ifc",
+  "thumb": "library/furniture/SOF/SOF-HCD-WLD-230/SOF-HCD-WLD-230_thumb.png",
+  "textures": "library/furniture/SOF/SOF-HCD-WLD-230/textures/",
+  "colourways_strip": "library/furniture/SOF/SOF-HCD-WLD-230/SOF-HCD-WLD-230_colourways.jpg"
+ },
+ "build_log": [
+  "   2.4s geometry ok dims=[2.32, 0.9615, 0.8978] faces=84756 slots=['wood', 'upholstery', 'accent', 'metal']",
+  "   2.4s seat height 0.45",
+  "full glb textures re-encoded JPEG q92 (20.1 MB)",
+  "  10.3s blend + full glb ok, textures=13",
+  "  33.8s plan svg ok",
+  "  34.3s ifc ok",
+  " 294.7s thumbnail ok",
+  " 311.4s web glb 0.59 MB, tex 512px q75, tris 99998, draco=True"
+ ],
+ "colourways": [
+  {
+   "material": "MAT-LEA-SDL-029",
+   "name_en": "Full-grain leather, saddle brown",
+   "name_ar": "جلد طبيعي فل جرين، بني سرج",
+   "colour": "brown",
+   "image": "library/furniture/SOF/SOF-HCD-WLD-230/colourways/SOF-HCD-WLD-230_cw_MAT-LEA-SDL-029.jpg"
+  },
+  {
+   "material": "MAT-LEA-CHC-029",
+   "name_en": "Full-grain leather, chocolate brown",
+   "name_ar": "جلد طبيعي فل جرين، بني شوكولاتة",
+   "colour": null,
+   "image": "library/furniture/SOF/SOF-HCD-WLD-230/colourways/SOF-HCD-WLD-230_cw_MAT-LEA-CHC-029.jpg"
+  },
+  {
+   "material": "MAT-LEA-TAN-029",
+   "name_en": "Full-grain leather, tan",
+   "name_ar": "جلد طبيعي كامل الحبيبات، لون عسلي",
+   "colour": null,
+   "image": "library/furniture/SOF/SOF-HCD-WLD-230/colourways/SOF-HCD-WLD-230_cw_MAT-LEA-TAN-029.jpg"
+  },
+  {
+   "material": "MAT-FAB-TER-085",
+   "name_en": "Woven upholstery fabric, terracotta",
+   "name_ar": "قماش تنجيد منسوج، لون طيني",
+   "colour": null,
+   "image": "library/furniture/SOF/SOF-HCD-WLD-230/colourways/SOF-HCD-WLD-230_cw_MAT-FAB-TER-085.jpg"
+  },
+  {
+   "material": "MAT-FAB-RST-066",
+   "name_en": "Linen-look fabric, rust",
+   "name_ar": "قماش بمظهر الكتان، صدئي (قرميدي)",
+   "colour": null,
+   "image": "library/furniture/SOF/SOF-HCD-WLD-230/colourways/SOF-HCD-WLD-230_cw_MAT-FAB-RST-066.jpg"
+  },
+  {
+   "material": "MAT-FAB-OCH-066",
+   "name_en": "Linen-look upholstery fabric, ochre",
+   "name_ar": "قماش تنجيد بمظهر الكتان، أصفر أوكر",
+   "colour": null,
+   "image": "library/furniture/SOF/SOF-HCD-WLD-230/colourways/SOF-HCD-WLD-230_cw_MAT-FAB-OCH-066.jpg"
+  },
+  {
+   "material": "MAT-FAB-CML-066",
+   "name_en": "Linen-look upholstery fabric, camel",
+   "name_ar": "قماش تنجيد بمظهر الكتان، لون الجمل",
+   "colour": null,
+   "image": "library/furniture/SOF/SOF-HCD-WLD-230/colourways/SOF-HCD-WLD-230_cw_MAT-FAB-CML-066.jpg"
+  },
+  {
+   "material": "MAT-FAB-OLV-066",
+   "name_en": "Linen-look upholstery fabric, olive green",
+   "name_ar": "قماش تنجيد بمظهر الكتان، زيتوني",
+   "colour": null,
+   "image": "library/furniture/SOF/SOF-HCD-WLD-230/colourways/SOF-HCD-WLD-230_cw_MAT-FAB-OLV-066.jpg"
+  },
+  {
+   "material": "MAT-FAB-CBT-066",
+   "name_en": "Linen-look upholstery fabric, cobalt blue",
+   "name_ar": "قماش تنجيد بمظهر الكتان، أزرق كوبالت",
+   "colour": "blue",
+   "image": "library/furniture/SOF/SOF-HCD-WLD-230/colourways/SOF-HCD-WLD-230_cw_MAT-FAB-CBT-066.jpg"
+  },
+  {
+   "material": "MAT-FAB-RED-066",
+   "name_en": "Linen-look upholstery fabric, red",
+   "name_ar": "قماش تنجيد بمظهر الكتان، أحمر",
+   "colour": null,
+   "image": "library/furniture/SOF/SOF-HCD-WLD-230/colourways/SOF-HCD-WLD-230_cw_MAT-FAB-RED-066.jpg"
+  }
+ ]
+}

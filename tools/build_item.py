@@ -302,6 +302,7 @@ for target, size, q, draco in stages:
         tmp = os.path.join(tempfile.mkdtemp(), "web_plain.glb")
         lp.export_glb(tmp, web, image_format="JPEG", jpeg_quality=q)
         subprocess.check_call(["node"] + DRACO + ["compress", tmp, web_path], stdout=subprocess.DEVNULL)
+        shutil.rmtree(os.path.dirname(tmp), ignore_errors=True)   # temp dir otherwise fills the disk
     else:
         lp.export_glb(web_path, web, image_format="JPEG", jpeg_quality=q)
     web_draco = draco

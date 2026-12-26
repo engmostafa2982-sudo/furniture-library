@@ -1,0 +1,129 @@
+{
+ "code": "SOF-GTH-BLD-220",
+ "dims_m": [
+  2.2509,
+  0.947,
+  1.04
+ ],
+ "seat_height_m": 0.46,
+ "slots": [
+  "upholstery",
+  "wood",
+  "metal",
+  "accent"
+ ],
+ "full_tris": 104316,
+ "web_tris": 100000,
+ "web_bytes": 986032,
+ "web_tex_px": 1024,
+ "web_draco": true,
+ "textures": [
+  "SOF-GTH-BLD-220_BronzeBrushed001_Color_2k.jpg",
+  "SOF-GTH-BLD-220_BronzeBrushed001_NormalGL_2k.jpg",
+  "SOF-GTH-BLD-220_BronzeBrushed001_Roughness_2k.jpg",
+  "SOF-GTH-BLD-220_Fabric084Black_Color_2k.jpg",
+  "SOF-GTH-BLD-220_Fabric084Black_NormalGL_2k.jpg",
+  "SOF-GTH-BLD-220_Fabric084Black_Roughness_2k.jpg",
+  "SOF-GTH-BLD-220_GlossBlack001_Color_2k.jpg",
+  "SOF-GTH-BLD-220_GlossBlack001_NormalGL_2k.jpg",
+  "SOF-GTH-BLD-220_GlossBlack001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/sofa_kit.py, sofa)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/SOF/SOF-GTH-BLD-220/SOF-GTH-BLD-220.blend",
+  "glb": "library/furniture/SOF/SOF-GTH-BLD-220/SOF-GTH-BLD-220.glb",
+  "web_glb": "library/furniture/SOF/SOF-GTH-BLD-220/SOF-GTH-BLD-220_web.glb",
+  "plan_svg": "library/furniture/SOF/SOF-GTH-BLD-220/SOF-GTH-BLD-220_plan.svg",
+  "ifc": "library/furniture/SOF/SOF-GTH-BLD-220/SOF-GTH-BLD-220.ifc",
+  "thumb": "library/furniture/SOF/SOF-GTH-BLD-220/SOF-GTH-BLD-220_thumb.png",
+  "textures": "library/furniture/SOF/SOF-GTH-BLD-220/textures/",
+  "colourways_strip": "library/furniture/SOF/SOF-GTH-BLD-220/SOF-GTH-BLD-220_colourways.jpg"
+ },
+ "build_log": [
+  "   1.5s geometry ok dims=[2.2509, 0.947, 1.04] faces=54820 slots=['upholstery', 'wood', 'metal', 'accent']",
+  "   1.5s seat height 0.46",
+  "   2.8s blend + full glb ok, textures=9",
+  " 647.8s plan svg ok",
+  " 648.2s ifc ok",
+  " 947.0s thumbnail ok",
+  " 953.1s web glb 0.99 MB, tex 1024px q80, tris 100000, draco=True"
+ ],
+ "colourways": [
+  {
+   "material": "MAT-FAB-BLK-084",
+   "name_en": "Velvet-look microfibre upholstery, black",
+   "name_ar": "قماش تنجيد قطيفة مايكروفايبر، أسود",
+   "colour": null,
+   "image": "library/furniture/SOF/SOF-GTH-BLD-220/colourways/SOF-GTH-BLD-220_cw_MAT-FAB-BLK-084.jpg"
+  },
+  {
+   "material": "MAT-FAB-BRG-084",
+   "name_en": "Velvet-look microfibre upholstery, burgundy",
+   "name_ar": "قماش تنجيد مخمل، عنابي",
+   "colour": null,
+   "image": "library/furniture/SOF/SOF-GTH-BLD-220/colourways/SOF-GTH-BLD-220_cw_MAT-FAB-BRG-084.jpg"
+  },
+  {
+   "material": "MAT-FAB-PLM-084",
+   "name_en": "Velvet-look microfibre upholstery, plum",
+   "name_ar": "قماش تنجيد قطيفة مايكروفايبر، برقوقي",
+   "colour": "purple",
+   "image": "library/furniture/SOF/SOF-GTH-BLD-220/colourways/SOF-GTH-BLD-220_cw_MAT-FAB-PLM-084.jpg"
+  },
+  {
+   "material": "MAT-FAB-BTL-084",
+   "name_en": "Velvet-look microfibre upholstery, bottle green",
+   "name_ar": "قماش تنجيد قطيفة مايكروفايبر، أخضر زجاجي",
+   "colour": null,
+   "image": "library/furniture/SOF/SOF-GTH-BLD-220/colourways/SOF-GTH-BLD-220_cw_MAT-FAB-BTL-084.jpg"
+  },
+  {
+   "material": "MAT-FAB-SAP-084",
+   "name_en": "Velvet-look microfibre upholstery, sapphire blue",
+   "name_ar": "قماش تنجيد قطيفة مايكروفايبر، أزرق ياقوتي",
+   "colour": "blue",
+   "image": "library/furniture/SOF/SOF-GTH-BLD-220/colourways/SOF-GTH-BLD-220_cw_MAT-FAB-SAP-084.jpg"
+  },
+  {
+   "material": "MAT-LEA-BLK-029",
+   "name_en": "Full-grain leather, black",
+   "name_ar": "جلد طبيعي كامل الحبيبات، أسود",
+   "colour": null,
+   "image": "library/furniture/SOF/SOF-GTH-BLD-220/colourways/SOF-GTH-BLD-220_cw_MAT-LEA-BLK-029.jpg"
+  },
+  {
+   "material": "MAT-LEA-OXB-029",
+   "name_en": "Full-grain leather, oxblood",
+   "name_ar": "جلد طبيعي، أحمر دموي غامق (أوكسبلود)",
+   "colour": "red",
+   "image": "library/furniture/SOF/SOF-GTH-BLD-220/colourways/SOF-GTH-BLD-220_cw_MAT-LEA-OXB-029.jpg"
+  },
+  {
+   "material": "MAT-FAB-DMS-001",
+   "name_en": "Damask upholstery, burgundy tone-on-tone",
+   "name_ar": "قماش دمسكو، عنابي على عنابي",
+   "colour": null,
+   "image": "library/furniture/SOF/SOF-GTH-BLD-220/colourways/SOF-GTH-BLD-220_cw_MAT-FAB-DMS-001.jpg"
+  },
+  {
+   "material": "MAT-FAB-RST-084",
+   "name_en": "Velvet-look microfibre upholstery, rust",
+   "name_ar": "قماش تنجيد قطيفة مايكروفايبر، صدئي",
+   "colour": null,
+   "image": "library/furniture/SOF/SOF-GTH-BLD-220/colourways/SOF-GTH-BLD-220_cw_MAT-FAB-RST-084.jpg"
+  },
+  {
+   "material": "MAT-FAB-GRY-084",
+   "name_en": "Velvet-look microfibre upholstery, grey",
+   "name_ar": "قماش تنجيد قطيفة مايكروفايبر، رمادي",
+   "colour": null,
+   "image": "library/furniture/SOF/SOF-GTH-BLD-220/colourways/SOF-GTH-BLD-220_cw_MAT-FAB-GRY-084.jpg"
+  }
+ ]
+}

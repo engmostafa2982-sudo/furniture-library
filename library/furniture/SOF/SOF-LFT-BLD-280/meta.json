@@ -1,0 +1,130 @@
+{
+ "code": "SOF-LFT-BLD-280",
+ "dims_m": [
+  2.8,
+  1.026,
+  0.8747
+ ],
+ "seat_height_m": 0.43,
+ "slots": [
+  "upholstery",
+  "metal",
+  "accent"
+ ],
+ "full_tris": 251260,
+ "web_tris": 100000,
+ "web_bytes": 614184,
+ "web_tex_px": 512,
+ "web_draco": true,
+ "textures": [
+  "SOF-LFT-BLD-280_Fabric066Charcoal_Color_2k.jpg",
+  "SOF-LFT-BLD-280_Fabric066Charcoal_NormalGL_2k.jpg",
+  "SOF-LFT-BLD-280_Fabric066Charcoal_Roughness_2k.jpg",
+  "SOF-LFT-BLD-280_Fabric066Rust_Color_2k.jpg",
+  "SOF-LFT-BLD-280_Fabric066Rust_NormalGL_2k.jpg",
+  "SOF-LFT-BLD-280_Fabric066Rust_Roughness_2k.jpg",
+  "SOF-LFT-BLD-280_Metal046A_Color_2k.jpg",
+  "SOF-LFT-BLD-280_Metal046A_Metalness_2k.jpg",
+  "SOF-LFT-BLD-280_Metal046A_NormalGL_2k.jpg",
+  "SOF-LFT-BLD-280_Metal046A_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/sofa_kit.py, sofa)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/SOF/SOF-LFT-BLD-280/SOF-LFT-BLD-280.blend",
+  "glb": "library/furniture/SOF/SOF-LFT-BLD-280/SOF-LFT-BLD-280.glb",
+  "web_glb": "library/furniture/SOF/SOF-LFT-BLD-280/SOF-LFT-BLD-280_web.glb",
+  "plan_svg": "library/furniture/SOF/SOF-LFT-BLD-280/SOF-LFT-BLD-280_plan.svg",
+  "ifc": "library/furniture/SOF/SOF-LFT-BLD-280/SOF-LFT-BLD-280.ifc",
+  "thumb": "library/furniture/SOF/SOF-LFT-BLD-280/SOF-LFT-BLD-280_thumb.png",
+  "textures": "library/furniture/SOF/SOF-LFT-BLD-280/textures/",
+  "colourways_strip": "library/furniture/SOF/SOF-LFT-BLD-280/SOF-LFT-BLD-280_colourways.jpg"
+ },
+ "build_log": [
+  "   1.5s geometry ok dims=[2.8, 1.026, 0.8747] faces=130690 slots=['upholstery', 'metal', 'accent']",
+  "   1.5s seat height 0.43",
+  "full glb textures re-encoded JPEG q92 (20.4 MB)",
+  "   6.9s blend + full glb ok, textures=10",
+  "  26.1s plan svg ok",
+  "  26.6s ifc ok",
+  " 277.2s thumbnail ok",
+  " 302.4s web glb 0.61 MB, tex 512px q75, tris 100000, draco=True"
+ ],
+ "colourways": [
+  {
+   "material": "MAT-FAB-CHR-066",
+   "name_en": "Wool-look upholstery fabric, charcoal",
+   "name_ar": "قماش تنجيد بمظهر الصوف، لون فحمي",
+   "colour": null,
+   "image": "library/furniture/SOF/SOF-LFT-BLD-280/colourways/SOF-LFT-BLD-280_cw_MAT-FAB-CHR-066.jpg"
+  },
+  {
+   "material": "MAT-FAB-STN-066",
+   "name_en": "Linen-look fabric, stone grey",
+   "name_ar": "قماش بمظهر الكتان، رمادي حجري",
+   "colour": null,
+   "image": "library/furniture/SOF/SOF-LFT-BLD-280/colourways/SOF-LFT-BLD-280_cw_MAT-FAB-STN-066.jpg"
+  },
+  {
+   "material": "MAT-FAB-IND-066",
+   "name_en": "Linen-look upholstery fabric, indigo blue",
+   "name_ar": "قماش تنجيد بمظهر الكتان، نيلي",
+   "colour": null,
+   "image": "library/furniture/SOF/SOF-LFT-BLD-280/colourways/SOF-LFT-BLD-280_cw_MAT-FAB-IND-066.jpg"
+  },
+  {
+   "material": "MAT-FAB-OLV-066",
+   "name_en": "Linen-look upholstery fabric, olive green",
+   "name_ar": "قماش تنجيد بمظهر الكتان، زيتوني",
+   "colour": null,
+   "image": "library/furniture/SOF/SOF-LFT-BLD-280/colourways/SOF-LFT-BLD-280_cw_MAT-FAB-OLV-066.jpg"
+  },
+  {
+   "material": "MAT-FAB-RST-066",
+   "name_en": "Linen-look fabric, rust",
+   "name_ar": "قماش بمظهر الكتان، صدئي (قرميدي)",
+   "colour": null,
+   "image": "library/furniture/SOF/SOF-LFT-BLD-280/colourways/SOF-LFT-BLD-280_cw_MAT-FAB-RST-066.jpg"
+  },
+  {
+   "material": "MAT-LEA-TAN-029",
+   "name_en": "Full-grain leather, tan",
+   "name_ar": "جلد طبيعي كامل الحبيبات، لون عسلي",
+   "colour": null,
+   "image": "library/furniture/SOF/SOF-LFT-BLD-280/colourways/SOF-LFT-BLD-280_cw_MAT-LEA-TAN-029.jpg"
+  },
+  {
+   "material": "MAT-LEA-CHC-029",
+   "name_en": "Full-grain leather, chocolate brown",
+   "name_ar": "جلد طبيعي فل جرين، بني شوكولاتة",
+   "colour": null,
+   "image": "library/furniture/SOF/SOF-LFT-BLD-280/colourways/SOF-LFT-BLD-280_cw_MAT-LEA-CHC-029.jpg"
+  },
+  {
+   "material": "MAT-LEA-BLK-029",
+   "name_en": "Full-grain leather, black",
+   "name_ar": "جلد طبيعي كامل الحبيبات، أسود",
+   "colour": null,
+   "image": "library/furniture/SOF/SOF-LFT-BLD-280/colourways/SOF-LFT-BLD-280_cw_MAT-LEA-BLK-029.jpg"
+  },
+  {
+   "material": "MAT-FAB-FOG-066",
+   "name_en": "Linen-look fabric, light fog grey",
+   "name_ar": "قماش بمظهر الكتان، رمادي فاتح ضبابي",
+   "colour": null,
+   "image": "library/furniture/SOF/SOF-LFT-BLD-280/colourways/SOF-LFT-BLD-280_cw_MAT-FAB-FOG-066.jpg"
+  },
+  {
+   "material": "MAT-FAB-COC-066",
+   "name_en": "Linen-look upholstery fabric, cocoa brown",
+   "name_ar": "قماش تنجيد بمظهر الكتان، بني كاكاو",
+   "colour": "brown",
+   "image": "library/furniture/SOF/SOF-LFT-BLD-280/colourways/SOF-LFT-BLD-280_cw_MAT-FAB-COC-066.jpg"
+  }
+ ]
+}

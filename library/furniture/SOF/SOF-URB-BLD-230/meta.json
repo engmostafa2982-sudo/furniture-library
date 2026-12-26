@@ -1,0 +1,125 @@
+{
+ "code": "SOF-URB-BLD-230",
+ "dims_m": [
+  2.3,
+  0.939,
+  0.76
+ ],
+ "seat_height_m": 0.44,
+ "slots": [
+  "upholstery",
+  "metal"
+ ],
+ "full_tris": 146100,
+ "web_tris": 24000,
+ "web_bytes": 906048,
+ "web_tex_px": 512,
+ "web_draco": false,
+ "textures": [
+  "SOF-URB-BLD-230_Fabric066Stone_Color_2k.jpg",
+  "SOF-URB-BLD-230_Fabric066Stone_NormalGL_2k.jpg",
+  "SOF-URB-BLD-230_Fabric066Stone_Roughness_2k.jpg",
+  "SOF-URB-BLD-230_Metal046A_Color_2k.jpg",
+  "SOF-URB-BLD-230_Metal046A_Metalness_2k.jpg",
+  "SOF-URB-BLD-230_Metal046A_NormalGL_2k.jpg",
+  "SOF-URB-BLD-230_Metal046A_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/sofa_kit.py, sofa)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/SOF/SOF-URB-BLD-230/SOF-URB-BLD-230.blend",
+  "glb": "library/furniture/SOF/SOF-URB-BLD-230/SOF-URB-BLD-230.glb",
+  "web_glb": "library/furniture/SOF/SOF-URB-BLD-230/SOF-URB-BLD-230_web.glb",
+  "plan_svg": "library/furniture/SOF/SOF-URB-BLD-230/SOF-URB-BLD-230_plan.svg",
+  "ifc": "library/furniture/SOF/SOF-URB-BLD-230/SOF-URB-BLD-230.ifc",
+  "thumb": "library/furniture/SOF/SOF-URB-BLD-230/SOF-URB-BLD-230_thumb.png",
+  "textures": "library/furniture/SOF/SOF-URB-BLD-230/textures/",
+  "colourways_strip": "library/furniture/SOF/SOF-URB-BLD-230/SOF-URB-BLD-230_colourways.jpg"
+ },
+ "build_log": [
+  "   2.5s geometry ok dims=[2.3, 0.939, 0.76] faces=76014 slots=['upholstery', 'metal']",
+  "   2.5s seat height 0.44",
+  "   5.1s blend + full glb ok, textures=7",
+  "  32.8s plan svg ok",
+  "  33.5s ifc ok",
+  " 279.7s thumbnail ok",
+  " 286.4s web glb 0.91 MB, tex 512px q75, tris 24000, draco=False"
+ ],
+ "colourways": [
+  {
+   "material": "MAT-FAB-STN-066",
+   "name_en": "Linen-look fabric, stone grey",
+   "name_ar": "قماش بمظهر الكتان، رمادي حجري",
+   "colour": null,
+   "image": "library/furniture/SOF/SOF-URB-BLD-230/colourways/SOF-URB-BLD-230_cw_MAT-FAB-STN-066.jpg"
+  },
+  {
+   "material": "MAT-FAB-CHR-066",
+   "name_en": "Wool-look upholstery fabric, charcoal",
+   "name_ar": "قماش تنجيد بمظهر الصوف، لون فحمي",
+   "colour": null,
+   "image": "library/furniture/SOF/SOF-URB-BLD-230/colourways/SOF-URB-BLD-230_cw_MAT-FAB-CHR-066.jpg"
+  },
+  {
+   "material": "MAT-FAB-FOG-066",
+   "name_en": "Linen-look fabric, light fog grey",
+   "name_ar": "قماش بمظهر الكتان، رمادي فاتح ضبابي",
+   "colour": null,
+   "image": "library/furniture/SOF/SOF-URB-BLD-230/colourways/SOF-URB-BLD-230_cw_MAT-FAB-FOG-066.jpg"
+  },
+  {
+   "material": "MAT-FAB-PTL-066",
+   "name_en": "Linen-look upholstery fabric, petrol blue",
+   "name_ar": "قماش تنجيد بمظهر الكتان، أزرق بترولي",
+   "colour": "blue",
+   "image": "library/furniture/SOF/SOF-URB-BLD-230/colourways/SOF-URB-BLD-230_cw_MAT-FAB-PTL-066.jpg"
+  },
+  {
+   "material": "MAT-FAB-IND-066",
+   "name_en": "Linen-look upholstery fabric, indigo blue",
+   "name_ar": "قماش تنجيد بمظهر الكتان، نيلي",
+   "colour": null,
+   "image": "library/furniture/SOF/SOF-URB-BLD-230/colourways/SOF-URB-BLD-230_cw_MAT-FAB-IND-066.jpg"
+  },
+  {
+   "material": "MAT-FAB-OLV-066",
+   "name_en": "Linen-look upholstery fabric, olive green",
+   "name_ar": "قماش تنجيد بمظهر الكتان، زيتوني",
+   "colour": null,
+   "image": "library/furniture/SOF/SOF-URB-BLD-230/colourways/SOF-URB-BLD-230_cw_MAT-FAB-OLV-066.jpg"
+  },
+  {
+   "material": "MAT-LEA-BLK-029",
+   "name_en": "Full-grain leather, black",
+   "name_ar": "جلد طبيعي كامل الحبيبات، أسود",
+   "colour": null,
+   "image": "library/furniture/SOF/SOF-URB-BLD-230/colourways/SOF-URB-BLD-230_cw_MAT-LEA-BLK-029.jpg"
+  },
+  {
+   "material": "MAT-LEA-CHC-029",
+   "name_en": "Full-grain leather, chocolate brown",
+   "name_ar": "جلد طبيعي فل جرين، بني شوكولاتة",
+   "colour": null,
+   "image": "library/furniture/SOF/SOF-URB-BLD-230/colourways/SOF-URB-BLD-230_cw_MAT-LEA-CHC-029.jpg"
+  },
+  {
+   "material": "MAT-FAB-BLK-066",
+   "name_en": "Linen-look upholstery fabric, black",
+   "name_ar": "قماش تنجيد بمظهر الكتان، أسود",
+   "colour": null,
+   "image": "library/furniture/SOF/SOF-URB-BLD-230/colourways/SOF-URB-BLD-230_cw_MAT-FAB-BLK-066.jpg"
+  },
+  {
+   "material": "MAT-FAB-GRG-066",
+   "name_en": "Linen-look upholstery fabric, greige",
+   "name_ar": "قماش تنجيد بمظهر الكتان، جريج (رمادي بيج)",
+   "colour": null,
+   "image": "library/furniture/SOF/SOF-URB-BLD-230/colourways/SOF-URB-BLD-230_cw_MAT-FAB-GRG-066.jpg"
+  }
+ ]
+}

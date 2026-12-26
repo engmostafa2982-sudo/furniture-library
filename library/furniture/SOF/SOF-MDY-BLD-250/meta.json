@@ -1,0 +1,125 @@
+{
+ "code": "SOF-MDY-BLD-250",
+ "dims_m": [
+  2.5,
+  1.006,
+  0.7627
+ ],
+ "seat_height_m": 0.43,
+ "slots": [
+  "upholstery",
+  "metal"
+ ],
+ "full_tris": 157024,
+ "web_tris": 24000,
+ "web_bytes": 978368,
+ "web_tex_px": 512,
+ "web_draco": false,
+ "textures": [
+  "SOF-MDY-BLD-250_Fabric066Charcoal_Color_2k.jpg",
+  "SOF-MDY-BLD-250_Fabric066Charcoal_NormalGL_2k.jpg",
+  "SOF-MDY-BLD-250_Fabric066Charcoal_Roughness_2k.jpg",
+  "SOF-MDY-BLD-250_Metal046A_Color_2k.jpg",
+  "SOF-MDY-BLD-250_Metal046A_Metalness_2k.jpg",
+  "SOF-MDY-BLD-250_Metal046A_NormalGL_2k.jpg",
+  "SOF-MDY-BLD-250_Metal046A_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/sofa_kit.py, sofa)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/SOF/SOF-MDY-BLD-250/SOF-MDY-BLD-250.blend",
+  "glb": "library/furniture/SOF/SOF-MDY-BLD-250/SOF-MDY-BLD-250.glb",
+  "web_glb": "library/furniture/SOF/SOF-MDY-BLD-250/SOF-MDY-BLD-250_web.glb",
+  "plan_svg": "library/furniture/SOF/SOF-MDY-BLD-250/SOF-MDY-BLD-250_plan.svg",
+  "ifc": "library/furniture/SOF/SOF-MDY-BLD-250/SOF-MDY-BLD-250.ifc",
+  "thumb": "library/furniture/SOF/SOF-MDY-BLD-250/SOF-MDY-BLD-250_thumb.png",
+  "textures": "library/furniture/SOF/SOF-MDY-BLD-250/textures/",
+  "colourways_strip": "library/furniture/SOF/SOF-MDY-BLD-250/SOF-MDY-BLD-250_colourways.jpg"
+ },
+ "build_log": [
+  "   1.1s geometry ok dims=[2.5, 1.006, 0.7627] faces=81592 slots=['upholstery', 'metal']",
+  "   1.1s seat height 0.43",
+  "   2.8s blend + full glb ok, textures=7",
+  "  13.1s plan svg ok",
+  "  13.4s ifc ok",
+  " 251.1s thumbnail ok",
+  " 270.0s web glb 0.98 MB, tex 512px q75, tris 24000, draco=False"
+ ],
+ "colourways": [
+  {
+   "material": "MAT-FAB-CHR-066",
+   "name_en": "Wool-look upholstery fabric, charcoal",
+   "name_ar": "قماش تنجيد بمظهر الصوف، لون فحمي",
+   "colour": null,
+   "image": "library/furniture/SOF/SOF-MDY-BLD-250/colourways/SOF-MDY-BLD-250_cw_MAT-FAB-CHR-066.jpg"
+  },
+  {
+   "material": "MAT-FAB-TEA-084",
+   "name_en": "Velvet-look microfibre upholstery, teal",
+   "name_ar": "قماش تنجيد قطيفة مايكروفايبر، تيل",
+   "colour": null,
+   "image": "library/furniture/SOF/SOF-MDY-BLD-250/colourways/SOF-MDY-BLD-250_cw_MAT-FAB-TEA-084.jpg"
+  },
+  {
+   "material": "MAT-FAB-BTL-084",
+   "name_en": "Velvet-look microfibre upholstery, bottle green",
+   "name_ar": "قماش تنجيد قطيفة مايكروفايبر، أخضر زجاجي",
+   "colour": null,
+   "image": "library/furniture/SOF/SOF-MDY-BLD-250/colourways/SOF-MDY-BLD-250_cw_MAT-FAB-BTL-084.jpg"
+  },
+  {
+   "material": "MAT-FAB-BLK-084",
+   "name_en": "Velvet-look microfibre upholstery, black",
+   "name_ar": "قماش تنجيد قطيفة مايكروفايبر، أسود",
+   "colour": null,
+   "image": "library/furniture/SOF/SOF-MDY-BLD-250/colourways/SOF-MDY-BLD-250_cw_MAT-FAB-BLK-084.jpg"
+  },
+  {
+   "material": "MAT-FAB-SAP-084",
+   "name_en": "Velvet-look microfibre upholstery, sapphire blue",
+   "name_ar": "قماش تنجيد قطيفة مايكروفايبر، أزرق ياقوتي",
+   "colour": "blue",
+   "image": "library/furniture/SOF/SOF-MDY-BLD-250/colourways/SOF-MDY-BLD-250_cw_MAT-FAB-SAP-084.jpg"
+  },
+  {
+   "material": "MAT-FAB-PLM-084",
+   "name_en": "Velvet-look microfibre upholstery, plum",
+   "name_ar": "قماش تنجيد قطيفة مايكروفايبر، برقوقي",
+   "colour": "purple",
+   "image": "library/furniture/SOF/SOF-MDY-BLD-250/colourways/SOF-MDY-BLD-250_cw_MAT-FAB-PLM-084.jpg"
+  },
+  {
+   "material": "MAT-FAB-PTL-066",
+   "name_en": "Linen-look upholstery fabric, petrol blue",
+   "name_ar": "قماش تنجيد بمظهر الكتان، أزرق بترولي",
+   "colour": "blue",
+   "image": "library/furniture/SOF/SOF-MDY-BLD-250/colourways/SOF-MDY-BLD-250_cw_MAT-FAB-PTL-066.jpg"
+  },
+  {
+   "material": "MAT-FAB-BLK-066",
+   "name_en": "Linen-look upholstery fabric, black",
+   "name_ar": "قماش تنجيد بمظهر الكتان، أسود",
+   "colour": null,
+   "image": "library/furniture/SOF/SOF-MDY-BLD-250/colourways/SOF-MDY-BLD-250_cw_MAT-FAB-BLK-066.jpg"
+  },
+  {
+   "material": "MAT-LEA-BLK-029",
+   "name_en": "Full-grain leather, black",
+   "name_ar": "جلد طبيعي كامل الحبيبات، أسود",
+   "colour": null,
+   "image": "library/furniture/SOF/SOF-MDY-BLD-250/colourways/SOF-MDY-BLD-250_cw_MAT-LEA-BLK-029.jpg"
+  },
+  {
+   "material": "MAT-LEA-CHC-029",
+   "name_en": "Full-grain leather, chocolate brown",
+   "name_ar": "جلد طبيعي فل جرين، بني شوكولاتة",
+   "colour": null,
+   "image": "library/furniture/SOF/SOF-MDY-BLD-250/colourways/SOF-MDY-BLD-250_cw_MAT-LEA-CHC-029.jpg"
+  }
+ ]
+}
