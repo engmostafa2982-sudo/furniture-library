@@ -1,0 +1,130 @@
+{
+ "code": "SOF-VCT-CLS-220",
+ "dims_m": [
+  2.2,
+  0.9192,
+  0.8
+ ],
+ "seat_height_m": 0.46,
+ "slots": [
+  "upholstery",
+  "wood",
+  "metal"
+ ],
+ "full_tris": 114640,
+ "web_tris": 100000,
+ "web_bytes": 516252,
+ "web_tex_px": 512,
+ "web_draco": true,
+ "textures": [
+  "SOF-VCT-CLS-220_Leather029Oxblood_Color_2k.jpg",
+  "SOF-VCT-CLS-220_Leather029Oxblood_NormalGL_2k.jpg",
+  "SOF-VCT-CLS-220_Leather029Oxblood_Roughness_2k.jpg",
+  "SOF-VCT-CLS-220_Metal007Aged_Color_2k.jpg",
+  "SOF-VCT-CLS-220_Metal007Aged_Metalness_2k.jpg",
+  "SOF-VCT-CLS-220_Metal007Aged_NormalGL_2k.jpg",
+  "SOF-VCT-CLS-220_Metal007Aged_Roughness_2k.jpg",
+  "SOF-VCT-CLS-220_Wood066Mahogany_Color_2k.jpg",
+  "SOF-VCT-CLS-220_Wood066Mahogany_NormalGL_2k.jpg",
+  "SOF-VCT-CLS-220_Wood066Mahogany_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/sofa_kit.py, sofa)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/SOF/SOF-VCT-CLS-220/SOF-VCT-CLS-220.blend",
+  "glb": "library/furniture/SOF/SOF-VCT-CLS-220/SOF-VCT-CLS-220.glb",
+  "web_glb": "library/furniture/SOF/SOF-VCT-CLS-220/SOF-VCT-CLS-220_web.glb",
+  "plan_svg": "library/furniture/SOF/SOF-VCT-CLS-220/SOF-VCT-CLS-220_plan.svg",
+  "ifc": "library/furniture/SOF/SOF-VCT-CLS-220/SOF-VCT-CLS-220.ifc",
+  "thumb": "library/furniture/SOF/SOF-VCT-CLS-220/SOF-VCT-CLS-220_thumb.png",
+  "textures": "library/furniture/SOF/SOF-VCT-CLS-220/textures/",
+  "colourways_strip": "library/furniture/SOF/SOF-VCT-CLS-220/SOF-VCT-CLS-220_colourways.jpg"
+ },
+ "build_log": [
+  "cleanup: 3 degenerate faces dissolved",
+  "  55.8s geometry ok dims=[2.2, 0.9192, 0.8] faces=74211 slots=['upholstery', 'wood', 'metal']",
+  "  55.8s seat height 0.46",
+  "  60.0s blend + full glb ok, textures=10",
+  "  90.6s plan svg ok",
+  "  91.8s ifc ok",
+  " 573.3s thumbnail ok",
+  " 584.3s web glb 0.52 MB, tex 512px q75, tris 100000, draco=True"
+ ],
+ "colourways": [
+  {
+   "material": "MAT-LEA-OXB-029",
+   "name_en": "Full-grain leather, oxblood",
+   "name_ar": "جلد طبيعي، أحمر دموي غامق (أوكسبلود)",
+   "colour": "red",
+   "image": "library/furniture/SOF/SOF-VCT-CLS-220/colourways/SOF-VCT-CLS-220_cw_MAT-LEA-OXB-029.jpg"
+  },
+  {
+   "material": "MAT-LEA-CHC-029",
+   "name_en": "Full-grain leather, chocolate brown",
+   "name_ar": "جلد طبيعي فل جرين، بني شوكولاتة",
+   "colour": null,
+   "image": "library/furniture/SOF/SOF-VCT-CLS-220/colourways/SOF-VCT-CLS-220_cw_MAT-LEA-CHC-029.jpg"
+  },
+  {
+   "material": "MAT-LEA-TAN-029",
+   "name_en": "Full-grain leather, tan",
+   "name_ar": "جلد طبيعي كامل الحبيبات، لون عسلي",
+   "colour": null,
+   "image": "library/furniture/SOF/SOF-VCT-CLS-220/colourways/SOF-VCT-CLS-220_cw_MAT-LEA-TAN-029.jpg"
+  },
+  {
+   "material": "MAT-LEA-SDL-029",
+   "name_en": "Full-grain leather, saddle brown",
+   "name_ar": "جلد طبيعي فل جرين، بني سرج",
+   "colour": "brown",
+   "image": "library/furniture/SOF/SOF-VCT-CLS-220/colourways/SOF-VCT-CLS-220_cw_MAT-LEA-SDL-029.jpg"
+  },
+  {
+   "material": "MAT-LEA-NVY-029",
+   "name_en": "Full-grain leather, navy",
+   "name_ar": "جلد طبيعي فل جرين، كحلي",
+   "colour": null,
+   "image": "library/furniture/SOF/SOF-VCT-CLS-220/colourways/SOF-VCT-CLS-220_cw_MAT-LEA-NVY-029.jpg"
+  },
+  {
+   "material": "MAT-FAB-BTL-084",
+   "name_en": "Velvet-look microfibre upholstery, bottle green",
+   "name_ar": "قماش تنجيد قطيفة مايكروفايبر، أخضر زجاجي",
+   "colour": null,
+   "image": "library/furniture/SOF/SOF-VCT-CLS-220/colourways/SOF-VCT-CLS-220_cw_MAT-FAB-BTL-084.jpg"
+  },
+  {
+   "material": "MAT-FAB-BRG-084",
+   "name_en": "Velvet-look microfibre upholstery, burgundy",
+   "name_ar": "قماش تنجيد مخمل، عنابي",
+   "colour": null,
+   "image": "library/furniture/SOF/SOF-VCT-CLS-220/colourways/SOF-VCT-CLS-220_cw_MAT-FAB-BRG-084.jpg"
+  },
+  {
+   "material": "MAT-FAB-EMR-084",
+   "name_en": "Velvet-look microfibre upholstery, emerald",
+   "name_ar": "قماش تنجيد ميكروفايبر بمظهر المخمل، أخضر زمردي",
+   "colour": null,
+   "image": "library/furniture/SOF/SOF-VCT-CLS-220/colourways/SOF-VCT-CLS-220_cw_MAT-FAB-EMR-084.jpg"
+  },
+  {
+   "material": "MAT-FAB-TRT-001",
+   "name_en": "Tartan wool, forest green and navy",
+   "name_ar": "قماش صوف كاروهات تارتان، أخضر غامق وكحلي",
+   "colour": null,
+   "image": "library/furniture/SOF/SOF-VCT-CLS-220/colourways/SOF-VCT-CLS-220_cw_MAT-FAB-TRT-001.jpg"
+  },
+  {
+   "material": "MAT-FAB-PLM-084",
+   "name_en": "Velvet-look microfibre upholstery, plum",
+   "name_ar": "قماش تنجيد قطيفة مايكروفايبر، برقوقي",
+   "colour": "purple",
+   "image": "library/furniture/SOF/SOF-VCT-CLS-220/colourways/SOF-VCT-CLS-220_cw_MAT-FAB-PLM-084.jpg"
+  }
+ ]
+}

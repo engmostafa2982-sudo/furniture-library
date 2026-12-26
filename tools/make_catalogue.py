@@ -45,6 +45,9 @@ for sp in (sys.argv[1:] or sorted(glob.glob(os.path.join(os.path.dirname(os.path
             "tris_full": meta["full_tris"], "tris_web": meta["web_tris"],
             "qa_pass": qa["pass"], "qa_review_flags": flags, "qa_failed_checks": [c["check"] for c in qa["checks"] if not c["pass"]],
             "photoreal_review": rv.get("note", "not yet reviewed"),
+            **({"site_style": S["site_style"], "site_family": S.get("site_family"), "site_group": S.get("site_group")} if S.get("site_style") else {}),
+            **({"colourways": [{"material": c["material"], "colour": c.get("colour"), "name_en": c.get("name_en"), "name_ar": c.get("name_ar"),
+                                "image": c["image"]} for c in meta["colourways"]]} if meta.get("colourways") else {}),
             "status": status})
 os.makedirs(os.path.join(ROOT, "catalogue"), exist_ok=True)
 json.dump(rows, open(os.path.join(ROOT, "catalogue", "items.json"), "w"), indent=1, ensure_ascii=False)
@@ -58,10 +61,12 @@ for r in rows:
     f["qa_failed_checks"] = "|".join(r["qa_failed_checks"]); f["qa_review_flags"] = "|".join(r["qa_review_flags"])
     for k, v in r["files"].items(): f[f"file_{k}"] = v
     del f["files"]
+    if "colourways" in f: f["colourways"] = "|".join(c["material"] for c in r["colourways"])
     flat.append(f)
 if flat:
     with open(os.path.join(ROOT, "catalogue", "items.csv"), "w", newline="", encoding="utf-8-sig") as fh:
-        w = csv.DictWriter(fh, fieldnames=list(flat[0])); w.writeheader(); w.writerows(flat)
+        cols = list(dict.fromkeys(k for f in flat for k in f))
+        w = csv.DictWriter(fh, fieldnames=cols, restval=""); w.writeheader(); w.writerows(flat)
 
 # materials
 M = json.load(open(os.path.join(ROOT, "catalogue", "materials_src.json")))

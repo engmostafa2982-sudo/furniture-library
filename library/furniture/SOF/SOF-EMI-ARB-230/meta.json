@@ -1,0 +1,129 @@
+{
+ "code": "SOF-EMI-ARB-230",
+ "dims_m": [
+  2.3,
+  0.926,
+  0.8878
+ ],
+ "seat_height_m": 0.44,
+ "slots": [
+  "wood",
+  "upholstery",
+  "accent"
+ ],
+ "full_tris": 179408,
+ "web_tris": 99998,
+ "web_bytes": 593860,
+ "web_tex_px": 512,
+ "web_draco": true,
+ "textures": [
+  "SOF-EMI-ARB-230_Fabric066Turquoise_Color_2k.jpg",
+  "SOF-EMI-ARB-230_Fabric066Turquoise_NormalGL_2k.jpg",
+  "SOF-EMI-ARB-230_Fabric066Turquoise_Roughness_2k.jpg",
+  "SOF-EMI-ARB-230_Fabric066_Color_2k.jpg",
+  "SOF-EMI-ARB-230_Fabric066_NormalGL_2k.jpg",
+  "SOF-EMI-ARB-230_Fabric066_Roughness_2k.jpg",
+  "SOF-EMI-ARB-230_Wood068Oak_Color_2k.jpg",
+  "SOF-EMI-ARB-230_Wood068Oak_NormalGL_2k.jpg",
+  "SOF-EMI-ARB-230_Wood068Oak_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/sofa_kit.py, sofa)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/SOF/SOF-EMI-ARB-230/SOF-EMI-ARB-230.blend",
+  "glb": "library/furniture/SOF/SOF-EMI-ARB-230/SOF-EMI-ARB-230.glb",
+  "web_glb": "library/furniture/SOF/SOF-EMI-ARB-230/SOF-EMI-ARB-230_web.glb",
+  "plan_svg": "library/furniture/SOF/SOF-EMI-ARB-230/SOF-EMI-ARB-230_plan.svg",
+  "ifc": "library/furniture/SOF/SOF-EMI-ARB-230/SOF-EMI-ARB-230.ifc",
+  "thumb": "library/furniture/SOF/SOF-EMI-ARB-230/SOF-EMI-ARB-230_thumb.png",
+  "textures": "library/furniture/SOF/SOF-EMI-ARB-230/textures/",
+  "colourways_strip": "library/furniture/SOF/SOF-EMI-ARB-230/SOF-EMI-ARB-230_colourways.jpg"
+ },
+ "build_log": [
+  "   5.1s geometry ok dims=[2.3, 0.926, 0.8878] faces=93344 slots=['wood', 'upholstery', 'accent']",
+  "   5.2s seat height 0.44",
+  "full glb textures re-encoded JPEG q92 (18.0 MB)",
+  "  23.0s blend + full glb ok, textures=9",
+  "  77.4s plan svg ok",
+  "  79.0s ifc ok",
+  " 556.6s thumbnail ok",
+  " 614.4s web glb 0.59 MB, tex 512px q75, tris 99998, draco=True"
+ ],
+ "colourways": [
+  {
+   "material": "MAT-FAB-LIN-066",
+   "name_en": "Linen-look woven upholstery, natural beige",
+   "name_ar": "قماش تنجيد منسوج بمظهر الكتان، بيج طبيعي",
+   "colour": null,
+   "image": "library/furniture/SOF/SOF-EMI-ARB-230/colourways/SOF-EMI-ARB-230_cw_MAT-FAB-LIN-066.jpg"
+  },
+  {
+   "material": "MAT-FAB-OAT-066",
+   "name_en": "Linen-look upholstery fabric, warm oat",
+   "name_ar": "قماش تنجيد بمظهر الكتان، لون الشوفان الدافئ",
+   "colour": null,
+   "image": "library/furniture/SOF/SOF-EMI-ARB-230/colourways/SOF-EMI-ARB-230_cw_MAT-FAB-OAT-066.jpg"
+  },
+  {
+   "material": "MAT-FAB-SND-066",
+   "name_en": "Linen-look upholstery fabric, sand",
+   "name_ar": "قماش تنجيد بمظهر الكتان، رملي",
+   "colour": null,
+   "image": "library/furniture/SOF/SOF-EMI-ARB-230/colourways/SOF-EMI-ARB-230_cw_MAT-FAB-SND-066.jpg"
+  },
+  {
+   "material": "MAT-FAB-GRG-066",
+   "name_en": "Linen-look upholstery fabric, greige",
+   "name_ar": "قماش تنجيد بمظهر الكتان، جريج (رمادي بيج)",
+   "colour": null,
+   "image": "library/furniture/SOF/SOF-EMI-ARB-230/colourways/SOF-EMI-ARB-230_cw_MAT-FAB-GRG-066.jpg"
+  },
+  {
+   "material": "MAT-FAB-SGE-066",
+   "name_en": "Linen-look fabric, sage green",
+   "name_ar": "قماش بمظهر الكتان، أخضر مريمي",
+   "colour": null,
+   "image": "library/furniture/SOF/SOF-EMI-ARB-230/colourways/SOF-EMI-ARB-230_cw_MAT-FAB-SGE-066.jpg"
+  },
+  {
+   "material": "MAT-FAB-CML-066",
+   "name_en": "Linen-look upholstery fabric, camel",
+   "name_ar": "قماش تنجيد بمظهر الكتان، لون الجمل",
+   "colour": null,
+   "image": "library/furniture/SOF/SOF-EMI-ARB-230/colourways/SOF-EMI-ARB-230_cw_MAT-FAB-CML-066.jpg"
+  },
+  {
+   "material": "MAT-FAB-SKY-066",
+   "name_en": "Linen-look fabric, sky blue",
+   "name_ar": "قماش بمظهر الكتان، أزرق سماوي فاتح",
+   "colour": null,
+   "image": "library/furniture/SOF/SOF-EMI-ARB-230/colourways/SOF-EMI-ARB-230_cw_MAT-FAB-SKY-066.jpg"
+  },
+  {
+   "material": "MAT-FAB-TRQ-066",
+   "name_en": "Linen-look upholstery fabric, turquoise",
+   "name_ar": "قماش تنجيد بمظهر الكتان، فيروزي",
+   "colour": "blue",
+   "image": "library/furniture/SOF/SOF-EMI-ARB-230/colourways/SOF-EMI-ARB-230_cw_MAT-FAB-TRQ-066.jpg"
+  },
+  {
+   "material": "MAT-FAB-MNT-066",
+   "name_en": "Linen-look upholstery fabric, mint green",
+   "name_ar": "قماش تنجيد بمظهر الكتان، أخضر نعناعي",
+   "colour": "green",
+   "image": "library/furniture/SOF/SOF-EMI-ARB-230/colourways/SOF-EMI-ARB-230_cw_MAT-FAB-MNT-066.jpg"
+  },
+  {
+   "material": "MAT-FAB-STN-066",
+   "name_en": "Linen-look fabric, stone grey",
+   "name_ar": "قماش بمظهر الكتان، رمادي حجري",
+   "colour": null,
+   "image": "library/furniture/SOF/SOF-EMI-ARB-230/colourways/SOF-EMI-ARB-230_cw_MAT-FAB-STN-066.jpg"
+  }
+ ]
+}

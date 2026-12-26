@@ -1,0 +1,124 @@
+{
+ "code": "SOF-SDU-ARB-240",
+ "dims_m": [
+  2.4,
+  0.909,
+  0.8278
+ ],
+ "seat_height_m": 0.38,
+ "slots": [
+  "upholstery",
+  "accent"
+ ],
+ "full_tris": 161912,
+ "web_tris": 23998,
+ "web_bytes": 923148,
+ "web_tex_px": 512,
+ "web_draco": false,
+ "textures": [
+  "SOF-SDU-ARB-240_SaduFabric001_Color_2k.jpg",
+  "SOF-SDU-ARB-240_SaduFabric001_NormalGL_2k.jpg",
+  "SOF-SDU-ARB-240_SaduFabric001_Roughness_2k.jpg",
+  "SOF-SDU-ARB-240_SaduRug001_Color_2k.jpg",
+  "SOF-SDU-ARB-240_SaduRug001_NormalGL_2k.jpg",
+  "SOF-SDU-ARB-240_SaduRug001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/sofa_kit.py, sofa)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/SOF/SOF-SDU-ARB-240/SOF-SDU-ARB-240.blend",
+  "glb": "library/furniture/SOF/SOF-SDU-ARB-240/SOF-SDU-ARB-240.glb",
+  "web_glb": "library/furniture/SOF/SOF-SDU-ARB-240/SOF-SDU-ARB-240_web.glb",
+  "plan_svg": "library/furniture/SOF/SOF-SDU-ARB-240/SOF-SDU-ARB-240_plan.svg",
+  "ifc": "library/furniture/SOF/SOF-SDU-ARB-240/SOF-SDU-ARB-240.ifc",
+  "thumb": "library/furniture/SOF/SOF-SDU-ARB-240/SOF-SDU-ARB-240_thumb.png",
+  "textures": "library/furniture/SOF/SOF-SDU-ARB-240/textures/",
+  "colourways_strip": "library/furniture/SOF/SOF-SDU-ARB-240/SOF-SDU-ARB-240_colourways.jpg"
+ },
+ "build_log": [
+  "   4.3s geometry ok dims=[2.4, 0.909, 0.8278] faces=84316 slots=['upholstery', 'accent']",
+  "   4.3s seat height 0.38",
+  "   8.4s blend + full glb ok, textures=6",
+  "  37.6s plan svg ok",
+  "  38.2s ifc ok",
+  " 455.1s thumbnail ok",
+  " 474.2s web glb 0.92 MB, tex 512px q75, tris 23998, draco=False"
+ ],
+ "colourways": [
+  {
+   "material": "MAT-FAB-SDU-001",
+   "name_en": "Sadu-style wool upholstery, red, black and white",
+   "name_ar": "قماش صوف على طريقة السدو، أحمر وأسود وأبيض",
+   "colour": "red",
+   "image": "library/furniture/SOF/SOF-SDU-ARB-240/colourways/SOF-SDU-ARB-240_cw_MAT-FAB-SDU-001.jpg"
+  },
+  {
+   "material": "MAT-FAB-RED-066",
+   "name_en": "Linen-look upholstery fabric, red",
+   "name_ar": "قماش تنجيد بمظهر الكتان، أحمر",
+   "colour": null,
+   "image": "library/furniture/SOF/SOF-SDU-ARB-240/colourways/SOF-SDU-ARB-240_cw_MAT-FAB-RED-066.jpg"
+  },
+  {
+   "material": "MAT-FAB-RST-066",
+   "name_en": "Linen-look fabric, rust",
+   "name_ar": "قماش بمظهر الكتان، صدئي (قرميدي)",
+   "colour": null,
+   "image": "library/furniture/SOF/SOF-SDU-ARB-240/colourways/SOF-SDU-ARB-240_cw_MAT-FAB-RST-066.jpg"
+  },
+  {
+   "material": "MAT-FAB-BLK-066",
+   "name_en": "Linen-look upholstery fabric, black",
+   "name_ar": "قماش تنجيد بمظهر الكتان، أسود",
+   "colour": null,
+   "image": "library/furniture/SOF/SOF-SDU-ARB-240/colourways/SOF-SDU-ARB-240_cw_MAT-FAB-BLK-066.jpg"
+  },
+  {
+   "material": "MAT-FAB-CML-066",
+   "name_en": "Linen-look upholstery fabric, camel",
+   "name_ar": "قماش تنجيد بمظهر الكتان، لون الجمل",
+   "colour": null,
+   "image": "library/furniture/SOF/SOF-SDU-ARB-240/colourways/SOF-SDU-ARB-240_cw_MAT-FAB-CML-066.jpg"
+  },
+  {
+   "material": "MAT-FAB-OCH-066",
+   "name_en": "Linen-look upholstery fabric, ochre",
+   "name_ar": "قماش تنجيد بمظهر الكتان، أصفر أوكر",
+   "colour": null,
+   "image": "library/furniture/SOF/SOF-SDU-ARB-240/colourways/SOF-SDU-ARB-240_cw_MAT-FAB-OCH-066.jpg"
+  },
+  {
+   "material": "MAT-FAB-TER-085",
+   "name_en": "Woven upholstery fabric, terracotta",
+   "name_ar": "قماش تنجيد منسوج، لون طيني",
+   "colour": null,
+   "image": "library/furniture/SOF/SOF-SDU-ARB-240/colourways/SOF-SDU-ARB-240_cw_MAT-FAB-TER-085.jpg"
+  },
+  {
+   "material": "MAT-FAB-COC-066",
+   "name_en": "Linen-look upholstery fabric, cocoa brown",
+   "name_ar": "قماش تنجيد بمظهر الكتان، بني كاكاو",
+   "colour": "brown",
+   "image": "library/furniture/SOF/SOF-SDU-ARB-240/colourways/SOF-SDU-ARB-240_cw_MAT-FAB-COC-066.jpg"
+  },
+  {
+   "material": "MAT-FAB-OAT-066",
+   "name_en": "Linen-look upholstery fabric, warm oat",
+   "name_ar": "قماش تنجيد بمظهر الكتان، لون الشوفان الدافئ",
+   "colour": null,
+   "image": "library/furniture/SOF/SOF-SDU-ARB-240/colourways/SOF-SDU-ARB-240_cw_MAT-FAB-OAT-066.jpg"
+  },
+  {
+   "material": "MAT-LEA-TAN-029",
+   "name_en": "Full-grain leather, tan",
+   "name_ar": "جلد طبيعي كامل الحبيبات، لون عسلي",
+   "colour": null,
+   "image": "library/furniture/SOF/SOF-SDU-ARB-240/colourways/SOF-SDU-ARB-240_cw_MAT-LEA-TAN-029.jpg"
+  }
+ ]
+}

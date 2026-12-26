@@ -142,6 +142,8 @@ def main():
         for f in cols:
             if f not in opts: opts.append(f)
         it.update({"finish": fin, "colours": cols, "colour_options": opts, "material_types": types})
+        for cw in it.get("colourways", []):                     # colour family of each upholstery colourway
+            if cw["material"] in M: cw["colour"] = M[cw["material"]]["colour_family"]
     json.dump(items, open(os.path.join(CAT, "items.json"), "w"), indent=1, ensure_ascii=False)
     cp = os.path.join(CAT, "items.csv")
     if os.path.exists(cp):

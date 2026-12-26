@@ -21,7 +21,9 @@ ROOT = os.path.dirname(HERE)
 spec_path, CODE = sys.argv[1], sys.argv[2]
 S = next(i for i in json.load(open(spec_path))["items"] if i["code"] == CODE)
 TYPE = CODE.split("-")[0]
-D = os.path.join(ROOT, "library", S["section"], TYPE, CODE)
+PILOT = os.environ.get("ASSET_OUT_ROOT")          # trial builds: read there, report there
+D = os.path.join(PILOT or os.path.join(ROOT, "library"), S["section"], TYPE, CODE)
+QADIR = os.path.join(PILOT, "qa") if PILOT else os.path.join(ROOT, "reports", "qa")
 R = {"code": CODE, "checks": [], "warnings": []}
 LICENCE_OK = ("CC0 1.0", "Owned")
 BACKED = {"SOF", "ARM", "CHR", "BED", "MJL", "BNK", "DCH", "OCH", "KCH", "KAR", "HTR", "BNQ"}       # types with a back that must face +Y
@@ -56,7 +58,7 @@ missing = [k for k, p in f.items() if not os.path.exists(p)]
 tex_dir = os.path.join(D, "textures")
 check("files_present", not missing and os.path.isdir(tex_dir) and os.listdir(tex_dir), f"missing={missing}")
 if missing:
-    json.dump(R, open(os.path.join(ROOT, "reports", "qa", f"{CODE}.json"), "w"), indent=1); sys.exit(1)
+    json.dump(R, open(os.path.join(QADIR, f"{CODE}.json"), "w"), indent=1); sys.exit(1)
 meta = json.load(open(f["meta"]))
 dims = np.array(meta["dims_m"])
 want_slots = sorted(f"{CODE}__{s}" for s in S["slots"])
@@ -304,7 +306,7 @@ check("licence_cleared", any(lic.startswith(x) for x in LICENCE_OK), lic)
 
 R["pass"] = all(c["pass"] for c in R["checks"])
 R["web_bytes"] = web_bytes; R["tris_full"] = tri_full; R["tris_web"] = triw
-os.makedirs(os.path.join(ROOT, "reports", "qa"), exist_ok=True)
-json.dump(R, open(os.path.join(ROOT, "reports", "qa", f"{CODE}.json"), "w"), indent=1)
+os.makedirs(QADIR, exist_ok=True)
+json.dump(R, open(os.path.join(QADIR, f"{CODE}.json"), "w"), indent=1)
 print(CODE, "PASS" if R["pass"] else "FAIL", [c["check"] for c in R["checks"] if not c["pass"]], R["warnings"], R["review_flags"])
 sys.exit(0 if R["pass"] else 1)

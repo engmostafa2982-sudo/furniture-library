@@ -1,0 +1,128 @@
+{
+ "code": "SOF-ISM-ARB-240",
+ "dims_m": [
+  2.4,
+  0.95,
+  0.8778
+ ],
+ "seat_height_m": 0.43,
+ "slots": [
+  "wood",
+  "upholstery",
+  "accent"
+ ],
+ "full_tris": 192360,
+ "web_tris": 24000,
+ "web_bytes": 938896,
+ "web_tex_px": 512,
+ "web_draco": false,
+ "textures": [
+  "SOF-ISM-ARB-240_Fabric084Emerald_Color_2k.jpg",
+  "SOF-ISM-ARB-240_Fabric084Emerald_NormalGL_2k.jpg",
+  "SOF-ISM-ARB-240_Fabric084Emerald_Roughness_2k.jpg",
+  "SOF-ISM-ARB-240_Fabric084Ivory_Color_2k.jpg",
+  "SOF-ISM-ARB-240_Fabric084Ivory_NormalGL_2k.jpg",
+  "SOF-ISM-ARB-240_Fabric084Ivory_Roughness_2k.jpg",
+  "SOF-ISM-ARB-240_Wood066_Color_2k.jpg",
+  "SOF-ISM-ARB-240_Wood066_NormalGL_2k.jpg",
+  "SOF-ISM-ARB-240_Wood066_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/sofa_kit.py, sofa)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/SOF/SOF-ISM-ARB-240/SOF-ISM-ARB-240.blend",
+  "glb": "library/furniture/SOF/SOF-ISM-ARB-240/SOF-ISM-ARB-240.glb",
+  "web_glb": "library/furniture/SOF/SOF-ISM-ARB-240/SOF-ISM-ARB-240_web.glb",
+  "plan_svg": "library/furniture/SOF/SOF-ISM-ARB-240/SOF-ISM-ARB-240_plan.svg",
+  "ifc": "library/furniture/SOF/SOF-ISM-ARB-240/SOF-ISM-ARB-240.ifc",
+  "thumb": "library/furniture/SOF/SOF-ISM-ARB-240/SOF-ISM-ARB-240_thumb.png",
+  "textures": "library/furniture/SOF/SOF-ISM-ARB-240/textures/",
+  "colourways_strip": "library/furniture/SOF/SOF-ISM-ARB-240/SOF-ISM-ARB-240_colourways.jpg"
+ },
+ "build_log": [
+  "   4.5s geometry ok dims=[2.4, 0.95, 0.8778] faces=100184 slots=['wood', 'upholstery', 'accent']",
+  "   4.5s seat height 0.43",
+  "  11.3s blend + full glb ok, textures=9",
+  "  68.9s plan svg ok",
+  "  70.5s ifc ok",
+  " 577.0s thumbnail ok",
+  " 617.3s web glb 0.94 MB, tex 512px q75, tris 24000, draco=False"
+ ],
+ "colourways": [
+  {
+   "material": "MAT-FAB-EMR-084",
+   "name_en": "Velvet-look microfibre upholstery, emerald",
+   "name_ar": "قماش تنجيد ميكروفايبر بمظهر المخمل، أخضر زمردي",
+   "colour": null,
+   "image": "library/furniture/SOF/SOF-ISM-ARB-240/colourways/SOF-ISM-ARB-240_cw_MAT-FAB-EMR-084.jpg"
+  },
+  {
+   "material": "MAT-FAB-NVY-084",
+   "name_en": "Velvet-look microfibre upholstery, deep navy",
+   "name_ar": "قماش تنجيد ميكروفايبر بمظهر المخمل، كحلي غامق",
+   "colour": null,
+   "image": "library/furniture/SOF/SOF-ISM-ARB-240/colourways/SOF-ISM-ARB-240_cw_MAT-FAB-NVY-084.jpg"
+  },
+  {
+   "material": "MAT-FAB-TEA-084",
+   "name_en": "Velvet-look microfibre upholstery, teal",
+   "name_ar": "قماش تنجيد قطيفة مايكروفايبر، تيل",
+   "colour": null,
+   "image": "library/furniture/SOF/SOF-ISM-ARB-240/colourways/SOF-ISM-ARB-240_cw_MAT-FAB-TEA-084.jpg"
+  },
+  {
+   "material": "MAT-FAB-SAP-084",
+   "name_en": "Velvet-look microfibre upholstery, sapphire blue",
+   "name_ar": "قماش تنجيد قطيفة مايكروفايبر، أزرق ياقوتي",
+   "colour": "blue",
+   "image": "library/furniture/SOF/SOF-ISM-ARB-240/colourways/SOF-ISM-ARB-240_cw_MAT-FAB-SAP-084.jpg"
+  },
+  {
+   "material": "MAT-FAB-IVR-084",
+   "name_en": "Velvet-look microfibre upholstery, ivory",
+   "name_ar": "قماش تنجيد مايكروفايبر بمظهر المخمل، عاجي",
+   "colour": null,
+   "image": "library/furniture/SOF/SOF-ISM-ARB-240/colourways/SOF-ISM-ARB-240_cw_MAT-FAB-IVR-084.jpg"
+  },
+  {
+   "material": "MAT-FAB-OAT-066",
+   "name_en": "Linen-look upholstery fabric, warm oat",
+   "name_ar": "قماش تنجيد بمظهر الكتان، لون الشوفان الدافئ",
+   "colour": null,
+   "image": "library/furniture/SOF/SOF-ISM-ARB-240/colourways/SOF-ISM-ARB-240_cw_MAT-FAB-OAT-066.jpg"
+  },
+  {
+   "material": "MAT-FAB-STN-066",
+   "name_en": "Linen-look fabric, stone grey",
+   "name_ar": "قماش بمظهر الكتان، رمادي حجري",
+   "colour": null,
+   "image": "library/furniture/SOF/SOF-ISM-ARB-240/colourways/SOF-ISM-ARB-240_cw_MAT-FAB-STN-066.jpg"
+  },
+  {
+   "material": "MAT-FAB-LIN-066",
+   "name_en": "Linen-look woven upholstery, natural beige",
+   "name_ar": "قماش تنجيد منسوج بمظهر الكتان، بيج طبيعي",
+   "colour": null,
+   "image": "library/furniture/SOF/SOF-ISM-ARB-240/colourways/SOF-ISM-ARB-240_cw_MAT-FAB-LIN-066.jpg"
+  },
+  {
+   "material": "MAT-FAB-GRG-066",
+   "name_en": "Linen-look upholstery fabric, greige",
+   "name_ar": "قماش تنجيد بمظهر الكتان، جريج (رمادي بيج)",
+   "colour": null,
+   "image": "library/furniture/SOF/SOF-ISM-ARB-240/colourways/SOF-ISM-ARB-240_cw_MAT-FAB-GRG-066.jpg"
+  },
+  {
+   "material": "MAT-FAB-TRQ-066",
+   "name_en": "Linen-look upholstery fabric, turquoise",
+   "name_ar": "قماش تنجيد بمظهر الكتان، فيروزي",
+   "colour": "blue",
+   "image": "library/furniture/SOF/SOF-ISM-ARB-240/colourways/SOF-ISM-ARB-240_cw_MAT-FAB-TRQ-066.jpg"
+  }
+ ]
+}

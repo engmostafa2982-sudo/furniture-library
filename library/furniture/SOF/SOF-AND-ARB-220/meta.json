@@ -1,0 +1,124 @@
+{
+ "code": "SOF-AND-ARB-220",
+ "dims_m": [
+  2.2,
+  0.8992,
+  0.9
+ ],
+ "seat_height_m": 0.45,
+ "slots": [
+  "upholstery",
+  "wood"
+ ],
+ "full_tris": 70176,
+ "web_tris": 70176,
+ "web_bytes": 975264,
+ "web_tex_px": 1024,
+ "web_draco": true,
+ "textures": [
+  "SOF-AND-ARB-220_Fabric085Terracotta_Color_2k.jpg",
+  "SOF-AND-ARB-220_Fabric085Terracotta_NormalGL_2k.jpg",
+  "SOF-AND-ARB-220_Fabric085Terracotta_Roughness_2k.jpg",
+  "SOF-AND-ARB-220_Wood066_Color_2k.jpg",
+  "SOF-AND-ARB-220_Wood066_NormalGL_2k.jpg",
+  "SOF-AND-ARB-220_Wood066_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/sofa_kit.py, sofa)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/SOF/SOF-AND-ARB-220/SOF-AND-ARB-220.blend",
+  "glb": "library/furniture/SOF/SOF-AND-ARB-220/SOF-AND-ARB-220.glb",
+  "web_glb": "library/furniture/SOF/SOF-AND-ARB-220/SOF-AND-ARB-220_web.glb",
+  "plan_svg": "library/furniture/SOF/SOF-AND-ARB-220/SOF-AND-ARB-220_plan.svg",
+  "ifc": "library/furniture/SOF/SOF-AND-ARB-220/SOF-AND-ARB-220.ifc",
+  "thumb": "library/furniture/SOF/SOF-AND-ARB-220/SOF-AND-ARB-220_thumb.png",
+  "textures": "library/furniture/SOF/SOF-AND-ARB-220/textures/",
+  "colourways_strip": "library/furniture/SOF/SOF-AND-ARB-220/SOF-AND-ARB-220_colourways.jpg"
+ },
+ "build_log": [
+  "   3.9s geometry ok dims=[2.2, 0.8992, 0.9] faces=36632 slots=['upholstery', 'wood']",
+  "   4.0s seat height 0.45",
+  "   9.8s blend + full glb ok, textures=6",
+  "  60.0s plan svg ok",
+  "  61.5s ifc ok",
+  " 546.2s thumbnail ok",
+  " 551.4s web glb 0.98 MB, tex 1024px q80, tris 70176, draco=True"
+ ],
+ "colourways": [
+  {
+   "material": "MAT-FAB-TER-085",
+   "name_en": "Woven upholstery fabric, terracotta",
+   "name_ar": "قماش تنجيد منسوج، لون طيني",
+   "colour": null,
+   "image": "library/furniture/SOF/SOF-AND-ARB-220/colourways/SOF-AND-ARB-220_cw_MAT-FAB-TER-085.jpg"
+  },
+  {
+   "material": "MAT-FAB-RST-066",
+   "name_en": "Linen-look fabric, rust",
+   "name_ar": "قماش بمظهر الكتان، صدئي (قرميدي)",
+   "colour": null,
+   "image": "library/furniture/SOF/SOF-AND-ARB-220/colourways/SOF-AND-ARB-220_cw_MAT-FAB-RST-066.jpg"
+  },
+  {
+   "material": "MAT-FAB-OCH-066",
+   "name_en": "Linen-look upholstery fabric, ochre",
+   "name_ar": "قماش تنجيد بمظهر الكتان، أصفر أوكر",
+   "colour": null,
+   "image": "library/furniture/SOF/SOF-AND-ARB-220/colourways/SOF-AND-ARB-220_cw_MAT-FAB-OCH-066.jpg"
+  },
+  {
+   "material": "MAT-FAB-EMR-084",
+   "name_en": "Velvet-look microfibre upholstery, emerald",
+   "name_ar": "قماش تنجيد ميكروفايبر بمظهر المخمل، أخضر زمردي",
+   "colour": null,
+   "image": "library/furniture/SOF/SOF-AND-ARB-220/colourways/SOF-AND-ARB-220_cw_MAT-FAB-EMR-084.jpg"
+  },
+  {
+   "material": "MAT-FAB-TEA-084",
+   "name_en": "Velvet-look microfibre upholstery, teal",
+   "name_ar": "قماش تنجيد قطيفة مايكروفايبر، تيل",
+   "colour": null,
+   "image": "library/furniture/SOF/SOF-AND-ARB-220/colourways/SOF-AND-ARB-220_cw_MAT-FAB-TEA-084.jpg"
+  },
+  {
+   "material": "MAT-FAB-CBT-066",
+   "name_en": "Linen-look upholstery fabric, cobalt blue",
+   "name_ar": "قماش تنجيد بمظهر الكتان، أزرق كوبالت",
+   "colour": "blue",
+   "image": "library/furniture/SOF/SOF-AND-ARB-220/colourways/SOF-AND-ARB-220_cw_MAT-FAB-CBT-066.jpg"
+  },
+  {
+   "material": "MAT-FAB-SAP-084",
+   "name_en": "Velvet-look microfibre upholstery, sapphire blue",
+   "name_ar": "قماش تنجيد قطيفة مايكروفايبر، أزرق ياقوتي",
+   "colour": "blue",
+   "image": "library/furniture/SOF/SOF-AND-ARB-220/colourways/SOF-AND-ARB-220_cw_MAT-FAB-SAP-084.jpg"
+  },
+  {
+   "material": "MAT-FAB-OAT-066",
+   "name_en": "Linen-look upholstery fabric, warm oat",
+   "name_ar": "قماش تنجيد بمظهر الكتان، لون الشوفان الدافئ",
+   "colour": null,
+   "image": "library/furniture/SOF/SOF-AND-ARB-220/colourways/SOF-AND-ARB-220_cw_MAT-FAB-OAT-066.jpg"
+  },
+  {
+   "material": "MAT-FAB-CML-066",
+   "name_en": "Linen-look upholstery fabric, camel",
+   "name_ar": "قماش تنجيد بمظهر الكتان، لون الجمل",
+   "colour": null,
+   "image": "library/furniture/SOF/SOF-AND-ARB-220/colourways/SOF-AND-ARB-220_cw_MAT-FAB-CML-066.jpg"
+  },
+  {
+   "material": "MAT-FAB-YEL-066",
+   "name_en": "Linen-look upholstery fabric, sunflower yellow",
+   "name_ar": "قماش تنجيد بمظهر الكتان، أصفر عباد الشمس",
+   "colour": null,
+   "image": "library/furniture/SOF/SOF-AND-ARB-220/colourways/SOF-AND-ARB-220_cw_MAT-FAB-YEL-066.jpg"
+  }
+ ]
+}

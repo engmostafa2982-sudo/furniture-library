@@ -1,0 +1,132 @@
+{
+ "code": "SOF-EMP-CLS-220",
+ "dims_m": [
+  2.208,
+  0.9215,
+  0.86
+ ],
+ "seat_height_m": 0.46,
+ "slots": [
+  "wood",
+  "upholstery",
+  "accent",
+  "metal"
+ ],
+ "full_tris": 102000,
+ "web_tris": 100000,
+ "web_bytes": 491668,
+ "web_tex_px": 512,
+ "web_draco": true,
+ "textures": [
+  "SOF-EMP-CLS-220_Fabric084Burgundy_Color_2k.jpg",
+  "SOF-EMP-CLS-220_Fabric084Burgundy_NormalGL_2k.jpg",
+  "SOF-EMP-CLS-220_Fabric084Burgundy_Roughness_2k.jpg",
+  "SOF-EMP-CLS-220_Fabric084OldGold_Color_2k.jpg",
+  "SOF-EMP-CLS-220_Fabric084OldGold_NormalGL_2k.jpg",
+  "SOF-EMP-CLS-220_Fabric084OldGold_Roughness_2k.jpg",
+  "SOF-EMP-CLS-220_GoldLeaf001_Color_2k.jpg",
+  "SOF-EMP-CLS-220_GoldLeaf001_NormalGL_2k.jpg",
+  "SOF-EMP-CLS-220_GoldLeaf001_Roughness_2k.jpg",
+  "SOF-EMP-CLS-220_Wood066Mahogany_Color_2k.jpg",
+  "SOF-EMP-CLS-220_Wood066Mahogany_NormalGL_2k.jpg",
+  "SOF-EMP-CLS-220_Wood066Mahogany_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/sofa_kit.py, sofa)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/SOF/SOF-EMP-CLS-220/SOF-EMP-CLS-220.blend",
+  "glb": "library/furniture/SOF/SOF-EMP-CLS-220/SOF-EMP-CLS-220.glb",
+  "web_glb": "library/furniture/SOF/SOF-EMP-CLS-220/SOF-EMP-CLS-220_web.glb",
+  "plan_svg": "library/furniture/SOF/SOF-EMP-CLS-220/SOF-EMP-CLS-220_plan.svg",
+  "ifc": "library/furniture/SOF/SOF-EMP-CLS-220/SOF-EMP-CLS-220.ifc",
+  "thumb": "library/furniture/SOF/SOF-EMP-CLS-220/SOF-EMP-CLS-220_thumb.png",
+  "textures": "library/furniture/SOF/SOF-EMP-CLS-220/textures/",
+  "colourways_strip": "library/furniture/SOF/SOF-EMP-CLS-220/SOF-EMP-CLS-220_colourways.jpg"
+ },
+ "build_log": [
+  "   4.1s geometry ok dims=[2.208, 0.9215, 0.86] faces=54048 slots=['wood', 'upholstery', 'accent', 'metal']",
+  "   4.1s seat height 0.46",
+  "   8.2s blend + full glb ok, textures=12",
+  "  38.4s plan svg ok",
+  "  39.2s ifc ok",
+  " 468.3s thumbnail ok",
+  " 494.1s web glb 0.49 MB, tex 512px q75, tris 100000, draco=True"
+ ],
+ "colourways": [
+  {
+   "material": "MAT-FAB-BRG-084",
+   "name_en": "Velvet-look microfibre upholstery, burgundy",
+   "name_ar": "قماش تنجيد مخمل، عنابي",
+   "colour": null,
+   "image": "library/furniture/SOF/SOF-EMP-CLS-220/colourways/SOF-EMP-CLS-220_cw_MAT-FAB-BRG-084.jpg"
+  },
+  {
+   "material": "MAT-FAB-EMR-084",
+   "name_en": "Velvet-look microfibre upholstery, emerald",
+   "name_ar": "قماش تنجيد ميكروفايبر بمظهر المخمل، أخضر زمردي",
+   "colour": null,
+   "image": "library/furniture/SOF/SOF-EMP-CLS-220/colourways/SOF-EMP-CLS-220_cw_MAT-FAB-EMR-084.jpg"
+  },
+  {
+   "material": "MAT-FAB-NVY-084",
+   "name_en": "Velvet-look microfibre upholstery, deep navy",
+   "name_ar": "قماش تنجيد ميكروفايبر بمظهر المخمل، كحلي غامق",
+   "colour": null,
+   "image": "library/furniture/SOF/SOF-EMP-CLS-220/colourways/SOF-EMP-CLS-220_cw_MAT-FAB-NVY-084.jpg"
+  },
+  {
+   "material": "MAT-FAB-OGD-084",
+   "name_en": "Velvet-look microfibre upholstery, old gold",
+   "name_ar": "قماش تنجيد قطيفة مايكروفايبر، دهبي قديم",
+   "colour": "yellow",
+   "image": "library/furniture/SOF/SOF-EMP-CLS-220/colourways/SOF-EMP-CLS-220_cw_MAT-FAB-OGD-084.jpg"
+  },
+  {
+   "material": "MAT-FAB-CGN-084",
+   "name_en": "Velvet-look microfibre upholstery, cognac brown",
+   "name_ar": "قماش تنجيد قطيفة مايكروفايبر، بني كونياك",
+   "colour": null,
+   "image": "library/furniture/SOF/SOF-EMP-CLS-220/colourways/SOF-EMP-CLS-220_cw_MAT-FAB-CGN-084.jpg"
+  },
+  {
+   "material": "MAT-FAB-SAP-084",
+   "name_en": "Velvet-look microfibre upholstery, sapphire blue",
+   "name_ar": "قماش تنجيد قطيفة مايكروفايبر، أزرق ياقوتي",
+   "colour": "blue",
+   "image": "library/furniture/SOF/SOF-EMP-CLS-220/colourways/SOF-EMP-CLS-220_cw_MAT-FAB-SAP-084.jpg"
+  },
+  {
+   "material": "MAT-FAB-BTL-084",
+   "name_en": "Velvet-look microfibre upholstery, bottle green",
+   "name_ar": "قماش تنجيد قطيفة مايكروفايبر، أخضر زجاجي",
+   "colour": null,
+   "image": "library/furniture/SOF/SOF-EMP-CLS-220/colourways/SOF-EMP-CLS-220_cw_MAT-FAB-BTL-084.jpg"
+  },
+  {
+   "material": "MAT-FAB-PLM-084",
+   "name_en": "Velvet-look microfibre upholstery, plum",
+   "name_ar": "قماش تنجيد قطيفة مايكروفايبر، برقوقي",
+   "colour": "purple",
+   "image": "library/furniture/SOF/SOF-EMP-CLS-220/colourways/SOF-EMP-CLS-220_cw_MAT-FAB-PLM-084.jpg"
+  },
+  {
+   "material": "MAT-FAB-CHP-084",
+   "name_en": "Velvet-look microfibre upholstery, champagne",
+   "name_ar": "قماش تنجيد ميكروفايبر بمظهر المخمل، شمباني",
+   "colour": null,
+   "image": "library/furniture/SOF/SOF-EMP-CLS-220/colourways/SOF-EMP-CLS-220_cw_MAT-FAB-CHP-084.jpg"
+  },
+  {
+   "material": "MAT-FAB-RST-084",
+   "name_en": "Velvet-look microfibre upholstery, rust",
+   "name_ar": "قماش تنجيد قطيفة مايكروفايبر، صدئي",
+   "colour": null,
+   "image": "library/furniture/SOF/SOF-EMP-CLS-220/colourways/SOF-EMP-CLS-220_cw_MAT-FAB-RST-084.jpg"
+  }
+ ]
+}

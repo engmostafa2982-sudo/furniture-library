@@ -1,0 +1,128 @@
+{
+ "code": "SOF-DST-CLS-200",
+ "dims_m": [
+  2.0,
+  0.89,
+  0.8878
+ ],
+ "seat_height_m": 0.44,
+ "slots": [
+  "upholstery",
+  "wood",
+  "accent"
+ ],
+ "full_tris": 130036,
+ "web_tris": 100000,
+ "web_bytes": 519924,
+ "web_tex_px": 512,
+ "web_draco": true,
+ "textures": [
+  "SOF-DST-CLS-200_Fabric066Red_Color_2k.jpg",
+  "SOF-DST-CLS-200_Fabric066Red_NormalGL_2k.jpg",
+  "SOF-DST-CLS-200_Fabric066Red_Roughness_2k.jpg",
+  "SOF-DST-CLS-200_Fabric066Yellow_Color_2k.jpg",
+  "SOF-DST-CLS-200_Fabric066Yellow_NormalGL_2k.jpg",
+  "SOF-DST-CLS-200_Fabric066Yellow_Roughness_2k.jpg",
+  "SOF-DST-CLS-200_PaintBlack001_Color_2k.jpg",
+  "SOF-DST-CLS-200_PaintBlack001_NormalGL_2k.jpg",
+  "SOF-DST-CLS-200_PaintBlack001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/sofa_kit.py, sofa)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/SOF/SOF-DST-CLS-200/SOF-DST-CLS-200.blend",
+  "glb": "library/furniture/SOF/SOF-DST-CLS-200/SOF-DST-CLS-200.glb",
+  "web_glb": "library/furniture/SOF/SOF-DST-CLS-200/SOF-DST-CLS-200_web.glb",
+  "plan_svg": "library/furniture/SOF/SOF-DST-CLS-200/SOF-DST-CLS-200_plan.svg",
+  "ifc": "library/furniture/SOF/SOF-DST-CLS-200/SOF-DST-CLS-200.ifc",
+  "thumb": "library/furniture/SOF/SOF-DST-CLS-200/SOF-DST-CLS-200_thumb.png",
+  "textures": "library/furniture/SOF/SOF-DST-CLS-200/textures/",
+  "colourways_strip": "library/furniture/SOF/SOF-DST-CLS-200/SOF-DST-CLS-200_colourways.jpg"
+ },
+ "build_log": [
+  "   1.5s geometry ok dims=[2.0, 0.89, 0.8878] faces=67670 slots=['upholstery', 'wood', 'accent']",
+  "   1.6s seat height 0.44",
+  "   3.6s blend + full glb ok, textures=9",
+  "  19.5s plan svg ok",
+  "  19.8s ifc ok",
+  " 645.7s thumbnail ok",
+  " 663.0s web glb 0.52 MB, tex 512px q75, tris 100000, draco=True"
+ ],
+ "colourways": [
+  {
+   "material": "MAT-FAB-RED-066",
+   "name_en": "Linen-look upholstery fabric, red",
+   "name_ar": "قماش تنجيد بمظهر الكتان، أحمر",
+   "colour": null,
+   "image": "library/furniture/SOF/SOF-DST-CLS-200/colourways/SOF-DST-CLS-200_cw_MAT-FAB-RED-066.jpg"
+  },
+  {
+   "material": "MAT-FAB-YEL-066",
+   "name_en": "Linen-look upholstery fabric, sunflower yellow",
+   "name_ar": "قماش تنجيد بمظهر الكتان، أصفر عباد الشمس",
+   "colour": null,
+   "image": "library/furniture/SOF/SOF-DST-CLS-200/colourways/SOF-DST-CLS-200_cw_MAT-FAB-YEL-066.jpg"
+  },
+  {
+   "material": "MAT-FAB-CBT-066",
+   "name_en": "Linen-look upholstery fabric, cobalt blue",
+   "name_ar": "قماش تنجيد بمظهر الكتان، أزرق كوبالت",
+   "colour": "blue",
+   "image": "library/furniture/SOF/SOF-DST-CLS-200/colourways/SOF-DST-CLS-200_cw_MAT-FAB-CBT-066.jpg"
+  },
+  {
+   "material": "MAT-FAB-BLK-066",
+   "name_en": "Linen-look upholstery fabric, black",
+   "name_ar": "قماش تنجيد بمظهر الكتان، أسود",
+   "colour": null,
+   "image": "library/furniture/SOF/SOF-DST-CLS-200/colourways/SOF-DST-CLS-200_cw_MAT-FAB-BLK-066.jpg"
+  },
+  {
+   "material": "MAT-LEA-WHT-029",
+   "name_en": "Full-grain leather, white",
+   "name_ar": "جلد طبيعي فل جرين، أبيض",
+   "colour": null,
+   "image": "library/furniture/SOF/SOF-DST-CLS-200/colourways/SOF-DST-CLS-200_cw_MAT-LEA-WHT-029.jpg"
+  },
+  {
+   "material": "MAT-LEA-RED-029",
+   "name_en": "Full-grain leather, red",
+   "name_ar": "جلد طبيعي فل جرين، أحمر",
+   "colour": null,
+   "image": "library/furniture/SOF/SOF-DST-CLS-200/colourways/SOF-DST-CLS-200_cw_MAT-LEA-RED-029.jpg"
+  },
+  {
+   "material": "MAT-LEA-BLK-029",
+   "name_en": "Full-grain leather, black",
+   "name_ar": "جلد طبيعي كامل الحبيبات، أسود",
+   "colour": null,
+   "image": "library/furniture/SOF/SOF-DST-CLS-200/colourways/SOF-DST-CLS-200_cw_MAT-LEA-BLK-029.jpg"
+  },
+  {
+   "material": "MAT-FAB-FOG-066",
+   "name_en": "Linen-look fabric, light fog grey",
+   "name_ar": "قماش بمظهر الكتان، رمادي فاتح ضبابي",
+   "colour": null,
+   "image": "library/furniture/SOF/SOF-DST-CLS-200/colourways/SOF-DST-CLS-200_cw_MAT-FAB-FOG-066.jpg"
+  },
+  {
+   "material": "MAT-FAB-CHR-066",
+   "name_en": "Wool-look upholstery fabric, charcoal",
+   "name_ar": "قماش تنجيد بمظهر الصوف، لون فحمي",
+   "colour": null,
+   "image": "library/furniture/SOF/SOF-DST-CLS-200/colourways/SOF-DST-CLS-200_cw_MAT-FAB-CHR-066.jpg"
+  },
+  {
+   "material": "MAT-FAB-IND-066",
+   "name_en": "Linen-look upholstery fabric, indigo blue",
+   "name_ar": "قماش تنجيد بمظهر الكتان، نيلي",
+   "colour": null,
+   "image": "library/furniture/SOF/SOF-DST-CLS-200/colourways/SOF-DST-CLS-200_cw_MAT-FAB-IND-066.jpg"
+  }
+ ]
+}

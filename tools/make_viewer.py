@@ -50,6 +50,7 @@ table{border-collapse:collapse;width:100%;font-size:13px}td{padding:4px 6px;bord
 .mt{padding:0 28px 40px}.mt table{background:#fff;border:1px solid var(--line);border-radius:10px}
 a{color:var(--acc)}
 @media(max-width:860px){.box{grid-template-columns:1fr}model-viewer{height:360px}}
+.cw{display:grid;grid-template-columns:repeat(5,1fr);gap:6px;margin:6px 0 12px}.cw a{text-decoration:none;color:#555;font-size:10.5px;text-align:center}.cw img{width:100%;border-radius:6px;display:block}
 </style>
 </head>
 <body>
@@ -62,6 +63,7 @@ a{color:var(--acc)}
  <select id="ftype"><option value="">All types</option></select>
  <select id="froom"><option value="">All rooms</option></select>
  <select id="fstyle"><option value="">All styles</option></select>
+ <select id="fsite"><option value="">All site styles (101) / ستايلات الموقع</option></select>
  <select id="fcol"><option value="">All colours / كل الألوان</option></select>
  <label style="font-size:12.5px"><input type="checkbox" id="fopt"> incl. finish options</label>
  <select id="fstat"><option value="">All statuses</option><option>approved</option><option>needs_review</option><option>rejected</option></select>
@@ -73,6 +75,7 @@ a{color:var(--acc)}
 <script>
 const D = JSON.parse(document.getElementById('data').textContent);
 const $ = s => document.querySelector(s), esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const PUB = '__PUBLIC__';
 const fmt = n => n == null ? '–' : (+n).toFixed(2);
 $('#gen').textContent = 'Updated ' + D.generated + ' · ' + D.items.length + ' models';
 const cnt = s => D.items.filter(i => i.status === s).length;
@@ -80,14 +83,14 @@ $('#stats').innerHTML = [['Models', D.items.length], ['Approved', cnt('approved'
   .map(([k, v]) => `<div class="stat"><b>${v}</b>${k}</div>`).join('');
 const uniq = f => [...new Set(D.items.flatMap(f))].sort();
 const fill = (id, vals) => vals.forEach(v => $(id).insertAdjacentHTML('beforeend', `<option>${esc(v)}</option>`));
-fill('#fsec', uniq(i => [i.section])); fill('#ftype', uniq(i => [i.type])); fill('#froom', uniq(i => i.rooms)); fill('#fstyle', uniq(i => i.styles)); fill('#fcol', uniq(i => i.colour_options || []));
+fill('#fsec', uniq(i => [i.section])); fill('#ftype', uniq(i => [i.type])); fill('#froom', uniq(i => i.rooms)); fill('#fstyle', uniq(i => i.styles)); fill('#fcol', uniq(i => i.colour_options || [])); fill('#fsite', uniq(i => i.site_style ? [i.site_style] : []));
 function render() {
   const q = $('#q').value.trim().toLowerCase();
-  const f = { s: $('#fsec').value, t: $('#ftype').value, r: $('#froom').value, y: $('#fstyle').value, st: $('#fstat').value, c: $('#fcol').value, o: $('#fopt').checked };
+  const f = { s: $('#fsec').value, t: $('#ftype').value, r: $('#froom').value, y: $('#fstyle').value, ss: $('#fsite').value, st: $('#fstat').value, c: $('#fcol').value, o: $('#fopt').checked };
   const list = D.items.filter(i => (!f.s || i.section === f.s) && (!f.t || i.type === f.t) && (!f.r || i.rooms.includes(f.r))
-    && (!f.y || i.styles.includes(f.y)) && (!f.st || i.status === f.st)
+    && (!f.y || i.styles.includes(f.y)) && (!f.ss || i.site_style === f.ss) && (!f.st || i.status === f.st)
     && (!f.c || ((f.o ? i.colour_options : i.colours) || []).includes(f.c))
-    && (!q || [i.code, i.name_en, i.name_ar, i.type, i.form_family].join(' ').toLowerCase().includes(q)));
+    && (!q || [i.code, i.name_en, i.name_ar, i.type, i.form_family, i.site_style].join(' ').toLowerCase().includes(q)));
   $('#grid').innerHTML = list.map(i => `<div class="card" data-c="${esc(i.code)}">
     <img loading="lazy" src="${esc(i._thumb)}" alt="${esc(i.name_en)}">
     <div class="cb"><div class="code">${esc(i.code)} <span class="badge ${i.status}">${i.status.replace('_', ' ')}</span></div>
@@ -112,6 +115,7 @@ function open_(code) {
     <tr><td>Rooms</td><td class="chips">${i.rooms.map(r => `<span>${esc(r)}</span>`).join('')}</td></tr>
     <tr><td>Styles</td><td class="chips">${i.styles.map(r => `<span>${esc(r)}</span>`).join('')}</td></tr>
     <tr><td>Finish / الخامات</td><td>${Object.entries(i.finish || {}).map(([k, v]) => `<div><span style="display:inline-block;width:12px;height:12px;border-radius:3px;vertical-align:middle;background:${esc(v.colour_hex || '#ccc')}"></span> <b>${esc(k)}</b>: ${esc(v.name_en)} · ${esc(v.colour_family)} / ${esc(v.colour_ar)}</div>`).join('')}</td></tr>
+    ${i.site_style ? `<tr><td>Site style</td><td class="chips"><span>${esc(i.site_style)}</span> <span>${esc(i.site_family)}</span></td></tr>` : ''}
     <tr><td>Colour options</td><td class="chips">${(i.colour_options || []).map(r => `<span>${esc(r)}</span>`).join('')}</td></tr>
     <tr><td>Price</td><td>${Number(i.price_sar).toLocaleString()} SAR (${esc(i.price_tier)})${i.price_estimated ? ' — estimated' : ''}</td></tr>
     <tr><td>Source</td><td>${i.source_url ? `<a href="${esc(i.source_url)}" target="_blank">${esc(i.source)}</a>` : esc(i.source)}${i.author ? ' · ' + esc(i.author) : ''}</td></tr>
@@ -120,6 +124,7 @@ function open_(code) {
     <tr><td>QA</td><td>${i.qa_pass ? 'all checks passed' : 'FAILED: ' + i.qa_failed_checks.join(', ')}${(i.qa_review_flags || []).length ? '<br>⚠ ' + i.qa_review_flags.map(esc).join('<br>⚠ ') : ''}</td></tr>
    </table>
    <div class="note">${esc(i.photoreal_review)}</div>
+   ${(i.colourways || []).length ? `<b>Colourways / الألوان (${i.colourways.length})</b><div class="cw">${i.colourways.map(c => `<a href="${esc(PUB + c.image)}" target="_blank" title="${esc(c.name_en)} / ${esc(c.name_ar)}"><img loading="lazy" src="${esc(PUB + c.image)}"><span>${esc(c.material.replace('MAT-', ''))}<br>${esc(c.colour || '')}</span></a>`).join('')}</div>` : ''}
    <b>Recolourable parts → allowed materials</b><table>${parts}</table>
    <p><b>BoQ (EN)</b><br>${esc(i.spec_en)}</p><p class="ar"><b>جدول الكميات</b><br>${esc(i.spec_ar)}</p>
    <div class="plan"><img src="${esc(i._svg)}" alt="plan"><div class="sub" style="font-size:12px">Plan symbol, true scale (front at bottom)</div></div>
@@ -129,7 +134,7 @@ function open_(code) {
 }
 $('#modal').onclick = e => { if (e.target.id === 'modal') $('#modal').classList.remove('on'); };
 document.addEventListener('keydown', e => { if (e.key === 'Escape') $('#modal').classList.remove('on'); });
-['#q', '#fsec', '#ftype', '#froom', '#fstyle', '#fstat', '#fcol', '#fopt'].forEach(s => $(s).addEventListener('input', render));
+['#q', '#fsec', '#ftype', '#froom', '#fstyle', '#fsite', '#fstat', '#fcol', '#fopt'].forEach(s => $(s).addEventListener('input', render));
 $('#mats').innerHTML = '<table><tr><td><b>Code</b></td><td><b>Name</b></td><td><b>Colour</b></td><td><b>Repeat</b></td><td><b>Maps</b></td><td><b>Applies to</b></td><td><b>SAR/m²</b></td><td><b>Licence</b></td><td><b>Status</b></td></tr>' +
   D.materials.map(m => `<tr><td class="code">${esc(m.code)}</td><td>${esc(m.name_en)}<div class="ar">${esc(m.name_ar)}</div></td>
   <td><span style="display:inline-block;width:18px;height:18px;border-radius:4px;vertical-align:middle;background:${esc(m.base_colour_hex)}"></span> ${esc(m.base_colour_hex)}</td>
@@ -146,5 +151,5 @@ render();
 </html>
 """
 out = os.path.join(ROOT, "index.html")
-open(out, "w", encoding="utf-8").write(PAGE.replace("__DATA__", data))
+open(out, "w", encoding="utf-8").write(PAGE.replace("__PUBLIC__", PUBLIC).replace("__DATA__", data))
 print("wrote", out, len(items), "items", len(mats), "materials")

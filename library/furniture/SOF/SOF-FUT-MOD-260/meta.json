@@ -1,0 +1,124 @@
+{
+ "code": "SOF-FUT-MOD-260",
+ "dims_m": [
+  2.6,
+  1.01,
+  0.74
+ ],
+ "seat_height_m": 0.42,
+ "slots": [
+  "wood",
+  "upholstery"
+ ],
+ "full_tris": 65112,
+ "web_tris": 24000,
+ "web_bytes": 865164,
+ "web_tex_px": 512,
+ "web_draco": false,
+ "textures": [
+  "SOF-FUT-MOD-260_Boucle001_Color_2k.jpg",
+  "SOF-FUT-MOD-260_Boucle001_NormalGL_2k.jpg",
+  "SOF-FUT-MOD-260_Boucle001_Roughness_2k.jpg",
+  "SOF-FUT-MOD-260_GlossWhite001_Color_2k.jpg",
+  "SOF-FUT-MOD-260_GlossWhite001_NormalGL_2k.jpg",
+  "SOF-FUT-MOD-260_GlossWhite001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/sofa_kit.py, sofa)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/SOF/SOF-FUT-MOD-260/SOF-FUT-MOD-260.blend",
+  "glb": "library/furniture/SOF/SOF-FUT-MOD-260/SOF-FUT-MOD-260.glb",
+  "web_glb": "library/furniture/SOF/SOF-FUT-MOD-260/SOF-FUT-MOD-260_web.glb",
+  "plan_svg": "library/furniture/SOF/SOF-FUT-MOD-260/SOF-FUT-MOD-260_plan.svg",
+  "ifc": "library/furniture/SOF/SOF-FUT-MOD-260/SOF-FUT-MOD-260.ifc",
+  "thumb": "library/furniture/SOF/SOF-FUT-MOD-260/SOF-FUT-MOD-260_thumb.png",
+  "textures": "library/furniture/SOF/SOF-FUT-MOD-260/textures/",
+  "colourways_strip": "library/furniture/SOF/SOF-FUT-MOD-260/SOF-FUT-MOD-260_colourways.jpg"
+ },
+ "build_log": [
+  "   0.9s geometry ok dims=[2.6, 1.01, 0.74] faces=33916 slots=['wood', 'upholstery']",
+  "   1.0s seat height 0.42",
+  "   1.9s blend + full glb ok, textures=6",
+  "  14.8s plan svg ok",
+  "  16.2s ifc ok",
+  " 591.6s thumbnail ok",
+  " 595.5s web glb 0.87 MB, tex 512px q75, tris 24000, draco=False"
+ ],
+ "colourways": [
+  {
+   "material": "MAT-FAB-BCL-001",
+   "name_en": "Boucle upholstery fabric, ivory",
+   "name_ar": "قماش بوكليه للتنجيد، عاجي",
+   "colour": null,
+   "image": "library/furniture/SOF/SOF-FUT-MOD-260/colourways/SOF-FUT-MOD-260_cw_MAT-FAB-BCL-001.jpg"
+  },
+  {
+   "material": "MAT-BCL-GRY-001",
+   "name_en": "Boucle upholstery fabric, grey",
+   "name_ar": "قماش بوكليه، رمادي",
+   "colour": null,
+   "image": "library/furniture/SOF/SOF-FUT-MOD-260/colourways/SOF-FUT-MOD-260_cw_MAT-BCL-GRY-001.jpg"
+  },
+  {
+   "material": "MAT-LEA-WHT-029",
+   "name_en": "Full-grain leather, white",
+   "name_ar": "جلد طبيعي فل جرين، أبيض",
+   "colour": null,
+   "image": "library/furniture/SOF/SOF-FUT-MOD-260/colourways/SOF-FUT-MOD-260_cw_MAT-LEA-WHT-029.jpg"
+  },
+  {
+   "material": "MAT-LEA-GRY-029",
+   "name_en": "Full-grain leather, grey",
+   "name_ar": "جلد طبيعي فل جرين، رمادي",
+   "colour": null,
+   "image": "library/furniture/SOF/SOF-FUT-MOD-260/colourways/SOF-FUT-MOD-260_cw_MAT-LEA-GRY-029.jpg"
+  },
+  {
+   "material": "MAT-FAB-IVR-084",
+   "name_en": "Velvet-look microfibre upholstery, ivory",
+   "name_ar": "قماش تنجيد مايكروفايبر بمظهر المخمل، عاجي",
+   "colour": null,
+   "image": "library/furniture/SOF/SOF-FUT-MOD-260/colourways/SOF-FUT-MOD-260_cw_MAT-FAB-IVR-084.jpg"
+  },
+  {
+   "material": "MAT-FAB-GRY-084",
+   "name_en": "Velvet-look microfibre upholstery, grey",
+   "name_ar": "قماش تنجيد قطيفة مايكروفايبر، رمادي",
+   "colour": null,
+   "image": "library/furniture/SOF/SOF-FUT-MOD-260/colourways/SOF-FUT-MOD-260_cw_MAT-FAB-GRY-084.jpg"
+  },
+  {
+   "material": "MAT-FAB-SAP-084",
+   "name_en": "Velvet-look microfibre upholstery, sapphire blue",
+   "name_ar": "قماش تنجيد قطيفة مايكروفايبر، أزرق ياقوتي",
+   "colour": "blue",
+   "image": "library/furniture/SOF/SOF-FUT-MOD-260/colourways/SOF-FUT-MOD-260_cw_MAT-FAB-SAP-084.jpg"
+  },
+  {
+   "material": "MAT-FAB-TEA-084",
+   "name_en": "Velvet-look microfibre upholstery, teal",
+   "name_ar": "قماش تنجيد قطيفة مايكروفايبر، تيل",
+   "colour": null,
+   "image": "library/furniture/SOF/SOF-FUT-MOD-260/colourways/SOF-FUT-MOD-260_cw_MAT-FAB-TEA-084.jpg"
+  },
+  {
+   "material": "MAT-FAB-BLK-084",
+   "name_en": "Velvet-look microfibre upholstery, black",
+   "name_ar": "قماش تنجيد قطيفة مايكروفايبر، أسود",
+   "colour": null,
+   "image": "library/furniture/SOF/SOF-FUT-MOD-260/colourways/SOF-FUT-MOD-260_cw_MAT-FAB-BLK-084.jpg"
+  },
+  {
+   "material": "MAT-FAB-LIL-084",
+   "name_en": "Velvet-look microfibre upholstery, lilac",
+   "name_ar": "قماش تنجيد قطيفة مايكروفايبر، ليلكي",
+   "colour": "purple",
+   "image": "library/furniture/SOF/SOF-FUT-MOD-260/colourways/SOF-FUT-MOD-260_cw_MAT-FAB-LIL-084.jpg"
+  }
+ ]
+}

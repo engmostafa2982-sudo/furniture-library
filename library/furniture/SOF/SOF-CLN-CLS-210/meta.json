@@ -1,0 +1,134 @@
+{
+ "code": "SOF-CLN-CLS-210",
+ "dims_m": [
+  2.108,
+  0.9,
+  0.8978
+ ],
+ "seat_height_m": 0.45,
+ "slots": [
+  "wood",
+  "upholstery",
+  "cane",
+  "accent"
+ ],
+ "full_tris": 164736,
+ "web_tris": 11998,
+ "web_bytes": 968772,
+ "web_tex_px": 512,
+ "web_draco": true,
+ "textures": [
+  "SOF-CLN-CLS-210_CaneWebbing001_Color_2k.jpg",
+  "SOF-CLN-CLS-210_CaneWebbing001_NormalGL_2k.jpg",
+  "SOF-CLN-CLS-210_CaneWebbing001_Opacity_2k.jpg",
+  "SOF-CLN-CLS-210_CaneWebbing001_Roughness_2k.jpg",
+  "SOF-CLN-CLS-210_Fabric066Rust_Color_2k.jpg",
+  "SOF-CLN-CLS-210_Fabric066Rust_NormalGL_2k.jpg",
+  "SOF-CLN-CLS-210_Fabric066Rust_Roughness_2k.jpg",
+  "SOF-CLN-CLS-210_Fabric066_Color_2k.jpg",
+  "SOF-CLN-CLS-210_Fabric066_NormalGL_2k.jpg",
+  "SOF-CLN-CLS-210_Fabric066_Roughness_2k.jpg",
+  "SOF-CLN-CLS-210_Wood068Teak_Color_2k.jpg",
+  "SOF-CLN-CLS-210_Wood068Teak_NormalGL_2k.jpg",
+  "SOF-CLN-CLS-210_Wood068Teak_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/sofa_kit.py, sofa)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/SOF/SOF-CLN-CLS-210/SOF-CLN-CLS-210.blend",
+  "glb": "library/furniture/SOF/SOF-CLN-CLS-210/SOF-CLN-CLS-210.glb",
+  "web_glb": "library/furniture/SOF/SOF-CLN-CLS-210/SOF-CLN-CLS-210_web.glb",
+  "plan_svg": "library/furniture/SOF/SOF-CLN-CLS-210/SOF-CLN-CLS-210_plan.svg",
+  "ifc": "library/furniture/SOF/SOF-CLN-CLS-210/SOF-CLN-CLS-210.ifc",
+  "thumb": "library/furniture/SOF/SOF-CLN-CLS-210/SOF-CLN-CLS-210_thumb.png",
+  "textures": "library/furniture/SOF/SOF-CLN-CLS-210/textures/",
+  "colourways_strip": "library/furniture/SOF/SOF-CLN-CLS-210/SOF-CLN-CLS-210_colourways.jpg"
+ },
+ "build_log": [
+  "   2.3s geometry ok dims=[2.108, 0.9, 0.8978] faces=85688 slots=['wood', 'upholstery', 'cane', 'accent']",
+  "   2.3s seat height 0.45",
+  "full glb textures re-encoded JPEG q92 (18.6 MB)",
+  "   8.9s blend + full glb ok, textures=13",
+  "  24.0s plan svg ok",
+  "  24.3s ifc ok",
+  " 586.6s thumbnail ok",
+  " 632.2s web glb 0.97 MB, tex 512px q70, tris 11998, draco=True"
+ ],
+ "colourways": [
+  {
+   "material": "MAT-FAB-LIN-066",
+   "name_en": "Linen-look woven upholstery, natural beige",
+   "name_ar": "قماش تنجيد منسوج بمظهر الكتان، بيج طبيعي",
+   "colour": null,
+   "image": "library/furniture/SOF/SOF-CLN-CLS-210/colourways/SOF-CLN-CLS-210_cw_MAT-FAB-LIN-066.jpg"
+  },
+  {
+   "material": "MAT-FAB-OAT-066",
+   "name_en": "Linen-look upholstery fabric, warm oat",
+   "name_ar": "قماش تنجيد بمظهر الكتان، لون الشوفان الدافئ",
+   "colour": null,
+   "image": "library/furniture/SOF/SOF-CLN-CLS-210/colourways/SOF-CLN-CLS-210_cw_MAT-FAB-OAT-066.jpg"
+  },
+  {
+   "material": "MAT-FAB-CML-066",
+   "name_en": "Linen-look upholstery fabric, camel",
+   "name_ar": "قماش تنجيد بمظهر الكتان، لون الجمل",
+   "colour": null,
+   "image": "library/furniture/SOF/SOF-CLN-CLS-210/colourways/SOF-CLN-CLS-210_cw_MAT-FAB-CML-066.jpg"
+  },
+  {
+   "material": "MAT-FAB-SND-066",
+   "name_en": "Linen-look upholstery fabric, sand",
+   "name_ar": "قماش تنجيد بمظهر الكتان، رملي",
+   "colour": null,
+   "image": "library/furniture/SOF/SOF-CLN-CLS-210/colourways/SOF-CLN-CLS-210_cw_MAT-FAB-SND-066.jpg"
+  },
+  {
+   "material": "MAT-FAB-SGE-066",
+   "name_en": "Linen-look fabric, sage green",
+   "name_ar": "قماش بمظهر الكتان، أخضر مريمي",
+   "colour": null,
+   "image": "library/furniture/SOF/SOF-CLN-CLS-210/colourways/SOF-CLN-CLS-210_cw_MAT-FAB-SGE-066.jpg"
+  },
+  {
+   "material": "MAT-FAB-OLV-066",
+   "name_en": "Linen-look upholstery fabric, olive green",
+   "name_ar": "قماش تنجيد بمظهر الكتان، زيتوني",
+   "colour": null,
+   "image": "library/furniture/SOF/SOF-CLN-CLS-210/colourways/SOF-CLN-CLS-210_cw_MAT-FAB-OLV-066.jpg"
+  },
+  {
+   "material": "MAT-LEA-TAN-029",
+   "name_en": "Full-grain leather, tan",
+   "name_ar": "جلد طبيعي كامل الحبيبات، لون عسلي",
+   "colour": null,
+   "image": "library/furniture/SOF/SOF-CLN-CLS-210/colourways/SOF-CLN-CLS-210_cw_MAT-LEA-TAN-029.jpg"
+  },
+  {
+   "material": "MAT-LEA-SDL-029",
+   "name_en": "Full-grain leather, saddle brown",
+   "name_ar": "جلد طبيعي فل جرين، بني سرج",
+   "colour": "brown",
+   "image": "library/furniture/SOF/SOF-CLN-CLS-210/colourways/SOF-CLN-CLS-210_cw_MAT-LEA-SDL-029.jpg"
+  },
+  {
+   "material": "MAT-FAB-MOS-066",
+   "name_en": "Linen-look upholstery fabric, moss green",
+   "name_ar": "قماش تنجيد بمظهر الكتان، أخضر طحلبي",
+   "colour": null,
+   "image": "library/furniture/SOF/SOF-CLN-CLS-210/colourways/SOF-CLN-CLS-210_cw_MAT-FAB-MOS-066.jpg"
+  },
+  {
+   "material": "MAT-FAB-COC-066",
+   "name_en": "Linen-look upholstery fabric, cocoa brown",
+   "name_ar": "قماش تنجيد بمظهر الكتان، بني كاكاو",
+   "colour": "brown",
+   "image": "library/furniture/SOF/SOF-CLN-CLS-210/colourways/SOF-CLN-CLS-210_cw_MAT-FAB-COC-066.jpg"
+  }
+ ]
+}

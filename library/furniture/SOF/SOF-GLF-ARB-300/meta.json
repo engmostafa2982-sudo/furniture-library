@@ -1,0 +1,128 @@
+{
+ "code": "SOF-GLF-ARB-300",
+ "dims_m": [
+  3.0,
+  1.01,
+  0.8878
+ ],
+ "seat_height_m": 0.44,
+ "slots": [
+  "wood",
+  "upholstery",
+  "accent"
+ ],
+ "full_tris": 242400,
+ "web_tris": 24000,
+ "web_bytes": 980204,
+ "web_tex_px": 512,
+ "web_draco": false,
+ "textures": [
+  "SOF-GLF-ARB-300_Fabric084OldGold_Color_2k.jpg",
+  "SOF-GLF-ARB-300_Fabric084OldGold_NormalGL_2k.jpg",
+  "SOF-GLF-ARB-300_Fabric084OldGold_Roughness_2k.jpg",
+  "SOF-GLF-ARB-300_Fabric084Taupe_Color_2k.jpg",
+  "SOF-GLF-ARB-300_Fabric084Taupe_NormalGL_2k.jpg",
+  "SOF-GLF-ARB-300_Fabric084Taupe_Roughness_2k.jpg",
+  "SOF-GLF-ARB-300_Marble014_Color_2k.jpg",
+  "SOF-GLF-ARB-300_Marble014_NormalGL_2k.jpg",
+  "SOF-GLF-ARB-300_Marble014_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/sofa_kit.py, sofa)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/SOF/SOF-GLF-ARB-300/SOF-GLF-ARB-300.blend",
+  "glb": "library/furniture/SOF/SOF-GLF-ARB-300/SOF-GLF-ARB-300.glb",
+  "web_glb": "library/furniture/SOF/SOF-GLF-ARB-300/SOF-GLF-ARB-300_web.glb",
+  "plan_svg": "library/furniture/SOF/SOF-GLF-ARB-300/SOF-GLF-ARB-300_plan.svg",
+  "ifc": "library/furniture/SOF/SOF-GLF-ARB-300/SOF-GLF-ARB-300.ifc",
+  "thumb": "library/furniture/SOF/SOF-GLF-ARB-300/SOF-GLF-ARB-300_thumb.png",
+  "textures": "library/furniture/SOF/SOF-GLF-ARB-300/textures/",
+  "colourways_strip": "library/furniture/SOF/SOF-GLF-ARB-300/SOF-GLF-ARB-300_colourways.jpg"
+ },
+ "build_log": [
+  "   2.6s geometry ok dims=[3.0, 1.01, 0.8878] faces=126268 slots=['wood', 'upholstery', 'accent']",
+  "   2.7s seat height 0.44",
+  "   6.0s blend + full glb ok, textures=9",
+  "  30.3s plan svg ok",
+  "  31.3s ifc ok",
+  " 617.3s thumbnail ok",
+  " 654.7s web glb 0.98 MB, tex 512px q75, tris 24000, draco=False"
+ ],
+ "colourways": [
+  {
+   "material": "MAT-FAB-TAU-084",
+   "name_en": "Velvet-look microfibre upholstery, warm taupe",
+   "name_ar": "قماش تنجيد ميكروفايبر بمظهر المخمل، رمادي بني دافئ (توب)",
+   "colour": null,
+   "image": "library/furniture/SOF/SOF-GLF-ARB-300/colourways/SOF-GLF-ARB-300_cw_MAT-FAB-TAU-084.jpg"
+  },
+  {
+   "material": "MAT-FAB-CHP-084",
+   "name_en": "Velvet-look microfibre upholstery, champagne",
+   "name_ar": "قماش تنجيد ميكروفايبر بمظهر المخمل، شمباني",
+   "colour": null,
+   "image": "library/furniture/SOF/SOF-GLF-ARB-300/colourways/SOF-GLF-ARB-300_cw_MAT-FAB-CHP-084.jpg"
+  },
+  {
+   "material": "MAT-FAB-IVR-084",
+   "name_en": "Velvet-look microfibre upholstery, ivory",
+   "name_ar": "قماش تنجيد مايكروفايبر بمظهر المخمل، عاجي",
+   "colour": null,
+   "image": "library/furniture/SOF/SOF-GLF-ARB-300/colourways/SOF-GLF-ARB-300_cw_MAT-FAB-IVR-084.jpg"
+  },
+  {
+   "material": "MAT-FAB-GRY-084",
+   "name_en": "Velvet-look microfibre upholstery, grey",
+   "name_ar": "قماش تنجيد قطيفة مايكروفايبر، رمادي",
+   "colour": null,
+   "image": "library/furniture/SOF/SOF-GLF-ARB-300/colourways/SOF-GLF-ARB-300_cw_MAT-FAB-GRY-084.jpg"
+  },
+  {
+   "material": "MAT-FAB-OGD-084",
+   "name_en": "Velvet-look microfibre upholstery, old gold",
+   "name_ar": "قماش تنجيد قطيفة مايكروفايبر، دهبي قديم",
+   "colour": "yellow",
+   "image": "library/furniture/SOF/SOF-GLF-ARB-300/colourways/SOF-GLF-ARB-300_cw_MAT-FAB-OGD-084.jpg"
+  },
+  {
+   "material": "MAT-FAB-SAP-084",
+   "name_en": "Velvet-look microfibre upholstery, sapphire blue",
+   "name_ar": "قماش تنجيد قطيفة مايكروفايبر، أزرق ياقوتي",
+   "colour": "blue",
+   "image": "library/furniture/SOF/SOF-GLF-ARB-300/colourways/SOF-GLF-ARB-300_cw_MAT-FAB-SAP-084.jpg"
+  },
+  {
+   "material": "MAT-FAB-BTL-084",
+   "name_en": "Velvet-look microfibre upholstery, bottle green",
+   "name_ar": "قماش تنجيد قطيفة مايكروفايبر، أخضر زجاجي",
+   "colour": null,
+   "image": "library/furniture/SOF/SOF-GLF-ARB-300/colourways/SOF-GLF-ARB-300_cw_MAT-FAB-BTL-084.jpg"
+  },
+  {
+   "material": "MAT-FAB-CGN-084",
+   "name_en": "Velvet-look microfibre upholstery, cognac brown",
+   "name_ar": "قماش تنجيد قطيفة مايكروفايبر، بني كونياك",
+   "colour": null,
+   "image": "library/furniture/SOF/SOF-GLF-ARB-300/colourways/SOF-GLF-ARB-300_cw_MAT-FAB-CGN-084.jpg"
+  },
+  {
+   "material": "MAT-FAB-EMR-084",
+   "name_en": "Velvet-look microfibre upholstery, emerald",
+   "name_ar": "قماش تنجيد ميكروفايبر بمظهر المخمل، أخضر زمردي",
+   "colour": null,
+   "image": "library/furniture/SOF/SOF-GLF-ARB-300/colourways/SOF-GLF-ARB-300_cw_MAT-FAB-EMR-084.jpg"
+  },
+  {
+   "material": "MAT-FAB-BRG-084",
+   "name_en": "Velvet-look microfibre upholstery, burgundy",
+   "name_ar": "قماش تنجيد مخمل، عنابي",
+   "colour": null,
+   "image": "library/furniture/SOF/SOF-GLF-ARB-300/colourways/SOF-GLF-ARB-300_cw_MAT-FAB-BRG-084.jpg"
+  }
+ ]
+}

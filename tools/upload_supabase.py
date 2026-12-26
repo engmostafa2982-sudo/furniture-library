@@ -2,7 +2,7 @@
 Usage: SUPABASE_URL=... SUPABASE_KEY=... python3 -I tools/upload_supabase.py <asset-library root> <version> <manifest.json> [<batch spec.json>]
 With a batch spec, only that batch's item folders and reports/<version>/ scenes are uploaded (plus any
 material maps not yet in storage), so unreviewed work from another batch is never published.
-  library-web  (public):  *_web.glb, *_thumb.png, *_plan.svg
+  library-web  (public):  *_web.glb, *_thumb.png, *_plan.svg, colourway images (colourways/*.jpg, *_colourways.jpg)
   library-full (private): *.blend, full *.glb, *.ifc, meta.json, textures/*, material maps, room scenes
 Object keys equal the repo-relative paths, so catalogue `files` paths resolve in both buckets.
 Existing objects are skipped (reported as 'exists'), so re-running is safe. A changed file under an
@@ -25,7 +25,7 @@ def plan():
         for f in sorted(glob.glob(os.path.join(d, "**", "*"), recursive=True)):
             if os.path.isdir(f) or f.endswith(".blend1"): continue
             rel = os.path.relpath(f, root)
-            web = f.endswith(("_web.glb", "_thumb.png", "_plan.svg"))
+            web = f.endswith(("_web.glb", "_thumb.png", "_plan.svg", "_colourways.jpg")) or "/colourways/" in f
             out.append(("library-web" if web else "library-full", rel, f, code))
     mats = json.load(open(os.path.join(root, "catalogue", "materials_src.json")))
     for code, m in mats.items():

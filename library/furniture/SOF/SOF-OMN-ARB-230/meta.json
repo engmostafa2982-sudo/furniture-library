@@ -1,0 +1,129 @@
+{
+ "code": "SOF-OMN-ARB-230",
+ "dims_m": [
+  2.3,
+  0.9415,
+  0.82
+ ],
+ "seat_height_m": 0.44,
+ "slots": [
+  "wood",
+  "upholstery",
+  "metal"
+ ],
+ "full_tris": 97184,
+ "web_tris": 97184,
+ "web_bytes": 417844,
+ "web_tex_px": 512,
+ "web_draco": true,
+ "textures": [
+  "SOF-OMN-ARB-230_Fabric066Rust_Color_2k.jpg",
+  "SOF-OMN-ARB-230_Fabric066Rust_NormalGL_2k.jpg",
+  "SOF-OMN-ARB-230_Fabric066Rust_Roughness_2k.jpg",
+  "SOF-OMN-ARB-230_Metal007Aged_Color_2k.jpg",
+  "SOF-OMN-ARB-230_Metal007Aged_Metalness_2k.jpg",
+  "SOF-OMN-ARB-230_Metal007Aged_NormalGL_2k.jpg",
+  "SOF-OMN-ARB-230_Metal007Aged_Roughness_2k.jpg",
+  "SOF-OMN-ARB-230_Wood068Teak_Color_2k.jpg",
+  "SOF-OMN-ARB-230_Wood068Teak_NormalGL_2k.jpg",
+  "SOF-OMN-ARB-230_Wood068Teak_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/sofa_kit.py, sofa)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/SOF/SOF-OMN-ARB-230/SOF-OMN-ARB-230.blend",
+  "glb": "library/furniture/SOF/SOF-OMN-ARB-230/SOF-OMN-ARB-230.glb",
+  "web_glb": "library/furniture/SOF/SOF-OMN-ARB-230/SOF-OMN-ARB-230_web.glb",
+  "plan_svg": "library/furniture/SOF/SOF-OMN-ARB-230/SOF-OMN-ARB-230_plan.svg",
+  "ifc": "library/furniture/SOF/SOF-OMN-ARB-230/SOF-OMN-ARB-230.ifc",
+  "thumb": "library/furniture/SOF/SOF-OMN-ARB-230/SOF-OMN-ARB-230_thumb.png",
+  "textures": "library/furniture/SOF/SOF-OMN-ARB-230/textures/",
+  "colourways_strip": "library/furniture/SOF/SOF-OMN-ARB-230/SOF-OMN-ARB-230_colourways.jpg"
+ },
+ "build_log": [
+  "   5.9s geometry ok dims=[2.3, 0.9415, 0.82] faces=51264 slots=['wood', 'upholstery', 'metal']",
+  "   6.0s seat height 0.44",
+  "  12.1s blend + full glb ok, textures=10",
+  "  58.6s plan svg ok",
+  "  59.8s ifc ok",
+  " 600.2s thumbnail ok",
+  " 639.8s web glb 0.42 MB, tex 512px q75, tris 97184, draco=True"
+ ],
+ "colourways": [
+  {
+   "material": "MAT-FAB-RST-066",
+   "name_en": "Linen-look fabric, rust",
+   "name_ar": "قماش بمظهر الكتان، صدئي (قرميدي)",
+   "colour": null,
+   "image": "library/furniture/SOF/SOF-OMN-ARB-230/colourways/SOF-OMN-ARB-230_cw_MAT-FAB-RST-066.jpg"
+  },
+  {
+   "material": "MAT-FAB-TER-085",
+   "name_en": "Woven upholstery fabric, terracotta",
+   "name_ar": "قماش تنجيد منسوج، لون طيني",
+   "colour": null,
+   "image": "library/furniture/SOF/SOF-OMN-ARB-230/colourways/SOF-OMN-ARB-230_cw_MAT-FAB-TER-085.jpg"
+  },
+  {
+   "material": "MAT-FAB-OCH-066",
+   "name_en": "Linen-look upholstery fabric, ochre",
+   "name_ar": "قماش تنجيد بمظهر الكتان، أصفر أوكر",
+   "colour": null,
+   "image": "library/furniture/SOF/SOF-OMN-ARB-230/colourways/SOF-OMN-ARB-230_cw_MAT-FAB-OCH-066.jpg"
+  },
+  {
+   "material": "MAT-FAB-EMR-084",
+   "name_en": "Velvet-look microfibre upholstery, emerald",
+   "name_ar": "قماش تنجيد ميكروفايبر بمظهر المخمل، أخضر زمردي",
+   "colour": null,
+   "image": "library/furniture/SOF/SOF-OMN-ARB-230/colourways/SOF-OMN-ARB-230_cw_MAT-FAB-EMR-084.jpg"
+  },
+  {
+   "material": "MAT-FAB-BTL-084",
+   "name_en": "Velvet-look microfibre upholstery, bottle green",
+   "name_ar": "قماش تنجيد قطيفة مايكروفايبر، أخضر زجاجي",
+   "colour": null,
+   "image": "library/furniture/SOF/SOF-OMN-ARB-230/colourways/SOF-OMN-ARB-230_cw_MAT-FAB-BTL-084.jpg"
+  },
+  {
+   "material": "MAT-FAB-NVY-084",
+   "name_en": "Velvet-look microfibre upholstery, deep navy",
+   "name_ar": "قماش تنجيد ميكروفايبر بمظهر المخمل، كحلي غامق",
+   "colour": null,
+   "image": "library/furniture/SOF/SOF-OMN-ARB-230/colourways/SOF-OMN-ARB-230_cw_MAT-FAB-NVY-084.jpg"
+  },
+  {
+   "material": "MAT-FAB-CML-066",
+   "name_en": "Linen-look upholstery fabric, camel",
+   "name_ar": "قماش تنجيد بمظهر الكتان، لون الجمل",
+   "colour": null,
+   "image": "library/furniture/SOF/SOF-OMN-ARB-230/colourways/SOF-OMN-ARB-230_cw_MAT-FAB-CML-066.jpg"
+  },
+  {
+   "material": "MAT-FAB-OAT-066",
+   "name_en": "Linen-look upholstery fabric, warm oat",
+   "name_ar": "قماش تنجيد بمظهر الكتان، لون الشوفان الدافئ",
+   "colour": null,
+   "image": "library/furniture/SOF/SOF-OMN-ARB-230/colourways/SOF-OMN-ARB-230_cw_MAT-FAB-OAT-066.jpg"
+  },
+  {
+   "material": "MAT-LEA-TAN-029",
+   "name_en": "Full-grain leather, tan",
+   "name_ar": "جلد طبيعي كامل الحبيبات، لون عسلي",
+   "colour": null,
+   "image": "library/furniture/SOF/SOF-OMN-ARB-230/colourways/SOF-OMN-ARB-230_cw_MAT-LEA-TAN-029.jpg"
+  },
+  {
+   "material": "MAT-LEA-SDL-029",
+   "name_en": "Full-grain leather, saddle brown",
+   "name_ar": "جلد طبيعي فل جرين، بني سرج",
+   "colour": "brown",
+   "image": "library/furniture/SOF/SOF-OMN-ARB-230/colourways/SOF-OMN-ARB-230_cw_MAT-LEA-SDL-029.jpg"
+  }
+ ]
+}

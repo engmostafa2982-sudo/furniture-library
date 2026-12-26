@@ -17,12 +17,13 @@ NO_THUMB = "--no-thumb" in sys.argv
 batch = json.load(open(spec_path))
 S = next(i for i in batch["items"] if i["code"] == CODE)
 TYPE = CODE.split("-")[0]
-OUT = os.path.join(ROOT, "library", S["section"], TYPE, CODE)
+PILOT = os.environ.get("ASSET_OUT_ROOT")          # trial builds go outside the library
+OUT = os.path.join(PILOT or os.path.join(ROOT, "library"), S["section"], TYPE, CODE)
 TEX = os.path.join(OUT, "textures")
 # Codes are unique across the whole library: refuse to overwrite an item that
 # another spec file owns (a reused code would silently replace a published item).
 import glob as _glob
-for _f in _glob.glob(os.path.join(ROOT, "catalogue", "specs", "batch_*.json")):
+for _f in ([] if PILOT else _glob.glob(os.path.join(ROOT, "catalogue", "specs", "batch_*.json"))):
     if os.path.abspath(_f) == os.path.abspath(spec_path): continue
     if any(i["code"] == CODE for i in json.load(open(_f))["items"]):
         sys.exit(f"{CODE} already belongs to {os.path.basename(_f)}: choose a new code")
@@ -52,6 +53,9 @@ if src["kind"] == "procedural":
     mod_name, _, fn = src["builder"].partition(".")
     mod = __import__(mod_name)
     parts = getattr(mod, fn or "build")(**src["params"])
+    if src.get("cloth"):
+        import cloth
+        for _l in cloth.apply(parts, **src["cloth"]): step("cloth " + _l)
     vg_slots = set(src.get("vertical_grain", ["legs"]))
     for slot, objs in parts.items():
         mat = lib_material(S["default_materials"][slot], slot)

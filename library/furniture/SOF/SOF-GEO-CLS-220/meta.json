@@ -1,0 +1,129 @@
+{
+ "code": "SOF-GEO-CLS-220",
+ "dims_m": [
+  2.2,
+  0.9215,
+  0.86
+ ],
+ "seat_height_m": 0.46,
+ "slots": [
+  "upholstery",
+  "wood",
+  "metal"
+ ],
+ "full_tris": 96368,
+ "web_tris": 96368,
+ "web_bytes": 412280,
+ "web_tex_px": 512,
+ "web_draco": true,
+ "textures": [
+  "SOF-GEO-CLS-220_Leather029Oxblood_Color_2k.jpg",
+  "SOF-GEO-CLS-220_Leather029Oxblood_NormalGL_2k.jpg",
+  "SOF-GEO-CLS-220_Leather029Oxblood_Roughness_2k.jpg",
+  "SOF-GEO-CLS-220_Metal007Aged_Color_2k.jpg",
+  "SOF-GEO-CLS-220_Metal007Aged_Metalness_2k.jpg",
+  "SOF-GEO-CLS-220_Metal007Aged_NormalGL_2k.jpg",
+  "SOF-GEO-CLS-220_Metal007Aged_Roughness_2k.jpg",
+  "SOF-GEO-CLS-220_Wood066Mahogany_Color_2k.jpg",
+  "SOF-GEO-CLS-220_Wood066Mahogany_NormalGL_2k.jpg",
+  "SOF-GEO-CLS-220_Wood066Mahogany_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/sofa_kit.py, sofa)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/SOF/SOF-GEO-CLS-220/SOF-GEO-CLS-220.blend",
+  "glb": "library/furniture/SOF/SOF-GEO-CLS-220/SOF-GEO-CLS-220.glb",
+  "web_glb": "library/furniture/SOF/SOF-GEO-CLS-220/SOF-GEO-CLS-220_web.glb",
+  "plan_svg": "library/furniture/SOF/SOF-GEO-CLS-220/SOF-GEO-CLS-220_plan.svg",
+  "ifc": "library/furniture/SOF/SOF-GEO-CLS-220/SOF-GEO-CLS-220.ifc",
+  "thumb": "library/furniture/SOF/SOF-GEO-CLS-220/SOF-GEO-CLS-220_thumb.png",
+  "textures": "library/furniture/SOF/SOF-GEO-CLS-220/textures/",
+  "colourways_strip": "library/furniture/SOF/SOF-GEO-CLS-220/SOF-GEO-CLS-220_colourways.jpg"
+ },
+ "build_log": [
+  "   3.4s geometry ok dims=[2.2, 0.9215, 0.86] faces=50864 slots=['upholstery', 'wood', 'metal']",
+  "   3.4s seat height 0.46",
+  "   8.3s blend + full glb ok, textures=10",
+  "  40.2s plan svg ok",
+  "  40.8s ifc ok",
+  " 531.1s thumbnail ok",
+  " 543.2s web glb 0.41 MB, tex 512px q75, tris 96368, draco=True"
+ ],
+ "colourways": [
+  {
+   "material": "MAT-LEA-OXB-029",
+   "name_en": "Full-grain leather, oxblood",
+   "name_ar": "جلد طبيعي، أحمر دموي غامق (أوكسبلود)",
+   "colour": "red",
+   "image": "library/furniture/SOF/SOF-GEO-CLS-220/colourways/SOF-GEO-CLS-220_cw_MAT-LEA-OXB-029.jpg"
+  },
+  {
+   "material": "MAT-LEA-CHC-029",
+   "name_en": "Full-grain leather, chocolate brown",
+   "name_ar": "جلد طبيعي فل جرين، بني شوكولاتة",
+   "colour": null,
+   "image": "library/furniture/SOF/SOF-GEO-CLS-220/colourways/SOF-GEO-CLS-220_cw_MAT-LEA-CHC-029.jpg"
+  },
+  {
+   "material": "MAT-LEA-CAR-029",
+   "name_en": "Full-grain leather, caramel",
+   "name_ar": "جلد طبيعي فل جرين، كراميل",
+   "colour": null,
+   "image": "library/furniture/SOF/SOF-GEO-CLS-220/colourways/SOF-GEO-CLS-220_cw_MAT-LEA-CAR-029.jpg"
+  },
+  {
+   "material": "MAT-LEA-SDL-029",
+   "name_en": "Full-grain leather, saddle brown",
+   "name_ar": "جلد طبيعي فل جرين، بني سرج",
+   "colour": "brown",
+   "image": "library/furniture/SOF/SOF-GEO-CLS-220/colourways/SOF-GEO-CLS-220_cw_MAT-LEA-SDL-029.jpg"
+  },
+  {
+   "material": "MAT-FAB-BRG-084",
+   "name_en": "Velvet-look microfibre upholstery, burgundy",
+   "name_ar": "قماش تنجيد مخمل، عنابي",
+   "colour": null,
+   "image": "library/furniture/SOF/SOF-GEO-CLS-220/colourways/SOF-GEO-CLS-220_cw_MAT-FAB-BRG-084.jpg"
+  },
+  {
+   "material": "MAT-FAB-NVY-084",
+   "name_en": "Velvet-look microfibre upholstery, deep navy",
+   "name_ar": "قماش تنجيد ميكروفايبر بمظهر المخمل، كحلي غامق",
+   "colour": null,
+   "image": "library/furniture/SOF/SOF-GEO-CLS-220/colourways/SOF-GEO-CLS-220_cw_MAT-FAB-NVY-084.jpg"
+  },
+  {
+   "material": "MAT-FAB-BTL-084",
+   "name_en": "Velvet-look microfibre upholstery, bottle green",
+   "name_ar": "قماش تنجيد قطيفة مايكروفايبر، أخضر زجاجي",
+   "colour": null,
+   "image": "library/furniture/SOF/SOF-GEO-CLS-220/colourways/SOF-GEO-CLS-220_cw_MAT-FAB-BTL-084.jpg"
+  },
+  {
+   "material": "MAT-FAB-CGN-084",
+   "name_en": "Velvet-look microfibre upholstery, cognac brown",
+   "name_ar": "قماش تنجيد قطيفة مايكروفايبر، بني كونياك",
+   "colour": null,
+   "image": "library/furniture/SOF/SOF-GEO-CLS-220/colourways/SOF-GEO-CLS-220_cw_MAT-FAB-CGN-084.jpg"
+  },
+  {
+   "material": "MAT-FAB-TAU-084",
+   "name_en": "Velvet-look microfibre upholstery, warm taupe",
+   "name_ar": "قماش تنجيد ميكروفايبر بمظهر المخمل، رمادي بني دافئ (توب)",
+   "colour": null,
+   "image": "library/furniture/SOF/SOF-GEO-CLS-220/colourways/SOF-GEO-CLS-220_cw_MAT-FAB-TAU-084.jpg"
+  },
+  {
+   "material": "MAT-FAB-OGD-084",
+   "name_en": "Velvet-look microfibre upholstery, old gold",
+   "name_ar": "قماش تنجيد قطيفة مايكروفايبر، دهبي قديم",
+   "colour": "yellow",
+   "image": "library/furniture/SOF/SOF-GEO-CLS-220/colourways/SOF-GEO-CLS-220_cw_MAT-FAB-OGD-084.jpg"
+  }
+ ]
+}
