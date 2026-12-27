@@ -105,3 +105,5 @@ subprocess.run([sys.executable, "-I", os.path.join(ROOT, "tools", "make_style_gu
 subprocess.run([sys.executable, "-I", os.path.join(ROOT, "tools", "make_style_guide_html.py"), ROOT], check=True)
 subprocess.run([sys.executable, "-I", os.path.join(ROOT, "tools", "make_matrix.py"), ROOT], check=True)        # piece x style matrix
 subprocess.run([sys.executable, "-I", os.path.join(ROOT, "tools", "site_styles.py"), ROOT], check=True)        # site taxonomy: 28 groups / 101 styles
+subprocess.run([sys.executable, "-I", os.path.join(ROOT, "tools", "site_style_tags.py"), ROOT], check=True)   # every piece -> the site styles it fits (core) or serves with a finish change (works)
+subprocess.run([sys.executable, "-I", os.path.join(ROOT, "tools", "site_style_report.py"), ROOT], check=True)   # site_style_pieces.html + catalogue/SITE_STYLE_GAPS.md

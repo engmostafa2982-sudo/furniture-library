@@ -11,7 +11,12 @@ mats = json.load(open(os.path.join(ROOT, "catalogue", "materials.json")))
 for i in items:
     f = i["files"]
     i["_thumb"] = PUBLIC + f["thumb"]; i["_glb"] = PUBLIC + f["web_glb"]; i["_svg"] = PUBLIC + f["plan_svg"]
-data = json.dumps({"items": items, "materials": mats,
+TAX = json.load(open(os.path.join(ROOT, "catalogue", "site_taxonomy.json")))
+site = [[f["name_ar"] + " / " + f["name_en"], [[s["id"], s["name_ar"], s["name_en"],
+          sum(s["id"] in i.get("site_styles", {}).get("core", []) for i in items),
+          sum(s["id"] in i.get("site_styles", {}).get("works", []) for i in items)] for g in f["groups"] for s in g["styles"]]] for f in TAX["families"]]
+SN = {s[0]: s[1] for f in site for s in f[1]}
+data = json.dumps({"items": items, "materials": mats, "site": site, "sn": SN,
                    "generated": datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%d %H:%M UTC")},
                   ensure_ascii=False).replace("</", "<\\/")
 
@@ -54,7 +59,7 @@ a{color:var(--acc)}
 </style>
 </head>
 <body>
-<header><h1>Furniture Library Catalogue</h1><span class="sub" id="gen"></span> <a href="coverage.html" style="margin-inline-start:16px">Coverage &amp; batch plan / التغطية وترتيب الدفعات</a> <a href="style_guide.html" style="margin-inline-start:16px">Style guide / دليل الستايل</a> <a href="matrix.html" style="margin-inline-start:16px">Piece matrix / مصفوفة القطع</a> <a href="site_styles.html" style="margin-inline-start:16px">Site styles / ستايلات الموقع</a> <a href="site_matrix.html" style="margin-inline-start:16px">Site matrix / مصفوفة المجموعات</a></header>
+<header><h1>Furniture Library Catalogue</h1><span class="sub" id="gen"></span> <a href="coverage.html" style="margin-inline-start:16px">Coverage &amp; batch plan / التغطية وترتيب الدفعات</a> <a href="style_guide.html" style="margin-inline-start:16px">Style guide / دليل الستايل</a> <a href="matrix.html" style="margin-inline-start:16px">Piece matrix / مصفوفة القطع</a> <a href="site_styles.html" style="margin-inline-start:16px">Site styles / ستايلات الموقع</a> <a href="site_matrix.html" style="margin-inline-start:16px">Site matrix / مصفوفة المجموعات</a> <a href="site_style_pieces.html" style="margin-inline-start:16px">Pieces by site style / القطع حسب الـ101 ستايل</a></header>
 <div class="stats" id="stats"></div>
 <div class="tabs"><button class="tab on" data-t="items">Models</button><button class="tab" data-t="mats">Materials</button></div>
 <div class="bar" id="bar">
@@ -64,6 +69,7 @@ a{color:var(--acc)}
  <select id="froom"><option value="">All rooms</option></select>
  <select id="fstyle"><option value="">All styles</option></select>
  <select id="fsite"><option value="">All site styles (101) / ستايلات الموقع</option><option value="__all">★ The 101 style sofas only / الـ101 كنبة بس</option></select>
+ <label style="font-size:12.5px" title="Also show pieces that serve this style after a change of finish or fabric"><input type="checkbox" id="fswork"> + تنفع بتغيير التشطيب</label>
  <select id="fcol"><option value="">All colours / كل الألوان</option></select>
  <label style="font-size:12.5px"><input type="checkbox" id="fopt"> incl. finish options</label>
  <select id="fstat"><option value="">All statuses</option><option>approved</option><option>needs_review</option><option>rejected</option></select>
@@ -83,12 +89,12 @@ $('#stats').innerHTML = [['Models', D.items.length], ['Approved', cnt('approved'
   .map(([k, v]) => `<div class="stat"><b>${v}</b>${k}</div>`).join('');
 const uniq = f => [...new Set(D.items.flatMap(f))].sort();
 const fill = (id, vals) => vals.forEach(v => $(id).insertAdjacentHTML('beforeend', `<option>${esc(v)}</option>`));
-fill('#fsec', uniq(i => [i.section])); fill('#ftype', uniq(i => [i.type])); fill('#froom', uniq(i => i.rooms)); fill('#fstyle', uniq(i => i.styles)); fill('#fcol', uniq(i => i.colour_options || [])); fill('#fsite', uniq(i => i.site_style ? [i.site_style] : []));
+fill('#fsec', uniq(i => [i.section])); fill('#ftype', uniq(i => [i.type])); fill('#froom', uniq(i => i.rooms)); fill('#fstyle', uniq(i => i.styles)); fill('#fcol', uniq(i => i.colour_options || [])); D.site.forEach(([fam, sts]) => $('#fsite').insertAdjacentHTML('beforeend', `<optgroup label="${esc(fam)}">` + sts.map(([id, ar, en, n, w]) => `<option value="${esc(id)}">${esc(ar)} · ${esc(en)} (${n} + ${w})</option>`).join('') + '</optgroup>'));
 function render() {
   const q = $('#q').value.trim().toLowerCase();
-  const f = { s: $('#fsec').value, t: $('#ftype').value, r: $('#froom').value, y: $('#fstyle').value, ss: $('#fsite').value, st: $('#fstat').value, c: $('#fcol').value, o: $('#fopt').checked };
+  const f = { s: $('#fsec').value, t: $('#ftype').value, r: $('#froom').value, y: $('#fstyle').value, ss: $('#fsite').value, sw: $('#fswork').checked, st: $('#fstat').value, c: $('#fcol').value, o: $('#fopt').checked };
   const list = D.items.filter(i => (!f.s || i.section === f.s) && (!f.t || i.type === f.t) && (!f.r || i.rooms.includes(f.r))
-    && (!f.y || i.styles.includes(f.y)) && (!f.ss || (f.ss === '__all' ? !!i.site_style : i.site_style === f.ss)) && (!f.st || i.status === f.st)
+    && (!f.y || i.styles.includes(f.y)) && (!f.ss || (f.ss === '__all' ? !!i.site_style : ((i.site_styles || {}).core || []).includes(f.ss) || (f.sw && ((i.site_styles || {}).works || []).includes(f.ss)))) && (!f.st || i.status === f.st)
     && (!f.c || ((f.o ? i.colour_options : i.colours) || []).includes(f.c))
     && (!q || [i.code, i.name_en, i.name_ar, i.type, i.form_family, i.site_style].join(' ').toLowerCase().includes(q)));
   $('#grid').innerHTML = list.map(i => `<div class="card" data-c="${esc(i.code)}">
@@ -115,6 +121,7 @@ function open_(code) {
     <tr><td>Rooms</td><td class="chips">${i.rooms.map(r => `<span>${esc(r)}</span>`).join('')}</td></tr>
     <tr><td>Styles</td><td class="chips">${i.styles.map(r => `<span>${esc(r)}</span>`).join('')}</td></tr>
     <tr><td>Finish / الخامات</td><td>${Object.entries(i.finish || {}).map(([k, v]) => `<div><span style="display:inline-block;width:12px;height:12px;border-radius:3px;vertical-align:middle;background:${esc(v.colour_hex || '#ccc')}"></span> <b>${esc(k)}</b>: ${esc(v.name_en)} · ${esc(v.colour_family)} / ${esc(v.colour_ar)}</div>`).join('')}</td></tr>
+    <tr><td>Site styles / ستايلات الموقع</td><td class="chips">${((i.site_styles || {}).core || []).map(r => `<span title="${esc(r)}">${esc(D.sn[r] || r)}</span>`).join('') || '–'}${((i.site_styles || {}).works || []).length ? `<div style="margin-top:4px;color:#888;font-size:12px">تنفع بتغيير التشطيب: ${((i.site_styles || {}).works || []).map(r => esc(D.sn[r] || r)).join('، ')}</div>` : ''}</td></tr>
     ${i.site_style ? `<tr><td>Site style</td><td class="chips"><span>${esc(i.site_style)}</span> <span>${esc(i.site_family)}</span></td></tr>` : ''}
     <tr><td>Colour options</td><td class="chips">${(i.colour_options || []).map(r => `<span>${esc(r)}</span>`).join('')}</td></tr>
     <tr><td>Price</td><td>${Number(i.price_sar).toLocaleString()} SAR (${esc(i.price_tier)})${i.price_estimated ? ' — estimated' : ''}</td></tr>
@@ -134,7 +141,7 @@ function open_(code) {
 }
 $('#modal').onclick = e => { if (e.target.id === 'modal') $('#modal').classList.remove('on'); };
 document.addEventListener('keydown', e => { if (e.key === 'Escape') $('#modal').classList.remove('on'); });
-['#q', '#fsec', '#ftype', '#froom', '#fstyle', '#fsite', '#fstat', '#fcol', '#fopt'].forEach(s => $(s).addEventListener('input', render));
+['#q', '#fsec', '#ftype', '#froom', '#fstyle', '#fsite', '#fswork', '#fstat', '#fcol', '#fopt'].forEach(s => $(s).addEventListener('input', render));
 $('#mats').innerHTML = '<table><tr><td><b>Code</b></td><td><b>Name</b></td><td><b>Colour</b></td><td><b>Repeat</b></td><td><b>Maps</b></td><td><b>Applies to</b></td><td><b>SAR/m²</b></td><td><b>Licence</b></td><td><b>Status</b></td></tr>' +
   D.materials.map(m => `<tr><td class="code">${esc(m.code)}</td><td>${esc(m.name_en)}<div class="ar">${esc(m.name_ar)}</div></td>
   <td><span style="display:inline-block;width:18px;height:18px;border-radius:4px;vertical-align:middle;background:${esc(m.base_colour_hex)}"></span> ${esc(m.base_colour_hex)}</td>
