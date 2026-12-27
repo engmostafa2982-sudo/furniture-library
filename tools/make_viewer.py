@@ -12,10 +12,14 @@ for i in items:
     f = i["files"]
     i["_thumb"] = PUBLIC + f["thumb"]; i["_glb"] = PUBLIC + f["web_glb"]; i["_svg"] = PUBLIC + f["plan_svg"]
 TAX = json.load(open(os.path.join(ROOT, "catalogue", "site_taxonomy.json")))
-site = [[f["name_ar"] + " / " + f["name_en"], [[s["id"], s["name_ar"], s["name_en"],
-          sum(s["id"] in i.get("site_styles", {}).get("core", []) for i in items),
-          sum(s["id"] in i.get("site_styles", {}).get("works", []) for i in items)] for g in f["groups"] for s in g["styles"]]] for f in TAX["families"]]
-SN = {s[0]: s[1] for f in site for s in f[1]}
+# family -> group -> style tree for the cascading filter; counts are core pieces (and 'works' pieces)
+def _n(ids, k): return sum(bool(set(ids) & set(i.get("site_styles", {}).get(k, []))) for i in items)
+site = [{"id": f["id"], "ar": f["name_ar"], "en": f["name_en"],
+         "n": _n([s["id"] for g in f["groups"] for s in g["styles"]], "core"),
+         "groups": [{"id": g["id"], "ar": g["name_ar"], "en": g["name_en"], "n": _n([s["id"] for s in g["styles"]], "core"),
+                     "styles": [{"id": s["id"], "ar": s["name_ar"], "en": s["name_en"], "n": _n([s["id"]], "core"), "w": _n([s["id"]], "works")}
+                                for s in g["styles"]]} for g in f["groups"]]} for f in TAX["families"]]
+SN = {s["id"]: s["ar"] for f in site for g in f["groups"] for s in g["styles"]}
 data = json.dumps({"items": items, "materials": mats, "site": site, "sn": SN,
                    "generated": datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%d %H:%M UTC")},
                   ensure_ascii=False).replace("</", "<\\/")
@@ -68,7 +72,9 @@ a{color:var(--acc)}
  <select id="ftype"><option value="">All types</option></select>
  <select id="froom"><option value="">All rooms</option></select>
  <select id="fstyle"><option value="">All styles</option></select>
- <select id="fsite"><option value="">All site styles (101) / ستايلات الموقع</option><option value="__all">★ The 101 style sofas only / الـ101 كنبة بس</option></select>
+ <select id="ffam"><option value="">ستايل أساسي (8) / Style family</option><option value="__all">★ الـ101 كنبة بس / The 101 style sofas</option></select>
+ <select id="fgrp" disabled><option value="">فرعي / Sub-style</option></select>
+ <select id="fsite" disabled><option value="">فرعي من الفرعي / Style</option></select>
  <label style="font-size:12.5px" title="Also show pieces that serve this style after a change of finish or fabric"><input type="checkbox" id="fswork"> + تنفع بتغيير التشطيب</label>
  <select id="fcol"><option value="">All colours / كل الألوان</option></select>
  <label style="font-size:12.5px"><input type="checkbox" id="fopt"> incl. finish options</label>
@@ -89,12 +95,28 @@ $('#stats').innerHTML = [['Models', D.items.length], ['Approved', cnt('approved'
   .map(([k, v]) => `<div class="stat"><b>${v}</b>${k}</div>`).join('');
 const uniq = f => [...new Set(D.items.flatMap(f))].sort();
 const fill = (id, vals) => vals.forEach(v => $(id).insertAdjacentHTML('beforeend', `<option>${esc(v)}</option>`));
-fill('#fsec', uniq(i => [i.section])); fill('#ftype', uniq(i => [i.type])); fill('#froom', uniq(i => i.rooms)); fill('#fstyle', uniq(i => i.styles)); fill('#fcol', uniq(i => i.colour_options || [])); D.site.forEach(([fam, sts]) => $('#fsite').insertAdjacentHTML('beforeend', `<optgroup label="${esc(fam)}">` + sts.map(([id, ar, en, n, w]) => `<option value="${esc(id)}">${esc(ar)} · ${esc(en)} (${n} + ${w})</option>`).join('') + '</optgroup>'));
+fill('#fsec', uniq(i => [i.section])); fill('#ftype', uniq(i => [i.type])); fill('#froom', uniq(i => i.rooms)); fill('#fstyle', uniq(i => i.styles)); fill('#fcol', uniq(i => i.colour_options || [])); D.site.forEach(x => $('#ffam').insertAdjacentHTML('beforeend', `<option value="${esc(x.id)}">${esc(x.ar)} · ${esc(x.en)} (${x.n})</option>`));
+const FAM = id => D.site.find(x => x.id === id), GRP = (fa, id) => (fa ? fa.groups : []).find(g => g.id === id);
+function siteSet() {        // style ids selected by the three cascading filters (null = no site-style filter)
+  const fa = FAM($('#ffam').value); if (!fa) return null;
+  const g = GRP(fa, $('#fgrp').value); if (!g) return fa.groups.flatMap(x => x.styles.map(s => s.id));
+  return $('#fsite').value ? [$('#fsite').value] : g.styles.map(s => s.id);
+}
+$('#ffam').addEventListener('input', () => {
+  const fa = FAM($('#ffam').value);
+  $('#fgrp').innerHTML = '<option value="">كل الفرعي / All sub-styles</option>' + (fa ? fa.groups.map(g => `<option value="${esc(g.id)}">${esc(g.ar)} · ${esc(g.en)} (${g.n})</option>`).join('') : '');
+  $('#fgrp').disabled = !fa; $('#fsite').innerHTML = '<option value="">فرعي من الفرعي / Style</option>'; $('#fsite').disabled = true;
+});
+$('#fgrp').addEventListener('input', () => {
+  const g = GRP(FAM($('#ffam').value), $('#fgrp').value);
+  $('#fsite').innerHTML = '<option value="">كل الستايلات / All styles</option>' + (g ? g.styles.map(s => `<option value="${esc(s.id)}">${esc(s.ar)} · ${esc(s.en)} (${s.n} + ${s.w})</option>`).join('') : '');
+  $('#fsite').disabled = !g;
+});
 function render() {
   const q = $('#q').value.trim().toLowerCase();
-  const f = { s: $('#fsec').value, t: $('#ftype').value, r: $('#froom').value, y: $('#fstyle').value, ss: $('#fsite').value, sw: $('#fswork').checked, st: $('#fstat').value, c: $('#fcol').value, o: $('#fopt').checked };
+  const f = { s: $('#fsec').value, t: $('#ftype').value, r: $('#froom').value, y: $('#fstyle').value, ss: siteSet(), sofas: $('#ffam').value === '__all', sw: $('#fswork').checked, st: $('#fstat').value, c: $('#fcol').value, o: $('#fopt').checked };
   const list = D.items.filter(i => (!f.s || i.section === f.s) && (!f.t || i.type === f.t) && (!f.r || i.rooms.includes(f.r))
-    && (!f.y || i.styles.includes(f.y)) && (!f.ss || (f.ss === '__all' ? !!i.site_style : ((i.site_styles || {}).core || []).includes(f.ss) || (f.sw && ((i.site_styles || {}).works || []).includes(f.ss)))) && (!f.st || i.status === f.st)
+    && (!f.y || i.styles.includes(f.y)) && (!f.sofas || !!i.site_style) && (!f.ss || f.ss.some(x => ((i.site_styles || {}).core || []).includes(x) || (f.sw && ((i.site_styles || {}).works || []).includes(x)))) && (!f.st || i.status === f.st)
     && (!f.c || ((f.o ? i.colour_options : i.colours) || []).includes(f.c))
     && (!q || [i.code, i.name_en, i.name_ar, i.type, i.form_family, i.site_style].join(' ').toLowerCase().includes(q)));
   $('#grid').innerHTML = list.map(i => `<div class="card" data-c="${esc(i.code)}">
@@ -141,7 +163,7 @@ function open_(code) {
 }
 $('#modal').onclick = e => { if (e.target.id === 'modal') $('#modal').classList.remove('on'); };
 document.addEventListener('keydown', e => { if (e.key === 'Escape') $('#modal').classList.remove('on'); });
-['#q', '#fsec', '#ftype', '#froom', '#fstyle', '#fsite', '#fswork', '#fstat', '#fcol', '#fopt'].forEach(s => $(s).addEventListener('input', render));
+['#q', '#fsec', '#ftype', '#froom', '#fstyle', '#ffam', '#fgrp', '#fsite', '#fswork', '#fstat', '#fcol', '#fopt'].forEach(s => $(s).addEventListener('input', render));
 $('#mats').innerHTML = '<table><tr><td><b>Code</b></td><td><b>Name</b></td><td><b>Colour</b></td><td><b>Repeat</b></td><td><b>Maps</b></td><td><b>Applies to</b></td><td><b>SAR/m²</b></td><td><b>Licence</b></td><td><b>Status</b></td></tr>' +
   D.materials.map(m => `<tr><td class="code">${esc(m.code)}</td><td>${esc(m.name_en)}<div class="ar">${esc(m.name_ar)}</div></td>
   <td><span style="display:inline-block;width:18px;height:18px;border-radius:4px;vertical-align:middle;background:${esc(m.base_colour_hex)}"></span> ${esc(m.base_colour_hex)}</td>
