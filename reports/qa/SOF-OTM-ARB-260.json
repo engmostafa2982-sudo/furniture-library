@@ -24,7 +24,7 @@
   {
    "check": "dims_match_catalogue",
    "pass": true,
-   "detail": "[2.628 0.986 0.848] vs [2.628 0.986 0.848]"
+   "detail": "[2.628  0.9867 0.848 ] vs [2.628  0.9867 0.848 ]"
   },
   {
    "check": "origin_footprint_centre_on_floor",
@@ -44,7 +44,7 @@
   {
    "check": "normals_consistent",
    "pass": true,
-   "detail": "0.38% of sampled faces point into the solid (15/4000)"
+   "detail": "0.50% of sampled faces point into the solid (20/4000)"
   },
   {
    "check": "no_duplicate_faces",
@@ -94,17 +94,17 @@
   {
    "check": "glb_import_matches_blend",
    "pass": true,
-   "detail": "slots=['SOF-OTM-ARB-260__accent', 'SOF-OTM-ARB-260__upholstery', 'SOF-OTM-ARB-260__wood'] bbox=[-1.314 -0.493  0.   ]..[1.314 0.493 0.848]"
+   "detail": "slots=['SOF-OTM-ARB-260__accent', 'SOF-OTM-ARB-260__upholstery', 'SOF-OTM-ARB-260__wood'] bbox=[-1.314  -0.4933  0.    ]..[1.314  0.4933 0.848 ]"
   },
   {
    "check": "gltf_round_trip",
    "pass": true,
-   "detail": "tris 202084->202084, slots equal=True"
+   "detail": "tris 202468->202468, slots equal=True"
   },
   {
    "check": "web_glb_under_1MB",
    "pass": true,
-   "detail": "0.454 MB"
+   "detail": "0.595 MB"
   },
   {
    "check": "web_same_name_slots",
@@ -114,17 +114,17 @@
   {
    "check": "web_same_silhouette_origin",
    "pass": true,
-   "detail": "bbox diff max 0.0 mm, tris 100000"
+   "detail": "bbox diff max 0.1 mm, tris 100000"
   },
   {
    "check": "plan_svg_true_scale",
    "pass": true,
-   "detail": "2668.0x1026.0 mm incl. 20 mm margin"
+   "detail": "2668.0x1026.7 mm incl. 20 mm margin"
   },
   {
    "check": "ifc_valid",
    "pass": true,
-   "detail": "dims [2.628 0.986 0.848]"
+   "detail": "dims [2.628 0.987 0.848]"
   },
   {
    "check": "thumbnail",
@@ -141,7 +141,7 @@
  "review_flags": [],
  "web_draco": true,
  "pass": true,
- "web_bytes": 453508,
- "tris_full": 202084,
+ "web_bytes": 595036,
+ "tris_full": 202468,
  "tris_web": 100000
 }

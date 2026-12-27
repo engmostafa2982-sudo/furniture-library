@@ -11,14 +11,14 @@
   "upholstery"
  ],
  "full_tris": 65528,
- "web_tris": 24000,
- "web_bytes": 881168,
- "web_tex_px": 512,
- "web_draco": false,
+ "web_tris": 65528,
+ "web_bytes": 866380,
+ "web_tex_px": 1024,
+ "web_draco": true,
  "textures": [
-  "SOF-BRT-MOD-240_ConcreteCast001_Color_2k.jpg",
-  "SOF-BRT-MOD-240_ConcreteCast001_NormalGL_2k.jpg",
-  "SOF-BRT-MOD-240_ConcreteCast001_Roughness_2k.jpg",
+  "SOF-BRT-MOD-240_ConcreteBoard001_Color_2k.jpg",
+  "SOF-BRT-MOD-240_ConcreteBoard001_NormalGL_2k.jpg",
+  "SOF-BRT-MOD-240_ConcreteBoard001_Roughness_2k.jpg",
   "SOF-BRT-MOD-240_Fabric066Charcoal_Color_2k.jpg",
   "SOF-BRT-MOD-240_Fabric066Charcoal_NormalGL_2k.jpg",
   "SOF-BRT-MOD-240_Fabric066Charcoal_Roughness_2k.jpg"
@@ -41,13 +41,13 @@
   "colourways_strip": "library/furniture/SOF/SOF-BRT-MOD-240/SOF-BRT-MOD-240_colourways.jpg"
  },
  "build_log": [
-  "   1.3s geometry ok dims=[2.4, 0.99, 0.7] faces=34064 slots=['wood', 'upholstery']",
-  "   1.3s seat height 0.42",
-  "   3.7s blend + full glb ok, textures=6",
-  "  16.9s plan svg ok",
-  "  17.2s ifc ok",
-  " 455.3s thumbnail ok",
-  " 471.9s web glb 0.88 MB, tex 512px q75, tris 24000, draco=False"
+  "   0.8s geometry ok dims=[2.4, 0.99, 0.7] faces=34064 slots=['wood', 'upholstery']",
+  "   0.8s seat height 0.42",
+  "   2.0s blend + full glb ok, textures=6",
+  "  11.6s plan svg ok",
+  "  12.2s ifc ok",
+  " 297.8s thumbnail ok",
+  " 301.1s web glb 0.87 MB, tex 1024px q80, tris 65528, draco=True"
  ],
  "colourways": [
   {

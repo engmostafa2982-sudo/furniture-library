@@ -1,29 +1,28 @@
 {
  "code": "SOF-GTH-BLD-220",
  "dims_m": [
-  2.2509,
-  0.947,
-  1.04
+  2.2,
+  0.9315,
+  1.0694
  ],
  "seat_height_m": 0.46,
  "slots": [
   "upholstery",
   "wood",
-  "metal",
-  "accent"
+  "metal"
  ],
- "full_tris": 104316,
- "web_tris": 100000,
- "web_bytes": 986032,
- "web_tex_px": 1024,
+ "full_tris": 85540,
+ "web_tris": 85540,
+ "web_bytes": 371608,
+ "web_tex_px": 512,
  "web_draco": true,
  "textures": [
   "SOF-GTH-BLD-220_BronzeBrushed001_Color_2k.jpg",
   "SOF-GTH-BLD-220_BronzeBrushed001_NormalGL_2k.jpg",
   "SOF-GTH-BLD-220_BronzeBrushed001_Roughness_2k.jpg",
-  "SOF-GTH-BLD-220_Fabric084Black_Color_2k.jpg",
-  "SOF-GTH-BLD-220_Fabric084Black_NormalGL_2k.jpg",
-  "SOF-GTH-BLD-220_Fabric084Black_Roughness_2k.jpg",
+  "SOF-GTH-BLD-220_Fabric084Burgundy_Color_2k.jpg",
+  "SOF-GTH-BLD-220_Fabric084Burgundy_NormalGL_2k.jpg",
+  "SOF-GTH-BLD-220_Fabric084Burgundy_Roughness_2k.jpg",
   "SOF-GTH-BLD-220_GlossBlack001_Color_2k.jpg",
   "SOF-GTH-BLD-220_GlossBlack001_NormalGL_2k.jpg",
   "SOF-GTH-BLD-220_GlossBlack001_Roughness_2k.jpg"
@@ -46,22 +45,15 @@
   "colourways_strip": "library/furniture/SOF/SOF-GTH-BLD-220/SOF-GTH-BLD-220_colourways.jpg"
  },
  "build_log": [
-  "   1.5s geometry ok dims=[2.2509, 0.947, 1.04] faces=54820 slots=['upholstery', 'wood', 'metal', 'accent']",
-  "   1.5s seat height 0.46",
-  "   2.8s blend + full glb ok, textures=9",
-  " 647.8s plan svg ok",
-  " 648.2s ifc ok",
-  " 947.0s thumbnail ok",
-  " 953.1s web glb 0.99 MB, tex 1024px q80, tris 100000, draco=True"
+  "   1.6s geometry ok dims=[2.2, 0.9315, 1.0694] faces=45690 slots=['upholstery', 'wood', 'metal']",
+  "   1.6s seat height 0.46",
+  "   2.5s blend + full glb ok, textures=9",
+  "  14.8s plan svg ok",
+  "  15.1s ifc ok",
+  " 193.1s thumbnail ok",
+  " 197.1s web glb 0.37 MB, tex 512px q75, tris 85540, draco=True"
  ],
  "colourways": [
-  {
-   "material": "MAT-FAB-BLK-084",
-   "name_en": "Velvet-look microfibre upholstery, black",
-   "name_ar": "قماش تنجيد قطيفة مايكروفايبر، أسود",
-   "colour": null,
-   "image": "library/furniture/SOF/SOF-GTH-BLD-220/colourways/SOF-GTH-BLD-220_cw_MAT-FAB-BLK-084.jpg"
-  },
   {
    "material": "MAT-FAB-BRG-084",
    "name_en": "Velvet-look microfibre upholstery, burgundy",
@@ -91,11 +83,11 @@
    "image": "library/furniture/SOF/SOF-GTH-BLD-220/colourways/SOF-GTH-BLD-220_cw_MAT-FAB-SAP-084.jpg"
   },
   {
-   "material": "MAT-LEA-BLK-029",
-   "name_en": "Full-grain leather, black",
-   "name_ar": "جلد طبيعي كامل الحبيبات، أسود",
+   "material": "MAT-FAB-BLK-084",
+   "name_en": "Velvet-look microfibre upholstery, black",
+   "name_ar": "قماش تنجيد قطيفة مايكروفايبر، أسود",
    "colour": null,
-   "image": "library/furniture/SOF/SOF-GTH-BLD-220/colourways/SOF-GTH-BLD-220_cw_MAT-LEA-BLK-029.jpg"
+   "image": "library/furniture/SOF/SOF-GTH-BLD-220/colourways/SOF-GTH-BLD-220_cw_MAT-FAB-BLK-084.jpg"
   },
   {
    "material": "MAT-LEA-OXB-029",
@@ -103,6 +95,13 @@
    "name_ar": "جلد طبيعي، أحمر دموي غامق (أوكسبلود)",
    "colour": "red",
    "image": "library/furniture/SOF/SOF-GTH-BLD-220/colourways/SOF-GTH-BLD-220_cw_MAT-LEA-OXB-029.jpg"
+  },
+  {
+   "material": "MAT-LEA-BLK-029",
+   "name_en": "Full-grain leather, black",
+   "name_ar": "جلد طبيعي كامل الحبيبات، أسود",
+   "colour": null,
+   "image": "library/furniture/SOF/SOF-GTH-BLD-220/colourways/SOF-GTH-BLD-220_cw_MAT-LEA-BLK-029.jpg"
   },
   {
    "material": "MAT-FAB-DMS-001",

@@ -21,8 +21,8 @@
 | `neoclassic` | SOF-NEO-CLS-220 | Neoclassic sofa, 220 cm / كنبة نيوكلاسيك، 220 سم | classic | 2.20 x 0.91 x 0.91 | 9,200 | 10 |
 | `transitional` | SOF-TRN-CLS-230 | Transitional sofa, 230 cm / كنبة ترانزيشنال، 230 سم | classic | 2.30 x 0.96 x 0.84 | 7,800 | 10 |
 | `french_parisian` | SOF-FRP-CLS-200 | French Parisian sofa, 200 cm / كنبة فرنش باريزيان، 200 سم | classic | 2.00 x 0.86 x 0.92 | 10,400 | 10 |
-| `baroque` | SOF-BRQ-CLS-240 | Baroque sofa, 240 cm / كنبة باروك، 240 سم | classic | 2.41 x 0.97 x 1.00 | 18,500 | 10 |
-| `rococo` | SOF-RCC-CLS-210 | Rococo sofa, 210 cm / كنبة روكوكو، 210 سم | classic | 2.15 x 0.88 x 0.94 | 13,800 | 10 |
+| `baroque` | SOF-BRQ-CLS-240 | Baroque sofa, 240 cm / كنبة باروك، 240 سم | classic | 2.41 x 0.98 x 1.09 | 18,500 | 10 |
+| `rococo` | SOF-RCC-CLS-210 | Rococo sofa, 210 cm / كنبة روكوكو، 210 سم | classic | 2.13 x 0.91 x 1.00 | 13,800 | 10 |
 | `empire` | SOF-EMP-CLS-220 | Empire sofa, 220 cm / كنبة إمباير، 220 سم | classic | 2.21 x 0.92 x 0.86 | 14,200 | 10 |
 | `italian_classic` | SOF-ITC-CLS-250 | Italian classic sofa, 250 cm / كنبة إيطاليان كلاسيك، 250 سم | classic | 2.51 x 0.97 x 0.91 | 16,800 | 10 |
 | `victorian` | SOF-VCT-CLS-220 | Victorian sofa, 220 cm / كنبة فيكتوريان، 220 سم | classic | 2.20 x 0.92 x 0.80 | 15,400 | 10 |
@@ -30,7 +30,7 @@
 | `regency` | SOF-RGY-CLS-200 | Regency sofa, 200 cm / كنبة ريجنسي، 200 سم | classic | 2.05 x 0.90 x 0.82 | 11,600 | 10 |
 | `colonial` | SOF-CLN-CLS-210 | Colonial sofa, 210 cm / كنبة كولونيال، 210 سم | classic | 2.11 x 0.90 x 0.90 | 9,400 | 10 |
 | `art_deco` | SOF-DCO-CLS-230 | Art Deco sofa, 230 cm / كنبة آرت ديكو، 230 سم | classic | 2.30 x 0.96 x 0.80 | 15,800 | 10 |
-| `art_nouveau` | SOF-NVU-CLS-210 | Art Nouveau sofa, 210 cm / كنبة آرت نوفو، 210 سم | classic | 2.10 x 0.92 x 0.90 | 11,200 | 10 |
+| `art_nouveau` | SOF-NVU-CLS-210 | Art Nouveau sofa, 210 cm / كنبة آرت نوفو، 210 سم | classic | 2.14 x 0.92 x 0.99 | 11,200 | 10 |
 | `postmodern` | SOF-PMO-CLS-220 | Postmodern sofa, 220 cm / كنبة بوست مودرن، 220 سم | classic | 2.20 x 0.95 x 0.89 | 7,600 | 10 |
 | `de_stijl` | SOF-DST-CLS-200 | De Stijl sofa, 200 cm / كنبة دي ستايل، 200 سم | classic | 2.00 x 0.89 x 0.89 | 6,800 | 10 |
 | `najdi_modern` | SOF-NJD-ARB-260 | Najdi modern sofa, 260 cm / كنبة نجدي مودرن، 260 سم | arabic | 2.60 x 0.93 x 0.85 | 8,600 | 10 |
@@ -89,7 +89,7 @@
 | `memphis` | SOF-MPH-BLD-210 | Memphis sofa, 210 cm / كنبة ممفيس، 210 سم | bold | 2.10 x 0.91 x 0.89 | 7,400 | 10 |
 | `pop_art` | SOF-POP-BLD-200 | Pop art sofa, 200 cm / كنبة بوب آرت، 200 سم | bold | 2.00 x 0.93 x 0.74 | 6,800 | 10 |
 | `dark_academia` | SOF-DKA-BLD-210 | Dark academia sofa, 210 cm / كنبة دارك أكاديميا، 210 سم | bold | 2.10 x 0.93 x 0.80 | 12,200 | 10 |
-| `gothic` | SOF-GTH-BLD-220 | Gothic sofa, 220 cm / كنبة جوثيك، 220 سم | bold | 2.25 x 0.95 x 1.04 | 13,400 | 10 |
+| `gothic` | SOF-GTH-BLD-220 | Gothic sofa, 220 cm / كنبة جوثيك، 220 سم | bold | 2.20 x 0.93 x 1.07 | 13,400 | 10 |
 | `moody_modern` | SOF-MDY-BLD-250 | Moody modern sofa, 250 cm / كنبة مودي مودرن، 250 سم | bold | 2.50 x 1.01 x 0.76 | 9,800 | 10 |
 | `industrial` | SOF-IND-BLD-220 | Industrial sofa, 220 cm / كنبة إندستريال، 220 سم | bold | 2.20 x 0.94 x 0.80 | 7,800 | 10 |
 | `eclectic` | SOF-ECL-BLD-220 | Eclectic sofa, 220 cm / كنبة إكلكتيك، 220 سم | bold | 2.25 x 0.92 x 0.86 | 8,200 | 10 |
@@ -98,10 +98,10 @@
 | `chinoiserie` | SOF-CHN-WLD-210 | Chinoiserie sofa, 210 cm / كنبة شينوازري، 210 سم | world | 2.11 x 0.88 x 0.90 | 11,800 | 10 |
 | `korean_hanok` | SOF-HNK-WLD-220 | Korean hanok sofa, 220 cm / كنبة كوريان هانوك، 220 سم | world | 2.21 x 0.90 x 0.66 | 6,600 | 10 |
 | `thai_contemporary` | SOF-THA-WLD-240 | Thai contemporary sofa, 240 cm / كنبة تاي كونتمبوراري، 240 سم | world | 2.41 x 0.95 x 0.87 | 9,400 | 10 |
-| `indian_mughal` | SOF-MGH-WLD-240 | Indian Mughal sofa, 240 cm / كنبة إنديان موغل، 240 سم | world | 2.41 x 0.95 x 0.90 | 11,200 | 10 |
+| `indian_mughal` | SOF-MGH-WLD-240 | Indian Mughal sofa, 240 cm / كنبة إنديان موغل، 240 سم | world | 2.40 x 0.93 x 1.05 | 11,200 | 10 |
 | `hacienda` | SOF-HCD-WLD-230 | Mexican hacienda sofa, 230 cm / كنبة مكسيكان هاسيندا، 230 سم | world | 2.32 x 0.96 x 0.90 | 9,200 | 10 |
 | `spanish_revival` | SOF-SPR-WLD-230 | Spanish revival sofa, 230 cm / كنبة سبانيش ريفايفل، 230 سم | world | 2.30 x 0.93 x 0.90 | 9,800 | 10 |
 | `southwestern` | SOF-SWS-WLD-230 | Southwestern sofa, 230 cm / كنبة ساوث ويسترن، 230 سم | world | 2.30 x 0.97 x 0.89 | 7,400 | 10 |
 | `african_tribal` | SOF-AFT-WLD-220 | African tribal sofa, 220 cm / كنبة أفريكان ترايبال، 220 سم | world | 2.20 x 0.93 x 0.88 | 7,600 | 10 |
-| `safari` | SOF-SAF-WLD-220 | Safari sofa, 220 cm / كنبة سفاري، 220 سم | world | 2.21 x 0.93 x 0.90 | 9,600 | 10 |
+| `safari` | SOF-SAF-WLD-220 | Safari sofa, 220 cm / كنبة سفاري، 220 سم | world | 2.28 x 0.93 x 0.89 | 9,600 | 10 |
 | `afro_modern` | SOF-AFM-WLD-240 | Afro modern sofa, 240 cm / كنبة أفرو مودرن، 240 سم | world | 2.40 x 0.97 x 0.88 | 9,200 | 10 |

@@ -24,7 +24,7 @@
   {
    "check": "dims_match_catalogue",
    "pass": true,
-   "detail": "[2.1    0.9198 0.9013] vs [2.1    0.9198 0.9013]"
+   "detail": "[2.1444 0.9198 0.9863] vs [2.1444 0.9198 0.9863]"
   },
   {
    "check": "origin_footprint_centre_on_floor",
@@ -34,17 +34,17 @@
   {
    "check": "z_up_positive",
    "pass": true,
-   "detail": "z range 0.000..0.901"
+   "detail": "z range 0.000..0.986"
   },
   {
    "check": "front_faces_minus_y",
    "pass": true,
-   "detail": "mean y of top quarter = 0.370 (back must be +Y)"
+   "detail": "mean y of top quarter = 0.314 (back must be +Y)"
   },
   {
    "check": "normals_consistent",
    "pass": true,
-   "detail": "0.20% of sampled faces point into the solid (8/4000)"
+   "detail": "0.22% of sampled faces point into the solid (9/4000)"
   },
   {
    "check": "no_duplicate_faces",
@@ -94,17 +94,17 @@
   {
    "check": "glb_import_matches_blend",
    "pass": true,
-   "detail": "slots=['SOF-NVU-CLS-210__upholstery', 'SOF-NVU-CLS-210__wood'] bbox=[-1.05   -0.4599  0.    ]..[1.05   0.4599 0.9013]"
+   "detail": "slots=['SOF-NVU-CLS-210__upholstery', 'SOF-NVU-CLS-210__wood'] bbox=[-1.0722 -0.4599  0.    ]..[1.0722 0.4599 0.9863]"
   },
   {
    "check": "gltf_round_trip",
    "pass": true,
-   "detail": "tris 70880->70880, slots equal=True"
+   "detail": "tris 78136->78136, slots equal=True"
   },
   {
    "check": "web_glb_under_1MB",
    "pass": true,
-   "detail": "0.942 MB"
+   "detail": "0.993 MB"
   },
   {
    "check": "web_same_name_slots",
@@ -119,12 +119,12 @@
   {
    "check": "plan_svg_true_scale",
    "pass": true,
-   "detail": "2140.0x959.8 mm incl. 20 mm margin"
+   "detail": "2184.4x959.8 mm incl. 20 mm margin"
   },
   {
    "check": "ifc_valid",
    "pass": true,
-   "detail": "dims [2.1   0.92  0.901]"
+   "detail": "dims [2.144 0.92  0.986]"
   },
   {
    "check": "thumbnail",
@@ -140,7 +140,7 @@
  "warnings": [],
  "review_flags": [],
  "pass": true,
- "web_bytes": 941808,
- "tris_full": 70880,
+ "web_bytes": 993324,
+ "tris_full": 78136,
  "tris_web": 24000
 }

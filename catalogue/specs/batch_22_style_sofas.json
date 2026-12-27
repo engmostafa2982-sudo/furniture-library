@@ -1051,8 +1051,8 @@
      "back_t": 0.22,
      "seat": "bench",
      "base": "plinth",
-     "plinth_h": 0.12,
-     "plinth_inset": 0.02,
+     "plinth_h": 0.16,
+     "plinth_inset": 0.0,
      "soft": 0.015
     }
    },
@@ -1070,13 +1070,14 @@
      "MAT-FAB-COC-066"
     ],
     "wood": [
+     "MAT-CON-BRD-001",
      "MAT-CON-GRY-001",
      "MAT-WOD-SMK-068"
     ]
    },
    "default_materials": {
     "upholstery": "MAT-FAB-CHR-066",
-    "wood": "MAT-CON-GRY-001"
+    "wood": "MAT-CON-BRD-001"
    },
    "colourways": [
     "MAT-FAB-CHR-066",
@@ -1107,8 +1108,8 @@
    "price_tier": "premium",
    "price_sar": 8800,
    "price_est": true,
-   "spec_en": "Brutalist sofa: wide block arms, a tight upholstered back, one long bench seat cushion, on a recessed plinth (cast concrete); offered in 10 upholstery colourways, 2400 x 990 x 700 mm.",
-   "spec_ar": "كنبة بروتاليست: مساند إيد عريضة مصمتة، وضهر منجد ثابت، ومخدة قعدة واحدة طويلة، على قاعدة بلينث غاطسة (خرسانة مصبوبة)؛ متاحة بـ10 لون تنجيد، 2400 x 990 x 700 mm."
+   "spec_en": "Brutalist sofa: wide block arms, a tight upholstered back, one long bench seat cushion, on a recessed plinth (board-formed concrete); offered in 10 upholstery colourways, 2400 x 990 x 700 mm.",
+   "spec_ar": "كنبة بروتاليست: مساند إيد عريضة مصمتة، وضهر منجد ثابت، ومخدة قعدة واحدة طويلة، على قاعدة بلينث غاطسة (خرسانة بأثر ألواح الشدة)؛ متاحة بـ10 لون تنجيد، 2400 x 990 x 700 mm."
   },
   {
    "code": "SOF-CLA-CLS-230",
@@ -1498,7 +1499,8 @@
      "fringe": true,
      "nailheads": true,
      "bolsters": true,
-     "seat_n": 3
+     "seat_n": 3,
+     "carve": "baroque"
     }
    },
    "slots": {
@@ -1565,8 +1567,8 @@
    "price_tier": "luxury",
    "price_sar": 18500,
    "price_est": true,
-   "spec_en": "Baroque sofa: scroll arms with scrolled fronts, a camel back with a humped top line, three loose welted seat cushions, on cabriole legs, with two seat bolsters, nailhead trim, bullion fringe along the seat rail; offered in 10 upholstery colourways, 2410 x 965 x 1000 mm.",
-   "spec_ar": "كنبة باروك: مساند إيد حلزونية بوش ملفوف، وضهر جملي بخط علوي مقوّس، وتلات مخدات قعدة سايبة بالبايبينج، على رجول كابريول مقوسة، مع مسندين أسطوانيين على القعدة، وتقفيل مسامير زخرفية، وشراشيب على حرف القعدة؛ متاحة بـ10 لون تنجيد، 2410 x 965 x 1000 mm."
+   "spec_en": "Baroque sofa: scroll arms with scrolled fronts, a camel back with a humped top line, three loose welted seat cushions, on cabriole legs, with a carved show-wood frame: shell and acanthus crest, scrolled arm consoles and a scalloped apron with a shell drop, two seat bolsters, nailhead trim, bullion fringe along the seat rail; offered in 10 upholstery colourways, 2410 x 980 x 1090 mm.",
+   "spec_ar": "كنبة باروك: مساند إيد حلزونية بوش ملفوف، وضهر جملي بخط علوي مقوّس، وتلات مخدات قعدة سايبة بالبايبينج، على رجول كابريول مقوسة، مع إطار خشب محفور ظاهر: تاج بصدفة وأوراق أكانثس، كوابيل حلزونية على المساند، وحلية تحت القعدة مخرّمة بصدفة متدلية، ومسندين أسطوانيين على القعدة، وتقفيل مسامير زخرفية، وشراشيب على حرف القعدة؛ متاحة بـ10 لون تنجيد، 2410 x 980 x 1090 mm."
   },
   {
    "code": "SOF-RCC-CLS-210",
@@ -1586,9 +1588,9 @@
      "D": 0.88,
      "H": 0.94,
      "seat_h": 0.46,
-     "arm": "flare",
-     "arm_w": 0.12,
-     "arm_h": 0.66,
+     "arm": "pad",
+     "arm_w": 0.08,
+     "arm_h": 0.64,
      "back": "camel",
      "camel": 0.12,
      "back_t": 0.15,
@@ -1596,7 +1598,8 @@
      "base": "legs",
      "leg": "cabriole",
      "leg_h": 0.17,
-     "leg_r": 0.02
+     "leg_r": 0.02,
+     "carve": "rococo"
     }
    },
    "slots": {
@@ -1613,14 +1616,14 @@
      "MAT-FAB-OGD-084"
     ],
     "wood": [
+     "MAT-MET-GLF-001",
      "MAT-PNT-DEG-001",
-     "MAT-PNT-WHT-001",
-     "MAT-MET-GLF-001"
+     "MAT-PNT-WHT-001"
     ]
    },
    "default_materials": {
     "upholstery": "MAT-FAB-PWB-084",
-    "wood": "MAT-PNT-DEG-001"
+    "wood": "MAT-MET-GLF-001"
    },
    "colourways": [
     "MAT-FAB-PWB-084",
@@ -1651,8 +1654,8 @@
    "price_tier": "premium",
    "price_sar": 13800,
    "price_est": true,
-   "spec_en": "Rococo sofa: arms that flare outward at the top, a camel back with a humped top line, a button-tufted bench seat, on cabriole legs; offered in 10 upholstery colourways, 2150 x 880 x 940 mm.",
-   "spec_ar": "كنبة روكوكو: مساند إيد بتفتح لبرا من فوق، وضهر جملي بخط علوي مقوّس، وقعدة واحدة كابيتونيه بزراير، على رجول كابريول مقوسة؛ متاحة بـ10 لون تنجيد، 2150 x 880 x 940 mm."
+   "spec_en": "Rococo sofa: slim pad arms, a camel back with a humped top line, a button-tufted bench seat, on cabriole legs, with a light carved show-wood frame: asymmetric shell crest, C-scrolls and a serpentine apron; offered in 10 upholstery colourways, 2135 x 910 x 1000 mm.",
+   "spec_ar": "كنبة روكوكو: مساند إيد رفيعة، وضهر جملي بخط علوي مقوّس، وقعدة واحدة كابيتونيه بزراير، على رجول كابريول مقوسة، مع إطار خشب محفور خفيف: تاج صدفة غير متماثل، حلزونات C، وحلية متموجة تحت القعدة؛ متاحة بـ10 لون تنجيد، 2135 x 910 x 1000 mm."
   },
   {
    "code": "SOF-EMP-CLS-220",
@@ -2325,7 +2328,8 @@
      "base": "legs",
      "leg": "sabre",
      "leg_h": 0.14,
-     "seat_n": 2
+     "seat_n": 2,
+     "carve": "nouveau"
     }
    },
    "slots": {
@@ -2379,8 +2383,8 @@
    "price_tier": "premium",
    "price_sar": 11200,
    "price_est": true,
-   "spec_en": "Art Nouveau sofa: open wooden arms with slats, a camel back with a humped top line, two loose welted seat cushions, on sabre legs; offered in 10 upholstery colourways, 2100 x 920 x 900 mm.",
-   "spec_ar": "كنبة آرت نوفو: مساند إيد خشب مفتوحة بشرائح، وضهر جملي بخط علوي مقوّس، واتنين مخدات قعدة سايبة بالبايبينج، على رجول سيف مقوسة؛ متاحة بـ10 لون تنجيد، 2100 x 920 x 900 mm."
+   "spec_en": "Art Nouveau sofa: open wooden arms with slats, a camel back with a humped top line, two loose welted seat cushions, on sabre legs, with carved whiplash lines rising to a bud at the crest, and whiplash arm fronts; offered in 10 upholstery colourways, 2145 x 920 x 985 mm.",
+   "spec_ar": "كنبة آرت نوفو: مساند إيد خشب مفتوحة بشرائح، وضهر جملي بخط علوي مقوّس، واتنين مخدات قعدة سايبة بالبايبينج، على رجول سيف مقوسة، مع خطوط محفورة متموجة (ويپلاش) طالعة لبرعم في التاج، ونفس الخط على وش المساند؛ متاحة بـ10 لون تنجيد، 2145 x 920 x 985 mm."
   },
   {
    "code": "SOF-PMO-CLS-220",
@@ -2867,8 +2871,9 @@
      "back_t": 0.2,
      "seat": "bench",
      "base": "plinth",
-     "plinth_h": 0.1,
+     "plinth_h": 0.14,
      "plinth_inset": 0.03,
+     "plinth_blocks": 3,
      "soft": 0.05
     }
    },
@@ -2886,14 +2891,14 @@
      "MAT-LEA-CAR-029"
     ],
     "wood": [
-     "MAT-STN-SND-001",
+     "MAT-STN-ALU-001",
      "MAT-STN-TRV-009",
      "MAT-WOD-TEA-068"
     ]
    },
    "default_materials": {
     "upholstery": "MAT-FAB-CML-066",
-    "wood": "MAT-STN-SND-001"
+    "wood": "MAT-STN-ALU-001"
    },
    "colourways": [
     "MAT-FAB-CML-066",
@@ -2926,8 +2931,8 @@
    "price_tier": "premium",
    "price_sar": 11200,
    "price_est": true,
-   "spec_en": "AlUla heritage sofa: arms that rise toward the back, a tight upholstered back, one long bench seat cushion, on a recessed plinth (honed sandstone); offered in 10 upholstery colourways, 2500 x 970 x 760 mm.",
-   "spec_ar": "كنبة تراث العُلا: مساند إيد بتعلى ناحية الضهر، وضهر منجد ثابت، ومخدة قعدة واحدة طويلة، على قاعدة بلينث غاطسة (حجر رملي مطفي)؛ متاحة بـ10 لون تنجيد، 2500 x 970 x 760 mm."
+   "spec_en": "AlUla heritage sofa: arms that rise toward the back, a tight upholstered back, one long bench seat cushion, on a recessed plinth (three dressed blocks of honed AlUla sandstone); offered in 10 upholstery colourways, 2500 x 970 x 760 mm.",
+   "spec_ar": "كنبة تراث العُلا: مساند إيد بتعلى ناحية الضهر، وضهر منجد ثابت، ومخدة قعدة واحدة طويلة، على قاعدة بلينث غاطسة (تلات بلوكات حجر رملي عُلا مصقول مطفي)؛ متاحة بـ10 لون تنجيد، 2500 x 970 x 760 mm."
   },
   {
    "code": "SOF-SDU-ARB-240",

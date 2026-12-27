@@ -95011,19 +95011,20 @@
     "MAT-FAB-COC-066"
    ],
    "wood": [
+    "MAT-CON-BRD-001",
     "MAT-CON-GRY-001",
     "MAT-WOD-SMK-068"
    ]
   },
   "default_materials": {
    "upholstery": "MAT-FAB-CHR-066",
-   "wood": "MAT-CON-GRY-001"
+   "wood": "MAT-CON-BRD-001"
   },
   "price_tier": "premium",
   "price_sar": 8800,
   "price_estimated": true,
-  "spec_en": "Brutalist sofa: wide block arms, a tight upholstered back, one long bench seat cushion, on a recessed plinth (cast concrete); offered in 10 upholstery colourways, 2400 x 990 x 700 mm.",
-  "spec_ar": "كنبة بروتاليست: مساند إيد عريضة مصمتة، وضهر منجد ثابت، ومخدة قعدة واحدة طويلة، على قاعدة بلينث غاطسة (خرسانة مصبوبة)؛ متاحة بـ10 لون تنجيد، 2400 x 990 x 700 mm.",
+  "spec_en": "Brutalist sofa: wide block arms, a tight upholstered back, one long bench seat cushion, on a recessed plinth (board-formed concrete); offered in 10 upholstery colourways, 2400 x 990 x 700 mm.",
+  "spec_ar": "كنبة بروتاليست: مساند إيد عريضة مصمتة، وضهر منجد ثابت، ومخدة قعدة واحدة طويلة، على قاعدة بلينث غاطسة (خرسانة بأثر ألواح الشدة)؛ متاحة بـ10 لون تنجيد، 2400 x 990 x 700 mm.",
   "source": "Procedural (this library, tools/procedural/sofa_kit.py, sofa)",
   "source_url": null,
   "author": "asset-library pipeline",
@@ -95039,13 +95040,13 @@
    "textures": "library/furniture/SOF/SOF-BRT-MOD-240/textures/",
    "colourways_strip": "library/furniture/SOF/SOF-BRT-MOD-240/SOF-BRT-MOD-240_colourways.jpg"
   },
-  "web_glb_bytes": 881168,
+  "web_glb_bytes": 866380,
   "tris_full": 65528,
-  "tris_web": 24000,
+  "tris_web": 65528,
   "qa_pass": true,
   "qa_review_flags": [],
   "qa_failed_checks": [],
-  "photoreal_review": "The cast-concrete plinth renders light and slightly metallic at thumbnail scale; it should read as matt board-marked concrete. Re-tone the concrete or use a darker concrete scan.",
+  "photoreal_review": "Fixed: plinth is board-formed concrete (new owned texture, matt, mottled, tie holes) and taller (160 mm); no longer reads as metal.",
   "site_style": "brutalist",
   "site_family": "modern",
   "site_group": "design_schools",
@@ -95121,7 +95122,7 @@
     "image": "library/furniture/SOF/SOF-BRT-MOD-240/colourways/SOF-BRT-MOD-240_cw_MAT-FAB-COC-066.jpg"
    }
   ],
-  "status": "needs_review",
+  "status": "approved",
   "finish": {
    "upholstery": {
     "material": "MAT-FAB-CHR-066",
@@ -95134,11 +95135,11 @@
     "colour_source": "from the material"
    },
    "wood": {
-    "material": "MAT-CON-GRY-001",
+    "material": "MAT-CON-BRD-001",
     "type": "stone",
-    "name_en": "Cast concrete, grey, sealed matt",
-    "name_ar": "خرسانة مصبوبة رمادي، مطفية ومعزولة",
-    "colour_hex": "#a6a29a",
+    "name_en": "Board-formed concrete, grey, sealed matt",
+    "name_ar": "خرسانة بأثر ألواح الشدة، رمادي، مطفية ومعزولة",
+    "colour_hex": "#726e66",
     "colour_family": "grey",
     "colour_ar": "رمادي",
     "colour_source": "from the material"
@@ -95976,8 +95977,8 @@
    "living"
   ],
   "width_m": 2.408,
-  "depth_m": 0.967,
-  "height_m": 1.0,
+  "depth_m": 0.978,
+  "height_m": 1.088,
   "seat_height_m": 0.47,
   "seats": 3,
   "clearance_m": {
@@ -96024,8 +96025,8 @@
   "price_tier": "luxury",
   "price_sar": 18500,
   "price_estimated": true,
-  "spec_en": "Baroque sofa: scroll arms with scrolled fronts, a camel back with a humped top line, three loose welted seat cushions, on cabriole legs, with two seat bolsters, nailhead trim, bullion fringe along the seat rail; offered in 10 upholstery colourways, 2410 x 965 x 1000 mm.",
-  "spec_ar": "كنبة باروك: مساند إيد حلزونية بوش ملفوف، وضهر جملي بخط علوي مقوّس، وتلات مخدات قعدة سايبة بالبايبينج، على رجول كابريول مقوسة، مع مسندين أسطوانيين على القعدة، وتقفيل مسامير زخرفية، وشراشيب على حرف القعدة؛ متاحة بـ10 لون تنجيد، 2410 x 965 x 1000 mm.",
+  "spec_en": "Baroque sofa: scroll arms with scrolled fronts, a camel back with a humped top line, three loose welted seat cushions, on cabriole legs, with a carved show-wood frame: shell and acanthus crest, scrolled arm consoles and a scalloped apron with a shell drop, two seat bolsters, nailhead trim, bullion fringe along the seat rail; offered in 10 upholstery colourways, 2410 x 980 x 1090 mm.",
+  "spec_ar": "كنبة باروك: مساند إيد حلزونية بوش ملفوف، وضهر جملي بخط علوي مقوّس، وتلات مخدات قعدة سايبة بالبايبينج، على رجول كابريول مقوسة، مع إطار خشب محفور ظاهر: تاج بصدفة وأوراق أكانثس، كوابيل حلزونية على المساند، وحلية تحت القعدة مخرّمة بصدفة متدلية، ومسندين أسطوانيين على القعدة، وتقفيل مسامير زخرفية، وشراشيب على حرف القعدة؛ متاحة بـ10 لون تنجيد، 2410 x 980 x 1090 mm.",
   "source": "Procedural (this library, tools/procedural/sofa_kit.py, sofa)",
   "source_url": null,
   "author": "asset-library pipeline",
@@ -96041,13 +96042,13 @@
    "textures": "library/furniture/SOF/SOF-BRQ-CLS-240/textures/",
    "colourways_strip": "library/furniture/SOF/SOF-BRQ-CLS-240/SOF-BRQ-CLS-240_colourways.jpg"
   },
-  "web_glb_bytes": 533308,
-  "tris_full": 111328,
+  "web_glb_bytes": 577752,
+  "tris_full": 120908,
   "tris_web": 100000,
   "qa_pass": true,
   "qa_review_flags": [],
   "qa_failed_checks": [],
-  "photoreal_review": "Baroque sofas are defined by a carved, gilded exposed frame (crest, apron, knees). This one has gilt cabriole legs, fringe and studs but a plain upholstered camel back with no carving. Needs a carved crest and apron (sculpted or licensed) before it reads as true baroque.",
+  "photoreal_review": "Fixed: gilt carved show-wood frame with shell and acanthus crest, scrolled arm consoles and a scalloped apron with a shell drop now read as Baroque.",
   "site_style": "baroque",
   "site_family": "classic",
   "site_group": "royal",
@@ -96123,7 +96124,7 @@
     "image": "library/furniture/SOF/SOF-BRQ-CLS-240/colourways/SOF-BRQ-CLS-240_cw_MAT-FAB-CGN-084.jpg"
    }
   ],
-  "status": "needs_review",
+  "status": "approved",
   "finish": {
    "upholstery": {
     "material": "MAT-FAB-BRG-084",
@@ -96199,9 +96200,9 @@
   "rooms": [
    "living"
   ],
-  "width_m": 2.151,
-  "depth_m": 0.881,
-  "height_m": 0.94,
+  "width_m": 2.133,
+  "depth_m": 0.908,
+  "height_m": 0.999,
   "seat_height_m": 0.46,
   "seats": 3,
   "clearance_m": {
@@ -96224,20 +96225,20 @@
     "MAT-FAB-OGD-084"
    ],
    "wood": [
+    "MAT-MET-GLF-001",
     "MAT-PNT-DEG-001",
-    "MAT-PNT-WHT-001",
-    "MAT-MET-GLF-001"
+    "MAT-PNT-WHT-001"
    ]
   },
   "default_materials": {
    "upholstery": "MAT-FAB-PWB-084",
-   "wood": "MAT-PNT-DEG-001"
+   "wood": "MAT-MET-GLF-001"
   },
   "price_tier": "premium",
   "price_sar": 13800,
   "price_estimated": true,
-  "spec_en": "Rococo sofa: arms that flare outward at the top, a camel back with a humped top line, a button-tufted bench seat, on cabriole legs; offered in 10 upholstery colourways, 2150 x 880 x 940 mm.",
-  "spec_ar": "كنبة روكوكو: مساند إيد بتفتح لبرا من فوق، وضهر جملي بخط علوي مقوّس، وقعدة واحدة كابيتونيه بزراير، على رجول كابريول مقوسة؛ متاحة بـ10 لون تنجيد، 2150 x 880 x 940 mm.",
+  "spec_en": "Rococo sofa: slim pad arms, a camel back with a humped top line, a button-tufted bench seat, on cabriole legs, with a light carved show-wood frame: asymmetric shell crest, C-scrolls and a serpentine apron; offered in 10 upholstery colourways, 2135 x 910 x 1000 mm.",
+  "spec_ar": "كنبة روكوكو: مساند إيد رفيعة، وضهر جملي بخط علوي مقوّس، وقعدة واحدة كابيتونيه بزراير، على رجول كابريول مقوسة، مع إطار خشب محفور خفيف: تاج صدفة غير متماثل، حلزونات C، وحلية متموجة تحت القعدة؛ متاحة بـ10 لون تنجيد، 2135 x 910 x 1000 mm.",
   "source": "Procedural (this library, tools/procedural/sofa_kit.py, sofa)",
   "source_url": null,
   "author": "asset-library pipeline",
@@ -96253,13 +96254,13 @@
    "textures": "library/furniture/SOF/SOF-RCC-CLS-210/textures/",
    "colourways_strip": "library/furniture/SOF/SOF-RCC-CLS-210/SOF-RCC-CLS-210_colourways.jpg"
   },
-  "web_glb_bytes": 986316,
-  "tris_full": 148294,
-  "tris_web": 100000,
+  "web_glb_bytes": 996700,
+  "tris_full": 157586,
+  "tris_web": 24000,
   "qa_pass": true,
   "qa_review_flags": [],
   "qa_failed_checks": [],
-  "photoreal_review": "Rococo needs a carved, painted serpentine frame; here the frame is upholstered and the flared arms read heavy and wedge-like. Shape is right in outline only.",
+  "photoreal_review": "Fixed: slim padded arms replace the heavy wedge arms; light gilt frame with an asymmetric shell crest, C-scrolls and a serpentine apron now read as Rococo.",
   "site_style": "rococo",
   "site_family": "classic",
   "site_group": "royal",
@@ -96335,7 +96336,7 @@
     "image": "library/furniture/SOF/SOF-RCC-CLS-210/colourways/SOF-RCC-CLS-210_cw_MAT-FAB-OGD-084.jpg"
    }
   ],
-  "status": "needs_review",
+  "status": "approved",
   "finish": {
    "upholstery": {
     "material": "MAT-FAB-PWB-084",
@@ -96348,18 +96349,19 @@
     "colour_source": "from the material"
    },
    "wood": {
-    "material": "MAT-PNT-DEG-001",
-    "type": "paint",
-    "name_en": "Duck-egg blue painted finish",
-    "name_ar": "طلاء أزرق فاتح (داك إيج) مطفي",
-    "colour_hex": "#bed2c9",
-    "colour_family": "blue",
-    "colour_ar": "أزرق",
+    "material": "MAT-MET-GLF-001",
+    "type": "metal",
+    "name_en": "Gilded gold leaf, burnished",
+    "name_ar": "تذهيب بورق الدهب، ملمّع",
+    "colour_hex": "#d5ab5d",
+    "colour_family": "gold",
+    "colour_ar": "دهبي / نحاسي",
     "colour_source": "from the material"
    }
   },
   "colours": [
-   "blue"
+   "blue",
+   "gold"
   ],
   "colour_options": [
    "blue",
@@ -96369,12 +96371,12 @@
    "cream",
    "beige",
    "yellow",
-   "white",
-   "gold"
+   "gold",
+   "white"
   ],
   "material_types": [
    "fabric",
-   "paint"
+   "metal"
   ]
  },
  {
@@ -97858,9 +97860,9 @@
   "rooms": [
    "living"
   ],
-  "width_m": 2.1,
+  "width_m": 2.144,
   "depth_m": 0.92,
-  "height_m": 0.901,
+  "height_m": 0.986,
   "seat_height_m": 0.46,
   "seats": 3,
   "clearance_m": {
@@ -97894,8 +97896,8 @@
   "price_tier": "premium",
   "price_sar": 11200,
   "price_estimated": true,
-  "spec_en": "Art Nouveau sofa: open wooden arms with slats, a camel back with a humped top line, two loose welted seat cushions, on sabre legs; offered in 10 upholstery colourways, 2100 x 920 x 900 mm.",
-  "spec_ar": "كنبة آرت نوفو: مساند إيد خشب مفتوحة بشرائح، وضهر جملي بخط علوي مقوّس، واتنين مخدات قعدة سايبة بالبايبينج، على رجول سيف مقوسة؛ متاحة بـ10 لون تنجيد، 2100 x 920 x 900 mm.",
+  "spec_en": "Art Nouveau sofa: open wooden arms with slats, a camel back with a humped top line, two loose welted seat cushions, on sabre legs, with carved whiplash lines rising to a bud at the crest, and whiplash arm fronts; offered in 10 upholstery colourways, 2145 x 920 x 985 mm.",
+  "spec_ar": "كنبة آرت نوفو: مساند إيد خشب مفتوحة بشرائح، وضهر جملي بخط علوي مقوّس، واتنين مخدات قعدة سايبة بالبايبينج، على رجول سيف مقوسة، مع خطوط محفورة متموجة (ويپلاش) طالعة لبرعم في التاج، ونفس الخط على وش المساند؛ متاحة بـ10 لون تنجيد، 2145 x 920 x 985 mm.",
   "source": "Procedural (this library, tools/procedural/sofa_kit.py, sofa)",
   "source_url": null,
   "author": "asset-library pipeline",
@@ -97911,13 +97913,13 @@
    "textures": "library/furniture/SOF/SOF-NVU-CLS-210/textures/",
    "colourways_strip": "library/furniture/SOF/SOF-NVU-CLS-210/SOF-NVU-CLS-210_colourways.jpg"
   },
-  "web_glb_bytes": 941808,
-  "tris_full": 70880,
+  "web_glb_bytes": 993324,
+  "tris_full": 78136,
   "tris_web": 24000,
   "qa_pass": true,
   "qa_review_flags": [],
   "qa_failed_checks": [],
-  "photoreal_review": "Art nouveau needs whiplash curves carved into the wood; the open wood arms are straight posts and slats, and the camel back runs past the arms at the ends. Needs curved arm supports.",
+  "photoreal_review": "Fixed: carved whiplash lines rising to a bud crest and whiplash arm fronts; the back now sits between the rear posts.",
   "site_style": "art_nouveau",
   "site_family": "classic",
   "site_group": "art_schools",
@@ -97993,7 +97995,7 @@
     "image": "library/furniture/SOF/SOF-NVU-CLS-210/colourways/SOF-NVU-CLS-210_cw_MAT-FAB-CGN-084.jpg"
    }
   ],
-  "status": "needs_review",
+  "status": "approved",
   "finish": {
    "upholstery": {
     "material": "MAT-FAB-SGE-066",
@@ -99092,20 +99094,20 @@
     "MAT-LEA-CAR-029"
    ],
    "wood": [
-    "MAT-STN-SND-001",
+    "MAT-STN-ALU-001",
     "MAT-STN-TRV-009",
     "MAT-WOD-TEA-068"
    ]
   },
   "default_materials": {
    "upholstery": "MAT-FAB-CML-066",
-   "wood": "MAT-STN-SND-001"
+   "wood": "MAT-STN-ALU-001"
   },
   "price_tier": "premium",
   "price_sar": 11200,
   "price_estimated": true,
-  "spec_en": "AlUla heritage sofa: arms that rise toward the back, a tight upholstered back, one long bench seat cushion, on a recessed plinth (honed sandstone); offered in 10 upholstery colourways, 2500 x 970 x 760 mm.",
-  "spec_ar": "كنبة تراث العُلا: مساند إيد بتعلى ناحية الضهر، وضهر منجد ثابت، ومخدة قعدة واحدة طويلة، على قاعدة بلينث غاطسة (حجر رملي مطفي)؛ متاحة بـ10 لون تنجيد، 2500 x 970 x 760 mm.",
+  "spec_en": "AlUla heritage sofa: arms that rise toward the back, a tight upholstered back, one long bench seat cushion, on a recessed plinth (three dressed blocks of honed AlUla sandstone); offered in 10 upholstery colourways, 2500 x 970 x 760 mm.",
+  "spec_ar": "كنبة تراث العُلا: مساند إيد بتعلى ناحية الضهر، وضهر منجد ثابت، ومخدة قعدة واحدة طويلة، على قاعدة بلينث غاطسة (تلات بلوكات حجر رملي عُلا مصقول مطفي)؛ متاحة بـ10 لون تنجيد، 2500 x 970 x 760 mm.",
   "source": "Procedural (this library, tools/procedural/sofa_kit.py, sofa)",
   "source_url": null,
   "author": "asset-library pipeline",
@@ -99121,13 +99123,13 @@
    "textures": "library/furniture/SOF/SOF-ALU-ARB-250/textures/",
    "colourways_strip": "library/furniture/SOF/SOF-ALU-ARB-250/SOF-ALU-ARB-250_colourways.jpg"
   },
-  "web_glb_bytes": 889128,
-  "tris_full": 65272,
+  "web_glb_bytes": 977352,
+  "tris_full": 65728,
   "tris_web": 24000,
   "qa_pass": true,
   "qa_review_flags": [],
   "qa_failed_checks": [],
-  "photoreal_review": "The sandstone plinth reads close to orange wood at a glance (same limitation as CTB-SND-ULA-120). Needs a real sandstone scan.",
+  "photoreal_review": "Fixed: plinth is three dressed blocks of honed AlUla-type sandstone (new owned texture, granular with pits, no wavy bedding) and reads as stone, not wood.",
   "site_style": "alula",
   "site_family": "arabic",
   "site_group": "saudi_heritage",
@@ -99203,7 +99205,7 @@
     "image": "library/furniture/SOF/SOF-ALU-ARB-250/colourways/SOF-ALU-ARB-250_cw_MAT-LEA-CAR-029.jpg"
    }
   ],
-  "status": "needs_review",
+  "status": "approved",
   "finish": {
    "upholstery": {
     "material": "MAT-FAB-CML-066",
@@ -99216,19 +99218,19 @@
     "colour_source": "from the material"
    },
    "wood": {
-    "material": "MAT-STN-SND-001",
+    "material": "MAT-STN-ALU-001",
     "type": "stone",
-    "name_en": "Red desert sandstone, honed",
-    "name_ar": "حجر رملي أحمر صحراوي، مصقول مطفي",
-    "colour_hex": "#9d6543",
-    "colour_family": "orange",
-    "colour_ar": "برتقالي / تراكوتا",
+    "name_en": "AlUla sandstone, sand-ochre, honed",
+    "name_ar": "حجر رملي على طراز العُلا، رملي أوكر، مصقول مطفي",
+    "colour_hex": "#ac7a56",
+    "colour_family": "beige",
+    "colour_ar": "بيج",
     "colour_source": "from the material"
    }
   },
   "colours": [
    "brown",
-   "orange"
+   "beige"
   ],
   "colour_options": [
    "brown",
@@ -101331,7 +101333,7 @@
    "majlis"
   ],
   "width_m": 2.628,
-  "depth_m": 0.986,
+  "depth_m": 0.987,
   "height_m": 0.848,
   "seat_height_m": 0.42,
   "seats": 3,
@@ -101343,8 +101345,8 @@
   },
   "parts": {
    "upholstery": [
-    "MAT-FAB-OTV-001",
     "MAT-FAB-BRG-084",
+    "MAT-FAB-OTV-002",
     "MAT-FAB-EMR-084",
     "MAT-FAB-NVY-084",
     "MAT-FAB-OGD-084",
@@ -101355,7 +101357,7 @@
     "MAT-FAB-BTL-084"
    ],
    "accent": [
-    "MAT-FAB-OTV-001",
+    "MAT-FAB-OTV-002",
     "MAT-FAB-OGD-084",
     "MAT-FAB-BRG-084",
     "MAT-FAB-EMR-084"
@@ -101366,8 +101368,8 @@
    ]
   },
   "default_materials": {
-   "upholstery": "MAT-FAB-OTV-001",
-   "accent": "MAT-FAB-OTV-001",
+   "upholstery": "MAT-FAB-BRG-084",
+   "accent": "MAT-FAB-OTV-002",
    "wood": "MAT-WOD-WAL-066"
   },
   "price_tier": "premium",
@@ -101390,30 +101392,30 @@
    "textures": "library/furniture/SOF/SOF-OTM-ARB-260/textures/",
    "colourways_strip": "library/furniture/SOF/SOF-OTM-ARB-260/SOF-OTM-ARB-260_colourways.jpg"
   },
-  "web_glb_bytes": 453508,
-  "tris_full": 202084,
+  "web_glb_bytes": 595036,
+  "tris_full": 202468,
   "tris_web": 100000,
   "qa_pass": true,
   "qa_review_flags": [],
   "qa_failed_checks": [],
-  "photoreal_review": "The Ottoman voided-velvet pattern renders like a flat printed damask over the whole sofa, and the tassels are too small to read. Needs a pile/sheen velvet treatment for the patterned fabric and larger tassels.",
+  "photoreal_review": "Fixed: default is plain burgundy velvet with catma-type voided velvet cushions (new texture: crimson pile on a metallic gold ground); tassels on the bolster ends doubled to 160 mm.",
   "site_style": "ottoman",
   "site_family": "arabic",
   "site_group": "levant_persian_ottoman",
   "colourways": [
-   {
-    "material": "MAT-FAB-OTV-001",
-    "colour": "red",
-    "name_en": "Ottoman-style velvet, crimson and gold",
-    "name_ar": "قماش قطيفة على الطراز العثماني، أحمر قرمزي ودهبي",
-    "image": "library/furniture/SOF/SOF-OTM-ARB-260/colourways/SOF-OTM-ARB-260_cw_MAT-FAB-OTV-001.jpg"
-   },
    {
     "material": "MAT-FAB-BRG-084",
     "colour": "red",
     "name_en": "Velvet-look microfibre upholstery, burgundy",
     "name_ar": "قماش تنجيد مخمل، عنابي",
     "image": "library/furniture/SOF/SOF-OTM-ARB-260/colourways/SOF-OTM-ARB-260_cw_MAT-FAB-BRG-084.jpg"
+   },
+   {
+    "material": "MAT-FAB-OTV-002",
+    "colour": "red",
+    "name_en": "Catma-type voided velvet, crimson pile on gold",
+    "name_ar": "قطيفة عثماني محفورة (طراز الچاتما)، وبر قرمزي على أرضية خيط دهب",
+    "image": "library/furniture/SOF/SOF-OTM-ARB-260/colourways/SOF-OTM-ARB-260_cw_MAT-FAB-OTV-002.jpg"
    },
    {
     "material": "MAT-FAB-EMR-084",
@@ -101472,24 +101474,24 @@
     "image": "library/furniture/SOF/SOF-OTM-ARB-260/colourways/SOF-OTM-ARB-260_cw_MAT-FAB-BTL-084.jpg"
    }
   ],
-  "status": "needs_review",
+  "status": "approved",
   "finish": {
    "upholstery": {
-    "material": "MAT-FAB-OTV-001",
+    "material": "MAT-FAB-BRG-084",
     "type": "fabric",
-    "name_en": "Ottoman-style velvet, crimson and gold",
-    "name_ar": "قماش قطيفة على الطراز العثماني، أحمر قرمزي ودهبي",
-    "colour_hex": "#8a2925",
+    "name_en": "Velvet-look microfibre upholstery, burgundy",
+    "name_ar": "قماش تنجيد مخمل، عنابي",
+    "colour_hex": "#671d28",
     "colour_family": "red",
     "colour_ar": "أحمر",
     "colour_source": "from the material"
    },
    "accent": {
-    "material": "MAT-FAB-OTV-001",
+    "material": "MAT-FAB-OTV-002",
     "type": "fabric",
-    "name_en": "Ottoman-style velvet, crimson and gold",
-    "name_ar": "قماش قطيفة على الطراز العثماني، أحمر قرمزي ودهبي",
-    "colour_hex": "#8a2925",
+    "name_en": "Catma-type voided velvet, crimson pile on gold",
+    "name_ar": "قطيفة عثماني محفورة (طراز الچاتما)، وبر قرمزي على أرضية خيط دهب",
+    "colour_hex": "#822521",
     "colour_family": "red",
     "colour_ar": "أحمر",
     "colour_source": "from the material"
@@ -109827,9 +109829,9 @@
   "rooms": [
    "living"
   ],
-  "width_m": 2.251,
-  "depth_m": 0.947,
-  "height_m": 1.04,
+  "width_m": 2.2,
+  "depth_m": 0.931,
+  "height_m": 1.069,
   "seat_height_m": 0.46,
   "seats": 3,
   "clearance_m": {
@@ -109840,22 +109842,16 @@
   },
   "parts": {
    "upholstery": [
-    "MAT-FAB-BLK-084",
     "MAT-FAB-BRG-084",
     "MAT-FAB-PLM-084",
     "MAT-FAB-BTL-084",
     "MAT-FAB-SAP-084",
-    "MAT-LEA-BLK-029",
+    "MAT-FAB-BLK-084",
     "MAT-LEA-OXB-029",
+    "MAT-LEA-BLK-029",
     "MAT-FAB-DMS-001",
     "MAT-FAB-RST-084",
     "MAT-FAB-GRY-084"
-   ],
-   "accent": [
-    "MAT-FAB-BLK-084",
-    "MAT-FAB-BRG-084",
-    "MAT-FAB-DMS-001",
-    "MAT-FAB-PLM-084"
    ],
    "wood": [
     "MAT-PNT-GBK-001",
@@ -109868,16 +109864,15 @@
    ]
   },
   "default_materials": {
-   "upholstery": "MAT-FAB-BLK-084",
-   "accent": "MAT-FAB-BLK-084",
+   "upholstery": "MAT-FAB-BRG-084",
    "wood": "MAT-PNT-GBK-001",
    "metal": "MAT-MET-BBZ-001"
   },
   "price_tier": "premium",
   "price_sar": 13400,
   "price_estimated": true,
-  "spec_en": "Gothic sofa: arms that flare outward at the top, a tight back with wings, two loose welted seat cushions, on turned legs, with nailhead trim, bullion fringe along the seat rail; offered in 10 upholstery colourways, 2250 x 945 x 1040 mm.",
-  "spec_ar": "كنبة جوثيك: مساند إيد بتفتح لبرا من فوق، وضهر ثابت بجناحين، واتنين مخدات قعدة سايبة بالبايبينج، على رجول مخروطة، مع تقفيل مسامير زخرفية، وشراشيب على حرف القعدة؛ متاحة بـ10 لون تنجيد، 2250 x 945 x 1040 mm.",
+  "spec_en": "Gothic sofa: square track arms, a tight back with a pointed arched top, two loose welted seat cushions, on turned legs, with lancet-arch tracery with trefoils on the back, and posts with crocketed spires, nailhead trim; offered in 10 upholstery colourways, 2200 x 930 x 1070 mm.",
+  "spec_ar": "كنبة جوثيك: مساند إيد مربعة مستقيمة، وضهر ثابت بقوس مدبّب من فوق، واتنين مخدات قعدة سايبة بالبايبينج، على رجول مخروطة، مع زخرفة أقواس مدببة بفصوص ثلاثية على الضهر، وأعمدة بقمم مدببة مزخرفة، وتقفيل مسامير زخرفية؛ متاحة بـ10 لون تنجيد، 2200 x 930 x 1070 mm.",
   "source": "Procedural (this library, tools/procedural/sofa_kit.py, sofa)",
   "source_url": null,
   "author": "asset-library pipeline",
@@ -109893,24 +109888,17 @@
    "textures": "library/furniture/SOF/SOF-GTH-BLD-220/textures/",
    "colourways_strip": "library/furniture/SOF/SOF-GTH-BLD-220/SOF-GTH-BLD-220_colourways.jpg"
   },
-  "web_glb_bytes": 986032,
-  "tris_full": 104316,
-  "tris_web": 100000,
+  "web_glb_bytes": 371608,
+  "tris_full": 85540,
+  "tris_web": 85540,
   "qa_pass": true,
   "qa_review_flags": [],
   "qa_failed_checks": [],
-  "photoreal_review": "Gothic needs pointed-arch tracery or carved crest; this is a wing-back with fringe and studs in dark velvet, so it reads as dark classic rather than gothic.",
+  "photoreal_review": "Fixed: pointed-arch back with lancet tracery and trefoils in black lacquer, posts with crocketed spires at the back and arm fronts; burgundy default for contrast.",
   "site_style": "gothic",
   "site_family": "bold",
   "site_group": "moody",
   "colourways": [
-   {
-    "material": "MAT-FAB-BLK-084",
-    "colour": "black",
-    "name_en": "Velvet-look microfibre upholstery, black",
-    "name_ar": "قماش تنجيد قطيفة مايكروفايبر، أسود",
-    "image": "library/furniture/SOF/SOF-GTH-BLD-220/colourways/SOF-GTH-BLD-220_cw_MAT-FAB-BLK-084.jpg"
-   },
    {
     "material": "MAT-FAB-BRG-084",
     "colour": "red",
@@ -109940,11 +109928,11 @@
     "image": "library/furniture/SOF/SOF-GTH-BLD-220/colourways/SOF-GTH-BLD-220_cw_MAT-FAB-SAP-084.jpg"
    },
    {
-    "material": "MAT-LEA-BLK-029",
+    "material": "MAT-FAB-BLK-084",
     "colour": "black",
-    "name_en": "Full-grain leather, black",
-    "name_ar": "جلد طبيعي كامل الحبيبات، أسود",
-    "image": "library/furniture/SOF/SOF-GTH-BLD-220/colourways/SOF-GTH-BLD-220_cw_MAT-LEA-BLK-029.jpg"
+    "name_en": "Velvet-look microfibre upholstery, black",
+    "name_ar": "قماش تنجيد قطيفة مايكروفايبر، أسود",
+    "image": "library/furniture/SOF/SOF-GTH-BLD-220/colourways/SOF-GTH-BLD-220_cw_MAT-FAB-BLK-084.jpg"
    },
    {
     "material": "MAT-LEA-OXB-029",
@@ -109952,6 +109940,13 @@
     "name_en": "Full-grain leather, oxblood",
     "name_ar": "جلد طبيعي، أحمر دموي غامق (أوكسبلود)",
     "image": "library/furniture/SOF/SOF-GTH-BLD-220/colourways/SOF-GTH-BLD-220_cw_MAT-LEA-OXB-029.jpg"
+   },
+   {
+    "material": "MAT-LEA-BLK-029",
+    "colour": "black",
+    "name_en": "Full-grain leather, black",
+    "name_ar": "جلد طبيعي كامل الحبيبات، أسود",
+    "image": "library/furniture/SOF/SOF-GTH-BLD-220/colourways/SOF-GTH-BLD-220_cw_MAT-LEA-BLK-029.jpg"
    },
    {
     "material": "MAT-FAB-DMS-001",
@@ -109975,26 +109970,16 @@
     "image": "library/furniture/SOF/SOF-GTH-BLD-220/colourways/SOF-GTH-BLD-220_cw_MAT-FAB-GRY-084.jpg"
    }
   ],
-  "status": "needs_review",
+  "status": "approved",
   "finish": {
    "upholstery": {
-    "material": "MAT-FAB-BLK-084",
+    "material": "MAT-FAB-BRG-084",
     "type": "fabric",
-    "name_en": "Velvet-look microfibre upholstery, black",
-    "name_ar": "قماش تنجيد قطيفة مايكروفايبر، أسود",
-    "colour_hex": "#19191b",
-    "colour_family": "black",
-    "colour_ar": "أسود",
-    "colour_source": "from the material"
-   },
-   "accent": {
-    "material": "MAT-FAB-BLK-084",
-    "type": "fabric",
-    "name_en": "Velvet-look microfibre upholstery, black",
-    "name_ar": "قماش تنجيد قطيفة مايكروفايبر، أسود",
-    "colour_hex": "#19191b",
-    "colour_family": "black",
-    "colour_ar": "أسود",
+    "name_en": "Velvet-look microfibre upholstery, burgundy",
+    "name_ar": "قماش تنجيد مخمل، عنابي",
+    "colour_hex": "#671d28",
+    "colour_family": "red",
+    "colour_ar": "أحمر",
     "colour_source": "from the material"
    },
    "wood": {
@@ -110019,15 +110004,16 @@
    }
   },
   "colours": [
+   "red",
    "black",
    "gold"
   ],
   "colour_options": [
-   "black",
    "red",
    "purple",
    "green",
    "blue",
+   "black",
    "orange",
    "grey",
    "brown",
@@ -111645,9 +111631,9 @@
    "living",
    "majlis"
   ],
-  "width_m": 2.408,
-  "depth_m": 0.952,
-  "height_m": 0.9,
+  "width_m": 2.402,
+  "depth_m": 0.926,
+  "height_m": 1.055,
   "seat_height_m": 0.44,
   "seats": 3,
   "clearance_m": {
@@ -111676,21 +111662,21 @@
     "MAT-FAB-EMR-084"
    ],
    "wood": [
+    "MAT-MET-GLF-001",
     "MAT-WOD-WAL-066",
-    "MAT-WOD-TEA-068",
-    "MAT-MET-GLF-001"
+    "MAT-WOD-TEA-068"
    ]
   },
   "default_materials": {
    "upholstery": "MAT-FAB-EMR-084",
    "accent": "MAT-FAB-BRC-001",
-   "wood": "MAT-WOD-WAL-066"
+   "wood": "MAT-MET-GLF-001"
   },
   "price_tier": "premium",
   "price_sar": 11200,
   "price_estimated": true,
-  "spec_en": "Indian Mughal sofa: scroll arms with scrolled fronts, a camel back with a humped top line, one long bench seat cushion, on ring-turned legs, with 3 scatter cushions, two seat bolsters, tassels on the arms; offered in 10 upholstery colourways, 2410 x 950 x 900 mm.",
-  "spec_ar": "كنبة إنديان موغل: مساند إيد حلزونية بوش ملفوف، وضهر جملي بخط علوي مقوّس، ومخدة قعدة واحدة طويلة، على رجول مخروطة بحلقات، مع 3 خداديات، ومسندين أسطوانيين على القعدة، وشراريب على المساند؛ متاحة بـ10 لون تنجيد، 2410 x 950 x 900 mm.",
+  "spec_en": "Indian Mughal sofa: square track arms, a tight back with a cusped (multifoil) arched top, one long bench seat cushion, on ring-turned legs, with a cusped-arch outline on the back and baluster posts with onion finials, 3 scatter cushions, two seat bolsters; offered in 10 upholstery colourways, 2400 x 925 x 1055 mm.",
+  "spec_ar": "كنبة إنديان موغل: مساند إيد مربعة مستقيمة، وضهر ثابت بقوس مفصّص (متعدد الفصوص) من فوق، ومخدة قعدة واحدة طويلة، على رجول مخروطة بحلقات، مع إطار قوس مفصّص على الضهر وأعمدة مخروطة بقمم بصلية، و3 خداديات، ومسندين أسطوانيين على القعدة؛ متاحة بـ10 لون تنجيد، 2400 x 925 x 1055 mm.",
   "source": "Procedural (this library, tools/procedural/sofa_kit.py, sofa)",
   "source_url": null,
   "author": "asset-library pipeline",
@@ -111706,13 +111692,13 @@
    "textures": "library/furniture/SOF/SOF-MGH-WLD-240/textures/",
    "colourways_strip": "library/furniture/SOF/SOF-MGH-WLD-240/SOF-MGH-WLD-240_colourways.jpg"
   },
-  "web_glb_bytes": 485992,
-  "tris_full": 144264,
+  "web_glb_bytes": 469440,
+  "tris_full": 150752,
   "tris_web": 100000,
   "qa_pass": true,
   "qa_review_flags": [],
   "qa_failed_checks": [],
-  "photoreal_review": "Indian Mughal needs a cusped-arch carved or inlaid frame; the camel back and scroll arms give the outline only, and the gilt shows only on the legs.",
+  "photoreal_review": "Fixed: cusped (multifoil) arched back with a gilt cusped-arch outline, baluster posts with onion finials and an onion crest.",
   "site_style": "indian_mughal",
   "site_family": "world",
   "site_group": "asian",
@@ -111788,7 +111774,7 @@
     "image": "library/furniture/SOF/SOF-MGH-WLD-240/colourways/SOF-MGH-WLD-240_cw_MAT-FAB-BRC-001.jpg"
    }
   ],
-  "status": "needs_review",
+  "status": "approved",
   "finish": {
    "upholstery": {
     "material": "MAT-FAB-EMR-084",
@@ -111811,20 +111797,20 @@
     "colour_source": "from the material"
    },
    "wood": {
-    "material": "MAT-WOD-WAL-066",
-    "type": "wood",
-    "name_en": "Walnut, satin lacquer",
-    "name_ar": "خشب الجوز بورنيش ساتان",
-    "colour_hex": "#593413",
-    "colour_family": "brown",
-    "colour_ar": "بني",
+    "material": "MAT-MET-GLF-001",
+    "type": "metal",
+    "name_en": "Gilded gold leaf, burnished",
+    "name_ar": "تذهيب بورق الدهب، ملمّع",
+    "colour_hex": "#d5ab5d",
+    "colour_family": "gold",
+    "colour_ar": "دهبي / نحاسي",
     "colour_source": "from the material"
    }
   },
   "colours": [
    "green",
    "cream",
-   "brown"
+   "gold"
   ],
   "colour_options": [
    "green",
@@ -111835,12 +111821,12 @@
    "red",
    "pink",
    "cream",
-   "brown",
-   "gold"
+   "gold",
+   "brown"
   ],
   "material_types": [
    "fabric",
-   "wood"
+   "metal"
   ]
  },
  {
@@ -112702,9 +112688,9 @@
   "rooms": [
    "living"
   ],
-  "width_m": 2.212,
+  "width_m": 2.282,
   "depth_m": 0.926,
-  "height_m": 0.895,
+  "height_m": 0.888,
   "seat_height_m": 0.44,
   "seats": 3,
   "clearance_m": {
@@ -112751,8 +112737,8 @@
   "price_tier": "premium",
   "price_sar": 9600,
   "price_estimated": true,
-  "spec_en": "Safari sofa: open wooden arms with woven cane panels, loose welted back cushions, two loose welted seat cushions, on an exposed wooden rail frame with crossed X-frame ends, with 2 scatter cushions; offered in 10 upholstery colourways, 2210 x 925 x 895 mm.",
-  "spec_ar": "كنبة سفاري: مساند إيد خشب مفتوحة بحشوة خيزران مجدول، ومساند ضهر سايبة بالبايبينج، واتنين مخدات قعدة سايبة بالبايبينج، على شاسيه خشب ظاهر وقاعدة رجول متقاطعة X، مع 2 خداديات؛ متاحة بـ10 لون تنجيد، 2210 x 925 x 895 mm.",
+  "spec_en": "Safari sofa: open wooden arms with woven cane panels, loose welted back cushions, two loose welted seat cushions, on an exposed wooden rail frame with crossed X-frame ends, with 2 scatter cushions; offered in 10 upholstery colourways, 2280 x 925 x 890 mm.",
+  "spec_ar": "كنبة سفاري: مساند إيد خشب مفتوحة بحشوة خيزران مجدول، ومساند ضهر سايبة بالبايبينج، واتنين مخدات قعدة سايبة بالبايبينج، على شاسيه خشب ظاهر وقاعدة رجول متقاطعة X، مع 2 خداديات؛ متاحة بـ10 لون تنجيد، 2280 x 925 x 890 mm.",
   "source": "Procedural (this library, tools/procedural/sofa_kit.py, sofa)",
   "source_url": null,
   "author": "asset-library pipeline",
@@ -112768,13 +112754,13 @@
    "textures": "library/furniture/SOF/SOF-SAF-WLD-220/textures/",
    "colourways_strip": "library/furniture/SOF/SOF-SAF-WLD-220/SOF-SAF-WLD-220_colourways.jpg"
   },
-  "web_glb_bytes": 738940,
-  "tris_full": 179552,
+  "web_glb_bytes": 747804,
+  "tris_full": 181032,
   "tris_web": 100000,
   "qa_pass": true,
   "qa_review_flags": [],
   "qa_failed_checks": [],
-  "photoreal_review": "The crossed X-frame ends are hidden under the body and read as a sled base at thumbnail size; the campaign-style X ends need to sit outside the arms to read.",
+  "photoreal_review": "Fixed: campaign X-frame ends now stand outside the frame, taller (180 mm) with a turned boss, and read clearly.",
   "site_style": "safari",
   "site_family": "world",
   "site_group": "african",
@@ -112850,7 +112836,7 @@
     "image": "library/furniture/SOF/SOF-SAF-WLD-220/colourways/SOF-SAF-WLD-220_cw_MAT-FAB-COC-066.jpg"
    }
   ],
-  "status": "needs_review",
+  "status": "approved",
   "finish": {
    "upholstery": {
     "material": "MAT-LEA-TAN-029",

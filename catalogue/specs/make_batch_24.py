@@ -42,9 +42,9 @@ S("dark_academia", "DKA", CLS + MOD, "premium", 12200,
   dict(W=2.10, D=0.92, H=0.80, seat_h=0.46, arm="shelter", arm_w=0.16, arm_h=0.80, back="tufted", tuft_n=9, base="legs", leg="bun", leg_h=0.09, nailheads=True, seat_n=2),
   wood=[WAL, MAH], metal=[BRS, BBZ])
 S("gothic", "GTH", CLS + MOD, "premium", 13400,
-  [V("BLK"), V("BRG"), V("PLM"), V("BTL"), V("SAP"), L("BLK"), L("OXB"), DMS, V("RST"), V("GRY")],
-  dict(W=2.20, D=0.92, H=1.04, seat_h=0.46, arm="flare", arm_w=0.13, arm_h=0.68, back="wing", back_t=0.17, base="legs", leg="turned", leg_h=0.14, fringe=True, nailheads=True, seat_n=2),
-  wood=["MAT-PNT-GBK-001", SMK, MAH], metal=[BBZ, BLKM], accent=[V("BLK"), V("BRG"), DMS, V("PLM")])
+  [V("BRG"), V("PLM"), V("BTL"), V("SAP"), V("BLK"), L("OXB"), L("BLK"), DMS, V("RST"), V("GRY")],
+  dict(W=2.20, D=0.92, H=1.06, seat_h=0.46, arm="track", arm_w=0.12, arm_h=0.66, back="arch", arch="pointed", camel=0.27, back_t=0.17, base="legs", leg="turned", leg_h=0.14, nailheads=True, seat_n=2, carve="gothic"),
+  wood=["MAT-PNT-GBK-001", SMK, MAH], metal=[BBZ, BLKM])
 S("moody_modern", "MDY", MOD, "premium", 9800,
   [F("CHR"), V("TEA"), V("BTL"), V("BLK"), V("SAP"), V("PLM"), F("PTL"), F("BLK"), L("BLK"), L("CHC")],
   dict(W=2.50, D=1.00, H=0.76, seat_h=0.43, arm="track", arm_w=0.22, arm_h=0.58, back="loose", base="legs", leg="metal", leg_h=0.06, seat_n=3, soft=0.03),
@@ -82,8 +82,8 @@ S("thai_contemporary", "THA", BOH + WRM, "premium", 9400,
   wood=[TEA, WAL], accent=[V("OGD"), V("PLM"), V("EMR"), BRC])
 S("indian_mughal", "MGH", BOH + ARB, "premium", 11200,
   [V("EMR"), V("SAP"), V("PLM"), V("OGD"), V("RST"), V("BRG"), V("TEA"), V("PNK"), V("CPR"), BRC],
-  dict(W=2.40, D=0.92, H=0.90, seat_h=0.44, arm="scroll", arm_w=0.18, arm_h=0.64, back="camel", camel=0.14, back_t=0.16, base="legs", leg="spindle", leg_h=0.13, leg_r=0.026, bolsters=True, tassels=True, pillows=3, seat="bench"),
-  wood=[WAL, TEA, "MAT-MET-GLF-001"], accent=[BRC, V("OGD"), V("PNK"), V("EMR")], rooms=LM)
+  dict(W=2.40, D=0.92, H=0.92, seat_h=0.44, arm="track", arm_w=0.14, arm_h=0.62, back="arch", arch="cusped", camel=0.21, back_t=0.16, base="legs", leg="spindle", leg_h=0.13, leg_r=0.026, bolsters=True, pillows=3, seat="bench", carve="mughal"),
+  wood=["MAT-MET-GLF-001", WAL, TEA], accent=[BRC, V("OGD"), V("PNK"), V("EMR")], rooms=LM)
 S("hacienda", "HCD", BOH + CLS, "premium", 9200,
   [L("SDL"), L("CHC"), L("TAN"), TER, F("RST"), F("OCH"), F("CML"), F("OLV"), F("CBT"), F("RED")],
   dict(W=2.30, D=0.94, H=0.84, seat_h=0.45, arm="wood", arm_w=0.10, arm_h=0.64, back="tight", back_t=0.17, base="frame", leg="block", leg_h=0.12, nailheads=True, pillows=2, seat_n=2),
@@ -102,7 +102,7 @@ S("african_tribal", "AFT", BOH, "mid", 7600,
   wood=[SMK, WAL], accent=[MUD, KLM, F("OCH"), F("BLK")])
 S("safari", "SAF", BOH + CLS, "premium", 9600,
   [L("TAN"), L("SDL"), L("CHC"), L("CAR"), F("CML"), F("OLV"), F("SND"), F("MOS"), F("OAT"), F("COC")],
-  dict(W=2.20, D=0.92, H=0.82, seat_h=0.44, arm="cane", arm_w=0.08, arm_h=0.62, back="loose", base="frame", leg="xframe", leg_h=0.14, pillows=2, seat_n=2),
+  dict(W=2.20, D=0.92, H=0.82, seat_h=0.44, arm="cane", arm_w=0.08, arm_h=0.62, back="loose", base="frame", leg="xframe", leg_h=0.18, pillows=2, seat_n=2),
   wood=[TEA, SMK, MAH], cane=[RTN, CANE], accent=[F("OLV"), F("CML"), MUD, L("TAN")])
 S("afro_modern", "AFM", BOH + MOD, "premium", 9200,
   [F("OCH"), F("RST"), F("COC"), F("BLK"), F("OLV"), V("CGN"), V("MUS"), L("CAR"), L("CHC"), MUD],

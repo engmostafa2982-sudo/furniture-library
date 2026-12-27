@@ -6630,5 +6630,100 @@
   "status": "approved",
   "colour_family": "black",
   "colour_ar": "أسود"
+ },
+ {
+  "code": "MAT-CON-BRD-001",
+  "type": "stone",
+  "subtype": "board-formed architectural concrete (GFRC), sealed matt",
+  "name_en": "Board-formed concrete, grey, sealed matt",
+  "name_ar": "خرسانة بأثر ألواح الشدة، رمادي، مطفية ومعزولة",
+  "base_colour_hex": "#726e66",
+  "tintable": false,
+  "repeat_m": 1.2,
+  "texture_res": "2K",
+  "texture_files": [
+   "_sources/owned/ConcreteBoard001/2K/ConcreteBoard001_2K-JPG_Color.jpg",
+   "_sources/owned/ConcreteBoard001/2K/ConcreteBoard001_2K-JPG_NormalGL.jpg",
+   "_sources/owned/ConcreteBoard001/2K/ConcreteBoard001_2K-JPG_Roughness.jpg"
+  ],
+  "applies_to": [
+   "base",
+   "body",
+   "stone",
+   "concrete"
+  ],
+  "price_sar_m2": 520,
+  "price_estimated": true,
+  "source": "Made for this library (tools/make_owned_textures_b25.py, ConcreteBoard001)",
+  "source_url": null,
+  "licence": "Owned (made for this library)",
+  "licence_url": null,
+  "status": "approved",
+  "colour_family": "grey",
+  "colour_ar": "رمادي"
+ },
+ {
+  "code": "MAT-STN-ALU-001",
+  "type": "stone",
+  "subtype": "AlUla-type sandstone, honed and sealed",
+  "name_en": "AlUla sandstone, sand-ochre, honed",
+  "name_ar": "حجر رملي على طراز العُلا، رملي أوكر، مصقول مطفي",
+  "base_colour_hex": "#ac7a56",
+  "tintable": false,
+  "repeat_m": 0.6,
+  "texture_res": "2K",
+  "texture_files": [
+   "_sources/owned/SandstoneAlUla001/2K/SandstoneAlUla001_2K-JPG_Color.jpg",
+   "_sources/owned/SandstoneAlUla001/2K/SandstoneAlUla001_2K-JPG_NormalGL.jpg",
+   "_sources/owned/SandstoneAlUla001/2K/SandstoneAlUla001_2K-JPG_Roughness.jpg"
+  ],
+  "applies_to": [
+   "top",
+   "base",
+   "body",
+   "stone"
+  ],
+  "price_sar_m2": 950,
+  "price_estimated": true,
+  "source": "Made for this library (tools/make_owned_textures_b25.py, SandstoneAlUla001)",
+  "source_url": null,
+  "licence": "Owned (made for this library)",
+  "licence_url": null,
+  "status": "approved",
+  "colour_family": "beige",
+  "colour_ar": "بيج"
+ },
+ {
+  "code": "MAT-FAB-OTV-002",
+  "type": "fabric",
+  "subtype": "voided silk-look velvet with metal-thread ground (catma type)",
+  "name_en": "Catma-type voided velvet, crimson pile on gold",
+  "name_ar": "قطيفة عثماني محفورة (طراز الچاتما)، وبر قرمزي على أرضية خيط دهب",
+  "base_colour_hex": "#822521",
+  "tintable": false,
+  "repeat_m": 0.64,
+  "texture_res": "2K",
+  "texture_files": [
+   "_sources/owned/OttomanVelvet002/2K/OttomanVelvet002_2K-JPG_Color.jpg",
+   "_sources/owned/OttomanVelvet002/2K/OttomanVelvet002_2K-JPG_Metalness.jpg",
+   "_sources/owned/OttomanVelvet002/2K/OttomanVelvet002_2K-JPG_NormalGL.jpg",
+   "_sources/owned/OttomanVelvet002/2K/OttomanVelvet002_2K-JPG_Roughness.jpg"
+  ],
+  "applies_to": [
+   "fabric",
+   "cushion",
+   "seat",
+   "upholstery",
+   "accent"
+  ],
+  "price_sar_m2": 480,
+  "price_estimated": true,
+  "source": "Made for this library (tools/make_owned_textures_b25.py, OttomanVelvet002)",
+  "source_url": null,
+  "licence": "Owned (made for this library)",
+  "licence_url": null,
+  "status": "approved",
+  "colour_family": "red",
+  "colour_ar": "أحمر"
  }
 ]

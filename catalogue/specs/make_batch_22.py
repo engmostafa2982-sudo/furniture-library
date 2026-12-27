@@ -69,8 +69,8 @@ S("bauhaus", "BHS", MOD + SCN, "mid", 7400,
   metal=[CHRM, BLKM])
 S("brutalist", "BRT", MOD, "premium", 8800,
   [F("CHR"), F("STN"), F("FOG"), F("GRG"), F("BLK"), F("SND"), F("MOS"), F("OCH"), F("RST"), F("COC")],
-  dict(W=2.40, D=0.98, H=0.70, seat_h=0.42, arm="block", arm_w=0.30, arm_h=0.50, back="tight", back_t=0.22, seat="bench", base="plinth", plinth_h=0.12, plinth_inset=0.02, soft=0.015),
-  wood=[CON, SMK], base_note=("cast concrete", "خرسانة مصبوبة"))
+  dict(W=2.40, D=0.98, H=0.70, seat_h=0.42, arm="block", arm_w=0.30, arm_h=0.50, back="tight", back_t=0.22, seat="bench", base="plinth", plinth_h=0.16, plinth_inset=0.0, soft=0.015),
+  wood=["MAT-CON-BRD-001", CON, SMK], base_note=("board-formed concrete", "خرسانة بأثر ألواح الشدة"))
 
 # ============================================================ CLASSIC family (16)
 S("classic", "CLA", CLS, "premium", 9800,
@@ -91,12 +91,12 @@ S("french_parisian", "FRP", CLS, "premium", 10400,
   wood=[PWH, PGR, GLF], accent=[V("IVR"), V("GRY"), V("OGD"), V("PWB")])
 S("baroque", "BRQ", CLS, "luxury", 18500,
   [V("BRG"), DMS, V("EMR"), V("NVY"), V("OGD"), V("PLM"), V("CHP"), V("SAP"), V("BTL"), V("CGN")],
-  dict(W=2.40, D=0.95, H=1.00, seat_h=0.47, arm="scroll", arm_w=0.19, arm_h=0.68, back="camel", camel=0.16, back_t=0.17, base="legs", leg="cabriole", leg_h=0.15, leg_r=0.026, fringe=True, nailheads=True, bolsters=True, seat_n=3),
+  dict(W=2.40, D=0.95, H=1.00, seat_h=0.47, arm="scroll", arm_w=0.19, arm_h=0.68, back="camel", camel=0.16, back_t=0.17, base="legs", leg="cabriole", leg_h=0.15, leg_r=0.026, fringe=True, nailheads=True, bolsters=True, seat_n=3, carve="baroque"),
   wood=[GLF, MAH, WAL], metal=[BRS, GLF], accent=[DMS, V("OGD"), V("BRG"), BRC])
 S("rococo", "RCC", CLS, "premium", 13800,
   [V("PWB"), V("BLS"), V("LIL"), V("PNK"), F("MNT"), V("IVR"), F("SKY"), F("ROS"), V("CHP"), V("OGD")],
-  dict(W=2.10, D=0.88, H=0.94, seat_h=0.46, arm="flare", arm_w=0.12, arm_h=0.66, back="camel", camel=0.12, back_t=0.15, seat="tufted", base="legs", leg="cabriole", leg_h=0.17, leg_r=0.020),
-  wood=[PDE, PWH, GLF])
+  dict(W=2.10, D=0.88, H=0.94, seat_h=0.46, arm="pad", arm_w=0.08, arm_h=0.64, back="camel", camel=0.12, back_t=0.15, seat="tufted", base="legs", leg="cabriole", leg_h=0.17, leg_r=0.020, carve="rococo"),
+  wood=[GLF, PDE, PWH])
 S("empire", "EMP", CLS, "premium", 14200,
   [V("BRG"), V("EMR"), V("NVY"), V("OGD"), V("CGN"), V("SAP"), V("BTL"), V("PLM"), V("CHP"), V("RST")],
   dict(W=2.20, D=0.90, H=0.86, seat_h=0.46, arm="scroll", arm_w=0.18, arm_h=0.66, back="tight", back_t=0.17, base="frame", leg="bun", leg_h=0.12, bolsters=True, nailheads=True, seat_n=2),
@@ -127,7 +127,7 @@ S("art_deco", "DCO", CLS + MOD, "luxury", 15800,
   wood=[PGB, WAL, BRS], base_note=("piano-black lacquer or brass", "لاكيه أسود بيانو أو نحاس"))
 S("art_nouveau", "NVU", CLS, "premium", 11200,
   [F("SGE"), V("OLV"), F("MOS"), V("PLM"), V("OGD"), V("TEA"), V("CPR"), V("LIL"), V("RST"), V("CGN")],
-  dict(W=2.10, D=0.88, H=0.90, seat_h=0.46, arm="wood", arm_w=0.06, arm_h=0.64, back="camel", camel=0.10, back_t=0.14, base="legs", leg="sabre", leg_h=0.14, seat_n=2),
+  dict(W=2.10, D=0.88, H=0.90, seat_h=0.46, arm="wood", arm_w=0.06, arm_h=0.64, back="camel", camel=0.10, back_t=0.14, base="legs", leg="sabre", leg_h=0.14, seat_n=2, carve="nouveau"),
   wood=[WAL, MAH])
 S("postmodern", "PMO", MOD + CLS, "mid", 7600,
   [F("BLS"), F("MNT"), F("LAV"), F("YEL"), F("CRL"), F("TRQ"), F("PNK"), F("SKY"), F("OCH"), F("CBT")],
@@ -153,8 +153,8 @@ S("asiri", "ASR", ARB + BOH, "premium", 8200,
   wood=[PQT, TEA], accent=[TER, F("RST"), V("EMR"), SAD], rooms=LM, base_note=("hand-painted Al-Qatt Al-Asiri bands", "مرسوم يدوي بخطوط القط العسيري"))
 S("alula", "ALU", ARB + WRM, "premium", 11200,
   [F("CML"), F("SND"), F("OCH"), F("RST"), F("COC"), TER, F("OAT"), B("TDY"), L("SDL"), L("CAR")],
-  dict(W=2.50, D=0.96, H=0.76, seat_h=0.43, arm="slope", arm_w=0.22, arm_h=0.58, back="tight", back_t=0.20, seat="bench", base="plinth", plinth_h=0.10, plinth_inset=0.03, soft=0.05),
-  wood=[SND, TRV, TEA], rooms=LM, base_note=("honed sandstone", "حجر رملي مطفي"))
+  dict(W=2.50, D=0.96, H=0.76, seat_h=0.43, arm="slope", arm_w=0.22, arm_h=0.58, back="tight", back_t=0.20, seat="bench", base="plinth", plinth_h=0.14, plinth_inset=0.03, plinth_blocks=3, soft=0.05),
+  wood=["MAT-STN-ALU-001", TRV, TEA], rooms=LM, base_note=("three dressed blocks of honed AlUla sandstone", "تلات بلوكات حجر رملي عُلا مصقول مطفي"))
 S("bedouin_sadu", "SDU", ARB + BOH, "mid", 5600,
   [SDU, F("RED"), F("RST"), F("BLK"), F("CML"), F("OCH"), TER, F("COC"), F("OAT"), L("TAN")],
   dict(W=2.40, D=0.90, H=0.70, seat_h=0.38, seat_t=0.16, arm="bolster", arm_w=0.20, arm_h=0.56, back="low", back_t=0.18, seat="bench", base="floor", pillows=3, soft=0.03),

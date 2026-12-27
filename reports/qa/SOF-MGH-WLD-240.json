@@ -24,7 +24,7 @@
   {
    "check": "dims_match_catalogue",
    "pass": true,
-   "detail": "[2.408 0.952 0.9  ] vs [2.408 0.952 0.9  ]"
+   "detail": "[2.402 0.926 1.055] vs [2.402 0.926 1.055]"
   },
   {
    "check": "origin_footprint_centre_on_floor",
@@ -34,17 +34,17 @@
   {
    "check": "z_up_positive",
    "pass": true,
-   "detail": "z range 0.000..0.900"
+   "detail": "z range 0.000..1.055"
   },
   {
    "check": "front_faces_minus_y",
    "pass": true,
-   "detail": "mean y of top quarter = 0.357 (back must be +Y)"
+   "detail": "mean y of top quarter = 0.346 (back must be +Y)"
   },
   {
    "check": "normals_consistent",
    "pass": true,
-   "detail": "0.40% of sampled faces point into the solid (16/4000)"
+   "detail": "0.88% of sampled faces point into the solid (35/4000)"
   },
   {
    "check": "no_duplicate_faces",
@@ -94,17 +94,17 @@
   {
    "check": "glb_import_matches_blend",
    "pass": true,
-   "detail": "slots=['SOF-MGH-WLD-240__accent', 'SOF-MGH-WLD-240__upholstery', 'SOF-MGH-WLD-240__wood'] bbox=[-1.204 -0.476  0.   ]..[1.204 0.476 0.9  ]"
+   "detail": "slots=['SOF-MGH-WLD-240__accent', 'SOF-MGH-WLD-240__upholstery', 'SOF-MGH-WLD-240__wood'] bbox=[-1.201 -0.463  0.   ]..[1.201 0.463 1.055]"
   },
   {
    "check": "gltf_round_trip",
    "pass": true,
-   "detail": "tris 144264->144264, slots equal=True"
+   "detail": "tris 150752->150752, slots equal=True"
   },
   {
    "check": "web_glb_under_1MB",
    "pass": true,
-   "detail": "0.486 MB"
+   "detail": "0.469 MB"
   },
   {
    "check": "web_same_name_slots",
@@ -114,17 +114,17 @@
   {
    "check": "web_same_silhouette_origin",
    "pass": true,
-   "detail": "bbox diff max 0.0 mm, tris 100000"
+   "detail": "bbox diff max 0.1 mm, tris 100000"
   },
   {
    "check": "plan_svg_true_scale",
    "pass": true,
-   "detail": "2448.0x992.0 mm incl. 20 mm margin"
+   "detail": "2442.0x966.0 mm incl. 20 mm margin"
   },
   {
    "check": "ifc_valid",
    "pass": true,
-   "detail": "dims [2.408 0.952 0.9  ]"
+   "detail": "dims [2.402 0.926 1.055]"
   },
   {
    "check": "thumbnail",
@@ -137,11 +137,13 @@
    "detail": "Owned (made for this library); textures CC0 1.0 (ambientCG)"
   }
  ],
- "warnings": [],
+ "warnings": [
+  "0.88% sampled faces look inward-facing (thin shells / interpenetrating parts)"
+ ],
  "review_flags": [],
  "web_draco": true,
  "pass": true,
- "web_bytes": 485992,
- "tris_full": 144264,
+ "web_bytes": 469440,
+ "tris_full": 150752,
  "tris_web": 100000
 }

@@ -460,39 +460,35 @@
     "params": {
      "W": 2.2,
      "D": 0.92,
-     "H": 1.04,
+     "H": 1.06,
      "seat_h": 0.46,
-     "arm": "flare",
-     "arm_w": 0.13,
-     "arm_h": 0.68,
-     "back": "wing",
+     "arm": "track",
+     "arm_w": 0.12,
+     "arm_h": 0.66,
+     "back": "arch",
+     "arch": "pointed",
+     "camel": 0.27,
      "back_t": 0.17,
      "base": "legs",
      "leg": "turned",
      "leg_h": 0.14,
-     "fringe": true,
      "nailheads": true,
-     "seat_n": 2
+     "seat_n": 2,
+     "carve": "gothic"
     }
    },
    "slots": {
     "upholstery": [
-     "MAT-FAB-BLK-084",
      "MAT-FAB-BRG-084",
      "MAT-FAB-PLM-084",
      "MAT-FAB-BTL-084",
      "MAT-FAB-SAP-084",
-     "MAT-LEA-BLK-029",
+     "MAT-FAB-BLK-084",
      "MAT-LEA-OXB-029",
+     "MAT-LEA-BLK-029",
      "MAT-FAB-DMS-001",
      "MAT-FAB-RST-084",
      "MAT-FAB-GRY-084"
-    ],
-    "accent": [
-     "MAT-FAB-BLK-084",
-     "MAT-FAB-BRG-084",
-     "MAT-FAB-DMS-001",
-     "MAT-FAB-PLM-084"
     ],
     "wood": [
      "MAT-PNT-GBK-001",
@@ -505,19 +501,18 @@
     ]
    },
    "default_materials": {
-    "upholstery": "MAT-FAB-BLK-084",
-    "accent": "MAT-FAB-BLK-084",
+    "upholstery": "MAT-FAB-BRG-084",
     "wood": "MAT-PNT-GBK-001",
     "metal": "MAT-MET-BBZ-001"
    },
    "colourways": [
-    "MAT-FAB-BLK-084",
     "MAT-FAB-BRG-084",
     "MAT-FAB-PLM-084",
     "MAT-FAB-BTL-084",
     "MAT-FAB-SAP-084",
-    "MAT-LEA-BLK-029",
+    "MAT-FAB-BLK-084",
     "MAT-LEA-OXB-029",
+    "MAT-LEA-BLK-029",
     "MAT-FAB-DMS-001",
     "MAT-FAB-RST-084",
     "MAT-FAB-GRY-084"
@@ -540,8 +535,8 @@
    "price_tier": "premium",
    "price_sar": 13400,
    "price_est": true,
-   "spec_en": "Gothic sofa: arms that flare outward at the top, a tight back with wings, two loose welted seat cushions, on turned legs, with nailhead trim, bullion fringe along the seat rail; offered in 10 upholstery colourways, 2250 x 945 x 1040 mm.",
-   "spec_ar": "كنبة جوثيك: مساند إيد بتفتح لبرا من فوق، وضهر ثابت بجناحين، واتنين مخدات قعدة سايبة بالبايبينج، على رجول مخروطة، مع تقفيل مسامير زخرفية، وشراشيب على حرف القعدة؛ متاحة بـ10 لون تنجيد، 2250 x 945 x 1040 mm."
+   "spec_en": "Gothic sofa: square track arms, a tight back with a pointed arched top, two loose welted seat cushions, on turned legs, with lancet-arch tracery with trefoils on the back, and posts with crocketed spires, nailhead trim; offered in 10 upholstery colourways, 2200 x 930 x 1070 mm.",
+   "spec_ar": "كنبة جوثيك: مساند إيد مربعة مستقيمة، وضهر ثابت بقوس مدبّب من فوق، واتنين مخدات قعدة سايبة بالبايبينج، على رجول مخروطة، مع زخرفة أقواس مدببة بفصوص ثلاثية على الضهر، وأعمدة بقمم مدببة مزخرفة، وتقفيل مسامير زخرفية؛ متاحة بـ10 لون تنجيد، 2200 x 930 x 1070 mm."
   },
   {
    "code": "SOF-MDY-BLD-250",
@@ -1268,22 +1263,23 @@
     "params": {
      "W": 2.4,
      "D": 0.92,
-     "H": 0.9,
+     "H": 0.92,
      "seat_h": 0.44,
-     "arm": "scroll",
-     "arm_w": 0.18,
-     "arm_h": 0.64,
-     "back": "camel",
-     "camel": 0.14,
+     "arm": "track",
+     "arm_w": 0.14,
+     "arm_h": 0.62,
+     "back": "arch",
+     "arch": "cusped",
+     "camel": 0.21,
      "back_t": 0.16,
      "base": "legs",
      "leg": "spindle",
      "leg_h": 0.13,
      "leg_r": 0.026,
      "bolsters": true,
-     "tassels": true,
      "pillows": 3,
-     "seat": "bench"
+     "seat": "bench",
+     "carve": "mughal"
     }
    },
    "slots": {
@@ -1306,15 +1302,15 @@
      "MAT-FAB-EMR-084"
     ],
     "wood": [
+     "MAT-MET-GLF-001",
      "MAT-WOD-WAL-066",
-     "MAT-WOD-TEA-068",
-     "MAT-MET-GLF-001"
+     "MAT-WOD-TEA-068"
     ]
    },
    "default_materials": {
     "upholstery": "MAT-FAB-EMR-084",
     "accent": "MAT-FAB-BRC-001",
-    "wood": "MAT-WOD-WAL-066"
+    "wood": "MAT-MET-GLF-001"
    },
    "colourways": [
     "MAT-FAB-EMR-084",
@@ -1347,8 +1343,8 @@
    "price_tier": "premium",
    "price_sar": 11200,
    "price_est": true,
-   "spec_en": "Indian Mughal sofa: scroll arms with scrolled fronts, a camel back with a humped top line, one long bench seat cushion, on ring-turned legs, with 3 scatter cushions, two seat bolsters, tassels on the arms; offered in 10 upholstery colourways, 2410 x 950 x 900 mm.",
-   "spec_ar": "كنبة إنديان موغل: مساند إيد حلزونية بوش ملفوف، وضهر جملي بخط علوي مقوّس، ومخدة قعدة واحدة طويلة، على رجول مخروطة بحلقات، مع 3 خداديات، ومسندين أسطوانيين على القعدة، وشراريب على المساند؛ متاحة بـ10 لون تنجيد، 2410 x 950 x 900 mm."
+   "spec_en": "Indian Mughal sofa: square track arms, a tight back with a cusped (multifoil) arched top, one long bench seat cushion, on ring-turned legs, with a cusped-arch outline on the back and baluster posts with onion finials, 3 scatter cushions, two seat bolsters; offered in 10 upholstery colourways, 2400 x 925 x 1055 mm.",
+   "spec_ar": "كنبة إنديان موغل: مساند إيد مربعة مستقيمة، وضهر ثابت بقوس مفصّص (متعدد الفصوص) من فوق، ومخدة قعدة واحدة طويلة، على رجول مخروطة بحلقات، مع إطار قوس مفصّص على الضهر وأعمدة مخروطة بقمم بصلية، و3 خداديات، ومسندين أسطوانيين على القعدة؛ متاحة بـ10 لون تنجيد، 2400 x 925 x 1055 mm."
   },
   {
    "code": "SOF-HCD-WLD-230",
@@ -1746,7 +1742,7 @@
      "back": "loose",
      "base": "frame",
      "leg": "xframe",
-     "leg_h": 0.14,
+     "leg_h": 0.18,
      "pillows": 2,
      "seat_n": 2
     }
@@ -1816,8 +1812,8 @@
    "price_tier": "premium",
    "price_sar": 9600,
    "price_est": true,
-   "spec_en": "Safari sofa: open wooden arms with woven cane panels, loose welted back cushions, two loose welted seat cushions, on an exposed wooden rail frame with crossed X-frame ends, with 2 scatter cushions; offered in 10 upholstery colourways, 2210 x 925 x 895 mm.",
-   "spec_ar": "كنبة سفاري: مساند إيد خشب مفتوحة بحشوة خيزران مجدول، ومساند ضهر سايبة بالبايبينج، واتنين مخدات قعدة سايبة بالبايبينج، على شاسيه خشب ظاهر وقاعدة رجول متقاطعة X، مع 2 خداديات؛ متاحة بـ10 لون تنجيد، 2210 x 925 x 895 mm."
+   "spec_en": "Safari sofa: open wooden arms with woven cane panels, loose welted back cushions, two loose welted seat cushions, on an exposed wooden rail frame with crossed X-frame ends, with 2 scatter cushions; offered in 10 upholstery colourways, 2280 x 925 x 890 mm.",
+   "spec_ar": "كنبة سفاري: مساند إيد خشب مفتوحة بحشوة خيزران مجدول، ومساند ضهر سايبة بالبايبينج، واتنين مخدات قعدة سايبة بالبايبينج، على شاسيه خشب ظاهر وقاعدة رجول متقاطعة X، مع 2 خداديات؛ متاحة بـ10 لون تنجيد، 2280 x 925 x 890 mm."
   },
   {
    "code": "SOF-AFM-WLD-240",

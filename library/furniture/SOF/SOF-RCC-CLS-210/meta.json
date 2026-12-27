@@ -1,27 +1,27 @@
 {
  "code": "SOF-RCC-CLS-210",
  "dims_m": [
-  2.1505,
-  0.881,
-  0.94
+  2.1327,
+  0.908,
+  0.9985
  ],
  "seat_height_m": 0.46,
  "slots": [
   "upholstery",
   "wood"
  ],
- "full_tris": 148294,
- "web_tris": 100000,
- "web_bytes": 986316,
- "web_tex_px": 1024,
- "web_draco": true,
+ "full_tris": 157586,
+ "web_tris": 24000,
+ "web_bytes": 996700,
+ "web_tex_px": 512,
+ "web_draco": false,
  "textures": [
   "SOF-RCC-CLS-210_Fabric084PowderBlue_Color_2k.jpg",
   "SOF-RCC-CLS-210_Fabric084PowderBlue_NormalGL_2k.jpg",
   "SOF-RCC-CLS-210_Fabric084PowderBlue_Roughness_2k.jpg",
-  "SOF-RCC-CLS-210_PaintDuckEgg001_Color_2k.jpg",
-  "SOF-RCC-CLS-210_PaintDuckEgg001_NormalGL_2k.jpg",
-  "SOF-RCC-CLS-210_PaintDuckEgg001_Roughness_2k.jpg"
+  "SOF-RCC-CLS-210_GoldLeaf001_Color_2k.jpg",
+  "SOF-RCC-CLS-210_GoldLeaf001_NormalGL_2k.jpg",
+  "SOF-RCC-CLS-210_GoldLeaf001_Roughness_2k.jpg"
  ],
  "texture_res": "2k",
  "licence": {
@@ -41,14 +41,14 @@
   "colourways_strip": "library/furniture/SOF/SOF-RCC-CLS-210/SOF-RCC-CLS-210_colourways.jpg"
  },
  "build_log": [
-  "cleanup: 13 degenerate faces dissolved",
-  "  31.1s geometry ok dims=[2.1505, 0.881, 0.94] faces=106679 slots=['upholstery', 'wood']",
-  "  31.1s seat height 0.46",
-  "  33.3s blend + full glb ok, textures=6",
-  "  65.2s plan svg ok",
-  "  65.9s ifc ok",
-  " 529.0s thumbnail ok",
-  " 535.5s web glb 0.99 MB, tex 1024px q80, tris 100000, draco=True"
+  "cleanup: 10 degenerate faces dissolved",
+  "  12.2s geometry ok dims=[2.1327, 0.908, 0.9985] faces=111440 slots=['upholstery', 'wood']",
+  "  12.2s seat height 0.46",
+  "  13.5s blend + full glb ok, textures=6",
+  "  34.0s plan svg ok",
+  "  34.8s ifc ok",
+  " 331.7s thumbnail ok",
+  " 335.6s web glb 1.00 MB, tex 512px q75, tris 24000, draco=False"
  ],
  "colourways": [
   {

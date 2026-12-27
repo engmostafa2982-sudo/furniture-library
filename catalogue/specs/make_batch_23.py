@@ -33,9 +33,9 @@ S("damascene", "DMC", ARB + CLS, "luxury", 15200,
   dict(W=2.30, D=0.92, H=0.94, seat_h=0.46, arm="scroll", arm_w=0.18, arm_h=0.66, back="camel", camel=0.08, back_t=0.16, base="frame", leg="bracket", leg_h=0.12, nailheads=True, bolsters=True, seat_n=2),
   wood=[WAL, MAH], metal=[BRS, SLV], accent=[BRC, V("OGD"), V("BRG"), V("EMR")], rooms=LM)
 S("ottoman", "OTM", ARB + CLS, "premium", 12800,
-  [OTV, V("BRG"), V("EMR"), V("NVY"), V("OGD"), V("RST"), V("PLM"), V("CGN"), V("SAP"), V("BTL")],
-  dict(W=2.60, D=0.94, H=0.74, seat_h=0.42, seat_t=0.16, arm="bolster", arm_w=0.22, arm_h=0.58, back="low", back_t=0.18, seat="bench", base="skirt", fringe=True, tassels=True, pillows=4, pillow_s=0.44),
-  accent=[OTV, V("OGD"), V("BRG"), V("EMR")], rooms=LM)
+  [V("BRG"), "MAT-FAB-OTV-002", V("EMR"), V("NVY"), V("OGD"), V("RST"), V("PLM"), V("CGN"), V("SAP"), V("BTL")],
+  dict(W=2.60, D=0.94, H=0.74, seat_h=0.42, seat_t=0.16, arm="bolster", arm_w=0.22, arm_h=0.58, back="low", back_t=0.18, seat="bench", base="skirt", fringe=True, tassels=True, tassel_l=0.16, pillows=4, pillow_s=0.44),
+  accent=["MAT-FAB-OTV-002", V("OGD"), V("BRG"), V("EMR")], rooms=LM)
 S("persian", "PRS", ARB + BOH, "premium", 11800,
   [V("BRG"), V("NVY"), V("TEA"), F("TRQ"), V("SAP"), V("OGD"), V("RST"), V("EMR"), F("RED"), V("CHP")],
   dict(W=2.20, D=0.90, H=0.90, seat_h=0.45, arm="roll", arm_w=0.16, arm_h=0.62, back="buttoned", tuft_n=7, back_t=0.17, base="legs", leg="turned", leg_h=0.14, pillows=3, seat_n=2),

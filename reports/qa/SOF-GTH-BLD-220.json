@@ -19,12 +19,12 @@
   {
    "check": "slot_names",
    "pass": true,
-   "detail": "['SOF-GTH-BLD-220__accent', 'SOF-GTH-BLD-220__metal', 'SOF-GTH-BLD-220__upholstery', 'SOF-GTH-BLD-220__wood'] vs ['SOF-GTH-BLD-220__accent', 'SOF-GTH-BLD-220__metal', 'SOF-GTH-BLD-220__upholstery', 'SOF-GTH-BLD-220__wood']"
+   "detail": "['SOF-GTH-BLD-220__metal', 'SOF-GTH-BLD-220__upholstery', 'SOF-GTH-BLD-220__wood'] vs ['SOF-GTH-BLD-220__metal', 'SOF-GTH-BLD-220__upholstery', 'SOF-GTH-BLD-220__wood']"
   },
   {
    "check": "dims_match_catalogue",
    "pass": true,
-   "detail": "[2.2509 0.947  1.04  ] vs [2.2509 0.947  1.04  ]"
+   "detail": "[2.2    0.9315 1.0694] vs [2.2    0.9315 1.0694]"
   },
   {
    "check": "origin_footprint_centre_on_floor",
@@ -34,17 +34,17 @@
   {
    "check": "z_up_positive",
    "pass": true,
-   "detail": "z range 0.000..1.040"
+   "detail": "z range 0.000..1.069"
   },
   {
    "check": "front_faces_minus_y",
    "pass": true,
-   "detail": "mean y of top quarter = 0.376 (back must be +Y)"
+   "detail": "mean y of top quarter = 0.286 (back must be +Y)"
   },
   {
    "check": "normals_consistent",
    "pass": true,
-   "detail": "0.25% of sampled faces point into the solid (10/4000)"
+   "detail": "0.12% of sampled faces point into the solid (5/4000)"
   },
   {
    "check": "no_duplicate_faces",
@@ -94,37 +94,37 @@
   {
    "check": "glb_import_matches_blend",
    "pass": true,
-   "detail": "slots=['SOF-GTH-BLD-220__accent', 'SOF-GTH-BLD-220__metal', 'SOF-GTH-BLD-220__upholstery', 'SOF-GTH-BLD-220__wood'] bbox=[-1.1254 -0.4735  0.    ]..[1.1254 0.4735 1.04  ]"
+   "detail": "slots=['SOF-GTH-BLD-220__metal', 'SOF-GTH-BLD-220__upholstery', 'SOF-GTH-BLD-220__wood'] bbox=[-1.1    -0.4657  0.    ]..[1.1    0.4657 1.0694]"
   },
   {
    "check": "gltf_round_trip",
    "pass": true,
-   "detail": "tris 104316->104316, slots equal=True"
+   "detail": "tris 85540->85540, slots equal=True"
   },
   {
    "check": "web_glb_under_1MB",
    "pass": true,
-   "detail": "0.986 MB"
+   "detail": "0.372 MB"
   },
   {
    "check": "web_same_name_slots",
    "pass": true,
-   "detail": "['SOF-GTH-BLD-220'] ['SOF-GTH-BLD-220__accent', 'SOF-GTH-BLD-220__metal', 'SOF-GTH-BLD-220__upholstery', 'SOF-GTH-BLD-220__wood']"
+   "detail": "['SOF-GTH-BLD-220'] ['SOF-GTH-BLD-220__metal', 'SOF-GTH-BLD-220__upholstery', 'SOF-GTH-BLD-220__wood']"
   },
   {
    "check": "web_same_silhouette_origin",
    "pass": true,
-   "detail": "bbox diff max 0.1 mm, tris 100000"
+   "detail": "bbox diff max 0.0 mm, tris 85540"
   },
   {
    "check": "plan_svg_true_scale",
    "pass": true,
-   "detail": "2290.9x987.0 mm incl. 20 mm margin"
+   "detail": "2240.0x971.5 mm incl. 20 mm margin"
   },
   {
    "check": "ifc_valid",
    "pass": true,
-   "detail": "dims [2.251 0.947 1.04 ]"
+   "detail": "dims [2.2   0.932 1.069]"
   },
   {
    "check": "thumbnail",
@@ -141,7 +141,7 @@
  "review_flags": [],
  "web_draco": true,
  "pass": true,
- "web_bytes": 986032,
- "tris_full": 104316,
- "tris_web": 100000
+ "web_bytes": 371608,
+ "tris_full": 85540,
+ "tris_web": 85540
 }

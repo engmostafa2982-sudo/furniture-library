@@ -24,7 +24,7 @@
   {
    "check": "dims_match_catalogue",
    "pass": true,
-   "detail": "[2.212  0.926  0.8955] vs [2.212  0.926  0.8955]"
+   "detail": "[2.282  0.926  0.8878] vs [2.282  0.926  0.8878]"
   },
   {
    "check": "origin_footprint_centre_on_floor",
@@ -34,12 +34,12 @@
   {
    "check": "z_up_positive",
    "pass": true,
-   "detail": "z range 0.000..0.895"
+   "detail": "z range 0.000..0.888"
   },
   {
    "check": "front_faces_minus_y",
    "pass": true,
-   "detail": "mean y of top quarter = 0.182 (back must be +Y)"
+   "detail": "mean y of top quarter = 0.181 (back must be +Y)"
   },
   {
    "check": "normals_consistent",
@@ -94,17 +94,17 @@
   {
    "check": "glb_import_matches_blend",
    "pass": true,
-   "detail": "slots=['SOF-SAF-WLD-220__accent', 'SOF-SAF-WLD-220__cane', 'SOF-SAF-WLD-220__upholstery', 'SOF-SAF-WLD-220__wood'] bbox=[-1.106 -0.463  0.   ]..[1.106  0.463  0.8955]"
+   "detail": "slots=['SOF-SAF-WLD-220__accent', 'SOF-SAF-WLD-220__cane', 'SOF-SAF-WLD-220__upholstery', 'SOF-SAF-WLD-220__wood'] bbox=[-1.141 -0.463  0.   ]..[1.141  0.463  0.8878]"
   },
   {
    "check": "gltf_round_trip",
    "pass": true,
-   "detail": "tris 179552->179552, slots equal=True"
+   "detail": "tris 181032->181032, slots equal=True"
   },
   {
    "check": "web_glb_under_1MB",
    "pass": true,
-   "detail": "0.739 MB"
+   "detail": "0.748 MB"
   },
   {
    "check": "web_same_name_slots",
@@ -119,12 +119,12 @@
   {
    "check": "plan_svg_true_scale",
    "pass": true,
-   "detail": "2252.0x966.0 mm incl. 20 mm margin"
+   "detail": "2322.0x966.0 mm incl. 20 mm margin"
   },
   {
    "check": "ifc_valid",
    "pass": true,
-   "detail": "dims [2.212 0.926 0.896]"
+   "detail": "dims [2.282 0.926 0.888]"
   },
   {
    "check": "thumbnail",
@@ -141,7 +141,7 @@
  "review_flags": [],
  "web_draco": true,
  "pass": true,
- "web_bytes": 738940,
- "tris_full": 179552,
+ "web_bytes": 747804,
+ "tris_full": 181032,
  "tris_web": 100000
 }

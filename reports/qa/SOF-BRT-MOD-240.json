@@ -104,7 +104,7 @@
   {
    "check": "web_glb_under_1MB",
    "pass": true,
-   "detail": "0.881 MB"
+   "detail": "0.866 MB"
   },
   {
    "check": "web_same_name_slots",
@@ -114,7 +114,7 @@
   {
    "check": "web_same_silhouette_origin",
    "pass": true,
-   "detail": "bbox diff max 0.0 mm, tris 24000"
+   "detail": "bbox diff max 0.0 mm, tris 65528"
   },
   {
    "check": "plan_svg_true_scale",
@@ -139,8 +139,9 @@
  ],
  "warnings": [],
  "review_flags": [],
+ "web_draco": true,
  "pass": true,
- "web_bytes": 881168,
+ "web_bytes": 866380,
  "tris_full": 65528,
- "tris_web": 24000
+ "tris_web": 65528
 }

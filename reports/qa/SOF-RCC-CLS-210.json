@@ -24,7 +24,7 @@
   {
    "check": "dims_match_catalogue",
    "pass": true,
-   "detail": "[2.1505 0.881  0.94  ] vs [2.1505 0.881  0.94  ]"
+   "detail": "[2.1327 0.908  0.9985] vs [2.1327 0.908  0.9985]"
   },
   {
    "check": "origin_footprint_centre_on_floor",
@@ -34,17 +34,17 @@
   {
    "check": "z_up_positive",
    "pass": true,
-   "detail": "z range 0.000..0.940"
+   "detail": "z range 0.000..0.998"
   },
   {
    "check": "front_faces_minus_y",
    "pass": true,
-   "detail": "mean y of top quarter = 0.365 (back must be +Y)"
+   "detail": "mean y of top quarter = 0.314 (back must be +Y)"
   },
   {
    "check": "normals_consistent",
    "pass": true,
-   "detail": "1.45% of sampled faces point into the solid (58/4000)"
+   "detail": "0.78% of sampled faces point into the solid (31/4000)"
   },
   {
    "check": "no_duplicate_faces",
@@ -94,17 +94,17 @@
   {
    "check": "glb_import_matches_blend",
    "pass": true,
-   "detail": "slots=['SOF-RCC-CLS-210__upholstery', 'SOF-RCC-CLS-210__wood'] bbox=[-1.0752 -0.4405  0.    ]..[1.0752 0.4405 0.94  ]"
+   "detail": "slots=['SOF-RCC-CLS-210__upholstery', 'SOF-RCC-CLS-210__wood'] bbox=[-1.0663 -0.454   0.    ]..[1.0663 0.454  0.9985]"
   },
   {
    "check": "gltf_round_trip",
    "pass": true,
-   "detail": "tris 148294->148294, slots equal=True"
+   "detail": "tris 157586->157586, slots equal=True"
   },
   {
    "check": "web_glb_under_1MB",
    "pass": true,
-   "detail": "0.986 MB"
+   "detail": "0.997 MB"
   },
   {
    "check": "web_same_name_slots",
@@ -114,17 +114,17 @@
   {
    "check": "web_same_silhouette_origin",
    "pass": true,
-   "detail": "bbox diff max 0.0 mm, tris 100000"
+   "detail": "bbox diff max 0.0 mm, tris 24000"
   },
   {
    "check": "plan_svg_true_scale",
    "pass": true,
-   "detail": "2190.5x921.0 mm incl. 20 mm margin"
+   "detail": "2172.7x948.0 mm incl. 20 mm margin"
   },
   {
    "check": "ifc_valid",
    "pass": true,
-   "detail": "dims [2.15  0.881 0.94 ]"
+   "detail": "dims [2.133 0.908 0.998]"
   },
   {
    "check": "thumbnail",
@@ -138,12 +138,11 @@
   }
  ],
  "warnings": [
-  "1.45% sampled faces look inward-facing (thin shells / interpenetrating parts)"
+  "0.78% sampled faces look inward-facing (thin shells / interpenetrating parts)"
  ],
  "review_flags": [],
- "web_draco": true,
  "pass": true,
- "web_bytes": 986316,
- "tris_full": 148294,
- "tris_web": 100000
+ "web_bytes": 996700,
+ "tris_full": 157586,
+ "tris_web": 24000
 }

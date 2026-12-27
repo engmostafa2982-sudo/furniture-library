@@ -19,12 +19,12 @@ Colourway examples:
 
 ## Result
 
-* Status: **39 approved, 1 need review, 0 rejected**.
+* Status: **40 approved, 0 need review, 0 rejected**.
 * Automated check: 40/40 passed.
 
 ## Photoreal shortfalls (stated plainly)
 
-* **SOF-OTM-ARB-260** (`ottoman`): The Ottoman voided-velvet pattern renders like a flat printed damask over the whole sofa, and the tassels are too small to read. Needs a pile/sheen velvet treatment for the patterned fabric and larger tassels.
+
 * **All sofas:** the upholstery is smooth soft-box geometry. There are no wrinkles, stitch lines or seat compression beyond the piping and the fabric texture. Buttons are small spheres and are hard to see at thumbnail size.
 * **Colourway images** are rendered at 512 px and 32 samples, so they are lighter than the thumbnails; they are a colour guide, not a hero image.
 * **Carving** on classic and world styles is not sculpted: legs are turned or shaped, but crests and aprons are plain.
@@ -36,7 +36,7 @@ Colourway examples:
 | `moroccan` | SOF-MRK-ARB-240 | Moroccan sofa, 240 cm | bohemian, modern_arabic | 2.43 x 0.91 x 0.83 | 0.42 | 10 | 0.58 MB | 6,900 (est.) | approved | Moroccan sofa: proportions, seat height 0.42 m and the style's signature parts read correctly; upholstery is smooth soft-box geometry (no cloth simulation, as agreed). |
 | `cairene` | SOF-CRN-ARB-220 | Cairene sofa, 220 cm | modern_arabic, modern_classic | 2.21 x 0.88 x 0.96 | 0.46 | 10 | 0.52 MB | 11,400 (est.) | approved | Cairene sofa: proportions, seat height 0.46 m and the style's signature parts read correctly; upholstery is smooth soft-box geometry (no cloth simulation, as agreed). |
 | `damascene` | SOF-DMC-ARB-230 | Damascene sofa, 230 cm | modern_arabic, modern_classic | 2.31 x 0.93 x 0.94 | 0.46 | 10 | 0.38 MB | 15,200 (est.) | approved | Damascene sofa: proportions, seat height 0.46 m and the style's signature parts read correctly; upholstery is smooth soft-box geometry (no cloth simulation, as agreed). |
-| `ottoman` | SOF-OTM-ARB-260 | Ottoman sofa, 260 cm | modern_arabic, modern_classic | 2.63 x 0.99 x 0.85 | 0.42 | 10 | 0.45 MB | 12,800 (est.) | needs_review | SHORTFALL: The Ottoman voided-velvet pattern renders like a flat printed damask over the whole sofa, and the tassels are too small to read. Needs a pile/sheen velvet treatment for the patterned fabric and larger tassels. |
+| `ottoman` | SOF-OTM-ARB-260 | Ottoman sofa, 260 cm | modern_arabic, modern_classic | 2.63 x 0.99 x 0.85 | 0.42 | 10 | 0.60 MB | 12,800 (est.) | approved | Fixed: default is plain burgundy velvet with catma-type voided velvet cushions (new texture: crimson pile on a metallic gold ground); tassels on the bolster ends doubled to 160 mm. |
 | `persian` | SOF-PRS-ARB-220 | Persian sofa, 220 cm | modern_arabic, bohemian | 2.20 x 0.91 x 0.90 | 0.45 | 10 | 0.56 MB | 11,800 (est.) | approved | Persian sofa: proportions, seat height 0.45 m and the style's signature parts read correctly; upholstery is smooth soft-box geometry (no cloth simulation, as agreed). |
 | `scandinavian` | SOF-SCN-NAT-210 | Scandinavian sofa, 210 cm | scandinavian | 2.10 x 0.89 x 0.80 | 0.44 | 10 | 1.00 MB | 5,900 (est.) | approved | Scandinavian sofa: proportions, seat height 0.44 m and the style's signature parts read correctly; upholstery is smooth soft-box geometry (no cloth simulation, as agreed). |
 | `hygge` | SOF-HYG-NAT-230 | Hygge sofa, 230 cm | scandinavian, warm_contemporary | 2.30 x 1.03 x 0.89 | 0.44 | 10 | 0.61 MB | 7,200 (est.) | approved | Hygge sofa: proportions, seat height 0.44 m and the style's signature parts read correctly; upholstery is smooth soft-box geometry (no cloth simulation, as agreed). |

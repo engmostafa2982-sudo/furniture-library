@@ -2,7 +2,7 @@
  "code": "SOF-OTM-ARB-260",
  "dims_m": [
   2.628,
-  0.986,
+  0.9867,
   0.848
  ],
  "seat_height_m": 0.42,
@@ -11,15 +11,19 @@
   "wood",
   "accent"
  ],
- "full_tris": 202084,
+ "full_tris": 202468,
  "web_tris": 100000,
- "web_bytes": 453508,
+ "web_bytes": 595036,
  "web_tex_px": 512,
  "web_draco": true,
  "textures": [
-  "SOF-OTM-ARB-260_OttomanVelvet001_Color_2k.jpg",
-  "SOF-OTM-ARB-260_OttomanVelvet001_NormalGL_2k.jpg",
-  "SOF-OTM-ARB-260_OttomanVelvet001_Roughness_2k.jpg",
+  "SOF-OTM-ARB-260_Fabric084Burgundy_Color_2k.jpg",
+  "SOF-OTM-ARB-260_Fabric084Burgundy_NormalGL_2k.jpg",
+  "SOF-OTM-ARB-260_Fabric084Burgundy_Roughness_2k.jpg",
+  "SOF-OTM-ARB-260_OttomanVelvet002_Color_2k.jpg",
+  "SOF-OTM-ARB-260_OttomanVelvet002_Metalness_2k.jpg",
+  "SOF-OTM-ARB-260_OttomanVelvet002_NormalGL_2k.jpg",
+  "SOF-OTM-ARB-260_OttomanVelvet002_Roughness_2k.jpg",
   "SOF-OTM-ARB-260_Wood066_Color_2k.jpg",
   "SOF-OTM-ARB-260_Wood066_NormalGL_2k.jpg",
   "SOF-OTM-ARB-260_Wood066_Roughness_2k.jpg"
@@ -42,28 +46,29 @@
   "colourways_strip": "library/furniture/SOF/SOF-OTM-ARB-260/SOF-OTM-ARB-260_colourways.jpg"
  },
  "build_log": [
-  "   3.1s geometry ok dims=[2.628, 0.986, 0.848] faces=104822 slots=['upholstery', 'wood', 'accent']",
-  "   3.1s seat height 0.42",
-  "   4.9s blend + full glb ok, textures=6",
-  " 723.5s plan svg ok",
-  " 724.0s ifc ok",
-  " 969.6s thumbnail ok",
-  " 990.4s web glb 0.45 MB, tex 512px q75, tris 100000, draco=True"
+  "   1.4s geometry ok dims=[2.628, 0.9867, 0.848] faces=104990 slots=['upholstery', 'wood', 'accent']",
+  "   1.4s seat height 0.42",
+  "full glb textures re-encoded JPEG q92 (18.9 MB)",
+  "   6.0s blend + full glb ok, textures=10",
+  "  68.6s plan svg ok",
+  "  69.2s ifc ok",
+  " 365.9s thumbnail ok",
+  " 395.0s web glb 0.60 MB, tex 512px q75, tris 100000, draco=True"
  ],
  "colourways": [
-  {
-   "material": "MAT-FAB-OTV-001",
-   "name_en": "Ottoman-style velvet, crimson and gold",
-   "name_ar": "قماش قطيفة على الطراز العثماني، أحمر قرمزي ودهبي",
-   "colour": null,
-   "image": "library/furniture/SOF/SOF-OTM-ARB-260/colourways/SOF-OTM-ARB-260_cw_MAT-FAB-OTV-001.jpg"
-  },
   {
    "material": "MAT-FAB-BRG-084",
    "name_en": "Velvet-look microfibre upholstery, burgundy",
    "name_ar": "قماش تنجيد مخمل، عنابي",
    "colour": null,
    "image": "library/furniture/SOF/SOF-OTM-ARB-260/colourways/SOF-OTM-ARB-260_cw_MAT-FAB-BRG-084.jpg"
+  },
+  {
+   "material": "MAT-FAB-OTV-002",
+   "name_en": "Catma-type voided velvet, crimson pile on gold",
+   "name_ar": "قطيفة عثماني محفورة (طراز الچاتما)، وبر قرمزي على أرضية خيط دهب",
+   "colour": null,
+   "image": "library/furniture/SOF/SOF-OTM-ARB-260/colourways/SOF-OTM-ARB-260_cw_MAT-FAB-OTV-002.jpg"
   },
   {
    "material": "MAT-FAB-EMR-084",

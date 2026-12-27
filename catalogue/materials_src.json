@@ -4693,5 +4693,72 @@
   "price_est": true,
   "derived": "Boucle001Charcoal",
   "owned_id": "Boucle001"
+ },
+ "MAT-CON-BRD-001": {
+  "type": "stone",
+  "subtype": "board-formed architectural concrete (GFRC), sealed matt",
+  "name_en": "Board-formed concrete, grey, sealed matt",
+  "name_ar": "خرسانة بأثر ألواح الشدة، رمادي، مطفية ومعزولة",
+  "src_dir": "_sources/owned/ConcreteBoard001/2K",
+  "acg_id": null,
+  "owned_id": "ConcreteBoard001",
+  "res": "2K",
+  "repeat_m": 1.2,
+  "tintable": false,
+  "bsdf": {},
+  "applies_to": [
+   "base",
+   "body",
+   "stone",
+   "concrete"
+  ],
+  "price_sar_m2": 520,
+  "price_est": true
+ },
+ "MAT-STN-ALU-001": {
+  "type": "stone",
+  "subtype": "AlUla-type sandstone, honed and sealed",
+  "name_en": "AlUla sandstone, sand-ochre, honed",
+  "name_ar": "حجر رملي على طراز العُلا، رملي أوكر، مصقول مطفي",
+  "src_dir": "_sources/owned/SandstoneAlUla001/2K",
+  "acg_id": null,
+  "owned_id": "SandstoneAlUla001",
+  "res": "2K",
+  "repeat_m": 0.6,
+  "tintable": false,
+  "bsdf": {},
+  "applies_to": [
+   "top",
+   "base",
+   "body",
+   "stone"
+  ],
+  "price_sar_m2": 950,
+  "price_est": true
+ },
+ "MAT-FAB-OTV-002": {
+  "type": "fabric",
+  "subtype": "voided silk-look velvet with metal-thread ground (catma type)",
+  "name_en": "Catma-type voided velvet, crimson pile on gold",
+  "name_ar": "قطيفة عثماني محفورة (طراز الچاتما)، وبر قرمزي على أرضية خيط دهب",
+  "src_dir": "_sources/owned/OttomanVelvet002/2K",
+  "acg_id": null,
+  "owned_id": "OttomanVelvet002",
+  "res": "2K",
+  "repeat_m": 0.64,
+  "tintable": false,
+  "bsdf": {
+   "Sheen Weight": 0.45,
+   "Sheen Roughness": 0.35
+  },
+  "applies_to": [
+   "fabric",
+   "cushion",
+   "seat",
+   "upholstery",
+   "accent"
+  ],
+  "price_sar_m2": 480,
+  "price_est": true
  }
 }

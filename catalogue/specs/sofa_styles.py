@@ -39,7 +39,19 @@ BACK = {"loose": ("loose welted back cushions", "مساند ضهر سايبة ب
         "slat": ("a slatted wooden back with loose cushions", "ضهر خشب شرائح ومساند سايبة"),
         "cane": ("a caned wooden back with loose cushions", "ضهر خشب بحشوة خيزران ومساند سايبة"),
         "low": ("a low tight back", "ضهر واطي ثابت"),
-        "wing": ("a tight back with wings", "ضهر ثابت بجناحين")}
+        "wing": ("a tight back with wings", "ضهر ثابت بجناحين"),
+        "arch": ("a tight back with a {arch} arched top", "ضهر ثابت بقوس {arch_ar} من فوق")}
+ARCH = {"pointed": ("pointed", "مدبّب"), "cusped": ("cusped (multifoil)", "مفصّص (متعدد الفصوص)")}
+CARVE = {"baroque": ("a carved show-wood frame: shell and acanthus crest, scrolled arm consoles and a scalloped apron with a shell drop",
+                     "إطار خشب محفور ظاهر: تاج بصدفة وأوراق أكانثس، كوابيل حلزونية على المساند، وحلية تحت القعدة مخرّمة بصدفة متدلية"),
+         "rococo": ("a light carved show-wood frame: asymmetric shell crest, C-scrolls and a serpentine apron",
+                    "إطار خشب محفور خفيف: تاج صدفة غير متماثل، حلزونات C، وحلية متموجة تحت القعدة"),
+         "nouveau": ("carved whiplash lines rising to a bud at the crest, and whiplash arm fronts",
+                     "خطوط محفورة متموجة (ويپلاش) طالعة لبرعم في التاج، ونفس الخط على وش المساند"),
+         "gothic": ("lancet-arch tracery with trefoils on the back, and posts with crocketed spires",
+                    "زخرفة أقواس مدببة بفصوص ثلاثية على الضهر، وأعمدة بقمم مدببة مزخرفة"),
+         "mughal": ("a cusped-arch outline on the back and baluster posts with onion finials",
+                    "إطار قوس مفصّص على الضهر وأعمدة مخروطة بقمم بصلية")}
 LEG = {"taper": ("tapered round legs", "رجول مدورة مسلوبة"), "splay": ("splayed tapered legs", "رجول مسلوبة مايلة لبرا"),
        "square": ("square tapered legs", "رجول مربعة مسلوبة"), "turned": ("turned legs", "رجول مخروطة"),
        "spindle": ("ring-turned legs", "رجول مخروطة بحلقات"), "bun": ("bun feet", "رجول كورية واطية"),
@@ -69,6 +81,7 @@ def slots_present(r):
     metal_legs = {"sled", "hairpin", "metal"}
     if base in ("plinth", "frame", "skirt") or arm in ("wood", "cane") or back in ("cane", "slat", "spindle") or \
             (base in ("legs", "frame") and leg not in metal_legs): s.add("wood")
+    if r.get("carve"): s.add("wood")
     if r.get("nailheads") or (base in ("legs", "frame") and leg in metal_legs | {"castor"}): s.add("metal")
     if arm == "cane" or back == "cane": s.add("cane")
     return s
@@ -93,9 +106,12 @@ def describe(r, sty_en, sty_ar, base_note=("", "")):
     if r.get("fringe"): xe.append("bullion fringe along the seat rail"); xa.append("شراشيب على حرف القعدة")
     if r.get("tassels"): xe.append("tassels on the arms"); xa.append("شراريب على المساند")
     if r.get("welt_accent"): xe.append("contrast piping"); xa.append("بايبينج بلون مختلف")
+    if r.get("carve"): xe.insert(0, CARVE[r["carve"]][0]); xa.insert(0, CARVE[r["carve"]][1])
     ex_e = (", with " + ", ".join(xe)) if xe else ""; ex_a = ("، مع " + "، و".join(xa)) if xa else ""
-    en = f"{sty_en} sofa: {ARM[arm][0]}, {BACK[back][0]}, {se}, {be}{ex_e}; offered in {len(r['colours'])} upholstery colourways, {{dims}}."
-    ar = f"كنبة {sty_ar}: {ARM[arm][1]}، و{BACK[back][1]}، و{sa}، {ba}{ex_a}؛ متاحة بـ{len(r['colours'])} لون تنجيد، {{dims}}."
+    ak = ARCH[r.get("arch", "pointed")]
+    BK = (BACK[back][0].replace("{arch}", ak[0]), BACK[back][1].replace("{arch_ar}", ak[1]))
+    en = f"{sty_en} sofa: {ARM[arm][0]}, {BK[0]}, {se}, {be}{ex_e}; offered in {len(r['colours'])} upholstery colourways, {{dims}}."
+    ar = f"كنبة {sty_ar}: {ARM[arm][1]}، و{BK[1]}، و{sa}، {ba}{ex_a}؛ متاحة بـ{len(r['colours'])} لون تنجيد، {{dims}}."
     return en, ar
 
 
