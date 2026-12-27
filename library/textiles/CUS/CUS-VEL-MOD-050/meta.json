@@ -1,0 +1,51 @@
+{
+ "code": "CUS-VEL-MOD-050",
+ "dims_m": [
+  0.7683,
+  0.4399,
+  0.5217
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "fabric",
+  "accent"
+ ],
+ "full_tris": 50104,
+ "web_tris": 50104,
+ "web_bytes": 723296,
+ "web_tex_px": 1024,
+ "web_draco": true,
+ "textures": [
+  "CUS-VEL-MOD-050_Fabric084Grey_Color_2k.jpg",
+  "CUS-VEL-MOD-050_Fabric084Grey_NormalGL_2k.jpg",
+  "CUS-VEL-MOD-050_Fabric084Grey_Roughness_2k.jpg",
+  "CUS-VEL-MOD-050_Fabric084Slate_Color_2k.jpg",
+  "CUS-VEL-MOD-050_Fabric084Slate_NormalGL_2k.jpg",
+  "CUS-VEL-MOD-050_Fabric084Slate_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/modern_b25.py, cushion_pair_piped)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/textiles/CUS/CUS-VEL-MOD-050/CUS-VEL-MOD-050.blend",
+  "glb": "library/textiles/CUS/CUS-VEL-MOD-050/CUS-VEL-MOD-050.glb",
+  "web_glb": "library/textiles/CUS/CUS-VEL-MOD-050/CUS-VEL-MOD-050_web.glb",
+  "plan_svg": "library/textiles/CUS/CUS-VEL-MOD-050/CUS-VEL-MOD-050_plan.svg",
+  "ifc": "library/textiles/CUS/CUS-VEL-MOD-050/CUS-VEL-MOD-050.ifc",
+  "thumb": "library/textiles/CUS/CUS-VEL-MOD-050/CUS-VEL-MOD-050_thumb.png",
+  "textures": "library/textiles/CUS/CUS-VEL-MOD-050/textures/"
+ },
+ "build_log": [
+  "   1.7s geometry ok dims=[0.7683, 0.4399, 0.5217] faces=26020 slots=['fabric', 'accent']",
+  "   1.7s seat height None",
+  "   3.6s blend + full glb ok, textures=6",
+  "  26.1s plan svg ok",
+  "  27.1s ifc ok",
+  " 459.4s thumbnail ok",
+  " 467.2s web glb 0.72 MB, tex 1024px q80, tris 50104, draco=True"
+ ]
+}

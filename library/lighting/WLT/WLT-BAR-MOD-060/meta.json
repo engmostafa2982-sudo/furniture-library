@@ -1,0 +1,51 @@
+{
+ "code": "WLT-BAR-MOD-060",
+ "dims_m": [
+  0.62,
+  0.081,
+  0.044
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "glass",
+  "metal"
+ ],
+ "full_tris": 3292,
+ "web_tris": 3292,
+ "web_bytes": 388536,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "WLT-BAR-MOD-060_GlassOpal001_Color_2k.jpg",
+  "WLT-BAR-MOD-060_GlassOpal001_NormalGL_2k.jpg",
+  "WLT-BAR-MOD-060_GlassOpal001_Roughness_2k.jpg",
+  "WLT-BAR-MOD-060_MatteBlackPVD001_Color_2k.jpg",
+  "WLT-BAR-MOD-060_MatteBlackPVD001_NormalGL_2k.jpg",
+  "WLT-BAR-MOD-060_MatteBlackPVD001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/modern_b25.py, bar_light)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/lighting/WLT/WLT-BAR-MOD-060/WLT-BAR-MOD-060.blend",
+  "glb": "library/lighting/WLT/WLT-BAR-MOD-060/WLT-BAR-MOD-060.glb",
+  "web_glb": "library/lighting/WLT/WLT-BAR-MOD-060/WLT-BAR-MOD-060_web.glb",
+  "plan_svg": "library/lighting/WLT/WLT-BAR-MOD-060/WLT-BAR-MOD-060_plan.svg",
+  "ifc": "library/lighting/WLT/WLT-BAR-MOD-060/WLT-BAR-MOD-060.ifc",
+  "thumb": "library/lighting/WLT/WLT-BAR-MOD-060/WLT-BAR-MOD-060_thumb.png",
+  "textures": "library/lighting/WLT/WLT-BAR-MOD-060/textures/"
+ },
+ "build_log": [
+  "   0.1s geometry ok dims=[0.62, 0.081, 0.044] faces=1346 slots=['glass', 'metal']",
+  "   0.1s seat height None",
+  "   0.3s blend + full glb ok, textures=6",
+  "   2.0s plan svg ok",
+  "   2.2s ifc ok",
+  " 305.4s thumbnail ok",
+  " 305.5s web glb 0.39 MB, tex 1024px q82, tris 3292, draco=False"
+ ]
+}

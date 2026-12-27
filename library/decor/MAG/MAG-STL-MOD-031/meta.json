@@ -1,0 +1,51 @@
+{
+ "code": "MAG-STL-MOD-031",
+ "dims_m": [
+  0.212,
+  0.25,
+  0.31
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "metal",
+  "paper"
+ ],
+ "full_tris": 2400,
+ "web_tris": 2400,
+ "web_bytes": 673724,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "MAG-STL-MOD-031_MatteBlackPVD001_Color_2k.jpg",
+  "MAG-STL-MOD-031_MatteBlackPVD001_NormalGL_2k.jpg",
+  "MAG-STL-MOD-031_MatteBlackPVD001_Roughness_2k.jpg",
+  "MAG-STL-MOD-031_RicePaper001_Color_2k.jpg",
+  "MAG-STL-MOD-031_RicePaper001_NormalGL_2k.jpg",
+  "MAG-STL-MOD-031_RicePaper001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/modern_b25.py, magazine_files_steel)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/decor/MAG/MAG-STL-MOD-031/MAG-STL-MOD-031.blend",
+  "glb": "library/decor/MAG/MAG-STL-MOD-031/MAG-STL-MOD-031.glb",
+  "web_glb": "library/decor/MAG/MAG-STL-MOD-031/MAG-STL-MOD-031_web.glb",
+  "plan_svg": "library/decor/MAG/MAG-STL-MOD-031/MAG-STL-MOD-031_plan.svg",
+  "ifc": "library/decor/MAG/MAG-STL-MOD-031/MAG-STL-MOD-031.ifc",
+  "thumb": "library/decor/MAG/MAG-STL-MOD-031/MAG-STL-MOD-031_thumb.png",
+  "textures": "library/decor/MAG/MAG-STL-MOD-031/textures/"
+ },
+ "build_log": [
+  "   0.1s geometry ok dims=[0.212, 0.25, 0.31] faces=1476 slots=['metal', 'paper']",
+  "   0.1s seat height None",
+  "   0.5s blend + full glb ok, textures=6",
+  "   1.2s plan svg ok",
+  "   1.4s ifc ok",
+  " 560.2s thumbnail ok",
+  " 560.3s web glb 0.67 MB, tex 1024px q82, tris 2400, draco=False"
+ ]
+}

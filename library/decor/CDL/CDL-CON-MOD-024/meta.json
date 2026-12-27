@@ -1,0 +1,51 @@
+{
+ "code": "CDL-CON-MOD-024",
+ "dims_m": [
+  0.3,
+  0.155,
+  0.238
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "body",
+  "candle"
+ ],
+ "full_tris": 2484,
+ "web_tris": 2484,
+ "web_bytes": 471644,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "CDL-CON-MOD-024_CandleWax001_Color_2k.jpg",
+  "CDL-CON-MOD-024_CandleWax001_NormalGL_2k.jpg",
+  "CDL-CON-MOD-024_CandleWax001_Roughness_2k.jpg",
+  "CDL-CON-MOD-024_ConcreteCast001_Color_2k.jpg",
+  "CDL-CON-MOD-024_ConcreteCast001_NormalGL_2k.jpg",
+  "CDL-CON-MOD-024_ConcreteCast001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/modern_b25.py, candles_concrete)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/decor/CDL/CDL-CON-MOD-024/CDL-CON-MOD-024.blend",
+  "glb": "library/decor/CDL/CDL-CON-MOD-024/CDL-CON-MOD-024.glb",
+  "web_glb": "library/decor/CDL/CDL-CON-MOD-024/CDL-CON-MOD-024_web.glb",
+  "plan_svg": "library/decor/CDL/CDL-CON-MOD-024/CDL-CON-MOD-024_plan.svg",
+  "ifc": "library/decor/CDL/CDL-CON-MOD-024/CDL-CON-MOD-024.ifc",
+  "thumb": "library/decor/CDL/CDL-CON-MOD-024/CDL-CON-MOD-024_thumb.png",
+  "textures": "library/decor/CDL/CDL-CON-MOD-024/textures/"
+ },
+ "build_log": [
+  "   0.5s geometry ok dims=[0.3, 0.155, 0.238] faces=1566 slots=['body', 'candle']",
+  "   0.5s seat height None",
+  "   2.8s blend + full glb ok, textures=6",
+  "   7.0s plan svg ok",
+  "   7.9s ifc ok",
+  " 542.4s thumbnail ok",
+  " 544.3s web glb 0.47 MB, tex 1024px q82, tris 2484, draco=False"
+ ]
+}

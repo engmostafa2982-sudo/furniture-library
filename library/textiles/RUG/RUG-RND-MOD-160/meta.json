@@ -1,0 +1,47 @@
+{
+ "code": "RUG-RND-MOD-160",
+ "dims_m": [
+  1.6,
+  1.6,
+  0.012
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "fabric"
+ ],
+ "full_tris": 1024,
+ "web_tris": 1024,
+ "web_bytes": 602952,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "RUG-RND-MOD-160_FlatWeaveRug001_Color_2k.jpg",
+  "RUG-RND-MOD-160_FlatWeaveRug001_NormalGL_2k.jpg",
+  "RUG-RND-MOD-160_FlatWeaveRug001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/bedroom.py, rug_round)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/textiles/RUG/RUG-RND-MOD-160/RUG-RND-MOD-160.blend",
+  "glb": "library/textiles/RUG/RUG-RND-MOD-160/RUG-RND-MOD-160.glb",
+  "web_glb": "library/textiles/RUG/RUG-RND-MOD-160/RUG-RND-MOD-160_web.glb",
+  "plan_svg": "library/textiles/RUG/RUG-RND-MOD-160/RUG-RND-MOD-160_plan.svg",
+  "ifc": "library/textiles/RUG/RUG-RND-MOD-160/RUG-RND-MOD-160.ifc",
+  "thumb": "library/textiles/RUG/RUG-RND-MOD-160/RUG-RND-MOD-160_thumb.png",
+  "textures": "library/textiles/RUG/RUG-RND-MOD-160/textures/"
+ },
+ "build_log": [
+  "   0.4s geometry ok dims=[1.6, 1.6, 0.012] faces=640 slots=['fabric']",
+  "   0.4s seat height None",
+  "   4.6s blend + full glb ok, textures=3",
+  "   6.6s plan svg ok",
+  "   7.3s ifc ok",
+  " 294.5s thumbnail ok",
+  " 297.6s web glb 0.60 MB, tex 1024px q82, tris 1024, draco=False"
+ ]
+}

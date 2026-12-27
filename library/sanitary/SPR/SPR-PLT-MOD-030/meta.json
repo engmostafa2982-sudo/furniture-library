@@ -1,0 +1,47 @@
+{
+ "code": "SPR-PLT-MOD-030",
+ "dims_m": [
+  0.094,
+  0.0705,
+  0.2694
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "metal"
+ ],
+ "full_tris": 3524,
+ "web_tris": 3524,
+ "web_bytes": 383072,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "SPR-PLT-MOD-030_MatteBlackPVD001_Color_2k.jpg",
+  "SPR-PLT-MOD-030_MatteBlackPVD001_NormalGL_2k.jpg",
+  "SPR-PLT-MOD-030_MatteBlackPVD001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/modern_b25.py, shattaf_plate)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/sanitary/SPR/SPR-PLT-MOD-030/SPR-PLT-MOD-030.blend",
+  "glb": "library/sanitary/SPR/SPR-PLT-MOD-030/SPR-PLT-MOD-030.glb",
+  "web_glb": "library/sanitary/SPR/SPR-PLT-MOD-030/SPR-PLT-MOD-030_web.glb",
+  "plan_svg": "library/sanitary/SPR/SPR-PLT-MOD-030/SPR-PLT-MOD-030_plan.svg",
+  "ifc": "library/sanitary/SPR/SPR-PLT-MOD-030/SPR-PLT-MOD-030.ifc",
+  "thumb": "library/sanitary/SPR/SPR-PLT-MOD-030/SPR-PLT-MOD-030_thumb.png",
+  "textures": "library/sanitary/SPR/SPR-PLT-MOD-030/textures/"
+ },
+ "build_log": [
+  "   0.1s geometry ok dims=[0.094, 0.0705, 0.2694] faces=1632 slots=['metal']",
+  "   0.1s seat height None",
+  "   0.3s blend + full glb ok, textures=3",
+  "   1.5s plan svg ok",
+  "   1.6s ifc ok",
+  "  73.8s thumbnail ok",
+  "  73.8s web glb 0.38 MB, tex 1024px q82, tris 3524, draco=False"
+ ]
+}

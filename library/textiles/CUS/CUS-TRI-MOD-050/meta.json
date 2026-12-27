@@ -1,0 +1,55 @@
+{
+ "code": "CUS-TRI-MOD-050",
+ "dims_m": [
+  0.6314,
+  0.5058,
+  0.5217
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "cushion",
+  "fabric",
+  "accent"
+ ],
+ "full_tris": 88596,
+ "web_tris": 88596,
+ "web_bytes": 561876,
+ "web_tex_px": 512,
+ "web_draco": true,
+ "textures": [
+  "CUS-TRI-MOD-050_Boucle001_Color_2k.jpg",
+  "CUS-TRI-MOD-050_Boucle001_NormalGL_2k.jpg",
+  "CUS-TRI-MOD-050_Boucle001_Roughness_2k.jpg",
+  "CUS-TRI-MOD-050_Fabric066Charcoal_Color_2k.jpg",
+  "CUS-TRI-MOD-050_Fabric066Charcoal_NormalGL_2k.jpg",
+  "CUS-TRI-MOD-050_Fabric066Charcoal_Roughness_2k.jpg",
+  "CUS-TRI-MOD-050_Leather029Cognac_Color_2k.jpg",
+  "CUS-TRI-MOD-050_Leather029Cognac_NormalGL_2k.jpg",
+  "CUS-TRI-MOD-050_Leather029Cognac_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/modern_b25.py, cushion_trio)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/textiles/CUS/CUS-TRI-MOD-050/CUS-TRI-MOD-050.blend",
+  "glb": "library/textiles/CUS/CUS-TRI-MOD-050/CUS-TRI-MOD-050.glb",
+  "web_glb": "library/textiles/CUS/CUS-TRI-MOD-050/CUS-TRI-MOD-050_web.glb",
+  "plan_svg": "library/textiles/CUS/CUS-TRI-MOD-050/CUS-TRI-MOD-050_plan.svg",
+  "ifc": "library/textiles/CUS/CUS-TRI-MOD-050/CUS-TRI-MOD-050.ifc",
+  "thumb": "library/textiles/CUS/CUS-TRI-MOD-050/CUS-TRI-MOD-050_thumb.png",
+  "textures": "library/textiles/CUS/CUS-TRI-MOD-050/textures/"
+ },
+ "build_log": [
+  "   2.1s geometry ok dims=[0.6314, 0.5058, 0.5217] faces=46134 slots=['cushion', 'fabric', 'accent']",
+  "   2.1s seat height None",
+  "   8.6s blend + full glb ok, textures=9",
+  "  40.7s plan svg ok",
+  "  41.4s ifc ok",
+  " 233.7s thumbnail ok",
+  " 239.5s web glb 0.56 MB, tex 512px q75, tris 88596, draco=True"
+ ]
+}

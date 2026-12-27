@@ -1,0 +1,51 @@
+{
+ "code": "NIC-WID-MOD-090",
+ "dims_m": [
+  0.9,
+  0.1015,
+  0.3
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "tile",
+  "metal"
+ ],
+ "full_tris": 252,
+ "web_tris": 252,
+ "web_bytes": 555924,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "NIC-WID-MOD-090_Marble016_Color_2k.jpg",
+  "NIC-WID-MOD-090_Marble016_NormalGL_2k.jpg",
+  "NIC-WID-MOD-090_Marble016_Roughness_2k.jpg",
+  "NIC-WID-MOD-090_MatteBlackPVD001_Color_2k.jpg",
+  "NIC-WID-MOD-090_MatteBlackPVD001_NormalGL_2k.jpg",
+  "NIC-WID-MOD-090_MatteBlackPVD001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/bath_modern.py, niche)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/architectural/NIC/NIC-WID-MOD-090/NIC-WID-MOD-090.blend",
+  "glb": "library/architectural/NIC/NIC-WID-MOD-090/NIC-WID-MOD-090.glb",
+  "web_glb": "library/architectural/NIC/NIC-WID-MOD-090/NIC-WID-MOD-090_web.glb",
+  "plan_svg": "library/architectural/NIC/NIC-WID-MOD-090/NIC-WID-MOD-090_plan.svg",
+  "ifc": "library/architectural/NIC/NIC-WID-MOD-090/NIC-WID-MOD-090.ifc",
+  "thumb": "library/architectural/NIC/NIC-WID-MOD-090/NIC-WID-MOD-090_thumb.png",
+  "textures": "library/architectural/NIC/NIC-WID-MOD-090/textures/"
+ },
+ "build_log": [
+  "   0.9s geometry ok dims=[0.9, 0.1015, 0.3] faces=146 slots=['tile', 'metal']",
+  "   0.9s seat height None",
+  "   4.1s blend + full glb ok, textures=6",
+  "   4.4s plan svg ok",
+  "   5.2s ifc ok",
+  " 438.7s thumbnail ok",
+  " 443.2s web glb 0.56 MB, tex 1024px q82, tris 252, draco=False"
+ ]
+}

@@ -1,0 +1,51 @@
+{
+ "code": "ACC-CST-MOD-030",
+ "dims_m": [
+  0.285,
+  0.135,
+  0.211
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "ceramic",
+  "metal"
+ ],
+ "full_tris": 2596,
+ "web_tris": 2596,
+ "web_bytes": 658712,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "ACC-CST-MOD-030_MatteBlackPVD001_Color_2k.jpg",
+  "ACC-CST-MOD-030_MatteBlackPVD001_NormalGL_2k.jpg",
+  "ACC-CST-MOD-030_MatteBlackPVD001_Roughness_2k.jpg",
+  "ACC-CST-MOD-030_SlateResin001_Color_2k.jpg",
+  "ACC-CST-MOD-030_SlateResin001_NormalGL_2k.jpg",
+  "ACC-CST-MOD-030_SlateResin001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/modern_b25.py, bath_set_cast)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/sanitary/ACC/ACC-CST-MOD-030/ACC-CST-MOD-030.blend",
+  "glb": "library/sanitary/ACC/ACC-CST-MOD-030/ACC-CST-MOD-030.glb",
+  "web_glb": "library/sanitary/ACC/ACC-CST-MOD-030/ACC-CST-MOD-030_web.glb",
+  "plan_svg": "library/sanitary/ACC/ACC-CST-MOD-030/ACC-CST-MOD-030_plan.svg",
+  "ifc": "library/sanitary/ACC/ACC-CST-MOD-030/ACC-CST-MOD-030.ifc",
+  "thumb": "library/sanitary/ACC/ACC-CST-MOD-030/ACC-CST-MOD-030_thumb.png",
+  "textures": "library/sanitary/ACC/ACC-CST-MOD-030/textures/"
+ },
+ "build_log": [
+  "   0.7s geometry ok dims=[0.285, 0.135, 0.211] faces=1450 slots=['ceramic', 'metal']",
+  "   0.7s seat height None",
+  "   1.9s blend + full glb ok, textures=6",
+  "   6.7s plan svg ok",
+  "   7.2s ifc ok",
+  " 406.7s thumbnail ok",
+  " 407.2s web glb 0.66 MB, tex 1024px q82, tris 2596, draco=False"
+ ]
+}

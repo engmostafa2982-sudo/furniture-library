@@ -1,0 +1,51 @@
+{
+ "code": "BEN-SLT-MOD-120",
+ "dims_m": [
+  1.2,
+  0.38,
+  0.526
+ ],
+ "seat_height_m": 0.5,
+ "slots": [
+  "wood",
+  "fabric"
+ ],
+ "full_tris": 11588,
+ "web_tris": 11588,
+ "web_bytes": 847684,
+ "web_tex_px": 1024,
+ "web_draco": true,
+ "textures": [
+  "BEN-SLT-MOD-120_Fabric066Charcoal_Color_2k.jpg",
+  "BEN-SLT-MOD-120_Fabric066Charcoal_NormalGL_2k.jpg",
+  "BEN-SLT-MOD-120_Fabric066Charcoal_Roughness_2k.jpg",
+  "BEN-SLT-MOD-120_Wood068Smoked_Color_2k.jpg",
+  "BEN-SLT-MOD-120_Wood068Smoked_NormalGL_2k.jpg",
+  "BEN-SLT-MOD-120_Wood068Smoked_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/modern_b25.py, shoe_bench_slat)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/BEN/BEN-SLT-MOD-120/BEN-SLT-MOD-120.blend",
+  "glb": "library/furniture/BEN/BEN-SLT-MOD-120/BEN-SLT-MOD-120.glb",
+  "web_glb": "library/furniture/BEN/BEN-SLT-MOD-120/BEN-SLT-MOD-120_web.glb",
+  "plan_svg": "library/furniture/BEN/BEN-SLT-MOD-120/BEN-SLT-MOD-120_plan.svg",
+  "ifc": "library/furniture/BEN/BEN-SLT-MOD-120/BEN-SLT-MOD-120.ifc",
+  "thumb": "library/furniture/BEN/BEN-SLT-MOD-120/BEN-SLT-MOD-120_thumb.png",
+  "textures": "library/furniture/BEN/BEN-SLT-MOD-120/textures/"
+ },
+ "build_log": [
+  "   0.6s geometry ok dims=[1.2, 0.38, 0.526] faces=5990 slots=['wood', 'fabric']",
+  "   0.6s seat height 0.5",
+  "   4.3s blend + full glb ok, textures=6",
+  "  17.5s plan svg ok",
+  "  18.0s ifc ok",
+  " 464.4s thumbnail ok",
+  " 475.9s web glb 0.85 MB, tex 1024px q80, tris 11588, draco=True"
+ ]
+}

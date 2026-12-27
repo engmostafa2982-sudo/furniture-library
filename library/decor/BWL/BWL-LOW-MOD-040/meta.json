@@ -1,0 +1,47 @@
+{
+ "code": "BWL-LOW-MOD-040",
+ "dims_m": [
+  0.4,
+  0.4,
+  0.09
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "body"
+ ],
+ "full_tris": 2560,
+ "web_tris": 2560,
+ "web_bytes": 377232,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "BWL-LOW-MOD-040_ConcreteCast001_Color_2k.jpg",
+  "BWL-LOW-MOD-040_ConcreteCast001_NormalGL_2k.jpg",
+  "BWL-LOW-MOD-040_ConcreteCast001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/modern_b25.py, bowl_low)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/decor/BWL/BWL-LOW-MOD-040/BWL-LOW-MOD-040.blend",
+  "glb": "library/decor/BWL/BWL-LOW-MOD-040/BWL-LOW-MOD-040.glb",
+  "web_glb": "library/decor/BWL/BWL-LOW-MOD-040/BWL-LOW-MOD-040_web.glb",
+  "plan_svg": "library/decor/BWL/BWL-LOW-MOD-040/BWL-LOW-MOD-040_plan.svg",
+  "ifc": "library/decor/BWL/BWL-LOW-MOD-040/BWL-LOW-MOD-040.ifc",
+  "thumb": "library/decor/BWL/BWL-LOW-MOD-040/BWL-LOW-MOD-040_thumb.png",
+  "textures": "library/decor/BWL/BWL-LOW-MOD-040/textures/"
+ },
+ "build_log": [
+  "   0.2s geometry ok dims=[0.4, 0.4, 0.09] faces=1408 slots=['body']",
+  "   0.2s seat height None",
+  "   1.6s blend + full glb ok, textures=3",
+  "   5.4s plan svg ok",
+  "   6.3s ifc ok",
+  " 399.7s thumbnail ok",
+  " 401.9s web glb 0.38 MB, tex 1024px q82, tris 2560, draco=False"
+ ]
+}

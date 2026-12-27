@@ -1,0 +1,52 @@
+{
+ "code": "DEC-BLK-MOD-018",
+ "dims_m": [
+  0.12,
+  0.12,
+  0.181
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "body",
+  "metal"
+ ],
+ "full_tris": 3060,
+ "web_tris": 3060,
+ "web_bytes": 611260,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "DEC-BLK-MOD-018_ConcreteCast001_Color_2k.jpg",
+  "DEC-BLK-MOD-018_ConcreteCast001_NormalGL_2k.jpg",
+  "DEC-BLK-MOD-018_ConcreteCast001_Roughness_2k.jpg",
+  "DEC-BLK-MOD-018_Metal007Aged_Color_2k.jpg",
+  "DEC-BLK-MOD-018_Metal007Aged_Metalness_2k.jpg",
+  "DEC-BLK-MOD-018_Metal007Aged_NormalGL_2k.jpg",
+  "DEC-BLK-MOD-018_Metal007Aged_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/modern_b25.py, mabkhara_block)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/decor/DEC/DEC-BLK-MOD-018/DEC-BLK-MOD-018.blend",
+  "glb": "library/decor/DEC/DEC-BLK-MOD-018/DEC-BLK-MOD-018.glb",
+  "web_glb": "library/decor/DEC/DEC-BLK-MOD-018/DEC-BLK-MOD-018_web.glb",
+  "plan_svg": "library/decor/DEC/DEC-BLK-MOD-018/DEC-BLK-MOD-018_plan.svg",
+  "ifc": "library/decor/DEC/DEC-BLK-MOD-018/DEC-BLK-MOD-018.ifc",
+  "thumb": "library/decor/DEC/DEC-BLK-MOD-018/DEC-BLK-MOD-018_thumb.png",
+  "textures": "library/decor/DEC/DEC-BLK-MOD-018/textures/"
+ },
+ "build_log": [
+  "   0.8s geometry ok dims=[0.12, 0.12, 0.181] faces=1810 slots=['body', 'metal']",
+  "   0.8s seat height None",
+  "   5.5s blend + full glb ok, textures=7",
+  "  11.8s plan svg ok",
+  "  12.7s ifc ok",
+  " 462.0s thumbnail ok",
+  " 466.1s web glb 0.61 MB, tex 1024px q82, tris 3060, draco=False"
+ ]
+}

@@ -1,0 +1,51 @@
+{
+ "code": "MIR-RCT-MOD-060",
+ "dims_m": [
+  0.6,
+  0.025,
+  0.9
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "frame",
+  "glass"
+ ],
+ "full_tris": 1080,
+ "web_tris": 1080,
+ "web_bytes": 321684,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "MIR-RCT-MOD-060_MatteBlackPVD001_Color_2k.jpg",
+  "MIR-RCT-MOD-060_MatteBlackPVD001_NormalGL_2k.jpg",
+  "MIR-RCT-MOD-060_MatteBlackPVD001_Roughness_2k.jpg",
+  "MIR-RCT-MOD-060_Mirror001_Color_2k.jpg",
+  "MIR-RCT-MOD-060_Mirror001_NormalGL_2k.jpg",
+  "MIR-RCT-MOD-060_Mirror001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/modern_b25.py, mirror_rounded)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/decor/MIR/MIR-RCT-MOD-060/MIR-RCT-MOD-060.blend",
+  "glb": "library/decor/MIR/MIR-RCT-MOD-060/MIR-RCT-MOD-060.glb",
+  "web_glb": "library/decor/MIR/MIR-RCT-MOD-060/MIR-RCT-MOD-060_web.glb",
+  "plan_svg": "library/decor/MIR/MIR-RCT-MOD-060/MIR-RCT-MOD-060_plan.svg",
+  "ifc": "library/decor/MIR/MIR-RCT-MOD-060/MIR-RCT-MOD-060.ifc",
+  "thumb": "library/decor/MIR/MIR-RCT-MOD-060/MIR-RCT-MOD-060_thumb.png",
+  "textures": "library/decor/MIR/MIR-RCT-MOD-060/textures/"
+ },
+ "build_log": [
+  "   0.4s geometry ok dims=[0.6, 0.025, 0.9] faces=710 slots=['frame', 'glass']",
+  "   0.4s seat height None",
+  "   1.6s blend + full glb ok, textures=6",
+  "   2.8s plan svg ok",
+  "   3.3s ifc ok",
+  " 347.9s thumbnail ok",
+  " 347.9s web glb 0.32 MB, tex 1024px q82, tris 1080, draco=False"
+ ]
+}

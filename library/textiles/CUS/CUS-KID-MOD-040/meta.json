@@ -1,0 +1,56 @@
+{
+ "code": "CUS-KID-MOD-040",
+ "dims_m": [
+  0.5058,
+  0.4945,
+  0.4236
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "cushion",
+  "fabric",
+  "accent"
+ ],
+ "full_tris": 88596,
+ "web_tris": 88596,
+ "web_bytes": 585572,
+ "web_tex_px": 512,
+ "web_draco": true,
+ "textures": [
+  "CUS-KID-MOD-040_Fabric066Mustard_Color_2k.jpg",
+  "CUS-KID-MOD-040_Fabric066Mustard_NormalGL_2k.jpg",
+  "CUS-KID-MOD-040_Fabric066Mustard_Roughness_2k.jpg",
+  "CUS-KID-MOD-040_Fabric066Sage_Color_2k.jpg",
+  "CUS-KID-MOD-040_Fabric066Sage_NormalGL_2k.jpg",
+  "CUS-KID-MOD-040_Fabric066Sage_Roughness_2k.jpg",
+  "CUS-KID-MOD-040_Fabric066Sky_Color_2k.jpg",
+  "CUS-KID-MOD-040_Fabric066Sky_NormalGL_2k.jpg",
+  "CUS-KID-MOD-040_Fabric066Sky_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/modern_b25.py, cushion_trio)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/textiles/CUS/CUS-KID-MOD-040/CUS-KID-MOD-040.blend",
+  "glb": "library/textiles/CUS/CUS-KID-MOD-040/CUS-KID-MOD-040.glb",
+  "web_glb": "library/textiles/CUS/CUS-KID-MOD-040/CUS-KID-MOD-040_web.glb",
+  "plan_svg": "library/textiles/CUS/CUS-KID-MOD-040/CUS-KID-MOD-040_plan.svg",
+  "ifc": "library/textiles/CUS/CUS-KID-MOD-040/CUS-KID-MOD-040.ifc",
+  "thumb": "library/textiles/CUS/CUS-KID-MOD-040/CUS-KID-MOD-040_thumb.png",
+  "textures": "library/textiles/CUS/CUS-KID-MOD-040/textures/"
+ },
+ "build_log": [
+  "   2.5s geometry ok dims=[0.5058, 0.4945, 0.4236] faces=46134 slots=['cushion', 'fabric', 'accent']",
+  "   2.5s seat height None",
+  "full glb textures re-encoded JPEG q92 (18.5 MB)",
+  "  14.8s blend + full glb ok, textures=9",
+  "  45.6s plan svg ok",
+  "  46.6s ifc ok",
+  " 518.1s thumbnail ok",
+  " 545.6s web glb 0.59 MB, tex 512px q75, tris 88596, draco=True"
+ ]
+}

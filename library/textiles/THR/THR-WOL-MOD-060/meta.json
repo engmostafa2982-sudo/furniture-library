@@ -1,0 +1,47 @@
+{
+ "code": "THR-WOL-MOD-060",
+ "dims_m": [
+  0.6047,
+  0.4093,
+  0.1123
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "fabric"
+ ],
+ "full_tris": 46096,
+ "web_tris": 46096,
+ "web_bytes": 704120,
+ "web_tex_px": 1024,
+ "web_draco": true,
+ "textures": [
+  "THR-WOL-MOD-060_Fabric066Charcoal_Color_2k.jpg",
+  "THR-WOL-MOD-060_Fabric066Charcoal_NormalGL_2k.jpg",
+  "THR-WOL-MOD-060_Fabric066Charcoal_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/modern_b25.py, throw_plain)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/textiles/THR/THR-WOL-MOD-060/THR-WOL-MOD-060.blend",
+  "glb": "library/textiles/THR/THR-WOL-MOD-060/THR-WOL-MOD-060.glb",
+  "web_glb": "library/textiles/THR/THR-WOL-MOD-060/THR-WOL-MOD-060_web.glb",
+  "plan_svg": "library/textiles/THR/THR-WOL-MOD-060/THR-WOL-MOD-060_plan.svg",
+  "ifc": "library/textiles/THR/THR-WOL-MOD-060/THR-WOL-MOD-060.ifc",
+  "thumb": "library/textiles/THR/THR-WOL-MOD-060/THR-WOL-MOD-060_thumb.png",
+  "textures": "library/textiles/THR/THR-WOL-MOD-060/textures/"
+ },
+ "build_log": [
+  "   1.3s geometry ok dims=[0.6047, 0.4093, 0.1123] faces=24022 slots=['fabric']",
+  "   1.3s seat height None",
+  "   3.3s blend + full glb ok, textures=3",
+  "  34.3s plan svg ok",
+  "  34.9s ifc ok",
+  " 440.3s thumbnail ok",
+  " 446.9s web glb 0.70 MB, tex 1024px q80, tris 46096, draco=True"
+ ]
+}

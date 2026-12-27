@@ -184,7 +184,8 @@ for i in ITEMS:
         core = [own]; works = [k for k in works + [c for c in sc if sc[c][0] >= CORE_T] if k != own and STY[k][1]["id"] == og]
         works = sorted(set(works))
     if i["type"] in UTILITY:                                    # fixings: style-neutral, offered wherever their finish fits
-        works = sorted(set(works) | set(core)); core = []
+        keep = [k for k in core if k in DIRECT and DIRECT[k] in i.get("styles", [])]     # still core in its own library style
+        works = sorted((set(works) | set(core)) - set(keep)); core = keep
     o = OVR.get(i["code"], {})
     rm = set(o.get("remove", []))
     core = [x for x in core if x not in rm and x not in o.get("add_works", [])] + [x for x in o.get("add_core", []) if x not in core]

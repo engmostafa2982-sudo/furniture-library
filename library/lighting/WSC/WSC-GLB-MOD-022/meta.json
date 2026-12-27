@@ -1,0 +1,52 @@
+{
+ "code": "WSC-GLB-MOD-022",
+ "dims_m": [
+  0.15,
+  0.295,
+  0.23
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "metal",
+  "glass"
+ ],
+ "full_tris": 3980,
+ "web_tris": 3980,
+ "web_bytes": 340792,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "WSC-GLB-MOD-022_GlassOpal001_Color_2k.jpg",
+  "WSC-GLB-MOD-022_GlassOpal001_NormalGL_2k.jpg",
+  "WSC-GLB-MOD-022_GlassOpal001_Roughness_2k.jpg",
+  "WSC-GLB-MOD-022_Metal007Aged_Color_2k.jpg",
+  "WSC-GLB-MOD-022_Metal007Aged_Metalness_2k.jpg",
+  "WSC-GLB-MOD-022_Metal007Aged_NormalGL_2k.jpg",
+  "WSC-GLB-MOD-022_Metal007Aged_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/modern_b25.py, sconce_globe_arm)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/lighting/WSC/WSC-GLB-MOD-022/WSC-GLB-MOD-022.blend",
+  "glb": "library/lighting/WSC/WSC-GLB-MOD-022/WSC-GLB-MOD-022.glb",
+  "web_glb": "library/lighting/WSC/WSC-GLB-MOD-022/WSC-GLB-MOD-022_web.glb",
+  "plan_svg": "library/lighting/WSC/WSC-GLB-MOD-022/WSC-GLB-MOD-022_plan.svg",
+  "ifc": "library/lighting/WSC/WSC-GLB-MOD-022/WSC-GLB-MOD-022.ifc",
+  "thumb": "library/lighting/WSC/WSC-GLB-MOD-022/WSC-GLB-MOD-022_thumb.png",
+  "textures": "library/lighting/WSC/WSC-GLB-MOD-022/textures/"
+ },
+ "build_log": [
+  "   0.5s geometry ok dims=[0.15, 0.295, 0.23] faces=1918 slots=['metal', 'glass']",
+  "   0.5s seat height None",
+  "   2.7s blend + full glb ok, textures=7",
+  "   7.7s plan svg ok",
+  "   8.2s ifc ok",
+  " 443.3s thumbnail ok",
+  " 447.7s web glb 0.34 MB, tex 1024px q82, tris 3980, draco=False"
+ ]
+}
