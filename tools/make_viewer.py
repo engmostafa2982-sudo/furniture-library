@@ -63,7 +63,7 @@ a{color:var(--acc)}
  <select id="ftype"><option value="">All types</option></select>
  <select id="froom"><option value="">All rooms</option></select>
  <select id="fstyle"><option value="">All styles</option></select>
- <select id="fsite"><option value="">All site styles (101) / ستايلات الموقع</option></select>
+ <select id="fsite"><option value="">All site styles (101) / ستايلات الموقع</option><option value="__all">★ The 101 style sofas only / الـ101 كنبة بس</option></select>
  <select id="fcol"><option value="">All colours / كل الألوان</option></select>
  <label style="font-size:12.5px"><input type="checkbox" id="fopt"> incl. finish options</label>
  <select id="fstat"><option value="">All statuses</option><option>approved</option><option>needs_review</option><option>rejected</option></select>
@@ -88,7 +88,7 @@ function render() {
   const q = $('#q').value.trim().toLowerCase();
   const f = { s: $('#fsec').value, t: $('#ftype').value, r: $('#froom').value, y: $('#fstyle').value, ss: $('#fsite').value, st: $('#fstat').value, c: $('#fcol').value, o: $('#fopt').checked };
   const list = D.items.filter(i => (!f.s || i.section === f.s) && (!f.t || i.type === f.t) && (!f.r || i.rooms.includes(f.r))
-    && (!f.y || i.styles.includes(f.y)) && (!f.ss || i.site_style === f.ss) && (!f.st || i.status === f.st)
+    && (!f.y || i.styles.includes(f.y)) && (!f.ss || (f.ss === '__all' ? !!i.site_style : i.site_style === f.ss)) && (!f.st || i.status === f.st)
     && (!f.c || ((f.o ? i.colour_options : i.colours) || []).includes(f.c))
     && (!q || [i.code, i.name_en, i.name_ar, i.type, i.form_family, i.site_style].join(' ').toLowerCase().includes(q)));
   $('#grid').innerHTML = list.map(i => `<div class="card" data-c="${esc(i.code)}">
