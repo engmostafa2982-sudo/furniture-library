@@ -1,0 +1,52 @@
+{
+ "code": "TRL-TIR-MOD-046",
+ "dims_m": [
+  0.46,
+  0.36,
+  0.779
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "metal",
+  "trim"
+ ],
+ "full_tris": 6464,
+ "web_tris": 6464,
+ "web_bytes": 701768,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "TRL-TIR-MOD-046_MatteBlackPVD001_Color_2k.jpg",
+  "TRL-TIR-MOD-046_MatteBlackPVD001_NormalGL_2k.jpg",
+  "TRL-TIR-MOD-046_MatteBlackPVD001_Roughness_2k.jpg",
+  "TRL-TIR-MOD-046_Metal046A_Color_2k.jpg",
+  "TRL-TIR-MOD-046_Metal046A_Metalness_2k.jpg",
+  "TRL-TIR-MOD-046_Metal046A_NormalGL_2k.jpg",
+  "TRL-TIR-MOD-046_Metal046A_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/modern_b26.py, trolley_tiers)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/TRL/TRL-TIR-MOD-046/TRL-TIR-MOD-046.blend",
+  "glb": "library/furniture/TRL/TRL-TIR-MOD-046/TRL-TIR-MOD-046.glb",
+  "web_glb": "library/furniture/TRL/TRL-TIR-MOD-046/TRL-TIR-MOD-046_web.glb",
+  "plan_svg": "library/furniture/TRL/TRL-TIR-MOD-046/TRL-TIR-MOD-046_plan.svg",
+  "ifc": "library/furniture/TRL/TRL-TIR-MOD-046/TRL-TIR-MOD-046.ifc",
+  "thumb": "library/furniture/TRL/TRL-TIR-MOD-046/TRL-TIR-MOD-046_thumb.png",
+  "textures": "library/furniture/TRL/TRL-TIR-MOD-046/textures/"
+ },
+ "build_log": [
+  "   0.6s geometry ok dims=[0.46, 0.36, 0.779] faces=3342 slots=['metal', 'trim']",
+  "   0.6s seat height None",
+  "   3.6s blend + full glb ok, textures=7",
+  "  12.9s plan svg ok",
+  "  13.6s ifc ok",
+  " 383.0s thumbnail ok",
+  " 385.6s web glb 0.70 MB, tex 1024px q82, tris 6464, draco=False"
+ ]
+}

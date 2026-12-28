@@ -1,0 +1,980 @@
+{
+ "batch": "26-modern-thin",
+ "items": [
+  {
+   "code": "NST-OPN-MOD-038",
+   "type": "nightstand",
+   "section": "furniture",
+   "form_family": "MOD",
+   "name_en": "Child's open bedside with two cubbies, rounded, on oak legs",
+   "name_ar": "كومودينو أطفال مفتوح بخانتين، زوايا مدورة، على رجول بلوط",
+   "source": {
+    "kind": "procedural",
+    "builder": "modern_b26.nightstand_kid_open",
+    "params": {}
+   },
+   "slots": {
+    "body": [
+     "MAT-PNT-WHT-001",
+     "MAT-PNT-SGE-001",
+     "MAT-PNT-SKY-001",
+     "MAT-PNT-GRG-001"
+    ],
+    "legs": [
+     "MAT-WOD-OAK-068",
+     "MAT-WOD-WOK-068",
+     "MAT-PNT-WHT-001"
+    ]
+   },
+   "default_materials": {
+    "body": "MAT-PNT-WHT-001",
+    "legs": "MAT-WOD-OAK-068"
+   },
+   "styles": [
+    "modern",
+    "scandinavian"
+   ],
+   "rooms": [
+    "children_bedroom"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.4,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "budget",
+   "price_sar": 490,
+   "price_est": true,
+   "spec_en": "Child's open bedside in white lacquered MDF with 40 mm rounded corners and two open cubbies, one over the other, for a lamp, books and a cup (no drawers, so nothing to trap fingers), on four 32 mm solid-oak legs, 380 x 320 x 480 mm.",
+   "spec_ar": "كومودينو أطفال مفتوح MDF دهان أبيض بزوايا مدورة 40 مم وخانتين مفتوحتين فوق بعض للأباجورة والكتب والكوباية (من غير أدراج، فمفيش حاجة تقفل على صوابعهم)، على 4 رجول بلوط مصمت 32 مم، 380 x 320 x 480 mm."
+  },
+  {
+   "code": "NST-DRM-MOD-038",
+   "type": "nightstand",
+   "section": "furniture",
+   "form_family": "MOD",
+   "name_en": "Child's drum bedside with rounded opening and oak lid",
+   "name_ar": "كومودينو أطفال أسطواني بفتحة مدورة وغطا بلوط",
+   "source": {
+    "kind": "procedural",
+    "builder": "modern_b26.nightstand_kid_drum",
+    "params": {}
+   },
+   "slots": {
+    "body": [
+     "MAT-PNT-SGE-001",
+     "MAT-PNT-WHT-001",
+     "MAT-PNT-SKY-001",
+     "MAT-PNT-GRG-001"
+    ],
+    "top": [
+     "MAT-WOD-OAK-068",
+     "MAT-WOD-WOK-068"
+    ]
+   },
+   "default_materials": {
+    "body": "MAT-PNT-SGE-001",
+    "top": "MAT-WOD-OAK-068"
+   },
+   "styles": [
+    "modern",
+    "scandinavian"
+   ],
+   "rooms": [
+    "children_bedroom"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.4,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "mid",
+   "price_sar": 620,
+   "price_est": true,
+   "spec_en": "Child's drum bedside, 38 cm across, in sage satin lacquer with a tall rounded opening and an inner shelf, under a solid oak lid with a 1 cm overhang and softened edge. No corners at all, 400 x 400 x 460 mm.",
+   "spec_ar": "كومودينو أطفال أسطواني قطره 38 سم، دهان ساتان أخضر سيج، بفتحة طويلة مدورة ورف جوه، وغطا بلوط مصمت طالع 1 سم بحرف ناعم. مفيهوش ولا زاوية، 400 x 400 x 460 mm."
+  },
+  {
+   "code": "NSW-FLT-MOD-040",
+   "type": "wall_nightstand",
+   "section": "furniture",
+   "form_family": "MOD",
+   "name_en": "Child's floating bedside shelf with drawer, white and oak",
+   "name_ar": "كومودينو أطفال معلق بدرج، أبيض وبلوط",
+   "source": {
+    "kind": "procedural",
+    "builder": "modern_bed.nightstand_floating",
+    "params": {
+     "W": 0.4,
+     "D": 0.3,
+     "H": 0.16
+    }
+   },
+   "slots": {
+    "body": [
+     "MAT-PNT-WHT-001",
+     "MAT-WOD-OAK-068",
+     "MAT-PNT-SGE-001"
+    ],
+    "drawer": [
+     "MAT-WOD-OAK-068",
+     "MAT-PNT-WHT-001",
+     "MAT-PNT-SGE-001"
+    ]
+   },
+   "default_materials": {
+    "body": "MAT-PNT-WHT-001",
+    "drawer": "MAT-WOD-OAK-068"
+   },
+   "styles": [
+    "modern",
+    "scandinavian"
+   ],
+   "rooms": [
+    "children_bedroom"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.4,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "budget",
+   "price_sar": 420,
+   "price_est": true,
+   "spec_en": "Wall-hung bedside for a child's room: white lacquered box with one oak-veneer drawer on soft-close runners, hung on a concealed steel cleat into masonry at 45 to 50 cm, so the floor stays clear, 400 x 300 x 160 mm.",
+   "spec_ar": "كومودينو معلق لأوضة الأطفال: صندوق دهان أبيض بدرج قشرة بلوط على مجاري بتقفل بهدوء، متعلق على حامل صلب مخفي في الحيطة على ارتفاع 45 لـ50 سم، فالأرض تفضل فاضية، 400 x 300 x 160 mm."
+  },
+  {
+   "code": "NST-KID-MOD-040",
+   "type": "nightstand",
+   "section": "furniture",
+   "form_family": "MOD",
+   "name_en": "Child's bedside with drawer, white and greige, oak legs",
+   "name_ar": "كومودينو أطفال بدرج، أبيض وبيج رمادي، رجول بلوط",
+   "source": {
+    "kind": "procedural",
+    "builder": "kids.nightstand_kid",
+    "params": {}
+   },
+   "slots": {
+    "body": [
+     "MAT-PNT-WHT-001",
+     "MAT-PNT-GRG-001",
+     "MAT-PNT-SKY-001"
+    ],
+    "drawer": [
+     "MAT-PNT-GRG-001",
+     "MAT-PNT-WHT-001",
+     "MAT-PNT-SGE-001"
+    ],
+    "handle": [
+     "MAT-WOD-OAK-068",
+     "MAT-PNT-WHT-001"
+    ],
+    "legs": [
+     "MAT-WOD-OAK-068",
+     "MAT-WOD-WOK-068"
+    ]
+   },
+   "default_materials": {
+    "body": "MAT-PNT-WHT-001",
+    "drawer": "MAT-PNT-GRG-001",
+    "handle": "MAT-WOD-OAK-068",
+    "legs": "MAT-WOD-OAK-068"
+   },
+   "styles": [
+    "modern",
+    "scandinavian"
+   ],
+   "rooms": [
+    "children_bedroom"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.4,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "budget",
+   "price_sar": 520,
+   "price_est": true,
+   "spec_en": "Child's bedside with rounded corners, white lacquered body and a greige drawer front with a turned oak pull, on splayed oak legs, 400 x 390 x 460 mm.",
+   "spec_ar": "كومودينو أطفال بزوايا مدورة، جسم دهان أبيض ووش درج بيج رمادي بمقبض بلوط مخروط، على رجول بلوط مايلة، 400 x 390 x 460 mm."
+  },
+  {
+   "code": "TRL-GLS-MOD-080",
+   "type": "serving_trolley",
+   "section": "furniture",
+   "form_family": "MOD",
+   "name_en": "Serving trolley, black square frame, smoked glass shelves",
+   "name_ar": "ترولي تقديم، فريم أسود مربع، أرفف زجاج فاميه",
+   "source": {
+    "kind": "procedural",
+    "builder": "modern_b26.trolley_glass",
+    "params": {}
+   },
+   "slots": {
+    "metal": [
+     "MAT-MET-MBK-001",
+     "MAT-MET-SST-001",
+     "MAT-MET-BRS-007"
+    ],
+    "glass": [
+     "MAT-GLS-BRZ-001",
+     "MAT-GLS-CLR-001"
+    ]
+   },
+   "default_materials": {
+    "metal": "MAT-MET-MBK-001",
+    "glass": "MAT-GLS-BRZ-001"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "dining",
+    "living",
+    "majlis"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.6,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "mid",
+   "price_sar": 1450,
+   "price_est": true,
+   "spec_en": "Serving trolley in 20 mm square steel, matte black powder coat, with two 8 mm tempered smoked-glass shelves set into the frame, a side push bar, two braked castors and two glides. Takes about 15 kg per shelf, 860 x 495 x 820 mm.",
+   "spec_ar": "ترولي تقديم حديد مربع 20 مم دهان بودرة أسود مطفي، برفين زجاج سيكوريت فاميه 8 مم داخلين في الفريم، ومسكة جنب، وعجلتين بفرامل ورجلين ثابتين. الرف بيشيل حوالي 15 كجم، 860 x 495 x 820 mm."
+  },
+  {
+   "code": "TRL-TIR-MOD-046",
+   "type": "trolley",
+   "section": "furniture",
+   "form_family": "MOD",
+   "name_en": "Three-tier steel trolley, matte black",
+   "name_ar": "ترولي حديد 3 أدوار، أسود مطفي",
+   "source": {
+    "kind": "procedural",
+    "builder": "modern_b26.trolley_tiers",
+    "params": {}
+   },
+   "slots": {
+    "metal": [
+     "MAT-MET-MBK-001",
+     "MAT-PNT-WHT-001",
+     "MAT-PNT-SGE-001",
+     "MAT-MET-SST-001"
+    ],
+    "trim": [
+     "MAT-MET-MBK-001",
+     "MAT-MET-BLK-046"
+    ]
+   },
+   "default_materials": {
+    "metal": "MAT-MET-MBK-001",
+    "trim": "MAT-MET-BLK-046"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "dining",
+    "home_office",
+    "bathroom",
+    "children_bedroom"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.5,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "budget",
+   "price_sar": 390,
+   "price_est": true,
+   "spec_en": "Three-tier utility trolley: pressed-steel trays with 6 cm rims on round posts, a top handle loop and four castors, matte black powder coat. For tea things, napkins and spare cups, 460 x 360 x 780 mm.",
+   "spec_ar": "ترولي خدمة 3 أدوار: صواني صاج بحواف 6 سم على قوايم مدورة، بمسكة فوق و4 عجل، دهان بودرة أسود مطفي. للشاي والمناديل والفناجين الزيادة، 460 x 360 x 780 mm."
+  },
+  {
+   "code": "TRL-SRV-MOD-072",
+   "type": "serving_trolley",
+   "section": "furniture",
+   "form_family": "MOD",
+   "name_en": "Tea trolley, matte black frame, smoked-oak trays",
+   "name_ar": "ترولي شاي، فريم أسود مطفي، صواني بلوط مدخن",
+   "source": {
+    "kind": "procedural",
+    "builder": "dining_office.serving_trolley",
+    "params": {}
+   },
+   "slots": {
+    "top": [
+     "MAT-WOD-SMK-068",
+     "MAT-WOD-OAK-068",
+     "MAT-WOD-WAL-066"
+    ],
+    "metal": [
+     "MAT-MET-MBK-001",
+     "MAT-MET-BRS-007",
+     "MAT-MET-SST-001"
+    ]
+   },
+   "default_materials": {
+    "top": "MAT-WOD-SMK-068",
+    "metal": "MAT-MET-MBK-001"
+   },
+   "styles": [
+    "modern",
+    "warm_contemporary"
+   ],
+   "rooms": [
+    "dining",
+    "majlis",
+    "living"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.6,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "mid",
+   "price_sar": 1250,
+   "price_est": true,
+   "spec_en": "Tea and serving trolley with a matte black steel frame and two smoked-oak trays with raised edges, on two castors, 780 x 405 x 790 mm.",
+   "spec_ar": "ترولي شاي وتقديم بفريم حديد أسود مطفي وصينيتين بلوط مدخن بحواف مرفوعة، على عجلتين، 780 x 405 x 790 mm."
+  },
+  {
+   "code": "TRL-OFF-MOD-042",
+   "type": "trolley",
+   "section": "furniture",
+   "form_family": "MOD",
+   "name_en": "Compact three-shelf trolley, black and smoked oak",
+   "name_ar": "ترولي صغير 3 أرفف، أسود وبلوط مدخن",
+   "source": {
+    "kind": "procedural",
+    "builder": "scandi_office.trolley_office",
+    "params": {}
+   },
+   "slots": {
+    "wood": [
+     "MAT-WOD-SMK-068",
+     "MAT-WOD-OAK-068"
+    ],
+    "metal": [
+     "MAT-MET-MBK-001",
+     "MAT-PNT-WHT-001"
+    ],
+    "trim": [
+     "MAT-PNT-BLK-001",
+     "MAT-MET-MBK-001"
+    ]
+   },
+   "default_materials": {
+    "wood": "MAT-WOD-SMK-068",
+    "metal": "MAT-MET-MBK-001",
+    "trim": "MAT-PNT-BLK-001"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "dining",
+    "living",
+    "home_office"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.5,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "mid",
+   "price_sar": 690,
+   "price_est": true,
+   "spec_en": "Compact side trolley with three smoked-oak shelves on a matte black frame, on castors, for a coffee corner or beside the dining table, 430 x 430 x 780 mm.",
+   "spec_ar": "ترولي جانبي صغير بـ3 أرفف بلوط مدخن على فريم أسود مطفي، على عجل، لركن القهوة أو جنب السفرة، 430 x 430 x 780 mm."
+  },
+  {
+   "code": "WPN-FLU-MOD-120",
+   "type": "wall_panel",
+   "section": "architectural",
+   "form_family": "MOD",
+   "name_en": "Reeded painted wall panel, 120 x 240 cm",
+   "name_ar": "بانوه حيطة مضلع دهان، 120 × 240 سم",
+   "source": {
+    "kind": "procedural",
+    "builder": "modern_b26.wall_panel_fluted",
+    "params": {}
+   },
+   "slots": {
+    "panel": [
+     "MAT-PNT-WHT-001",
+     "MAT-PNT-GRG-001",
+     "MAT-PNT-CHR-001",
+     "MAT-PNT-SGE-001"
+    ]
+   },
+   "default_materials": {
+    "panel": "MAT-PNT-GRG-001"
+   },
+   "styles": [
+    "modern",
+    "warm_contemporary"
+   ],
+   "rooms": [
+    "entrance",
+    "living",
+    "master_bedroom"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.0,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "mid",
+   "price_sar": 1650,
+   "price_est": true,
+   "spec_en": "Paint-grade MDF wall panel with 3 cm half-round reeds over a flat 10 cm base band, 22 mm overall. Panels butt-joint into a continuous wall; glued and pinned to battens, painted on site, 1200 x 20 x 2400 mm.",
+   "spec_ar": "بانوه حيطة MDF للدهان، بتضليع نص دايرة 3 سم فوق شريط سادة 10 سم تحت، سمك كلي 22 مم. البانوهات بتتركب جنب بعض فتعمل حيطة متصلة؛ بتتلزق وتتدبس على مرابيع وتتدهن في الموقع، 1200 x 20 x 2400 mm."
+  },
+  {
+   "code": "SKR-SHD-MOD-240",
+   "type": "skirting",
+   "section": "architectural",
+   "form_family": "MOD",
+   "name_en": "Flush aluminium shadow-gap skirting, 80 mm, 2.4 m",
+   "name_ar": "وزرة ألومنيوم غاطسة بفاصل ظل، 80 مم، 2.4 م",
+   "source": {
+    "kind": "procedural",
+    "builder": "modern_b26.skirting_shadow",
+    "params": {}
+   },
+   "slots": {
+    "metal": [
+     "MAT-MET-MBK-001",
+     "MAT-MET-SST-001",
+     "MAT-PNT-WHT-001"
+    ],
+    "trim": [
+     "MAT-PNT-BLK-001"
+    ]
+   },
+   "default_materials": {
+    "metal": "MAT-MET-MBK-001",
+    "trim": "MAT-PNT-BLK-001"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "entrance",
+    "living",
+    "master_bedroom",
+    "home_office"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.0,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "mid",
+   "price_sar": 260,
+   "price_est": true,
+   "spec_en": "Flush skirting profile in anodised aluminium, 80 mm high, set in line with the plaster with a 10 mm shadow reveal above. Fixed before plastering; 2.4 m lengths with internal and external corner pieces, 2400 x 15 x 80 mm.",
+   "spec_ar": "بروفيل وزرة ألومنيوم مؤكسد غاطس، ارتفاع 80 مم، على مستوى البياض وفوقه فاصل ظل 10 مم. بيتركب قبل البياض؛ أطوال 2.4 م مع قطع زوايا داخلية وخارجية، 2400 x 15 x 80 mm."
+  },
+  {
+   "code": "WPN-SLT-MOD-060",
+   "type": "wall_panel",
+   "section": "architectural",
+   "form_family": "MOD",
+   "name_en": "Oak slat acoustic panel on black felt, 60 x 260 cm",
+   "name_ar": "بانوه شرايح بلوط عازل للصوت على لباد أسود، 60 × 260 سم",
+   "source": {
+    "kind": "procedural",
+    "builder": "modern_bed.wall_slat",
+    "params": {},
+    "vertical_grain": [
+     "wood"
+    ]
+   },
+   "slots": {
+    "panel": [
+     "MAT-PNT-CHR-001",
+     "MAT-PNT-BLK-001"
+    ],
+    "wood": [
+     "MAT-WOD-OAK-068",
+     "MAT-WOD-SMK-068",
+     "MAT-WOD-WAL-066"
+    ]
+   },
+   "default_materials": {
+    "panel": "MAT-PNT-BLK-001",
+    "wood": "MAT-WOD-OAK-068"
+   },
+   "styles": [
+    "modern",
+    "scandinavian"
+   ],
+   "rooms": [
+    "entrance",
+    "living",
+    "home_office"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.0,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "mid",
+   "price_sar": 560,
+   "price_est": true,
+   "spec_en": "Acoustic slat panel: natural oak-veneer slats on 9 mm black recycled-PET felt, screwed to the wall or ceiling. Several panels run side by side for a full wall, 600 x 30 x 2600 mm.",
+   "spec_ar": "بانوه شرايح عازل للصوت: شرايح قشرة بلوط طبيعي على لباد PET معاد تدويره أسود 9 مم، بيتربط بمسامير في الحيطة أو السقف. كذا بانوه جنب بعض بيعملوا حيطة كاملة، 600 x 30 x 2600 mm."
+  },
+  {
+   "code": "NIC-ENT-MOD-060",
+   "type": "niche",
+   "section": "architectural",
+   "form_family": "MOD",
+   "name_en": "Entrance display niche, plaster with black trim, 60 x 90 cm",
+   "name_ar": "نيش عرض للمدخل، محارة بحلية سودا، 60 × 90 سم",
+   "source": {
+    "kind": "procedural",
+    "builder": "bath_modern.niche",
+    "params": {
+     "W": 0.6,
+     "H": 0.9,
+     "D": 0.15
+    }
+   },
+   "slots": {
+    "tile": [
+     "MAT-PLS-LIM-001",
+     "MAT-SLD-WHT-001"
+    ],
+    "metal": [
+     "MAT-MET-MBK-001",
+     "MAT-MET-SST-001",
+     "MAT-MET-BRS-007"
+    ]
+   },
+   "default_materials": {
+    "tile": "MAT-PLS-LIM-001",
+    "metal": "MAT-MET-MBK-001"
+   },
+   "styles": [
+    "modern",
+    "warm_contemporary"
+   ],
+   "rooms": [
+    "entrance",
+    "living"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.0,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "mid",
+   "price_sar": 1300,
+   "price_est": true,
+   "spec_en": "Recessed display niche for an entrance wall, 60 x 90 x 15 cm, lined in smooth lime plaster with a slim matte black aluminium edge trim. Plan a warm LED strip in the head; needs a 150 mm deep stud or block wall, 600 x 150 x 900 mm.",
+   "spec_ar": "نيش عرض غاطس لحيطة المدخل 60 × 90 × 15 سم، مبطن بمحارة جير ناعمة بحلية ألومنيوم سودا مطفية رفيعة. يتعمل له شريط ليد دافي فوق؛ محتاج حيطة عمقها 150 مم، 600 x 150 x 900 mm."
+  },
+  {
+   "code": "TRH-SHF-MOD-018",
+   "type": "roll_holder",
+   "section": "sanitary",
+   "form_family": "MOD",
+   "name_en": "Roll holder with phone shelf, brushed steel",
+   "name_ar": "حامل مناديل برف للموبايل، ستانلس مطفي",
+   "source": {
+    "kind": "procedural",
+    "builder": "modern_b26.roll_holder_shelf",
+    "params": {}
+   },
+   "slots": {
+    "metal": [
+     "MAT-MET-SST-001",
+     "MAT-MET-MBK-001",
+     "MAT-MET-BRS-007"
+    ],
+    "paper": [
+     "MAT-PAP-RIC-001"
+    ]
+   },
+   "default_materials": {
+    "metal": "MAT-MET-SST-001",
+    "paper": "MAT-PAP-RIC-001"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "bathroom"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.0,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "budget",
+   "price_sar": 260,
+   "price_est": true,
+   "spec_en": "Toilet roll holder in brushed stainless steel (grade 304) with a flat shelf over it for a phone or wipes, on a concealed bracket, 180 x 135 x 130 mm.",
+   "spec_ar": "حامل مناديل تواليت ستانلس 304 مطفي، فوقه رف سادة للموبايل أو المناديل المبلولة، على حامل مخفي، 180 x 135 x 130 mm."
+  },
+  {
+   "code": "TRH-STD-MOD-070",
+   "type": "roll_holder",
+   "section": "sanitary",
+   "form_family": "MOD",
+   "name_en": "Freestanding roll stand with spare-roll pole, matte black",
+   "name_ar": "ستاند مناديل أرضي بعمود للرولات الزيادة، أسود مطفي",
+   "source": {
+    "kind": "procedural",
+    "builder": "modern_b26.roll_stand",
+    "params": {}
+   },
+   "slots": {
+    "metal": [
+     "MAT-MET-MBK-001",
+     "MAT-MET-SST-001",
+     "MAT-MET-BRS-007"
+    ],
+    "paper": [
+     "MAT-PAP-RIC-001"
+    ]
+   },
+   "default_materials": {
+    "metal": "MAT-MET-MBK-001",
+    "paper": "MAT-PAP-RIC-001"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "bathroom"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.2,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "budget",
+   "price_sar": 290,
+   "price_est": true,
+   "spec_en": "Freestanding toilet roll stand: weighted round steel base, a pole that stores two spare rolls and an open arm for the roll in use, matte black powder coat. No drilling into tiles, 230 x 245 x 700 mm.",
+   "spec_ar": "ستاند مناديل أرضي: قاعدة حديد مدورة تقيلة، وعمود بيشيل رولين زيادة، ودراع مفتوح للرول المستعمل، دهان بودرة أسود مطفي. من غير تخريم في السيراميك، 230 x 245 x 700 mm."
+  },
+  {
+   "code": "TRH-DBL-MOD-017",
+   "type": "roll_holder",
+   "section": "sanitary",
+   "form_family": "MOD",
+   "name_en": "Double roll holder, matte black",
+   "name_ar": "حامل مناديل دبل، أسود مطفي",
+   "source": {
+    "kind": "procedural",
+    "builder": "modern_b26.roll_holder_double",
+    "params": {}
+   },
+   "slots": {
+    "metal": [
+     "MAT-MET-MBK-001",
+     "MAT-MET-SST-001",
+     "MAT-MET-BRS-007"
+    ],
+    "paper": [
+     "MAT-PAP-RIC-001"
+    ]
+   },
+   "default_materials": {
+    "metal": "MAT-MET-MBK-001",
+    "paper": "MAT-PAP-RIC-001"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "bathroom"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.0,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "budget",
+   "price_sar": 280,
+   "price_est": true,
+   "spec_en": "Double toilet roll holder: one tall slim wall plate with two open arms one above the other, the lower for the roll in use and the upper for a spare, in matte black stainless steel, 160 x 140 x 250 mm.",
+   "spec_ar": "حامل مناديل دبل: قاعدة حيطة رفيعة طويلة بدراعين مفتوحين فوق بعض، التحتاني للرول المستعمل واللي فوقه للزيادة، ستانلس أسود مطفي، 160 x 140 x 250 mm."
+  },
+  {
+   "code": "TRH-CVR-MOD-018",
+   "type": "roll_holder",
+   "section": "sanitary",
+   "form_family": "MOD",
+   "name_en": "Roll holder with cover flap, brushed steel",
+   "name_ar": "حامل مناديل بغطا، ستانلس مطفي",
+   "source": {
+    "kind": "procedural",
+    "builder": "bath_classic.roll_holder_cover",
+    "params": {}
+   },
+   "slots": {
+    "metal": [
+     "MAT-MET-SST-001",
+     "MAT-MET-MBK-001"
+    ],
+    "paper": [
+     "MAT-PAP-RIC-001"
+    ]
+   },
+   "default_materials": {
+    "metal": "MAT-MET-SST-001",
+    "paper": "MAT-PAP-RIC-001"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "bathroom"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.0,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "budget",
+   "price_sar": 240,
+   "price_est": true,
+   "spec_en": "Covered toilet roll holder in brushed stainless steel; the cover flap keeps the roll dry beside a shattaf, 160 x 140 x 125 mm.",
+   "spec_ar": "حامل مناديل بغطا ستانلس مطفي؛ الغطا بيحمي الرول من الميه جنب الشطاف، 160 x 140 x 125 mm."
+  },
+  {
+   "code": "HOK-KNB-MOD-012",
+   "type": "robe_hooks",
+   "section": "sanitary",
+   "form_family": "MOD",
+   "name_en": "Pair of solid-oak peg hooks",
+   "name_ar": "جوز علاقات خشب بلوط مصمت",
+   "source": {
+    "kind": "procedural",
+    "builder": "modern_b26.hooks_knob_pair",
+    "params": {}
+   },
+   "slots": {
+    "wood": [
+     "MAT-WOD-OAK-068",
+     "MAT-WOD-SMK-068",
+     "MAT-WOD-WAL-066"
+    ]
+   },
+   "default_materials": {
+    "wood": "MAT-WOD-OAK-068"
+   },
+   "styles": [
+    "modern",
+    "scandinavian"
+   ],
+   "rooms": [
+    "bathroom",
+    "entrance",
+    "children_bedroom"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.0,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "budget",
+   "price_sar": 160,
+   "price_est": true,
+   "spec_en": "Pair of turned solid-oak peg hooks with a mushroom head, oiled, fixed with a hidden dowel screw, 190 x 70 x 40 mm.",
+   "spec_ar": "جوز علاقات بلوط مصمت مخروط براس شبه عيش الغراب، مدهون زيت، بيتركب بمسمار مخفي، 190 x 70 x 40 mm."
+  },
+  {
+   "code": "HOK-DSC-MOD-015",
+   "type": "robe_hooks",
+   "section": "sanitary",
+   "form_family": "MOD",
+   "name_en": "Pair of disc robe hooks, matte black",
+   "name_ar": "جوز علاقات بقرص، أسود مطفي",
+   "source": {
+    "kind": "procedural",
+    "builder": "modern_b26.hooks_disc_pair",
+    "params": {}
+   },
+   "slots": {
+    "metal": [
+     "MAT-MET-MBK-001",
+     "MAT-MET-SST-001",
+     "MAT-MET-BRS-007"
+    ]
+   },
+   "default_materials": {
+    "metal": "MAT-MET-MBK-001"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "bathroom",
+    "entrance"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.0,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "budget",
+   "price_sar": 190,
+   "price_est": true,
+   "spec_en": "Pair of robe hooks with a round rose, short pin and flat 4 cm front disc, matte black stainless steel, 190 x 50 x 40 mm.",
+   "spec_ar": "جوز علاقات بقاعدة مدورة ومسمار قصير وقرص سادة 4 سم قدام، ستانلس أسود مطفي، 190 x 50 x 40 mm."
+  },
+  {
+   "code": "HOK-BAR-MOD-050",
+   "type": "robe_hooks",
+   "section": "sanitary",
+   "form_family": "MOD",
+   "name_en": "Five-pin hook bar, brushed steel",
+   "name_ar": "شماعة بـ5 مسامير، ستانلس مطفي",
+   "source": {
+    "kind": "procedural",
+    "builder": "modern_b25.hooks_bar",
+    "params": {
+     "W": 0.5,
+     "n": 5
+    }
+   },
+   "slots": {
+    "metal": [
+     "MAT-MET-SST-001",
+     "MAT-MET-MBK-001"
+    ]
+   },
+   "default_materials": {
+    "metal": "MAT-MET-SST-001"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "bathroom",
+    "entrance"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.0,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "budget",
+   "price_sar": 290,
+   "price_est": true,
+   "spec_en": "Hook bar, 50 cm, brushed stainless steel with five round pins ending in a disc, on two concealed fixings, 500 x 65 x 25 mm.",
+   "spec_ar": "شماعة 50 سم ستانلس مطفي بـ5 مسامير مدورة آخرها قرص، على مثبتين مخفيين، 500 x 65 x 25 mm."
+  },
+  {
+   "code": "HOK-DBL-MOD-010",
+   "type": "robe_hooks",
+   "section": "sanitary",
+   "form_family": "MOD",
+   "name_en": "Double robe hook, matte black",
+   "name_ar": "علاقة روب دبل، أسود مطفي",
+   "source": {
+    "kind": "procedural",
+    "builder": "modern_b26.hook_double",
+    "params": {}
+   },
+   "slots": {
+    "metal": [
+     "MAT-MET-MBK-001",
+     "MAT-MET-SST-001",
+     "MAT-MET-BRS-007"
+    ]
+   },
+   "default_materials": {
+    "metal": "MAT-MET-MBK-001"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "bathroom",
+    "entrance"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.0,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "budget",
+   "price_sar": 130,
+   "price_est": true,
+   "spec_en": "Double robe hook: square rose and one bent rod forming a short upper hook and a longer lower hook, matte black stainless steel, 30 x 105 x 55 mm.",
+   "spec_ar": "علاقة روب دبل: قاعدة مربعة وسيخ واحد متني بيعمل علاقة فوق قصيرة وعلاقة تحت أطول، ستانلس أسود مطفي، 30 x 105 x 55 mm."
+  }
+ ]
+}

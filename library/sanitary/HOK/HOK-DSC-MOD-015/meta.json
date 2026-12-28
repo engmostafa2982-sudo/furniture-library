@@ -1,0 +1,47 @@
+{
+ "code": "HOK-DSC-MOD-015",
+ "dims_m": [
+  0.19,
+  0.05,
+  0.04
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "metal"
+ ],
+ "full_tris": 3208,
+ "web_tris": 3208,
+ "web_bytes": 372608,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "HOK-DSC-MOD-015_MatteBlackPVD001_Color_2k.jpg",
+  "HOK-DSC-MOD-015_MatteBlackPVD001_NormalGL_2k.jpg",
+  "HOK-DSC-MOD-015_MatteBlackPVD001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/modern_b26.py, hooks_disc_pair)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/sanitary/HOK/HOK-DSC-MOD-015/HOK-DSC-MOD-015.blend",
+  "glb": "library/sanitary/HOK/HOK-DSC-MOD-015/HOK-DSC-MOD-015.glb",
+  "web_glb": "library/sanitary/HOK/HOK-DSC-MOD-015/HOK-DSC-MOD-015_web.glb",
+  "plan_svg": "library/sanitary/HOK/HOK-DSC-MOD-015/HOK-DSC-MOD-015_plan.svg",
+  "ifc": "library/sanitary/HOK/HOK-DSC-MOD-015/HOK-DSC-MOD-015.ifc",
+  "thumb": "library/sanitary/HOK/HOK-DSC-MOD-015/HOK-DSC-MOD-015_thumb.png",
+  "textures": "library/sanitary/HOK/HOK-DSC-MOD-015/textures/"
+ },
+ "build_log": [
+  "   0.3s geometry ok dims=[0.19, 0.05, 0.04] faces=1332 slots=['metal']",
+  "   0.3s seat height None",
+  "   0.9s blend + full glb ok, textures=3",
+  "   4.1s plan svg ok",
+  "   4.5s ifc ok",
+  " 260.9s thumbnail ok",
+  " 261.1s web glb 0.37 MB, tex 1024px q82, tris 3208, draco=False"
+ ]
+}

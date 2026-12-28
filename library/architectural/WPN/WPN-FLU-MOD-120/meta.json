@@ -1,0 +1,47 @@
+{
+ "code": "WPN-FLU-MOD-120",
+ "dims_m": [
+  1.2,
+  0.022,
+  2.4
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "panel"
+ ],
+ "full_tris": 2348,
+ "web_tris": 2348,
+ "web_bytes": 368280,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "WPN-FLU-MOD-120_PaintGreige001_Color_2k.jpg",
+  "WPN-FLU-MOD-120_PaintGreige001_NormalGL_2k.jpg",
+  "WPN-FLU-MOD-120_PaintGreige001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/modern_b26.py, wall_panel_fluted)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/architectural/WPN/WPN-FLU-MOD-120/WPN-FLU-MOD-120.blend",
+  "glb": "library/architectural/WPN/WPN-FLU-MOD-120/WPN-FLU-MOD-120.glb",
+  "web_glb": "library/architectural/WPN/WPN-FLU-MOD-120/WPN-FLU-MOD-120_web.glb",
+  "plan_svg": "library/architectural/WPN/WPN-FLU-MOD-120/WPN-FLU-MOD-120_plan.svg",
+  "ifc": "library/architectural/WPN/WPN-FLU-MOD-120/WPN-FLU-MOD-120.ifc",
+  "thumb": "library/architectural/WPN/WPN-FLU-MOD-120/WPN-FLU-MOD-120_thumb.png",
+  "textures": "library/architectural/WPN/WPN-FLU-MOD-120/textures/"
+ },
+ "build_log": [
+  "   0.2s geometry ok dims=[1.2, 0.022, 2.4] faces=1694 slots=['panel']",
+  "   0.2s seat height None",
+  "   0.4s blend + full glb ok, textures=3",
+  "   2.5s plan svg ok",
+  "   2.6s ifc ok",
+  "  87.8s thumbnail ok",
+  "  87.8s web glb 0.37 MB, tex 1024px q82, tris 2348, draco=False"
+ ]
+}
