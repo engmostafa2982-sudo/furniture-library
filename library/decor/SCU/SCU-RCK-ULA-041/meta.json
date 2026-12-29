@@ -1,0 +1,47 @@
+{
+ "code": "SCU-RCK-ULA-041",
+ "dims_m": [
+  0.3284,
+  0.2043,
+  0.4108
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "stone"
+ ],
+ "full_tris": 1140,
+ "web_tris": 1140,
+ "web_bytes": 110124,
+ "web_tex_px": 512,
+ "web_draco": false,
+ "textures": [
+  "SCU-RCK-ULA-041_SandstoneRed001_Color_2k.jpg",
+  "SCU-RCK-ULA-041_SandstoneRed001_NormalGL_2k.jpg",
+  "SCU-RCK-ULA-041_SandstoneRed001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/saudi_b28.py, sculpture_rock)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/decor/SCU/SCU-RCK-ULA-041/SCU-RCK-ULA-041.blend",
+  "glb": "library/decor/SCU/SCU-RCK-ULA-041/SCU-RCK-ULA-041.glb",
+  "web_glb": "library/decor/SCU/SCU-RCK-ULA-041/SCU-RCK-ULA-041_web.glb",
+  "plan_svg": "library/decor/SCU/SCU-RCK-ULA-041/SCU-RCK-ULA-041_plan.svg",
+  "ifc": "library/decor/SCU/SCU-RCK-ULA-041/SCU-RCK-ULA-041.ifc",
+  "thumb": "library/decor/SCU/SCU-RCK-ULA-041/SCU-RCK-ULA-041_thumb.png",
+  "textures": "library/decor/SCU/SCU-RCK-ULA-041/textures/"
+ },
+ "build_log": [
+  "   0.5s geometry ok dims=[0.3284, 0.2043, 0.4108] faces=708 slots=['stone']",
+  "   0.5s seat height None",
+  "   1.9s blend + full glb ok, textures=3",
+  "   4.2s plan svg ok",
+  "   4.8s ifc ok",
+  " 358.5s thumbnail ok",
+  " 360.3s web glb 0.11 MB, tex 512px q75, tris 1140, draco=False"
+ ]
+}

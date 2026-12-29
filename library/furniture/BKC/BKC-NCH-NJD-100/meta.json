@@ -1,0 +1,51 @@
+{
+ "code": "BKC-NCH-NJD-100",
+ "dims_m": [
+  1.0,
+  0.36,
+  2.079
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "plaster",
+  "wood"
+ ],
+ "full_tris": 1512,
+ "web_tris": 1512,
+ "web_bytes": 692568,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "BKC-NCH-NJD-100_Plaster001_Color_2k.jpg",
+  "BKC-NCH-NJD-100_Plaster001_NormalGL_2k.jpg",
+  "BKC-NCH-NJD-100_Plaster001_Roughness_2k.jpg",
+  "BKC-NCH-NJD-100_Wood066_Color_2k.jpg",
+  "BKC-NCH-NJD-100_Wood066_NormalGL_2k.jpg",
+  "BKC-NCH-NJD-100_Wood066_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/saudi_b28.py, bookcase_najdi)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/BKC/BKC-NCH-NJD-100/BKC-NCH-NJD-100.blend",
+  "glb": "library/furniture/BKC/BKC-NCH-NJD-100/BKC-NCH-NJD-100.glb",
+  "web_glb": "library/furniture/BKC/BKC-NCH-NJD-100/BKC-NCH-NJD-100_web.glb",
+  "plan_svg": "library/furniture/BKC/BKC-NCH-NJD-100/BKC-NCH-NJD-100_plan.svg",
+  "ifc": "library/furniture/BKC/BKC-NCH-NJD-100/BKC-NCH-NJD-100.ifc",
+  "thumb": "library/furniture/BKC/BKC-NCH-NJD-100/BKC-NCH-NJD-100_thumb.png",
+  "textures": "library/furniture/BKC/BKC-NCH-NJD-100/textures/"
+ },
+ "build_log": [
+  "   1.0s geometry ok dims=[1.0, 0.36, 2.079] faces=752 slots=['plaster', 'wood']",
+  "   1.0s seat height None",
+  "   5.1s blend + full glb ok, textures=6",
+  "   7.8s plan svg ok",
+  "   8.5s ifc ok",
+  " 542.9s thumbnail ok",
+  " 548.7s web glb 0.69 MB, tex 1024px q82, tris 1512, draco=False"
+ ]
+}

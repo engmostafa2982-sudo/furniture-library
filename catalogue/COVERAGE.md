@@ -1,6 +1,6 @@
 # Library coverage against the room kits
 
-Generated 2026-12-29 by `tools/coverage.py` from `catalogue/items.json` (1010 items, rejected excluded) and the required kits in `catalogue/room_kits.json`. Updated automatically by `tools/make_catalogue.py` after every batch.
+Generated 2026-12-29 by `tools/coverage.py` from `catalogue/items.json` (1050 items, rejected excluded) and the required kits in `catalogue/room_kits.json`. Updated automatically by `tools/make_catalogue.py` after every batch.
 
 How it is scored:
 * Each room has a required kit of categories. Each category has a minimum number of distinct items per style.
@@ -9,14 +9,14 @@ How it is scored:
 * A cell's coverage is the weighted share of its kit that is met.
 * Priority = room market weight x style market weight x (weighted missing items + 4 per missing core category). The market weights are estimates and can be edited in `room_kits.json`.
 
-Overall coverage **87%**. **28 of 48** style-room cells have every core category.
+Overall coverage **88%**. **28 of 48** style-room cells have every core category.
 
 ## Matrix (coverage %, and missing core categories)
 
 | Style | majlis | living | master_bedroom | dining | bathroom | entrance | children_bedroom | home_office |
 |---|---|---|---|---|---|---|---|---|
 | modern_classic | 100% | 100% | 100% | 91% | 100% | 100% | 18% (6 core) | 86% (2 core) |
-| modern_arabic | 99% | 98% | 86% (2 core) | 81% (2 core) | 85% (1 core) | 100% | 16% (7 core) | 75% (3 core) |
+| modern_arabic | 99% | 100% | 86% (2 core) | 86% (1 core) | 85% (1 core) | 100% | 16% (7 core) | 80% (2 core) |
 | modern | 100% | 100% | 100% | 100% | 100% | 100% | 98% | 100% |
 | warm_contemporary | 94% | 100% | 100% | 100% | 100% | 91% (2 core) | 63% (3 core) | 81% (2 core) |
 | scandinavian | 87% (2 core) | 98% | 93% (2 core) | 100% | 82% (2 core) | 88% (2 core) | 100% | 95% (1 core) |
@@ -52,14 +52,16 @@ Recomputed after every batch, so the plan follows what was actually built. Batch
 | modern_arabic | master_bedroom | Bed (سرير) | core | 2 | gap |
 | modern_arabic | master_bedroom | Wardrobe (دولاب) | core | 1 | gap |
 | modern_arabic | master_bedroom | Dresser / dressing table (تسريحة / شوفونيرة) | complete | 1 | gap |
+| modern_arabic | bathroom | Lighting (إضاءة) | core | 1 | gap |
+| modern_arabic | bathroom | Bath mixer / filler (خلاط بانيو) | complete | 1 | gap |
+| modern_arabic | bathroom | Towel bar / ring / warmer (حامل فوط) | complete | 1 | gap |
+| modern_arabic | bathroom | Robe hooks (علاقات) | complete | 1 | gap |
+| modern_arabic | bathroom | Laundry basket (سلة غسيل) | complete | 1 | gap |
+| modern_arabic | bathroom | Towels (فوط) | finish | 1 | gap |
+| modern_arabic | bathroom | Bath mat (دواسة) | finish | 1 | gap |
 | modern_arabic | home_office | Desk (مكتب) | core | 2 | gap |
 | modern_arabic | home_office | Office chair (كرسي مكتب) | core | 2 | gap |
-| modern_arabic | home_office | Storage / bookcase (تخزين / مكتبة) | core | 1 | gap |
-| modern_arabic | home_office | Desk accessories (إكسسوارات مكتب) | complete | 2 | gap |
-| modern_arabic | dining | Dining table (ترابيزة سفرة) | core | 1 | gap |
-| modern_arabic | dining | Dining chair (كرسي سفرة) | core | 2 | gap |
-| modern_arabic | dining | Serving trolley (ترولي تقديم) | complete | 1 | gap |
-| modern_arabic | bathroom | Lighting (إضاءة) | core | 1 | gap |
+| modern_arabic | home_office | Desk accessories (إكسسوارات مكتب) | complete | 1 | gap |
 
 ### Next batch 2: children_bedroom, modern_classic (40 items)
 
@@ -158,49 +160,37 @@ Recomputed after every batch, so the plan follows what was actually built. Batch
 | bohemian | children_bedroom | Ceiling light (إضاءة سقف) | core | 1 | gap |
 | bohemian | children_bedroom | Table / floor lamp (أباجورة) | core | 1 | gap |
 | bohemian | children_bedroom | Nightstand (كومودينو) | complete | 1 | gap |
+| modern_arabic | dining | Dining chair (كرسي سفرة) | core | 2 | gap |
+| modern_arabic | dining | Serving trolley (ترولي تقديم) | complete | 1 | gap |
 | bohemian | home_office | Desk (مكتب) | core | 2 | gap |
 | bohemian | home_office | Office chair (كرسي مكتب) | core | 2 | gap |
 | bohemian | home_office | Ceiling light (إضاءة سقف) | core | 1 | gap |
 | bohemian | home_office | Desk accessories (إكسسوارات مكتب) | complete | 3 | gap |
-| modern_arabic | bathroom | Bath mixer / filler (خلاط بانيو) | complete | 1 | gap |
-| modern_arabic | bathroom | Towel bar / ring / warmer (حامل فوط) | complete | 1 | gap |
-| modern_arabic | bathroom | Robe hooks (علاقات) | complete | 1 | gap |
-| modern_arabic | bathroom | Laundry basket (سلة غسيل) | complete | 1 | gap |
-| modern_arabic | bathroom | Towels (فوط) | finish | 1 | gap |
-| modern_arabic | bathroom | Bath mat (دواسة) | finish | 1 | gap |
 | bohemian | entrance | Console / foyer table (كونسول مدخل) | core | 2 | gap |
 | bohemian | entrance | Doors (أبواب) | core | 1 | gap |
 | bohemian | entrance | Wall panels / mouldings (تجاليد وبراويز) | finish | 1 | gap |
-
-### Next batch 5: bathroom, bohemian (27 items)
-
-| Style | Room | Category | Tier | Items | Why |
-|---|---|---|---|---|---|
 | bohemian | bathroom | Bath (بانيو) | complete | 1 | gap |
 | bohemian | bathroom | Bath mixer / filler (خلاط بانيو) | complete | 1 | gap |
 | bohemian | bathroom | Towel bar / ring / warmer (حامل فوط) | complete | 1 | gap |
+
+### Next batch 5: majlis, bohemian (15 items)
+
+| Style | Room | Category | Tier | Items | Why |
+|---|---|---|---|---|---|
+| bohemian | majlis | Incense burner (mabkhara) (مبخرة) | complete | 1 | gap |
+| bohemian | majlis | Arabic coffee / tea service (دلة وطقم ضيافة) | complete | 2 | gap |
+| bohemian | majlis | Display / storage (عرض وتخزين) | complete | 1 | gap |
+| bohemian | majlis | Wall panels / mouldings (تجاليد وبراويز) | finish | 1 | gap |
+| bohemian | majlis | Rug (سجادة) | core | 1 | variety |
 | bohemian | bathroom | Roll holder (حامل مناديل) | complete | 1 | gap |
 | bohemian | bathroom | Robe hooks (علاقات) | complete | 1 | gap |
 | bohemian | bathroom | Bathroom storage (تخزين حمام) | complete | 1 | gap |
 | bohemian | bathroom | Vanity accessories (إكسسوارات مغسلة) | finish | 1 | gap |
 | bohemian | bathroom | Shower niche (تجويف دش) | finish | 1 | gap |
-| bohemian | bathroom | WC (مرحاض) | core | 1 | variety |
-| bohemian | bathroom | Shattaf (شطاف) | core | 1 | variety |
-| bohemian | bathroom | Basin / washstand (مغسلة) | core | 1 | variety |
-| bohemian | bathroom | Vanity unit (وحدة مغسلة) | core | 1 | variety |
-| bohemian | bathroom | Basin mixer (خلاط مغسلة) | core | 1 | variety |
-| bohemian | bathroom | Shower set (طقم دش) | core | 1 | variety |
-| bohemian | bathroom | Shower screen / enclosure (حاجز / كابينة دش) | core | 1 | variety |
-| bohemian | bathroom | Shower tray / drain (قاعدة / صرف دش) | core | 1 | variety |
-| bohemian | bathroom | Lighting (إضاءة) | core | 2 | variety |
-| bohemian | majlis | Incense burner (mabkhara) (مبخرة) | complete | 1 | gap |
-| bohemian | majlis | Arabic coffee / tea service (دلة وطقم ضيافة) | complete | 2 | gap |
-| bohemian | majlis | Display / storage (عرض وتخزين) | complete | 1 | gap |
-| bohemian | majlis | Wall panels / mouldings (تجاليد وبراويز) | finish | 1 | gap |
 | bohemian | living | Console / sideboard (كونسول / بوفيه) | complete | 1 | gap |
 | modern_arabic | majlis | Arabic coffee / tea service (دلة وطقم ضيافة) | complete | 1 | gap |
-| modern_arabic | living | Throw (شال كنبة) | complete | 1 | gap |
 | modern | children_bedroom | Baskets / toy boxes (سلال وصناديق لعب) | complete | 1 | gap |
+| modern_arabic | home_office | Desk accessories (إكسسوارات مكتب) | complete | 1 | gap |
 
 ## Gaps by cell (highest priority first)
 
@@ -209,15 +199,15 @@ Recomputed after every batch, so the plan follows what was actually built. Batch
 * **bohemian / bathroom**: coverage 28%, priority 29.2. Missing: WC x1 (core); Shattaf x1 (core); Vanity unit x1 (core); Basin mixer x1 (core); Shower set x1 (core); Shower screen / enclosure x1 (core); Shower tray / drain x1 (core); Lighting x2 (core); Bath x1 (complete); Bath mixer / filler x1 (complete); Towel bar / ring / warmer x1 (complete); Roll holder x1 (complete); Robe hooks x1 (complete); Bathroom storage x1 (complete); Vanity accessories x1 (finish); Shower niche x1 (finish)
 * **warm_contemporary / children_bedroom**: coverage 63%, priority 18.36. Missing: Bed / cot x2 (core); Clothes and toy storage x2 (core); Desk / play table x1 (core); Baskets / toy boxes x1 (complete); Play items x1 (complete); Wall art x2 (finish); Cushions / throws x1 (finish)
 * **modern_arabic / master_bedroom**: coverage 86%, priority 17.1. Missing: Bed x2 (core); Wardrobe x1 (core); Dresser / dressing table x1 (complete)
-* **modern_arabic / home_office**: coverage 75%, priority 15.5. Missing: Desk x2 (core); Office chair x2 (core); Storage / bookcase x1 (core); Desk accessories x2 (complete)
-* **modern_arabic / dining**: coverage 81%, priority 15.2. Missing: Dining table x1 (core); Dining chair x2 (core); Serving trolley x1 (complete)
 * **bohemian / dining**: coverage 56%, priority 15.2. Missing: Dining table x2 (core); Dining chair x2 (core); Sideboard / display x1 (core); Curtains x1 (core); Serving trolley x1 (complete); Table setting x1 (complete)
 * **modern_arabic / bathroom**: coverage 85%, priority 13.6. Missing: Lighting x1 (core); Bath mixer / filler x1 (complete); Towel bar / ring / warmer x1 (complete); Robe hooks x1 (complete); Laundry basket x1 (complete); Towels x1 (finish); Bath mat x1 (finish)
+* **modern_arabic / home_office**: coverage 80%, priority 12.0. Missing: Desk x2 (core); Office chair x2 (core); Desk accessories x2 (complete)
 * **scandinavian / bathroom**: coverage 82%, priority 12.0. Missing: Shattaf x1 (core); Lighting x1 (core); Bath x1 (complete); Bath mixer / filler x1 (complete); Roll holder x1 (complete); Robe hooks x1 (complete); Vanity accessories x1 (finish); Shower niche x1 (finish); Stool / caddy / bench x1 (finish)
 * **scandinavian / majlis**: coverage 87%, priority 10.8. Missing: Majlis seating / sofa x1 (core); Back and floor cushions x1 (core); Incense burner (mabkhara) x1 (complete); Arabic coffee / tea service x1 (complete)
 * **modern_classic / home_office**: coverage 86%, priority 10.5. Missing: Desk x1 (core); Office chair x2 (core); Desk accessories x2 (complete)
 * **warm_contemporary / home_office**: coverage 81%, priority 10.35. Missing: Desk x1 (core); Office chair x2 (core); Desk accessories x3 (complete)
 * **bohemian / children_bedroom**: coverage 70%, priority 9.9. Missing: Bed / cot x2 (core); Desk / play table x1 (core); Ceiling light x1 (core); Table / floor lamp x1 (core); Nightstand x1 (complete)
+* **modern_arabic / dining**: coverage 86%, priority 9.6. Missing: Dining chair x2 (core); Serving trolley x1 (complete)
 * **warm_contemporary / entrance**: coverage 91%, priority 8.82. Missing: Shoe storage x1 (core); Coat hooks / stand x1 (core)
 * **bohemian / home_office**: coverage 67%, priority 8.25. Missing: Desk x2 (core); Office chair x2 (core); Ceiling light x1 (core); Desk accessories x3 (complete)
 * **scandinavian / master_bedroom**: coverage 93%, priority 7.56. Missing: Nightstand x1 (core); Wardrobe x1 (core)
@@ -228,7 +218,6 @@ Recomputed after every batch, so the plan follows what was actually built. Batch
 * **modern_classic / dining**: coverage 91%, priority 3.2. Missing: Serving trolley x1 (complete); Table setting x1 (complete)
 * **scandinavian / home_office**: coverage 95%, priority 2.1. Missing: Office chair x1 (core)
 * **modern_arabic / majlis**: coverage 99%, priority 2.0. Missing: Arabic coffee / tea service x1 (complete)
-* **modern_arabic / living**: coverage 98%, priority 1.8. Missing: Throw x1 (complete)
 * **scandinavian / living**: coverage 98%, priority 1.62. Missing: Throw cushions x1 (complete); Mirror x1 (finish)
 * **modern / children_bedroom**: coverage 98%, priority 1.08. Missing: Baskets / toy boxes x1 (complete)
 * **bohemian / living**: coverage 98%, priority 0.9. Missing: Console / sideboard x1 (complete)

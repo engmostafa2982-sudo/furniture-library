@@ -1,0 +1,60 @@
+{
+ "code": "PND-BRJ-EMR-028",
+ "dims_m": [
+  0.28,
+  0.28,
+  1.14
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "wood",
+  "glass",
+  "bulb",
+  "base"
+ ],
+ "full_tris": 3996,
+ "web_tris": 3996,
+ "web_bytes": 598896,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "PND-BRJ-EMR-028_BulbWarm001_Color_2k.jpg",
+  "PND-BRJ-EMR-028_BulbWarm001_NormalGL_2k.jpg",
+  "PND-BRJ-EMR-028_BulbWarm001_Roughness_2k.jpg",
+  "PND-BRJ-EMR-028_GlassOpal001_Color_2k.jpg",
+  "PND-BRJ-EMR-028_GlassOpal001_NormalGL_2k.jpg",
+  "PND-BRJ-EMR-028_GlassOpal001_Roughness_2k.jpg",
+  "PND-BRJ-EMR-028_Metal007Aged_Color_2k.jpg",
+  "PND-BRJ-EMR-028_Metal007Aged_Metalness_2k.jpg",
+  "PND-BRJ-EMR-028_Metal007Aged_NormalGL_2k.jpg",
+  "PND-BRJ-EMR-028_Metal007Aged_Roughness_2k.jpg",
+  "PND-BRJ-EMR-028_Wood068Teak_Color_2k.jpg",
+  "PND-BRJ-EMR-028_Wood068Teak_NormalGL_2k.jpg",
+  "PND-BRJ-EMR-028_Wood068Teak_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/saudi_b28.py, pendant_barjeel)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/lighting/PND/PND-BRJ-EMR-028/PND-BRJ-EMR-028.blend",
+  "glb": "library/lighting/PND/PND-BRJ-EMR-028/PND-BRJ-EMR-028.glb",
+  "web_glb": "library/lighting/PND/PND-BRJ-EMR-028/PND-BRJ-EMR-028_web.glb",
+  "plan_svg": "library/lighting/PND/PND-BRJ-EMR-028/PND-BRJ-EMR-028_plan.svg",
+  "ifc": "library/lighting/PND/PND-BRJ-EMR-028/PND-BRJ-EMR-028.ifc",
+  "thumb": "library/lighting/PND/PND-BRJ-EMR-028/PND-BRJ-EMR-028_thumb.png",
+  "textures": "library/lighting/PND/PND-BRJ-EMR-028/textures/"
+ },
+ "build_log": [
+  "   0.9s geometry ok dims=[0.28, 0.28, 1.14] faces=2058 slots=['wood', 'glass', 'bulb', 'base']",
+  "   0.9s seat height None",
+  "   5.6s blend + full glb ok, textures=13",
+  "  13.7s plan svg ok",
+  "  14.7s ifc ok",
+  " 333.1s thumbnail ok",
+  " 338.4s web glb 0.60 MB, tex 1024px q82, tris 3996, draco=False"
+ ]
+}

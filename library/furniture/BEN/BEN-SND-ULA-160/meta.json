@@ -1,0 +1,51 @@
+{
+ "code": "BEN-SND-ULA-160",
+ "dims_m": [
+  1.6,
+  0.4,
+  0.4504
+ ],
+ "seat_height_m": 0.45,
+ "slots": [
+  "concrete",
+  "wood"
+ ],
+ "full_tris": 248,
+ "web_tris": 248,
+ "web_bytes": 198692,
+ "web_tex_px": 512,
+ "web_draco": false,
+ "textures": [
+  "BEN-SND-ULA-160_SandstoneAlUla001_Color_2k.jpg",
+  "BEN-SND-ULA-160_SandstoneAlUla001_NormalGL_2k.jpg",
+  "BEN-SND-ULA-160_SandstoneAlUla001_Roughness_2k.jpg",
+  "BEN-SND-ULA-160_Wood068Teak_Color_2k.jpg",
+  "BEN-SND-ULA-160_Wood068Teak_NormalGL_2k.jpg",
+  "BEN-SND-ULA-160_Wood068Teak_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/modern_b27.py, bench_concrete)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/BEN/BEN-SND-ULA-160/BEN-SND-ULA-160.blend",
+  "glb": "library/furniture/BEN/BEN-SND-ULA-160/BEN-SND-ULA-160.glb",
+  "web_glb": "library/furniture/BEN/BEN-SND-ULA-160/BEN-SND-ULA-160_web.glb",
+  "plan_svg": "library/furniture/BEN/BEN-SND-ULA-160/BEN-SND-ULA-160_plan.svg",
+  "ifc": "library/furniture/BEN/BEN-SND-ULA-160/BEN-SND-ULA-160.ifc",
+  "thumb": "library/furniture/BEN/BEN-SND-ULA-160/BEN-SND-ULA-160_thumb.png",
+  "textures": "library/furniture/BEN/BEN-SND-ULA-160/textures/"
+ },
+ "build_log": [
+  "   0.4s geometry ok dims=[1.6, 0.4, 0.4504] faces=116 slots=['concrete', 'wood']",
+  "   0.4s seat height 0.45",
+  "   3.5s blend + full glb ok, textures=6",
+  "   3.9s plan svg ok",
+  "   4.4s ifc ok",
+  " 381.7s thumbnail ok",
+  " 392.8s web glb 0.20 MB, tex 512px q75, tris 248, draco=False"
+ ]
+}

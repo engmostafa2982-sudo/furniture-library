@@ -1,0 +1,51 @@
+{
+ "code": "FLC-JLS-BDW-060",
+ "dims_m": [
+  0.6,
+  0.66,
+  0.5433
+ ],
+ "seat_height_m": 0.17,
+ "slots": [
+  "wood",
+  "fabric"
+ ],
+ "full_tris": 33852,
+ "web_tris": 24000,
+ "web_bytes": 850832,
+ "web_tex_px": 512,
+ "web_draco": false,
+ "textures": [
+  "FLC-JLS-BDW-060_SaduFabric001_Color_2k.jpg",
+  "FLC-JLS-BDW-060_SaduFabric001_NormalGL_2k.jpg",
+  "FLC-JLS-BDW-060_SaduFabric001_Roughness_2k.jpg",
+  "FLC-JLS-BDW-060_Wood066_Color_2k.jpg",
+  "FLC-JLS-BDW-060_Wood066_NormalGL_2k.jpg",
+  "FLC-JLS-BDW-060_Wood066_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/saudi_b28.py, floor_chair)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/FLC/FLC-JLS-BDW-060/FLC-JLS-BDW-060.blend",
+  "glb": "library/furniture/FLC/FLC-JLS-BDW-060/FLC-JLS-BDW-060.glb",
+  "web_glb": "library/furniture/FLC/FLC-JLS-BDW-060/FLC-JLS-BDW-060_web.glb",
+  "plan_svg": "library/furniture/FLC/FLC-JLS-BDW-060/FLC-JLS-BDW-060_plan.svg",
+  "ifc": "library/furniture/FLC/FLC-JLS-BDW-060/FLC-JLS-BDW-060.ifc",
+  "thumb": "library/furniture/FLC/FLC-JLS-BDW-060/FLC-JLS-BDW-060_thumb.png",
+  "textures": "library/furniture/FLC/FLC-JLS-BDW-060/textures/"
+ },
+ "build_log": [
+  "   2.0s geometry ok dims=[0.6, 0.66, 0.5433] faces=17582 slots=['wood', 'fabric']",
+  "   2.0s seat height 0.17",
+  "   5.4s blend + full glb ok, textures=6",
+  "  37.6s plan svg ok",
+  "  38.7s ifc ok",
+  " 422.4s thumbnail ok",
+  " 430.3s web glb 0.85 MB, tex 512px q75, tris 24000, draco=False"
+ ]
+}

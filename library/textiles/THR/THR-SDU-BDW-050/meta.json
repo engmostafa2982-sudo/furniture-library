@@ -1,0 +1,47 @@
+{
+ "code": "THR-SDU-BDW-050",
+ "dims_m": [
+  0.5047,
+  0.3493,
+  0.0838
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "fabric"
+ ],
+ "full_tris": 36884,
+ "web_tris": 24000,
+ "web_bytes": 739268,
+ "web_tex_px": 512,
+ "web_draco": false,
+ "textures": [
+  "THR-SDU-BDW-050_SaduFabric001_Color_2k.jpg",
+  "THR-SDU-BDW-050_SaduFabric001_NormalGL_2k.jpg",
+  "THR-SDU-BDW-050_SaduFabric001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/modern_b25.py, throw_plain)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/textiles/THR/THR-SDU-BDW-050/THR-SDU-BDW-050.blend",
+  "glb": "library/textiles/THR/THR-SDU-BDW-050/THR-SDU-BDW-050.glb",
+  "web_glb": "library/textiles/THR/THR-SDU-BDW-050/THR-SDU-BDW-050_web.glb",
+  "plan_svg": "library/textiles/THR/THR-SDU-BDW-050/THR-SDU-BDW-050_plan.svg",
+  "ifc": "library/textiles/THR/THR-SDU-BDW-050/THR-SDU-BDW-050.ifc",
+  "thumb": "library/textiles/THR/THR-SDU-BDW-050/THR-SDU-BDW-050_thumb.png",
+  "textures": "library/textiles/THR/THR-SDU-BDW-050/textures/"
+ },
+ "build_log": [
+  "   0.6s geometry ok dims=[0.5047, 0.3493, 0.0838] faces=19220 slots=['fabric']",
+  "   0.6s seat height None",
+  "   1.4s blend + full glb ok, textures=3",
+  "  28.7s plan svg ok",
+  "  29.6s ifc ok",
+  " 359.3s thumbnail ok",
+  " 364.1s web glb 0.74 MB, tex 512px q75, tris 24000, draco=False"
+ ]
+}

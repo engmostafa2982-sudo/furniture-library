@@ -1,0 +1,51 @@
+{
+ "code": "BEN-SDU-BDW-140",
+ "dims_m": [
+  1.41,
+  0.43,
+  0.467
+ ],
+ "seat_height_m": 0.46,
+ "slots": [
+  "frame",
+  "fabric"
+ ],
+ "full_tris": 25128,
+ "web_tris": 24000,
+ "web_bytes": 821596,
+ "web_tex_px": 512,
+ "web_draco": false,
+ "textures": [
+  "BEN-SDU-BDW-140_SaduFabric001_Color_2k.jpg",
+  "BEN-SDU-BDW-140_SaduFabric001_NormalGL_2k.jpg",
+  "BEN-SDU-BDW-140_SaduFabric001_Roughness_2k.jpg",
+  "BEN-SDU-BDW-140_Wood066_Color_2k.jpg",
+  "BEN-SDU-BDW-140_Wood066_NormalGL_2k.jpg",
+  "BEN-SDU-BDW-140_Wood066_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/bedroom.py, bench_upholstered)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/BEN/BEN-SDU-BDW-140/BEN-SDU-BDW-140.blend",
+  "glb": "library/furniture/BEN/BEN-SDU-BDW-140/BEN-SDU-BDW-140.glb",
+  "web_glb": "library/furniture/BEN/BEN-SDU-BDW-140/BEN-SDU-BDW-140_web.glb",
+  "plan_svg": "library/furniture/BEN/BEN-SDU-BDW-140/BEN-SDU-BDW-140_plan.svg",
+  "ifc": "library/furniture/BEN/BEN-SDU-BDW-140/BEN-SDU-BDW-140.ifc",
+  "thumb": "library/furniture/BEN/BEN-SDU-BDW-140/BEN-SDU-BDW-140_thumb.png",
+  "textures": "library/furniture/BEN/BEN-SDU-BDW-140/textures/"
+ },
+ "build_log": [
+  "   0.9s geometry ok dims=[1.41, 0.43, 0.467] faces=13048 slots=['frame', 'fabric']",
+  "   0.9s seat height 0.46",
+  "   2.7s blend + full glb ok, textures=6",
+  "  28.4s plan svg ok",
+  "  29.5s ifc ok",
+  " 407.0s thumbnail ok",
+  " 416.4s web glb 0.82 MB, tex 512px q75, tris 24000, draco=False"
+ ]
+}

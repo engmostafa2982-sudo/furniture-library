@@ -1,0 +1,51 @@
+{
+ "code": "HBD-QAT-ASR-190",
+ "dims_m": [
+  1.9,
+  0.053,
+  1.2995
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "plaster",
+  "panel"
+ ],
+ "full_tris": 340,
+ "web_tris": 340,
+ "web_bytes": 920820,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "HBD-QAT-ASR-190_AlQatt001_Color_2k.jpg",
+  "HBD-QAT-ASR-190_AlQatt001_NormalGL_2k.jpg",
+  "HBD-QAT-ASR-190_AlQatt001_Roughness_2k.jpg",
+  "HBD-QAT-ASR-190_Plaster001_Color_2k.jpg",
+  "HBD-QAT-ASR-190_Plaster001_NormalGL_2k.jpg",
+  "HBD-QAT-ASR-190_Plaster001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/saudi_b28.py, headboard_qatt)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/HBD/HBD-QAT-ASR-190/HBD-QAT-ASR-190.blend",
+  "glb": "library/furniture/HBD/HBD-QAT-ASR-190/HBD-QAT-ASR-190.glb",
+  "web_glb": "library/furniture/HBD/HBD-QAT-ASR-190/HBD-QAT-ASR-190_web.glb",
+  "plan_svg": "library/furniture/HBD/HBD-QAT-ASR-190/HBD-QAT-ASR-190_plan.svg",
+  "ifc": "library/furniture/HBD/HBD-QAT-ASR-190/HBD-QAT-ASR-190.ifc",
+  "thumb": "library/furniture/HBD/HBD-QAT-ASR-190/HBD-QAT-ASR-190_thumb.png",
+  "textures": "library/furniture/HBD/HBD-QAT-ASR-190/textures/"
+ },
+ "build_log": [
+  "   0.4s geometry ok dims=[1.9, 0.053, 1.2995] faces=181 slots=['plaster', 'panel']",
+  "   0.4s seat height None",
+  "   3.7s blend + full glb ok, textures=6",
+  "   4.5s plan svg ok",
+  "   5.2s ifc ok",
+  " 380.2s thumbnail ok",
+  " 384.2s web glb 0.92 MB, tex 1024px q82, tris 340, draco=False"
+ ]
+}

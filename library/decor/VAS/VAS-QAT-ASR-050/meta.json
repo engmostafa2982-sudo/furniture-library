@@ -1,0 +1,51 @@
+{
+ "code": "VAS-QAT-ASR-050",
+ "dims_m": [
+  0.523,
+  0.308,
+  0.34
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "clay",
+  "panel"
+ ],
+ "full_tris": 6912,
+ "web_tris": 6912,
+ "web_bytes": 929888,
+ "web_tex_px": 1024,
+ "web_draco": true,
+ "textures": [
+  "VAS-QAT-ASR-050_AlQatt001_Color_2k.jpg",
+  "VAS-QAT-ASR-050_AlQatt001_NormalGL_2k.jpg",
+  "VAS-QAT-ASR-050_AlQatt001_Roughness_2k.jpg",
+  "VAS-QAT-ASR-050_Plaster001_Color_2k.jpg",
+  "VAS-QAT-ASR-050_Plaster001_NormalGL_2k.jpg",
+  "VAS-QAT-ASR-050_Plaster001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/saudi_b28.py, vases_qatt)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/decor/VAS/VAS-QAT-ASR-050/VAS-QAT-ASR-050.blend",
+  "glb": "library/decor/VAS/VAS-QAT-ASR-050/VAS-QAT-ASR-050.glb",
+  "web_glb": "library/decor/VAS/VAS-QAT-ASR-050/VAS-QAT-ASR-050_web.glb",
+  "plan_svg": "library/decor/VAS/VAS-QAT-ASR-050/VAS-QAT-ASR-050_plan.svg",
+  "ifc": "library/decor/VAS/VAS-QAT-ASR-050/VAS-QAT-ASR-050.ifc",
+  "thumb": "library/decor/VAS/VAS-QAT-ASR-050/VAS-QAT-ASR-050_thumb.png",
+  "textures": "library/decor/VAS/VAS-QAT-ASR-050/textures/"
+ },
+ "build_log": [
+  "   0.5s geometry ok dims=[0.523, 0.308, 0.34] faces=3744 slots=['clay', 'panel']",
+  "   0.5s seat height None",
+  "   4.7s blend + full glb ok, textures=6",
+  "  18.4s plan svg ok",
+  "  19.4s ifc ok",
+  " 400.6s thumbnail ok",
+  " 410.0s web glb 0.93 MB, tex 1024px q80, tris 6912, draco=True"
+ ]
+}

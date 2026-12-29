@@ -1,0 +1,51 @@
+{
+ "code": "CTB-TRI-NJD-120",
+ "dims_m": [
+  1.2,
+  0.7,
+  0.38
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "plaster",
+  "wood"
+ ],
+ "full_tris": 428,
+ "web_tris": 428,
+ "web_bytes": 638520,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "CTB-TRI-NJD-120_Plaster001_Color_2k.jpg",
+  "CTB-TRI-NJD-120_Plaster001_NormalGL_2k.jpg",
+  "CTB-TRI-NJD-120_Plaster001_Roughness_2k.jpg",
+  "CTB-TRI-NJD-120_Wood066_Color_2k.jpg",
+  "CTB-TRI-NJD-120_Wood066_NormalGL_2k.jpg",
+  "CTB-TRI-NJD-120_Wood066_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/saudi_b28.py, coffee_najdi)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/CTB/CTB-TRI-NJD-120/CTB-TRI-NJD-120.blend",
+  "glb": "library/furniture/CTB/CTB-TRI-NJD-120/CTB-TRI-NJD-120.glb",
+  "web_glb": "library/furniture/CTB/CTB-TRI-NJD-120/CTB-TRI-NJD-120_web.glb",
+  "plan_svg": "library/furniture/CTB/CTB-TRI-NJD-120/CTB-TRI-NJD-120_plan.svg",
+  "ifc": "library/furniture/CTB/CTB-TRI-NJD-120/CTB-TRI-NJD-120.ifc",
+  "thumb": "library/furniture/CTB/CTB-TRI-NJD-120/CTB-TRI-NJD-120_thumb.png",
+  "textures": "library/furniture/CTB/CTB-TRI-NJD-120/textures/"
+ },
+ "build_log": [
+  "   0.1s geometry ok dims=[1.2, 0.7, 0.38] faces=204 slots=['plaster', 'wood']",
+  "   0.1s seat height None",
+  "   1.7s blend + full glb ok, textures=6",
+  "   1.9s plan svg ok",
+  "   2.3s ifc ok",
+  " 416.7s thumbnail ok",
+  " 421.0s web glb 0.64 MB, tex 1024px q82, tris 428, draco=False"
+ ]
+}

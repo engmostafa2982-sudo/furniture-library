@@ -1,0 +1,51 @@
+{
+ "code": "BEN-TRI-NJD-140",
+ "dims_m": [
+  1.4,
+  0.4,
+  0.46
+ ],
+ "seat_height_m": 0.46,
+ "slots": [
+  "plaster",
+  "wood"
+ ],
+ "full_tris": 440,
+ "web_tris": 440,
+ "web_bytes": 643824,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "BEN-TRI-NJD-140_Plaster001_Color_2k.jpg",
+  "BEN-TRI-NJD-140_Plaster001_NormalGL_2k.jpg",
+  "BEN-TRI-NJD-140_Plaster001_Roughness_2k.jpg",
+  "BEN-TRI-NJD-140_Wood066_Color_2k.jpg",
+  "BEN-TRI-NJD-140_Wood066_NormalGL_2k.jpg",
+  "BEN-TRI-NJD-140_Wood066_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/saudi_b28.py, bench_najdi)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/BEN/BEN-TRI-NJD-140/BEN-TRI-NJD-140.blend",
+  "glb": "library/furniture/BEN/BEN-TRI-NJD-140/BEN-TRI-NJD-140.glb",
+  "web_glb": "library/furniture/BEN/BEN-TRI-NJD-140/BEN-TRI-NJD-140_web.glb",
+  "plan_svg": "library/furniture/BEN/BEN-TRI-NJD-140/BEN-TRI-NJD-140_plan.svg",
+  "ifc": "library/furniture/BEN/BEN-TRI-NJD-140/BEN-TRI-NJD-140.ifc",
+  "thumb": "library/furniture/BEN/BEN-TRI-NJD-140/BEN-TRI-NJD-140_thumb.png",
+  "textures": "library/furniture/BEN/BEN-TRI-NJD-140/textures/"
+ },
+ "build_log": [
+  "   0.3s geometry ok dims=[1.4, 0.4, 0.46] faces=254 slots=['plaster', 'wood']",
+  "   0.3s seat height 0.46",
+  "   4.2s blend + full glb ok, textures=6",
+  "   4.7s plan svg ok",
+  "   5.2s ifc ok",
+  " 403.0s thumbnail ok",
+  " 411.7s web glb 0.64 MB, tex 1024px q82, tris 440, draco=False"
+ ]
+}

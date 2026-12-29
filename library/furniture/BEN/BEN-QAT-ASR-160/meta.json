@@ -1,0 +1,55 @@
+{
+ "code": "BEN-QAT-ASR-160",
+ "dims_m": [
+  1.6,
+  0.453,
+  0.4605
+ ],
+ "seat_height_m": 0.45,
+ "slots": [
+  "plaster",
+  "panel",
+  "cushion"
+ ],
+ "full_tris": 16884,
+ "web_tris": 16884,
+ "web_bytes": 753476,
+ "web_tex_px": 512,
+ "web_draco": false,
+ "textures": [
+  "BEN-QAT-ASR-160_AlQatt001_Color_2k.jpg",
+  "BEN-QAT-ASR-160_AlQatt001_NormalGL_2k.jpg",
+  "BEN-QAT-ASR-160_AlQatt001_Roughness_2k.jpg",
+  "BEN-QAT-ASR-160_Fabric066Red_Color_2k.jpg",
+  "BEN-QAT-ASR-160_Fabric066Red_NormalGL_2k.jpg",
+  "BEN-QAT-ASR-160_Fabric066Red_Roughness_2k.jpg",
+  "BEN-QAT-ASR-160_Plaster001_Color_2k.jpg",
+  "BEN-QAT-ASR-160_Plaster001_NormalGL_2k.jpg",
+  "BEN-QAT-ASR-160_Plaster001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/saudi_b28.py, bench_qatt)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/BEN/BEN-QAT-ASR-160/BEN-QAT-ASR-160.blend",
+  "glb": "library/furniture/BEN/BEN-QAT-ASR-160/BEN-QAT-ASR-160.glb",
+  "web_glb": "library/furniture/BEN/BEN-QAT-ASR-160/BEN-QAT-ASR-160_web.glb",
+  "plan_svg": "library/furniture/BEN/BEN-QAT-ASR-160/BEN-QAT-ASR-160_plan.svg",
+  "ifc": "library/furniture/BEN/BEN-QAT-ASR-160/BEN-QAT-ASR-160.ifc",
+  "thumb": "library/furniture/BEN/BEN-QAT-ASR-160/BEN-QAT-ASR-160_thumb.png",
+  "textures": "library/furniture/BEN/BEN-QAT-ASR-160/textures/"
+ },
+ "build_log": [
+  "   0.4s geometry ok dims=[1.6, 0.453, 0.4605] faces=8766 slots=['plaster', 'panel', 'cushion']",
+  "   0.4s seat height 0.45",
+  "   5.0s blend + full glb ok, textures=9",
+  "  28.0s plan svg ok",
+  "  28.8s ifc ok",
+  " 397.0s thumbnail ok",
+  " 413.4s web glb 0.75 MB, tex 512px q75, tris 16884, draco=False"
+ ]
+}

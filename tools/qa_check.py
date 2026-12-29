@@ -26,7 +26,7 @@ D = os.path.join(PILOT or os.path.join(ROOT, "library"), S["section"], TYPE, COD
 QADIR = os.path.join(PILOT, "qa") if PILOT else os.path.join(ROOT, "reports", "qa")
 R = {"code": CODE, "checks": [], "warnings": []}
 LICENCE_OK = ("CC0 1.0", "Owned")
-BACKED = {"SOF", "ARM", "CHR", "BED", "MJL", "BNK", "DCH", "OCH", "KCH", "KAR", "HTR", "BNQ"}       # types with a back that must face +Y
+BACKED = {"SOF", "ARM", "CHR", "BED", "MJL", "BNK", "DCH", "OCH", "KCH", "KAR", "HTR", "BNQ", "FLC"}       # types with a back that must face +Y
 
 
 def check(name, ok, detail=""):
@@ -87,6 +87,7 @@ RANGES = {"SOF": ((1.2, 3.8), (0.6, 1.8), (0.6, 1.1), (0.36, 0.50)),
           "TVU": ((1.20, 3.00), (0.30, 0.60), (0.35, 0.80), None),
           "BKC": ((0.40, 2.40), (0.25, 0.50), (0.70, 2.40), None),
           "MJL": ((1.20, 4.00), (0.60, 1.10), (0.50, 0.90), (0.25, 0.40)),
+          "FLC": ((0.45, 0.80), (0.50, 0.90), (0.40, 0.70), (0.10, 0.25)),         # floor chairs (jalsa) for majlis floor seating
           "CNS": ((0.80, 2.00), (0.25, 0.50), (0.70, 0.95), None),
           "SCR": ((0.90, 2.40), (0.05, 0.60), (1.50, 2.10), None),
           "RUG": ((0.60, 4.00), (0.50, 5.00), (0.004, 0.03), None),

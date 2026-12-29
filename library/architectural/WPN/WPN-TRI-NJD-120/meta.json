@@ -1,0 +1,48 @@
+{
+ "code": "WPN-TRI-NJD-120",
+ "dims_m": [
+  1.2,
+  0.0375,
+  2.3995
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "plaster",
+  "relief"
+ ],
+ "full_tris": 1516,
+ "web_tris": 1516,
+ "web_bytes": 465304,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "WPN-TRI-NJD-120_Plaster001_Color_2k.jpg",
+  "WPN-TRI-NJD-120_Plaster001_NormalGL_2k.jpg",
+  "WPN-TRI-NJD-120_Plaster001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/saudi_b28.py, wall_panel_najdi)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/architectural/WPN/WPN-TRI-NJD-120/WPN-TRI-NJD-120.blend",
+  "glb": "library/architectural/WPN/WPN-TRI-NJD-120/WPN-TRI-NJD-120.glb",
+  "web_glb": "library/architectural/WPN/WPN-TRI-NJD-120/WPN-TRI-NJD-120_web.glb",
+  "plan_svg": "library/architectural/WPN/WPN-TRI-NJD-120/WPN-TRI-NJD-120_plan.svg",
+  "ifc": "library/architectural/WPN/WPN-TRI-NJD-120/WPN-TRI-NJD-120.ifc",
+  "thumb": "library/architectural/WPN/WPN-TRI-NJD-120/WPN-TRI-NJD-120_thumb.png",
+  "textures": "library/architectural/WPN/WPN-TRI-NJD-120/textures/"
+ },
+ "build_log": [
+  "   0.3s geometry ok dims=[1.2, 0.0375, 2.3995] faces=832 slots=['plaster', 'relief']",
+  "   0.3s seat height None",
+  "   3.4s blend + full glb ok, textures=3",
+  "   4.8s plan svg ok",
+  "   5.4s ifc ok",
+  " 432.8s thumbnail ok",
+  " 438.0s web glb 0.47 MB, tex 1024px q82, tris 1516, draco=False"
+ ]
+}

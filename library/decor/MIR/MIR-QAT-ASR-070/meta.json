@@ -1,0 +1,55 @@
+{
+ "code": "MIR-QAT-ASR-070",
+ "dims_m": [
+  0.7,
+  0.036,
+  1.029
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "panel",
+  "plaster",
+  "glass"
+ ],
+ "full_tris": 280,
+ "web_tris": 280,
+ "web_bytes": 926148,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "MIR-QAT-ASR-070_AlQatt001_Color_2k.jpg",
+  "MIR-QAT-ASR-070_AlQatt001_NormalGL_2k.jpg",
+  "MIR-QAT-ASR-070_AlQatt001_Roughness_2k.jpg",
+  "MIR-QAT-ASR-070_Mirror001_Color_2k.jpg",
+  "MIR-QAT-ASR-070_Mirror001_NormalGL_2k.jpg",
+  "MIR-QAT-ASR-070_Mirror001_Roughness_2k.jpg",
+  "MIR-QAT-ASR-070_Plaster001_Color_2k.jpg",
+  "MIR-QAT-ASR-070_Plaster001_NormalGL_2k.jpg",
+  "MIR-QAT-ASR-070_Plaster001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/saudi_b28.py, mirror_qatt)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/decor/MIR/MIR-QAT-ASR-070/MIR-QAT-ASR-070.blend",
+  "glb": "library/decor/MIR/MIR-QAT-ASR-070/MIR-QAT-ASR-070.glb",
+  "web_glb": "library/decor/MIR/MIR-QAT-ASR-070/MIR-QAT-ASR-070_web.glb",
+  "plan_svg": "library/decor/MIR/MIR-QAT-ASR-070/MIR-QAT-ASR-070_plan.svg",
+  "ifc": "library/decor/MIR/MIR-QAT-ASR-070/MIR-QAT-ASR-070.ifc",
+  "thumb": "library/decor/MIR/MIR-QAT-ASR-070/MIR-QAT-ASR-070_thumb.png",
+  "textures": "library/decor/MIR/MIR-QAT-ASR-070/textures/"
+ },
+ "build_log": [
+  "   0.3s geometry ok dims=[0.7, 0.036, 1.029] faces=163 slots=['panel', 'plaster', 'glass']",
+  "   0.3s seat height None",
+  "   3.3s blend + full glb ok, textures=9",
+  "   4.8s plan svg ok",
+  "   5.4s ifc ok",
+  " 372.7s thumbnail ok",
+  " 376.6s web glb 0.93 MB, tex 1024px q82, tris 280, draco=False"
+ ]
+}

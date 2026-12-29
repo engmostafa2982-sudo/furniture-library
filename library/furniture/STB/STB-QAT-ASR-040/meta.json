@@ -1,0 +1,55 @@
+{
+ "code": "STB-QAT-ASR-040",
+ "dims_m": [
+  0.42,
+  0.42,
+  0.5
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "plaster",
+  "panel",
+  "wood"
+ ],
+ "full_tris": 264,
+ "web_tris": 264,
+ "web_bytes": 212316,
+ "web_tex_px": 512,
+ "web_draco": false,
+ "textures": [
+  "STB-QAT-ASR-040_AlQatt001_Color_2k.jpg",
+  "STB-QAT-ASR-040_AlQatt001_NormalGL_2k.jpg",
+  "STB-QAT-ASR-040_AlQatt001_Roughness_2k.jpg",
+  "STB-QAT-ASR-040_Plaster001_Color_2k.jpg",
+  "STB-QAT-ASR-040_Plaster001_NormalGL_2k.jpg",
+  "STB-QAT-ASR-040_Plaster001_Roughness_2k.jpg",
+  "STB-QAT-ASR-040_Wood068Teak_Color_2k.jpg",
+  "STB-QAT-ASR-040_Wood068Teak_NormalGL_2k.jpg",
+  "STB-QAT-ASR-040_Wood068Teak_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/saudi_b28.py, side_qatt)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/STB/STB-QAT-ASR-040/STB-QAT-ASR-040.blend",
+  "glb": "library/furniture/STB/STB-QAT-ASR-040/STB-QAT-ASR-040.glb",
+  "web_glb": "library/furniture/STB/STB-QAT-ASR-040/STB-QAT-ASR-040_web.glb",
+  "plan_svg": "library/furniture/STB/STB-QAT-ASR-040/STB-QAT-ASR-040_plan.svg",
+  "ifc": "library/furniture/STB/STB-QAT-ASR-040/STB-QAT-ASR-040.ifc",
+  "thumb": "library/furniture/STB/STB-QAT-ASR-040/STB-QAT-ASR-040_thumb.png",
+  "textures": "library/furniture/STB/STB-QAT-ASR-040/textures/"
+ },
+ "build_log": [
+  "   0.3s geometry ok dims=[0.42, 0.42, 0.5] faces=132 slots=['plaster', 'panel', 'wood']",
+  "   0.3s seat height None",
+  "   5.1s blend + full glb ok, textures=9",
+  "   5.7s plan svg ok",
+  "   6.4s ifc ok",
+  " 439.4s thumbnail ok",
+  " 455.5s web glb 0.21 MB, tex 512px q75, tris 264, draco=False"
+ ]
+}
