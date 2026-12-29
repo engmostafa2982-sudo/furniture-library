@@ -1,0 +1,52 @@
+{
+ "code": "SOF-BLK-MON-220",
+ "dims_m": [
+  2.2,
+  0.95,
+  0.7
+ ],
+ "seat_height_m": 0.42,
+ "slots": [
+  "concrete",
+  "fabric",
+  "cushion"
+ ],
+ "full_tris": 24924,
+ "web_tris": 24000,
+ "web_bytes": 830564,
+ "web_tex_px": 512,
+ "web_draco": false,
+ "textures": [
+  "SOF-BLK-MON-220_Boucle001Charcoal_Color_2k.jpg",
+  "SOF-BLK-MON-220_Boucle001Charcoal_NormalGL_2k.jpg",
+  "SOF-BLK-MON-220_Boucle001Charcoal_Roughness_2k.jpg",
+  "SOF-BLK-MON-220_PaintBlack001_Color_2k.jpg",
+  "SOF-BLK-MON-220_PaintBlack001_NormalGL_2k.jpg",
+  "SOF-BLK-MON-220_PaintBlack001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/modern_family.py, sofa_block)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/SOF/SOF-BLK-MON-220/SOF-BLK-MON-220.blend",
+  "glb": "library/furniture/SOF/SOF-BLK-MON-220/SOF-BLK-MON-220.glb",
+  "web_glb": "library/furniture/SOF/SOF-BLK-MON-220/SOF-BLK-MON-220_web.glb",
+  "plan_svg": "library/furniture/SOF/SOF-BLK-MON-220/SOF-BLK-MON-220_plan.svg",
+  "ifc": "library/furniture/SOF/SOF-BLK-MON-220/SOF-BLK-MON-220.ifc",
+  "thumb": "library/furniture/SOF/SOF-BLK-MON-220/SOF-BLK-MON-220_thumb.png",
+  "textures": "library/furniture/SOF/SOF-BLK-MON-220/textures/"
+ },
+ "build_log": [
+  "   2.0s geometry ok dims=[2.2, 0.95, 0.7] faces=12990 slots=['concrete', 'fabric', 'cushion']",
+  "   2.0s seat height 0.42",
+  "   2.7s blend + full glb ok, textures=6",
+  "  23.0s plan svg ok",
+  "  23.8s ifc ok",
+  " 340.3s thumbnail ok",
+  " 343.9s web glb 0.83 MB, tex 512px q75, tris 24000, draco=False"
+ ]
+}

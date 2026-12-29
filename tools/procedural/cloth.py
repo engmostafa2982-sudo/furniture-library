@@ -152,7 +152,7 @@ def _piping(name, co, ring, r):
 
 
 def apply(parts, slots=("cushion",), kind="auto", step=0.012, frames=30, skip=(), welt_of=None,
-          pressure=None, shrink=0.0, bend=None, tension=None, min_verts=150, welt_r=0.005):
+          pressure=None, shrink=0.0, bend=None, tension=None, min_verts=150, welt_r=0.005, max_ratio=0.6):
     log = []
     for slot in slots:
         objs = parts.get(slot, [])
@@ -164,7 +164,7 @@ def apply(parts, slots=("cushion",), kind="auto", step=0.012, frames=30, skip=()
             if len(o.data.vertices) < min_verts or not _closed(o): continue
             nm = o.name; c, R, ext = _frame(o)
             w, d, h = ext
-            if h > 0.6 * d: continue                    # round bolsters / tubes: leave as built
+            if h > max_ratio * d: continue              # round bolsters / tubes: leave as built
             pre = (welt_of or {}).get(o.name, o.name + "_welt")      # builders name piping differently
             welts = [x for sl in parts for x in parts[sl] if x.name.startswith(pre)]
             k = kind if kind != "auto" else ("box" if welts else "pillow")

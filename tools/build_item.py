@@ -55,13 +55,35 @@ if src["kind"] == "procedural":
     parts = getattr(mod, fn or "build")(**src["params"])
     if src.get("cloth"):
         import cloth
-        for _l in cloth.apply(parts, **src["cloth"]): step("cloth " + _l)
+        for _cfg in (src["cloth"] if isinstance(src["cloth"], list) else [src["cloth"]]):   # one pass per stiffness
+            for _l in cloth.apply(parts, **_cfg): step("cloth " + _l)
+    if src.get("sit_dent"):
+        import realism as _rz
+        for _l in _rz.sit_dent(parts, **src["sit_dent"]): step("sit " + _l)
+    if src.get("tuft"):
+        import realism as _rz
+        for _l in _rz.tuft(parts, **src["tuft"]): step(_l)
     vg_slots = set(src.get("vertical_grain", ["legs"]))
+    grain_slots = set(src.get("part_grain", []))         # solid wood: grain along each part, board-to-board tone
+    if grain_slots:
+        import realism, numpy as _np
+        _rng = _np.random.default_rng(src.get("seed", 7))
     for slot, objs in parts.items():
         mat = lib_material(S["default_materials"][slot], slot)
+        if slot in grain_slots:
+            _nt = mat.node_tree; _b = _nt.nodes["Principled BSDF"]
+            if _b.inputs["Base Color"].is_linked:
+                _at = _nt.nodes.new("ShaderNodeAttribute"); _at.attribute_name = "part_tint"
+                _mx = _nt.nodes.new("ShaderNodeMix"); _mx.data_type = "RGBA"; _mx.blend_type = "MULTIPLY"
+                _mx.inputs["Factor"].default_value = 1.0
+                _nt.links.new(_b.inputs["Base Color"].links[0].from_socket, _mx.inputs[6])     # RGBA A / B / Result
+                _nt.links.new(_at.outputs["Color"], _mx.inputs[7]); _nt.links.new(_mx.outputs[2], _b.inputs["Base Color"])
         for o in objs:
-            vg = slot in vg_slots
-            lp.add_world_uv(o, "UVMap", vertical_grain=vg); lp.add_world_uv(o, "uv_world", vertical_grain=vg)
+            if slot in grain_slots:
+                realism.part_uv(o, _rng); realism.part_tint(o, _rng)
+            else:
+                vg = slot in vg_slots
+                lp.add_world_uv(o, "UVMap", vertical_grain=vg); lp.add_world_uv(o, "uv_world", vertical_grain=vg)
             o.data.materials.clear(); o.data.materials.append(mat)
     ob = lp.join_to_single(CODE)
     dims = lp.normalise(ob, 0)

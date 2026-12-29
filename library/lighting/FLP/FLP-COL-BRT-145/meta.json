@@ -1,0 +1,51 @@
+{
+ "code": "FLP-COL-BRT-145",
+ "dims_m": [
+  0.16,
+  0.16,
+  1.4502
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "concrete",
+  "glass"
+ ],
+ "full_tris": 216,
+ "web_tris": 216,
+ "web_bytes": 292040,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "FLP-COL-BRT-145_ConcreteCast001_Color_2k.jpg",
+  "FLP-COL-BRT-145_ConcreteCast001_NormalGL_2k.jpg",
+  "FLP-COL-BRT-145_ConcreteCast001_Roughness_2k.jpg",
+  "FLP-COL-BRT-145_GlassOpal001_Color_2k.jpg",
+  "FLP-COL-BRT-145_GlassOpal001_NormalGL_2k.jpg",
+  "FLP-COL-BRT-145_GlassOpal001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/modern_b27.py, floor_lamp_monolith)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/lighting/FLP/FLP-COL-BRT-145/FLP-COL-BRT-145.blend",
+  "glb": "library/lighting/FLP/FLP-COL-BRT-145/FLP-COL-BRT-145.glb",
+  "web_glb": "library/lighting/FLP/FLP-COL-BRT-145/FLP-COL-BRT-145_web.glb",
+  "plan_svg": "library/lighting/FLP/FLP-COL-BRT-145/FLP-COL-BRT-145_plan.svg",
+  "ifc": "library/lighting/FLP/FLP-COL-BRT-145/FLP-COL-BRT-145.ifc",
+  "thumb": "library/lighting/FLP/FLP-COL-BRT-145/FLP-COL-BRT-145_thumb.png",
+  "textures": "library/lighting/FLP/FLP-COL-BRT-145/textures/"
+ },
+ "build_log": [
+  "   0.3s geometry ok dims=[0.16, 0.16, 1.4502] faces=108 slots=['concrete', 'glass']",
+  "   0.3s seat height None",
+  "   1.9s blend + full glb ok, textures=6",
+  "   2.3s plan svg ok",
+  "   2.6s ifc ok",
+  " 254.8s thumbnail ok",
+  " 257.2s web glb 0.29 MB, tex 1024px q82, tris 216, draco=False"
+ ]
+}

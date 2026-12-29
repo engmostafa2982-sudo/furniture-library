@@ -1,0 +1,52 @@
+{
+ "code": "SOF-TWO-MCM-160",
+ "dims_m": [
+  1.6,
+  0.8571,
+  0.8178
+ ],
+ "seat_height_m": 0.42,
+ "slots": [
+  "fabric",
+  "cushion",
+  "legs"
+ ],
+ "full_tris": 44224,
+ "web_tris": 44224,
+ "web_bytes": 909864,
+ "web_tex_px": 1024,
+ "web_draco": true,
+ "textures": [
+  "SOF-TWO-MCM-160_Fabric066Olive_Color_2k.jpg",
+  "SOF-TWO-MCM-160_Fabric066Olive_NormalGL_2k.jpg",
+  "SOF-TWO-MCM-160_Fabric066Olive_Roughness_2k.jpg",
+  "SOF-TWO-MCM-160_Wood068Teak_Color_2k.jpg",
+  "SOF-TWO-MCM-160_Wood068Teak_NormalGL_2k.jpg",
+  "SOF-TWO-MCM-160_Wood068Teak_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/modern_family.py, sofa_mcm)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/SOF/SOF-TWO-MCM-160/SOF-TWO-MCM-160.blend",
+  "glb": "library/furniture/SOF/SOF-TWO-MCM-160/SOF-TWO-MCM-160.glb",
+  "web_glb": "library/furniture/SOF/SOF-TWO-MCM-160/SOF-TWO-MCM-160_web.glb",
+  "plan_svg": "library/furniture/SOF/SOF-TWO-MCM-160/SOF-TWO-MCM-160_plan.svg",
+  "ifc": "library/furniture/SOF/SOF-TWO-MCM-160/SOF-TWO-MCM-160.ifc",
+  "thumb": "library/furniture/SOF/SOF-TWO-MCM-160/SOF-TWO-MCM-160_thumb.png",
+  "textures": "library/furniture/SOF/SOF-TWO-MCM-160/textures/"
+ },
+ "build_log": [
+  "   1.0s geometry ok dims=[1.6, 0.8571, 0.8178] faces=22944 slots=['fabric', 'cushion', 'legs']",
+  "   1.0s seat height 0.42",
+  "   4.9s blend + full glb ok, textures=6",
+  "  27.3s plan svg ok",
+  "  27.7s ifc ok",
+  " 403.9s thumbnail ok",
+  " 417.8s web glb 0.91 MB, tex 1024px q80, tris 44224, draco=True"
+ ]
+}

@@ -1,0 +1,52 @@
+{
+ "code": "SOF-CRV-QLX-260",
+ "dims_m": [
+  2.5389,
+  1.1963,
+  0.76
+ ],
+ "seat_height_m": 0.42,
+ "slots": [
+  "legs",
+  "fabric",
+  "cushion"
+ ],
+ "full_tris": 9880,
+ "web_tris": 9880,
+ "web_bytes": 654368,
+ "web_tex_px": 512,
+ "web_draco": false,
+ "textures": [
+  "SOF-CRV-QLX-260_Boucle001Oat_Color_2k.jpg",
+  "SOF-CRV-QLX-260_Boucle001Oat_NormalGL_2k.jpg",
+  "SOF-CRV-QLX-260_Boucle001Oat_Roughness_2k.jpg",
+  "SOF-CRV-QLX-260_Wood066_Color_2k.jpg",
+  "SOF-CRV-QLX-260_Wood066_NormalGL_2k.jpg",
+  "SOF-CRV-QLX-260_Wood066_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/warm_living.py, sofa_curved)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/SOF/SOF-CRV-QLX-260/SOF-CRV-QLX-260.blend",
+  "glb": "library/furniture/SOF/SOF-CRV-QLX-260/SOF-CRV-QLX-260.glb",
+  "web_glb": "library/furniture/SOF/SOF-CRV-QLX-260/SOF-CRV-QLX-260_web.glb",
+  "plan_svg": "library/furniture/SOF/SOF-CRV-QLX-260/SOF-CRV-QLX-260_plan.svg",
+  "ifc": "library/furniture/SOF/SOF-CRV-QLX-260/SOF-CRV-QLX-260.ifc",
+  "thumb": "library/furniture/SOF/SOF-CRV-QLX-260/SOF-CRV-QLX-260_thumb.png",
+  "textures": "library/furniture/SOF/SOF-CRV-QLX-260/textures/"
+ },
+ "build_log": [
+  "   0.8s geometry ok dims=[2.5389, 1.1963, 0.76] faces=6154 slots=['legs', 'fabric', 'cushion']",
+  "   0.8s seat height 0.42",
+  "   3.7s blend + full glb ok, textures=6",
+  "  13.5s plan svg ok",
+  "  14.1s ifc ok",
+  " 356.4s thumbnail ok",
+  " 366.4s web glb 0.65 MB, tex 512px q75, tris 9880, draco=False"
+ ]
+}

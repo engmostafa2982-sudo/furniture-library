@@ -1,0 +1,51 @@
+{
+ "code": "VAS-PAR-MON-042",
+ "dims_m": [
+  0.395,
+  0.245,
+  0.42
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "black",
+  "white"
+ ],
+ "full_tris": 2880,
+ "web_tris": 2880,
+ "web_bytes": 359952,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "VAS-PAR-MON-042_PaintBlack001_Color_2k.jpg",
+  "VAS-PAR-MON-042_PaintBlack001_NormalGL_2k.jpg",
+  "VAS-PAR-MON-042_PaintBlack001_Roughness_2k.jpg",
+  "VAS-PAR-MON-042_Porcelain001_Color_2k.jpg",
+  "VAS-PAR-MON-042_Porcelain001_NormalGL_2k.jpg",
+  "VAS-PAR-MON-042_Porcelain001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/modern_b27.py, vases_pair_bw)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/decor/VAS/VAS-PAR-MON-042/VAS-PAR-MON-042.blend",
+  "glb": "library/decor/VAS/VAS-PAR-MON-042/VAS-PAR-MON-042.glb",
+  "web_glb": "library/decor/VAS/VAS-PAR-MON-042/VAS-PAR-MON-042_web.glb",
+  "plan_svg": "library/decor/VAS/VAS-PAR-MON-042/VAS-PAR-MON-042_plan.svg",
+  "ifc": "library/decor/VAS/VAS-PAR-MON-042/VAS-PAR-MON-042.ifc",
+  "thumb": "library/decor/VAS/VAS-PAR-MON-042/VAS-PAR-MON-042_thumb.png",
+  "textures": "library/decor/VAS/VAS-PAR-MON-042/textures/"
+ },
+ "build_log": [
+  "   0.9s geometry ok dims=[0.395, 0.245, 0.42] faces=1632 slots=['black', 'white']",
+  "   0.9s seat height None",
+  "   2.6s blend + full glb ok, textures=6",
+  "   4.1s plan svg ok",
+  "   4.3s ifc ok",
+  " 311.7s thumbnail ok",
+  " 314.4s web glb 0.36 MB, tex 1024px q82, tris 2880, draco=False"
+ ]
+}

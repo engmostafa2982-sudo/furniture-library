@@ -1,0 +1,51 @@
+{
+ "code": "BEN-CON-BRT-160",
+ "dims_m": [
+  1.6,
+  0.4,
+  0.4504
+ ],
+ "seat_height_m": 0.45,
+ "slots": [
+  "concrete",
+  "wood"
+ ],
+ "full_tris": 248,
+ "web_tris": 248,
+ "web_bytes": 346116,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "BEN-CON-BRT-160_ConcreteBoard001_Color_2k.jpg",
+  "BEN-CON-BRT-160_ConcreteBoard001_NormalGL_2k.jpg",
+  "BEN-CON-BRT-160_ConcreteBoard001_Roughness_2k.jpg",
+  "BEN-CON-BRT-160_Wood068Oak_Color_2k.jpg",
+  "BEN-CON-BRT-160_Wood068Oak_NormalGL_2k.jpg",
+  "BEN-CON-BRT-160_Wood068Oak_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/modern_b27.py, bench_concrete)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/BEN/BEN-CON-BRT-160/BEN-CON-BRT-160.blend",
+  "glb": "library/furniture/BEN/BEN-CON-BRT-160/BEN-CON-BRT-160.glb",
+  "web_glb": "library/furniture/BEN/BEN-CON-BRT-160/BEN-CON-BRT-160_web.glb",
+  "plan_svg": "library/furniture/BEN/BEN-CON-BRT-160/BEN-CON-BRT-160_plan.svg",
+  "ifc": "library/furniture/BEN/BEN-CON-BRT-160/BEN-CON-BRT-160.ifc",
+  "thumb": "library/furniture/BEN/BEN-CON-BRT-160/BEN-CON-BRT-160_thumb.png",
+  "textures": "library/furniture/BEN/BEN-CON-BRT-160/textures/"
+ },
+ "build_log": [
+  "   1.2s geometry ok dims=[1.6, 0.4, 0.4504] faces=116 slots=['concrete', 'wood']",
+  "   1.2s seat height 0.45",
+  "   4.6s blend + full glb ok, textures=6",
+  "   4.9s plan svg ok",
+  "   5.5s ifc ok",
+  " 303.9s thumbnail ok",
+  " 309.7s web glb 0.35 MB, tex 1024px q82, tris 248, draco=False"
+ ]
+}

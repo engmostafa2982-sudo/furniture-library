@@ -1,0 +1,47 @@
+{
+ "code": "CTB-BLK-BRT-110",
+ "dims_m": [
+  1.1,
+  0.62,
+  0.34
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "concrete"
+ ],
+ "full_tris": 324,
+ "web_tris": 324,
+ "web_bytes": 145908,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "CTB-BLK-BRT-110_ConcreteBoard001_Color_2k.jpg",
+  "CTB-BLK-BRT-110_ConcreteBoard001_NormalGL_2k.jpg",
+  "CTB-BLK-BRT-110_ConcreteBoard001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/modern_b27.py, coffee_blocks)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/CTB/CTB-BLK-BRT-110/CTB-BLK-BRT-110.blend",
+  "glb": "library/furniture/CTB/CTB-BLK-BRT-110/CTB-BLK-BRT-110.glb",
+  "web_glb": "library/furniture/CTB/CTB-BLK-BRT-110/CTB-BLK-BRT-110_web.glb",
+  "plan_svg": "library/furniture/CTB/CTB-BLK-BRT-110/CTB-BLK-BRT-110_plan.svg",
+  "ifc": "library/furniture/CTB/CTB-BLK-BRT-110/CTB-BLK-BRT-110.ifc",
+  "thumb": "library/furniture/CTB/CTB-BLK-BRT-110/CTB-BLK-BRT-110_thumb.png",
+  "textures": "library/furniture/CTB/CTB-BLK-BRT-110/textures/"
+ },
+ "build_log": [
+  "   0.9s geometry ok dims=[1.1, 0.62, 0.34] faces=162 slots=['concrete']",
+  "   0.9s seat height None",
+  "   2.5s blend + full glb ok, textures=3",
+  "   2.9s plan svg ok",
+  "   3.4s ifc ok",
+  " 293.5s thumbnail ok",
+  " 295.3s web glb 0.15 MB, tex 1024px q82, tris 324, draco=False"
+ ]
+}

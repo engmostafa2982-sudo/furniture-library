@@ -1,0 +1,65 @@
+{
+ "code": "BED-FLT-MON-160",
+ "dims_m": [
+  2.782,
+  2.3184,
+  1.2183
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "legs",
+  "fabric",
+  "wood",
+  "bedding",
+  "cushion"
+ ],
+ "full_tris": 362764,
+ "web_tris": 100000,
+ "web_bytes": 680800,
+ "web_tex_px": 512,
+ "web_draco": true,
+ "textures": [
+  "BED-FLT-MON-160_Fabric066White_Color_2k.jpg",
+  "BED-FLT-MON-160_Fabric066White_NormalGL_2k.jpg",
+  "BED-FLT-MON-160_Fabric066White_Roughness_2k.jpg",
+  "BED-FLT-MON-160_Fabric084Black_Color_2k.jpg",
+  "BED-FLT-MON-160_Fabric084Black_NormalGL_2k.jpg",
+  "BED-FLT-MON-160_Fabric084Black_Roughness_2k.jpg",
+  "BED-FLT-MON-160_Fabric084Grey_Color_2k.jpg",
+  "BED-FLT-MON-160_Fabric084Grey_NormalGL_2k.jpg",
+  "BED-FLT-MON-160_Fabric084Grey_Roughness_2k.jpg",
+  "BED-FLT-MON-160_Metal046A_Color_2k.jpg",
+  "BED-FLT-MON-160_Metal046A_Metalness_2k.jpg",
+  "BED-FLT-MON-160_Metal046A_NormalGL_2k.jpg",
+  "BED-FLT-MON-160_Metal046A_Roughness_2k.jpg",
+  "BED-FLT-MON-160_PaintCharcoal001_Color_2k.jpg",
+  "BED-FLT-MON-160_PaintCharcoal001_NormalGL_2k.jpg",
+  "BED-FLT-MON-160_PaintCharcoal001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/modern_bed.py, bed_floating)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/BED/BED-FLT-MON-160/BED-FLT-MON-160.blend",
+  "glb": "library/furniture/BED/BED-FLT-MON-160/BED-FLT-MON-160.glb",
+  "web_glb": "library/furniture/BED/BED-FLT-MON-160/BED-FLT-MON-160_web.glb",
+  "plan_svg": "library/furniture/BED/BED-FLT-MON-160/BED-FLT-MON-160_plan.svg",
+  "ifc": "library/furniture/BED/BED-FLT-MON-160/BED-FLT-MON-160.ifc",
+  "thumb": "library/furniture/BED/BED-FLT-MON-160/BED-FLT-MON-160_thumb.png",
+  "textures": "library/furniture/BED/BED-FLT-MON-160/textures/"
+ },
+ "build_log": [
+  "   7.7s geometry ok dims=[2.782, 2.3184, 1.2183] faces=186862 slots=['legs', 'fabric', 'wood', 'bedding', 'cushion']",
+  "   7.7s seat height None",
+  "full glb textures re-encoded JPEG q92 (24.0 MB)",
+  "  22.8s blend + full glb ok, textures=16",
+  "  77.4s plan svg ok",
+  "  78.5s ifc ok",
+  " 441.4s thumbnail ok",
+  " 517.5s web glb 0.68 MB, tex 512px q75, tris 100000, draco=True"
+ ]
+}

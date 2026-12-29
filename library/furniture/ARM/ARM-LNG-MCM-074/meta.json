@@ -1,0 +1,51 @@
+{
+ "code": "ARM-LNG-MCM-074",
+ "dims_m": [
+  0.742,
+  0.7572,
+  0.7709
+ ],
+ "seat_height_m": 0.4,
+ "slots": [
+  "wood",
+  "cushion"
+ ],
+ "full_tris": 34972,
+ "web_tris": 34972,
+ "web_bytes": 897720,
+ "web_tex_px": 1024,
+ "web_draco": true,
+ "textures": [
+  "ARM-LNG-MCM-074_Fabric066Olive_Color_2k.jpg",
+  "ARM-LNG-MCM-074_Fabric066Olive_NormalGL_2k.jpg",
+  "ARM-LNG-MCM-074_Fabric066Olive_Roughness_2k.jpg",
+  "ARM-LNG-MCM-074_Wood068Teak_Color_2k.jpg",
+  "ARM-LNG-MCM-074_Wood068Teak_NormalGL_2k.jpg",
+  "ARM-LNG-MCM-074_Wood068Teak_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/modern_b27.py, lounge_mcm)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/ARM/ARM-LNG-MCM-074/ARM-LNG-MCM-074.blend",
+  "glb": "library/furniture/ARM/ARM-LNG-MCM-074/ARM-LNG-MCM-074.glb",
+  "web_glb": "library/furniture/ARM/ARM-LNG-MCM-074/ARM-LNG-MCM-074_web.glb",
+  "plan_svg": "library/furniture/ARM/ARM-LNG-MCM-074/ARM-LNG-MCM-074_plan.svg",
+  "ifc": "library/furniture/ARM/ARM-LNG-MCM-074/ARM-LNG-MCM-074.ifc",
+  "thumb": "library/furniture/ARM/ARM-LNG-MCM-074/ARM-LNG-MCM-074_thumb.png",
+  "textures": "library/furniture/ARM/ARM-LNG-MCM-074/textures/"
+ },
+ "build_log": [
+  "   1.8s geometry ok dims=[0.742, 0.7572, 0.7709] faces=18070 slots=['wood', 'cushion']",
+  "   1.8s seat height 0.4",
+  "   6.6s blend + full glb ok, textures=6",
+  "  32.9s plan svg ok",
+  "  33.9s ifc ok",
+  " 391.8s thumbnail ok",
+  " 404.4s web glb 0.90 MB, tex 1024px q80, tris 34972, draco=True"
+ ]
+}

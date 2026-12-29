@@ -1,0 +1,47 @@
+{
+ "code": "CNS-SLB-BRT-160",
+ "dims_m": [
+  1.6,
+  0.4,
+  0.78
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "concrete"
+ ],
+ "full_tris": 348,
+ "web_tris": 348,
+ "web_bytes": 147976,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "CNS-SLB-BRT-160_ConcreteBoard001_Color_2k.jpg",
+  "CNS-SLB-BRT-160_ConcreteBoard001_NormalGL_2k.jpg",
+  "CNS-SLB-BRT-160_ConcreteBoard001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/modern_b27.py, console_slab)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/CNS/CNS-SLB-BRT-160/CNS-SLB-BRT-160.blend",
+  "glb": "library/furniture/CNS/CNS-SLB-BRT-160/CNS-SLB-BRT-160.glb",
+  "web_glb": "library/furniture/CNS/CNS-SLB-BRT-160/CNS-SLB-BRT-160_web.glb",
+  "plan_svg": "library/furniture/CNS/CNS-SLB-BRT-160/CNS-SLB-BRT-160_plan.svg",
+  "ifc": "library/furniture/CNS/CNS-SLB-BRT-160/CNS-SLB-BRT-160.ifc",
+  "thumb": "library/furniture/CNS/CNS-SLB-BRT-160/CNS-SLB-BRT-160_thumb.png",
+  "textures": "library/furniture/CNS/CNS-SLB-BRT-160/textures/"
+ },
+ "build_log": [
+  "   0.2s geometry ok dims=[1.6, 0.4, 0.78] faces=174 slots=['concrete']",
+  "   0.2s seat height None",
+  "   1.4s blend + full glb ok, textures=3",
+  "   1.8s plan svg ok",
+  "   2.3s ifc ok",
+  " 277.1s thumbnail ok",
+  " 279.4s web glb 0.15 MB, tex 1024px q82, tris 348, draco=False"
+ ]
+}

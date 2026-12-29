@@ -1,0 +1,51 @@
+{
+ "code": "TLP-MSH-BRT-034",
+ "dims_m": [
+  0.34,
+  0.34,
+  0.42
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "concrete",
+  "glass"
+ ],
+ "full_tris": 2620,
+ "web_tris": 2620,
+ "web_bytes": 394316,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "TLP-MSH-BRT-034_ConcreteCast001_Color_2k.jpg",
+  "TLP-MSH-BRT-034_ConcreteCast001_NormalGL_2k.jpg",
+  "TLP-MSH-BRT-034_ConcreteCast001_Roughness_2k.jpg",
+  "TLP-MSH-BRT-034_GlassOpal001_Color_2k.jpg",
+  "TLP-MSH-BRT-034_GlassOpal001_NormalGL_2k.jpg",
+  "TLP-MSH-BRT-034_GlassOpal001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/modern_b27.py, lamp_mushroom_concrete)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/lighting/TLP/TLP-MSH-BRT-034/TLP-MSH-BRT-034.blend",
+  "glb": "library/lighting/TLP/TLP-MSH-BRT-034/TLP-MSH-BRT-034.glb",
+  "web_glb": "library/lighting/TLP/TLP-MSH-BRT-034/TLP-MSH-BRT-034_web.glb",
+  "plan_svg": "library/lighting/TLP/TLP-MSH-BRT-034/TLP-MSH-BRT-034_plan.svg",
+  "ifc": "library/lighting/TLP/TLP-MSH-BRT-034/TLP-MSH-BRT-034.ifc",
+  "thumb": "library/lighting/TLP/TLP-MSH-BRT-034/TLP-MSH-BRT-034_thumb.png",
+  "textures": "library/lighting/TLP/TLP-MSH-BRT-034/textures/"
+ },
+ "build_log": [
+  "   0.2s geometry ok dims=[0.34, 0.34, 0.42] faces=1378 slots=['concrete', 'glass']",
+  "   0.2s seat height None",
+  "   1.4s blend + full glb ok, textures=6",
+  "   3.6s plan svg ok",
+  "   4.2s ifc ok",
+  " 340.7s thumbnail ok",
+  " 343.0s web glb 0.39 MB, tex 1024px q82, tris 2620, draco=False"
+ ]
+}

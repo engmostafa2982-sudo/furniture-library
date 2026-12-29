@@ -1,0 +1,47 @@
+{
+ "code": "DTB-CON-BRT-220",
+ "dims_m": [
+  2.2,
+  1.0,
+  0.75
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "concrete"
+ ],
+ "full_tris": 164,
+ "web_tris": 164,
+ "web_bytes": 285612,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "DTB-CON-BRT-220_ConcreteCast001_Color_2k.jpg",
+  "DTB-CON-BRT-220_ConcreteCast001_NormalGL_2k.jpg",
+  "DTB-CON-BRT-220_ConcreteCast001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/modern_b27.py, table_concrete_monolith)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/DTB/DTB-CON-BRT-220/DTB-CON-BRT-220.blend",
+  "glb": "library/furniture/DTB/DTB-CON-BRT-220/DTB-CON-BRT-220.glb",
+  "web_glb": "library/furniture/DTB/DTB-CON-BRT-220/DTB-CON-BRT-220_web.glb",
+  "plan_svg": "library/furniture/DTB/DTB-CON-BRT-220/DTB-CON-BRT-220_plan.svg",
+  "ifc": "library/furniture/DTB/DTB-CON-BRT-220/DTB-CON-BRT-220.ifc",
+  "thumb": "library/furniture/DTB/DTB-CON-BRT-220/DTB-CON-BRT-220_thumb.png",
+  "textures": "library/furniture/DTB/DTB-CON-BRT-220/textures/"
+ },
+ "build_log": [
+  "   0.1s geometry ok dims=[2.2, 1.0, 0.75] faces=86 slots=['concrete']",
+  "   0.1s seat height None",
+  "   1.4s blend + full glb ok, textures=3",
+  "   1.6s plan svg ok",
+  "   2.0s ifc ok",
+  " 325.7s thumbnail ok",
+  " 328.1s web glb 0.29 MB, tex 1024px q82, tris 164, draco=False"
+ ]
+}
