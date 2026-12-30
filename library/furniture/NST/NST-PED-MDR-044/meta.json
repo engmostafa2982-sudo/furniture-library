@@ -1,0 +1,52 @@
+{
+ "code": "NST-PED-MDR-044",
+ "dims_m": [
+  0.44,
+  0.44,
+  0.52
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "body",
+  "drawer",
+  "metal"
+ ],
+ "full_tris": 3440,
+ "web_tris": 3440,
+ "web_bytes": 655596,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "NST-PED-MDR-044_MatteBlackPVD001_Color_2k.jpg",
+  "NST-PED-MDR-044_MatteBlackPVD001_NormalGL_2k.jpg",
+  "NST-PED-MDR-044_MatteBlackPVD001_Roughness_2k.jpg",
+  "NST-PED-MDR-044_Wood066_Color_2k.jpg",
+  "NST-PED-MDR-044_Wood066_NormalGL_2k.jpg",
+  "NST-PED-MDR-044_Wood066_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/modern_b32.py, nightstand_pedestal)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/NST/NST-PED-MDR-044/NST-PED-MDR-044.blend",
+  "glb": "library/furniture/NST/NST-PED-MDR-044/NST-PED-MDR-044.glb",
+  "web_glb": "library/furniture/NST/NST-PED-MDR-044/NST-PED-MDR-044_web.glb",
+  "plan_svg": "library/furniture/NST/NST-PED-MDR-044/NST-PED-MDR-044_plan.svg",
+  "ifc": "library/furniture/NST/NST-PED-MDR-044/NST-PED-MDR-044.ifc",
+  "thumb": "library/furniture/NST/NST-PED-MDR-044/NST-PED-MDR-044_thumb.png",
+  "textures": "library/furniture/NST/NST-PED-MDR-044/textures/"
+ },
+ "build_log": [
+  "   0.4s geometry ok dims=[0.44, 0.44, 0.52] faces=1448 slots=['body', 'drawer', 'metal']",
+  "   0.4s seat height None",
+  "   5.3s blend + full glb ok, textures=6",
+  "  14.2s plan svg ok",
+  "  15.4s ifc ok",
+  " 414.0s thumbnail ok",
+  " 418.6s web glb 0.66 MB, tex 1024px q82, tris 3440, draco=False"
+ ]
+}

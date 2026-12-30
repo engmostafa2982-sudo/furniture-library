@@ -159254,5 +159254,5153 @@
     "loft"
    ]
   }
+ },
+ {
+  "code": "SOF-CHN-MDR-240",
+  "type": "sofa",
+  "section": "furniture",
+  "form_family": "MOD",
+  "name_en": "Channel-back sofa on a plinth, grey",
+  "name_ar": "كنبة ضهر قنوات على قاعدة، رمادي",
+  "styles": [
+   "modern"
+  ],
+  "rooms": [
+   "living"
+  ],
+  "width_m": 2.4,
+  "depth_m": 0.95,
+  "height_m": 0.78,
+  "seat_height_m": 0.43,
+  "seats": 3,
+  "clearance_m": {
+   "front": 0.9,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "upholstery": [
+    "MAT-FAB-CHR-066",
+    "MAT-FAB-FOG-066",
+    "MAT-FAB-STN-066",
+    "MAT-FAB-BCL-001",
+    "MAT-FAB-GRY-084"
+   ],
+   "wood": [
+    "MAT-PNT-BLK-001",
+    "MAT-WOD-SMK-068",
+    "MAT-WOD-WAL-066"
+   ]
+  },
+  "default_materials": {
+   "upholstery": "MAT-FAB-CHR-066",
+   "wood": "MAT-PNT-BLK-001"
+  },
+  "price_tier": "luxury",
+  "price_sar": 7600,
+  "price_estimated": true,
+  "spec_en": "Three-seat sofa: tight back sewn in vertical channels, slim track arms, bench seat, on a recessed black plinth, grey woven fabric, (size to follow).",
+  "spec_ar": "كنبة 3 مقاعد: ضهر ثابت مخيط قنوات طولية، مساند رفيعة، قعدة واحدة، على قاعدة سودا داخلة، قماش رمادي، (size to follow).",
+  "source": "Procedural (this library, tools/procedural/sofa_kit.py, sofa)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/furniture/SOF/SOF-CHN-MDR-240/SOF-CHN-MDR-240.blend",
+   "glb": "library/furniture/SOF/SOF-CHN-MDR-240/SOF-CHN-MDR-240.glb",
+   "web_glb": "library/furniture/SOF/SOF-CHN-MDR-240/SOF-CHN-MDR-240_web.glb",
+   "plan_svg": "library/furniture/SOF/SOF-CHN-MDR-240/SOF-CHN-MDR-240_plan.svg",
+   "ifc": "library/furniture/SOF/SOF-CHN-MDR-240/SOF-CHN-MDR-240.ifc",
+   "thumb": "library/furniture/SOF/SOF-CHN-MDR-240/SOF-CHN-MDR-240_thumb.png",
+   "textures": "library/furniture/SOF/SOF-CHN-MDR-240/textures/"
+  },
+  "web_glb_bytes": 889820,
+  "tris_full": 116024,
+  "tris_web": 24000,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "New modern design; reads correctly in the studio thumbnail.",
+  "status": "approved",
+  "finish": {
+   "upholstery": {
+    "material": "MAT-FAB-CHR-066",
+    "type": "fabric",
+    "name_en": "Wool-look upholstery fabric, charcoal",
+    "name_ar": "قماش تنجيد بمظهر الصوف، لون فحمي",
+    "colour_hex": "#494845",
+    "colour_family": "black",
+    "colour_ar": "أسود",
+    "colour_source": "from the material"
+   },
+   "wood": {
+    "material": "MAT-PNT-BLK-001",
+    "type": "metal",
+    "name_en": "Black matt powder coat",
+    "name_ar": "طلاء بودرة أسود مطفي",
+    "colour_hex": "#1e1e20",
+    "colour_family": "black",
+    "colour_ar": "أسود",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "black"
+  ],
+  "colour_options": [
+   "black",
+   "grey",
+   "cream",
+   "brown"
+  ],
+  "material_types": [
+   "fabric",
+   "metal"
+  ],
+  "site_styles": {
+   "core": [
+    "modern"
+   ],
+   "works": [
+    "de_stijl",
+    "minimalist",
+    "urban_modern"
+   ]
+  }
+ },
+ {
+  "code": "SOF-SLP-MDR-220",
+  "type": "sofa",
+  "section": "furniture",
+  "form_family": "MOD",
+  "name_en": "Sloped-arm sofa on steel sled legs",
+  "name_ar": "كنبة بمساند مايلة على رجول زحافة حديد",
+  "styles": [
+   "modern"
+  ],
+  "rooms": [
+   "living"
+  ],
+  "width_m": 2.2,
+  "depth_m": 0.93,
+  "height_m": 0.803,
+  "seat_height_m": 0.44,
+  "seats": 3,
+  "clearance_m": {
+   "front": 0.9,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "upholstery": [
+    "MAT-FAB-FOG-066",
+    "MAT-FAB-CHR-066",
+    "MAT-FAB-STN-066",
+    "MAT-FAB-BCL-001",
+    "MAT-FAB-GRY-084"
+   ],
+   "metal": [
+    "MAT-MET-MBK-001",
+    "MAT-MET-CHR-001",
+    "MAT-MET-SST-001"
+   ]
+  },
+  "default_materials": {
+   "upholstery": "MAT-FAB-FOG-066",
+   "metal": "MAT-MET-MBK-001"
+  },
+  "price_tier": "premium",
+  "price_sar": 6900,
+  "price_estimated": true,
+  "spec_en": "Three-seat sofa: sloped arms, tight back, two seat cushions, on black steel sled legs, light grey fabric, (size to follow).",
+  "spec_ar": "كنبة 3 مقاعد: مساند مايلة، ضهر ثابت، خداديتين قعدة، على رجول زحافة حديد أسود، قماش رمادي فاتح، (size to follow).",
+  "source": "Procedural (this library, tools/procedural/sofa_kit.py, sofa)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/furniture/SOF/SOF-SLP-MDR-220/SOF-SLP-MDR-220.blend",
+   "glb": "library/furniture/SOF/SOF-SLP-MDR-220/SOF-SLP-MDR-220.glb",
+   "web_glb": "library/furniture/SOF/SOF-SLP-MDR-220/SOF-SLP-MDR-220_web.glb",
+   "plan_svg": "library/furniture/SOF/SOF-SLP-MDR-220/SOF-SLP-MDR-220_plan.svg",
+   "ifc": "library/furniture/SOF/SOF-SLP-MDR-220/SOF-SLP-MDR-220.ifc",
+   "thumb": "library/furniture/SOF/SOF-SLP-MDR-220/SOF-SLP-MDR-220_thumb.png",
+   "textures": "library/furniture/SOF/SOF-SLP-MDR-220/textures/"
+  },
+  "web_glb_bytes": 908308,
+  "tris_full": 114316,
+  "tris_web": 24000,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "New modern design; reads correctly in the studio thumbnail.",
+  "status": "approved",
+  "finish": {
+   "upholstery": {
+    "material": "MAT-FAB-FOG-066",
+    "type": "fabric",
+    "name_en": "Linen-look fabric, light fog grey",
+    "name_ar": "قماش بمظهر الكتان، رمادي فاتح ضبابي",
+    "colour_hex": "#bdbeb9",
+    "colour_family": "grey",
+    "colour_ar": "رمادي",
+    "colour_source": "from the material"
+   },
+   "metal": {
+    "material": "MAT-MET-MBK-001",
+    "type": "metal",
+    "name_en": "Matte black (fittings finish)",
+    "name_ar": "أسود مطفي (تشطيب الخلاطات والإكسسوارات)",
+    "colour_hex": "#1d1d1d",
+    "colour_family": "black",
+    "colour_ar": "أسود",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "grey",
+   "black"
+  ],
+  "colour_options": [
+   "grey",
+   "black",
+   "cream",
+   "silver"
+  ],
+  "material_types": [
+   "fabric",
+   "metal"
+  ],
+  "site_styles": {
+   "core": [
+    "modern"
+   ],
+   "works": [
+    "industrial",
+    "bauhaus",
+    "loft"
+   ]
+  }
+ },
+ {
+  "code": "SOF-LOW-MDR-260",
+  "type": "sofa",
+  "section": "furniture",
+  "form_family": "MOD",
+  "name_en": "Low block-arm sofa, bench seat, boucle",
+  "name_ar": "كنبة واطية بمساند بلوك، قعدة واحدة، بوكليه",
+  "styles": [
+   "modern"
+  ],
+  "rooms": [
+   "living"
+  ],
+  "width_m": 2.6,
+  "depth_m": 1.01,
+  "height_m": 0.68,
+  "seat_height_m": 0.4,
+  "seats": 4,
+  "clearance_m": {
+   "front": 0.9,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "upholstery": [
+    "MAT-FAB-BCL-001",
+    "MAT-FAB-CHR-066",
+    "MAT-FAB-FOG-066",
+    "MAT-FAB-STN-066",
+    "MAT-FAB-GRY-084"
+   ],
+   "wood": [
+    "MAT-PNT-BLK-001",
+    "MAT-WOD-SMK-068"
+   ]
+  },
+  "default_materials": {
+   "upholstery": "MAT-FAB-BCL-001",
+   "wood": "MAT-PNT-BLK-001"
+  },
+  "price_tier": "luxury",
+  "price_sar": 8400,
+  "price_estimated": true,
+  "spec_en": "Low four-seat sofa: wide block arms level with a low tight back, one long bench seat, on a recessed plinth, ivory-grey boucle, (size to follow).",
+  "spec_ar": "كنبة واطية 4 مقاعد: مساند بلوك عريضة على مستوى ضهر ثابت واطي، قعدة واحدة طويلة، على قاعدة داخلة، بوكليه رمادي عاجي، (size to follow).",
+  "source": "Procedural (this library, tools/procedural/sofa_kit.py, sofa)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/furniture/SOF/SOF-LOW-MDR-260/SOF-LOW-MDR-260.blend",
+   "glb": "library/furniture/SOF/SOF-LOW-MDR-260/SOF-LOW-MDR-260.glb",
+   "web_glb": "library/furniture/SOF/SOF-LOW-MDR-260/SOF-LOW-MDR-260_web.glb",
+   "plan_svg": "library/furniture/SOF/SOF-LOW-MDR-260/SOF-LOW-MDR-260_plan.svg",
+   "ifc": "library/furniture/SOF/SOF-LOW-MDR-260/SOF-LOW-MDR-260.ifc",
+   "thumb": "library/furniture/SOF/SOF-LOW-MDR-260/SOF-LOW-MDR-260_thumb.png",
+   "textures": "library/furniture/SOF/SOF-LOW-MDR-260/textures/"
+  },
+  "web_glb_bytes": 873984,
+  "tris_full": 65272,
+  "tris_web": 24000,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "New modern design; reads correctly in the studio thumbnail.",
+  "status": "approved",
+  "finish": {
+   "upholstery": {
+    "material": "MAT-FAB-BCL-001",
+    "type": "fabric",
+    "name_en": "Boucle upholstery fabric, ivory",
+    "name_ar": "قماش بوكليه للتنجيد، عاجي",
+    "colour_hex": "#e3dccb",
+    "colour_family": "cream",
+    "colour_ar": "أوف وايت / كريمي",
+    "colour_source": "from the material"
+   },
+   "wood": {
+    "material": "MAT-PNT-BLK-001",
+    "type": "metal",
+    "name_en": "Black matt powder coat",
+    "name_ar": "طلاء بودرة أسود مطفي",
+    "colour_hex": "#1e1e20",
+    "colour_family": "black",
+    "colour_ar": "أسود",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "cream",
+   "black"
+  ],
+  "colour_options": [
+   "cream",
+   "black",
+   "grey",
+   "brown"
+  ],
+  "material_types": [
+   "fabric",
+   "metal"
+  ],
+  "site_styles": {
+   "core": [
+    "modern"
+   ],
+   "works": [
+    "de_stijl",
+    "modern_luxury",
+    "futuristic",
+    "organic_modern"
+   ]
+  }
+ },
+ {
+  "code": "SOF-ARL-MDR-200",
+  "type": "sofa",
+  "section": "furniture",
+  "form_family": "MOD",
+  "name_en": "Armless sofa on square legs, charcoal",
+  "name_ar": "كنبة من غير مساند على رجول مربعة، فحمي",
+  "styles": [
+   "modern"
+  ],
+  "rooms": [
+   "living",
+   "home_office",
+   "master_bedroom"
+  ],
+  "width_m": 2.012,
+  "depth_m": 0.905,
+  "height_m": 0.783,
+  "seat_height_m": 0.44,
+  "seats": 2,
+  "clearance_m": {
+   "front": 0.9,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "upholstery": [
+    "MAT-FAB-CHR-066",
+    "MAT-FAB-FOG-066",
+    "MAT-FAB-STN-066",
+    "MAT-FAB-BCL-001",
+    "MAT-FAB-GRY-084"
+   ],
+   "wood": [
+    "MAT-PNT-BLK-001",
+    "MAT-WOD-WAL-066",
+    "MAT-WOD-SMK-068"
+   ]
+  },
+  "default_materials": {
+   "upholstery": "MAT-FAB-CHR-066",
+   "wood": "MAT-PNT-BLK-001"
+  },
+  "price_tier": "premium",
+  "price_sar": 5400,
+  "price_estimated": true,
+  "spec_en": "Armless two-seat sofa: loose back cushions on a tight frame, two seat cushions, on square black-stained legs, charcoal wool, (size to follow).",
+  "spec_ar": "كنبة مقعدين من غير مساند: خداديات ضهر سايبة على فريم ثابت، خداديتين قعدة، على رجول مربعة مصبوغة أسود، صوف فحمي، (size to follow).",
+  "source": "Procedural (this library, tools/procedural/sofa_kit.py, sofa)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/furniture/SOF/SOF-ARL-MDR-200/SOF-ARL-MDR-200.blend",
+   "glb": "library/furniture/SOF/SOF-ARL-MDR-200/SOF-ARL-MDR-200.glb",
+   "web_glb": "library/furniture/SOF/SOF-ARL-MDR-200/SOF-ARL-MDR-200_web.glb",
+   "plan_svg": "library/furniture/SOF/SOF-ARL-MDR-200/SOF-ARL-MDR-200_plan.svg",
+   "ifc": "library/furniture/SOF/SOF-ARL-MDR-200/SOF-ARL-MDR-200.ifc",
+   "thumb": "library/furniture/SOF/SOF-ARL-MDR-200/SOF-ARL-MDR-200_thumb.png",
+   "textures": "library/furniture/SOF/SOF-ARL-MDR-200/textures/"
+  },
+  "web_glb_bytes": 956840,
+  "tris_full": 156080,
+  "tris_web": 24000,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "New modern design; reads correctly in the studio thumbnail.",
+  "status": "approved",
+  "finish": {
+   "upholstery": {
+    "material": "MAT-FAB-CHR-066",
+    "type": "fabric",
+    "name_en": "Wool-look upholstery fabric, charcoal",
+    "name_ar": "قماش تنجيد بمظهر الصوف، لون فحمي",
+    "colour_hex": "#494845",
+    "colour_family": "black",
+    "colour_ar": "أسود",
+    "colour_source": "from the material"
+   },
+   "wood": {
+    "material": "MAT-PNT-BLK-001",
+    "type": "metal",
+    "name_en": "Black matt powder coat",
+    "name_ar": "طلاء بودرة أسود مطفي",
+    "colour_hex": "#1e1e20",
+    "colour_family": "black",
+    "colour_ar": "أسود",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "black"
+  ],
+  "colour_options": [
+   "black",
+   "grey",
+   "cream",
+   "brown"
+  ],
+  "material_types": [
+   "fabric",
+   "metal"
+  ],
+  "site_styles": {
+   "core": [
+    "modern"
+   ],
+   "works": [
+    "de_stijl",
+    "urban_modern"
+   ]
+  }
+ },
+ {
+  "code": "SOF-RND-MDR-230",
+  "type": "sofa",
+  "section": "furniture",
+  "form_family": "MOD",
+  "name_en": "Round-arm sofa on block feet, stone",
+  "name_ar": "كنبة بمساند مدورة على رجول بلوك، لون حجري",
+  "styles": [
+   "modern"
+  ],
+  "rooms": [
+   "living"
+  ],
+  "width_m": 2.3,
+  "depth_m": 0.96,
+  "height_m": 0.76,
+  "seat_height_m": 0.43,
+  "seats": 3,
+  "clearance_m": {
+   "front": 0.9,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "upholstery": [
+    "MAT-FAB-STN-066",
+    "MAT-FAB-CHR-066",
+    "MAT-FAB-FOG-066",
+    "MAT-FAB-BCL-001",
+    "MAT-FAB-GRY-084"
+   ],
+   "wood": [
+    "MAT-PNT-BLK-001",
+    "MAT-WOD-WAL-066"
+   ]
+  },
+  "default_materials": {
+   "upholstery": "MAT-FAB-STN-066",
+   "wood": "MAT-PNT-BLK-001"
+  },
+  "price_tier": "luxury",
+  "price_sar": 7200,
+  "price_estimated": true,
+  "spec_en": "Three-seat sofa: fully rounded arms, tight back, two seat cushions, on low black block feet, stone-coloured fabric, (size to follow).",
+  "spec_ar": "كنبة 3 مقاعد: مساند مدورة بالكامل، ضهر ثابت، خداديتين قعدة، على رجول بلوك سودا واطية، قماش لون حجري، (size to follow).",
+  "source": "Procedural (this library, tools/procedural/sofa_kit.py, sofa)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/furniture/SOF/SOF-RND-MDR-230/SOF-RND-MDR-230.blend",
+   "glb": "library/furniture/SOF/SOF-RND-MDR-230/SOF-RND-MDR-230.glb",
+   "web_glb": "library/furniture/SOF/SOF-RND-MDR-230/SOF-RND-MDR-230_web.glb",
+   "plan_svg": "library/furniture/SOF/SOF-RND-MDR-230/SOF-RND-MDR-230_plan.svg",
+   "ifc": "library/furniture/SOF/SOF-RND-MDR-230/SOF-RND-MDR-230.ifc",
+   "thumb": "library/furniture/SOF/SOF-RND-MDR-230/SOF-RND-MDR-230_thumb.png",
+   "textures": "library/furniture/SOF/SOF-RND-MDR-230/textures/"
+  },
+  "web_glb_bytes": 979552,
+  "tris_full": 115116,
+  "tris_web": 100000,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "New modern design; reads correctly in the studio thumbnail.",
+  "status": "approved",
+  "finish": {
+   "upholstery": {
+    "material": "MAT-FAB-STN-066",
+    "type": "fabric",
+    "name_en": "Linen-look fabric, stone grey",
+    "name_ar": "قماش بمظهر الكتان، رمادي حجري",
+    "colour_hex": "#959189",
+    "colour_family": "grey",
+    "colour_ar": "رمادي",
+    "colour_source": "from the material"
+   },
+   "wood": {
+    "material": "MAT-PNT-BLK-001",
+    "type": "metal",
+    "name_en": "Black matt powder coat",
+    "name_ar": "طلاء بودرة أسود مطفي",
+    "colour_hex": "#1e1e20",
+    "colour_family": "black",
+    "colour_ar": "أسود",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "grey",
+   "black"
+  ],
+  "colour_options": [
+   "grey",
+   "black",
+   "cream",
+   "brown"
+  ],
+  "material_types": [
+   "fabric",
+   "metal"
+  ],
+  "site_styles": {
+   "core": [
+    "modern",
+    "brutalist"
+   ],
+   "works": [
+    "de_stijl",
+    "contemporary",
+    "zen"
+   ]
+  }
+ },
+ {
+  "code": "SOF-PAD-MDR-240",
+  "type": "sofa",
+  "section": "furniture",
+  "form_family": "MOD",
+  "name_en": "Pad-arm sofa on X-frame legs, grey velvet",
+  "name_ar": "كنبة بمساند مخدة على رجول X، قطيفة رمادي",
+  "styles": [
+   "modern"
+  ],
+  "rooms": [
+   "living"
+  ],
+  "width_m": 2.482,
+  "depth_m": 0.925,
+  "height_m": 0.802,
+  "seat_height_m": 0.44,
+  "seats": 3,
+  "clearance_m": {
+   "front": 0.9,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "upholstery": [
+    "MAT-FAB-GRY-084",
+    "MAT-FAB-CHR-066",
+    "MAT-FAB-FOG-066",
+    "MAT-FAB-STN-066",
+    "MAT-FAB-BCL-001"
+   ],
+   "wood": [
+    "MAT-PNT-BLK-001",
+    "MAT-WOD-WAL-066",
+    "MAT-WOD-SMK-068"
+   ]
+  },
+  "default_materials": {
+   "upholstery": "MAT-FAB-GRY-084",
+   "wood": "MAT-PNT-BLK-001"
+  },
+  "price_tier": "luxury",
+  "price_sar": 7900,
+  "price_estimated": true,
+  "spec_en": "Three-seat sofa: thin padded arms, loose back cushions, three seat cushions, on black-stained wood X-frame legs, grey velvet, (size to follow).",
+  "spec_ar": "كنبة 3 مقاعد: مساند مبطنة رفيعة، خداديات ضهر سايبة، 3 خداديات قعدة، على رجول X خشب مصبوغ أسود، قطيفة رمادي، (size to follow).",
+  "source": "Procedural (this library, tools/procedural/sofa_kit.py, sofa)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/furniture/SOF/SOF-PAD-MDR-240/SOF-PAD-MDR-240.blend",
+   "glb": "library/furniture/SOF/SOF-PAD-MDR-240/SOF-PAD-MDR-240.glb",
+   "web_glb": "library/furniture/SOF/SOF-PAD-MDR-240/SOF-PAD-MDR-240_web.glb",
+   "plan_svg": "library/furniture/SOF/SOF-PAD-MDR-240/SOF-PAD-MDR-240_plan.svg",
+   "ifc": "library/furniture/SOF/SOF-PAD-MDR-240/SOF-PAD-MDR-240.ifc",
+   "thumb": "library/furniture/SOF/SOF-PAD-MDR-240/SOF-PAD-MDR-240_thumb.png",
+   "textures": "library/furniture/SOF/SOF-PAD-MDR-240/textures/"
+  },
+  "web_glb_bytes": 775408,
+  "tris_full": 157624,
+  "tris_web": 100000,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "The X-frame base splays out beyond the body at floor level and reads awkward; the base proportions need rework.",
+  "status": "needs_review",
+  "finish": {
+   "upholstery": {
+    "material": "MAT-FAB-GRY-084",
+    "type": "fabric",
+    "name_en": "Velvet-look microfibre upholstery, grey",
+    "name_ar": "قماش تنجيد قطيفة مايكروفايبر، رمادي",
+    "colour_hex": "#777779",
+    "colour_family": "grey",
+    "colour_ar": "رمادي",
+    "colour_source": "from the material"
+   },
+   "wood": {
+    "material": "MAT-PNT-BLK-001",
+    "type": "metal",
+    "name_en": "Black matt powder coat",
+    "name_ar": "طلاء بودرة أسود مطفي",
+    "colour_hex": "#1e1e20",
+    "colour_family": "black",
+    "colour_ar": "أسود",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "grey",
+   "black"
+  ],
+  "colour_options": [
+   "grey",
+   "black",
+   "cream",
+   "brown"
+  ],
+  "material_types": [
+   "fabric",
+   "metal"
+  ],
+  "site_styles": {
+   "core": [
+    "modern_luxury",
+    "modern"
+   ],
+   "works": [
+    "moody_modern",
+    "de_stijl",
+    "hotel_luxe",
+    "gothic"
+   ]
+  }
+ },
+ {
+  "code": "SOF-TRK-MDR-300",
+  "type": "sofa",
+  "section": "furniture",
+  "form_family": "MOD",
+  "name_en": "Large track-arm sofa, contrast welts, metal legs",
+  "name_ar": "كنبة كبيرة بمساند رفيعة وكرانيش بلون مختلف، رجول معدن",
+  "styles": [
+   "modern"
+  ],
+  "rooms": [
+   "living",
+   "majlis"
+  ],
+  "width_m": 3.0,
+  "depth_m": 0.986,
+  "height_m": 0.802,
+  "seat_height_m": 0.44,
+  "seats": 4,
+  "clearance_m": {
+   "front": 0.9,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "upholstery": [
+    "MAT-FAB-FOG-066",
+    "MAT-FAB-CHR-066",
+    "MAT-FAB-STN-066",
+    "MAT-FAB-BCL-001",
+    "MAT-FAB-GRY-084"
+   ],
+   "accent": [
+    "MAT-FAB-BLK-084",
+    "MAT-FAB-CHR-066"
+   ],
+   "metal": [
+    "MAT-MET-MBK-001",
+    "MAT-MET-CHR-001"
+   ]
+  },
+  "default_materials": {
+   "upholstery": "MAT-FAB-FOG-066",
+   "accent": "MAT-FAB-BLK-084",
+   "metal": "MAT-MET-MBK-001"
+  },
+  "price_tier": "luxury",
+  "price_sar": 9600,
+  "price_estimated": true,
+  "spec_en": "Large four-seat sofa, 3 m: slim track arms, loose back and seat cushions with black contrast welts, on black metal legs, light grey fabric, (size to follow).",
+  "spec_ar": "كنبة كبيرة 4 مقاعد 3 متر: مساند رفيعة، خداديات ضهر وقعدة سايبة بكرانيش سودا، على رجول معدن أسود، قماش رمادي فاتح، (size to follow).",
+  "source": "Procedural (this library, tools/procedural/sofa_kit.py, sofa)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/furniture/SOF/SOF-TRK-MDR-300/SOF-TRK-MDR-300.blend",
+   "glb": "library/furniture/SOF/SOF-TRK-MDR-300/SOF-TRK-MDR-300.glb",
+   "web_glb": "library/furniture/SOF/SOF-TRK-MDR-300/SOF-TRK-MDR-300_web.glb",
+   "plan_svg": "library/furniture/SOF/SOF-TRK-MDR-300/SOF-TRK-MDR-300_plan.svg",
+   "ifc": "library/furniture/SOF/SOF-TRK-MDR-300/SOF-TRK-MDR-300.ifc",
+   "thumb": "library/furniture/SOF/SOF-TRK-MDR-300/SOF-TRK-MDR-300_thumb.png",
+   "textures": "library/furniture/SOF/SOF-TRK-MDR-300/textures/"
+  },
+  "web_glb_bytes": 488720,
+  "tris_full": 156000,
+  "tris_web": 100000,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "New modern design; reads correctly in the studio thumbnail.",
+  "status": "approved",
+  "finish": {
+   "upholstery": {
+    "material": "MAT-FAB-FOG-066",
+    "type": "fabric",
+    "name_en": "Linen-look fabric, light fog grey",
+    "name_ar": "قماش بمظهر الكتان، رمادي فاتح ضبابي",
+    "colour_hex": "#bdbeb9",
+    "colour_family": "grey",
+    "colour_ar": "رمادي",
+    "colour_source": "from the material"
+   },
+   "accent": {
+    "material": "MAT-FAB-BLK-084",
+    "type": "fabric",
+    "name_en": "Velvet-look microfibre upholstery, black",
+    "name_ar": "قماش تنجيد قطيفة مايكروفايبر، أسود",
+    "colour_hex": "#19191b",
+    "colour_family": "black",
+    "colour_ar": "أسود",
+    "colour_source": "from the material"
+   },
+   "metal": {
+    "material": "MAT-MET-MBK-001",
+    "type": "metal",
+    "name_en": "Matte black (fittings finish)",
+    "name_ar": "أسود مطفي (تشطيب الخلاطات والإكسسوارات)",
+    "colour_hex": "#1d1d1d",
+    "colour_family": "black",
+    "colour_ar": "أسود",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "grey",
+   "black"
+  ],
+  "colour_options": [
+   "grey",
+   "black",
+   "cream",
+   "silver"
+  ],
+  "material_types": [
+   "fabric",
+   "metal"
+  ],
+  "site_styles": {
+   "core": [
+    "modern"
+   ],
+   "works": [
+    "minimalist",
+    "moody_modern",
+    "hotel_luxe",
+    "modern_luxury"
+   ]
+  }
+ },
+ {
+  "code": "SOF-SHL-MDR-220",
+  "type": "sofa",
+  "section": "furniture",
+  "form_family": "MOD",
+  "name_en": "Shelter-arm sofa on a plinth, black leather",
+  "name_ar": "كنبة بمساند عالية على قاعدة، جلد أسود",
+  "styles": [
+   "modern"
+  ],
+  "rooms": [
+   "living",
+   "home_office"
+  ],
+  "width_m": 2.2,
+  "depth_m": 0.93,
+  "height_m": 0.76,
+  "seat_height_m": 0.43,
+  "seats": 3,
+  "clearance_m": {
+   "front": 0.9,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "upholstery": [
+    "MAT-LEA-BLK-029",
+    "MAT-LEA-GRY-029",
+    "MAT-LEA-TAN-029",
+    "MAT-LEA-CAR-029"
+   ],
+   "wood": [
+    "MAT-PNT-BLK-001",
+    "MAT-WOD-SMK-068"
+   ]
+  },
+  "default_materials": {
+   "upholstery": "MAT-LEA-BLK-029",
+   "wood": "MAT-PNT-BLK-001"
+  },
+  "price_tier": "luxury",
+  "price_sar": 11500,
+  "price_estimated": true,
+  "spec_en": "Three-seat sofa: shelter arms at full back height, tight back, bench seat, on a recessed plinth, black leather, (size to follow).",
+  "spec_ar": "كنبة 3 مقاعد: مساند عالية بارتفاع الضهر، ضهر ثابت، قعدة واحدة، على قاعدة داخلة، جلد أسود، (size to follow).",
+  "source": "Procedural (this library, tools/procedural/sofa_kit.py, sofa)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/furniture/SOF/SOF-SHL-MDR-220/SOF-SHL-MDR-220.blend",
+   "glb": "library/furniture/SOF/SOF-SHL-MDR-220/SOF-SHL-MDR-220.glb",
+   "web_glb": "library/furniture/SOF/SOF-SHL-MDR-220/SOF-SHL-MDR-220_web.glb",
+   "plan_svg": "library/furniture/SOF/SOF-SHL-MDR-220/SOF-SHL-MDR-220_plan.svg",
+   "ifc": "library/furniture/SOF/SOF-SHL-MDR-220/SOF-SHL-MDR-220.ifc",
+   "thumb": "library/furniture/SOF/SOF-SHL-MDR-220/SOF-SHL-MDR-220_thumb.png",
+   "textures": "library/furniture/SOF/SOF-SHL-MDR-220/textures/"
+  },
+  "web_glb_bytes": 891972,
+  "tris_full": 65272,
+  "tris_web": 65272,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "New modern design; reads correctly in the studio thumbnail.",
+  "status": "approved",
+  "finish": {
+   "upholstery": {
+    "material": "MAT-LEA-BLK-029",
+    "type": "leather",
+    "name_en": "Full-grain leather, black",
+    "name_ar": "جلد طبيعي كامل الحبيبات، أسود",
+    "colour_hex": "#272422",
+    "colour_family": "black",
+    "colour_ar": "أسود",
+    "colour_source": "from the material"
+   },
+   "wood": {
+    "material": "MAT-PNT-BLK-001",
+    "type": "metal",
+    "name_en": "Black matt powder coat",
+    "name_ar": "طلاء بودرة أسود مطفي",
+    "colour_hex": "#1e1e20",
+    "colour_family": "black",
+    "colour_ar": "أسود",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "black"
+  ],
+  "colour_options": [
+   "black",
+   "grey",
+   "brown"
+  ],
+  "material_types": [
+   "leather",
+   "metal"
+  ],
+  "site_styles": {
+   "core": [
+    "modern",
+    "dark_academia"
+   ],
+   "works": [
+    "moody_modern",
+    "monochrome",
+    "bauhaus",
+    "modern_luxury",
+    "de_stijl",
+    "hotel_luxe",
+    "industrial",
+    "loft"
+   ]
+  }
+ },
+ {
+  "code": "ARM-TRK-MDR-082",
+  "type": "armchair",
+  "section": "furniture",
+  "form_family": "MOD",
+  "name_en": "Track-arm armchair on metal legs, grey",
+  "name_ar": "فوتيه بمساند رفيعة على رجول معدن، رمادي",
+  "styles": [
+   "modern"
+  ],
+  "rooms": [
+   "living",
+   "master_bedroom",
+   "home_office",
+   "majlis"
+  ],
+  "width_m": 0.82,
+  "depth_m": 0.886,
+  "height_m": 0.802,
+  "seat_height_m": 0.44,
+  "seats": 1,
+  "clearance_m": {
+   "front": 0.6,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "upholstery": [
+    "MAT-FAB-FOG-066",
+    "MAT-FAB-CHR-066",
+    "MAT-FAB-STN-066",
+    "MAT-FAB-BCL-001",
+    "MAT-FAB-GRY-084"
+   ],
+   "metal": [
+    "MAT-MET-MBK-001",
+    "MAT-MET-CHR-001"
+   ]
+  },
+  "default_materials": {
+   "upholstery": "MAT-FAB-FOG-066",
+   "metal": "MAT-MET-MBK-001"
+  },
+  "price_tier": "premium",
+  "price_sar": 3200,
+  "price_estimated": true,
+  "spec_en": "Track-arm armchair on metal legs: a one-seat member of the same family as the matching sofa recipe in this batch, (size to follow).",
+  "spec_ar": "فوتيه بمساند رفيعة على رجول معدن: كرسي واحد من نفس عيلة الكنبة المقابلة في الدفعة دي، (size to follow).",
+  "source": "Procedural (this library, tools/procedural/sofa_kit.py, sofa)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/furniture/ARM/ARM-TRK-MDR-082/ARM-TRK-MDR-082.blend",
+   "glb": "library/furniture/ARM/ARM-TRK-MDR-082/ARM-TRK-MDR-082.glb",
+   "web_glb": "library/furniture/ARM/ARM-TRK-MDR-082/ARM-TRK-MDR-082_web.glb",
+   "plan_svg": "library/furniture/ARM/ARM-TRK-MDR-082/ARM-TRK-MDR-082_plan.svg",
+   "ifc": "library/furniture/ARM/ARM-TRK-MDR-082/ARM-TRK-MDR-082.ifc",
+   "thumb": "library/furniture/ARM/ARM-TRK-MDR-082/ARM-TRK-MDR-082_thumb.png",
+   "textures": "library/furniture/ARM/ARM-TRK-MDR-082/textures/"
+  },
+  "web_glb_bytes": 993484,
+  "tris_full": 74584,
+  "tris_web": 74584,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "New modern design; reads correctly in the studio thumbnail.",
+  "status": "approved",
+  "finish": {
+   "upholstery": {
+    "material": "MAT-FAB-FOG-066",
+    "type": "fabric",
+    "name_en": "Linen-look fabric, light fog grey",
+    "name_ar": "قماش بمظهر الكتان، رمادي فاتح ضبابي",
+    "colour_hex": "#bdbeb9",
+    "colour_family": "grey",
+    "colour_ar": "رمادي",
+    "colour_source": "from the material"
+   },
+   "metal": {
+    "material": "MAT-MET-MBK-001",
+    "type": "metal",
+    "name_en": "Matte black (fittings finish)",
+    "name_ar": "أسود مطفي (تشطيب الخلاطات والإكسسوارات)",
+    "colour_hex": "#1d1d1d",
+    "colour_family": "black",
+    "colour_ar": "أسود",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "grey",
+   "black"
+  ],
+  "colour_options": [
+   "grey",
+   "black",
+   "cream",
+   "silver"
+  ],
+  "material_types": [
+   "fabric",
+   "metal"
+  ],
+  "site_styles": {
+   "core": [
+    "modern"
+   ],
+   "works": []
+  }
+ },
+ {
+  "code": "ARM-SLP-MDR-085",
+  "type": "armchair",
+  "section": "furniture",
+  "form_family": "MOD",
+  "name_en": "Sloped-arm armchair on sled legs, charcoal",
+  "name_ar": "فوتيه بمساند مايلة على رجول زحافة، فحمي",
+  "styles": [
+   "modern"
+  ],
+  "rooms": [
+   "living",
+   "master_bedroom",
+   "home_office",
+   "majlis"
+  ],
+  "width_m": 0.85,
+  "depth_m": 0.89,
+  "height_m": 0.803,
+  "seat_height_m": 0.44,
+  "seats": 1,
+  "clearance_m": {
+   "front": 0.6,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "upholstery": [
+    "MAT-FAB-CHR-066",
+    "MAT-FAB-FOG-066",
+    "MAT-FAB-STN-066",
+    "MAT-FAB-BCL-001",
+    "MAT-FAB-GRY-084"
+   ],
+   "metal": [
+    "MAT-MET-MBK-001",
+    "MAT-MET-CHR-001"
+   ]
+  },
+  "default_materials": {
+   "upholstery": "MAT-FAB-CHR-066",
+   "metal": "MAT-MET-MBK-001"
+  },
+  "price_tier": "premium",
+  "price_sar": 3400,
+  "price_estimated": true,
+  "spec_en": "Sloped-arm armchair on sled legs: a one-seat member of the same family as the matching sofa recipe in this batch, (size to follow).",
+  "spec_ar": "فوتيه بمساند مايلة على رجول زحافة: كرسي واحد من نفس عيلة الكنبة المقابلة في الدفعة دي، (size to follow).",
+  "source": "Procedural (this library, tools/procedural/sofa_kit.py, sofa)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/furniture/ARM/ARM-SLP-MDR-085/ARM-SLP-MDR-085.blend",
+   "glb": "library/furniture/ARM/ARM-SLP-MDR-085/ARM-SLP-MDR-085.glb",
+   "web_glb": "library/furniture/ARM/ARM-SLP-MDR-085/ARM-SLP-MDR-085_web.glb",
+   "plan_svg": "library/furniture/ARM/ARM-SLP-MDR-085/ARM-SLP-MDR-085_plan.svg",
+   "ifc": "library/furniture/ARM/ARM-SLP-MDR-085/ARM-SLP-MDR-085.ifc",
+   "thumb": "library/furniture/ARM/ARM-SLP-MDR-085/ARM-SLP-MDR-085_thumb.png",
+   "textures": "library/furniture/ARM/ARM-SLP-MDR-085/textures/"
+  },
+  "web_glb_bytes": 895904,
+  "tris_full": 67156,
+  "tris_web": 24000,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "New modern design; reads correctly in the studio thumbnail.",
+  "status": "approved",
+  "finish": {
+   "upholstery": {
+    "material": "MAT-FAB-CHR-066",
+    "type": "fabric",
+    "name_en": "Wool-look upholstery fabric, charcoal",
+    "name_ar": "قماش تنجيد بمظهر الصوف، لون فحمي",
+    "colour_hex": "#494845",
+    "colour_family": "black",
+    "colour_ar": "أسود",
+    "colour_source": "from the material"
+   },
+   "metal": {
+    "material": "MAT-MET-MBK-001",
+    "type": "metal",
+    "name_en": "Matte black (fittings finish)",
+    "name_ar": "أسود مطفي (تشطيب الخلاطات والإكسسوارات)",
+    "colour_hex": "#1d1d1d",
+    "colour_family": "black",
+    "colour_ar": "أسود",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "black"
+  ],
+  "colour_options": [
+   "black",
+   "grey",
+   "cream",
+   "silver"
+  ],
+  "material_types": [
+   "fabric",
+   "metal"
+  ],
+  "site_styles": {
+   "core": [
+    "modern"
+   ],
+   "works": [
+    "urban_modern"
+   ]
+  }
+ },
+ {
+  "code": "ARM-BLK-MDR-090",
+  "type": "armchair",
+  "section": "furniture",
+  "form_family": "MOD",
+  "name_en": "Block-arm armchair on a plinth, boucle",
+  "name_ar": "فوتيه بمساند بلوك على قاعدة، بوكليه",
+  "styles": [
+   "modern"
+  ],
+  "rooms": [
+   "living",
+   "master_bedroom",
+   "home_office",
+   "majlis"
+  ],
+  "width_m": 0.9,
+  "depth_m": 0.89,
+  "height_m": 0.7,
+  "seat_height_m": 0.41,
+  "seats": 1,
+  "clearance_m": {
+   "front": 0.6,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "upholstery": [
+    "MAT-FAB-BCL-001",
+    "MAT-FAB-CHR-066",
+    "MAT-FAB-FOG-066",
+    "MAT-FAB-STN-066",
+    "MAT-FAB-GRY-084"
+   ],
+   "wood": [
+    "MAT-PNT-BLK-001",
+    "MAT-WOD-SMK-068"
+   ]
+  },
+  "default_materials": {
+   "upholstery": "MAT-FAB-BCL-001",
+   "wood": "MAT-PNT-BLK-001"
+  },
+  "price_tier": "premium",
+  "price_sar": 3900,
+  "price_estimated": true,
+  "spec_en": "Block-arm armchair on a plinth: a one-seat member of the same family as the matching sofa recipe in this batch, (size to follow).",
+  "spec_ar": "فوتيه بمساند بلوك على قاعدة: كرسي واحد من نفس عيلة الكنبة المقابلة في الدفعة دي، (size to follow).",
+  "source": "Procedural (this library, tools/procedural/sofa_kit.py, sofa)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/furniture/ARM/ARM-BLK-MDR-090/ARM-BLK-MDR-090.blend",
+   "glb": "library/furniture/ARM/ARM-BLK-MDR-090/ARM-BLK-MDR-090.glb",
+   "web_glb": "library/furniture/ARM/ARM-BLK-MDR-090/ARM-BLK-MDR-090_web.glb",
+   "plan_svg": "library/furniture/ARM/ARM-BLK-MDR-090/ARM-BLK-MDR-090_plan.svg",
+   "ifc": "library/furniture/ARM/ARM-BLK-MDR-090/ARM-BLK-MDR-090.ifc",
+   "thumb": "library/furniture/ARM/ARM-BLK-MDR-090/ARM-BLK-MDR-090_thumb.png",
+   "textures": "library/furniture/ARM/ARM-BLK-MDR-090/textures/"
+  },
+  "web_glb_bytes": 887128,
+  "tris_full": 66680,
+  "tris_web": 24000,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "New modern design; reads correctly in the studio thumbnail.",
+  "status": "approved",
+  "finish": {
+   "upholstery": {
+    "material": "MAT-FAB-BCL-001",
+    "type": "fabric",
+    "name_en": "Boucle upholstery fabric, ivory",
+    "name_ar": "قماش بوكليه للتنجيد، عاجي",
+    "colour_hex": "#e3dccb",
+    "colour_family": "cream",
+    "colour_ar": "أوف وايت / كريمي",
+    "colour_source": "from the material"
+   },
+   "wood": {
+    "material": "MAT-PNT-BLK-001",
+    "type": "metal",
+    "name_en": "Black matt powder coat",
+    "name_ar": "طلاء بودرة أسود مطفي",
+    "colour_hex": "#1e1e20",
+    "colour_family": "black",
+    "colour_ar": "أسود",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "cream",
+   "black"
+  ],
+  "colour_options": [
+   "cream",
+   "black",
+   "grey",
+   "brown"
+  ],
+  "material_types": [
+   "fabric",
+   "metal"
+  ],
+  "site_styles": {
+   "core": [
+    "modern"
+   ],
+   "works": [
+    "de_stijl",
+    "modern_luxury",
+    "futuristic",
+    "organic_modern"
+   ]
+  }
+ },
+ {
+  "code": "ARM-RND-MDR-088",
+  "type": "armchair",
+  "section": "furniture",
+  "form_family": "MOD",
+  "name_en": "Round-arm armchair on block feet, stone",
+  "name_ar": "فوتيه بمساند مدورة على رجول بلوك، حجري",
+  "styles": [
+   "modern"
+  ],
+  "rooms": [
+   "living",
+   "master_bedroom",
+   "home_office",
+   "majlis"
+  ],
+  "width_m": 0.88,
+  "depth_m": 0.89,
+  "height_m": 0.8,
+  "seat_height_m": 0.44,
+  "seats": 1,
+  "clearance_m": {
+   "front": 0.6,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "upholstery": [
+    "MAT-FAB-STN-066",
+    "MAT-FAB-CHR-066",
+    "MAT-FAB-FOG-066",
+    "MAT-FAB-BCL-001",
+    "MAT-FAB-GRY-084"
+   ],
+   "wood": [
+    "MAT-PNT-BLK-001",
+    "MAT-WOD-WAL-066"
+   ]
+  },
+  "default_materials": {
+   "upholstery": "MAT-FAB-STN-066",
+   "wood": "MAT-PNT-BLK-001"
+  },
+  "price_tier": "premium",
+  "price_sar": 3600,
+  "price_estimated": true,
+  "spec_en": "Round-arm armchair on block feet: a one-seat member of the same family as the matching sofa recipe in this batch, (size to follow).",
+  "spec_ar": "فوتيه بمساند مدورة على رجول بلوك: كرسي واحد من نفس عيلة الكنبة المقابلة في الدفعة دي، (size to follow).",
+  "source": "Procedural (this library, tools/procedural/sofa_kit.py, sofa)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/furniture/ARM/ARM-RND-MDR-088/ARM-RND-MDR-088.blend",
+   "glb": "library/furniture/ARM/ARM-RND-MDR-088/ARM-RND-MDR-088.glb",
+   "web_glb": "library/furniture/ARM/ARM-RND-MDR-088/ARM-RND-MDR-088_web.glb",
+   "plan_svg": "library/furniture/ARM/ARM-RND-MDR-088/ARM-RND-MDR-088_plan.svg",
+   "ifc": "library/furniture/ARM/ARM-RND-MDR-088/ARM-RND-MDR-088.ifc",
+   "thumb": "library/furniture/ARM/ARM-RND-MDR-088/ARM-RND-MDR-088_thumb.png",
+   "textures": "library/furniture/ARM/ARM-RND-MDR-088/textures/"
+  },
+  "web_glb_bytes": 899276,
+  "tris_full": 66972,
+  "tris_web": 66972,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "New modern design; reads correctly in the studio thumbnail.",
+  "status": "approved",
+  "finish": {
+   "upholstery": {
+    "material": "MAT-FAB-STN-066",
+    "type": "fabric",
+    "name_en": "Linen-look fabric, stone grey",
+    "name_ar": "قماش بمظهر الكتان، رمادي حجري",
+    "colour_hex": "#959189",
+    "colour_family": "grey",
+    "colour_ar": "رمادي",
+    "colour_source": "from the material"
+   },
+   "wood": {
+    "material": "MAT-PNT-BLK-001",
+    "type": "metal",
+    "name_en": "Black matt powder coat",
+    "name_ar": "طلاء بودرة أسود مطفي",
+    "colour_hex": "#1e1e20",
+    "colour_family": "black",
+    "colour_ar": "أسود",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "grey",
+   "black"
+  ],
+  "colour_options": [
+   "grey",
+   "black",
+   "cream",
+   "brown"
+  ],
+  "material_types": [
+   "fabric",
+   "metal"
+  ],
+  "site_styles": {
+   "core": [
+    "modern",
+    "brutalist"
+   ],
+   "works": [
+    "de_stijl"
+   ]
+  }
+ },
+ {
+  "code": "ARM-PAD-MDR-080",
+  "type": "armchair",
+  "section": "furniture",
+  "form_family": "MOD",
+  "name_en": "Pad-arm armchair on X-frame legs, velvet",
+  "name_ar": "فوتيه بمساند مخدة على رجول X، قطيفة",
+  "styles": [
+   "modern"
+  ],
+  "rooms": [
+   "living",
+   "master_bedroom",
+   "home_office",
+   "majlis"
+  ],
+  "width_m": 0.882,
+  "depth_m": 0.885,
+  "height_m": 0.802,
+  "seat_height_m": 0.44,
+  "seats": 1,
+  "clearance_m": {
+   "front": 0.6,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "upholstery": [
+    "MAT-FAB-GRY-084",
+    "MAT-FAB-CHR-066",
+    "MAT-FAB-FOG-066",
+    "MAT-FAB-STN-066",
+    "MAT-FAB-BCL-001"
+   ],
+   "wood": [
+    "MAT-PNT-BLK-001",
+    "MAT-WOD-WAL-066",
+    "MAT-WOD-SMK-068"
+   ]
+  },
+  "default_materials": {
+   "upholstery": "MAT-FAB-GRY-084",
+   "wood": "MAT-PNT-BLK-001"
+  },
+  "price_tier": "premium",
+  "price_sar": 3500,
+  "price_estimated": true,
+  "spec_en": "Pad-arm armchair on X-frame legs: a one-seat member of the same family as the matching sofa recipe in this batch, (size to follow).",
+  "spec_ar": "فوتيه بمساند مخدة على رجول X: كرسي واحد من نفس عيلة الكنبة المقابلة في الدفعة دي، (size to follow).",
+  "source": "Procedural (this library, tools/procedural/sofa_kit.py, sofa)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/furniture/ARM/ARM-PAD-MDR-080/ARM-PAD-MDR-080.blend",
+   "glb": "library/furniture/ARM/ARM-PAD-MDR-080/ARM-PAD-MDR-080.glb",
+   "web_glb": "library/furniture/ARM/ARM-PAD-MDR-080/ARM-PAD-MDR-080_web.glb",
+   "plan_svg": "library/furniture/ARM/ARM-PAD-MDR-080/ARM-PAD-MDR-080_plan.svg",
+   "ifc": "library/furniture/ARM/ARM-PAD-MDR-080/ARM-PAD-MDR-080.ifc",
+   "thumb": "library/furniture/ARM/ARM-PAD-MDR-080/ARM-PAD-MDR-080_thumb.png",
+   "textures": "library/furniture/ARM/ARM-PAD-MDR-080/textures/"
+  },
+  "web_glb_bytes": 645440,
+  "tris_full": 74760,
+  "tris_web": 74760,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "The X-frame base splays out beyond the body at floor level and reads awkward; the base proportions need rework.",
+  "status": "needs_review",
+  "finish": {
+   "upholstery": {
+    "material": "MAT-FAB-GRY-084",
+    "type": "fabric",
+    "name_en": "Velvet-look microfibre upholstery, grey",
+    "name_ar": "قماش تنجيد قطيفة مايكروفايبر، رمادي",
+    "colour_hex": "#777779",
+    "colour_family": "grey",
+    "colour_ar": "رمادي",
+    "colour_source": "from the material"
+   },
+   "wood": {
+    "material": "MAT-PNT-BLK-001",
+    "type": "metal",
+    "name_en": "Black matt powder coat",
+    "name_ar": "طلاء بودرة أسود مطفي",
+    "colour_hex": "#1e1e20",
+    "colour_family": "black",
+    "colour_ar": "أسود",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "grey",
+   "black"
+  ],
+  "colour_options": [
+   "grey",
+   "black",
+   "cream",
+   "brown"
+  ],
+  "material_types": [
+   "fabric",
+   "metal"
+  ],
+  "site_styles": {
+   "core": [
+    "modern_luxury",
+    "modern"
+   ],
+   "works": [
+    "moody_modern",
+    "de_stijl",
+    "hotel_luxe",
+    "gothic"
+   ]
+  }
+ },
+ {
+  "code": "ARM-SHL-MDR-084",
+  "type": "armchair",
+  "section": "furniture",
+  "form_family": "MOD",
+  "name_en": "Shelter-arm armchair, black leather",
+  "name_ar": "فوتيه بمساند عالية، جلد أسود",
+  "styles": [
+   "modern"
+  ],
+  "rooms": [
+   "living",
+   "master_bedroom",
+   "home_office",
+   "majlis"
+  ],
+  "width_m": 0.84,
+  "depth_m": 0.89,
+  "height_m": 0.76,
+  "seat_height_m": 0.44,
+  "seats": 1,
+  "clearance_m": {
+   "front": 0.6,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "upholstery": [
+    "MAT-LEA-BLK-029",
+    "MAT-LEA-GRY-029",
+    "MAT-LEA-TAN-029"
+   ],
+   "wood": [
+    "MAT-PNT-BLK-001",
+    "MAT-WOD-SMK-068"
+   ]
+  },
+  "default_materials": {
+   "upholstery": "MAT-LEA-BLK-029",
+   "wood": "MAT-PNT-BLK-001"
+  },
+  "price_tier": "premium",
+  "price_sar": 4900,
+  "price_estimated": true,
+  "spec_en": "Shelter-arm armchair: a one-seat member of the same family as the matching sofa recipe in this batch, (size to follow).",
+  "spec_ar": "فوتيه بمساند عالية: كرسي واحد من نفس عيلة الكنبة المقابلة في الدفعة دي، (size to follow).",
+  "source": "Procedural (this library, tools/procedural/sofa_kit.py, sofa)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/furniture/ARM/ARM-SHL-MDR-084/ARM-SHL-MDR-084.blend",
+   "glb": "library/furniture/ARM/ARM-SHL-MDR-084/ARM-SHL-MDR-084.glb",
+   "web_glb": "library/furniture/ARM/ARM-SHL-MDR-084/ARM-SHL-MDR-084_web.glb",
+   "plan_svg": "library/furniture/ARM/ARM-SHL-MDR-084/ARM-SHL-MDR-084_plan.svg",
+   "ifc": "library/furniture/ARM/ARM-SHL-MDR-084/ARM-SHL-MDR-084.ifc",
+   "thumb": "library/furniture/ARM/ARM-SHL-MDR-084/ARM-SHL-MDR-084_thumb.png",
+   "textures": "library/furniture/ARM/ARM-SHL-MDR-084/textures/"
+  },
+  "web_glb_bytes": 909436,
+  "tris_full": 66936,
+  "tris_web": 66936,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "New modern design; reads correctly in the studio thumbnail.",
+  "status": "approved",
+  "finish": {
+   "upholstery": {
+    "material": "MAT-LEA-BLK-029",
+    "type": "leather",
+    "name_en": "Full-grain leather, black",
+    "name_ar": "جلد طبيعي كامل الحبيبات، أسود",
+    "colour_hex": "#272422",
+    "colour_family": "black",
+    "colour_ar": "أسود",
+    "colour_source": "from the material"
+   },
+   "wood": {
+    "material": "MAT-PNT-BLK-001",
+    "type": "metal",
+    "name_en": "Black matt powder coat",
+    "name_ar": "طلاء بودرة أسود مطفي",
+    "colour_hex": "#1e1e20",
+    "colour_family": "black",
+    "colour_ar": "أسود",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "black"
+  ],
+  "colour_options": [
+   "black",
+   "grey",
+   "brown"
+  ],
+  "material_types": [
+   "leather",
+   "metal"
+  ],
+  "site_styles": {
+   "core": [
+    "modern",
+    "dark_academia"
+   ],
+   "works": [
+    "moody_modern",
+    "monochrome",
+    "bauhaus",
+    "modern_luxury",
+    "de_stijl",
+    "hotel_luxe",
+    "industrial",
+    "loft"
+   ]
+  }
+ },
+ {
+  "code": "BED-PNL-MDR-180",
+  "type": "bed",
+  "section": "furniture",
+  "form_family": "MOD",
+  "name_en": "Low platform bed, walnut frame, upholstered panel",
+  "name_ar": "سرير منصة واطي، فريم جوز ولوح منجد",
+  "styles": [
+   "modern"
+  ],
+  "rooms": [
+   "master_bedroom"
+  ],
+  "width_m": 2.16,
+  "depth_m": 2.293,
+  "height_m": 1.178,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.7,
+   "back": 0,
+   "left": 0.6,
+   "right": 0.6
+  },
+  "parts": {
+   "wood": [
+    "MAT-WOD-WAL-066",
+    "MAT-WOD-SMK-068",
+    "MAT-PNT-BLK-001"
+   ],
+   "fabric": [
+    "MAT-FAB-CHR-066",
+    "MAT-FAB-FOG-066",
+    "MAT-FAB-STN-066",
+    "MAT-FAB-BCL-001"
+   ],
+   "legs": [
+    "MAT-PNT-BLK-001"
+   ],
+   "bedding": [
+    "MAT-FAB-WHT-066",
+    "MAT-FAB-STN-066",
+    "MAT-FAB-OAT-066"
+   ],
+   "cushion": [
+    "MAT-FAB-CHR-066",
+    "MAT-FAB-FOG-066",
+    "MAT-FAB-STN-066",
+    "MAT-FAB-BLK-084"
+   ]
+  },
+  "default_materials": {
+   "wood": "MAT-WOD-WAL-066",
+   "fabric": "MAT-FAB-CHR-066",
+   "legs": "MAT-PNT-BLK-001",
+   "bedding": "MAT-FAB-WHT-066",
+   "cushion": "MAT-FAB-CHR-066"
+  },
+  "price_tier": "luxury",
+  "price_sar": 8900,
+  "price_estimated": true,
+  "spec_en": "King bed (180 x 200 mattress): solid walnut frame with a wide flat ledge all round, a low upholstered headboard panel in a walnut surround, on a recessed plinth; shown made up, (size to follow).",
+  "spec_ar": "سرير كينج (مرتبة 180 × 200): فريم جوز مصمت بحرف مسطح عريض حوالين السرير، ضهر واطي منجد جوه برواز جوز، على قاعدة داخلة؛ معروض بالمفارش، (size to follow).",
+  "source": "Procedural (this library, tools/procedural/modern_b32.py, bed_panel_low)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/furniture/BED/BED-PNL-MDR-180/BED-PNL-MDR-180.blend",
+   "glb": "library/furniture/BED/BED-PNL-MDR-180/BED-PNL-MDR-180.glb",
+   "web_glb": "library/furniture/BED/BED-PNL-MDR-180/BED-PNL-MDR-180_web.glb",
+   "plan_svg": "library/furniture/BED/BED-PNL-MDR-180/BED-PNL-MDR-180_plan.svg",
+   "ifc": "library/furniture/BED/BED-PNL-MDR-180/BED-PNL-MDR-180.ifc",
+   "thumb": "library/furniture/BED/BED-PNL-MDR-180/BED-PNL-MDR-180_thumb.png",
+   "textures": "library/furniture/BED/BED-PNL-MDR-180/textures/"
+  },
+  "web_glb_bytes": 672232,
+  "tris_full": 277988,
+  "tris_web": 100000,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "New modern bed; the duvet is a simple shaped cover, its folds are not cloth-simulated.",
+  "status": "approved",
+  "finish": {
+   "wood": {
+    "material": "MAT-WOD-WAL-066",
+    "type": "wood",
+    "name_en": "Walnut, satin lacquer",
+    "name_ar": "خشب الجوز بورنيش ساتان",
+    "colour_hex": "#593413",
+    "colour_family": "brown",
+    "colour_ar": "بني",
+    "colour_source": "from the material"
+   },
+   "fabric": {
+    "material": "MAT-FAB-CHR-066",
+    "type": "fabric",
+    "name_en": "Wool-look upholstery fabric, charcoal",
+    "name_ar": "قماش تنجيد بمظهر الصوف، لون فحمي",
+    "colour_hex": "#494845",
+    "colour_family": "black",
+    "colour_ar": "أسود",
+    "colour_source": "from the material"
+   },
+   "legs": {
+    "material": "MAT-PNT-BLK-001",
+    "type": "metal",
+    "name_en": "Black matt powder coat",
+    "name_ar": "طلاء بودرة أسود مطفي",
+    "colour_hex": "#1e1e20",
+    "colour_family": "black",
+    "colour_ar": "أسود",
+    "colour_source": "from the material"
+   },
+   "bedding": {
+    "material": "MAT-FAB-WHT-066",
+    "type": "fabric",
+    "name_en": "Cotton-linen bedding fabric, off-white",
+    "name_ar": "قماش مفارش قطن وكتان، أبيض مائل للعاجي",
+    "colour_hex": "#e5e2d6",
+    "colour_family": "cream",
+    "colour_ar": "أوف وايت / كريمي",
+    "colour_source": "from the material"
+   },
+   "cushion": {
+    "material": "MAT-FAB-CHR-066",
+    "type": "fabric",
+    "name_en": "Wool-look upholstery fabric, charcoal",
+    "name_ar": "قماش تنجيد بمظهر الصوف، لون فحمي",
+    "colour_hex": "#494845",
+    "colour_family": "black",
+    "colour_ar": "أسود",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "brown",
+   "black",
+   "cream"
+  ],
+  "colour_options": [
+   "brown",
+   "black",
+   "grey",
+   "cream",
+   "beige"
+  ],
+  "material_types": [
+   "wood",
+   "fabric",
+   "metal"
+  ],
+  "site_styles": {
+   "core": [
+    "hotel_luxe",
+    "modern",
+    "mid_century"
+   ],
+   "works": [
+    "de_stijl",
+    "dark_academia",
+    "urban_modern",
+    "quiet_luxury",
+    "art_nouveau",
+    "arab_contemporary"
+   ]
+  }
+ },
+ {
+  "code": "BED-HLO-MDR-180",
+  "type": "bed",
+  "section": "furniture",
+  "form_family": "MOD",
+  "name_en": "Rounded-top upholstered bed with metal outline",
+  "name_ar": "سرير منجد بضهر مدور ببرواز معدن",
+  "styles": [
+   "modern"
+  ],
+  "rooms": [
+   "master_bedroom"
+  ],
+  "width_m": 2.162,
+  "depth_m": 2.294,
+  "height_m": 1.268,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.7,
+   "back": 0,
+   "left": 0.6,
+   "right": 0.6
+  },
+  "parts": {
+   "fabric": [
+    "MAT-FAB-FOG-066",
+    "MAT-FAB-BCL-001",
+    "MAT-FAB-GRY-084",
+    "MAT-FAB-CHR-066"
+   ],
+   "metal": [
+    "MAT-MET-BRS-007",
+    "MAT-MET-MBK-001",
+    "MAT-MET-CHR-001"
+   ],
+   "bedding": [
+    "MAT-FAB-WHT-066",
+    "MAT-FAB-STN-066",
+    "MAT-FAB-OAT-066"
+   ],
+   "cushion": [
+    "MAT-FAB-CHR-066",
+    "MAT-FAB-FOG-066",
+    "MAT-FAB-STN-066",
+    "MAT-FAB-BLK-084"
+   ]
+  },
+  "default_materials": {
+   "fabric": "MAT-FAB-FOG-066",
+   "metal": "MAT-MET-BRS-007",
+   "bedding": "MAT-FAB-WHT-066",
+   "cushion": "MAT-FAB-CHR-066"
+  },
+  "price_tier": "luxury",
+  "price_sar": 9800,
+  "price_estimated": true,
+  "spec_en": "King bed (180 x 200 mattress): a tall rounded-corner upholstered headboard traced by a thin brushed-metal line, a tailored box base on slim recessed feet; shown made up, (size to follow).",
+  "spec_ar": "سرير كينج (مرتبة 180 × 200): ضهر منجد عالي بأركان مدورة حواليه خط معدن مطفي رفيع، وقاعدة صندوق منجدة على رجول رفيعة داخلة؛ معروض بالمفارش، (size to follow).",
+  "source": "Procedural (this library, tools/procedural/modern_b32.py, bed_halo)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/furniture/BED/BED-HLO-MDR-180/BED-HLO-MDR-180.blend",
+   "glb": "library/furniture/BED/BED-HLO-MDR-180/BED-HLO-MDR-180.glb",
+   "web_glb": "library/furniture/BED/BED-HLO-MDR-180/BED-HLO-MDR-180_web.glb",
+   "plan_svg": "library/furniture/BED/BED-HLO-MDR-180/BED-HLO-MDR-180_plan.svg",
+   "ifc": "library/furniture/BED/BED-HLO-MDR-180/BED-HLO-MDR-180.ifc",
+   "thumb": "library/furniture/BED/BED-HLO-MDR-180/BED-HLO-MDR-180_thumb.png",
+   "textures": "library/furniture/BED/BED-HLO-MDR-180/textures/"
+  },
+  "web_glb_bytes": 766496,
+  "tris_full": 295768,
+  "tris_web": 100000,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "New modern bed; the duvet is a simple shaped cover, its folds are not cloth-simulated.",
+  "status": "approved",
+  "finish": {
+   "fabric": {
+    "material": "MAT-FAB-FOG-066",
+    "type": "fabric",
+    "name_en": "Linen-look fabric, light fog grey",
+    "name_ar": "قماش بمظهر الكتان، رمادي فاتح ضبابي",
+    "colour_hex": "#bdbeb9",
+    "colour_family": "grey",
+    "colour_ar": "رمادي",
+    "colour_source": "from the material"
+   },
+   "metal": {
+    "material": "MAT-MET-BRS-007",
+    "type": "metal",
+    "name_en": "Aged brass, satin finish",
+    "name_ar": "نحاس أصفر معتّق بلمسة ساتان",
+    "colour_hex": "#b99258",
+    "colour_family": "gold",
+    "colour_ar": "دهبي / نحاسي",
+    "colour_source": "from the material"
+   },
+   "bedding": {
+    "material": "MAT-FAB-WHT-066",
+    "type": "fabric",
+    "name_en": "Cotton-linen bedding fabric, off-white",
+    "name_ar": "قماش مفارش قطن وكتان، أبيض مائل للعاجي",
+    "colour_hex": "#e5e2d6",
+    "colour_family": "cream",
+    "colour_ar": "أوف وايت / كريمي",
+    "colour_source": "from the material"
+   },
+   "cushion": {
+    "material": "MAT-FAB-CHR-066",
+    "type": "fabric",
+    "name_en": "Wool-look upholstery fabric, charcoal",
+    "name_ar": "قماش تنجيد بمظهر الصوف، لون فحمي",
+    "colour_hex": "#494845",
+    "colour_family": "black",
+    "colour_ar": "أسود",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "grey",
+   "gold",
+   "cream",
+   "black"
+  ],
+  "colour_options": [
+   "grey",
+   "cream",
+   "black",
+   "gold",
+   "silver",
+   "beige"
+  ],
+  "material_types": [
+   "fabric",
+   "metal"
+  ],
+  "site_styles": {
+   "core": [
+    "hotel_luxe",
+    "modern"
+   ],
+   "works": [
+    "modern_luxury",
+    "minimalist",
+    "urban_modern",
+    "art_deco",
+    "gulf_modern"
+   ]
+  }
+ },
+ {
+  "code": "BED-STL-MDR-160",
+  "type": "bed",
+  "section": "furniture",
+  "form_family": "MOD",
+  "name_en": "Black steel frame bed with cushion headboard",
+  "name_ar": "سرير فريم حديد أسود بضهر خدادية",
+  "styles": [
+   "modern"
+  ],
+  "rooms": [
+   "master_bedroom"
+  ],
+  "width_m": 1.962,
+  "depth_m": 2.305,
+  "height_m": 1.248,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.7,
+   "back": 0,
+   "left": 0.6,
+   "right": 0.6
+  },
+  "parts": {
+   "metal": [
+    "MAT-MET-MBK-001",
+    "MAT-MET-BRS-007"
+   ],
+   "fabric": [
+    "MAT-FAB-CHR-066",
+    "MAT-FAB-FOG-066",
+    "MAT-LEA-BLK-029",
+    "MAT-FAB-BCL-001"
+   ],
+   "wood": [
+    "MAT-WOD-SMK-068",
+    "MAT-WOD-WAL-066"
+   ],
+   "bedding": [
+    "MAT-FAB-WHT-066",
+    "MAT-FAB-STN-066",
+    "MAT-FAB-OAT-066"
+   ],
+   "cushion": [
+    "MAT-FAB-CHR-066",
+    "MAT-FAB-FOG-066",
+    "MAT-FAB-STN-066",
+    "MAT-FAB-BLK-084"
+   ]
+  },
+  "default_materials": {
+   "metal": "MAT-MET-MBK-001",
+   "fabric": "MAT-FAB-CHR-066",
+   "wood": "MAT-WOD-SMK-068",
+   "bedding": "MAT-FAB-WHT-066",
+   "cushion": "MAT-FAB-CHR-066"
+  },
+  "price_tier": "premium",
+  "price_sar": 6400,
+  "price_estimated": true,
+  "spec_en": "Queen bed (160 x 200 mattress): slim black steel square-tube frame on four legs, a single wide upholstered cushion held in the steel headboard frame, slatted deck; shown made up, (size to follow).",
+  "spec_ar": "سرير كوين (مرتبة 160 × 200): فريم مواسير حديد أسود مربعة رفيعة على 4 رجول، خدادية منجدة عريضة جوه فريم الضهر الحديد، وقاعدة شرايح؛ معروض بالمفارش، (size to follow).",
+  "source": "Procedural (this library, tools/procedural/modern_b32.py, bed_steel_frame)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/furniture/BED/BED-STL-MDR-160/BED-STL-MDR-160.blend",
+   "glb": "library/furniture/BED/BED-STL-MDR-160/BED-STL-MDR-160.glb",
+   "web_glb": "library/furniture/BED/BED-STL-MDR-160/BED-STL-MDR-160_web.glb",
+   "plan_svg": "library/furniture/BED/BED-STL-MDR-160/BED-STL-MDR-160_plan.svg",
+   "ifc": "library/furniture/BED/BED-STL-MDR-160/BED-STL-MDR-160.ifc",
+   "thumb": "library/furniture/BED/BED-STL-MDR-160/BED-STL-MDR-160_thumb.png",
+   "textures": "library/furniture/BED/BED-STL-MDR-160/textures/"
+  },
+  "web_glb_bytes": 659360,
+  "tris_full": 293544,
+  "tris_web": 100000,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "New modern bed; the duvet is a simple shaped cover, its folds are not cloth-simulated.",
+  "status": "approved",
+  "finish": {
+   "metal": {
+    "material": "MAT-MET-MBK-001",
+    "type": "metal",
+    "name_en": "Matte black (fittings finish)",
+    "name_ar": "أسود مطفي (تشطيب الخلاطات والإكسسوارات)",
+    "colour_hex": "#1d1d1d",
+    "colour_family": "black",
+    "colour_ar": "أسود",
+    "colour_source": "from the material"
+   },
+   "fabric": {
+    "material": "MAT-FAB-CHR-066",
+    "type": "fabric",
+    "name_en": "Wool-look upholstery fabric, charcoal",
+    "name_ar": "قماش تنجيد بمظهر الصوف، لون فحمي",
+    "colour_hex": "#494845",
+    "colour_family": "black",
+    "colour_ar": "أسود",
+    "colour_source": "from the material"
+   },
+   "wood": {
+    "material": "MAT-WOD-SMK-068",
+    "type": "wood",
+    "name_en": "Smoked oak veneer, matt lacquer",
+    "name_ar": "قشرة بلوط مدخن بورنيش مطفي",
+    "colour_hex": "#5f4735",
+    "colour_family": "brown",
+    "colour_ar": "بني",
+    "colour_source": "from the material"
+   },
+   "bedding": {
+    "material": "MAT-FAB-WHT-066",
+    "type": "fabric",
+    "name_en": "Cotton-linen bedding fabric, off-white",
+    "name_ar": "قماش مفارش قطن وكتان، أبيض مائل للعاجي",
+    "colour_hex": "#e5e2d6",
+    "colour_family": "cream",
+    "colour_ar": "أوف وايت / كريمي",
+    "colour_source": "from the material"
+   },
+   "cushion": {
+    "material": "MAT-FAB-CHR-066",
+    "type": "fabric",
+    "name_en": "Wool-look upholstery fabric, charcoal",
+    "name_ar": "قماش تنجيد بمظهر الصوف، لون فحمي",
+    "colour_hex": "#494845",
+    "colour_family": "black",
+    "colour_ar": "أسود",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "black",
+   "brown",
+   "cream"
+  ],
+  "colour_options": [
+   "black",
+   "gold",
+   "grey",
+   "cream",
+   "brown",
+   "beige"
+  ],
+  "material_types": [
+   "metal",
+   "fabric",
+   "wood"
+  ],
+  "site_styles": {
+   "core": [
+    "loft",
+    "modern",
+    "industrial"
+   ],
+   "works": [
+    "moody_modern",
+    "brutalist",
+    "urban_modern",
+    "bauhaus",
+    "hotel_luxe",
+    "minimalist",
+    "mid_century"
+   ]
+  }
+ },
+ {
+  "code": "DTB-CRS-MDR-110",
+  "type": "dining_table",
+  "section": "furniture",
+  "form_family": "MOD",
+  "name_en": "Round dining table on a cross slab base",
+  "name_ar": "ترابيزة سفرة مدورة على قاعدة ألواح متقاطعة",
+  "styles": [
+   "modern"
+  ],
+  "rooms": [
+   "dining"
+  ],
+  "width_m": 1.1,
+  "depth_m": 1.1,
+  "height_m": 0.75,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.9,
+   "back": 0.9,
+   "left": 0.9,
+   "right": 0.9
+  },
+  "parts": {
+   "top": [
+    "MAT-STN-WHT-021",
+    "MAT-STN-BLK-016",
+    "MAT-WOD-WAL-066"
+   ],
+   "base": [
+    "MAT-PNT-BLK-001",
+    "MAT-PNT-WHT-001",
+    "MAT-WOD-WAL-066"
+   ]
+  },
+  "default_materials": {
+   "top": "MAT-STN-WHT-021",
+   "base": "MAT-PNT-BLK-001"
+  },
+  "price_tier": "premium",
+  "price_sar": 5400,
+  "price_estimated": true,
+  "spec_en": "Round four-seat dining table: white marble-look sintered-stone top on a cross base of two interlocking black-lacquered slabs, (size to follow).",
+  "spec_ar": "ترابيزة سفرة مدورة 4 أفراد: سطح حجر ملبد شكل الرخام الأبيض على قاعدة من لوحين متقاطعين لاكيه أسود، (size to follow).",
+  "source": "Procedural (this library, tools/procedural/modern_b32.py, table_cross_base)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/furniture/DTB/DTB-CRS-MDR-110/DTB-CRS-MDR-110.blend",
+   "glb": "library/furniture/DTB/DTB-CRS-MDR-110/DTB-CRS-MDR-110.glb",
+   "web_glb": "library/furniture/DTB/DTB-CRS-MDR-110/DTB-CRS-MDR-110_web.glb",
+   "plan_svg": "library/furniture/DTB/DTB-CRS-MDR-110/DTB-CRS-MDR-110_plan.svg",
+   "ifc": "library/furniture/DTB/DTB-CRS-MDR-110/DTB-CRS-MDR-110.ifc",
+   "thumb": "library/furniture/DTB/DTB-CRS-MDR-110/DTB-CRS-MDR-110_thumb.png",
+   "textures": "library/furniture/DTB/DTB-CRS-MDR-110/textures/"
+  },
+  "web_glb_bytes": 414832,
+  "tris_full": 1856,
+  "tris_web": 1856,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "New modern design; reads correctly in the studio thumbnail.",
+  "status": "approved",
+  "finish": {
+   "top": {
+    "material": "MAT-STN-WHT-021",
+    "type": "stone",
+    "name_en": "White marble, polished",
+    "name_ar": "رخام أبيض مصقول",
+    "colour_hex": "#f4f2f0",
+    "colour_family": "white",
+    "colour_ar": "أبيض",
+    "colour_source": "from the material"
+   },
+   "base": {
+    "material": "MAT-PNT-BLK-001",
+    "type": "metal",
+    "name_en": "Black matt powder coat",
+    "name_ar": "طلاء بودرة أسود مطفي",
+    "colour_hex": "#1e1e20",
+    "colour_family": "black",
+    "colour_ar": "أسود",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "white",
+   "black"
+  ],
+  "colour_options": [
+   "white",
+   "black",
+   "brown"
+  ],
+  "material_types": [
+   "stone",
+   "metal"
+  ],
+  "site_styles": {
+   "core": [
+    "modern"
+   ],
+   "works": [
+    "monochrome",
+    "de_stijl",
+    "brutalist"
+   ]
+  }
+ },
+ {
+  "code": "DTB-STL-MDR-200",
+  "type": "dining_table",
+  "section": "furniture",
+  "form_family": "MOD",
+  "name_en": "Dining table on a slim black steel frame",
+  "name_ar": "ترابيزة سفرة على فريم حديد أسود رفيع",
+  "styles": [
+   "modern"
+  ],
+  "rooms": [
+   "dining"
+  ],
+  "width_m": 2.0,
+  "depth_m": 0.95,
+  "height_m": 0.75,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.9,
+   "back": 0.9,
+   "left": 0.6,
+   "right": 0.6
+  },
+  "parts": {
+   "top": [
+    "MAT-WOD-SMK-068",
+    "MAT-WOD-WAL-066",
+    "MAT-STN-WHT-021",
+    "MAT-STN-BLK-016"
+   ],
+   "metal": [
+    "MAT-MET-MBK-001",
+    "MAT-MET-SST-001"
+   ]
+  },
+  "default_materials": {
+   "top": "MAT-WOD-SMK-068",
+   "metal": "MAT-MET-MBK-001"
+  },
+  "price_tier": "premium",
+  "price_sar": 5200,
+  "price_estimated": true,
+  "spec_en": "Six-seat dining table: 3 cm smoked-oak top on a slim black steel frame of square corner legs and a recessed apron, (size to follow).",
+  "spec_ar": "ترابيزة سفرة 6 أفراد: سطح بلوط مدخن 3 سم على فريم حديد أسود رفيع برجول مربعة في الأركان ومريلة داخلة، (size to follow).",
+  "source": "Procedural (this library, tools/procedural/modern_b32.py, table_frame_steel)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/furniture/DTB/DTB-STL-MDR-200/DTB-STL-MDR-200.blend",
+   "glb": "library/furniture/DTB/DTB-STL-MDR-200/DTB-STL-MDR-200.glb",
+   "web_glb": "library/furniture/DTB/DTB-STL-MDR-200/DTB-STL-MDR-200_web.glb",
+   "plan_svg": "library/furniture/DTB/DTB-STL-MDR-200/DTB-STL-MDR-200_plan.svg",
+   "ifc": "library/furniture/DTB/DTB-STL-MDR-200/DTB-STL-MDR-200.ifc",
+   "thumb": "library/furniture/DTB/DTB-STL-MDR-200/DTB-STL-MDR-200_thumb.png",
+   "textures": "library/furniture/DTB/DTB-STL-MDR-200/textures/"
+  },
+  "web_glb_bytes": 498264,
+  "tris_full": 972,
+  "tris_web": 972,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "New modern design; reads correctly in the studio thumbnail.",
+  "status": "approved",
+  "finish": {
+   "top": {
+    "material": "MAT-WOD-SMK-068",
+    "type": "wood",
+    "name_en": "Smoked oak veneer, matt lacquer",
+    "name_ar": "قشرة بلوط مدخن بورنيش مطفي",
+    "colour_hex": "#5f4735",
+    "colour_family": "brown",
+    "colour_ar": "بني",
+    "colour_source": "from the material"
+   },
+   "metal": {
+    "material": "MAT-MET-MBK-001",
+    "type": "metal",
+    "name_en": "Matte black (fittings finish)",
+    "name_ar": "أسود مطفي (تشطيب الخلاطات والإكسسوارات)",
+    "colour_hex": "#1d1d1d",
+    "colour_family": "black",
+    "colour_ar": "أسود",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "brown",
+   "black"
+  ],
+  "colour_options": [
+   "brown",
+   "white",
+   "black",
+   "silver"
+  ],
+  "material_types": [
+   "wood",
+   "metal"
+  ],
+  "site_styles": {
+   "core": [
+    "loft",
+    "industrial",
+    "modern"
+   ],
+   "works": [
+    "moody_modern",
+    "bauhaus",
+    "minimalist",
+    "brutalist"
+   ]
+  }
+ },
+ {
+  "code": "DTB-OVP-MDR-220",
+  "type": "dining_table",
+  "section": "furniture",
+  "form_family": "MOD",
+  "name_en": "Racetrack dining table on two pedestals",
+  "name_ar": "ترابيزة سفرة بيضاوية على قاعدتين",
+  "styles": [
+   "modern"
+  ],
+  "rooms": [
+   "dining"
+  ],
+  "width_m": 2.2,
+  "depth_m": 1.05,
+  "height_m": 0.75,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.9,
+   "back": 0.9,
+   "left": 0.6,
+   "right": 0.6
+  },
+  "parts": {
+   "top": [
+    "MAT-WOD-WAL-066",
+    "MAT-STN-WHT-021",
+    "MAT-STN-BLK-016",
+    "MAT-WOD-SMK-068"
+   ],
+   "base": [
+    "MAT-PNT-BLK-001",
+    "MAT-PNT-WHT-001",
+    "MAT-WOD-WAL-066"
+   ]
+  },
+  "default_materials": {
+   "top": "MAT-WOD-WAL-066",
+   "base": "MAT-PNT-BLK-001"
+  },
+  "price_tier": "luxury",
+  "price_sar": 9400,
+  "price_estimated": true,
+  "spec_en": "Eight-seat dining table: racetrack top in walnut over two elliptical tapered pedestals in black lacquer, (size to follow).",
+  "spec_ar": "ترابيزة سفرة 8 أفراد: سطح بيضاوي جوز على قاعدتين بيضاويتين مسلوبتين لاكيه أسود، (size to follow).",
+  "source": "Procedural (this library, tools/procedural/modern_b32.py, table_oval_pedestal)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/furniture/DTB/DTB-OVP-MDR-220/DTB-OVP-MDR-220.blend",
+   "glb": "library/furniture/DTB/DTB-OVP-MDR-220/DTB-OVP-MDR-220.glb",
+   "web_glb": "library/furniture/DTB/DTB-OVP-MDR-220/DTB-OVP-MDR-220_web.glb",
+   "plan_svg": "library/furniture/DTB/DTB-OVP-MDR-220/DTB-OVP-MDR-220_plan.svg",
+   "ifc": "library/furniture/DTB/DTB-OVP-MDR-220/DTB-OVP-MDR-220.ifc",
+   "thumb": "library/furniture/DTB/DTB-OVP-MDR-220/DTB-OVP-MDR-220_thumb.png",
+   "textures": "library/furniture/DTB/DTB-OVP-MDR-220/textures/"
+  },
+  "web_glb_bytes": 620224,
+  "tris_full": 3468,
+  "tris_web": 3468,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "New modern design; reads correctly in the studio thumbnail.",
+  "status": "approved",
+  "finish": {
+   "top": {
+    "material": "MAT-WOD-WAL-066",
+    "type": "wood",
+    "name_en": "Walnut, satin lacquer",
+    "name_ar": "خشب الجوز بورنيش ساتان",
+    "colour_hex": "#593413",
+    "colour_family": "brown",
+    "colour_ar": "بني",
+    "colour_source": "from the material"
+   },
+   "base": {
+    "material": "MAT-PNT-BLK-001",
+    "type": "metal",
+    "name_en": "Black matt powder coat",
+    "name_ar": "طلاء بودرة أسود مطفي",
+    "colour_hex": "#1e1e20",
+    "colour_family": "black",
+    "colour_ar": "أسود",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "brown",
+   "black"
+  ],
+  "colour_options": [
+   "brown",
+   "white",
+   "black"
+  ],
+  "material_types": [
+   "wood",
+   "metal"
+  ],
+  "site_styles": {
+   "core": [
+    "mid_century",
+    "modern"
+   ],
+   "works": [
+    "de_stijl",
+    "hotel_luxe",
+    "dark_academia",
+    "art_nouveau",
+    "quiet_luxury",
+    "arab_contemporary"
+   ]
+  }
+ },
+ {
+  "code": "DTB-TRV-MDR-220",
+  "type": "dining_table",
+  "section": "furniture",
+  "form_family": "MOD",
+  "name_en": "Dining table on V steel trestles",
+  "name_ar": "ترابيزة سفرة على حوامل V حديد",
+  "styles": [
+   "modern"
+  ],
+  "rooms": [
+   "dining"
+  ],
+  "width_m": 2.2,
+  "depth_m": 0.95,
+  "height_m": 0.753,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.9,
+   "back": 0.9,
+   "left": 0.6,
+   "right": 0.6
+  },
+  "parts": {
+   "top": [
+    "MAT-PNT-BLK-001",
+    "MAT-WOD-WAL-066",
+    "MAT-WOD-SMK-068",
+    "MAT-CON-GRY-001"
+   ],
+   "metal": [
+    "MAT-MET-MBK-001",
+    "MAT-MET-SST-001"
+   ]
+  },
+  "default_materials": {
+   "top": "MAT-PNT-BLK-001",
+   "metal": "MAT-MET-MBK-001"
+  },
+  "price_tier": "luxury",
+  "price_sar": 8200,
+  "price_estimated": true,
+  "spec_en": "Eight-seat dining table: 5 cm solid oak top, black-stained, on two V-shaped black steel trestles tied by a slim rail, (size to follow).",
+  "spec_ar": "ترابيزة سفرة 8 أفراد: سطح بلوط مصمت 5 سم مصبوغ أسود، على حاملين حديد أسود على شكل V مربوطين بعارضة رفيعة، (size to follow).",
+  "source": "Procedural (this library, tools/procedural/modern_b32.py, table_trestle_v)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/furniture/DTB/DTB-TRV-MDR-220/DTB-TRV-MDR-220.blend",
+   "glb": "library/furniture/DTB/DTB-TRV-MDR-220/DTB-TRV-MDR-220.glb",
+   "web_glb": "library/furniture/DTB/DTB-TRV-MDR-220/DTB-TRV-MDR-220_web.glb",
+   "plan_svg": "library/furniture/DTB/DTB-TRV-MDR-220/DTB-TRV-MDR-220_plan.svg",
+   "ifc": "library/furniture/DTB/DTB-TRV-MDR-220/DTB-TRV-MDR-220.ifc",
+   "thumb": "library/furniture/DTB/DTB-TRV-MDR-220/DTB-TRV-MDR-220_thumb.png",
+   "textures": "library/furniture/DTB/DTB-TRV-MDR-220/textures/"
+  },
+  "web_glb_bytes": 487940,
+  "tris_full": 864,
+  "tris_web": 864,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "New modern design; reads correctly in the studio thumbnail.",
+  "status": "approved",
+  "finish": {
+   "top": {
+    "material": "MAT-PNT-BLK-001",
+    "type": "metal",
+    "name_en": "Black matt powder coat",
+    "name_ar": "طلاء بودرة أسود مطفي",
+    "colour_hex": "#1e1e20",
+    "colour_family": "black",
+    "colour_ar": "أسود",
+    "colour_source": "from the material"
+   },
+   "metal": {
+    "material": "MAT-MET-MBK-001",
+    "type": "metal",
+    "name_en": "Matte black (fittings finish)",
+    "name_ar": "أسود مطفي (تشطيب الخلاطات والإكسسوارات)",
+    "colour_hex": "#1d1d1d",
+    "colour_family": "black",
+    "colour_ar": "أسود",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "black"
+  ],
+  "colour_options": [
+   "black",
+   "brown",
+   "grey",
+   "silver"
+  ],
+  "material_types": [
+   "metal"
+  ],
+  "site_styles": {
+   "core": [
+    "modern"
+   ],
+   "works": [
+    "bauhaus",
+    "de_stijl",
+    "minimalist",
+    "industrial",
+    "loft"
+   ]
+  }
+ },
+ {
+  "code": "SBD-FLS-MDR-220",
+  "type": "sideboard",
+  "section": "furniture",
+  "form_family": "MOD",
+  "name_en": "Long low sideboard, routed doors, steel base",
+  "name_ar": "بوفيه طويل واطي، أبواب بمسكات محفورة، قاعدة حديد",
+  "styles": [
+   "modern"
+  ],
+  "rooms": [
+   "dining",
+   "living",
+   "majlis"
+  ],
+  "width_m": 2.2,
+  "depth_m": 0.45,
+  "height_m": 0.7,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.6,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "body": [
+    "MAT-PNT-GRG-001",
+    "MAT-PNT-WHT-001",
+    "MAT-PNT-CHR-001",
+    "MAT-WOD-WAL-066"
+   ],
+   "door": [
+    "MAT-PNT-GRG-001",
+    "MAT-PNT-WHT-001",
+    "MAT-PNT-CHR-001",
+    "MAT-WOD-WAL-066"
+   ],
+   "legs": [
+    "MAT-MET-MBK-001",
+    "MAT-MET-BRS-007"
+   ]
+  },
+  "default_materials": {
+   "body": "MAT-PNT-GRG-001",
+   "door": "MAT-PNT-GRG-001",
+   "legs": "MAT-MET-MBK-001"
+  },
+  "price_tier": "premium",
+  "price_sar": 6200,
+  "price_estimated": true,
+  "spec_en": "Long low sideboard: four flush doors with routed top-edge grooves in greige lacquer, adjustable shelves, on a slim black steel base frame, (size to follow).",
+  "spec_ar": "بوفيه طويل واطي: 4 أبواب بمسكات محفورة على الحرف اللي فوق لاكيه جريج، أرفف بتتظبط، على شاسيه حديد أسود رفيع، (size to follow).",
+  "source": "Procedural (this library, tools/procedural/modern_b32.py, sideboard_flush_long)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/furniture/SBD/SBD-FLS-MDR-220/SBD-FLS-MDR-220.blend",
+   "glb": "library/furniture/SBD/SBD-FLS-MDR-220/SBD-FLS-MDR-220.glb",
+   "web_glb": "library/furniture/SBD/SBD-FLS-MDR-220/SBD-FLS-MDR-220_web.glb",
+   "plan_svg": "library/furniture/SBD/SBD-FLS-MDR-220/SBD-FLS-MDR-220_plan.svg",
+   "ifc": "library/furniture/SBD/SBD-FLS-MDR-220/SBD-FLS-MDR-220.ifc",
+   "thumb": "library/furniture/SBD/SBD-FLS-MDR-220/SBD-FLS-MDR-220_thumb.png",
+   "textures": "library/furniture/SBD/SBD-FLS-MDR-220/textures/"
+  },
+  "web_glb_bytes": 553344,
+  "tris_full": 1144,
+  "tris_web": 1144,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "New modern design; reads correctly in the studio thumbnail.",
+  "status": "approved",
+  "finish": {
+   "body": {
+    "material": "MAT-PNT-GRG-001",
+    "type": "paint",
+    "name_en": "Greige satin lacquer",
+    "name_ar": "طلاء لاكيه بيج رمادي (جريج) نصف لامع",
+    "colour_hex": "#c4beb2",
+    "colour_family": "beige",
+    "colour_ar": "بيج",
+    "colour_source": "from the material"
+   },
+   "door": {
+    "material": "MAT-PNT-GRG-001",
+    "type": "paint",
+    "name_en": "Greige satin lacquer",
+    "name_ar": "طلاء لاكيه بيج رمادي (جريج) نصف لامع",
+    "colour_hex": "#c4beb2",
+    "colour_family": "beige",
+    "colour_ar": "بيج",
+    "colour_source": "from the material"
+   },
+   "legs": {
+    "material": "MAT-MET-MBK-001",
+    "type": "metal",
+    "name_en": "Matte black (fittings finish)",
+    "name_ar": "أسود مطفي (تشطيب الخلاطات والإكسسوارات)",
+    "colour_hex": "#1d1d1d",
+    "colour_family": "black",
+    "colour_ar": "أسود",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "beige",
+   "black"
+  ],
+  "colour_options": [
+   "beige",
+   "white",
+   "black",
+   "brown",
+   "gold"
+  ],
+  "material_types": [
+   "paint",
+   "metal"
+  ],
+  "site_styles": {
+   "core": [
+    "modern"
+   ],
+   "works": [
+    "minimalist",
+    "bauhaus",
+    "industrial",
+    "loft"
+   ]
+  }
+ },
+ {
+  "code": "SBD-TMB-MDR-180",
+  "type": "sideboard",
+  "section": "furniture",
+  "form_family": "MOD",
+  "name_en": "Tambour sideboard, black reeds",
+  "name_ar": "بوفيه تامبور، أضلاع سودا",
+  "styles": [
+   "modern"
+  ],
+  "rooms": [
+   "dining",
+   "living",
+   "majlis"
+  ],
+  "width_m": 1.8,
+  "depth_m": 0.46,
+  "height_m": 0.76,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.6,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "body": [
+    "MAT-WOD-WAL-066",
+    "MAT-PNT-BLK-001",
+    "MAT-PNT-WHT-001"
+   ],
+   "door": [
+    "MAT-PNT-BLK-001",
+    "MAT-WOD-WAL-066",
+    "MAT-PNT-WHT-001"
+   ],
+   "legs": [
+    "MAT-PNT-BLK-001"
+   ]
+  },
+  "default_materials": {
+   "body": "MAT-WOD-WAL-066",
+   "door": "MAT-PNT-BLK-001",
+   "legs": "MAT-PNT-BLK-001"
+  },
+  "price_tier": "luxury",
+  "price_sar": 7400,
+  "price_estimated": true,
+  "spec_en": "Sideboard: two sliding tambour fronts of half-round reeds in black-stained oak that meet at the centre, walnut top, recessed plinth, (size to follow).",
+  "spec_ar": "بوفيه: واجهتين تامبور بتتزحلق من أضلاع نص دايرة بلوط مصبوغ أسود بيتقابلوا في النص، سطح جوز، قاعدة داخلة، (size to follow).",
+  "source": "Procedural (this library, tools/procedural/modern_b32.py, sideboard_tambour)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/furniture/SBD/SBD-TMB-MDR-180/SBD-TMB-MDR-180.blend",
+   "glb": "library/furniture/SBD/SBD-TMB-MDR-180/SBD-TMB-MDR-180.glb",
+   "web_glb": "library/furniture/SBD/SBD-TMB-MDR-180/SBD-TMB-MDR-180_web.glb",
+   "plan_svg": "library/furniture/SBD/SBD-TMB-MDR-180/SBD-TMB-MDR-180_plan.svg",
+   "ifc": "library/furniture/SBD/SBD-TMB-MDR-180/SBD-TMB-MDR-180.ifc",
+   "thumb": "library/furniture/SBD/SBD-TMB-MDR-180/SBD-TMB-MDR-180_thumb.png",
+   "textures": "library/furniture/SBD/SBD-TMB-MDR-180/textures/"
+  },
+  "web_glb_bytes": 691656,
+  "tris_full": 4284,
+  "tris_web": 4284,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "New modern design; reads correctly in the studio thumbnail.",
+  "status": "approved",
+  "finish": {
+   "body": {
+    "material": "MAT-WOD-WAL-066",
+    "type": "wood",
+    "name_en": "Walnut, satin lacquer",
+    "name_ar": "خشب الجوز بورنيش ساتان",
+    "colour_hex": "#593413",
+    "colour_family": "brown",
+    "colour_ar": "بني",
+    "colour_source": "from the material"
+   },
+   "door": {
+    "material": "MAT-PNT-BLK-001",
+    "type": "metal",
+    "name_en": "Black matt powder coat",
+    "name_ar": "طلاء بودرة أسود مطفي",
+    "colour_hex": "#1e1e20",
+    "colour_family": "black",
+    "colour_ar": "أسود",
+    "colour_source": "from the material"
+   },
+   "legs": {
+    "material": "MAT-PNT-BLK-001",
+    "type": "metal",
+    "name_en": "Black matt powder coat",
+    "name_ar": "طلاء بودرة أسود مطفي",
+    "colour_hex": "#1e1e20",
+    "colour_family": "black",
+    "colour_ar": "أسود",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "brown",
+   "black"
+  ],
+  "colour_options": [
+   "brown",
+   "black",
+   "white"
+  ],
+  "material_types": [
+   "wood",
+   "metal"
+  ],
+  "site_styles": {
+   "core": [
+    "mid_century",
+    "modern"
+   ],
+   "works": [
+    "de_stijl",
+    "hotel_luxe",
+    "dark_academia",
+    "quiet_luxury",
+    "art_nouveau",
+    "arab_contemporary"
+   ]
+  }
+ },
+ {
+  "code": "SBD-BAY-MDR-180",
+  "type": "sideboard",
+  "section": "furniture",
+  "form_family": "MOD",
+  "name_en": "Sideboard with a lined open bay, white and terracotta",
+  "name_ar": "بوفيه بخانة مفتوحة مبطنة، أبيض وطوبي",
+  "styles": [
+   "modern"
+  ],
+  "rooms": [
+   "dining",
+   "living",
+   "majlis"
+  ],
+  "width_m": 1.8,
+  "depth_m": 0.46,
+  "height_m": 0.722,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.6,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "body": [
+    "MAT-PNT-WHT-001",
+    "MAT-PNT-BLK-001",
+    "MAT-PNT-GRG-001"
+   ],
+   "door": [
+    "MAT-PNT-WHT-001",
+    "MAT-PNT-BLK-001",
+    "MAT-PNT-GRG-001"
+   ],
+   "accent": [
+    "MAT-PNT-TER-001",
+    "MAT-PNT-CHR-001",
+    "MAT-WOD-WAL-066"
+   ],
+   "legs": [
+    "MAT-WOD-WAL-066",
+    "MAT-PNT-BLK-001"
+   ]
+  },
+  "default_materials": {
+   "body": "MAT-PNT-WHT-001",
+   "door": "MAT-PNT-WHT-001",
+   "accent": "MAT-PNT-TER-001",
+   "legs": "MAT-WOD-WAL-066"
+  },
+  "price_tier": "premium",
+  "price_sar": 5600,
+  "price_estimated": true,
+  "spec_en": "Sideboard: white lacquered box with one off-centre open bay lined in a contrast colour and three flush routed doors, on slim tapered walnut legs, (size to follow).",
+  "spec_ar": "بوفيه: صندوق لاكيه أبيض بخانة مفتوحة مش في النص مبطنة بلون مختلف و3 أبواب بمسكات محفورة، على رجول جوز رفيعة مسلوبة، (size to follow).",
+  "source": "Procedural (this library, tools/procedural/modern_b32.py, sideboard_open_box)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/furniture/SBD/SBD-BAY-MDR-180/SBD-BAY-MDR-180.blend",
+   "glb": "library/furniture/SBD/SBD-BAY-MDR-180/SBD-BAY-MDR-180.glb",
+   "web_glb": "library/furniture/SBD/SBD-BAY-MDR-180/SBD-BAY-MDR-180_web.glb",
+   "plan_svg": "library/furniture/SBD/SBD-BAY-MDR-180/SBD-BAY-MDR-180_plan.svg",
+   "ifc": "library/furniture/SBD/SBD-BAY-MDR-180/SBD-BAY-MDR-180.ifc",
+   "thumb": "library/furniture/SBD/SBD-BAY-MDR-180/SBD-BAY-MDR-180_thumb.png",
+   "textures": "library/furniture/SBD/SBD-BAY-MDR-180/textures/"
+  },
+  "web_glb_bytes": 822684,
+  "tris_full": 1452,
+  "tris_web": 1452,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "New modern design; reads correctly in the studio thumbnail.",
+  "status": "approved",
+  "finish": {
+   "body": {
+    "material": "MAT-PNT-WHT-001",
+    "type": "paint",
+    "name_en": "White satin lacquer",
+    "name_ar": "طلاء لاكيه أبيض نصف لامع",
+    "colour_hex": "#ece9e2",
+    "colour_family": "white",
+    "colour_ar": "أبيض",
+    "colour_source": "from the material"
+   },
+   "door": {
+    "material": "MAT-PNT-WHT-001",
+    "type": "paint",
+    "name_en": "White satin lacquer",
+    "name_ar": "طلاء لاكيه أبيض نصف لامع",
+    "colour_hex": "#ece9e2",
+    "colour_family": "white",
+    "colour_ar": "أبيض",
+    "colour_source": "from the material"
+   },
+   "accent": {
+    "material": "MAT-PNT-TER-001",
+    "type": "paint",
+    "name_en": "Terracotta chalky paint",
+    "name_ar": "طلاء طيني (تيراكوتا) طباشيري نصف لامع",
+    "colour_hex": "#b16146",
+    "colour_family": "orange",
+    "colour_ar": "برتقالي / تراكوتا",
+    "colour_source": "from the material"
+   },
+   "legs": {
+    "material": "MAT-WOD-WAL-066",
+    "type": "wood",
+    "name_en": "Walnut, satin lacquer",
+    "name_ar": "خشب الجوز بورنيش ساتان",
+    "colour_hex": "#593413",
+    "colour_family": "brown",
+    "colour_ar": "بني",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "white",
+   "orange",
+   "brown"
+  ],
+  "colour_options": [
+   "white",
+   "black",
+   "beige",
+   "orange",
+   "brown"
+  ],
+  "material_types": [
+   "paint",
+   "wood"
+  ],
+  "site_styles": {
+   "core": [
+    "mid_century",
+    "modern"
+   ],
+   "works": [
+    "minimalist",
+    "hotel_luxe",
+    "mediterranean",
+    "hacienda",
+    "art_nouveau",
+    "arab_contemporary",
+    "warm_minimalism",
+    "gulf_modern",
+    "tuscan"
+   ]
+  }
+ },
+ {
+  "code": "TVU-FLT-MDR-240",
+  "type": "tv_unit",
+  "section": "furniture",
+  "form_family": "MOD",
+  "name_en": "Wall-hung TV unit with flaps, white",
+  "name_ar": "وحدة تلفزيون معلقة بأبواب قلابة، أبيض",
+  "styles": [
+   "modern"
+  ],
+  "rooms": [
+   "living",
+   "master_bedroom"
+  ],
+  "width_m": 2.4,
+  "depth_m": 0.419,
+  "height_m": 0.36,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.5,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "body": [
+    "MAT-PNT-WHT-001",
+    "MAT-PNT-BLK-001",
+    "MAT-PNT-GRG-001",
+    "MAT-WOD-WAL-066"
+   ],
+   "door": [
+    "MAT-PNT-WHT-001",
+    "MAT-PNT-BLK-001",
+    "MAT-PNT-GRG-001",
+    "MAT-WOD-WAL-066"
+   ]
+  },
+  "default_materials": {
+   "body": "MAT-PNT-WHT-001",
+   "door": "MAT-PNT-WHT-001"
+  },
+  "price_tier": "premium",
+  "price_sar": 4200,
+  "price_estimated": true,
+  "spec_en": "Wall-hung TV unit: a long low white-lacquered box with two drop-down flaps with recessed pulls and an open centre slot; fixed to the wall about 20 cm off the floor, (size to follow).",
+  "spec_ar": "وحدة تلفزيون معلقة: صندوق طويل واطي لاكيه أبيض ببابين قلابين بمسكات محفورة وخانة مفتوحة في النص؛ بيتثبت في الحيطة على ارتفاع حوالي 20 سم من الأرض، (size to follow).",
+  "source": "Procedural (this library, tools/procedural/modern_b32.py, tv_low_float)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/furniture/TVU/TVU-FLT-MDR-240/TVU-FLT-MDR-240.blend",
+   "glb": "library/furniture/TVU/TVU-FLT-MDR-240/TVU-FLT-MDR-240.glb",
+   "web_glb": "library/furniture/TVU/TVU-FLT-MDR-240/TVU-FLT-MDR-240_web.glb",
+   "plan_svg": "library/furniture/TVU/TVU-FLT-MDR-240/TVU-FLT-MDR-240_plan.svg",
+   "ifc": "library/furniture/TVU/TVU-FLT-MDR-240/TVU-FLT-MDR-240.ifc",
+   "thumb": "library/furniture/TVU/TVU-FLT-MDR-240/TVU-FLT-MDR-240_thumb.png",
+   "textures": "library/furniture/TVU/TVU-FLT-MDR-240/textures/"
+  },
+  "web_glb_bytes": 274760,
+  "tris_full": 372,
+  "tris_web": 372,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "New modern design; reads correctly in the studio thumbnail.",
+  "status": "approved",
+  "finish": {
+   "body": {
+    "material": "MAT-PNT-WHT-001",
+    "type": "paint",
+    "name_en": "White satin lacquer",
+    "name_ar": "طلاء لاكيه أبيض نصف لامع",
+    "colour_hex": "#ece9e2",
+    "colour_family": "white",
+    "colour_ar": "أبيض",
+    "colour_source": "from the material"
+   },
+   "door": {
+    "material": "MAT-PNT-WHT-001",
+    "type": "paint",
+    "name_en": "White satin lacquer",
+    "name_ar": "طلاء لاكيه أبيض نصف لامع",
+    "colour_hex": "#ece9e2",
+    "colour_family": "white",
+    "colour_ar": "أبيض",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "white"
+  ],
+  "colour_options": [
+   "white",
+   "black",
+   "beige",
+   "brown"
+  ],
+  "material_types": [
+   "paint"
+  ],
+  "site_styles": {
+   "core": [
+    "modern"
+   ],
+   "works": []
+  }
+ },
+ {
+  "code": "TVU-STN-MDR-220",
+  "type": "tv_unit",
+  "section": "furniture",
+  "form_family": "MOD",
+  "name_en": "TV unit with a stone top, charcoal drawers",
+  "name_ar": "وحدة تلفزيون بسطح حجر، أدراج فحمي",
+  "styles": [
+   "modern"
+  ],
+  "rooms": [
+   "living"
+  ],
+  "width_m": 2.2,
+  "depth_m": 0.46,
+  "height_m": 0.48,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.5,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "body": [
+    "MAT-PNT-CHR-001",
+    "MAT-PNT-WHT-001",
+    "MAT-PNT-BLK-001"
+   ],
+   "drawer": [
+    "MAT-PNT-CHR-001",
+    "MAT-PNT-WHT-001",
+    "MAT-WOD-WAL-066"
+   ],
+   "top": [
+    "MAT-STN-WHT-021",
+    "MAT-STN-BLK-016",
+    "MAT-CON-GRY-001"
+   ]
+  },
+  "default_materials": {
+   "body": "MAT-PNT-CHR-001",
+   "drawer": "MAT-PNT-CHR-001",
+   "top": "MAT-STN-WHT-021"
+  },
+  "price_tier": "premium",
+  "price_sar": 6100,
+  "price_estimated": true,
+  "spec_en": "TV unit: charcoal-lacquered case of three routed drawers and an open bay on a recessed plinth, under a full-length 4 cm marble-look sintered-stone top, (size to follow).",
+  "spec_ar": "وحدة تلفزيون: جسم لاكيه فحمي بـ3 أدراج بمسكات محفورة وخانة مفتوحة على قاعدة داخلة، تحت سطح حجر ملبد شكل الرخام 4 سم بطول الوحدة، (size to follow).",
+  "source": "Procedural (this library, tools/procedural/modern_b32.py, tv_plinth_stone)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/furniture/TVU/TVU-STN-MDR-220/TVU-STN-MDR-220.blend",
+   "glb": "library/furniture/TVU/TVU-STN-MDR-220/TVU-STN-MDR-220.glb",
+   "web_glb": "library/furniture/TVU/TVU-STN-MDR-220/TVU-STN-MDR-220_web.glb",
+   "plan_svg": "library/furniture/TVU/TVU-STN-MDR-220/TVU-STN-MDR-220_plan.svg",
+   "ifc": "library/furniture/TVU/TVU-STN-MDR-220/TVU-STN-MDR-220.ifc",
+   "thumb": "library/furniture/TVU/TVU-STN-MDR-220/TVU-STN-MDR-220_thumb.png",
+   "textures": "library/furniture/TVU/TVU-STN-MDR-220/textures/"
+  },
+  "web_glb_bytes": 385176,
+  "tris_full": 712,
+  "tris_web": 712,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "New modern design; reads correctly in the studio thumbnail.",
+  "status": "approved",
+  "finish": {
+   "body": {
+    "material": "MAT-PNT-CHR-001",
+    "type": "paint",
+    "name_en": "Charcoal matt lacquer",
+    "name_ar": "طلاء لاكيه فحمي مطفي",
+    "colour_hex": "#39393b",
+    "colour_family": "black",
+    "colour_ar": "أسود",
+    "colour_source": "from the material"
+   },
+   "drawer": {
+    "material": "MAT-PNT-CHR-001",
+    "type": "paint",
+    "name_en": "Charcoal matt lacquer",
+    "name_ar": "طلاء لاكيه فحمي مطفي",
+    "colour_hex": "#39393b",
+    "colour_family": "black",
+    "colour_ar": "أسود",
+    "colour_source": "from the material"
+   },
+   "top": {
+    "material": "MAT-STN-WHT-021",
+    "type": "stone",
+    "name_en": "White marble, polished",
+    "name_ar": "رخام أبيض مصقول",
+    "colour_hex": "#f4f2f0",
+    "colour_family": "white",
+    "colour_ar": "أبيض",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "black",
+   "white"
+  ],
+  "colour_options": [
+   "black",
+   "white",
+   "brown",
+   "grey"
+  ],
+  "material_types": [
+   "paint",
+   "stone"
+  ],
+  "site_styles": {
+   "core": [
+    "modern"
+   ],
+   "works": [
+    "monochrome",
+    "moody_modern",
+    "brutalist"
+   ]
+  }
+ },
+ {
+  "code": "TVU-FRM-MDR-200",
+  "type": "tv_unit",
+  "section": "furniture",
+  "form_family": "MOD",
+  "name_en": "Steel frame TV unit with a walnut box",
+  "name_ar": "وحدة تلفزيون فريم حديد بصندوق جوز",
+  "styles": [
+   "modern"
+  ],
+  "rooms": [
+   "living",
+   "home_office"
+  ],
+  "width_m": 2.0,
+  "depth_m": 0.42,
+  "height_m": 0.55,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.5,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "metal": [
+    "MAT-MET-MBK-001",
+    "MAT-MET-BRS-007"
+   ],
+   "wood": [
+    "MAT-WOD-WAL-066",
+    "MAT-WOD-SMK-068",
+    "MAT-PNT-WHT-001"
+   ],
+   "door": [
+    "MAT-WOD-WAL-066",
+    "MAT-WOD-SMK-068",
+    "MAT-PNT-WHT-001"
+   ]
+  },
+  "default_materials": {
+   "metal": "MAT-MET-MBK-001",
+   "wood": "MAT-WOD-WAL-066",
+   "door": "MAT-WOD-WAL-066"
+  },
+  "price_tier": "premium",
+  "price_sar": 3900,
+  "price_estimated": true,
+  "spec_en": "TV unit: open black steel frame with a walnut top and a long walnut box of two routed flap doors on the bottom rail, (size to follow).",
+  "spec_ar": "وحدة تلفزيون: فريم حديد أسود مفتوح بسطح جوز وصندوق جوز طويل ببابين قلابين بمسكات محفورة على العارضة اللي تحت، (size to follow).",
+  "source": "Procedural (this library, tools/procedural/modern_b32.py, tv_wall_frame)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/furniture/TVU/TVU-FRM-MDR-200/TVU-FRM-MDR-200.blend",
+   "glb": "library/furniture/TVU/TVU-FRM-MDR-200/TVU-FRM-MDR-200.glb",
+   "web_glb": "library/furniture/TVU/TVU-FRM-MDR-200/TVU-FRM-MDR-200_web.glb",
+   "plan_svg": "library/furniture/TVU/TVU-FRM-MDR-200/TVU-FRM-MDR-200_plan.svg",
+   "ifc": "library/furniture/TVU/TVU-FRM-MDR-200/TVU-FRM-MDR-200.ifc",
+   "thumb": "library/furniture/TVU/TVU-FRM-MDR-200/TVU-FRM-MDR-200_thumb.png",
+   "textures": "library/furniture/TVU/TVU-FRM-MDR-200/textures/"
+  },
+  "web_glb_bytes": 622392,
+  "tris_full": 1760,
+  "tris_web": 1760,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "New modern design; reads correctly in the studio thumbnail.",
+  "status": "approved",
+  "finish": {
+   "metal": {
+    "material": "MAT-MET-MBK-001",
+    "type": "metal",
+    "name_en": "Matte black (fittings finish)",
+    "name_ar": "أسود مطفي (تشطيب الخلاطات والإكسسوارات)",
+    "colour_hex": "#1d1d1d",
+    "colour_family": "black",
+    "colour_ar": "أسود",
+    "colour_source": "from the material"
+   },
+   "wood": {
+    "material": "MAT-WOD-WAL-066",
+    "type": "wood",
+    "name_en": "Walnut, satin lacquer",
+    "name_ar": "خشب الجوز بورنيش ساتان",
+    "colour_hex": "#593413",
+    "colour_family": "brown",
+    "colour_ar": "بني",
+    "colour_source": "from the material"
+   },
+   "door": {
+    "material": "MAT-WOD-WAL-066",
+    "type": "wood",
+    "name_en": "Walnut, satin lacquer",
+    "name_ar": "خشب الجوز بورنيش ساتان",
+    "colour_hex": "#593413",
+    "colour_family": "brown",
+    "colour_ar": "بني",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "black",
+   "brown"
+  ],
+  "colour_options": [
+   "black",
+   "gold",
+   "brown",
+   "white"
+  ],
+  "material_types": [
+   "metal",
+   "wood"
+  ],
+  "site_styles": {
+   "core": [
+    "mid_century",
+    "modern"
+   ],
+   "works": [
+    "hotel_luxe",
+    "bauhaus",
+    "dark_academia",
+    "loft",
+    "quiet_luxury",
+    "industrial",
+    "arab_contemporary",
+    "art_nouveau",
+    "gulf_modern"
+   ]
+  }
+ },
+ {
+  "code": "WRD-FRM-MDR-160",
+  "type": "wardrobe",
+  "section": "furniture",
+  "form_family": "MOD",
+  "name_en": "Two-door wardrobe with thin frame doors, greige",
+  "name_ar": "دولاب ضلفتين بأبواب برواز رفيع، جريج",
+  "styles": [
+   "modern"
+  ],
+  "rooms": [
+   "master_bedroom"
+  ],
+  "width_m": 1.6,
+  "depth_m": 0.63,
+  "height_m": 2.4,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.9,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "body": [
+    "MAT-PNT-GRG-001",
+    "MAT-PNT-WHT-001",
+    "MAT-PNT-CHR-001"
+   ],
+   "door": [
+    "MAT-PNT-GRG-001",
+    "MAT-PNT-WHT-001",
+    "MAT-PNT-CHR-001",
+    "MAT-WOD-WAL-066"
+   ],
+   "handle": [
+    "MAT-MET-MBK-001",
+    "MAT-MET-BRS-007",
+    "MAT-MET-CHR-001"
+   ]
+  },
+  "default_materials": {
+   "body": "MAT-PNT-GRG-001",
+   "door": "MAT-PNT-GRG-001",
+   "handle": "MAT-MET-MBK-001"
+  },
+  "price_tier": "premium",
+  "price_sar": 6800,
+  "price_estimated": true,
+  "spec_en": "Wardrobe: two tall doors each a slim frame round a recessed panel, greige lacquer, full-height black bar pulls, hanging rail and shelf, on a recessed plinth, (size to follow).",
+  "spec_ar": "دولاب: ضلفتين عاليين كل ضلفة برواز رفيع حوالين لوح داخل، لاكيه جريج، مسكات بار سودا طويلة، شماعة ورف، على قاعدة داخلة، (size to follow).",
+  "source": "Procedural (this library, tools/procedural/modern_b32.py, wardrobe_frame_door)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/furniture/WRD/WRD-FRM-MDR-160/WRD-FRM-MDR-160.blend",
+   "glb": "library/furniture/WRD/WRD-FRM-MDR-160/WRD-FRM-MDR-160.glb",
+   "web_glb": "library/furniture/WRD/WRD-FRM-MDR-160/WRD-FRM-MDR-160_web.glb",
+   "plan_svg": "library/furniture/WRD/WRD-FRM-MDR-160/WRD-FRM-MDR-160_plan.svg",
+   "ifc": "library/furniture/WRD/WRD-FRM-MDR-160/WRD-FRM-MDR-160.ifc",
+   "thumb": "library/furniture/WRD/WRD-FRM-MDR-160/WRD-FRM-MDR-160_thumb.png",
+   "textures": "library/furniture/WRD/WRD-FRM-MDR-160/textures/"
+  },
+  "web_glb_bytes": 533276,
+  "tris_full": 680,
+  "tris_web": 680,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "New modern design; reads correctly in the studio thumbnail.",
+  "status": "approved",
+  "finish": {
+   "body": {
+    "material": "MAT-PNT-GRG-001",
+    "type": "paint",
+    "name_en": "Greige satin lacquer",
+    "name_ar": "طلاء لاكيه بيج رمادي (جريج) نصف لامع",
+    "colour_hex": "#c4beb2",
+    "colour_family": "beige",
+    "colour_ar": "بيج",
+    "colour_source": "from the material"
+   },
+   "door": {
+    "material": "MAT-PNT-GRG-001",
+    "type": "paint",
+    "name_en": "Greige satin lacquer",
+    "name_ar": "طلاء لاكيه بيج رمادي (جريج) نصف لامع",
+    "colour_hex": "#c4beb2",
+    "colour_family": "beige",
+    "colour_ar": "بيج",
+    "colour_source": "from the material"
+   },
+   "handle": {
+    "material": "MAT-MET-MBK-001",
+    "type": "metal",
+    "name_en": "Matte black (fittings finish)",
+    "name_ar": "أسود مطفي (تشطيب الخلاطات والإكسسوارات)",
+    "colour_hex": "#1d1d1d",
+    "colour_family": "black",
+    "colour_ar": "أسود",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "beige",
+   "black"
+  ],
+  "colour_options": [
+   "beige",
+   "white",
+   "black",
+   "brown",
+   "gold",
+   "silver"
+  ],
+  "material_types": [
+   "paint",
+   "metal"
+  ],
+  "site_styles": {
+   "core": [
+    "modern"
+   ],
+   "works": [
+    "minimalist"
+   ]
+  }
+ },
+ {
+  "code": "WRD-OPN-MDR-200",
+  "type": "wardrobe",
+  "section": "furniture",
+  "form_family": "MOD",
+  "name_en": "Wardrobe with open hanging section, white and walnut",
+  "name_ar": "دولاب بقسم شماعة مفتوح، أبيض وجوز",
+  "styles": [
+   "modern"
+  ],
+  "rooms": [
+   "master_bedroom"
+  ],
+  "width_m": 2.0,
+  "depth_m": 0.627,
+  "height_m": 2.3,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.9,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "body": [
+    "MAT-PNT-WHT-001",
+    "MAT-PNT-GRG-001",
+    "MAT-PNT-CHR-001"
+   ],
+   "door": [
+    "MAT-PNT-WHT-001",
+    "MAT-PNT-GRG-001",
+    "MAT-PNT-CHR-001"
+   ],
+   "drawer": [
+    "MAT-WOD-WAL-066",
+    "MAT-WOD-SMK-068",
+    "MAT-PNT-WHT-001"
+   ],
+   "metal": [
+    "MAT-MET-MBK-001",
+    "MAT-MET-BRS-007"
+   ]
+  },
+  "default_materials": {
+   "body": "MAT-PNT-WHT-001",
+   "door": "MAT-PNT-WHT-001",
+   "drawer": "MAT-WOD-WAL-066",
+   "metal": "MAT-MET-MBK-001"
+  },
+  "price_tier": "luxury",
+  "price_sar": 7900,
+  "price_estimated": true,
+  "spec_en": "Wardrobe system: a closed two-door section beside an open section with hanging rail, shelf and three drawers, white lacquer with walnut drawers, black pulls, (size to follow).",
+  "spec_ar": "دولاب: قسم مقفول بضلفتين جنب قسم مفتوح فيه شماعة ورف و3 أدراج، لاكيه أبيض بأدراج جوز، مسكات سودا، (size to follow).",
+  "source": "Procedural (this library, tools/procedural/modern_b32.py, wardrobe_open_combo)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/furniture/WRD/WRD-OPN-MDR-200/WRD-OPN-MDR-200.blend",
+   "glb": "library/furniture/WRD/WRD-OPN-MDR-200/WRD-OPN-MDR-200.glb",
+   "web_glb": "library/furniture/WRD/WRD-OPN-MDR-200/WRD-OPN-MDR-200_web.glb",
+   "plan_svg": "library/furniture/WRD/WRD-OPN-MDR-200/WRD-OPN-MDR-200_plan.svg",
+   "ifc": "library/furniture/WRD/WRD-OPN-MDR-200/WRD-OPN-MDR-200.ifc",
+   "thumb": "library/furniture/WRD/WRD-OPN-MDR-200/WRD-OPN-MDR-200_thumb.png",
+   "textures": "library/furniture/WRD/WRD-OPN-MDR-200/textures/"
+  },
+  "web_glb_bytes": 861512,
+  "tris_full": 1312,
+  "tris_web": 1312,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "New modern design; reads correctly in the studio thumbnail.",
+  "status": "approved",
+  "finish": {
+   "body": {
+    "material": "MAT-PNT-WHT-001",
+    "type": "paint",
+    "name_en": "White satin lacquer",
+    "name_ar": "طلاء لاكيه أبيض نصف لامع",
+    "colour_hex": "#ece9e2",
+    "colour_family": "white",
+    "colour_ar": "أبيض",
+    "colour_source": "from the material"
+   },
+   "door": {
+    "material": "MAT-PNT-WHT-001",
+    "type": "paint",
+    "name_en": "White satin lacquer",
+    "name_ar": "طلاء لاكيه أبيض نصف لامع",
+    "colour_hex": "#ece9e2",
+    "colour_family": "white",
+    "colour_ar": "أبيض",
+    "colour_source": "from the material"
+   },
+   "drawer": {
+    "material": "MAT-WOD-WAL-066",
+    "type": "wood",
+    "name_en": "Walnut, satin lacquer",
+    "name_ar": "خشب الجوز بورنيش ساتان",
+    "colour_hex": "#593413",
+    "colour_family": "brown",
+    "colour_ar": "بني",
+    "colour_source": "from the material"
+   },
+   "metal": {
+    "material": "MAT-MET-MBK-001",
+    "type": "metal",
+    "name_en": "Matte black (fittings finish)",
+    "name_ar": "أسود مطفي (تشطيب الخلاطات والإكسسوارات)",
+    "colour_hex": "#1d1d1d",
+    "colour_family": "black",
+    "colour_ar": "أسود",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "white",
+   "brown",
+   "black"
+  ],
+  "colour_options": [
+   "white",
+   "beige",
+   "black",
+   "brown",
+   "gold"
+  ],
+  "material_types": [
+   "paint",
+   "wood",
+   "metal"
+  ],
+  "site_styles": {
+   "core": [
+    "modern",
+    "mid_century"
+   ],
+   "works": [
+    "hotel_luxe",
+    "quiet_luxury",
+    "hollywood_regency",
+    "organic_modern",
+    "art_nouveau",
+    "chinoiserie",
+    "arab_contemporary"
+   ]
+  }
+ },
+ {
+  "code": "CNS-CNT-MDR-130",
+  "type": "console",
+  "section": "furniture",
+  "form_family": "MOD",
+  "name_en": "Cantilever console, black and walnut",
+  "name_ar": "كونسول كابولي، أسود وجوز",
+  "styles": [
+   "modern"
+  ],
+  "rooms": [
+   "entrance",
+   "living",
+   "majlis",
+   "dining"
+  ],
+  "width_m": 1.3,
+  "depth_m": 0.36,
+  "height_m": 0.8,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.5,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "body": [
+    "MAT-PNT-BLK-001",
+    "MAT-PNT-WHT-001",
+    "MAT-WOD-WAL-066"
+   ],
+   "drawer": [
+    "MAT-WOD-WAL-066",
+    "MAT-PNT-BLK-001",
+    "MAT-PNT-WHT-001"
+   ]
+  },
+  "default_materials": {
+   "body": "MAT-PNT-BLK-001",
+   "drawer": "MAT-WOD-WAL-066"
+  },
+  "price_tier": "premium",
+  "price_sar": 2900,
+  "price_estimated": true,
+  "spec_en": "Console: a thin black-lacquered top and floor plate joined by one off-centre upright, with a walnut drawer hung under the top, (size to follow).",
+  "spec_ar": "كونسول: سطح رفيع وقاعدة أرضية لاكيه أسود متوصلين بقايم واحد مش في النص، ودرج جوز متعلق تحت السطح، (size to follow).",
+  "source": "Procedural (this library, tools/procedural/modern_b32.py, console_cantilever)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/furniture/CNS/CNS-CNT-MDR-130/CNS-CNT-MDR-130.blend",
+   "glb": "library/furniture/CNS/CNS-CNT-MDR-130/CNS-CNT-MDR-130.glb",
+   "web_glb": "library/furniture/CNS/CNS-CNT-MDR-130/CNS-CNT-MDR-130_web.glb",
+   "plan_svg": "library/furniture/CNS/CNS-CNT-MDR-130/CNS-CNT-MDR-130_plan.svg",
+   "ifc": "library/furniture/CNS/CNS-CNT-MDR-130/CNS-CNT-MDR-130.ifc",
+   "thumb": "library/furniture/CNS/CNS-CNT-MDR-130/CNS-CNT-MDR-130_thumb.png",
+   "textures": "library/furniture/CNS/CNS-CNT-MDR-130/textures/"
+  },
+  "web_glb_bytes": 496988,
+  "tris_full": 556,
+  "tris_web": 556,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "New modern design; reads correctly in the studio thumbnail.",
+  "status": "approved",
+  "finish": {
+   "body": {
+    "material": "MAT-PNT-BLK-001",
+    "type": "metal",
+    "name_en": "Black matt powder coat",
+    "name_ar": "طلاء بودرة أسود مطفي",
+    "colour_hex": "#1e1e20",
+    "colour_family": "black",
+    "colour_ar": "أسود",
+    "colour_source": "from the material"
+   },
+   "drawer": {
+    "material": "MAT-WOD-WAL-066",
+    "type": "wood",
+    "name_en": "Walnut, satin lacquer",
+    "name_ar": "خشب الجوز بورنيش ساتان",
+    "colour_hex": "#593413",
+    "colour_family": "brown",
+    "colour_ar": "بني",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "black",
+   "brown"
+  ],
+  "colour_options": [
+   "black",
+   "white",
+   "brown"
+  ],
+  "material_types": [
+   "metal",
+   "wood"
+  ],
+  "site_styles": {
+   "core": [
+    "mid_century",
+    "modern"
+   ],
+   "works": [
+    "hotel_luxe",
+    "de_stijl",
+    "dark_academia",
+    "quiet_luxury",
+    "art_nouveau",
+    "arab_contemporary"
+   ]
+  }
+ },
+ {
+  "code": "CNS-FRS-MDR-140",
+  "type": "console",
+  "section": "furniture",
+  "form_family": "MOD",
+  "name_en": "Steel frame console, glass top, walnut shelf",
+  "name_ar": "كونسول فريم حديد، سطح زجاج ورف جوز",
+  "styles": [
+   "modern"
+  ],
+  "rooms": [
+   "entrance",
+   "living",
+   "majlis",
+   "dining"
+  ],
+  "width_m": 1.4,
+  "depth_m": 0.38,
+  "height_m": 0.82,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.5,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "metal": [
+    "MAT-MET-MBK-001",
+    "MAT-MET-BRS-007",
+    "MAT-MET-SST-001"
+   ],
+   "glass": [
+    "MAT-GLS-BRZ-001",
+    "MAT-GLS-CLR-001"
+   ],
+   "wood": [
+    "MAT-WOD-WAL-066",
+    "MAT-WOD-SMK-068",
+    "MAT-PNT-BLK-001"
+   ]
+  },
+  "default_materials": {
+   "metal": "MAT-MET-MBK-001",
+   "glass": "MAT-GLS-BRZ-001",
+   "wood": "MAT-WOD-WAL-066"
+  },
+  "price_tier": "premium",
+  "price_sar": 2600,
+  "price_estimated": true,
+  "spec_en": "Console: slim black steel frame with a smoked glass top laid in flush and a thick walnut shelf near the floor, (size to follow).",
+  "spec_ar": "كونسول: فريم حديد أسود رفيع بسطح زجاج مدخن لازق ورف جوز تخين قريب من الأرض، (size to follow).",
+  "source": "Procedural (this library, tools/procedural/modern_b32.py, console_frame_shelf)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/furniture/CNS/CNS-FRS-MDR-140/CNS-FRS-MDR-140.blend",
+   "glb": "library/furniture/CNS/CNS-FRS-MDR-140/CNS-FRS-MDR-140.glb",
+   "web_glb": "library/furniture/CNS/CNS-FRS-MDR-140/CNS-FRS-MDR-140_web.glb",
+   "plan_svg": "library/furniture/CNS/CNS-FRS-MDR-140/CNS-FRS-MDR-140_plan.svg",
+   "ifc": "library/furniture/CNS/CNS-FRS-MDR-140/CNS-FRS-MDR-140.ifc",
+   "thumb": "library/furniture/CNS/CNS-FRS-MDR-140/CNS-FRS-MDR-140_thumb.png",
+   "textures": "library/furniture/CNS/CNS-FRS-MDR-140/textures/"
+  },
+  "web_glb_bytes": 595948,
+  "tris_full": 984,
+  "tris_web": 984,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "New modern design; reads correctly in the studio thumbnail.",
+  "status": "approved",
+  "finish": {
+   "metal": {
+    "material": "MAT-MET-MBK-001",
+    "type": "metal",
+    "name_en": "Matte black (fittings finish)",
+    "name_ar": "أسود مطفي (تشطيب الخلاطات والإكسسوارات)",
+    "colour_hex": "#1d1d1d",
+    "colour_family": "black",
+    "colour_ar": "أسود",
+    "colour_source": "from the material"
+   },
+   "glass": {
+    "material": "MAT-GLS-BRZ-001",
+    "type": "glass",
+    "name_en": "Bronze (smoked) glass",
+    "name_ar": "زجاج برونزي مدخن",
+    "colour_hex": "#968068",
+    "colour_family": "brown",
+    "colour_ar": "بني",
+    "colour_source": "from the material"
+   },
+   "wood": {
+    "material": "MAT-WOD-WAL-066",
+    "type": "wood",
+    "name_en": "Walnut, satin lacquer",
+    "name_ar": "خشب الجوز بورنيش ساتان",
+    "colour_hex": "#593413",
+    "colour_family": "brown",
+    "colour_ar": "بني",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "black",
+   "brown"
+  ],
+  "colour_options": [
+   "black",
+   "gold",
+   "silver",
+   "brown",
+   "clear"
+  ],
+  "material_types": [
+   "metal",
+   "glass",
+   "wood"
+  ],
+  "site_styles": {
+   "core": [
+    "mid_century",
+    "modern"
+   ],
+   "works": [
+    "hotel_luxe",
+    "bauhaus",
+    "dark_academia",
+    "loft",
+    "industrial",
+    "quiet_luxury",
+    "minimalist",
+    "arab_contemporary",
+    "art_nouveau",
+    "gulf_modern"
+   ]
+  }
+ },
+ {
+  "code": "DSK-FLT-MDR-140",
+  "type": "desk",
+  "section": "furniture",
+  "form_family": "MOD",
+  "name_en": "Slab-end desk with a hung drawer, white",
+  "name_ar": "مكتب بجوانب لوح ودرج متعلق، أبيض",
+  "styles": [
+   "modern"
+  ],
+  "rooms": [
+   "home_office",
+   "master_bedroom"
+  ],
+  "width_m": 1.4,
+  "depth_m": 0.65,
+  "height_m": 0.75,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.8,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "top": [
+    "MAT-PNT-WHT-001",
+    "MAT-WOD-WAL-066",
+    "MAT-PNT-BLK-001"
+   ],
+   "body": [
+    "MAT-PNT-WHT-001",
+    "MAT-PNT-BLK-001",
+    "MAT-WOD-WAL-066"
+   ],
+   "drawer": [
+    "MAT-WOD-WAL-066",
+    "MAT-PNT-WHT-001",
+    "MAT-PNT-BLK-001"
+   ]
+  },
+  "default_materials": {
+   "top": "MAT-PNT-WHT-001",
+   "body": "MAT-PNT-WHT-001",
+   "drawer": "MAT-WOD-WAL-066"
+  },
+  "price_tier": "premium",
+  "price_sar": 2900,
+  "price_estimated": true,
+  "spec_en": "Desk: a thin white-lacquered top on two slab ends, a walnut drawer hung under one side and a recessed modesty panel, (size to follow).",
+  "spec_ar": "مكتب: سطح رفيع لاكيه أبيض على جنبين لوح، ودرج جوز متعلق تحت جنب واحد، ولوح خلفي داخل، (size to follow).",
+  "source": "Procedural (this library, tools/procedural/modern_b32.py, desk_floating_drawer)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/furniture/DSK/DSK-FLT-MDR-140/DSK-FLT-MDR-140.blend",
+   "glb": "library/furniture/DSK/DSK-FLT-MDR-140/DSK-FLT-MDR-140.glb",
+   "web_glb": "library/furniture/DSK/DSK-FLT-MDR-140/DSK-FLT-MDR-140_web.glb",
+   "plan_svg": "library/furniture/DSK/DSK-FLT-MDR-140/DSK-FLT-MDR-140_plan.svg",
+   "ifc": "library/furniture/DSK/DSK-FLT-MDR-140/DSK-FLT-MDR-140.ifc",
+   "thumb": "library/furniture/DSK/DSK-FLT-MDR-140/DSK-FLT-MDR-140_thumb.png",
+   "textures": "library/furniture/DSK/DSK-FLT-MDR-140/textures/"
+  },
+  "web_glb_bytes": 571368,
+  "tris_full": 664,
+  "tris_web": 664,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "New modern design; reads correctly in the studio thumbnail.",
+  "status": "approved",
+  "finish": {
+   "top": {
+    "material": "MAT-PNT-WHT-001",
+    "type": "paint",
+    "name_en": "White satin lacquer",
+    "name_ar": "طلاء لاكيه أبيض نصف لامع",
+    "colour_hex": "#ece9e2",
+    "colour_family": "white",
+    "colour_ar": "أبيض",
+    "colour_source": "from the material"
+   },
+   "body": {
+    "material": "MAT-PNT-WHT-001",
+    "type": "paint",
+    "name_en": "White satin lacquer",
+    "name_ar": "طلاء لاكيه أبيض نصف لامع",
+    "colour_hex": "#ece9e2",
+    "colour_family": "white",
+    "colour_ar": "أبيض",
+    "colour_source": "from the material"
+   },
+   "drawer": {
+    "material": "MAT-WOD-WAL-066",
+    "type": "wood",
+    "name_en": "Walnut, satin lacquer",
+    "name_ar": "خشب الجوز بورنيش ساتان",
+    "colour_hex": "#593413",
+    "colour_family": "brown",
+    "colour_ar": "بني",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "white",
+   "brown"
+  ],
+  "colour_options": [
+   "white",
+   "brown",
+   "black"
+  ],
+  "material_types": [
+   "paint",
+   "wood"
+  ],
+  "site_styles": {
+   "core": [
+    "modern",
+    "mid_century"
+   ],
+   "works": [
+    "hotel_luxe",
+    "warm_minimalism",
+    "quiet_luxury",
+    "organic_modern",
+    "art_nouveau",
+    "arab_contemporary"
+   ]
+  }
+ },
+ {
+  "code": "DSK-HRL-MDR-120",
+  "type": "desk",
+  "section": "furniture",
+  "form_family": "MOD",
+  "name_en": "Fine steel rod desk, walnut top",
+  "name_ar": "مكتب أسياخ حديد رفيعة، سطح جوز",
+  "styles": [
+   "modern"
+  ],
+  "rooms": [
+   "home_office",
+   "master_bedroom"
+  ],
+  "width_m": 1.2,
+  "depth_m": 0.6,
+  "height_m": 0.778,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.8,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "top": [
+    "MAT-WOD-WAL-066",
+    "MAT-WOD-SMK-068",
+    "MAT-PNT-WHT-001"
+   ],
+   "metal": [
+    "MAT-MET-MBK-001",
+    "MAT-MET-BRS-007",
+    "MAT-MET-CHR-001"
+   ],
+   "wood": [
+    "MAT-WOD-WAL-066",
+    "MAT-WOD-SMK-068",
+    "MAT-PNT-WHT-001"
+   ]
+  },
+  "default_materials": {
+   "top": "MAT-WOD-WAL-066",
+   "metal": "MAT-MET-MBK-001",
+   "wood": "MAT-WOD-WAL-066"
+  },
+  "price_tier": "mid",
+  "price_sar": 2200,
+  "price_estimated": true,
+  "spec_en": "Desk: a thin walnut top on a frame of fine black steel rods with a low H-stretcher, a low walnut upstand along the back, (size to follow).",
+  "spec_ar": "مكتب: سطح جوز رفيع على فريم أسياخ حديد أسود رفيعة بعارضة H واطية، وحرف جوز واطي من ورا، (size to follow).",
+  "source": "Procedural (this library, tools/procedural/modern_b32.py, desk_hairline)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/furniture/DSK/DSK-HRL-MDR-120/DSK-HRL-MDR-120.blend",
+   "glb": "library/furniture/DSK/DSK-HRL-MDR-120/DSK-HRL-MDR-120.glb",
+   "web_glb": "library/furniture/DSK/DSK-HRL-MDR-120/DSK-HRL-MDR-120_web.glb",
+   "plan_svg": "library/furniture/DSK/DSK-HRL-MDR-120/DSK-HRL-MDR-120_plan.svg",
+   "ifc": "library/furniture/DSK/DSK-HRL-MDR-120/DSK-HRL-MDR-120.ifc",
+   "thumb": "library/furniture/DSK/DSK-HRL-MDR-120/DSK-HRL-MDR-120_thumb.png",
+   "textures": "library/furniture/DSK/DSK-HRL-MDR-120/textures/"
+  },
+  "web_glb_bytes": 580140,
+  "tris_full": 636,
+  "tris_web": 636,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "New modern design; reads correctly in the studio thumbnail.",
+  "status": "approved",
+  "finish": {
+   "top": {
+    "material": "MAT-WOD-WAL-066",
+    "type": "wood",
+    "name_en": "Walnut, satin lacquer",
+    "name_ar": "خشب الجوز بورنيش ساتان",
+    "colour_hex": "#593413",
+    "colour_family": "brown",
+    "colour_ar": "بني",
+    "colour_source": "from the material"
+   },
+   "metal": {
+    "material": "MAT-MET-MBK-001",
+    "type": "metal",
+    "name_en": "Matte black (fittings finish)",
+    "name_ar": "أسود مطفي (تشطيب الخلاطات والإكسسوارات)",
+    "colour_hex": "#1d1d1d",
+    "colour_family": "black",
+    "colour_ar": "أسود",
+    "colour_source": "from the material"
+   },
+   "wood": {
+    "material": "MAT-WOD-WAL-066",
+    "type": "wood",
+    "name_en": "Walnut, satin lacquer",
+    "name_ar": "خشب الجوز بورنيش ساتان",
+    "colour_hex": "#593413",
+    "colour_family": "brown",
+    "colour_ar": "بني",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "brown",
+   "black"
+  ],
+  "colour_options": [
+   "brown",
+   "white",
+   "black",
+   "gold",
+   "silver"
+  ],
+  "material_types": [
+   "wood",
+   "metal"
+  ],
+  "site_styles": {
+   "core": [
+    "dark_academia",
+    "mid_century",
+    "modern"
+   ],
+   "works": [
+    "hotel_luxe",
+    "bauhaus",
+    "loft",
+    "quiet_luxury",
+    "industrial",
+    "arab_contemporary",
+    "art_nouveau",
+    "gulf_modern",
+    "korean_hanok"
+   ]
+  }
+ },
+ {
+  "code": "NST-CUB-MDR-045",
+  "type": "nightstand",
+  "section": "furniture",
+  "form_family": "MOD",
+  "name_en": "Cube bedside with drawer and niche, black",
+  "name_ar": "كومودينو مكعب بدرج وخانة، أسود",
+  "styles": [
+   "modern"
+  ],
+  "rooms": [
+   "master_bedroom"
+  ],
+  "width_m": 0.45,
+  "depth_m": 0.41,
+  "height_m": 0.5,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.0,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "body": [
+    "MAT-PNT-BLK-001",
+    "MAT-PNT-WHT-001",
+    "MAT-PNT-GRG-001",
+    "MAT-WOD-WAL-066"
+   ],
+   "drawer": [
+    "MAT-PNT-BLK-001",
+    "MAT-PNT-WHT-001",
+    "MAT-PNT-GRG-001",
+    "MAT-WOD-WAL-066"
+   ]
+  },
+  "default_materials": {
+   "body": "MAT-PNT-BLK-001",
+   "drawer": "MAT-PNT-BLK-001"
+  },
+  "price_tier": "mid",
+  "price_sar": 1350,
+  "price_estimated": true,
+  "spec_en": "Bedside: a black-lacquered cube with one deep drawer (recessed pull) above an open niche, on a slim recessed plinth, (size to follow).",
+  "spec_ar": "كومودينو: مكعب لاكيه أسود بدرج عميق واحد (مسكة محفورة) فوق خانة مفتوحة، على قاعدة رفيعة داخلة، (size to follow).",
+  "source": "Procedural (this library, tools/procedural/modern_b32.py, nightstand_cube_drawer)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/furniture/NST/NST-CUB-MDR-045/NST-CUB-MDR-045.blend",
+   "glb": "library/furniture/NST/NST-CUB-MDR-045/NST-CUB-MDR-045.glb",
+   "web_glb": "library/furniture/NST/NST-CUB-MDR-045/NST-CUB-MDR-045_web.glb",
+   "plan_svg": "library/furniture/NST/NST-CUB-MDR-045/NST-CUB-MDR-045_plan.svg",
+   "ifc": "library/furniture/NST/NST-CUB-MDR-045/NST-CUB-MDR-045.ifc",
+   "thumb": "library/furniture/NST/NST-CUB-MDR-045/NST-CUB-MDR-045_thumb.png",
+   "textures": "library/furniture/NST/NST-CUB-MDR-045/textures/"
+  },
+  "web_glb_bytes": 205192,
+  "tris_full": 356,
+  "tris_web": 356,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "New modern design; reads correctly in the studio thumbnail.",
+  "status": "approved",
+  "finish": {
+   "body": {
+    "material": "MAT-PNT-BLK-001",
+    "type": "metal",
+    "name_en": "Black matt powder coat",
+    "name_ar": "طلاء بودرة أسود مطفي",
+    "colour_hex": "#1e1e20",
+    "colour_family": "black",
+    "colour_ar": "أسود",
+    "colour_source": "from the material"
+   },
+   "drawer": {
+    "material": "MAT-PNT-BLK-001",
+    "type": "metal",
+    "name_en": "Black matt powder coat",
+    "name_ar": "طلاء بودرة أسود مطفي",
+    "colour_hex": "#1e1e20",
+    "colour_family": "black",
+    "colour_ar": "أسود",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "black"
+  ],
+  "colour_options": [
+   "black",
+   "white",
+   "beige",
+   "brown"
+  ],
+  "material_types": [
+   "metal"
+  ],
+  "site_styles": {
+   "core": [
+    "modern"
+   ],
+   "works": [
+    "de_stijl",
+    "minimalist",
+    "hotel_luxe"
+   ]
+  }
+ },
+ {
+  "code": "NST-PED-MDR-044",
+  "type": "nightstand",
+  "section": "furniture",
+  "form_family": "MOD",
+  "name_en": "Round pedestal bedside, walnut and black",
+  "name_ar": "كومودينو مدور على عمود، جوز وأسود",
+  "styles": [
+   "modern"
+  ],
+  "rooms": [
+   "master_bedroom"
+  ],
+  "width_m": 0.44,
+  "depth_m": 0.44,
+  "height_m": 0.52,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.0,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "body": [
+    "MAT-WOD-WAL-066",
+    "MAT-PNT-WHT-001",
+    "MAT-PNT-BLK-001"
+   ],
+   "drawer": [
+    "MAT-WOD-WAL-066",
+    "MAT-PNT-WHT-001",
+    "MAT-PNT-BLK-001"
+   ],
+   "metal": [
+    "MAT-MET-MBK-001",
+    "MAT-MET-BRS-007",
+    "MAT-MET-CHR-001"
+   ]
+  },
+  "default_materials": {
+   "body": "MAT-WOD-WAL-066",
+   "drawer": "MAT-WOD-WAL-066",
+   "metal": "MAT-MET-MBK-001"
+  },
+  "price_tier": "mid",
+  "price_sar": 1450,
+  "price_estimated": true,
+  "spec_en": "Bedside: a round walnut top and push-open drawer drum on a slim black steel column and round foot, (size to follow).",
+  "spec_ar": "كومودينو: سطح جوز مدور ودرج أسطواني بيتفتح بالضغط على عمود حديد أسود رفيع وقاعدة مدورة، (size to follow).",
+  "source": "Procedural (this library, tools/procedural/modern_b32.py, nightstand_pedestal)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/furniture/NST/NST-PED-MDR-044/NST-PED-MDR-044.blend",
+   "glb": "library/furniture/NST/NST-PED-MDR-044/NST-PED-MDR-044.glb",
+   "web_glb": "library/furniture/NST/NST-PED-MDR-044/NST-PED-MDR-044_web.glb",
+   "plan_svg": "library/furniture/NST/NST-PED-MDR-044/NST-PED-MDR-044_plan.svg",
+   "ifc": "library/furniture/NST/NST-PED-MDR-044/NST-PED-MDR-044.ifc",
+   "thumb": "library/furniture/NST/NST-PED-MDR-044/NST-PED-MDR-044_thumb.png",
+   "textures": "library/furniture/NST/NST-PED-MDR-044/textures/"
+  },
+  "web_glb_bytes": 655596,
+  "tris_full": 3440,
+  "tris_web": 3440,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "New modern design; reads correctly in the studio thumbnail.",
+  "status": "approved",
+  "finish": {
+   "body": {
+    "material": "MAT-WOD-WAL-066",
+    "type": "wood",
+    "name_en": "Walnut, satin lacquer",
+    "name_ar": "خشب الجوز بورنيش ساتان",
+    "colour_hex": "#593413",
+    "colour_family": "brown",
+    "colour_ar": "بني",
+    "colour_source": "from the material"
+   },
+   "drawer": {
+    "material": "MAT-WOD-WAL-066",
+    "type": "wood",
+    "name_en": "Walnut, satin lacquer",
+    "name_ar": "خشب الجوز بورنيش ساتان",
+    "colour_hex": "#593413",
+    "colour_family": "brown",
+    "colour_ar": "بني",
+    "colour_source": "from the material"
+   },
+   "metal": {
+    "material": "MAT-MET-MBK-001",
+    "type": "metal",
+    "name_en": "Matte black (fittings finish)",
+    "name_ar": "أسود مطفي (تشطيب الخلاطات والإكسسوارات)",
+    "colour_hex": "#1d1d1d",
+    "colour_family": "black",
+    "colour_ar": "أسود",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "brown",
+   "black"
+  ],
+  "colour_options": [
+   "brown",
+   "white",
+   "black",
+   "gold",
+   "silver"
+  ],
+  "material_types": [
+   "wood",
+   "metal"
+  ],
+  "site_styles": {
+   "core": [
+    "mid_century",
+    "modern"
+   ],
+   "works": [
+    "hotel_luxe",
+    "bauhaus",
+    "dark_academia",
+    "loft",
+    "quiet_luxury",
+    "industrial",
+    "postmodern",
+    "arab_contemporary",
+    "minimalist",
+    "art_nouveau",
+    "gulf_modern"
+   ]
+  }
+ },
+ {
+  "code": "FLP-ARC-MDR-190",
+  "type": "floor_lamp",
+  "section": "lighting",
+  "form_family": "MOD",
+  "name_en": "Thin arc floor lamp on a marble block",
+  "name_ar": "أباجورة أرضية قوس رفيع على بلوك رخام",
+  "styles": [
+   "modern"
+  ],
+  "rooms": [
+   "living",
+   "majlis",
+   "master_bedroom",
+   "home_office"
+  ],
+  "width_m": 1.822,
+  "depth_m": 0.32,
+  "height_m": 1.811,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.0,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "metal": [
+    "MAT-MET-MBK-001",
+    "MAT-MET-CHR-001",
+    "MAT-MET-BRS-007"
+   ],
+   "stone": [
+    "MAT-STN-WHT-021",
+    "MAT-STN-BLK-016",
+    "MAT-CON-GRY-001"
+   ],
+   "shade": [
+    "MAT-MET-MBK-001",
+    "MAT-PNT-WHT-001",
+    "MAT-MET-BRS-007"
+   ],
+   "bulb": [
+    "MAT-LGT-BLB-001"
+   ]
+  },
+  "default_materials": {
+   "metal": "MAT-MET-MBK-001",
+   "stone": "MAT-STN-WHT-021",
+   "shade": "MAT-MET-MBK-001",
+   "bulb": "MAT-LGT-BLB-001"
+  },
+  "price_tier": "mid",
+  "price_sar": 2400,
+  "price_estimated": true,
+  "spec_en": "Arc floor lamp: a thin black steel rod rising from a square white marble block and arcing over 1.5 m to a small matt black dome shade, E27, (size to follow).",
+  "spec_ar": "أباجورة أرضية قوس: سيخ حديد أسود رفيع طالع من بلوك رخام أبيض مربع وبيعمل قوس 1.5 متر لحد أباجورة قبة صغيرة أسود مطفي، E27، (size to follow).",
+  "source": "Procedural (this library, tools/procedural/modern_b32.py, floor_lamp_arc_thin)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/lighting/FLP/FLP-ARC-MDR-190/FLP-ARC-MDR-190.blend",
+   "glb": "library/lighting/FLP/FLP-ARC-MDR-190/FLP-ARC-MDR-190.glb",
+   "web_glb": "library/lighting/FLP/FLP-ARC-MDR-190/FLP-ARC-MDR-190_web.glb",
+   "plan_svg": "library/lighting/FLP/FLP-ARC-MDR-190/FLP-ARC-MDR-190_plan.svg",
+   "ifc": "library/lighting/FLP/FLP-ARC-MDR-190/FLP-ARC-MDR-190.ifc",
+   "thumb": "library/lighting/FLP/FLP-ARC-MDR-190/FLP-ARC-MDR-190_thumb.png",
+   "textures": "library/lighting/FLP/FLP-ARC-MDR-190/textures/"
+  },
+  "web_glb_bytes": 551376,
+  "tris_full": 3288,
+  "tris_web": 3288,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "New modern design; reads correctly in the studio thumbnail.",
+  "status": "approved",
+  "finish": {
+   "metal": {
+    "material": "MAT-MET-MBK-001",
+    "type": "metal",
+    "name_en": "Matte black (fittings finish)",
+    "name_ar": "أسود مطفي (تشطيب الخلاطات والإكسسوارات)",
+    "colour_hex": "#1d1d1d",
+    "colour_family": "black",
+    "colour_ar": "أسود",
+    "colour_source": "from the material"
+   },
+   "stone": {
+    "material": "MAT-STN-WHT-021",
+    "type": "stone",
+    "name_en": "White marble, polished",
+    "name_ar": "رخام أبيض مصقول",
+    "colour_hex": "#f4f2f0",
+    "colour_family": "white",
+    "colour_ar": "أبيض",
+    "colour_source": "from the material"
+   },
+   "shade": {
+    "material": "MAT-MET-MBK-001",
+    "type": "metal",
+    "name_en": "Matte black (fittings finish)",
+    "name_ar": "أسود مطفي (تشطيب الخلاطات والإكسسوارات)",
+    "colour_hex": "#1d1d1d",
+    "colour_family": "black",
+    "colour_ar": "أسود",
+    "colour_source": "from the material"
+   },
+   "bulb": {
+    "material": "MAT-LGT-BLB-001",
+    "type": "light",
+    "name_en": "Lamp bulb, warm white (2700 K)",
+    "name_ar": "مصباح أبيض دافئ 2700 كلفن",
+    "colour_hex": "#fee2b2",
+    "colour_family": "white",
+    "colour_ar": "أبيض",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "black",
+   "white"
+  ],
+  "colour_options": [
+   "black",
+   "silver",
+   "gold",
+   "white",
+   "grey"
+  ],
+  "material_types": [
+   "metal",
+   "stone",
+   "light"
+  ],
+  "site_styles": {
+   "core": [
+    "brutalist",
+    "modern"
+   ],
+   "works": [
+    "monochrome",
+    "modern_luxury",
+    "bauhaus",
+    "loft",
+    "industrial"
+   ]
+  }
+ },
+ {
+  "code": "FLP-COL-MDR-160",
+  "type": "floor_lamp",
+  "section": "lighting",
+  "form_family": "MOD",
+  "name_en": "LED column floor lamp, black",
+  "name_ar": "أباجورة أرضية عمود LED، أسود",
+  "styles": [
+   "modern"
+  ],
+  "rooms": [
+   "living",
+   "master_bedroom",
+   "home_office",
+   "majlis"
+  ],
+  "width_m": 0.34,
+  "depth_m": 0.34,
+  "height_m": 1.6,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.0,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "metal": [
+    "MAT-MET-MBK-001",
+    "MAT-PNT-WHT-001",
+    "MAT-MET-BRS-007"
+   ],
+   "glass": [
+    "MAT-GLS-OPL-001"
+   ]
+  },
+  "default_materials": {
+   "metal": "MAT-MET-MBK-001",
+   "glass": "MAT-GLS-OPL-001"
+  },
+  "price_tier": "mid",
+  "price_sar": 1450,
+  "price_estimated": true,
+  "spec_en": "Floor lamp: a slim 12 cm column of opal LED diffuser in a matt black sleeve open at the front, on a thin round base plate, dimmable, (size to follow).",
+  "spec_ar": "أباجورة أرضية: عمود رفيع 12 سم ناشر LED أوبال جوه غلاف أسود مطفي مفتوح من قدام، على قاعدة مدورة رفيعة، بتتعتم، (size to follow).",
+  "source": "Procedural (this library, tools/procedural/modern_b32.py, floor_lamp_column_led)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/lighting/FLP/FLP-COL-MDR-160/FLP-COL-MDR-160.blend",
+   "glb": "library/lighting/FLP/FLP-COL-MDR-160/FLP-COL-MDR-160.glb",
+   "web_glb": "library/lighting/FLP/FLP-COL-MDR-160/FLP-COL-MDR-160_web.glb",
+   "plan_svg": "library/lighting/FLP/FLP-COL-MDR-160/FLP-COL-MDR-160_plan.svg",
+   "ifc": "library/lighting/FLP/FLP-COL-MDR-160/FLP-COL-MDR-160.ifc",
+   "thumb": "library/lighting/FLP/FLP-COL-MDR-160/FLP-COL-MDR-160_thumb.png",
+   "textures": "library/lighting/FLP/FLP-COL-MDR-160/textures/"
+  },
+  "web_glb_bytes": 344996,
+  "tris_full": 2168,
+  "tris_web": 2168,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "New modern design; reads correctly in the studio thumbnail.",
+  "status": "approved",
+  "finish": {
+   "metal": {
+    "material": "MAT-MET-MBK-001",
+    "type": "metal",
+    "name_en": "Matte black (fittings finish)",
+    "name_ar": "أسود مطفي (تشطيب الخلاطات والإكسسوارات)",
+    "colour_hex": "#1d1d1d",
+    "colour_family": "black",
+    "colour_ar": "أسود",
+    "colour_source": "from the material"
+   },
+   "glass": {
+    "material": "MAT-GLS-OPL-001",
+    "type": "glass",
+    "name_en": "Opal (frosted white) glass",
+    "name_ar": "زجاج أوبال أبيض مصنفر",
+    "colour_hex": "#ebeae5",
+    "colour_family": "white",
+    "colour_ar": "أبيض",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "black",
+   "white"
+  ],
+  "colour_options": [
+   "black",
+   "white",
+   "gold"
+  ],
+  "material_types": [
+   "metal",
+   "glass"
+  ],
+  "site_styles": {
+   "core": [
+    "modern"
+   ],
+   "works": [
+    "futuristic",
+    "minimalist",
+    "postmodern"
+   ]
+  }
+ },
+ {
+  "code": "FLP-GLB-MDR-155",
+  "type": "floor_lamp",
+  "section": "lighting",
+  "form_family": "MOD",
+  "name_en": "Opal globe floor lamp on a marble base",
+  "name_ar": "أباجورة أرضية كورة أوبال على قاعدة رخام",
+  "styles": [
+   "modern"
+  ],
+  "rooms": [
+   "living",
+   "master_bedroom",
+   "majlis",
+   "home_office"
+  ],
+  "width_m": 0.38,
+  "depth_m": 0.38,
+  "height_m": 1.55,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.0,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "metal": [
+    "MAT-MET-MBK-001",
+    "MAT-MET-BRS-007",
+    "MAT-MET-CHR-001"
+   ],
+   "glass": [
+    "MAT-GLS-OPL-001"
+   ],
+   "stone": [
+    "MAT-STN-BLK-016",
+    "MAT-STN-WHT-021",
+    "MAT-STN-TRV-009"
+   ]
+  },
+  "default_materials": {
+   "metal": "MAT-MET-MBK-001",
+   "glass": "MAT-GLS-OPL-001",
+   "stone": "MAT-STN-BLK-016"
+  },
+  "price_tier": "mid",
+  "price_sar": 1650,
+  "price_estimated": true,
+  "spec_en": "Floor lamp: a 38 cm opal glass globe at the top of a slim black rod on a round black marble base, E27, (size to follow).",
+  "spec_ar": "أباجورة أرضية: كورة زجاج أوبال 38 سم فوق سيخ أسود رفيع على قاعدة رخام أسود مدورة، E27، (size to follow).",
+  "source": "Procedural (this library, tools/procedural/modern_b32.py, floor_lamp_globe_stand)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/lighting/FLP/FLP-GLB-MDR-155/FLP-GLB-MDR-155.blend",
+   "glb": "library/lighting/FLP/FLP-GLB-MDR-155/FLP-GLB-MDR-155.glb",
+   "web_glb": "library/lighting/FLP/FLP-GLB-MDR-155/FLP-GLB-MDR-155_web.glb",
+   "plan_svg": "library/lighting/FLP/FLP-GLB-MDR-155/FLP-GLB-MDR-155_plan.svg",
+   "ifc": "library/lighting/FLP/FLP-GLB-MDR-155/FLP-GLB-MDR-155.ifc",
+   "thumb": "library/lighting/FLP/FLP-GLB-MDR-155/FLP-GLB-MDR-155_thumb.png",
+   "textures": "library/lighting/FLP/FLP-GLB-MDR-155/textures/"
+  },
+  "web_glb_bytes": 673948,
+  "tris_full": 4020,
+  "tris_web": 4020,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "New modern design; reads correctly in the studio thumbnail.",
+  "status": "approved",
+  "finish": {
+   "metal": {
+    "material": "MAT-MET-MBK-001",
+    "type": "metal",
+    "name_en": "Matte black (fittings finish)",
+    "name_ar": "أسود مطفي (تشطيب الخلاطات والإكسسوارات)",
+    "colour_hex": "#1d1d1d",
+    "colour_family": "black",
+    "colour_ar": "أسود",
+    "colour_source": "from the material"
+   },
+   "glass": {
+    "material": "MAT-GLS-OPL-001",
+    "type": "glass",
+    "name_en": "Opal (frosted white) glass",
+    "name_ar": "زجاج أوبال أبيض مصنفر",
+    "colour_hex": "#ebeae5",
+    "colour_family": "white",
+    "colour_ar": "أبيض",
+    "colour_source": "from the material"
+   },
+   "stone": {
+    "material": "MAT-STN-BLK-016",
+    "type": "stone",
+    "name_en": "Black marble (Nero type), polished",
+    "name_ar": "رخام أسود بعروق بيضاء (نوع نيرو) مصقول",
+    "colour_hex": "#3d3f3e",
+    "colour_family": "black",
+    "colour_ar": "أسود",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "black",
+   "white"
+  ],
+  "colour_options": [
+   "black",
+   "gold",
+   "silver",
+   "white",
+   "beige"
+  ],
+  "material_types": [
+   "metal",
+   "glass",
+   "stone"
+  ],
+  "site_styles": {
+   "core": [
+    "modern"
+   ],
+   "works": [
+    "monochrome",
+    "futuristic",
+    "modern_luxury",
+    "minimalist",
+    "art_deco"
+   ]
+  }
+ },
+ {
+  "code": "FLP-RDG-MDR-140",
+  "type": "floor_lamp",
+  "section": "lighting",
+  "form_family": "MOD",
+  "name_en": "Pivot-arm reading floor lamp, black",
+  "name_ar": "أباجورة قراية أرضية بدراع متحرك، أسود",
+  "styles": [
+   "modern"
+  ],
+  "rooms": [
+   "living",
+   "home_office",
+   "master_bedroom",
+   "majlis"
+  ],
+  "width_m": 0.28,
+  "depth_m": 0.682,
+  "height_m": 1.537,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.0,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "metal": [
+    "MAT-MET-MBK-001",
+    "MAT-MET-CHR-001",
+    "MAT-MET-BRS-007"
+   ],
+   "base": [
+    "MAT-MET-MBK-001",
+    "MAT-STN-BLK-016"
+   ],
+   "shade": [
+    "MAT-MET-MBK-001",
+    "MAT-PNT-WHT-001",
+    "MAT-MET-BRS-007"
+   ]
+  },
+  "default_materials": {
+   "metal": "MAT-MET-MBK-001",
+   "base": "MAT-MET-MBK-001",
+   "shade": "MAT-MET-MBK-001"
+  },
+  "price_tier": "mid",
+  "price_sar": 890,
+  "price_estimated": true,
+  "spec_en": "Reading floor lamp: matt black steel stem on a round base, a pivoting arm and a small cylindrical shade angled down, LED, (size to follow).",
+  "spec_ar": "أباجورة قراية أرضية: ساق حديد أسود مطفي على قاعدة مدورة، دراع بيلف، وأباجورة أسطوانة صغيرة مايلة لتحت، LED، (size to follow).",
+  "source": "Procedural (this library, tools/procedural/modern_b32.py, floor_lamp_reading_pivot)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/lighting/FLP/FLP-RDG-MDR-140/FLP-RDG-MDR-140.blend",
+   "glb": "library/lighting/FLP/FLP-RDG-MDR-140/FLP-RDG-MDR-140.glb",
+   "web_glb": "library/lighting/FLP/FLP-RDG-MDR-140/FLP-RDG-MDR-140_web.glb",
+   "plan_svg": "library/lighting/FLP/FLP-RDG-MDR-140/FLP-RDG-MDR-140_plan.svg",
+   "ifc": "library/lighting/FLP/FLP-RDG-MDR-140/FLP-RDG-MDR-140.ifc",
+   "thumb": "library/lighting/FLP/FLP-RDG-MDR-140/FLP-RDG-MDR-140_thumb.png",
+   "textures": "library/lighting/FLP/FLP-RDG-MDR-140/textures/"
+  },
+  "web_glb_bytes": 363596,
+  "tris_full": 2596,
+  "tris_web": 2596,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "New modern design; reads correctly in the studio thumbnail.",
+  "status": "approved",
+  "finish": {
+   "metal": {
+    "material": "MAT-MET-MBK-001",
+    "type": "metal",
+    "name_en": "Matte black (fittings finish)",
+    "name_ar": "أسود مطفي (تشطيب الخلاطات والإكسسوارات)",
+    "colour_hex": "#1d1d1d",
+    "colour_family": "black",
+    "colour_ar": "أسود",
+    "colour_source": "from the material"
+   },
+   "base": {
+    "material": "MAT-MET-MBK-001",
+    "type": "metal",
+    "name_en": "Matte black (fittings finish)",
+    "name_ar": "أسود مطفي (تشطيب الخلاطات والإكسسوارات)",
+    "colour_hex": "#1d1d1d",
+    "colour_family": "black",
+    "colour_ar": "أسود",
+    "colour_source": "from the material"
+   },
+   "shade": {
+    "material": "MAT-MET-MBK-001",
+    "type": "metal",
+    "name_en": "Matte black (fittings finish)",
+    "name_ar": "أسود مطفي (تشطيب الخلاطات والإكسسوارات)",
+    "colour_hex": "#1d1d1d",
+    "colour_family": "black",
+    "colour_ar": "أسود",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "black"
+  ],
+  "colour_options": [
+   "black",
+   "silver",
+   "gold",
+   "white"
+  ],
+  "material_types": [
+   "metal"
+  ],
+  "site_styles": {
+   "core": [
+    "modern"
+   ],
+   "works": [
+    "industrial",
+    "loft",
+    "bauhaus"
+   ]
+  }
+ },
+ {
+  "code": "OCH-TSK-MDR-062",
+  "type": "office_chair",
+  "section": "furniture",
+  "form_family": "MOD",
+  "name_en": "Task chair, black and grey",
+  "name_ar": "كرسي مكتب، أسود ورمادي",
+  "styles": [
+   "modern"
+  ],
+  "rooms": [
+   "home_office"
+  ],
+  "width_m": 0.627,
+  "depth_m": 0.599,
+  "height_m": 0.954,
+  "seat_height_m": 0.47,
+  "seats": 1,
+  "clearance_m": {
+   "front": 0.0,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "fabric": [
+    "MAT-FAB-CHR-066",
+    "MAT-FAB-FOG-066",
+    "MAT-LEA-BLK-029"
+   ],
+   "metal": [
+    "MAT-MET-MBK-001",
+    "MAT-MET-CHR-001"
+   ],
+   "base": [
+    "MAT-MET-MBK-001",
+    "MAT-MET-CHR-001"
+   ]
+  },
+  "default_materials": {
+   "fabric": "MAT-FAB-CHR-066",
+   "metal": "MAT-MET-MBK-001",
+   "base": "MAT-MET-MBK-001"
+  },
+  "price_tier": "premium",
+  "price_sar": 2600,
+  "price_estimated": true,
+  "spec_en": "Task chair: grey upholstered seat and back panel on a black steel spine, loop arms, gas-lift column and five-star base on castors, (size to follow).",
+  "spec_ar": "كرسي مكتب: قعدة وضهر منجدين رمادي على عمود فقري حديد أسود، مساند حلقة، عمود رفع غاز وقاعدة 5 رجول بعجل، (size to follow).",
+  "source": "Procedural (this library, tools/procedural/modern_b32.py, office_chair_task)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/furniture/OCH/OCH-TSK-MDR-062/OCH-TSK-MDR-062.blend",
+   "glb": "library/furniture/OCH/OCH-TSK-MDR-062/OCH-TSK-MDR-062.glb",
+   "web_glb": "library/furniture/OCH/OCH-TSK-MDR-062/OCH-TSK-MDR-062_web.glb",
+   "plan_svg": "library/furniture/OCH/OCH-TSK-MDR-062/OCH-TSK-MDR-062_plan.svg",
+   "ifc": "library/furniture/OCH/OCH-TSK-MDR-062/OCH-TSK-MDR-062.ifc",
+   "thumb": "library/furniture/OCH/OCH-TSK-MDR-062/OCH-TSK-MDR-062_thumb.png",
+   "textures": "library/furniture/OCH/OCH-TSK-MDR-062/textures/"
+  },
+  "web_glb_bytes": 951332,
+  "tris_full": 22876,
+  "tris_web": 22876,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "New modern design; reads correctly in the studio thumbnail.",
+  "status": "approved",
+  "finish": {
+   "fabric": {
+    "material": "MAT-FAB-CHR-066",
+    "type": "fabric",
+    "name_en": "Wool-look upholstery fabric, charcoal",
+    "name_ar": "قماش تنجيد بمظهر الصوف، لون فحمي",
+    "colour_hex": "#494845",
+    "colour_family": "black",
+    "colour_ar": "أسود",
+    "colour_source": "from the material"
+   },
+   "metal": {
+    "material": "MAT-MET-MBK-001",
+    "type": "metal",
+    "name_en": "Matte black (fittings finish)",
+    "name_ar": "أسود مطفي (تشطيب الخلاطات والإكسسوارات)",
+    "colour_hex": "#1d1d1d",
+    "colour_family": "black",
+    "colour_ar": "أسود",
+    "colour_source": "from the material"
+   },
+   "base": {
+    "material": "MAT-MET-MBK-001",
+    "type": "metal",
+    "name_en": "Matte black (fittings finish)",
+    "name_ar": "أسود مطفي (تشطيب الخلاطات والإكسسوارات)",
+    "colour_hex": "#1d1d1d",
+    "colour_family": "black",
+    "colour_ar": "أسود",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "black"
+  ],
+  "colour_options": [
+   "black",
+   "grey",
+   "silver"
+  ],
+  "material_types": [
+   "fabric",
+   "metal"
+  ],
+  "site_styles": {
+   "core": [
+    "modern"
+   ],
+   "works": [
+    "loft",
+    "bauhaus",
+    "industrial",
+    "urban_modern",
+    "postmodern"
+   ]
+  }
  }
 ]

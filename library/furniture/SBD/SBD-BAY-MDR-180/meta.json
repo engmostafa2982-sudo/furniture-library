@@ -1,0 +1,56 @@
+{
+ "code": "SBD-BAY-MDR-180",
+ "dims_m": [
+  1.8,
+  0.46,
+  0.7216
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "legs",
+  "body",
+  "accent",
+  "door"
+ ],
+ "full_tris": 1452,
+ "web_tris": 1452,
+ "web_bytes": 822684,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "SBD-BAY-MDR-180_PaintTerracotta001_Color_2k.jpg",
+  "SBD-BAY-MDR-180_PaintTerracotta001_NormalGL_2k.jpg",
+  "SBD-BAY-MDR-180_PaintTerracotta001_Roughness_2k.jpg",
+  "SBD-BAY-MDR-180_PaintWhite001_Color_2k.jpg",
+  "SBD-BAY-MDR-180_PaintWhite001_NormalGL_2k.jpg",
+  "SBD-BAY-MDR-180_PaintWhite001_Roughness_2k.jpg",
+  "SBD-BAY-MDR-180_Wood066_Color_2k.jpg",
+  "SBD-BAY-MDR-180_Wood066_NormalGL_2k.jpg",
+  "SBD-BAY-MDR-180_Wood066_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/modern_b32.py, sideboard_open_box)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/SBD/SBD-BAY-MDR-180/SBD-BAY-MDR-180.blend",
+  "glb": "library/furniture/SBD/SBD-BAY-MDR-180/SBD-BAY-MDR-180.glb",
+  "web_glb": "library/furniture/SBD/SBD-BAY-MDR-180/SBD-BAY-MDR-180_web.glb",
+  "plan_svg": "library/furniture/SBD/SBD-BAY-MDR-180/SBD-BAY-MDR-180_plan.svg",
+  "ifc": "library/furniture/SBD/SBD-BAY-MDR-180/SBD-BAY-MDR-180.ifc",
+  "thumb": "library/furniture/SBD/SBD-BAY-MDR-180/SBD-BAY-MDR-180_thumb.png",
+  "textures": "library/furniture/SBD/SBD-BAY-MDR-180/textures/"
+ },
+ "build_log": [
+  "   0.3s geometry ok dims=[1.8, 0.46, 0.7216] faces=654 slots=['legs', 'body', 'accent', 'door']",
+  "   0.3s seat height None",
+  "   3.5s blend + full glb ok, textures=9",
+  "   5.9s plan svg ok",
+  "   6.5s ifc ok",
+  " 468.3s thumbnail ok",
+  " 471.6s web glb 0.82 MB, tex 1024px q82, tris 1452, draco=False"
+ ]
+}

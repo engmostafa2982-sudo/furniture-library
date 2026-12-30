@@ -1,0 +1,55 @@
+{
+ "code": "SOF-TRK-MDR-300",
+ "dims_m": [
+  3.0,
+  0.986,
+  0.8025
+ ],
+ "seat_height_m": 0.44,
+ "slots": [
+  "upholstery",
+  "accent",
+  "metal"
+ ],
+ "full_tris": 156000,
+ "web_tris": 100000,
+ "web_bytes": 488720,
+ "web_tex_px": 512,
+ "web_draco": true,
+ "textures": [
+  "SOF-TRK-MDR-300_Fabric066Fog_Color_2k.jpg",
+  "SOF-TRK-MDR-300_Fabric066Fog_NormalGL_2k.jpg",
+  "SOF-TRK-MDR-300_Fabric066Fog_Roughness_2k.jpg",
+  "SOF-TRK-MDR-300_Fabric084Black_Color_2k.jpg",
+  "SOF-TRK-MDR-300_Fabric084Black_NormalGL_2k.jpg",
+  "SOF-TRK-MDR-300_Fabric084Black_Roughness_2k.jpg",
+  "SOF-TRK-MDR-300_MatteBlackPVD001_Color_2k.jpg",
+  "SOF-TRK-MDR-300_MatteBlackPVD001_NormalGL_2k.jpg",
+  "SOF-TRK-MDR-300_MatteBlackPVD001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/sofa_kit.py, sofa)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/SOF/SOF-TRK-MDR-300/SOF-TRK-MDR-300.blend",
+  "glb": "library/furniture/SOF/SOF-TRK-MDR-300/SOF-TRK-MDR-300.glb",
+  "web_glb": "library/furniture/SOF/SOF-TRK-MDR-300/SOF-TRK-MDR-300_web.glb",
+  "plan_svg": "library/furniture/SOF/SOF-TRK-MDR-300/SOF-TRK-MDR-300_plan.svg",
+  "ifc": "library/furniture/SOF/SOF-TRK-MDR-300/SOF-TRK-MDR-300.ifc",
+  "thumb": "library/furniture/SOF/SOF-TRK-MDR-300/SOF-TRK-MDR-300_thumb.png",
+  "textures": "library/furniture/SOF/SOF-TRK-MDR-300/textures/"
+ },
+ "build_log": [
+  "   1.7s geometry ok dims=[3.0, 0.986, 0.8025] faces=81080 slots=['upholstery', 'accent', 'metal']",
+  "   1.7s seat height 0.44",
+  "   4.0s blend + full glb ok, textures=9",
+  "  29.8s plan svg ok",
+  "  30.7s ifc ok",
+  " 380.9s thumbnail ok",
+  " 390.1s web glb 0.49 MB, tex 512px q75, tris 100000, draco=True"
+ ]
+}

@@ -1,0 +1,61 @@
+{
+ "code": "BED-STL-MDR-160",
+ "dims_m": [
+  1.9617,
+  2.3046,
+  1.2483
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "metal",
+  "wood",
+  "fabric",
+  "bedding",
+  "cushion"
+ ],
+ "full_tris": 293544,
+ "web_tris": 100000,
+ "web_bytes": 659360,
+ "web_tex_px": 512,
+ "web_draco": true,
+ "textures": [
+  "BED-STL-MDR-160_Fabric066Charcoal_Color_2k.jpg",
+  "BED-STL-MDR-160_Fabric066Charcoal_NormalGL_2k.jpg",
+  "BED-STL-MDR-160_Fabric066Charcoal_Roughness_2k.jpg",
+  "BED-STL-MDR-160_Fabric066White_Color_2k.jpg",
+  "BED-STL-MDR-160_Fabric066White_NormalGL_2k.jpg",
+  "BED-STL-MDR-160_Fabric066White_Roughness_2k.jpg",
+  "BED-STL-MDR-160_MatteBlackPVD001_Color_2k.jpg",
+  "BED-STL-MDR-160_MatteBlackPVD001_NormalGL_2k.jpg",
+  "BED-STL-MDR-160_MatteBlackPVD001_Roughness_2k.jpg",
+  "BED-STL-MDR-160_Wood068Smoked_Color_2k.jpg",
+  "BED-STL-MDR-160_Wood068Smoked_NormalGL_2k.jpg",
+  "BED-STL-MDR-160_Wood068Smoked_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/modern_b32.py, bed_steel_frame)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/BED/BED-STL-MDR-160/BED-STL-MDR-160.blend",
+  "glb": "library/furniture/BED/BED-STL-MDR-160/BED-STL-MDR-160.glb",
+  "web_glb": "library/furniture/BED/BED-STL-MDR-160/BED-STL-MDR-160_web.glb",
+  "plan_svg": "library/furniture/BED/BED-STL-MDR-160/BED-STL-MDR-160_plan.svg",
+  "ifc": "library/furniture/BED/BED-STL-MDR-160/BED-STL-MDR-160.ifc",
+  "thumb": "library/furniture/BED/BED-STL-MDR-160/BED-STL-MDR-160_thumb.png",
+  "textures": "library/furniture/BED/BED-STL-MDR-160/textures/"
+ },
+ "build_log": [
+  "   4.3s geometry ok dims=[1.9617, 2.3046, 1.2483] faces=150800 slots=['metal', 'wood', 'fabric', 'bedding', 'cushion']",
+  "   4.3s seat height None",
+  "full glb textures re-encoded JPEG q92 (22.3 MB)",
+  "  18.2s blend + full glb ok, textures=12",
+  "  54.1s plan svg ok",
+  "  55.0s ifc ok",
+  " 480.1s thumbnail ok",
+  " 542.5s web glb 0.66 MB, tex 512px q75, tris 100000, draco=True"
+ ]
+}

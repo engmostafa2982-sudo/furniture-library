@@ -1,0 +1,51 @@
+{
+ "code": "SOF-SHL-MDR-220",
+ "dims_m": [
+  2.2,
+  0.93,
+  0.76
+ ],
+ "seat_height_m": 0.43,
+ "slots": [
+  "wood",
+  "upholstery"
+ ],
+ "full_tris": 65272,
+ "web_tris": 65272,
+ "web_bytes": 891972,
+ "web_tex_px": 1024,
+ "web_draco": true,
+ "textures": [
+  "SOF-SHL-MDR-220_Leather029Black_Color_2k.jpg",
+  "SOF-SHL-MDR-220_Leather029Black_NormalGL_2k.jpg",
+  "SOF-SHL-MDR-220_Leather029Black_Roughness_2k.jpg",
+  "SOF-SHL-MDR-220_PaintBlack001_Color_2k.jpg",
+  "SOF-SHL-MDR-220_PaintBlack001_NormalGL_2k.jpg",
+  "SOF-SHL-MDR-220_PaintBlack001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/sofa_kit.py, sofa)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/SOF/SOF-SHL-MDR-220/SOF-SHL-MDR-220.blend",
+  "glb": "library/furniture/SOF/SOF-SHL-MDR-220/SOF-SHL-MDR-220.glb",
+  "web_glb": "library/furniture/SOF/SOF-SHL-MDR-220/SOF-SHL-MDR-220_web.glb",
+  "plan_svg": "library/furniture/SOF/SOF-SHL-MDR-220/SOF-SHL-MDR-220_plan.svg",
+  "ifc": "library/furniture/SOF/SOF-SHL-MDR-220/SOF-SHL-MDR-220.ifc",
+  "thumb": "library/furniture/SOF/SOF-SHL-MDR-220/SOF-SHL-MDR-220_thumb.png",
+  "textures": "library/furniture/SOF/SOF-SHL-MDR-220/textures/"
+ },
+ "build_log": [
+  "   0.5s geometry ok dims=[2.2, 0.93, 0.76] faces=33936 slots=['wood', 'upholstery']",
+  "   0.5s seat height 0.43",
+  "   2.1s blend + full glb ok, textures=6",
+  "  22.0s plan svg ok",
+  "  22.6s ifc ok",
+  " 370.5s thumbnail ok",
+  " 373.5s web glb 0.89 MB, tex 1024px q80, tris 65272, draco=True"
+ ]
+}

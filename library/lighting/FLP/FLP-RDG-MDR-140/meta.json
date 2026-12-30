@@ -1,0 +1,49 @@
+{
+ "code": "FLP-RDG-MDR-140",
+ "dims_m": [
+  0.28,
+  0.6817,
+  1.5371
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "base",
+  "metal",
+  "shade"
+ ],
+ "full_tris": 2596,
+ "web_tris": 2596,
+ "web_bytes": 363596,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "FLP-RDG-MDR-140_MatteBlackPVD001_Color_2k.jpg",
+  "FLP-RDG-MDR-140_MatteBlackPVD001_NormalGL_2k.jpg",
+  "FLP-RDG-MDR-140_MatteBlackPVD001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/modern_b32.py, floor_lamp_reading_pivot)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/lighting/FLP/FLP-RDG-MDR-140/FLP-RDG-MDR-140.blend",
+  "glb": "library/lighting/FLP/FLP-RDG-MDR-140/FLP-RDG-MDR-140.glb",
+  "web_glb": "library/lighting/FLP/FLP-RDG-MDR-140/FLP-RDG-MDR-140_web.glb",
+  "plan_svg": "library/lighting/FLP/FLP-RDG-MDR-140/FLP-RDG-MDR-140_plan.svg",
+  "ifc": "library/lighting/FLP/FLP-RDG-MDR-140/FLP-RDG-MDR-140.ifc",
+  "thumb": "library/lighting/FLP/FLP-RDG-MDR-140/FLP-RDG-MDR-140_thumb.png",
+  "textures": "library/lighting/FLP/FLP-RDG-MDR-140/textures/"
+ },
+ "build_log": [
+  "   0.5s geometry ok dims=[0.28, 0.6817, 1.5371] faces=1262 slots=['base', 'metal', 'shade']",
+  "   0.5s seat height None",
+  "   2.3s blend + full glb ok, textures=3",
+  "   6.8s plan svg ok",
+  "   7.3s ifc ok",
+  " 190.1s thumbnail ok",
+  " 190.3s web glb 0.36 MB, tex 1024px q82, tris 2596, draco=False"
+ ]
+}

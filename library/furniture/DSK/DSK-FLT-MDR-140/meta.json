@@ -1,0 +1,52 @@
+{
+ "code": "DSK-FLT-MDR-140",
+ "dims_m": [
+  1.4,
+  0.65,
+  0.75
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "top",
+  "body",
+  "drawer"
+ ],
+ "full_tris": 664,
+ "web_tris": 664,
+ "web_bytes": 571368,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "DSK-FLT-MDR-140_PaintWhite001_Color_2k.jpg",
+  "DSK-FLT-MDR-140_PaintWhite001_NormalGL_2k.jpg",
+  "DSK-FLT-MDR-140_PaintWhite001_Roughness_2k.jpg",
+  "DSK-FLT-MDR-140_Wood066_Color_2k.jpg",
+  "DSK-FLT-MDR-140_Wood066_NormalGL_2k.jpg",
+  "DSK-FLT-MDR-140_Wood066_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/modern_b32.py, desk_floating_drawer)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/DSK/DSK-FLT-MDR-140/DSK-FLT-MDR-140.blend",
+  "glb": "library/furniture/DSK/DSK-FLT-MDR-140/DSK-FLT-MDR-140.glb",
+  "web_glb": "library/furniture/DSK/DSK-FLT-MDR-140/DSK-FLT-MDR-140_web.glb",
+  "plan_svg": "library/furniture/DSK/DSK-FLT-MDR-140/DSK-FLT-MDR-140_plan.svg",
+  "ifc": "library/furniture/DSK/DSK-FLT-MDR-140/DSK-FLT-MDR-140.ifc",
+  "thumb": "library/furniture/DSK/DSK-FLT-MDR-140/DSK-FLT-MDR-140_thumb.png",
+  "textures": "library/furniture/DSK/DSK-FLT-MDR-140/textures/"
+ },
+ "build_log": [
+  "   0.3s geometry ok dims=[1.4, 0.65, 0.75] faces=330 slots=['top', 'body', 'drawer']",
+  "   0.3s seat height None",
+  "   2.8s blend + full glb ok, textures=6",
+  "   3.8s plan svg ok",
+  "   4.2s ifc ok",
+  " 534.8s thumbnail ok",
+  " 537.8s web glb 0.57 MB, tex 1024px q82, tris 664, draco=False"
+ ]
+}

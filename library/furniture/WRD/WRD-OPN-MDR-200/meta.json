@@ -1,0 +1,56 @@
+{
+ "code": "WRD-OPN-MDR-200",
+ "dims_m": [
+  2.0,
+  0.627,
+  2.3
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "body",
+  "door",
+  "metal",
+  "drawer"
+ ],
+ "full_tris": 1312,
+ "web_tris": 1312,
+ "web_bytes": 861512,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "WRD-OPN-MDR-200_MatteBlackPVD001_Color_2k.jpg",
+  "WRD-OPN-MDR-200_MatteBlackPVD001_NormalGL_2k.jpg",
+  "WRD-OPN-MDR-200_MatteBlackPVD001_Roughness_2k.jpg",
+  "WRD-OPN-MDR-200_PaintWhite001_Color_2k.jpg",
+  "WRD-OPN-MDR-200_PaintWhite001_NormalGL_2k.jpg",
+  "WRD-OPN-MDR-200_PaintWhite001_Roughness_2k.jpg",
+  "WRD-OPN-MDR-200_Wood066_Color_2k.jpg",
+  "WRD-OPN-MDR-200_Wood066_NormalGL_2k.jpg",
+  "WRD-OPN-MDR-200_Wood066_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/modern_b32.py, wardrobe_open_combo)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/WRD/WRD-OPN-MDR-200/WRD-OPN-MDR-200.blend",
+  "glb": "library/furniture/WRD/WRD-OPN-MDR-200/WRD-OPN-MDR-200.glb",
+  "web_glb": "library/furniture/WRD/WRD-OPN-MDR-200/WRD-OPN-MDR-200_web.glb",
+  "plan_svg": "library/furniture/WRD/WRD-OPN-MDR-200/WRD-OPN-MDR-200_plan.svg",
+  "ifc": "library/furniture/WRD/WRD-OPN-MDR-200/WRD-OPN-MDR-200.ifc",
+  "thumb": "library/furniture/WRD/WRD-OPN-MDR-200/WRD-OPN-MDR-200_thumb.png",
+  "textures": "library/furniture/WRD/WRD-OPN-MDR-200/textures/"
+ },
+ "build_log": [
+  "   0.5s geometry ok dims=[2.0, 0.627, 2.3] faces=636 slots=['body', 'door', 'metal', 'drawer']",
+  "   0.5s seat height None",
+  "   4.4s blend + full glb ok, textures=9",
+  "   6.1s plan svg ok",
+  "   6.8s ifc ok",
+  " 457.8s thumbnail ok",
+  " 461.7s web glb 0.86 MB, tex 1024px q82, tris 1312, draco=False"
+ ]
+}

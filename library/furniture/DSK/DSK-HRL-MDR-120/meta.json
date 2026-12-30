@@ -1,0 +1,52 @@
+{
+ "code": "DSK-HRL-MDR-120",
+ "dims_m": [
+  1.2,
+  0.6,
+  0.778
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "top",
+  "metal",
+  "wood"
+ ],
+ "full_tris": 636,
+ "web_tris": 636,
+ "web_bytes": 580140,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "DSK-HRL-MDR-120_MatteBlackPVD001_Color_2k.jpg",
+  "DSK-HRL-MDR-120_MatteBlackPVD001_NormalGL_2k.jpg",
+  "DSK-HRL-MDR-120_MatteBlackPVD001_Roughness_2k.jpg",
+  "DSK-HRL-MDR-120_Wood066_Color_2k.jpg",
+  "DSK-HRL-MDR-120_Wood066_NormalGL_2k.jpg",
+  "DSK-HRL-MDR-120_Wood066_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/modern_b32.py, desk_hairline)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/DSK/DSK-HRL-MDR-120/DSK-HRL-MDR-120.blend",
+  "glb": "library/furniture/DSK/DSK-HRL-MDR-120/DSK-HRL-MDR-120.glb",
+  "web_glb": "library/furniture/DSK/DSK-HRL-MDR-120/DSK-HRL-MDR-120_web.glb",
+  "plan_svg": "library/furniture/DSK/DSK-HRL-MDR-120/DSK-HRL-MDR-120_plan.svg",
+  "ifc": "library/furniture/DSK/DSK-HRL-MDR-120/DSK-HRL-MDR-120.ifc",
+  "thumb": "library/furniture/DSK/DSK-HRL-MDR-120/DSK-HRL-MDR-120_thumb.png",
+  "textures": "library/furniture/DSK/DSK-HRL-MDR-120/textures/"
+ },
+ "build_log": [
+  "   0.2s geometry ok dims=[1.2, 0.6, 0.778] faces=234 slots=['top', 'metal', 'wood']",
+  "   0.2s seat height None",
+  "   3.9s blend + full glb ok, textures=6",
+  "   4.7s plan svg ok",
+  "   5.6s ifc ok",
+  " 422.0s thumbnail ok",
+  " 427.5s web glb 0.58 MB, tex 1024px q82, tris 636, draco=False"
+ ]
+}

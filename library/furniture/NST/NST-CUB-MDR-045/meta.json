@@ -1,0 +1,48 @@
+{
+ "code": "NST-CUB-MDR-045",
+ "dims_m": [
+  0.45,
+  0.41,
+  0.5
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "body",
+  "drawer"
+ ],
+ "full_tris": 356,
+ "web_tris": 356,
+ "web_bytes": 205192,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "NST-CUB-MDR-045_PaintBlack001_Color_2k.jpg",
+  "NST-CUB-MDR-045_PaintBlack001_NormalGL_2k.jpg",
+  "NST-CUB-MDR-045_PaintBlack001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/modern_b32.py, nightstand_cube_drawer)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/NST/NST-CUB-MDR-045/NST-CUB-MDR-045.blend",
+  "glb": "library/furniture/NST/NST-CUB-MDR-045/NST-CUB-MDR-045.glb",
+  "web_glb": "library/furniture/NST/NST-CUB-MDR-045/NST-CUB-MDR-045_web.glb",
+  "plan_svg": "library/furniture/NST/NST-CUB-MDR-045/NST-CUB-MDR-045_plan.svg",
+  "ifc": "library/furniture/NST/NST-CUB-MDR-045/NST-CUB-MDR-045.ifc",
+  "thumb": "library/furniture/NST/NST-CUB-MDR-045/NST-CUB-MDR-045_thumb.png",
+  "textures": "library/furniture/NST/NST-CUB-MDR-045/textures/"
+ },
+ "build_log": [
+  "   0.3s geometry ok dims=[0.45, 0.41, 0.5] faces=174 slots=['body', 'drawer']",
+  "   0.3s seat height None",
+  "   1.5s blend + full glb ok, textures=3",
+  "   2.1s plan svg ok",
+  "   2.6s ifc ok",
+  " 449.9s thumbnail ok",
+  " 450.2s web glb 0.21 MB, tex 1024px q82, tris 356, draco=False"
+ ]
+}

@@ -1,0 +1,51 @@
+{
+ "code": "DTB-TRV-MDR-220",
+ "dims_m": [
+  2.2,
+  0.95,
+  0.7532
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "top",
+  "metal"
+ ],
+ "full_tris": 864,
+ "web_tris": 864,
+ "web_bytes": 487940,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "DTB-TRV-MDR-220_MatteBlackPVD001_Color_2k.jpg",
+  "DTB-TRV-MDR-220_MatteBlackPVD001_NormalGL_2k.jpg",
+  "DTB-TRV-MDR-220_MatteBlackPVD001_Roughness_2k.jpg",
+  "DTB-TRV-MDR-220_PaintBlack001_Color_2k.jpg",
+  "DTB-TRV-MDR-220_PaintBlack001_NormalGL_2k.jpg",
+  "DTB-TRV-MDR-220_PaintBlack001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/modern_b32.py, table_trestle_v)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/DTB/DTB-TRV-MDR-220/DTB-TRV-MDR-220.blend",
+  "glb": "library/furniture/DTB/DTB-TRV-MDR-220/DTB-TRV-MDR-220.glb",
+  "web_glb": "library/furniture/DTB/DTB-TRV-MDR-220/DTB-TRV-MDR-220_web.glb",
+  "plan_svg": "library/furniture/DTB/DTB-TRV-MDR-220/DTB-TRV-MDR-220_plan.svg",
+  "ifc": "library/furniture/DTB/DTB-TRV-MDR-220/DTB-TRV-MDR-220.ifc",
+  "thumb": "library/furniture/DTB/DTB-TRV-MDR-220/DTB-TRV-MDR-220_thumb.png",
+  "textures": "library/furniture/DTB/DTB-TRV-MDR-220/textures/"
+ },
+ "build_log": [
+  "   0.3s geometry ok dims=[2.2, 0.95, 0.7532] faces=432 slots=['top', 'metal']",
+  "   0.3s seat height None",
+  "   1.6s blend + full glb ok, textures=6",
+  "   3.2s plan svg ok",
+  "   3.9s ifc ok",
+  " 368.4s thumbnail ok",
+  " 368.9s web glb 0.49 MB, tex 1024px q82, tris 864, draco=False"
+ ]
+}

@@ -1,0 +1,51 @@
+{
+ "code": "CNS-CNT-MDR-130",
+ "dims_m": [
+  1.3,
+  0.36,
+  0.8
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "body",
+  "drawer"
+ ],
+ "full_tris": 556,
+ "web_tris": 556,
+ "web_bytes": 496988,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "CNS-CNT-MDR-130_PaintBlack001_Color_2k.jpg",
+  "CNS-CNT-MDR-130_PaintBlack001_NormalGL_2k.jpg",
+  "CNS-CNT-MDR-130_PaintBlack001_Roughness_2k.jpg",
+  "CNS-CNT-MDR-130_Wood066_Color_2k.jpg",
+  "CNS-CNT-MDR-130_Wood066_NormalGL_2k.jpg",
+  "CNS-CNT-MDR-130_Wood066_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/modern_b32.py, console_cantilever)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/CNS/CNS-CNT-MDR-130/CNS-CNT-MDR-130.blend",
+  "glb": "library/furniture/CNS/CNS-CNT-MDR-130/CNS-CNT-MDR-130.glb",
+  "web_glb": "library/furniture/CNS/CNS-CNT-MDR-130/CNS-CNT-MDR-130_web.glb",
+  "plan_svg": "library/furniture/CNS/CNS-CNT-MDR-130/CNS-CNT-MDR-130_plan.svg",
+  "ifc": "library/furniture/CNS/CNS-CNT-MDR-130/CNS-CNT-MDR-130.ifc",
+  "thumb": "library/furniture/CNS/CNS-CNT-MDR-130/CNS-CNT-MDR-130_thumb.png",
+  "textures": "library/furniture/CNS/CNS-CNT-MDR-130/textures/"
+ },
+ "build_log": [
+  "   0.3s geometry ok dims=[1.3, 0.36, 0.8] faces=276 slots=['body', 'drawer']",
+  "   0.3s seat height None",
+  "   3.3s blend + full glb ok, textures=6",
+  "   4.3s plan svg ok",
+  "   4.8s ifc ok",
+  " 310.8s thumbnail ok",
+  " 314.6s web glb 0.50 MB, tex 1024px q82, tris 556, draco=False"
+ ]
+}

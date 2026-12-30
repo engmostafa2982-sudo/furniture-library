@@ -1,0 +1,48 @@
+{
+ "code": "TVU-FLT-MDR-240",
+ "dims_m": [
+  2.4,
+  0.419,
+  0.36
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "body",
+  "door"
+ ],
+ "full_tris": 372,
+ "web_tris": 372,
+ "web_bytes": 274760,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "TVU-FLT-MDR-240_PaintWhite001_Color_2k.jpg",
+  "TVU-FLT-MDR-240_PaintWhite001_NormalGL_2k.jpg",
+  "TVU-FLT-MDR-240_PaintWhite001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/modern_b32.py, tv_low_float)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/TVU/TVU-FLT-MDR-240/TVU-FLT-MDR-240.blend",
+  "glb": "library/furniture/TVU/TVU-FLT-MDR-240/TVU-FLT-MDR-240.glb",
+  "web_glb": "library/furniture/TVU/TVU-FLT-MDR-240/TVU-FLT-MDR-240_web.glb",
+  "plan_svg": "library/furniture/TVU/TVU-FLT-MDR-240/TVU-FLT-MDR-240_plan.svg",
+  "ifc": "library/furniture/TVU/TVU-FLT-MDR-240/TVU-FLT-MDR-240.ifc",
+  "thumb": "library/furniture/TVU/TVU-FLT-MDR-240/TVU-FLT-MDR-240_thumb.png",
+  "textures": "library/furniture/TVU/TVU-FLT-MDR-240/textures/"
+ },
+ "build_log": [
+  "   0.3s geometry ok dims=[2.4, 0.419, 0.36] faces=180 slots=['body', 'door']",
+  "   0.3s seat height None",
+  "   1.5s blend + full glb ok, textures=3",
+  "   2.0s plan svg ok",
+  "   2.5s ifc ok",
+  " 346.9s thumbnail ok",
+  " 347.2s web glb 0.27 MB, tex 1024px q82, tris 372, draco=False"
+ ]
+}

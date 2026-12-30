@@ -1,0 +1,51 @@
+{
+ "code": "FLP-COL-MDR-160",
+ "dims_m": [
+  0.34,
+  0.34,
+  1.6
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "metal",
+  "glass"
+ ],
+ "full_tris": 2168,
+ "web_tris": 2168,
+ "web_bytes": 344996,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "FLP-COL-MDR-160_GlassOpal001_Color_2k.jpg",
+  "FLP-COL-MDR-160_GlassOpal001_NormalGL_2k.jpg",
+  "FLP-COL-MDR-160_GlassOpal001_Roughness_2k.jpg",
+  "FLP-COL-MDR-160_MatteBlackPVD001_Color_2k.jpg",
+  "FLP-COL-MDR-160_MatteBlackPVD001_NormalGL_2k.jpg",
+  "FLP-COL-MDR-160_MatteBlackPVD001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/modern_b32.py, floor_lamp_column_led)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/lighting/FLP/FLP-COL-MDR-160/FLP-COL-MDR-160.blend",
+  "glb": "library/lighting/FLP/FLP-COL-MDR-160/FLP-COL-MDR-160.glb",
+  "web_glb": "library/lighting/FLP/FLP-COL-MDR-160/FLP-COL-MDR-160_web.glb",
+  "plan_svg": "library/lighting/FLP/FLP-COL-MDR-160/FLP-COL-MDR-160_plan.svg",
+  "ifc": "library/lighting/FLP/FLP-COL-MDR-160/FLP-COL-MDR-160.ifc",
+  "thumb": "library/lighting/FLP/FLP-COL-MDR-160/FLP-COL-MDR-160_thumb.png",
+  "textures": "library/lighting/FLP/FLP-COL-MDR-160/textures/"
+ },
+ "build_log": [
+  "   0.1s geometry ok dims=[0.34, 0.34, 1.6] faces=871 slots=['metal', 'glass']",
+  "   0.1s seat height None",
+  "   0.4s blend + full glb ok, textures=6",
+  "   3.1s plan svg ok",
+  "   3.4s ifc ok",
+  " 286.6s thumbnail ok",
+  " 286.9s web glb 0.34 MB, tex 1024px q82, tris 2168, draco=False"
+ ]
+}

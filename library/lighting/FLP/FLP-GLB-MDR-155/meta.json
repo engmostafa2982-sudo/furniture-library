@@ -1,0 +1,55 @@
+{
+ "code": "FLP-GLB-MDR-155",
+ "dims_m": [
+  0.38,
+  0.38,
+  1.55
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "stone",
+  "metal",
+  "glass"
+ ],
+ "full_tris": 4020,
+ "web_tris": 4020,
+ "web_bytes": 673948,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "FLP-GLB-MDR-155_GlassOpal001_Color_2k.jpg",
+  "FLP-GLB-MDR-155_GlassOpal001_NormalGL_2k.jpg",
+  "FLP-GLB-MDR-155_GlassOpal001_Roughness_2k.jpg",
+  "FLP-GLB-MDR-155_Marble016_Color_2k.jpg",
+  "FLP-GLB-MDR-155_Marble016_NormalGL_2k.jpg",
+  "FLP-GLB-MDR-155_Marble016_Roughness_2k.jpg",
+  "FLP-GLB-MDR-155_MatteBlackPVD001_Color_2k.jpg",
+  "FLP-GLB-MDR-155_MatteBlackPVD001_NormalGL_2k.jpg",
+  "FLP-GLB-MDR-155_MatteBlackPVD001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/modern_b32.py, floor_lamp_globe_stand)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/lighting/FLP/FLP-GLB-MDR-155/FLP-GLB-MDR-155.blend",
+  "glb": "library/lighting/FLP/FLP-GLB-MDR-155/FLP-GLB-MDR-155.glb",
+  "web_glb": "library/lighting/FLP/FLP-GLB-MDR-155/FLP-GLB-MDR-155_web.glb",
+  "plan_svg": "library/lighting/FLP/FLP-GLB-MDR-155/FLP-GLB-MDR-155_plan.svg",
+  "ifc": "library/lighting/FLP/FLP-GLB-MDR-155/FLP-GLB-MDR-155.ifc",
+  "thumb": "library/lighting/FLP/FLP-GLB-MDR-155/FLP-GLB-MDR-155_thumb.png",
+  "textures": "library/lighting/FLP/FLP-GLB-MDR-155/textures/"
+ },
+ "build_log": [
+  "   0.6s geometry ok dims=[0.38, 0.38, 1.55] faces=1902 slots=['stone', 'metal', 'glass']",
+  "   0.6s seat height None",
+  "   3.1s blend + full glb ok, textures=9",
+  "   9.8s plan svg ok",
+  "  10.4s ifc ok",
+  " 309.2s thumbnail ok",
+  " 311.2s web glb 0.67 MB, tex 1024px q82, tris 4020, draco=False"
+ ]
+}

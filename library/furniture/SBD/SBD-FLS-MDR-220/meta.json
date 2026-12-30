@@ -1,0 +1,52 @@
+{
+ "code": "SBD-FLS-MDR-220",
+ "dims_m": [
+  2.2,
+  0.45,
+  0.7
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "legs",
+  "body",
+  "door"
+ ],
+ "full_tris": 1144,
+ "web_tris": 1144,
+ "web_bytes": 553344,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "SBD-FLS-MDR-220_MatteBlackPVD001_Color_2k.jpg",
+  "SBD-FLS-MDR-220_MatteBlackPVD001_NormalGL_2k.jpg",
+  "SBD-FLS-MDR-220_MatteBlackPVD001_Roughness_2k.jpg",
+  "SBD-FLS-MDR-220_PaintGreige001_Color_2k.jpg",
+  "SBD-FLS-MDR-220_PaintGreige001_NormalGL_2k.jpg",
+  "SBD-FLS-MDR-220_PaintGreige001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/modern_b32.py, sideboard_flush_long)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/SBD/SBD-FLS-MDR-220/SBD-FLS-MDR-220.blend",
+  "glb": "library/furniture/SBD/SBD-FLS-MDR-220/SBD-FLS-MDR-220.glb",
+  "web_glb": "library/furniture/SBD/SBD-FLS-MDR-220/SBD-FLS-MDR-220_web.glb",
+  "plan_svg": "library/furniture/SBD/SBD-FLS-MDR-220/SBD-FLS-MDR-220_plan.svg",
+  "ifc": "library/furniture/SBD/SBD-FLS-MDR-220/SBD-FLS-MDR-220.ifc",
+  "thumb": "library/furniture/SBD/SBD-FLS-MDR-220/SBD-FLS-MDR-220_thumb.png",
+  "textures": "library/furniture/SBD/SBD-FLS-MDR-220/textures/"
+ },
+ "build_log": [
+  "   0.3s geometry ok dims=[2.2, 0.45, 0.7] faces=564 slots=['legs', 'body', 'door']",
+  "   0.3s seat height None",
+  "   2.1s blend + full glb ok, textures=6",
+  "   4.7s plan svg ok",
+  "   5.3s ifc ok",
+  " 366.3s thumbnail ok",
+  " 366.7s web glb 0.55 MB, tex 1024px q82, tris 1144, draco=False"
+ ]
+}
