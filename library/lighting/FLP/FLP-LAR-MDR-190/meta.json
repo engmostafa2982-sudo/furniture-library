@@ -1,0 +1,52 @@
+{
+ "code": "FLP-LAR-MDR-190",
+ "dims_m": [
+  1.2552,
+  0.3,
+  1.7576
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "base",
+  "metal",
+  "glass"
+ ],
+ "full_tris": 1124,
+ "web_tris": 1124,
+ "web_bytes": 311080,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "FLP-LAR-MDR-190_GlassOpal001_Color_2k.jpg",
+  "FLP-LAR-MDR-190_GlassOpal001_NormalGL_2k.jpg",
+  "FLP-LAR-MDR-190_GlassOpal001_Roughness_2k.jpg",
+  "FLP-LAR-MDR-190_MatteBlackPVD001_Color_2k.jpg",
+  "FLP-LAR-MDR-190_MatteBlackPVD001_NormalGL_2k.jpg",
+  "FLP-LAR-MDR-190_MatteBlackPVD001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/modern_b36.py, floor_lamp_line_arc)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/lighting/FLP/FLP-LAR-MDR-190/FLP-LAR-MDR-190.blend",
+  "glb": "library/lighting/FLP/FLP-LAR-MDR-190/FLP-LAR-MDR-190.glb",
+  "web_glb": "library/lighting/FLP/FLP-LAR-MDR-190/FLP-LAR-MDR-190_web.glb",
+  "plan_svg": "library/lighting/FLP/FLP-LAR-MDR-190/FLP-LAR-MDR-190_plan.svg",
+  "ifc": "library/lighting/FLP/FLP-LAR-MDR-190/FLP-LAR-MDR-190.ifc",
+  "thumb": "library/lighting/FLP/FLP-LAR-MDR-190/FLP-LAR-MDR-190_thumb.png",
+  "textures": "library/lighting/FLP/FLP-LAR-MDR-190/textures/"
+ },
+ "build_log": [
+  "   0.4s geometry ok dims=[1.2552, 0.3, 1.7576] faces=542 slots=['base', 'metal', 'glass']",
+  "   0.4s seat height None",
+  "   1.9s blend + full glb ok, textures=6",
+  "   3.6s plan svg ok",
+  "   4.1s ifc ok",
+  " 310.0s thumbnail ok",
+  " 310.3s web glb 0.31 MB, tex 1024px q82, tris 1124, draco=False"
+ ]
+}

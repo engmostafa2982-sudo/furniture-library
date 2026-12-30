@@ -1,0 +1,51 @@
+{
+ "code": "SOF-CHN-MDR-200",
+ "dims_m": [
+  2.0,
+  0.9,
+  0.78
+ ],
+ "seat_height_m": 0.43,
+ "slots": [
+  "upholstery",
+  "metal"
+ ],
+ "full_tris": 116348,
+ "web_tris": 24000,
+ "web_bytes": 901904,
+ "web_tex_px": 512,
+ "web_draco": false,
+ "textures": [
+  "SOF-CHN-MDR-200_Boucle001_Color_2k.jpg",
+  "SOF-CHN-MDR-200_Boucle001_NormalGL_2k.jpg",
+  "SOF-CHN-MDR-200_Boucle001_Roughness_2k.jpg",
+  "SOF-CHN-MDR-200_MatteBlackPVD001_Color_2k.jpg",
+  "SOF-CHN-MDR-200_MatteBlackPVD001_NormalGL_2k.jpg",
+  "SOF-CHN-MDR-200_MatteBlackPVD001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/sofa_kit.py, sofa)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/SOF/SOF-CHN-MDR-200/SOF-CHN-MDR-200.blend",
+  "glb": "library/furniture/SOF/SOF-CHN-MDR-200/SOF-CHN-MDR-200.glb",
+  "web_glb": "library/furniture/SOF/SOF-CHN-MDR-200/SOF-CHN-MDR-200_web.glb",
+  "plan_svg": "library/furniture/SOF/SOF-CHN-MDR-200/SOF-CHN-MDR-200_plan.svg",
+  "ifc": "library/furniture/SOF/SOF-CHN-MDR-200/SOF-CHN-MDR-200.ifc",
+  "thumb": "library/furniture/SOF/SOF-CHN-MDR-200/SOF-CHN-MDR-200_thumb.png",
+  "textures": "library/furniture/SOF/SOF-CHN-MDR-200/textures/"
+ },
+ "build_log": [
+  "   0.7s geometry ok dims=[2.0, 0.9, 0.78] faces=60562 slots=['upholstery', 'metal']",
+  "   0.7s seat height 0.43",
+  "   1.2s blend + full glb ok, textures=6",
+  "  12.0s plan svg ok",
+  "  12.3s ifc ok",
+  " 824.4s thumbnail ok",
+  " 833.5s web glb 0.90 MB, tex 512px q75, tris 24000, draco=False"
+ ]
+}

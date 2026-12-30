@@ -1,0 +1,59 @@
+{
+ "code": "BED-WNG-MDR-180",
+ "dims_m": [
+  2.2,
+  2.134,
+  1.15
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "fabric",
+  "metal",
+  "bedding",
+  "cushion"
+ ],
+ "full_tris": 109048,
+ "web_tris": 100000,
+ "web_bytes": 521316,
+ "web_tex_px": 512,
+ "web_draco": true,
+ "textures": [
+  "BED-WNG-MDR-180_Fabric066Charcoal_Color_2k.jpg",
+  "BED-WNG-MDR-180_Fabric066Charcoal_NormalGL_2k.jpg",
+  "BED-WNG-MDR-180_Fabric066Charcoal_Roughness_2k.jpg",
+  "BED-WNG-MDR-180_Fabric066White_Color_2k.jpg",
+  "BED-WNG-MDR-180_Fabric066White_NormalGL_2k.jpg",
+  "BED-WNG-MDR-180_Fabric066White_Roughness_2k.jpg",
+  "BED-WNG-MDR-180_Fabric084Slate_Color_2k.jpg",
+  "BED-WNG-MDR-180_Fabric084Slate_NormalGL_2k.jpg",
+  "BED-WNG-MDR-180_Fabric084Slate_Roughness_2k.jpg",
+  "BED-WNG-MDR-180_MatteBlackPVD001_Color_2k.jpg",
+  "BED-WNG-MDR-180_MatteBlackPVD001_NormalGL_2k.jpg",
+  "BED-WNG-MDR-180_MatteBlackPVD001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/modern_b36.py, bed_wing_headboard)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/BED/BED-WNG-MDR-180/BED-WNG-MDR-180.blend",
+  "glb": "library/furniture/BED/BED-WNG-MDR-180/BED-WNG-MDR-180.glb",
+  "web_glb": "library/furniture/BED/BED-WNG-MDR-180/BED-WNG-MDR-180_web.glb",
+  "plan_svg": "library/furniture/BED/BED-WNG-MDR-180/BED-WNG-MDR-180_plan.svg",
+  "ifc": "library/furniture/BED/BED-WNG-MDR-180/BED-WNG-MDR-180.ifc",
+  "thumb": "library/furniture/BED/BED-WNG-MDR-180/BED-WNG-MDR-180_thumb.png",
+  "textures": "library/furniture/BED/BED-WNG-MDR-180/textures/"
+ },
+ "build_log": [
+  "   0.6s geometry ok dims=[2.2, 2.134, 1.15] faces=56770 slots=['fabric', 'metal', 'bedding', 'cushion']",
+  "   0.6s seat height None",
+  "   2.9s blend + full glb ok, textures=12",
+  "  23.8s plan svg ok",
+  "  25.0s ifc ok",
+  " 438.3s thumbnail ok",
+  " 458.3s web glb 0.52 MB, tex 512px q75, tris 100000, draco=True"
+ ]
+}

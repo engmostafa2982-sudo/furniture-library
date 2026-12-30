@@ -1,0 +1,55 @@
+{
+ "code": "TLP-DOM-MDR-026",
+ "dims_m": [
+  0.28,
+  0.28,
+  0.36
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "metal",
+  "bulb",
+  "glass"
+ ],
+ "full_tris": 2632,
+ "web_tris": 2632,
+ "web_bytes": 368568,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "TLP-DOM-MDR-026_BulbWarm001_Color_2k.jpg",
+  "TLP-DOM-MDR-026_BulbWarm001_NormalGL_2k.jpg",
+  "TLP-DOM-MDR-026_BulbWarm001_Roughness_2k.jpg",
+  "TLP-DOM-MDR-026_GlassClear001_Color_2k.jpg",
+  "TLP-DOM-MDR-026_GlassClear001_NormalGL_2k.jpg",
+  "TLP-DOM-MDR-026_GlassClear001_Roughness_2k.jpg",
+  "TLP-DOM-MDR-026_MatteBlackPVD001_Color_2k.jpg",
+  "TLP-DOM-MDR-026_MatteBlackPVD001_NormalGL_2k.jpg",
+  "TLP-DOM-MDR-026_MatteBlackPVD001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/modern_b36.py, table_lamp_glass_dome)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/lighting/TLP/TLP-DOM-MDR-026/TLP-DOM-MDR-026.blend",
+  "glb": "library/lighting/TLP/TLP-DOM-MDR-026/TLP-DOM-MDR-026.glb",
+  "web_glb": "library/lighting/TLP/TLP-DOM-MDR-026/TLP-DOM-MDR-026_web.glb",
+  "plan_svg": "library/lighting/TLP/TLP-DOM-MDR-026/TLP-DOM-MDR-026_plan.svg",
+  "ifc": "library/lighting/TLP/TLP-DOM-MDR-026/TLP-DOM-MDR-026.ifc",
+  "thumb": "library/lighting/TLP/TLP-DOM-MDR-026/TLP-DOM-MDR-026_thumb.png",
+  "textures": "library/lighting/TLP/TLP-DOM-MDR-026/textures/"
+ },
+ "build_log": [
+  "   0.3s geometry ok dims=[0.28, 0.28, 0.36] faces=1348 slots=['metal', 'bulb', 'glass']",
+  "   0.3s seat height None",
+  "   0.9s blend + full glb ok, textures=9",
+  "   5.0s plan svg ok",
+  "   5.5s ifc ok",
+  " 826.9s thumbnail ok",
+  " 827.1s web glb 0.37 MB, tex 1024px q82, tris 2632, draco=False"
+ ]
+}

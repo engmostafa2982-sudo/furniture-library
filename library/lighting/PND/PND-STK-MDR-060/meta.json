@@ -1,0 +1,53 @@
+{
+ "code": "PND-STK-MDR-060",
+ "dims_m": [
+  0.6,
+  0.6,
+  1.092
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "metal",
+  "glass",
+  "base"
+ ],
+ "full_tris": 3284,
+ "web_tris": 3284,
+ "web_bytes": 350404,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "PND-STK-MDR-060_GlassOpal001_Color_2k.jpg",
+  "PND-STK-MDR-060_GlassOpal001_NormalGL_2k.jpg",
+  "PND-STK-MDR-060_GlassOpal001_Roughness_2k.jpg",
+  "PND-STK-MDR-060_Metal007Aged_Color_2k.jpg",
+  "PND-STK-MDR-060_Metal007Aged_Metalness_2k.jpg",
+  "PND-STK-MDR-060_Metal007Aged_NormalGL_2k.jpg",
+  "PND-STK-MDR-060_Metal007Aged_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/modern_b36.py, pendant_stacked_discs)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/lighting/PND/PND-STK-MDR-060/PND-STK-MDR-060.blend",
+  "glb": "library/lighting/PND/PND-STK-MDR-060/PND-STK-MDR-060.glb",
+  "web_glb": "library/lighting/PND/PND-STK-MDR-060/PND-STK-MDR-060_web.glb",
+  "plan_svg": "library/lighting/PND/PND-STK-MDR-060/PND-STK-MDR-060_plan.svg",
+  "ifc": "library/lighting/PND/PND-STK-MDR-060/PND-STK-MDR-060.ifc",
+  "thumb": "library/lighting/PND/PND-STK-MDR-060/PND-STK-MDR-060_thumb.png",
+  "textures": "library/lighting/PND/PND-STK-MDR-060/textures/"
+ },
+ "build_log": [
+  "   0.3s geometry ok dims=[0.6, 0.6, 1.092] faces=1622 slots=['metal', 'glass', 'base']",
+  "   0.3s seat height None",
+  "   3.7s blend + full glb ok, textures=7",
+  "   7.5s plan svg ok",
+  "   8.3s ifc ok",
+  " 327.2s thumbnail ok",
+  " 332.5s web glb 0.35 MB, tex 1024px q82, tris 3284, draco=False"
+ ]
+}

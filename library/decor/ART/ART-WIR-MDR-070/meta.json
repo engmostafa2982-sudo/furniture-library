@@ -1,0 +1,52 @@
+{
+ "code": "ART-WIR-MDR-070",
+ "dims_m": [
+  0.7,
+  0.05,
+  0.9
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "frame",
+  "panel",
+  "wire"
+ ],
+ "full_tris": 2280,
+ "web_tris": 2280,
+ "web_bytes": 605300,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "ART-WIR-MDR-070_MatteBlackPVD001_Color_2k.jpg",
+  "ART-WIR-MDR-070_MatteBlackPVD001_NormalGL_2k.jpg",
+  "ART-WIR-MDR-070_MatteBlackPVD001_Roughness_2k.jpg",
+  "ART-WIR-MDR-070_PaintWhite001_Color_2k.jpg",
+  "ART-WIR-MDR-070_PaintWhite001_NormalGL_2k.jpg",
+  "ART-WIR-MDR-070_PaintWhite001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/modern_b36.py, art_line_wire)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/decor/ART/ART-WIR-MDR-070/ART-WIR-MDR-070.blend",
+  "glb": "library/decor/ART/ART-WIR-MDR-070/ART-WIR-MDR-070.glb",
+  "web_glb": "library/decor/ART/ART-WIR-MDR-070/ART-WIR-MDR-070_web.glb",
+  "plan_svg": "library/decor/ART/ART-WIR-MDR-070/ART-WIR-MDR-070_plan.svg",
+  "ifc": "library/decor/ART/ART-WIR-MDR-070/ART-WIR-MDR-070.ifc",
+  "thumb": "library/decor/ART/ART-WIR-MDR-070/ART-WIR-MDR-070_thumb.png",
+  "textures": "library/decor/ART/ART-WIR-MDR-070/textures/"
+ },
+ "build_log": [
+  "   0.1s geometry ok dims=[0.7, 0.05, 0.9] faces=1144 slots=['frame', 'panel', 'wire']",
+  "   0.1s seat height None",
+  "   0.7s blend + full glb ok, textures=6",
+  "   1.7s plan svg ok",
+  "   1.9s ifc ok",
+  " 392.9s thumbnail ok",
+  " 393.0s web glb 0.61 MB, tex 1024px q82, tris 2280, draco=False"
+ ]
+}

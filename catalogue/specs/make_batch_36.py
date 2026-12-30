@@ -89,12 +89,12 @@ N("BED-PLN-MDR-200", "bed", "bed_plinth_recessed", "Floating platform bed, ivory
   "سرير منصة كينج لمرتبة 200 × 200 سم: إطار وضهر بوكليه أوف وايت على قاعدة سودا داخلة (معروض بالمفارش)",
   {"fabric": [BCL, BCLO, GRGW], "base": [PBK], **BD}, BED, 8200, {"W": 2.00, "H": 1.10}, clr=BC)
 N("BED-CNP-MDR-180", "bed", "bed_steel_canopy", "Steel canopy bed, black, 180 x 200", "سرير بأعمدة حديد (كانوبي)، أسود، 180 × 200",
-  "Canopy bed for a 180 x 200 cm mattress: thin black square-tube steel four-poster frame with top rails, walnut platform and a greige headboard pad (shown with bedding)",
-  "سرير كانوبي لمرتبة 180 × 200 سم: فريم حديد أسود مربع رفيع بـ4 أعمدة وعوارض فوق، منصة جوز وخدادية ضهر جريج (معروض بالمفارش)",
+  "Canopy bed for a 180 x 200 cm mattress: thin black square-tube steel half-tester frame: head posts carrying a top frame 70 cm over the head end, low foot posts, walnut platform and a greige headboard pad (shown with bedding)",
+  "سرير كانوبي لمرتبة 180 × 200 سم: فريم حديد أسود مربع رفيع نص كانوبي: عمودين عند الراس شايلين فريم فوق 70 سم فوق الراس وعمودين واطيين عند الرجلين، منصة جوز وخدادية ضهر جريج (معروض بالمفارش)",
   {"metal": [MBK, BRS, PWH], "wood": [WAL, SMK, PBK, OAK], "fabric": [GRGW, CHRF, BCL], **BD}, BED, 7400, clr=BC)
 N("BED-CNP-MDR-160", "bed", "bed_steel_canopy", "Steel canopy bed, brass, 160 x 200", "سرير كانوبي حديد، نحاسي، 160 × 200",
-  "Canopy bed for a 160 x 200 cm mattress: brushed-brass finish steel four-poster frame, black-stained platform, ivory headboard pad (shown with bedding)",
-  "سرير كانوبي لمرتبة 160 × 200 سم: فريم حديد بلون نحاس مطفي بـ4 أعمدة، منصة مصبوغة أسود، خدادية ضهر أوف وايت (معروض بالمفارش)",
+  "Canopy bed for a 160 x 200 cm mattress: brushed-brass finish steel half-tester frame over the head end with low foot posts, black-stained platform, ivory headboard pad (shown with bedding)",
+  "سرير كانوبي لمرتبة 160 × 200 سم: فريم حديد بلون نحاس مطفي نص كانوبي فوق الراس وعمودين واطيين عند الرجلين، منصة مصبوغة أسود، خدادية ضهر أوف وايت (معروض بالمفارش)",
   {"metal": [BRS, MBK], "wood": [PBK, WAL], "fabric": [BCL, IVRF], **BD}, BED, 6900, {"W": 1.60}, clr=BC)
 N("BED-WNG-MDR-180", "bed", "bed_wing_headboard", "Wing-headboard bed, slate velvet, 180 x 200", "سرير بضهر بأجنحة، قطيفة سليت، 180 × 200",
   "Bed for a 180 x 200 cm mattress: a wide upholstered headboard wrapping forward in two short wings, slim upholstered frame, low black legs, in slate velvet (shown with bedding)",
@@ -185,7 +185,7 @@ N("MIR-RCT-MDR-080", "mirror", "mirror_rect_thin", "Wide full-length mirror, bra
   "Full-length wall mirror 80 x 180 cm in a 10 mm brushed-brass frame with rounded corners", "مراية حيطة بالطول 80 × 180 سم في فريم نحاس مطفي 10 مم بأركان مدورة",
   {"glass": [MIR], "metal": [BRS, MBK]}, BED + ENT, 1450, {"W": 0.80, "H": 1.80})
 N("ART-WIR-MDR-070", "wall_art", "art_line_wire", "Wire line drawing in a box frame", "رسمة خط سلك في فريم بوكس",
-  "Wall art: one continuous bent black wire line (abstract loop) floating in a deep white box frame", "لوحة حيطة: خط سلك أسود واحد متني (حلقة تجريدية) طاير جوا فريم بوكس أبيض عميق",
+  "Wall art: one continuous bent black wire line (an abstract flowing wave) floating in a deep white box frame", "لوحة حيطة: خط سلك أسود واحد متني (موجة تجريدية) طاير جوا فريم بوكس أبيض عميق",
   {"frame": [PWH, PBK, WAL], "panel": [PWH, GRG], "wire": [MBK, BRS]}, LIV + BED + OFF, 890)
 N("ART-WIR-MDR-050", "wall_art", "art_line_wire", "Small wire line drawing, black frame", "رسمة خط سلك صغيرة، فريم أسود",
   "Wall art 50 x 65 cm: a bent brass wire line in a deep black box frame", "لوحة حيطة 50 × 65 سم: خط سلك نحاس متني في فريم بوكس أسود عميق",

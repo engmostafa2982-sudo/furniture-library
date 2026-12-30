@@ -1,0 +1,59 @@
+{
+ "code": "BED-PLN-MDR-200",
+ "dims_m": [
+  2.108,
+  2.208,
+  1.112
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "base",
+  "fabric",
+  "bedding",
+  "cushion"
+ ],
+ "full_tris": 123860,
+ "web_tris": 100000,
+ "web_bytes": 611452,
+ "web_tex_px": 512,
+ "web_draco": true,
+ "textures": [
+  "BED-PLN-MDR-200_Boucle001_Color_2k.jpg",
+  "BED-PLN-MDR-200_Boucle001_NormalGL_2k.jpg",
+  "BED-PLN-MDR-200_Boucle001_Roughness_2k.jpg",
+  "BED-PLN-MDR-200_Fabric066Charcoal_Color_2k.jpg",
+  "BED-PLN-MDR-200_Fabric066Charcoal_NormalGL_2k.jpg",
+  "BED-PLN-MDR-200_Fabric066Charcoal_Roughness_2k.jpg",
+  "BED-PLN-MDR-200_Fabric066White_Color_2k.jpg",
+  "BED-PLN-MDR-200_Fabric066White_NormalGL_2k.jpg",
+  "BED-PLN-MDR-200_Fabric066White_Roughness_2k.jpg",
+  "BED-PLN-MDR-200_PaintBlack001_Color_2k.jpg",
+  "BED-PLN-MDR-200_PaintBlack001_NormalGL_2k.jpg",
+  "BED-PLN-MDR-200_PaintBlack001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/modern_b36.py, bed_plinth_recessed)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/BED/BED-PLN-MDR-200/BED-PLN-MDR-200.blend",
+  "glb": "library/furniture/BED/BED-PLN-MDR-200/BED-PLN-MDR-200.glb",
+  "web_glb": "library/furniture/BED/BED-PLN-MDR-200/BED-PLN-MDR-200_web.glb",
+  "plan_svg": "library/furniture/BED/BED-PLN-MDR-200/BED-PLN-MDR-200_plan.svg",
+  "ifc": "library/furniture/BED/BED-PLN-MDR-200/BED-PLN-MDR-200.ifc",
+  "thumb": "library/furniture/BED/BED-PLN-MDR-200/BED-PLN-MDR-200_thumb.png",
+  "textures": "library/furniture/BED/BED-PLN-MDR-200/textures/"
+ },
+ "build_log": [
+  "   0.7s geometry ok dims=[2.108, 2.208, 1.112] faces=64514 slots=['base', 'fabric', 'bedding', 'cushion']",
+  "   0.7s seat height None",
+  "   2.5s blend + full glb ok, textures=12",
+  "  13.5s plan svg ok",
+  "  13.9s ifc ok",
+  " 480.8s thumbnail ok",
+  " 489.0s web glb 0.61 MB, tex 512px q75, tris 100000, draco=True"
+ ]
+}

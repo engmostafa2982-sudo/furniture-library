@@ -1,0 +1,55 @@
+{
+ "code": "LNT-TUB-MDR-018",
+ "dims_m": [
+  0.21,
+  0.21,
+  0.45
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "metal",
+  "glass",
+  "wax"
+ ],
+ "full_tris": 1912,
+ "web_tris": 1912,
+ "web_bytes": 416064,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "LNT-TUB-MDR-018_CandleWax001_Color_2k.jpg",
+  "LNT-TUB-MDR-018_CandleWax001_NormalGL_2k.jpg",
+  "LNT-TUB-MDR-018_CandleWax001_Roughness_2k.jpg",
+  "LNT-TUB-MDR-018_GlassClear001_Color_2k.jpg",
+  "LNT-TUB-MDR-018_GlassClear001_NormalGL_2k.jpg",
+  "LNT-TUB-MDR-018_GlassClear001_Roughness_2k.jpg",
+  "LNT-TUB-MDR-018_MatteBlackPVD001_Color_2k.jpg",
+  "LNT-TUB-MDR-018_MatteBlackPVD001_NormalGL_2k.jpg",
+  "LNT-TUB-MDR-018_MatteBlackPVD001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/modern_b36.py, lantern_tube_candle)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/decor/LNT/LNT-TUB-MDR-018/LNT-TUB-MDR-018.blend",
+  "glb": "library/decor/LNT/LNT-TUB-MDR-018/LNT-TUB-MDR-018.glb",
+  "web_glb": "library/decor/LNT/LNT-TUB-MDR-018/LNT-TUB-MDR-018_web.glb",
+  "plan_svg": "library/decor/LNT/LNT-TUB-MDR-018/LNT-TUB-MDR-018_plan.svg",
+  "ifc": "library/decor/LNT/LNT-TUB-MDR-018/LNT-TUB-MDR-018.ifc",
+  "thumb": "library/decor/LNT/LNT-TUB-MDR-018/LNT-TUB-MDR-018_thumb.png",
+  "textures": "library/decor/LNT/LNT-TUB-MDR-018/textures/"
+ },
+ "build_log": [
+  "   0.2s geometry ok dims=[0.21, 0.21, 0.45] faces=852 slots=['metal', 'glass', 'wax']",
+  "   0.3s seat height None",
+  "   0.9s blend + full glb ok, textures=9",
+  "   3.4s plan svg ok",
+  "   3.9s ifc ok",
+  " 620.3s thumbnail ok",
+  " 620.3s web glb 0.42 MB, tex 1024px q82, tris 1912, draco=False"
+ ]
+}

@@ -1,0 +1,52 @@
+{
+ "code": "BEN-BED-MDR-160",
+ "dims_m": [
+  1.597,
+  0.42,
+  0.475
+ ],
+ "seat_height_m": 0.46,
+ "slots": [
+  "fabric",
+  "metal"
+ ],
+ "full_tris": 91540,
+ "web_tris": 24000,
+ "web_bytes": 871744,
+ "web_tex_px": 512,
+ "web_draco": false,
+ "textures": [
+  "BEN-BED-MDR-160_Boucle001_Color_2k.jpg",
+  "BEN-BED-MDR-160_Boucle001_NormalGL_2k.jpg",
+  "BEN-BED-MDR-160_Boucle001_Roughness_2k.jpg",
+  "BEN-BED-MDR-160_Metal007Aged_Color_2k.jpg",
+  "BEN-BED-MDR-160_Metal007Aged_Metalness_2k.jpg",
+  "BEN-BED-MDR-160_Metal007Aged_NormalGL_2k.jpg",
+  "BEN-BED-MDR-160_Metal007Aged_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/modern_b36.py, bench_bed_end)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/BEN/BEN-BED-MDR-160/BEN-BED-MDR-160.blend",
+  "glb": "library/furniture/BEN/BEN-BED-MDR-160/BEN-BED-MDR-160.glb",
+  "web_glb": "library/furniture/BEN/BEN-BED-MDR-160/BEN-BED-MDR-160_web.glb",
+  "plan_svg": "library/furniture/BEN/BEN-BED-MDR-160/BEN-BED-MDR-160_plan.svg",
+  "ifc": "library/furniture/BEN/BEN-BED-MDR-160/BEN-BED-MDR-160.ifc",
+  "thumb": "library/furniture/BEN/BEN-BED-MDR-160/BEN-BED-MDR-160_thumb.png",
+  "textures": "library/furniture/BEN/BEN-BED-MDR-160/textures/"
+ },
+ "build_log": [
+  "   1.8s geometry ok dims=[1.597, 0.42, 0.475] faces=47730 slots=['fabric', 'metal']",
+  "   1.8s seat height 0.46",
+  "   4.5s blend + full glb ok, textures=7",
+  "  38.5s plan svg ok",
+  "  39.8s ifc ok",
+  " 398.2s thumbnail ok",
+  " 409.7s web glb 0.87 MB, tex 512px q75, tris 24000, draco=False"
+ ]
+}

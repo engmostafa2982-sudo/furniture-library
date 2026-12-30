@@ -1,0 +1,65 @@
+{
+ "code": "BED-CNP-MDR-160",
+ "dims_m": [
+  1.69,
+  2.09,
+  2.1
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "metal",
+  "wood",
+  "fabric",
+  "bedding",
+  "cushion"
+ ],
+ "full_tris": 107192,
+ "web_tris": 100000,
+ "web_bytes": 635804,
+ "web_tex_px": 512,
+ "web_draco": true,
+ "textures": [
+  "BED-CNP-MDR-160_Boucle001_Color_2k.jpg",
+  "BED-CNP-MDR-160_Boucle001_NormalGL_2k.jpg",
+  "BED-CNP-MDR-160_Boucle001_Roughness_2k.jpg",
+  "BED-CNP-MDR-160_Fabric066Charcoal_Color_2k.jpg",
+  "BED-CNP-MDR-160_Fabric066Charcoal_NormalGL_2k.jpg",
+  "BED-CNP-MDR-160_Fabric066Charcoal_Roughness_2k.jpg",
+  "BED-CNP-MDR-160_Fabric066White_Color_2k.jpg",
+  "BED-CNP-MDR-160_Fabric066White_NormalGL_2k.jpg",
+  "BED-CNP-MDR-160_Fabric066White_Roughness_2k.jpg",
+  "BED-CNP-MDR-160_Metal007Aged_Color_2k.jpg",
+  "BED-CNP-MDR-160_Metal007Aged_Metalness_2k.jpg",
+  "BED-CNP-MDR-160_Metal007Aged_NormalGL_2k.jpg",
+  "BED-CNP-MDR-160_Metal007Aged_Roughness_2k.jpg",
+  "BED-CNP-MDR-160_PaintBlack001_Color_2k.jpg",
+  "BED-CNP-MDR-160_PaintBlack001_NormalGL_2k.jpg",
+  "BED-CNP-MDR-160_PaintBlack001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/modern_b36.py, bed_steel_canopy)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/BED/BED-CNP-MDR-160/BED-CNP-MDR-160.blend",
+  "glb": "library/furniture/BED/BED-CNP-MDR-160/BED-CNP-MDR-160.glb",
+  "web_glb": "library/furniture/BED/BED-CNP-MDR-160/BED-CNP-MDR-160_web.glb",
+  "plan_svg": "library/furniture/BED/BED-CNP-MDR-160/BED-CNP-MDR-160_plan.svg",
+  "ifc": "library/furniture/BED/BED-CNP-MDR-160/BED-CNP-MDR-160.ifc",
+  "thumb": "library/furniture/BED/BED-CNP-MDR-160/BED-CNP-MDR-160_thumb.png",
+  "textures": "library/furniture/BED/BED-CNP-MDR-160/textures/"
+ },
+ "build_log": [
+  "   1.8s geometry ok dims=[1.69, 2.09, 2.1] faces=55856 slots=['metal', 'wood', 'fabric', 'bedding', 'cushion']",
+  "   1.8s seat height None",
+  "full glb textures re-encoded JPEG q92 (16.5 MB)",
+  "  27.8s blend + full glb ok, textures=16",
+  "  90.5s plan svg ok",
+  "  93.0s ifc ok",
+  " 811.3s thumbnail ok",
+  " 825.7s web glb 0.64 MB, tex 512px q75, tris 100000, draco=True"
+ ]
+}

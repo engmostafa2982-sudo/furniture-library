@@ -1,0 +1,56 @@
+{
+ "code": "DTM-RND-MDR-100",
+ "dims_m": [
+  1.0,
+  0.42,
+  1.5661
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "body",
+  "metal",
+  "glass"
+ ],
+ "full_tris": 2956,
+ "web_tris": 2956,
+ "web_bytes": 610136,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "DTM-RND-MDR-100_Metal007Aged_Color_2k.jpg",
+  "DTM-RND-MDR-100_Metal007Aged_Metalness_2k.jpg",
+  "DTM-RND-MDR-100_Metal007Aged_NormalGL_2k.jpg",
+  "DTM-RND-MDR-100_Metal007Aged_Roughness_2k.jpg",
+  "DTM-RND-MDR-100_Mirror001_Color_2k.jpg",
+  "DTM-RND-MDR-100_Mirror001_NormalGL_2k.jpg",
+  "DTM-RND-MDR-100_Mirror001_Roughness_2k.jpg",
+  "DTM-RND-MDR-100_Wood066_Color_2k.jpg",
+  "DTM-RND-MDR-100_Wood066_NormalGL_2k.jpg",
+  "DTM-RND-MDR-100_Wood066_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/modern_b36.py, dressing_mirror_table)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/DTM/DTM-RND-MDR-100/DTM-RND-MDR-100.blend",
+  "glb": "library/furniture/DTM/DTM-RND-MDR-100/DTM-RND-MDR-100.glb",
+  "web_glb": "library/furniture/DTM/DTM-RND-MDR-100/DTM-RND-MDR-100_web.glb",
+  "plan_svg": "library/furniture/DTM/DTM-RND-MDR-100/DTM-RND-MDR-100_plan.svg",
+  "ifc": "library/furniture/DTM/DTM-RND-MDR-100/DTM-RND-MDR-100.ifc",
+  "thumb": "library/furniture/DTM/DTM-RND-MDR-100/DTM-RND-MDR-100_thumb.png",
+  "textures": "library/furniture/DTM/DTM-RND-MDR-100/textures/"
+ },
+ "build_log": [
+  "   0.4s geometry ok dims=[1.0, 0.42, 1.5661] faces=1347 slots=['body', 'metal', 'glass']",
+  "   0.4s seat height None",
+  "   4.4s blend + full glb ok, textures=10",
+  "   8.1s plan svg ok",
+  "   8.8s ifc ok",
+  " 319.5s thumbnail ok",
+  " 325.6s web glb 0.61 MB, tex 1024px q82, tris 2956, draco=False"
+ ]
+}

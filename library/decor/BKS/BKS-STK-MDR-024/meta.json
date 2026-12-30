@@ -1,0 +1,51 @@
+{
+ "code": "BKS-STK-MDR-024",
+ "dims_m": [
+  0.2544,
+  0.1904,
+  0.116
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "cover",
+  "pages"
+ ],
+ "full_tris": 480,
+ "web_tris": 480,
+ "web_bytes": 256784,
+ "web_tex_px": 512,
+ "web_draco": false,
+ "textures": [
+  "BKS-STK-MDR-024_Fabric066Charcoal_Color_2k.jpg",
+  "BKS-STK-MDR-024_Fabric066Charcoal_NormalGL_2k.jpg",
+  "BKS-STK-MDR-024_Fabric066Charcoal_Roughness_2k.jpg",
+  "BKS-STK-MDR-024_Fabric066White_Color_2k.jpg",
+  "BKS-STK-MDR-024_Fabric066White_NormalGL_2k.jpg",
+  "BKS-STK-MDR-024_Fabric066White_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/modern_b36.py, books_stack_decor)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/decor/BKS/BKS-STK-MDR-024/BKS-STK-MDR-024.blend",
+  "glb": "library/decor/BKS/BKS-STK-MDR-024/BKS-STK-MDR-024.glb",
+  "web_glb": "library/decor/BKS/BKS-STK-MDR-024/BKS-STK-MDR-024_web.glb",
+  "plan_svg": "library/decor/BKS/BKS-STK-MDR-024/BKS-STK-MDR-024_plan.svg",
+  "ifc": "library/decor/BKS/BKS-STK-MDR-024/BKS-STK-MDR-024.ifc",
+  "thumb": "library/decor/BKS/BKS-STK-MDR-024/BKS-STK-MDR-024_thumb.png",
+  "textures": "library/decor/BKS/BKS-STK-MDR-024/textures/"
+ },
+ "build_log": [
+  "   0.3s geometry ok dims=[0.2544, 0.1904, 0.116] faces=240 slots=['cover', 'pages']",
+  "   0.3s seat height None",
+  "   4.3s blend + full glb ok, textures=6",
+  "   5.2s plan svg ok",
+  "   5.8s ifc ok",
+  " 430.8s thumbnail ok",
+  " 441.9s web glb 0.26 MB, tex 512px q75, tris 480, draco=False"
+ ]
+}

@@ -1,0 +1,48 @@
+{
+ "code": "NST-DRM-MDR-040",
+ "dims_m": [
+  0.4,
+  0.4,
+  0.5
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "base",
+  "body"
+ ],
+ "full_tris": 1988,
+ "web_tris": 1988,
+ "web_bytes": 325264,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "NST-DRM-MDR-040_PaintWhite001_Color_2k.jpg",
+  "NST-DRM-MDR-040_PaintWhite001_NormalGL_2k.jpg",
+  "NST-DRM-MDR-040_PaintWhite001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/modern_b36.py, nightstand_drum)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/NST/NST-DRM-MDR-040/NST-DRM-MDR-040.blend",
+  "glb": "library/furniture/NST/NST-DRM-MDR-040/NST-DRM-MDR-040.glb",
+  "web_glb": "library/furniture/NST/NST-DRM-MDR-040/NST-DRM-MDR-040_web.glb",
+  "plan_svg": "library/furniture/NST/NST-DRM-MDR-040/NST-DRM-MDR-040_plan.svg",
+  "ifc": "library/furniture/NST/NST-DRM-MDR-040/NST-DRM-MDR-040.ifc",
+  "thumb": "library/furniture/NST/NST-DRM-MDR-040/NST-DRM-MDR-040_thumb.png",
+  "textures": "library/furniture/NST/NST-DRM-MDR-040/textures/"
+ },
+ "build_log": [
+  "   0.6s geometry ok dims=[0.4, 0.4, 0.5] faces=825 slots=['base', 'body']",
+  "   0.6s seat height None",
+  "   2.0s blend + full glb ok, textures=3",
+  "   5.2s plan svg ok",
+  "   5.7s ifc ok",
+  " 391.5s thumbnail ok",
+  " 391.8s web glb 0.33 MB, tex 1024px q82, tris 1988, draco=False"
+ ]
+}

@@ -1,0 +1,55 @@
+{
+ "code": "WRD-GLS-MDR-120",
+ "dims_m": [
+  1.2,
+  0.645,
+  2.2
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "body",
+  "metal",
+  "glass"
+ ],
+ "full_tris": 716,
+ "web_tris": 716,
+ "web_bytes": 491008,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "WRD-GLS-MDR-120_GlassBronze001_Color_2k.jpg",
+  "WRD-GLS-MDR-120_GlassBronze001_NormalGL_2k.jpg",
+  "WRD-GLS-MDR-120_GlassBronze001_Roughness_2k.jpg",
+  "WRD-GLS-MDR-120_MatteBlackPVD001_Color_2k.jpg",
+  "WRD-GLS-MDR-120_MatteBlackPVD001_NormalGL_2k.jpg",
+  "WRD-GLS-MDR-120_MatteBlackPVD001_Roughness_2k.jpg",
+  "WRD-GLS-MDR-120_PaintBlack001_Color_2k.jpg",
+  "WRD-GLS-MDR-120_PaintBlack001_NormalGL_2k.jpg",
+  "WRD-GLS-MDR-120_PaintBlack001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/modern_b36.py, wardrobe_glass_doors)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/WRD/WRD-GLS-MDR-120/WRD-GLS-MDR-120.blend",
+  "glb": "library/furniture/WRD/WRD-GLS-MDR-120/WRD-GLS-MDR-120.glb",
+  "web_glb": "library/furniture/WRD/WRD-GLS-MDR-120/WRD-GLS-MDR-120_web.glb",
+  "plan_svg": "library/furniture/WRD/WRD-GLS-MDR-120/WRD-GLS-MDR-120_plan.svg",
+  "ifc": "library/furniture/WRD/WRD-GLS-MDR-120/WRD-GLS-MDR-120.ifc",
+  "thumb": "library/furniture/WRD/WRD-GLS-MDR-120/WRD-GLS-MDR-120_thumb.png",
+  "textures": "library/furniture/WRD/WRD-GLS-MDR-120/textures/"
+ },
+ "build_log": [
+  "   0.4s geometry ok dims=[1.2, 0.645, 2.2] faces=364 slots=['body', 'metal', 'glass']",
+  "   0.4s seat height None",
+  "   1.1s blend + full glb ok, textures=9",
+  "   2.1s plan svg ok",
+  "   2.5s ifc ok",
+  " 482.2s thumbnail ok",
+  " 482.5s web glb 0.49 MB, tex 1024px q82, tris 716, draco=False"
+ ]
+}

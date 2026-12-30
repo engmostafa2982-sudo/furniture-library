@@ -1,0 +1,48 @@
+{
+ "code": "NST-FRT-MDR-040",
+ "dims_m": [
+  0.4,
+  0.35,
+  0.52
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "metal",
+  "top"
+ ],
+ "full_tris": 664,
+ "web_tris": 664,
+ "web_bytes": 286128,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "NST-FRT-MDR-040_PaintWhite001_Color_2k.jpg",
+  "NST-FRT-MDR-040_PaintWhite001_NormalGL_2k.jpg",
+  "NST-FRT-MDR-040_PaintWhite001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/modern_b36.py, nightstand_frame_tray)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/NST/NST-FRT-MDR-040/NST-FRT-MDR-040.blend",
+  "glb": "library/furniture/NST/NST-FRT-MDR-040/NST-FRT-MDR-040.glb",
+  "web_glb": "library/furniture/NST/NST-FRT-MDR-040/NST-FRT-MDR-040_web.glb",
+  "plan_svg": "library/furniture/NST/NST-FRT-MDR-040/NST-FRT-MDR-040_plan.svg",
+  "ifc": "library/furniture/NST/NST-FRT-MDR-040/NST-FRT-MDR-040.ifc",
+  "thumb": "library/furniture/NST/NST-FRT-MDR-040/NST-FRT-MDR-040_thumb.png",
+  "textures": "library/furniture/NST/NST-FRT-MDR-040/textures/"
+ },
+ "build_log": [
+  "   0.2s geometry ok dims=[0.4, 0.35, 0.52] faces=330 slots=['metal', 'top']",
+  "   0.2s seat height None",
+  "   1.0s blend + full glb ok, textures=3",
+  "   2.0s plan svg ok",
+  "   2.4s ifc ok",
+  " 371.7s thumbnail ok",
+  " 371.9s web glb 0.29 MB, tex 1024px q82, tris 664, draco=False"
+ ]
+}

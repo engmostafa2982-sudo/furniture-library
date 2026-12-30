@@ -1,0 +1,51 @@
+{
+ "code": "ART-PLS-MDR-120",
+ "dims_m": [
+  1.2,
+  0.04,
+  0.9
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "frame",
+  "plaster"
+ ],
+ "full_tris": 440,
+ "web_tris": 440,
+ "web_bytes": 454912,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "ART-PLS-MDR-120_PaintBlack001_Color_2k.jpg",
+  "ART-PLS-MDR-120_PaintBlack001_NormalGL_2k.jpg",
+  "ART-PLS-MDR-120_PaintBlack001_Roughness_2k.jpg",
+  "ART-PLS-MDR-120_PaintGreige001_Color_2k.jpg",
+  "ART-PLS-MDR-120_PaintGreige001_NormalGL_2k.jpg",
+  "ART-PLS-MDR-120_PaintGreige001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/modern_b36.py, art_plaster_relief)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/decor/ART/ART-PLS-MDR-120/ART-PLS-MDR-120.blend",
+  "glb": "library/decor/ART/ART-PLS-MDR-120/ART-PLS-MDR-120.glb",
+  "web_glb": "library/decor/ART/ART-PLS-MDR-120/ART-PLS-MDR-120_web.glb",
+  "plan_svg": "library/decor/ART/ART-PLS-MDR-120/ART-PLS-MDR-120_plan.svg",
+  "ifc": "library/decor/ART/ART-PLS-MDR-120/ART-PLS-MDR-120.ifc",
+  "thumb": "library/decor/ART/ART-PLS-MDR-120/ART-PLS-MDR-120_thumb.png",
+  "textures": "library/decor/ART/ART-PLS-MDR-120/textures/"
+ },
+ "build_log": [
+  "   0.4s geometry ok dims=[1.2, 0.04, 0.9] faces=156 slots=['frame', 'plaster']",
+  "   0.4s seat height None",
+  "   1.7s blend + full glb ok, textures=6",
+  "   2.7s plan svg ok",
+  "   3.4s ifc ok",
+  " 455.3s thumbnail ok",
+  " 455.7s web glb 0.45 MB, tex 1024px q82, tris 440, draco=False"
+ ]
+}

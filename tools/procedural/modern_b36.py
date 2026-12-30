@@ -45,17 +45,18 @@ def bed_plinth_recessed(W=1.80, L=2.00, H=1.00):
 
 
 def bed_steel_canopy(W=1.80, L=2.00, H=2.10):
-    """Canopy bed: a thin black square-tube steel four-poster frame with top rails, a low wood
+    """Half-tester canopy bed: thin black square-tube steel head posts carrying a top frame that
+    reaches 70 cm over the head end, low foot posts, a low wood
     platform and a plain upholstered headboard pad hung between the back posts."""
     P = {"metal": [], "wood": [], "fabric": []}
     b = 0.03
+    yb, ro = L / 2 + 0.03, 0.70                                    # half-tester: frame over the head end only
     for sx in (-1, 1):
-        for sy in (-1, 1):
-            P["metal"].append(_sq(f"post{sx}{sy}", b, 0, H, sx * (W / 2 + 0.03), sy * (L / 2 + 0.03)))
-    for sx in (-1, 1):
-        P["metal"].append(pc.box(f"tl{sx}", (b, L + 0.06 - b, b), (sx * (W / 2 + 0.03), 0, H - b / 2), 0.001))
-    for sy in (-1, 1):
-        P["metal"].append(pc.box(f"tw{sy}", (W + 0.06 - b, b, b), (0, sy * (L / 2 + 0.03), H - b / 2), 0.001))
+        P["metal"].append(_sq(f"post{sx}", b, 0, H, sx * (W / 2 + 0.03), yb))
+        P["metal"].append(_sq(f"foot{sx}", b, 0, 0.40, sx * (W / 2 + 0.03), -L / 2 - 0.03))
+        P["metal"].append(pc.box(f"tl{sx}", (b, ro, b), (sx * (W / 2 + 0.03), yb - ro / 2 - b / 2 + 0.0005, H - b / 2), 0.001))
+    P["metal"].append(pc.box("tw_b", (W + 0.06 - b, b, b), (0, yb, H - b / 2), 0.001))
+    P["metal"].append(pc.box("tw_f", (W + 0.06 - b, b, b), (0, yb - ro, H - b / 2), 0.001))
     P["wood"].append(pc.box("platform", (W + 0.06 - b, L + 0.06 - b, 0.06), (0, 0, 0.25), 0.002))
     c, ws = pc.soft_box("pad", (W, 0.06, 0.60), (0, L / 2, 0.28 + 0.30 + 0.20), 0.02, 8, 0.01, 0.0, False, 0.003)
     P["fabric"] += [c]
@@ -249,15 +250,15 @@ def mirror_rect_thin(W=0.60, H=1.70):
 
 
 def art_line_wire(W=0.70, H=0.90, seed=5):
-    """Wall art: one continuous bent black wire line drawing (an abstract face-free loop) floating
+    """Wall art: one continuous bent black wire line drawing (an abstract flowing wave, no crossings) floating
     in a deep white box frame."""
     P = {"frame": [], "panel": [], "wire": []}
     P["frame"].append(pc.extrude("frame", sbox(-W / 2, 0, W / 2, H).difference(sbox(-W / 2 + 0.015, 0.015, W / 2 - 0.015, H - 0.015)), 0.05, "XZ", 0.0))
     P["panel"].append(pc.box("panel", (W - 0.03, 0.006, H - 0.03), (0, 0.022, H / 2), 0.0))
     rng = np.random.default_rng(seed)
-    t = np.linspace(0, 2 * math.pi, 120)
-    xs = 0.22 * W * np.sin(2 * t) + 0.08 * W * np.sin(5 * t + 1)
-    zs = H / 2 + 0.30 * H * np.sin(t) * np.cos(t * 0.5) + 0.05 * H * np.cos(3 * t)
+    t = np.linspace(0, 1, 140)
+    xs = -0.32 * W + 0.64 * W * t
+    zs = H / 2 + 0.26 * H * np.sin(3 * math.pi * t) * (1 - 0.4 * t)
     P["wire"].append(pc.tube("wire", [(float(x), 0.012, float(z)) for x, z in zip(xs, zs)], [0.0018] * len(xs), 8))
     return P
 

@@ -1,0 +1,64 @@
+{
+ "code": "BED-CNP-MDR-180",
+ "dims_m": [
+  1.89,
+  2.09,
+  2.1
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "metal",
+  "wood",
+  "fabric",
+  "bedding",
+  "cushion"
+ ],
+ "full_tris": 107192,
+ "web_tris": 100000,
+ "web_bytes": 630504,
+ "web_tex_px": 512,
+ "web_draco": true,
+ "textures": [
+  "BED-CNP-MDR-180_Fabric066Charcoal_Color_2k.jpg",
+  "BED-CNP-MDR-180_Fabric066Charcoal_NormalGL_2k.jpg",
+  "BED-CNP-MDR-180_Fabric066Charcoal_Roughness_2k.jpg",
+  "BED-CNP-MDR-180_Fabric066Greige_Color_2k.jpg",
+  "BED-CNP-MDR-180_Fabric066Greige_NormalGL_2k.jpg",
+  "BED-CNP-MDR-180_Fabric066Greige_Roughness_2k.jpg",
+  "BED-CNP-MDR-180_Fabric066White_Color_2k.jpg",
+  "BED-CNP-MDR-180_Fabric066White_NormalGL_2k.jpg",
+  "BED-CNP-MDR-180_Fabric066White_Roughness_2k.jpg",
+  "BED-CNP-MDR-180_MatteBlackPVD001_Color_2k.jpg",
+  "BED-CNP-MDR-180_MatteBlackPVD001_NormalGL_2k.jpg",
+  "BED-CNP-MDR-180_MatteBlackPVD001_Roughness_2k.jpg",
+  "BED-CNP-MDR-180_Wood066_Color_2k.jpg",
+  "BED-CNP-MDR-180_Wood066_NormalGL_2k.jpg",
+  "BED-CNP-MDR-180_Wood066_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/modern_b36.py, bed_steel_canopy)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/BED/BED-CNP-MDR-180/BED-CNP-MDR-180.blend",
+  "glb": "library/furniture/BED/BED-CNP-MDR-180/BED-CNP-MDR-180.glb",
+  "web_glb": "library/furniture/BED/BED-CNP-MDR-180/BED-CNP-MDR-180_web.glb",
+  "plan_svg": "library/furniture/BED/BED-CNP-MDR-180/BED-CNP-MDR-180_plan.svg",
+  "ifc": "library/furniture/BED/BED-CNP-MDR-180/BED-CNP-MDR-180.ifc",
+  "thumb": "library/furniture/BED/BED-CNP-MDR-180/BED-CNP-MDR-180_thumb.png",
+  "textures": "library/furniture/BED/BED-CNP-MDR-180/textures/"
+ },
+ "build_log": [
+  "   1.0s geometry ok dims=[1.89, 2.09, 2.1] faces=55856 slots=['metal', 'wood', 'fabric', 'bedding', 'cushion']",
+  "   1.0s seat height None",
+  "full glb textures re-encoded JPEG q92 (21.8 MB)",
+  "  29.6s blend + full glb ok, textures=15",
+  " 100.5s plan svg ok",
+  " 103.4s ifc ok",
+  " 820.5s thumbnail ok",
+  " 832.5s web glb 0.63 MB, tex 512px q75, tris 100000, draco=True"
+ ]
+}

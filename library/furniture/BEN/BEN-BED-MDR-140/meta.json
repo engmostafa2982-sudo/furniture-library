@@ -1,0 +1,51 @@
+{
+ "code": "BEN-BED-MDR-140",
+ "dims_m": [
+  1.397,
+  0.42,
+  0.475
+ ],
+ "seat_height_m": 0.46,
+ "slots": [
+  "fabric",
+  "metal"
+ ],
+ "full_tris": 91540,
+ "web_tris": 24000,
+ "web_bytes": 846044,
+ "web_tex_px": 512,
+ "web_draco": false,
+ "textures": [
+  "BEN-BED-MDR-140_Fabric066Charcoal_Color_2k.jpg",
+  "BEN-BED-MDR-140_Fabric066Charcoal_NormalGL_2k.jpg",
+  "BEN-BED-MDR-140_Fabric066Charcoal_Roughness_2k.jpg",
+  "BEN-BED-MDR-140_MatteBlackPVD001_Color_2k.jpg",
+  "BEN-BED-MDR-140_MatteBlackPVD001_NormalGL_2k.jpg",
+  "BEN-BED-MDR-140_MatteBlackPVD001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/modern_b36.py, bench_bed_end)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/BEN/BEN-BED-MDR-140/BEN-BED-MDR-140.blend",
+  "glb": "library/furniture/BEN/BEN-BED-MDR-140/BEN-BED-MDR-140.glb",
+  "web_glb": "library/furniture/BEN/BEN-BED-MDR-140/BEN-BED-MDR-140_web.glb",
+  "plan_svg": "library/furniture/BEN/BEN-BED-MDR-140/BEN-BED-MDR-140_plan.svg",
+  "ifc": "library/furniture/BEN/BEN-BED-MDR-140/BEN-BED-MDR-140.ifc",
+  "thumb": "library/furniture/BEN/BEN-BED-MDR-140/BEN-BED-MDR-140_thumb.png",
+  "textures": "library/furniture/BEN/BEN-BED-MDR-140/textures/"
+ },
+ "build_log": [
+  "   1.7s geometry ok dims=[1.397, 0.42, 0.475] faces=47730 slots=['fabric', 'metal']",
+  "   1.7s seat height 0.46",
+  "   4.8s blend + full glb ok, textures=6",
+  "  38.1s plan svg ok",
+  "  39.2s ifc ok",
+  " 392.9s thumbnail ok",
+  " 403.6s web glb 0.85 MB, tex 512px q75, tris 24000, draco=False"
+ ]
+}
