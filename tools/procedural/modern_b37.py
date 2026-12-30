@@ -109,7 +109,7 @@ def hall_stand(W=1.00, D=0.38, H=1.80):
     P["wood"].append(pc.box("back", (W - 2 * b - 0.002, 0.015, 0.30), (0, D / 2 - b / 2, H - 0.20), 0.002))
     for k in range(5):
         x = -W / 2 + 0.12 + k * (W - 0.24) / 4
-        P["metal"].append(pc.tube(f"hk{k}", [(x, D / 2 - b - 0.008, H - 0.12), (x, D / 2 - b - 0.06, H - 0.14), (x, D / 2 - b - 0.07, H - 0.10)], [0.005] * 3, 10))
+        P["metal"].append(pc.tube(f"hk{k}", [(x, D / 2 - b / 2 - 0.0075 - 0.001, H - 0.12), (x, D / 2 - b - 0.07, H - 0.09)], [0.005] * 2, 12))
     return P
 
 

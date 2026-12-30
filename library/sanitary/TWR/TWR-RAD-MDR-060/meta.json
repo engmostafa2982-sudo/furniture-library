@@ -1,0 +1,47 @@
+{
+ "code": "TWR-RAD-MDR-060",
+ "dims_m": [
+  0.625,
+  0.085,
+  1.6
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "metal"
+ ],
+ "full_tris": 2320,
+ "web_tris": 2320,
+ "web_bytes": 155616,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "TWR-RAD-MDR-060_ChromePolished001_Color_2k.jpg",
+  "TWR-RAD-MDR-060_ChromePolished001_NormalGL_2k.jpg",
+  "TWR-RAD-MDR-060_ChromePolished001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/modern_b37.py, towel_radiator)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/sanitary/TWR/TWR-RAD-MDR-060/TWR-RAD-MDR-060.blend",
+  "glb": "library/sanitary/TWR/TWR-RAD-MDR-060/TWR-RAD-MDR-060.glb",
+  "web_glb": "library/sanitary/TWR/TWR-RAD-MDR-060/TWR-RAD-MDR-060_web.glb",
+  "plan_svg": "library/sanitary/TWR/TWR-RAD-MDR-060/TWR-RAD-MDR-060_plan.svg",
+  "ifc": "library/sanitary/TWR/TWR-RAD-MDR-060/TWR-RAD-MDR-060.ifc",
+  "thumb": "library/sanitary/TWR/TWR-RAD-MDR-060/TWR-RAD-MDR-060_thumb.png",
+  "textures": "library/sanitary/TWR/TWR-RAD-MDR-060/textures/"
+ },
+ "build_log": [
+  "   0.4s geometry ok dims=[0.625, 0.085, 1.6] faces=1072 slots=['metal']",
+  "   0.4s seat height None",
+  "   0.8s blend + full glb ok, textures=3",
+  "   4.0s plan svg ok",
+  "   4.6s ifc ok",
+  " 307.0s thumbnail ok",
+  " 307.2s web glb 0.16 MB, tex 1024px q82, tris 2320, draco=False"
+ ]
+}

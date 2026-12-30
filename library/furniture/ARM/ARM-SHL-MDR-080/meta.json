@@ -1,0 +1,51 @@
+{
+ "code": "ARM-SHL-MDR-080",
+ "dims_m": [
+  0.8,
+  0.89,
+  0.76
+ ],
+ "seat_height_m": 0.44,
+ "slots": [
+  "upholstery",
+  "metal"
+ ],
+ "full_tris": 67516,
+ "web_tris": 67516,
+ "web_bytes": 991212,
+ "web_tex_px": 1024,
+ "web_draco": true,
+ "textures": [
+  "ARM-SHL-MDR-080_Leather029Caramel_Color_2k.jpg",
+  "ARM-SHL-MDR-080_Leather029Caramel_NormalGL_2k.jpg",
+  "ARM-SHL-MDR-080_Leather029Caramel_Roughness_2k.jpg",
+  "ARM-SHL-MDR-080_MatteBlackPVD001_Color_2k.jpg",
+  "ARM-SHL-MDR-080_MatteBlackPVD001_NormalGL_2k.jpg",
+  "ARM-SHL-MDR-080_MatteBlackPVD001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/sofa_kit.py, sofa)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/ARM/ARM-SHL-MDR-080/ARM-SHL-MDR-080.blend",
+  "glb": "library/furniture/ARM/ARM-SHL-MDR-080/ARM-SHL-MDR-080.glb",
+  "web_glb": "library/furniture/ARM/ARM-SHL-MDR-080/ARM-SHL-MDR-080_web.glb",
+  "plan_svg": "library/furniture/ARM/ARM-SHL-MDR-080/ARM-SHL-MDR-080_plan.svg",
+  "ifc": "library/furniture/ARM/ARM-SHL-MDR-080/ARM-SHL-MDR-080.ifc",
+  "thumb": "library/furniture/ARM/ARM-SHL-MDR-080/ARM-SHL-MDR-080_thumb.png",
+  "textures": "library/furniture/ARM/ARM-SHL-MDR-080/textures/"
+ },
+ "build_log": [
+  "   1.2s geometry ok dims=[0.8, 0.89, 0.76] faces=35058 slots=['upholstery', 'metal']",
+  "   1.2s seat height 0.44",
+  "   3.6s blend + full glb ok, textures=6",
+  "  35.9s plan svg ok",
+  "  36.7s ifc ok",
+  " 520.5s thumbnail ok",
+  " 526.8s web glb 0.99 MB, tex 1024px q80, tris 67516, draco=True"
+ ]
+}

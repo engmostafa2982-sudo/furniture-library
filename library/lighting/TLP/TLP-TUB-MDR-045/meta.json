@@ -1,0 +1,51 @@
+{
+ "code": "TLP-TUB-MDR-045",
+ "dims_m": [
+  0.14,
+  0.14,
+  0.45
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "metal",
+  "glass"
+ ],
+ "full_tris": 1932,
+ "web_tris": 1932,
+ "web_bytes": 334936,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "TLP-TUB-MDR-045_GlassOpal001_Color_2k.jpg",
+  "TLP-TUB-MDR-045_GlassOpal001_NormalGL_2k.jpg",
+  "TLP-TUB-MDR-045_GlassOpal001_Roughness_2k.jpg",
+  "TLP-TUB-MDR-045_MatteBlackPVD001_Color_2k.jpg",
+  "TLP-TUB-MDR-045_MatteBlackPVD001_NormalGL_2k.jpg",
+  "TLP-TUB-MDR-045_MatteBlackPVD001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/modern_b37.py, table_lamp_tube)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/lighting/TLP/TLP-TUB-MDR-045/TLP-TUB-MDR-045.blend",
+  "glb": "library/lighting/TLP/TLP-TUB-MDR-045/TLP-TUB-MDR-045.glb",
+  "web_glb": "library/lighting/TLP/TLP-TUB-MDR-045/TLP-TUB-MDR-045_web.glb",
+  "plan_svg": "library/lighting/TLP/TLP-TUB-MDR-045/TLP-TUB-MDR-045_plan.svg",
+  "ifc": "library/lighting/TLP/TLP-TUB-MDR-045/TLP-TUB-MDR-045.ifc",
+  "thumb": "library/lighting/TLP/TLP-TUB-MDR-045/TLP-TUB-MDR-045_thumb.png",
+  "textures": "library/lighting/TLP/TLP-TUB-MDR-045/textures/"
+ },
+ "build_log": [
+  "   0.4s geometry ok dims=[0.14, 0.14, 0.45] faces=818 slots=['metal', 'glass']",
+  "   0.4s seat height None",
+  "   1.3s blend + full glb ok, textures=6",
+  "   5.4s plan svg ok",
+  "   6.0s ifc ok",
+  " 410.6s thumbnail ok",
+  " 410.8s web glb 0.33 MB, tex 1024px q82, tris 1932, draco=False"
+ ]
+}

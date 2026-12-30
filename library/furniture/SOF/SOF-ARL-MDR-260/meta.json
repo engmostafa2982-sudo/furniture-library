@@ -1,0 +1,51 @@
+{
+ "code": "SOF-ARL-MDR-260",
+ "dims_m": [
+  2.612,
+  1.005,
+  0.7031
+ ],
+ "seat_height_m": 0.41,
+ "slots": [
+  "upholstery",
+  "wood"
+ ],
+ "full_tris": 106064,
+ "web_tris": 24000,
+ "web_bytes": 918356,
+ "web_tex_px": 512,
+ "web_draco": false,
+ "textures": [
+  "SOF-ARL-MDR-260_Fabric066Greige_Color_2k.jpg",
+  "SOF-ARL-MDR-260_Fabric066Greige_NormalGL_2k.jpg",
+  "SOF-ARL-MDR-260_Fabric066Greige_Roughness_2k.jpg",
+  "SOF-ARL-MDR-260_PaintBlack001_Color_2k.jpg",
+  "SOF-ARL-MDR-260_PaintBlack001_NormalGL_2k.jpg",
+  "SOF-ARL-MDR-260_PaintBlack001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/sofa_kit.py, sofa)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/SOF/SOF-ARL-MDR-260/SOF-ARL-MDR-260.blend",
+  "glb": "library/furniture/SOF/SOF-ARL-MDR-260/SOF-ARL-MDR-260.glb",
+  "web_glb": "library/furniture/SOF/SOF-ARL-MDR-260/SOF-ARL-MDR-260_web.glb",
+  "plan_svg": "library/furniture/SOF/SOF-ARL-MDR-260/SOF-ARL-MDR-260_plan.svg",
+  "ifc": "library/furniture/SOF/SOF-ARL-MDR-260/SOF-ARL-MDR-260.ifc",
+  "thumb": "library/furniture/SOF/SOF-ARL-MDR-260/SOF-ARL-MDR-260_thumb.png",
+  "textures": "library/furniture/SOF/SOF-ARL-MDR-260/textures/"
+ },
+ "build_log": [
+  "   1.4s geometry ok dims=[2.612, 1.005, 0.7031] faces=55136 slots=['upholstery', 'wood']",
+  "   1.4s seat height 0.41",
+  "   4.0s blend + full glb ok, textures=6",
+  "  45.0s plan svg ok",
+  "  46.1s ifc ok",
+  " 654.2s thumbnail ok",
+  " 666.7s web glb 0.92 MB, tex 512px q75, tris 24000, draco=False"
+ ]
+}

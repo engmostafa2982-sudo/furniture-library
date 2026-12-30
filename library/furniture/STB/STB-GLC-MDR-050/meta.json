@@ -1,0 +1,51 @@
+{
+ "code": "STB-GLC-MDR-050",
+ "dims_m": [
+  0.5,
+  0.5,
+  0.48
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "glass",
+  "stone"
+ ],
+ "full_tris": 540,
+ "web_tris": 540,
+ "web_bytes": 208812,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "STB-GLC-MDR-050_GlassBronze001_Color_2k.jpg",
+  "STB-GLC-MDR-050_GlassBronze001_NormalGL_2k.jpg",
+  "STB-GLC-MDR-050_GlassBronze001_Roughness_2k.jpg",
+  "STB-GLC-MDR-050_Travertine009Honed_Color_2k.jpg",
+  "STB-GLC-MDR-050_Travertine009Honed_NormalGL_2k.jpg",
+  "STB-GLC-MDR-050_Travertine009Honed_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/modern_b37.py, side_glass_cube)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/STB/STB-GLC-MDR-050/STB-GLC-MDR-050.blend",
+  "glb": "library/furniture/STB/STB-GLC-MDR-050/STB-GLC-MDR-050.glb",
+  "web_glb": "library/furniture/STB/STB-GLC-MDR-050/STB-GLC-MDR-050_web.glb",
+  "plan_svg": "library/furniture/STB/STB-GLC-MDR-050/STB-GLC-MDR-050_plan.svg",
+  "ifc": "library/furniture/STB/STB-GLC-MDR-050/STB-GLC-MDR-050.ifc",
+  "thumb": "library/furniture/STB/STB-GLC-MDR-050/STB-GLC-MDR-050_thumb.png",
+  "textures": "library/furniture/STB/STB-GLC-MDR-050/textures/"
+ },
+ "build_log": [
+  "   0.3s geometry ok dims=[0.5, 0.5, 0.48] faces=270 slots=['glass', 'stone']",
+  "   0.3s seat height None",
+  "   2.6s blend + full glb ok, textures=6",
+  "   3.4s plan svg ok",
+  "   3.9s ifc ok",
+  " 551.4s thumbnail ok",
+  " 552.3s web glb 0.21 MB, tex 1024px q82, tris 540, draco=False"
+ ]
+}

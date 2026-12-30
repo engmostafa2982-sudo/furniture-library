@@ -1,0 +1,59 @@
+{
+ "code": "PND-CNC-MDR-040",
+ "dims_m": [
+  0.4,
+  0.4,
+  1.28
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "shade",
+  "inner",
+  "bulb",
+  "base"
+ ],
+ "full_tris": 2188,
+ "web_tris": 2188,
+ "web_bytes": 803880,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "PND-CNC-MDR-040_BulbWarm001_Color_2k.jpg",
+  "PND-CNC-MDR-040_BulbWarm001_NormalGL_2k.jpg",
+  "PND-CNC-MDR-040_BulbWarm001_Roughness_2k.jpg",
+  "PND-CNC-MDR-040_MatteBlackPVD001_Color_2k.jpg",
+  "PND-CNC-MDR-040_MatteBlackPVD001_NormalGL_2k.jpg",
+  "PND-CNC-MDR-040_MatteBlackPVD001_Roughness_2k.jpg",
+  "PND-CNC-MDR-040_PaintCharcoal001_Color_2k.jpg",
+  "PND-CNC-MDR-040_PaintCharcoal001_NormalGL_2k.jpg",
+  "PND-CNC-MDR-040_PaintCharcoal001_Roughness_2k.jpg",
+  "PND-CNC-MDR-040_PaintWhite001_Color_2k.jpg",
+  "PND-CNC-MDR-040_PaintWhite001_NormalGL_2k.jpg",
+  "PND-CNC-MDR-040_PaintWhite001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/modern_b37.py, pendant_cone_concrete)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/lighting/PND/PND-CNC-MDR-040/PND-CNC-MDR-040.blend",
+  "glb": "library/lighting/PND/PND-CNC-MDR-040/PND-CNC-MDR-040.glb",
+  "web_glb": "library/lighting/PND/PND-CNC-MDR-040/PND-CNC-MDR-040_web.glb",
+  "plan_svg": "library/lighting/PND/PND-CNC-MDR-040/PND-CNC-MDR-040_plan.svg",
+  "ifc": "library/lighting/PND/PND-CNC-MDR-040/PND-CNC-MDR-040.ifc",
+  "thumb": "library/lighting/PND/PND-CNC-MDR-040/PND-CNC-MDR-040_thumb.png",
+  "textures": "library/lighting/PND/PND-CNC-MDR-040/textures/"
+ },
+ "build_log": [
+  "   0.3s geometry ok dims=[0.4, 0.4, 1.28] faces=1162 slots=['shade', 'inner', 'bulb', 'base']",
+  "   0.3s seat height None",
+  "   1.7s blend + full glb ok, textures=12",
+  "   4.4s plan svg ok",
+  "   4.9s ifc ok",
+  " 273.4s thumbnail ok",
+  " 274.1s web glb 0.80 MB, tex 1024px q82, tris 2188, draco=False"
+ ]
+}

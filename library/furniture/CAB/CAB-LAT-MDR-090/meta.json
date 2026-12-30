@@ -1,0 +1,51 @@
+{
+ "code": "CAB-LAT-MDR-090",
+ "dims_m": [
+  0.9,
+  0.466,
+  0.72
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "body",
+  "metal"
+ ],
+ "full_tris": 448,
+ "web_tris": 448,
+ "web_bytes": 538316,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "CAB-LAT-MDR-090_MatteBlackPVD001_Color_2k.jpg",
+  "CAB-LAT-MDR-090_MatteBlackPVD001_NormalGL_2k.jpg",
+  "CAB-LAT-MDR-090_MatteBlackPVD001_Roughness_2k.jpg",
+  "CAB-LAT-MDR-090_PaintWhite001_Color_2k.jpg",
+  "CAB-LAT-MDR-090_PaintWhite001_NormalGL_2k.jpg",
+  "CAB-LAT-MDR-090_PaintWhite001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/modern_b37.py, lateral_file_cabinet)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/CAB/CAB-LAT-MDR-090/CAB-LAT-MDR-090.blend",
+  "glb": "library/furniture/CAB/CAB-LAT-MDR-090/CAB-LAT-MDR-090.glb",
+  "web_glb": "library/furniture/CAB/CAB-LAT-MDR-090/CAB-LAT-MDR-090_web.glb",
+  "plan_svg": "library/furniture/CAB/CAB-LAT-MDR-090/CAB-LAT-MDR-090_plan.svg",
+  "ifc": "library/furniture/CAB/CAB-LAT-MDR-090/CAB-LAT-MDR-090.ifc",
+  "thumb": "library/furniture/CAB/CAB-LAT-MDR-090/CAB-LAT-MDR-090_thumb.png",
+  "textures": "library/furniture/CAB/CAB-LAT-MDR-090/textures/"
+ },
+ "build_log": [
+  "   0.3s geometry ok dims=[0.9, 0.466, 0.72] faces=200 slots=['body', 'metal']",
+  "   0.3s seat height None",
+  "   1.2s blend + full glb ok, textures=6",
+  "   2.2s plan svg ok",
+  "   2.7s ifc ok",
+  " 431.4s thumbnail ok",
+  " 431.7s web glb 0.54 MB, tex 1024px q82, tris 448, draco=False"
+ ]
+}

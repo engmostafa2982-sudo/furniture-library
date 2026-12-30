@@ -1,0 +1,51 @@
+{
+ "code": "CTB-DRM-MDR-070",
+ "dims_m": [
+  0.7,
+  0.7,
+  0.3401
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "stone",
+  "base"
+ ],
+ "full_tris": 1148,
+ "web_tris": 1148,
+ "web_bytes": 518136,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "CTB-DRM-MDR-070_ConcreteCast001_Color_2k.jpg",
+  "CTB-DRM-MDR-070_ConcreteCast001_NormalGL_2k.jpg",
+  "CTB-DRM-MDR-070_ConcreteCast001_Roughness_2k.jpg",
+  "CTB-DRM-MDR-070_PaintBlack001_Color_2k.jpg",
+  "CTB-DRM-MDR-070_PaintBlack001_NormalGL_2k.jpg",
+  "CTB-DRM-MDR-070_PaintBlack001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/modern_b37.py, coffee_drum_stone)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/CTB/CTB-DRM-MDR-070/CTB-DRM-MDR-070.blend",
+  "glb": "library/furniture/CTB/CTB-DRM-MDR-070/CTB-DRM-MDR-070.glb",
+  "web_glb": "library/furniture/CTB/CTB-DRM-MDR-070/CTB-DRM-MDR-070_web.glb",
+  "plan_svg": "library/furniture/CTB/CTB-DRM-MDR-070/CTB-DRM-MDR-070_plan.svg",
+  "ifc": "library/furniture/CTB/CTB-DRM-MDR-070/CTB-DRM-MDR-070.ifc",
+  "thumb": "library/furniture/CTB/CTB-DRM-MDR-070/CTB-DRM-MDR-070_thumb.png",
+  "textures": "library/furniture/CTB/CTB-DRM-MDR-070/textures/"
+ },
+ "build_log": [
+  "   0.2s geometry ok dims=[0.7, 0.7, 0.3401] faces=610 slots=['stone', 'base']",
+  "   0.2s seat height None",
+  "   1.7s blend + full glb ok, textures=6",
+  "   2.8s plan svg ok",
+  "   3.5s ifc ok",
+  " 408.0s thumbnail ok",
+  " 410.9s web glb 0.52 MB, tex 1024px q82, tris 1148, draco=False"
+ ]
+}
