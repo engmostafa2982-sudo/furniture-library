@@ -1,0 +1,60 @@
+{
+ "code": "BED-FLT-CRV-180",
+ "dims_m": [
+  1.96,
+  2.2,
+  1.0
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "base",
+  "wood",
+  "fabric",
+  "bedding",
+  "cushion"
+ ],
+ "full_tris": 107920,
+ "web_tris": 100000,
+ "web_bytes": 498224,
+ "web_tex_px": 512,
+ "web_draco": true,
+ "textures": [
+  "BED-FLT-CRV-180_Fabric066Oat_Color_2k.jpg",
+  "BED-FLT-CRV-180_Fabric066Oat_NormalGL_2k.jpg",
+  "BED-FLT-CRV-180_Fabric066Oat_Roughness_2k.jpg",
+  "BED-FLT-CRV-180_Fabric066White_Color_2k.jpg",
+  "BED-FLT-CRV-180_Fabric066White_NormalGL_2k.jpg",
+  "BED-FLT-CRV-180_Fabric066White_Roughness_2k.jpg",
+  "BED-FLT-CRV-180_PaintBlack001_Color_2k.jpg",
+  "BED-FLT-CRV-180_PaintBlack001_NormalGL_2k.jpg",
+  "BED-FLT-CRV-180_PaintBlack001_Roughness_2k.jpg",
+  "BED-FLT-CRV-180_Wood068Oak_Color_2k.jpg",
+  "BED-FLT-CRV-180_Wood068Oak_NormalGL_2k.jpg",
+  "BED-FLT-CRV-180_Wood068Oak_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/contemp_b40.py, bed_oak_floating)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/BED/BED-FLT-CRV-180/BED-FLT-CRV-180.blend",
+  "glb": "library/furniture/BED/BED-FLT-CRV-180/BED-FLT-CRV-180.glb",
+  "web_glb": "library/furniture/BED/BED-FLT-CRV-180/BED-FLT-CRV-180_web.glb",
+  "plan_svg": "library/furniture/BED/BED-FLT-CRV-180/BED-FLT-CRV-180_plan.svg",
+  "ifc": "library/furniture/BED/BED-FLT-CRV-180/BED-FLT-CRV-180.ifc",
+  "thumb": "library/furniture/BED/BED-FLT-CRV-180/BED-FLT-CRV-180_thumb.png",
+  "textures": "library/furniture/BED/BED-FLT-CRV-180/textures/"
+ },
+ "build_log": [
+  "   0.8s geometry ok dims=[1.96, 2.2, 1.0] faces=56320 slots=['base', 'wood', 'fabric', 'bedding', 'cushion']",
+  "   0.9s seat height None",
+  "   4.1s blend + full glb ok, textures=12",
+  "  18.9s plan svg ok",
+  "  19.8s ifc ok",
+  " 686.9s thumbnail ok",
+  " 700.0s web glb 0.50 MB, tex 512px q75, tris 100000, draco=True"
+ ]
+}

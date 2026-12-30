@@ -1,0 +1,59 @@
+{
+ "code": "BED-LCH-CRV-160",
+ "dims_m": [
+  1.704,
+  2.204,
+  0.96
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "base",
+  "frame",
+  "bedding",
+  "cushion"
+ ],
+ "full_tris": 165512,
+ "web_tris": 100000,
+ "web_bytes": 652072,
+ "web_tex_px": 512,
+ "web_draco": true,
+ "textures": [
+  "BED-LCH-CRV-160_Boucle001_Color_2k.jpg",
+  "BED-LCH-CRV-160_Boucle001_NormalGL_2k.jpg",
+  "BED-LCH-CRV-160_Boucle001_Roughness_2k.jpg",
+  "BED-LCH-CRV-160_Fabric066Oat_Color_2k.jpg",
+  "BED-LCH-CRV-160_Fabric066Oat_NormalGL_2k.jpg",
+  "BED-LCH-CRV-160_Fabric066Oat_Roughness_2k.jpg",
+  "BED-LCH-CRV-160_Fabric066White_Color_2k.jpg",
+  "BED-LCH-CRV-160_Fabric066White_NormalGL_2k.jpg",
+  "BED-LCH-CRV-160_Fabric066White_Roughness_2k.jpg",
+  "BED-LCH-CRV-160_PaintBlack001_Color_2k.jpg",
+  "BED-LCH-CRV-160_PaintBlack001_NormalGL_2k.jpg",
+  "BED-LCH-CRV-160_PaintBlack001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/contemp_b40.py, bed_low_channel)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/BED/BED-LCH-CRV-160/BED-LCH-CRV-160.blend",
+  "glb": "library/furniture/BED/BED-LCH-CRV-160/BED-LCH-CRV-160.glb",
+  "web_glb": "library/furniture/BED/BED-LCH-CRV-160/BED-LCH-CRV-160_web.glb",
+  "plan_svg": "library/furniture/BED/BED-LCH-CRV-160/BED-LCH-CRV-160_plan.svg",
+  "ifc": "library/furniture/BED/BED-LCH-CRV-160/BED-LCH-CRV-160.ifc",
+  "thumb": "library/furniture/BED/BED-LCH-CRV-160/BED-LCH-CRV-160_thumb.png",
+  "textures": "library/furniture/BED/BED-LCH-CRV-160/textures/"
+ },
+ "build_log": [
+  "   0.8s geometry ok dims=[1.704, 2.204, 0.96] faces=86360 slots=['base', 'frame', 'bedding', 'cushion']",
+  "   0.8s seat height None",
+  "   2.7s blend + full glb ok, textures=12",
+  "  15.5s plan svg ok",
+  "  15.9s ifc ok",
+  " 683.3s thumbnail ok",
+  " 698.8s web glb 0.65 MB, tex 512px q75, tris 100000, draco=True"
+ ]
+}

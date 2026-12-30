@@ -1,0 +1,2085 @@
+{
+ "batch": "58-futuristic-j",
+ "items": [
+  {
+   "code": "SOF-AER-FUT-240",
+   "type": "sofa",
+   "section": "furniture",
+   "form_family": "FUT",
+   "name_en": "Aero wing arm sofa",
+   "name_ar": "كنبة بمساند جناح انسيابية",
+   "source": {
+    "kind": "procedural",
+    "builder": "fut_b58.sofa_aero_wing",
+    "params": {}
+   },
+   "slots": {
+    "shell": [
+     "MAT-PNT-GWH-001",
+     "MAT-PNT-GBK-001",
+     "MAT-SLD-WHT-001"
+    ],
+    "fabric": [
+     "MAT-LEA-WHT-029",
+     "MAT-BCL-GRY-001",
+     "MAT-FAB-FOG-066",
+     "MAT-LEA-BLK-029",
+     "MAT-FAB-GRY-084"
+    ],
+    "base": [
+     "MAT-MET-BLK-046",
+     "MAT-MET-CHR-001"
+    ]
+   },
+   "default_materials": {
+    "shell": "MAT-PNT-GWH-001",
+    "fabric": "MAT-LEA-WHT-029",
+    "base": "MAT-MET-BLK-046"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "living",
+    "home_office"
+   ],
+   "seats": 3,
+   "seat_height": 0.41,
+   "clearance": {
+    "front": 0.9,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "luxury",
+   "price_sar": 11900,
+   "price_est": true,
+   "spec_en": "Sofa: a streamlined gloss body whose arms sweep back as tapering wings beside a deep white leather seat and back, on a recessed plinth, (size to follow).",
+   "spec_ar": "كنبة: جسم لامع انسيابي مساندها بتميل لورا زي أجنحة رفيعة جنب قعدة وضهر جلد أبيض عميقين، على قاعدة داخلة، (size to follow)."
+  },
+  {
+   "code": "SOF-AER-FUT-300",
+   "type": "sofa",
+   "section": "furniture",
+   "form_family": "FUT",
+   "name_en": "Long aero wing sofa, black and grey",
+   "name_ar": "كنبة جناح انسيابية طويلة، أسود ورمادي",
+   "source": {
+    "kind": "procedural",
+    "builder": "fut_b58.sofa_aero_wing",
+    "params": {
+     "W": 3.0
+    }
+   },
+   "slots": {
+    "shell": [
+     "MAT-PNT-GBK-001",
+     "MAT-PNT-GWH-001",
+     "MAT-SLD-WHT-001"
+    ],
+    "fabric": [
+     "MAT-BCL-GRY-001",
+     "MAT-LEA-WHT-029",
+     "MAT-FAB-FOG-066",
+     "MAT-LEA-BLK-029",
+     "MAT-FAB-GRY-084"
+    ],
+    "base": [
+     "MAT-MET-BLK-046",
+     "MAT-MET-CHR-001"
+    ]
+   },
+   "default_materials": {
+    "shell": "MAT-PNT-GBK-001",
+    "fabric": "MAT-BCL-GRY-001",
+    "base": "MAT-MET-BLK-046"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "living",
+    "majlis"
+   ],
+   "seats": 4,
+   "seat_height": 0.41,
+   "clearance": {
+    "front": 0.9,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "luxury",
+   "price_sar": 14600,
+   "price_est": true,
+   "spec_en": "Sofa 300 cm: the aero wing sofa in black gloss with grey boucle, (size to follow).",
+   "spec_ar": "كنبة 300 سم: نفس الكنبة أسود لامع ببوكليه رمادي، (size to follow)."
+  },
+  {
+   "code": "ARM-PXL-FUT-080",
+   "type": "armchair",
+   "section": "furniture",
+   "form_family": "FUT",
+   "name_en": "Pixel step block armchair",
+   "name_ar": "فوتيه بلوك بدرجات بكسل",
+   "source": {
+    "kind": "procedural",
+    "builder": "fut_b58.chair_pixel_block",
+    "params": {}
+   },
+   "slots": {
+    "shell": [
+     "MAT-PNT-GWH-001",
+     "MAT-PNT-GBK-001",
+     "MAT-SLD-WHT-001"
+    ],
+    "fabric": [
+     "MAT-LEA-WHT-029",
+     "MAT-BCL-GRY-001",
+     "MAT-FAB-FOG-066",
+     "MAT-LEA-BLK-029",
+     "MAT-FAB-GRY-084"
+    ]
+   },
+   "default_materials": {
+    "shell": "MAT-PNT-GWH-001",
+    "fabric": "MAT-LEA-WHT-029"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "living",
+    "home_office",
+    "children_bedroom"
+   ],
+   "seats": 1,
+   "seat_height": 0.4,
+   "clearance": {
+    "front": 0.7,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "premium",
+   "price_sar": 4900,
+   "price_est": true,
+   "spec_en": "Lounge chair: a block armchair whose arm and back edges are stepped in square pixel notches, gloss-white sides, white leather seat and back, (size to follow).",
+   "spec_ar": "فوتيه: فوتيه بلوك حروف مساندة وضهره متدرجة درجات مربعة زي البكسل، جوانب بيضا لامعة، قعدة وضهر جلد أبيض، (size to follow)."
+  },
+  {
+   "code": "ARM-PXL-FUT-090",
+   "type": "armchair",
+   "section": "furniture",
+   "form_family": "FUT",
+   "name_en": "Wide pixel step armchair, black",
+   "name_ar": "فوتيه بكسل عريض، أسود",
+   "source": {
+    "kind": "procedural",
+    "builder": "fut_b58.chair_pixel_block",
+    "params": {
+     "W": 0.9
+    }
+   },
+   "slots": {
+    "shell": [
+     "MAT-PNT-GBK-001",
+     "MAT-PNT-GWH-001",
+     "MAT-SLD-WHT-001"
+    ],
+    "fabric": [
+     "MAT-BCL-GRY-001",
+     "MAT-LEA-WHT-029",
+     "MAT-FAB-FOG-066",
+     "MAT-LEA-BLK-029",
+     "MAT-FAB-GRY-084"
+    ]
+   },
+   "default_materials": {
+    "shell": "MAT-PNT-GBK-001",
+    "fabric": "MAT-BCL-GRY-001"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "living",
+    "home_office"
+   ],
+   "seats": 1,
+   "seat_height": 0.4,
+   "clearance": {
+    "front": 0.7,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "premium",
+   "price_sar": 5400,
+   "price_est": true,
+   "spec_en": "Lounge chair 90 cm: the pixel block chair in black gloss with grey boucle, (size to follow).",
+   "spec_ar": "فوتيه 90 سم: نفس الفوتيه أسود لامع ببوكليه رمادي، (size to follow)."
+  },
+  {
+   "code": "CTB-PXS-FUT-110",
+   "type": "coffee_table",
+   "section": "furniture",
+   "form_family": "FUT",
+   "name_en": "Pixel corner coffee table",
+   "name_ar": "ترابيزة قهوة بأركان بكسل",
+   "source": {
+    "kind": "procedural",
+    "builder": "fut_b58.coffee_pixel_stack",
+    "params": {}
+   },
+   "slots": {
+    "shell": [
+     "MAT-PNT-GWH-001",
+     "MAT-PNT-GBK-001",
+     "MAT-SLD-WHT-001"
+    ],
+    "base": [
+     "MAT-PNT-GBK-001",
+     "MAT-PNT-GWH-001",
+     "MAT-SLD-WHT-001"
+    ]
+   },
+   "default_materials": {
+    "shell": "MAT-PNT-GWH-001",
+    "base": "MAT-PNT-GBK-001"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "living",
+    "home_office"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.6,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "premium",
+   "price_sar": 3200,
+   "price_est": true,
+   "spec_en": "Coffee table: a gloss slab top with stepped pixel corners on a smaller stepped block base, (size to follow).",
+   "spec_ar": "ترابيزة قهوة: سطح لامع بأركان متدرجة زي البكسل على قاعدة بلوك أصغر متدرجة، (size to follow)."
+  },
+  {
+   "code": "CTB-PXS-FUT-080",
+   "type": "coffee_table",
+   "section": "furniture",
+   "form_family": "FUT",
+   "name_en": "Small pixel corner coffee table, black",
+   "name_ar": "ترابيزة قهوة بكسل صغيرة، أسود",
+   "source": {
+    "kind": "procedural",
+    "builder": "fut_b58.coffee_pixel_stack",
+    "params": {
+     "W": 0.8,
+     "D": 0.8
+    }
+   },
+   "slots": {
+    "shell": [
+     "MAT-PNT-GBK-001",
+     "MAT-PNT-GWH-001",
+     "MAT-SLD-WHT-001"
+    ],
+    "base": [
+     "MAT-PNT-GWH-001",
+     "MAT-PNT-GBK-001",
+     "MAT-SLD-WHT-001"
+    ]
+   },
+   "default_materials": {
+    "shell": "MAT-PNT-GBK-001",
+    "base": "MAT-PNT-GWH-001"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "living",
+    "master_bedroom",
+    "children_bedroom"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.6,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "premium",
+   "price_sar": 2600,
+   "price_est": true,
+   "spec_en": "Coffee table 80 cm: the pixel corner table in black on white, (size to follow).",
+   "spec_ar": "ترابيزة قهوة 80 سم: نفس الترابيزة أسود على أبيض، (size to follow)."
+  },
+  {
+   "code": "STB-AED-FUT-050",
+   "type": "side_table",
+   "section": "furniture",
+   "form_family": "FUT",
+   "name_en": "Teardrop aero side table",
+   "name_ar": "ترابيزة جنب قطرة انسيابية",
+   "source": {
+    "kind": "procedural",
+    "builder": "fut_b58.side_aero_drop",
+    "params": {}
+   },
+   "slots": {
+    "shell": [
+     "MAT-PNT-GWH-001",
+     "MAT-PNT-GBK-001",
+     "MAT-SLD-WHT-001"
+    ],
+    "base": [
+     "MAT-PNT-GBK-001",
+     "MAT-PNT-GWH-001",
+     "MAT-SLD-WHT-001"
+    ]
+   },
+   "default_materials": {
+    "shell": "MAT-PNT-GWH-001",
+    "base": "MAT-PNT-GBK-001"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "living",
+    "master_bedroom"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.2,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "mid",
+   "price_sar": 1300,
+   "price_est": true,
+   "spec_en": "Side table: a teardrop-plan gloss top on a teardrop column that leans back toward the tail, (size to follow).",
+   "spec_ar": "ترابيزة جنب: سطح لامع على شكل قطرة على عمود قطرة بيميل ناحية الديل، (size to follow)."
+  },
+  {
+   "code": "STB-AED-FUT-060",
+   "type": "side_table",
+   "section": "furniture",
+   "form_family": "FUT",
+   "name_en": "Long teardrop side table, black",
+   "name_ar": "ترابيزة جنب قطرة طويلة، أسود",
+   "source": {
+    "kind": "procedural",
+    "builder": "fut_b58.side_aero_drop",
+    "params": {
+     "W": 0.6,
+     "D": 0.36
+    }
+   },
+   "slots": {
+    "shell": [
+     "MAT-PNT-GBK-001",
+     "MAT-PNT-GWH-001",
+     "MAT-SLD-WHT-001"
+    ],
+    "base": [
+     "MAT-PNT-GWH-001",
+     "MAT-PNT-GBK-001",
+     "MAT-SLD-WHT-001"
+    ]
+   },
+   "default_materials": {
+    "shell": "MAT-PNT-GBK-001",
+    "base": "MAT-PNT-GWH-001"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "living",
+    "home_office"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.2,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "mid",
+   "price_sar": 1450,
+   "price_est": true,
+   "spec_en": "Side table 60 cm: the teardrop table in black gloss on white, (size to follow).",
+   "spec_ar": "ترابيزة جنب 60 سم: نفس الترابيزة أسود لامع على أبيض، (size to follow)."
+  },
+  {
+   "code": "SHF-PXW-FUT-120",
+   "type": "wall_shelf",
+   "section": "furniture",
+   "form_family": "FUT",
+   "name_en": "Pixel skyline wall shelving",
+   "name_ar": "رفوف حيطة بكسل",
+   "source": {
+    "kind": "procedural",
+    "builder": "fut_b58.shelving_pixel_wall",
+    "params": {}
+   },
+   "slots": {
+    "shell": [
+     "MAT-PNT-GWH-001",
+     "MAT-PNT-GBK-001",
+     "MAT-SLD-WHT-001"
+    ]
+   },
+   "default_materials": {
+    "shell": "MAT-PNT-GWH-001"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "living",
+    "home_office",
+    "children_bedroom"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.5,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "premium",
+   "price_sar": 3400,
+   "price_est": true,
+   "spec_en": "Wall shelving: an open gloss frame of square pixel cells whose top line steps up and down, with shelves on the step lines; fix to the wall, (size to follow).",
+   "spec_ar": "رفوف حيطة: فريم لامع مفتوح من خانات مربعة زي البكسل خطه اللي فوق بيطلع وينزل، برفوف على خطوط الدرجات؛ يتثبت في الحيطة، (size to follow)."
+  },
+  {
+   "code": "SHF-PXW-FUT-160",
+   "type": "wall_shelf",
+   "section": "furniture",
+   "form_family": "FUT",
+   "name_en": "Wide pixel skyline shelving, black",
+   "name_ar": "رفوف بكسل عريضة، أسود",
+   "source": {
+    "kind": "procedural",
+    "builder": "fut_b58.shelving_pixel_wall",
+    "params": {
+     "W": 1.6
+    }
+   },
+   "slots": {
+    "shell": [
+     "MAT-PNT-GBK-001",
+     "MAT-PNT-GWH-001",
+     "MAT-SLD-WHT-001"
+    ]
+   },
+   "default_materials": {
+    "shell": "MAT-PNT-GBK-001"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "living",
+    "home_office"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.5,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "premium",
+   "price_sar": 4400,
+   "price_est": true,
+   "spec_en": "Wall shelving 160 cm: the pixel shelving in black gloss, (size to follow).",
+   "spec_ar": "رفوف حيطة 160 سم: نفس الرفوف أسود لامع، (size to follow)."
+  },
+  {
+   "code": "TVU-AER-FUT-200",
+   "type": "tv_unit",
+   "section": "furniture",
+   "form_family": "FUT",
+   "name_en": "Streamlined media unit with LED plinth",
+   "name_ar": "وحدة تلفزيون انسيابية بقاعدة LED",
+   "source": {
+    "kind": "procedural",
+    "builder": "fut_b58.tv_unit_aero",
+    "params": {}
+   },
+   "slots": {
+    "shell": [
+     "MAT-PNT-GWH-001",
+     "MAT-PNT-GBK-001",
+     "MAT-SLD-WHT-001"
+    ],
+    "base": [
+     "MAT-MET-BLK-046",
+     "MAT-MET-CHR-001"
+    ],
+    "light": [
+     "MAT-GLS-OPL-001"
+    ]
+   },
+   "default_materials": {
+    "shell": "MAT-PNT-GWH-001",
+    "base": "MAT-MET-BLK-046",
+    "light": "MAT-GLS-OPL-001"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "living",
+    "master_bedroom"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.6,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "premium",
+   "price_sar": 5600,
+   "price_est": true,
+   "spec_en": "Media unit: a long streamlined gloss body rounded at both ends, with grooved drawer fronts and a recessed LED-lit plinth, (size to follow).",
+   "spec_ar": "وحدة تلفزيون: جسم لامع انسيابي طويل مدور من الطرفين، بأدراج محززة وقاعدة داخلة منورة LED، (size to follow)."
+  },
+  {
+   "code": "TVU-AER-FUT-240",
+   "type": "tv_unit",
+   "section": "furniture",
+   "form_family": "FUT",
+   "name_en": "Long streamlined media unit, black",
+   "name_ar": "وحدة تلفزيون انسيابية طويلة، أسود",
+   "source": {
+    "kind": "procedural",
+    "builder": "fut_b58.tv_unit_aero",
+    "params": {
+     "W": 2.4
+    }
+   },
+   "slots": {
+    "shell": [
+     "MAT-PNT-GBK-001",
+     "MAT-PNT-GWH-001",
+     "MAT-SLD-WHT-001"
+    ],
+    "base": [
+     "MAT-MET-BLK-046",
+     "MAT-MET-CHR-001"
+    ],
+    "light": [
+     "MAT-GLS-OPL-001"
+    ]
+   },
+   "default_materials": {
+    "shell": "MAT-PNT-GBK-001",
+    "base": "MAT-MET-BLK-046",
+    "light": "MAT-GLS-OPL-001"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "living",
+    "majlis"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.6,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "premium",
+   "price_sar": 6500,
+   "price_est": true,
+   "spec_en": "Media unit 240 cm: the streamlined unit in black gloss, (size to follow).",
+   "spec_ar": "وحدة تلفزيون 240 سم: نفس الوحدة أسود لامع، (size to follow)."
+  },
+  {
+   "code": "POF-PXC-FUT-050",
+   "type": "pouf",
+   "section": "furniture",
+   "form_family": "FUT",
+   "name_en": "Pixel step cube ottoman",
+   "name_ar": "بوف مكعب بدرجة بكسل",
+   "source": {
+    "kind": "procedural",
+    "builder": "fut_b58.ottoman_pixel_cube",
+    "params": {}
+   },
+   "slots": {
+    "fabric": [
+     "MAT-LEA-WHT-029",
+     "MAT-BCL-GRY-001",
+     "MAT-FAB-FOG-066",
+     "MAT-LEA-BLK-029",
+     "MAT-FAB-GRY-084"
+    ],
+    "base": [
+     "MAT-MET-BLK-046",
+     "MAT-MET-CHR-001"
+    ]
+   },
+   "default_materials": {
+    "fabric": "MAT-LEA-WHT-029",
+    "base": "MAT-MET-BLK-046"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "living",
+    "master_bedroom",
+    "children_bedroom"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.2,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "mid",
+   "price_sar": 1200,
+   "price_est": true,
+   "spec_en": "Ottoman: an upholstered cube with a stepped pixel top edge on a recessed gloss base, (size to follow).",
+   "spec_ar": "بوف: مكعب منجد بحرف فوق متدرج زي البكسل على قاعدة لامعة داخلة، (size to follow)."
+  },
+  {
+   "code": "POF-PXC-FUT-040",
+   "type": "pouf",
+   "section": "furniture",
+   "form_family": "FUT",
+   "name_en": "Small pixel cube ottoman, grey",
+   "name_ar": "بوف مكعب بكسل صغير، رمادي",
+   "source": {
+    "kind": "procedural",
+    "builder": "fut_b58.ottoman_pixel_cube",
+    "params": {
+     "W": 0.4,
+     "H": 0.38
+    }
+   },
+   "slots": {
+    "fabric": [
+     "MAT-BCL-GRY-001",
+     "MAT-LEA-WHT-029",
+     "MAT-FAB-FOG-066",
+     "MAT-LEA-BLK-029",
+     "MAT-FAB-GRY-084"
+    ],
+    "base": [
+     "MAT-MET-BLK-046",
+     "MAT-MET-CHR-001"
+    ]
+   },
+   "default_materials": {
+    "fabric": "MAT-BCL-GRY-001",
+    "base": "MAT-MET-BLK-046"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "children_bedroom",
+    "living"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.2,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "mid",
+   "price_sar": 980,
+   "price_est": true,
+   "spec_en": "Ottoman 40 cm: the pixel cube in grey boucle, (size to follow).",
+   "spec_ar": "بوف 40 سم: نفس المكعب بوكليه رمادي، (size to follow)."
+  },
+  {
+   "code": "DTB-AEB-FUT-200",
+   "type": "dining_table",
+   "section": "furniture",
+   "form_family": "FUT",
+   "name_en": "Aero blade leg dining table",
+   "name_ar": "ترابيزة سفرة رجول شفرة انسيابية",
+   "source": {
+    "kind": "procedural",
+    "builder": "fut_b58.dining_aero_blade",
+    "params": {}
+   },
+   "slots": {
+    "top": [
+     "MAT-PNT-GWH-001",
+     "MAT-PNT-GBK-001",
+     "MAT-SLD-WHT-001"
+    ],
+    "base": [
+     "MAT-PNT-GWH-001",
+     "MAT-PNT-GBK-001",
+     "MAT-SLD-WHT-001"
+    ]
+   },
+   "default_materials": {
+    "top": "MAT-PNT-GWH-001",
+    "base": "MAT-PNT-GWH-001"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "dining"
+   ],
+   "seats": 6,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.9,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "luxury",
+   "price_sar": 9400,
+   "price_est": true,
+   "spec_en": "Dining table: a soft-edged gloss top on two streamlined blade legs that taper like a wing toward the floor, (size to follow).",
+   "spec_ar": "ترابيزة سفرة: سطح لامع بحروف ناعمة على رجلين شفرة انسيابية بيضيقوا زي الجناح ناحية الأرض، (size to follow)."
+  },
+  {
+   "code": "DTB-AEB-FUT-240",
+   "type": "dining_table",
+   "section": "furniture",
+   "form_family": "FUT",
+   "name_en": "Long aero blade dining table, black",
+   "name_ar": "ترابيزة سفرة شفرة انسيابية طويلة، أسود",
+   "source": {
+    "kind": "procedural",
+    "builder": "fut_b58.dining_aero_blade",
+    "params": {
+     "W": 2.4,
+     "D": 1.0
+    }
+   },
+   "slots": {
+    "top": [
+     "MAT-PNT-GBK-001",
+     "MAT-PNT-GWH-001",
+     "MAT-SLD-WHT-001"
+    ],
+    "base": [
+     "MAT-PNT-GBK-001",
+     "MAT-PNT-GWH-001",
+     "MAT-SLD-WHT-001"
+    ]
+   },
+   "default_materials": {
+    "top": "MAT-PNT-GBK-001",
+    "base": "MAT-PNT-GBK-001"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "dining"
+   ],
+   "seats": 8,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.9,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "luxury",
+   "price_sar": 11400,
+   "price_est": true,
+   "spec_en": "Dining table 240 cm: the aero blade table in black gloss, (size to follow).",
+   "spec_ar": "ترابيزة سفرة 240 سم: نفس الترابيزة أسود لامع، (size to follow)."
+  },
+  {
+   "code": "DCH-AER-FUT-048",
+   "type": "dining_chair",
+   "section": "furniture",
+   "form_family": "FUT",
+   "name_en": "Aero fin dining chair",
+   "name_ar": "كرسي سفرة بزعانف انسيابية",
+   "source": {
+    "kind": "procedural",
+    "builder": "fut_b58.dining_chair_aero",
+    "params": {}
+   },
+   "slots": {
+    "shell": [
+     "MAT-PNT-GWH-001",
+     "MAT-PNT-GBK-001",
+     "MAT-SLD-WHT-001"
+    ],
+    "fabric": [
+     "MAT-LEA-WHT-029",
+     "MAT-BCL-GRY-001",
+     "MAT-FAB-FOG-066",
+     "MAT-LEA-BLK-029",
+     "MAT-FAB-GRY-084"
+    ],
+    "metal": [
+     "MAT-MET-CHR-001",
+     "MAT-MET-BLK-046"
+    ]
+   },
+   "default_materials": {
+    "shell": "MAT-PNT-GWH-001",
+    "fabric": "MAT-LEA-WHT-029",
+    "metal": "MAT-MET-CHR-001"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "dining",
+    "home_office"
+   ],
+   "seats": 1,
+   "seat_height": 0.46,
+   "clearance": {
+    "front": 0.3,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "mid",
+   "price_sar": 1550,
+   "price_est": true,
+   "spec_en": "Dining chair: a streamlined gloss seat and back with side fins that sweep back, a white leather pad, on a polished sled, (size to follow).",
+   "spec_ar": "كرسي سفرة: قعدة وضهر لامعين انسيابيين بزعانف جانبية بتميل لورا، بمخدة جلد أبيض، على زحافة مصقولة، (size to follow)."
+  },
+  {
+   "code": "DCH-AER-FUT-049",
+   "type": "dining_chair",
+   "section": "furniture",
+   "form_family": "FUT",
+   "name_en": "Aero fin dining chair, black",
+   "name_ar": "كرسي سفرة زعانف انسيابية، أسود",
+   "source": {
+    "kind": "procedural",
+    "builder": "fut_b58.dining_chair_aero",
+    "params": {}
+   },
+   "slots": {
+    "shell": [
+     "MAT-PNT-GBK-001",
+     "MAT-PNT-GWH-001",
+     "MAT-SLD-WHT-001"
+    ],
+    "fabric": [
+     "MAT-BCL-GRY-001",
+     "MAT-LEA-WHT-029",
+     "MAT-FAB-FOG-066",
+     "MAT-LEA-BLK-029",
+     "MAT-FAB-GRY-084"
+    ],
+    "metal": [
+     "MAT-MET-BLK-046",
+     "MAT-MET-CHR-001"
+    ]
+   },
+   "default_materials": {
+    "shell": "MAT-PNT-GBK-001",
+    "fabric": "MAT-BCL-GRY-001",
+    "metal": "MAT-MET-BLK-046"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "dining"
+   ],
+   "seats": 1,
+   "seat_height": 0.46,
+   "clearance": {
+    "front": 0.3,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "mid",
+   "price_sar": 1550,
+   "price_est": true,
+   "spec_en": "Dining chair: the aero fin chair in black gloss with grey boucle, (size to follow).",
+   "spec_ar": "كرسي سفرة: نفس الكرسي أسود لامع ببوكليه رمادي، (size to follow)."
+  },
+  {
+   "code": "STL-PXL-FUT-075",
+   "type": "stool",
+   "section": "furniture",
+   "form_family": "FUT",
+   "name_en": "Pixel step counter stool",
+   "name_ar": "كرسي بار بدرجات بكسل",
+   "source": {
+    "kind": "procedural",
+    "builder": "fut_b58.bar_stool_pixel",
+    "params": {}
+   },
+   "slots": {
+    "shell": [
+     "MAT-PNT-GWH-001",
+     "MAT-PNT-GBK-001",
+     "MAT-SLD-WHT-001"
+    ],
+    "metal": [
+     "MAT-MET-CHR-001",
+     "MAT-MET-BLK-046"
+    ],
+    "fabric": [
+     "MAT-LEA-WHT-029",
+     "MAT-BCL-GRY-001",
+     "MAT-FAB-FOG-066",
+     "MAT-LEA-BLK-029",
+     "MAT-FAB-GRY-084"
+    ]
+   },
+   "default_materials": {
+    "shell": "MAT-PNT-GWH-001",
+    "metal": "MAT-MET-CHR-001",
+    "fabric": "MAT-LEA-WHT-029"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "dining",
+    "home_office"
+   ],
+   "seats": 1,
+   "seat_height": 0.75,
+   "clearance": {
+    "front": 0.3,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "mid",
+   "price_sar": 1450,
+   "price_est": true,
+   "spec_en": "Counter stool: a stepped pixel-edged gloss seat block with a low back step and a white pad, on a polished column, foot ring and disc foot; seat 75 cm, (size to follow).",
+   "spec_ar": "كرسي بار: بلوك قعدة لامع بحروف متدرجة زي البكسل بضهر واطي ومخدة بيضا، على عمود مصقول وحلقة رجل وقاعدة قرص؛ القعدة 75 سم، (size to follow)."
+  },
+  {
+   "code": "STL-PXL-FUT-065",
+   "type": "stool",
+   "section": "furniture",
+   "form_family": "FUT",
+   "name_en": "Low pixel step counter stool, black",
+   "name_ar": "كرسي بار بكسل واطي، أسود",
+   "source": {
+    "kind": "procedural",
+    "builder": "fut_b58.bar_stool_pixel",
+    "params": {
+     "H": 0.65
+    }
+   },
+   "slots": {
+    "shell": [
+     "MAT-PNT-GBK-001",
+     "MAT-PNT-GWH-001",
+     "MAT-SLD-WHT-001"
+    ],
+    "metal": [
+     "MAT-MET-BLK-046",
+     "MAT-MET-CHR-001"
+    ],
+    "fabric": [
+     "MAT-BCL-GRY-001",
+     "MAT-LEA-WHT-029",
+     "MAT-FAB-FOG-066",
+     "MAT-LEA-BLK-029",
+     "MAT-FAB-GRY-084"
+    ]
+   },
+   "default_materials": {
+    "shell": "MAT-PNT-GBK-001",
+    "metal": "MAT-MET-BLK-046",
+    "fabric": "MAT-BCL-GRY-001"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "dining",
+    "home_office"
+   ],
+   "seats": 1,
+   "seat_height": 0.65,
+   "clearance": {
+    "front": 0.3,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "mid",
+   "price_sar": 1400,
+   "price_est": true,
+   "spec_en": "Counter stool 65 cm: the pixel stool in black gloss, (size to follow).",
+   "spec_ar": "كرسي بار 65 سم: نفس الكرسي أسود لامع، (size to follow)."
+  },
+  {
+   "code": "BED-AEW-FUT-180",
+   "type": "bed",
+   "section": "furniture",
+   "form_family": "FUT",
+   "name_en": "Aero wing headboard bed, king",
+   "name_ar": "سرير بضهر أجنحة انسيابي، كينج",
+   "source": {
+    "kind": "procedural",
+    "builder": "fut_b58.bed_aero_wings",
+    "params": {}
+   },
+   "slots": {
+    "shell": [
+     "MAT-PNT-GWH-001",
+     "MAT-PNT-GBK-001",
+     "MAT-SLD-WHT-001"
+    ],
+    "base": [
+     "MAT-MET-BLK-046",
+     "MAT-MET-CHR-001"
+    ],
+    "light": [
+     "MAT-GLS-OPL-001"
+    ],
+    "bedding": [
+     "MAT-FAB-WHT-066",
+     "MAT-FAB-FOG-066",
+     "MAT-FAB-STN-066"
+    ],
+    "cushion": [
+     "MAT-FAB-FOG-066",
+     "MAT-BCL-GRY-001",
+     "MAT-LEA-WHT-029"
+    ]
+   },
+   "default_materials": {
+    "shell": "MAT-PNT-GWH-001",
+    "base": "MAT-MET-BLK-046",
+    "light": "MAT-GLS-OPL-001",
+    "bedding": "MAT-FAB-WHT-066",
+    "cushion": "MAT-FAB-FOG-066"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "master_bedroom"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.6,
+    "back": 0.0,
+    "left": 0.6,
+    "right": 0.6
+   },
+   "price_tier": "luxury",
+   "price_sar": 15900,
+   "price_est": true,
+   "spec_en": "Bed: a streamlined gloss surround with a headboard that sweeps out on both sides as tapering wings ending in floating bedside shelves, LED glow underneath, (size to follow).",
+   "spec_ar": "سرير: سور لامع انسيابي بضهر بيطلع على الجنبين زي أجنحة بتضيق وآخرها رفوف طايرة جنب السرير، بإضاءة LED تحت، (size to follow)."
+  },
+  {
+   "code": "BED-AEW-FUT-160",
+   "type": "bed",
+   "section": "furniture",
+   "form_family": "FUT",
+   "name_en": "Aero wing bed, queen, black",
+   "name_ar": "سرير أجنحة انسيابي كوين، أسود",
+   "source": {
+    "kind": "procedural",
+    "builder": "fut_b58.bed_aero_wings",
+    "params": {
+     "mw": 1.6
+    }
+   },
+   "slots": {
+    "shell": [
+     "MAT-PNT-GBK-001",
+     "MAT-PNT-GWH-001",
+     "MAT-SLD-WHT-001"
+    ],
+    "base": [
+     "MAT-MET-BLK-046",
+     "MAT-MET-CHR-001"
+    ],
+    "light": [
+     "MAT-GLS-OPL-001"
+    ],
+    "bedding": [
+     "MAT-FAB-WHT-066",
+     "MAT-FAB-FOG-066",
+     "MAT-FAB-STN-066"
+    ],
+    "cushion": [
+     "MAT-FAB-FOG-066",
+     "MAT-BCL-GRY-001",
+     "MAT-LEA-WHT-029"
+    ]
+   },
+   "default_materials": {
+    "shell": "MAT-PNT-GBK-001",
+    "base": "MAT-MET-BLK-046",
+    "light": "MAT-GLS-OPL-001",
+    "bedding": "MAT-FAB-WHT-066",
+    "cushion": "MAT-FAB-FOG-066"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "master_bedroom"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.6,
+    "back": 0.0,
+    "left": 0.6,
+    "right": 0.6
+   },
+   "price_tier": "luxury",
+   "price_sar": 14400,
+   "price_est": true,
+   "spec_en": "Bed 160: the aero wing bed in black gloss, (size to follow).",
+   "spec_ar": "سرير 160: نفس السرير أسود لامع، (size to follow)."
+  },
+  {
+   "code": "DRS-PXF-FUT-120",
+   "type": "dresser",
+   "section": "furniture",
+   "form_family": "FUT",
+   "name_en": "Pixel offset drawer dresser",
+   "name_ar": "شيفونيرة أدراج بكسل متزحزحة",
+   "source": {
+    "kind": "procedural",
+    "builder": "fut_b58.dresser_pixel_front",
+    "params": {}
+   },
+   "slots": {
+    "shell": [
+     "MAT-PNT-GWH-001",
+     "MAT-PNT-GBK-001",
+     "MAT-SLD-WHT-001"
+    ],
+    "door": [
+     "MAT-PNT-GWH-001",
+     "MAT-PNT-GBK-001",
+     "MAT-SLD-WHT-001"
+    ],
+    "base": [
+     "MAT-MET-BLK-046",
+     "MAT-MET-CHR-001"
+    ]
+   },
+   "default_materials": {
+    "shell": "MAT-PNT-GWH-001",
+    "door": "MAT-PNT-GWH-001",
+    "base": "MAT-MET-BLK-046"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "master_bedroom",
+    "living"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.6,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "premium",
+   "price_sar": 5200,
+   "price_est": true,
+   "spec_en": "Dresser: a gloss chest whose drawer fronts are offset in stepped pixel blocks of different widths, push-open, on a recessed plinth, (size to follow).",
+   "spec_ar": "شيفونيرة: دولاب لامع وشوش أدراجه متزحزحة بلوكات بكسل بعروض مختلفة، بالضغط، على قاعدة داخلة، (size to follow)."
+  },
+  {
+   "code": "DRS-PXF-FUT-160",
+   "type": "dresser",
+   "section": "furniture",
+   "form_family": "FUT",
+   "name_en": "Wide pixel drawer dresser, black and white",
+   "name_ar": "شيفونيرة بكسل عريضة، أسود وأبيض",
+   "source": {
+    "kind": "procedural",
+    "builder": "fut_b58.dresser_pixel_front",
+    "params": {
+     "W": 1.6
+    }
+   },
+   "slots": {
+    "shell": [
+     "MAT-PNT-GBK-001",
+     "MAT-PNT-GWH-001",
+     "MAT-SLD-WHT-001"
+    ],
+    "door": [
+     "MAT-PNT-GWH-001",
+     "MAT-PNT-GBK-001",
+     "MAT-SLD-WHT-001"
+    ],
+    "base": [
+     "MAT-MET-BLK-046",
+     "MAT-MET-CHR-001"
+    ]
+   },
+   "default_materials": {
+    "shell": "MAT-PNT-GBK-001",
+    "door": "MAT-PNT-GWH-001",
+    "base": "MAT-MET-BLK-046"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "master_bedroom"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.6,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "premium",
+   "price_sar": 6400,
+   "price_est": true,
+   "spec_en": "Dresser 160 cm: the pixel drawer chest with black carcass and white fronts, (size to follow).",
+   "spec_ar": "شيفونيرة 160 سم: نفس الدولاب بجسم أسود ووشوش بيضا، (size to follow)."
+  },
+  {
+   "code": "PND-AEP-FUT-080",
+   "type": "pendant",
+   "section": "lighting",
+   "form_family": "FUT",
+   "name_en": "Streamline pod linear pendant",
+   "name_ar": "نجفة طولية جراب انسيابي",
+   "source": {
+    "kind": "procedural",
+    "builder": "fut_b58.pendant_aero_pod",
+    "params": {}
+   },
+   "slots": {
+    "shell": [
+     "MAT-PNT-GWH-001",
+     "MAT-PNT-GBK-001",
+     "MAT-SLD-WHT-001"
+    ],
+    "glass": [
+     "MAT-GLS-OPL-001"
+    ],
+    "metal": [
+     "MAT-MET-CHR-001",
+     "MAT-MET-BLK-046"
+    ]
+   },
+   "default_materials": {
+    "shell": "MAT-PNT-GWH-001",
+    "glass": "MAT-GLS-OPL-001",
+    "metal": "MAT-MET-CHR-001"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "dining",
+    "home_office"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.0,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "premium",
+   "price_sar": 2900,
+   "price_est": true,
+   "spec_en": "Pendant: a long streamlined gloss pod with an opal LED strip along its underside, hung level on two cables, for a dining table, (size to follow).",
+   "spec_ar": "نجفة: جراب لامع انسيابي طويل بشريط LED أوبال تحته، متعلق مستوي بكابلين، لترابيزة سفرة، (size to follow)."
+  },
+  {
+   "code": "PND-AEP-FUT-120",
+   "type": "pendant",
+   "section": "lighting",
+   "form_family": "FUT",
+   "name_en": "Long streamline pod pendant, black",
+   "name_ar": "نجفة جراب انسيابي طويلة، أسود",
+   "source": {
+    "kind": "procedural",
+    "builder": "fut_b58.pendant_aero_pod",
+    "params": {
+     "L": 1.2
+    }
+   },
+   "slots": {
+    "shell": [
+     "MAT-PNT-GBK-001",
+     "MAT-PNT-GWH-001",
+     "MAT-SLD-WHT-001"
+    ],
+    "glass": [
+     "MAT-GLS-OPL-001"
+    ],
+    "metal": [
+     "MAT-MET-BLK-046",
+     "MAT-MET-CHR-001"
+    ]
+   },
+   "default_materials": {
+    "shell": "MAT-PNT-GBK-001",
+    "glass": "MAT-GLS-OPL-001",
+    "metal": "MAT-MET-BLK-046"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "dining",
+    "majlis"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.0,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "premium",
+   "price_sar": 3600,
+   "price_est": true,
+   "spec_en": "Pendant 120 cm: the streamline pod in black gloss, (size to follow).",
+   "spec_ar": "نجفة 120 سم: نفس الجراب أسود لامع، (size to follow)."
+  },
+  {
+   "code": "PND-PXC-FUT-030",
+   "type": "pendant",
+   "section": "lighting",
+   "form_family": "FUT",
+   "name_en": "Pixel corner opal cube pendant",
+   "name_ar": "نجفة مكعب أوبال بأركان بكسل",
+   "source": {
+    "kind": "procedural",
+    "builder": "fut_b58.pendant_pixel_cube",
+    "params": {}
+   },
+   "slots": {
+    "glass": [
+     "MAT-GLS-OPL-001"
+    ],
+    "metal": [
+     "MAT-MET-CHR-001",
+     "MAT-MET-BLK-046"
+    ]
+   },
+   "default_materials": {
+    "glass": "MAT-GLS-OPL-001",
+    "metal": "MAT-MET-CHR-001"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "master_bedroom",
+    "children_bedroom",
+    "entrance"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.0,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "mid",
+   "price_sar": 1200,
+   "price_est": true,
+   "spec_en": "Pendant: an opal glass cube with stepped pixel corners, on one cable, (size to follow).",
+   "spec_ar": "نجفة: مكعب زجاج أوبال بأركان متدرجة زي البكسل، بكابل واحد، (size to follow)."
+  },
+  {
+   "code": "FLP-AEB-FUT-160",
+   "type": "floor_lamp",
+   "section": "lighting",
+   "form_family": "FUT",
+   "name_en": "Aero blade LED floor lamp",
+   "name_ar": "لمبة أرضية شفرة انسيابية LED",
+   "source": {
+    "kind": "procedural",
+    "builder": "fut_b58.floor_lamp_aero_blade",
+    "params": {}
+   },
+   "slots": {
+    "shell": [
+     "MAT-PNT-GWH-001",
+     "MAT-PNT-GBK-001",
+     "MAT-SLD-WHT-001"
+    ],
+    "glass": [
+     "MAT-GLS-OPL-001"
+    ],
+    "metal": [
+     "MAT-MET-CHR-001",
+     "MAT-MET-BLK-046"
+    ]
+   },
+   "default_materials": {
+    "shell": "MAT-PNT-GWH-001",
+    "glass": "MAT-GLS-OPL-001",
+    "metal": "MAT-MET-CHR-001"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "living",
+    "master_bedroom",
+    "home_office"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.1,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "mid",
+   "price_sar": 2100,
+   "price_est": true,
+   "spec_en": "Floor lamp: a tall streamlined gloss blade, teardrop in section, with an opal LED strip down its trailing edge, on a teardrop base, (size to follow).",
+   "spec_ar": "لمبة أرضية: شفرة لامعة انسيابية عالية مقطعها قطرة بشريط LED أوبال على حرفها الورّاني، على قاعدة قطرة، (size to follow)."
+  },
+  {
+   "code": "FLP-AEB-FUT-180",
+   "type": "floor_lamp",
+   "section": "lighting",
+   "form_family": "FUT",
+   "name_en": "Tall aero blade floor lamp, black",
+   "name_ar": "لمبة أرضية شفرة عالية، أسود",
+   "source": {
+    "kind": "procedural",
+    "builder": "fut_b58.floor_lamp_aero_blade",
+    "params": {
+     "H": 1.8
+    }
+   },
+   "slots": {
+    "shell": [
+     "MAT-PNT-GBK-001",
+     "MAT-PNT-GWH-001",
+     "MAT-SLD-WHT-001"
+    ],
+    "glass": [
+     "MAT-GLS-OPL-001"
+    ],
+    "metal": [
+     "MAT-MET-BLK-046",
+     "MAT-MET-CHR-001"
+    ]
+   },
+   "default_materials": {
+    "shell": "MAT-PNT-GBK-001",
+    "glass": "MAT-GLS-OPL-001",
+    "metal": "MAT-MET-BLK-046"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "living",
+    "entrance"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.1,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "mid",
+   "price_sar": 2300,
+   "price_est": true,
+   "spec_en": "Floor lamp 180 cm: the aero blade in black gloss, (size to follow).",
+   "spec_ar": "لمبة أرضية 180 سم: نفس الشفرة أسود لامع، (size to follow)."
+  },
+  {
+   "code": "TLP-PXT-FUT-044",
+   "type": "table_lamp",
+   "section": "lighting",
+   "form_family": "FUT",
+   "name_en": "Pixel tower opal table lamp",
+   "name_ar": "أباجورة برج بكسل أوبال",
+   "source": {
+    "kind": "procedural",
+    "builder": "fut_b58.table_lamp_pixel_tower",
+    "params": {}
+   },
+   "slots": {
+    "glass": [
+     "MAT-GLS-OPL-001"
+    ],
+    "metal": [
+     "MAT-MET-CHR-001",
+     "MAT-MET-BLK-046"
+    ]
+   },
+   "default_materials": {
+    "glass": "MAT-GLS-OPL-001",
+    "metal": "MAT-MET-CHR-001"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "master_bedroom",
+    "living",
+    "children_bedroom"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.1,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "mid",
+   "price_sar": 790,
+   "price_est": true,
+   "spec_en": "Table lamp: a tower of stacked opal glass blocks stepping in and out like pixels, on a polished square base, (size to follow).",
+   "spec_ar": "أباجورة: برج من بلوكات زجاج أوبال فوق بعض بتدخل وتطلع زي البكسل، على قاعدة مربعة مصقولة، (size to follow)."
+  },
+  {
+   "code": "WSC-AER-FUT-036",
+   "type": "wall_light",
+   "section": "lighting",
+   "form_family": "FUT",
+   "name_en": "Streamline pod wall light, up and down",
+   "name_ar": "أبليك جراب انسيابي فوق وتحت",
+   "source": {
+    "kind": "procedural",
+    "builder": "fut_b58.wall_light_aero",
+    "params": {}
+   },
+   "slots": {
+    "shell": [
+     "MAT-PNT-GWH-001",
+     "MAT-PNT-GBK-001",
+     "MAT-SLD-WHT-001"
+    ],
+    "glass": [
+     "MAT-GLS-OPL-001"
+    ]
+   },
+   "default_materials": {
+    "shell": "MAT-PNT-GWH-001",
+    "glass": "MAT-GLS-OPL-001"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "bathroom",
+    "master_bedroom",
+    "entrance",
+    "living"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.1,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "mid",
+   "price_sar": 820,
+   "price_est": true,
+   "spec_en": "Wall light: a horizontal streamlined gloss pod with up and down opal LED faces, (size to follow).",
+   "spec_ar": "أبليك: جراب لامع انسيابي أفقي بوشوش LED أوبال فوق وتحت، (size to follow)."
+  },
+  {
+   "code": "WSC-AER-FUT-060",
+   "type": "wall_light",
+   "section": "lighting",
+   "form_family": "FUT",
+   "name_en": "Long streamline pod wall light, black",
+   "name_ar": "أبليك جراب انسيابي طويل، أسود",
+   "source": {
+    "kind": "procedural",
+    "builder": "fut_b58.wall_light_aero",
+    "params": {
+     "W": 0.6
+    }
+   },
+   "slots": {
+    "shell": [
+     "MAT-PNT-GBK-001",
+     "MAT-PNT-GWH-001",
+     "MAT-SLD-WHT-001"
+    ],
+    "glass": [
+     "MAT-GLS-OPL-001"
+    ]
+   },
+   "default_materials": {
+    "shell": "MAT-PNT-GBK-001",
+    "glass": "MAT-GLS-OPL-001"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "bathroom",
+    "living",
+    "dining"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.1,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "mid",
+   "price_sar": 990,
+   "price_est": true,
+   "spec_en": "Wall light 60 cm: the streamline pod in black gloss, (size to follow).",
+   "spec_ar": "أبليك 60 سم: نفس الجراب أسود لامع، (size to follow)."
+  },
+  {
+   "code": "TUB-AER-FUT-175",
+   "type": "bath",
+   "section": "sanitary",
+   "form_family": "FUT",
+   "name_en": "Streamline freestanding bathtub",
+   "name_ar": "بانيو مستقل انسيابي",
+   "source": {
+    "kind": "procedural",
+    "builder": "fut_b58.bathtub_aero",
+    "params": {}
+   },
+   "slots": {
+    "ceramic": [
+     "MAT-CER-WHT-001",
+     "MAT-PNT-GBK-001",
+     "MAT-SLD-WHT-001"
+    ],
+    "base": [
+     "MAT-MET-BLK-046",
+     "MAT-MET-CHR-001"
+    ]
+   },
+   "default_materials": {
+    "ceramic": "MAT-CER-WHT-001",
+    "base": "MAT-MET-BLK-046"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "bathroom"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.8,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "luxury",
+   "price_sar": 12900,
+   "price_est": true,
+   "spec_en": "Freestanding bathtub: a streamlined gloss shell, round at the backrest end and tapering at the tap end, on a recessed plinth, (size to follow).",
+   "spec_ar": "بانيو مستقل: قشرة لامعة انسيابية مدورة عند ناحية الضهر وبتضيق ناحية الحنفية، على قاعدة داخلة، (size to follow)."
+  },
+  {
+   "code": "TUB-AER-FUT-165",
+   "type": "bath",
+   "section": "sanitary",
+   "form_family": "FUT",
+   "name_en": "Compact streamline bathtub, black",
+   "name_ar": "بانيو انسيابي صغير، أسود",
+   "source": {
+    "kind": "procedural",
+    "builder": "fut_b58.bathtub_aero",
+    "params": {
+     "W": 1.65,
+     "D": 0.76
+    }
+   },
+   "slots": {
+    "ceramic": [
+     "MAT-PNT-GBK-001",
+     "MAT-CER-WHT-001"
+    ],
+    "base": [
+     "MAT-MET-BLK-046",
+     "MAT-MET-CHR-001"
+    ]
+   },
+   "default_materials": {
+    "ceramic": "MAT-PNT-GBK-001",
+    "base": "MAT-MET-BLK-046"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "bathroom"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.8,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "luxury",
+   "price_sar": 11800,
+   "price_est": true,
+   "spec_en": "Freestanding bathtub 165 cm: the streamline tub in black gloss, (size to follow).",
+   "spec_ar": "بانيو مستقل 165 سم: نفس البانيو أسود لامع، (size to follow)."
+  },
+  {
+   "code": "VAS-PXL-FUT-034",
+   "type": "vase",
+   "section": "decor",
+   "form_family": "FUT",
+   "name_en": "Pixel step vase",
+   "name_ar": "فازة درجات بكسل",
+   "source": {
+    "kind": "procedural",
+    "builder": "fut_b58.vase_pixel",
+    "params": {}
+   },
+   "slots": {
+    "ceramic": [
+     "MAT-CER-WHT-001",
+     "MAT-PNT-GBK-001"
+    ]
+   },
+   "default_materials": {
+    "ceramic": "MAT-CER-WHT-001"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "living",
+    "entrance",
+    "home_office"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.1,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "budget",
+   "price_sar": 520,
+   "price_est": true,
+   "spec_en": "Vase: a tall gloss ceramic vessel stepped in and out in square pixel tiers, (size to follow).",
+   "spec_ar": "فازة: آنية سيراميك لامعة عالية متدرجة دخول وخروج زي البكسل، (size to follow)."
+  },
+  {
+   "code": "SCU-AEW-FUT-060",
+   "type": "sculpture",
+   "section": "decor",
+   "form_family": "FUT",
+   "name_en": "Aero wing sculpture on pin",
+   "name_ar": "تمثال جناح انسيابي على سن",
+   "source": {
+    "kind": "procedural",
+    "builder": "fut_b58.sculpture_aero_wing",
+    "params": {}
+   },
+   "slots": {
+    "shell": [
+     "MAT-PNT-GWH-001",
+     "MAT-PNT-GBK-001",
+     "MAT-SLD-WHT-001"
+    ],
+    "metal": [
+     "MAT-MET-CHR-001",
+     "MAT-MET-BLK-046"
+    ]
+   },
+   "default_materials": {
+    "shell": "MAT-PNT-GWH-001",
+    "metal": "MAT-MET-CHR-001"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "living",
+    "home_office",
+    "entrance"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.0,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "mid",
+   "price_sar": 890,
+   "price_est": true,
+   "spec_en": "Sculpture: a streamlined gloss wing form rising from a slim polished pin on a gloss base, (size to follow).",
+   "spec_ar": "تمثال: شكل جناح لامع انسيابي طالع من سن رفيع مصقول على قاعدة لامعة، (size to follow)."
+  },
+  {
+   "code": "RUG-PXF-FUT-200",
+   "type": "rug",
+   "section": "textiles",
+   "form_family": "FUT",
+   "name_en": "Pixel fade rug",
+   "name_ar": "سجادة بكسل متدرجة",
+   "source": {
+    "kind": "procedural",
+    "builder": "fut_b58.rug_pixel_field",
+    "params": {}
+   },
+   "slots": {
+    "fabric": [
+     "MAT-FAB-WHT-066",
+     "MAT-FAB-FOG-066",
+     "MAT-FAB-WHT-066"
+    ],
+    "accent": [
+     "MAT-FAB-CHR-066",
+     "MAT-FAB-CHR-066",
+     "MAT-FAB-FOG-066"
+    ]
+   },
+   "default_materials": {
+    "fabric": "MAT-FAB-WHT-066",
+    "accent": "MAT-FAB-CHR-066"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "living",
+    "children_bedroom",
+    "home_office"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.0,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "mid",
+   "price_sar": 2100,
+   "price_est": true,
+   "spec_en": "Rug 200 x 140 cm: a field with stepped pixel corners and a scatter of square pixels fading across it in a second tone, (size to follow).",
+   "spec_ar": "سجادة 200 × 140 سم: أرضية بأركان بكسل ومربعات بكسل متناثرة بتتدرج على عرضها بلون تاني، (size to follow)."
+  },
+  {
+   "code": "RUG-PXF-FUT-280",
+   "type": "rug",
+   "section": "textiles",
+   "form_family": "FUT",
+   "name_en": "Large pixel fade rug, charcoal",
+   "name_ar": "سجادة بكسل كبيرة، فحمي",
+   "source": {
+    "kind": "procedural",
+    "builder": "fut_b58.rug_pixel_field",
+    "params": {
+     "W": 2.8,
+     "D": 2.0,
+     "step": 0.12
+    }
+   },
+   "slots": {
+    "fabric": [
+     "MAT-FAB-CHR-066",
+     "MAT-FAB-FOG-066",
+     "MAT-FAB-WHT-066"
+    ],
+    "accent": [
+     "MAT-FAB-WHT-066",
+     "MAT-FAB-CHR-066",
+     "MAT-FAB-FOG-066"
+    ]
+   },
+   "default_materials": {
+    "fabric": "MAT-FAB-CHR-066",
+    "accent": "MAT-FAB-WHT-066"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "living",
+    "home_office"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.0,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "premium",
+   "price_sar": 3600,
+   "price_est": true,
+   "spec_en": "Rug 280 x 200 cm: the pixel fade rug on a charcoal field with white pixels, (size to follow).",
+   "spec_ar": "سجادة 280 × 200 سم: نفس السجادة على أرضية فحمي ومربعات بيضا، (size to follow)."
+  },
+  {
+   "code": "RUG-AES-FUT-240",
+   "type": "rug",
+   "section": "textiles",
+   "form_family": "FUT",
+   "name_en": "Streamline bands rug",
+   "name_ar": "سجادة شرايط انسيابية",
+   "source": {
+    "kind": "procedural",
+    "builder": "fut_b58.rug_aero_stream",
+    "params": {}
+   },
+   "slots": {
+    "fabric": [
+     "MAT-FAB-WHT-066",
+     "MAT-FAB-FOG-066",
+     "MAT-FAB-WHT-066"
+    ],
+    "accent": [
+     "MAT-FAB-CHR-066",
+     "MAT-FAB-CHR-066",
+     "MAT-FAB-FOG-066"
+    ],
+    "accent2": [
+     "MAT-FAB-CHR-066",
+     "MAT-FAB-CHR-066",
+     "MAT-FAB-WHT-066"
+    ]
+   },
+   "default_materials": {
+    "fabric": "MAT-FAB-WHT-066",
+    "accent": "MAT-FAB-CHR-066",
+    "accent2": "MAT-FAB-CHR-066"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "living",
+    "master_bedroom"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.0,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "mid",
+   "price_sar": 2400,
+   "price_est": true,
+   "spec_en": "Rug 240 x 160 cm: a rounded field crossed by three streamline bands tapering from one end to the other in second tones, (size to follow).",
+   "spec_ar": "سجادة 240 × 160 سم: أرضية مدورة الأركان عليها 3 شرايط انسيابية بتضيق من طرف للتاني بألوان تانية، (size to follow)."
+  },
+  {
+   "code": "VAS-PXL-FUT-048",
+   "type": "vase",
+   "section": "decor",
+   "form_family": "FUT",
+   "name_en": "Tall pixel step vase, black",
+   "name_ar": "فازة بكسل عالية، أسود",
+   "source": {
+    "kind": "procedural",
+    "builder": "fut_b58.vase_pixel",
+    "params": {
+     "W": 0.2,
+     "H": 0.48
+    }
+   },
+   "slots": {
+    "ceramic": [
+     "MAT-PNT-GBK-001",
+     "MAT-CER-WHT-001"
+    ]
+   },
+   "default_materials": {
+    "ceramic": "MAT-PNT-GBK-001"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "living",
+    "entrance",
+    "majlis"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.1,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "budget",
+   "price_sar": 690,
+   "price_est": true,
+   "spec_en": "Vase 48 cm: the pixel step vase in black gloss ceramic, (size to follow).",
+   "spec_ar": "فازة 48 سم: نفس الفازة سيراميك أسود لامع، (size to follow)."
+  }
+ ]
+}

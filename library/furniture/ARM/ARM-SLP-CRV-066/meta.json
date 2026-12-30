@@ -1,0 +1,52 @@
+{
+ "code": "ARM-SLP-CRV-066",
+ "dims_m": [
+  0.66,
+  0.75,
+  0.8
+ ],
+ "seat_height_m": 0.43,
+ "slots": [
+  "fabric",
+  "wood"
+ ],
+ "full_tris": 4440,
+ "web_tris": 4440,
+ "web_bytes": 374512,
+ "web_tex_px": 512,
+ "web_draco": false,
+ "textures": [
+  "ARM-SLP-CRV-066_Boucle001Sage_Color_2k.jpg",
+  "ARM-SLP-CRV-066_Boucle001Sage_NormalGL_2k.jpg",
+  "ARM-SLP-CRV-066_Boucle001Sage_Roughness_2k.jpg",
+  "ARM-SLP-CRV-066_Wood068Oak_Color_2k.jpg",
+  "ARM-SLP-CRV-066_Wood068Oak_NormalGL_2k.jpg",
+  "ARM-SLP-CRV-066_Wood068Oak_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/contemp_b40.py, chair_slipper_round)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/ARM/ARM-SLP-CRV-066/ARM-SLP-CRV-066.blend",
+  "glb": "library/furniture/ARM/ARM-SLP-CRV-066/ARM-SLP-CRV-066.glb",
+  "web_glb": "library/furniture/ARM/ARM-SLP-CRV-066/ARM-SLP-CRV-066_web.glb",
+  "plan_svg": "library/furniture/ARM/ARM-SLP-CRV-066/ARM-SLP-CRV-066_plan.svg",
+  "ifc": "library/furniture/ARM/ARM-SLP-CRV-066/ARM-SLP-CRV-066.ifc",
+  "thumb": "library/furniture/ARM/ARM-SLP-CRV-066/ARM-SLP-CRV-066_thumb.png",
+  "textures": "library/furniture/ARM/ARM-SLP-CRV-066/textures/"
+ },
+ "build_log": [
+  "cleanup: 1 degenerate faces dissolved",
+  "   0.5s geometry ok dims=[0.66, 0.75, 0.8] faces=2545 slots=['fabric', 'wood']",
+  "   0.5s seat height 0.43",
+  "   3.7s blend + full glb ok, textures=6",
+  "  10.7s plan svg ok",
+  "  11.1s ifc ok",
+  " 487.7s thumbnail ok",
+  " 496.3s web glb 0.37 MB, tex 512px q75, tris 4440, draco=False"
+ ]
+}

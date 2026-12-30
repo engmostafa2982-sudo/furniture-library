@@ -1,0 +1,2124 @@
+{
+ "batch": "56-futuristic-h",
+ "items": [
+  {
+   "code": "BKB-CPS-FUT-090",
+   "type": "bunk_bed",
+   "section": "furniture",
+   "form_family": "FUT",
+   "name_en": "Capsule bunk bed with LED berths",
+   "name_ar": "سرير دورين كبسولة بإضاءة LED",
+   "source": {
+    "kind": "procedural",
+    "builder": "fut_b56.kids_bunk_capsule",
+    "params": {}
+   },
+   "slots": {
+    "shell": [
+     "MAT-PNT-GWH-001",
+     "MAT-PNT-GBK-001",
+     "MAT-SLD-WHT-001"
+    ],
+    "fabric": [
+     "MAT-FAB-WHT-066",
+     "MAT-FAB-FOG-066"
+    ],
+    "light": [
+     "MAT-GLS-OPL-001"
+    ],
+    "metal": [
+     "MAT-MET-CHR-001",
+     "MAT-MET-BLK-046"
+    ]
+   },
+   "default_materials": {
+    "shell": "MAT-PNT-GWH-001",
+    "fabric": "MAT-FAB-WHT-066",
+    "light": "MAT-GLS-OPL-001",
+    "metal": "MAT-MET-CHR-001"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "children_bedroom"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.8,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "luxury",
+   "price_sar": 11800,
+   "price_est": true,
+   "spec_en": "Children's bunk bed 90 x 190: two stacked gloss capsule berths with rounded openings on the long side, a ladder of rounded polished rungs at the foot and soft LED lines in each berth, (size to follow).",
+   "spec_ar": "سرير أطفال دورين 90 × 190: سريرين كبسولة لامعين فوق بعض بفتحات مدورة على الجنب الطويل، سلم بدرجات مصقولة مدورة عند الرجلين وخطوط LED هادية في كل دور، (size to follow)."
+  },
+  {
+   "code": "BKB-CPS-FUT-100",
+   "type": "bunk_bed",
+   "section": "furniture",
+   "form_family": "FUT",
+   "name_en": "Capsule bunk bed, slate grey, 100",
+   "name_ar": "سرير دورين كبسولة 100، رمادي إردوازي",
+   "source": {
+    "kind": "procedural",
+    "builder": "fut_b56.kids_bunk_capsule",
+    "params": {
+     "mw": 1.0,
+     "ml": 2.0,
+     "H": 1.75
+    }
+   },
+   "slots": {
+    "shell": [
+     "MAT-SLD-SLT-001",
+     "MAT-PNT-GWH-001"
+    ],
+    "fabric": [
+     "MAT-FAB-WHT-066",
+     "MAT-FAB-FOG-066"
+    ],
+    "light": [
+     "MAT-GLS-OPL-001"
+    ],
+    "metal": [
+     "MAT-MET-BLK-046",
+     "MAT-MET-CHR-001"
+    ]
+   },
+   "default_materials": {
+    "shell": "MAT-SLD-SLT-001",
+    "fabric": "MAT-FAB-WHT-066",
+    "light": "MAT-GLS-OPL-001",
+    "metal": "MAT-MET-BLK-046"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "children_bedroom"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.8,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "luxury",
+   "price_sar": 12900,
+   "price_est": true,
+   "spec_en": "Children's bunk bed 100 x 200: the capsule bunk in slate grey with black rungs, (size to follow).",
+   "spec_ar": "سرير أطفال دورين 100 × 200: نفس السرير الكبسولة رمادي إردوازي بدرجات سودا، (size to follow)."
+  },
+  {
+   "code": "KCH-EAR-FUT-042",
+   "type": "kids_chair",
+   "section": "furniture",
+   "form_family": "FUT",
+   "name_en": "Children's ear-back gloss chair",
+   "name_ar": "كرسي أطفال لامع بضهر ودان",
+   "source": {
+    "kind": "procedural",
+    "builder": "fut_b56.kids_chair_ear",
+    "params": {}
+   },
+   "slots": {
+    "shell": [
+     "MAT-PNT-GWH-001",
+     "MAT-PNT-GBK-001",
+     "MAT-SLD-WHT-001"
+    ],
+    "fabric": [
+     "MAT-FAB-WHT-066",
+     "MAT-FAB-FOG-066",
+     "MAT-FAB-CHR-066"
+    ],
+    "base": [
+     "MAT-MET-BLK-046",
+     "MAT-MET-CHR-001",
+     "MAT-PNT-GBK-001"
+    ]
+   },
+   "default_materials": {
+    "shell": "MAT-PNT-GWH-001",
+    "fabric": "MAT-FAB-WHT-066",
+    "base": "MAT-MET-BLK-046"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "children_bedroom"
+   ],
+   "seats": 1,
+   "seat_height": 0.32,
+   "clearance": {
+    "front": 0.1,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "budget",
+   "price_sar": 690,
+   "price_est": true,
+   "spec_en": "Children's chair: a soft gloss shell seat with two rounded ear-shaped back lobes and an upholstered seat pad, on a recessed round base, seat 32 cm, (size to follow).",
+   "spec_ar": "كرسي أطفال: قعدة قشرة لامعة ناعمة بضهر فيه فصين مدورين زي الودان ومخدة قعدة منجدة، على قاعدة مدورة داخلة، القعدة 32 سم، (size to follow)."
+  },
+  {
+   "code": "KCH-EAR-FUT-043",
+   "type": "kids_chair",
+   "section": "furniture",
+   "form_family": "FUT",
+   "name_en": "Children's ear-back chair, black",
+   "name_ar": "كرسي أطفال بضهر ودان، أسود",
+   "source": {
+    "kind": "procedural",
+    "builder": "fut_b56.kids_chair_ear",
+    "params": {}
+   },
+   "slots": {
+    "shell": [
+     "MAT-PNT-GBK-001",
+     "MAT-PNT-GWH-001",
+     "MAT-SLD-WHT-001"
+    ],
+    "fabric": [
+     "MAT-FAB-WHT-066",
+     "MAT-FAB-FOG-066"
+    ],
+    "base": [
+     "MAT-MET-CHR-001",
+     "MAT-MET-BLK-046"
+    ]
+   },
+   "default_materials": {
+    "shell": "MAT-PNT-GBK-001",
+    "fabric": "MAT-FAB-WHT-066",
+    "base": "MAT-MET-CHR-001"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "children_bedroom"
+   ],
+   "seats": 1,
+   "seat_height": 0.32,
+   "clearance": {
+    "front": 0.1,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "budget",
+   "price_sar": 690,
+   "price_est": true,
+   "spec_en": "Children's chair: the ear-back chair in black gloss with a white pad, (size to follow).",
+   "spec_ar": "كرسي أطفال: نفس الكرسي أسود لامع بمخدة بيضا، (size to follow)."
+  },
+  {
+   "code": "TOY-CUB-FUT-100",
+   "type": "toy_storage",
+   "section": "furniture",
+   "form_family": "FUT",
+   "name_en": "Children's rounded cubby toy storage",
+   "name_ar": "مكتبة ألعاب أطفال بخانات مدورة",
+   "source": {
+    "kind": "procedural",
+    "builder": "fut_b56.kids_toy_storage_cubes",
+    "params": {}
+   },
+   "slots": {
+    "shell": [
+     "MAT-PNT-GWH-001",
+     "MAT-PNT-GBK-001",
+     "MAT-SLD-WHT-001"
+    ],
+    "fabric": [
+     "MAT-FAB-WHT-066",
+     "MAT-FAB-FOG-066"
+    ],
+    "accent": [
+     "MAT-FAB-CHR-066",
+     "MAT-FAB-FOG-066",
+     "MAT-FAB-WHT-066"
+    ],
+    "base": [
+     "MAT-MET-BLK-046",
+     "MAT-MET-CHR-001"
+    ]
+   },
+   "default_materials": {
+    "shell": "MAT-PNT-GWH-001",
+    "fabric": "MAT-FAB-WHT-066",
+    "accent": "MAT-FAB-CHR-066",
+    "base": "MAT-MET-BLK-046"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "children_bedroom"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.4,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "mid",
+   "price_sar": 2400,
+   "price_est": true,
+   "spec_en": "Children's toy storage: a soft-cornered gloss carcass of six rounded square cubbies with soft fabric bins in alternating tones, on a recessed plinth, (size to follow).",
+   "spec_ar": "تخزين ألعاب أطفال: دولاب لامع بأركان ناعمة فيه 6 خانات مربعة مدورة بصناديق قماش طرية بلونين متبادلين، على قاعدة داخلة، (size to follow)."
+  },
+  {
+   "code": "TOY-CUB-FUT-140",
+   "type": "toy_storage",
+   "section": "furniture",
+   "form_family": "FUT",
+   "name_en": "Wide cubby toy storage, eight cubbies",
+   "name_ar": "مكتبة ألعاب عريضة، 8 خانات",
+   "source": {
+    "kind": "procedural",
+    "builder": "fut_b56.kids_toy_storage_cubes",
+    "params": {
+     "W": 1.4,
+     "cols": 4
+    }
+   },
+   "slots": {
+    "shell": [
+     "MAT-PNT-GWH-001",
+     "MAT-PNT-GBK-001",
+     "MAT-SLD-WHT-001"
+    ],
+    "fabric": [
+     "MAT-FAB-WHT-066",
+     "MAT-FAB-FOG-066"
+    ],
+    "accent": [
+     "MAT-FAB-CHR-066",
+     "MAT-FAB-FOG-066"
+    ],
+    "base": [
+     "MAT-MET-BLK-046",
+     "MAT-MET-CHR-001"
+    ]
+   },
+   "default_materials": {
+    "shell": "MAT-PNT-GWH-001",
+    "fabric": "MAT-FAB-WHT-066",
+    "accent": "MAT-FAB-CHR-066",
+    "base": "MAT-MET-BLK-046"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "children_bedroom"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.4,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "premium",
+   "price_sar": 3100,
+   "price_est": true,
+   "spec_en": "Children's toy storage 140 cm: four by two rounded cubbies, (size to follow).",
+   "spec_ar": "تخزين ألعاب 140 سم: 4 × 2 خانات مدورة، (size to follow)."
+  },
+  {
+   "code": "RUG-OTK-FUT-180",
+   "type": "rug",
+   "section": "textiles",
+   "form_family": "FUT",
+   "name_en": "Children's orbit track rug",
+   "name_ar": "سجادة أطفال مسار مدار",
+   "source": {
+    "kind": "procedural",
+    "builder": "fut_b56.kids_rug_orbit_track",
+    "params": {}
+   },
+   "slots": {
+    "fabric": [
+     "MAT-FAB-WHT-066",
+     "MAT-FAB-FOG-066",
+     "MAT-FAB-WHT-066"
+    ],
+    "accent": [
+     "MAT-FAB-CHR-066",
+     "MAT-FAB-CHR-066",
+     "MAT-FAB-FOG-066"
+    ],
+    "accent2": [
+     "MAT-FAB-CHR-066",
+     "MAT-FAB-CHR-066",
+     "MAT-FAB-WHT-066"
+    ]
+   },
+   "default_materials": {
+    "fabric": "MAT-FAB-WHT-066",
+    "accent": "MAT-FAB-CHR-066",
+    "accent2": "MAT-FAB-CHR-066"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "children_bedroom"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.0,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "mid",
+   "price_sar": 1500,
+   "price_est": true,
+   "spec_en": "Children's rug 180 x 120 cm: a rounded rectangle with an oval track ring and three small dots on it in second tones, (size to follow).",
+   "spec_ar": "سجادة أطفال 180 × 120 سم: مستطيل مدور عليه حلقة مسار بيضاوي و3 نقط صغيرة عليه بألوان تانية، (size to follow)."
+  },
+  {
+   "code": "RUG-OTK-FUT-240",
+   "type": "rug",
+   "section": "textiles",
+   "form_family": "FUT",
+   "name_en": "Large orbit track rug, charcoal",
+   "name_ar": "سجادة مسار مدار كبيرة، فحمي",
+   "source": {
+    "kind": "procedural",
+    "builder": "fut_b56.kids_rug_orbit_track",
+    "params": {
+     "W": 2.4,
+     "D": 1.6
+    }
+   },
+   "slots": {
+    "fabric": [
+     "MAT-FAB-CHR-066",
+     "MAT-FAB-FOG-066",
+     "MAT-FAB-WHT-066"
+    ],
+    "accent": [
+     "MAT-FAB-WHT-066",
+     "MAT-FAB-CHR-066",
+     "MAT-FAB-FOG-066"
+    ],
+    "accent2": [
+     "MAT-FAB-CHR-066",
+     "MAT-FAB-WHT-066",
+     "MAT-FAB-WHT-066"
+    ]
+   },
+   "default_materials": {
+    "fabric": "MAT-FAB-CHR-066",
+    "accent": "MAT-FAB-WHT-066",
+    "accent2": "MAT-FAB-CHR-066"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "children_bedroom",
+    "living"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.0,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "mid",
+   "price_sar": 2200,
+   "price_est": true,
+   "spec_en": "Children's rug 240 x 160 cm: the orbit track rug on a charcoal field, (size to follow).",
+   "spec_ar": "سجادة أطفال 240 × 160 سم: نفس السجادة على أرضية فحمي، (size to follow)."
+  },
+  {
+   "code": "OCH-HLO-FUT-064",
+   "type": "office_chair",
+   "section": "furniture",
+   "form_family": "FUT",
+   "name_en": "Halo back gloss office chair",
+   "name_ar": "كرسي مكتب ضهر هالة لامع",
+   "source": {
+    "kind": "procedural",
+    "builder": "fut_b56.office_chair_halo",
+    "params": {}
+   },
+   "slots": {
+    "shell": [
+     "MAT-PNT-GWH-001",
+     "MAT-PNT-GBK-001",
+     "MAT-SLD-WHT-001"
+    ],
+    "fabric": [
+     "MAT-LEA-WHT-029",
+     "MAT-BCL-GRY-001",
+     "MAT-FAB-FOG-066",
+     "MAT-LEA-BLK-029",
+     "MAT-FAB-GRY-084"
+    ],
+    "metal": [
+     "MAT-MET-CHR-001",
+     "MAT-MET-BLK-046"
+    ]
+   },
+   "default_materials": {
+    "shell": "MAT-PNT-GWH-001",
+    "fabric": "MAT-LEA-WHT-029",
+    "metal": "MAT-MET-CHR-001"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "home_office"
+   ],
+   "seats": 1,
+   "seat_height": 0.46,
+   "clearance": {
+    "front": 0.4,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "premium",
+   "price_sar": 3900,
+   "price_est": true,
+   "spec_en": "Office chair: a moulded gloss shell back with an open halo slot at its top, white leather seat and back pad, on a polished five-spoke base with soft castors, (size to follow).",
+   "spec_ar": "كرسي مكتب: ضهر قشرة لامع مشكل بفتحة هالة فوق، بقعدة ومخدة ضهر جلد أبيض، على قاعدة 5 أرجل مصقولة بعجل ناعم، (size to follow)."
+  },
+  {
+   "code": "OCH-HLO-FUT-065",
+   "type": "office_chair",
+   "section": "furniture",
+   "form_family": "FUT",
+   "name_en": "Halo back office chair, black",
+   "name_ar": "كرسي مكتب ضهر هالة، أسود",
+   "source": {
+    "kind": "procedural",
+    "builder": "fut_b56.office_chair_halo",
+    "params": {}
+   },
+   "slots": {
+    "shell": [
+     "MAT-PNT-GBK-001",
+     "MAT-PNT-GWH-001",
+     "MAT-SLD-WHT-001"
+    ],
+    "fabric": [
+     "MAT-BCL-GRY-001",
+     "MAT-LEA-WHT-029",
+     "MAT-FAB-FOG-066",
+     "MAT-LEA-BLK-029",
+     "MAT-FAB-GRY-084"
+    ],
+    "metal": [
+     "MAT-MET-BLK-046",
+     "MAT-MET-CHR-001"
+    ]
+   },
+   "default_materials": {
+    "shell": "MAT-PNT-GBK-001",
+    "fabric": "MAT-BCL-GRY-001",
+    "metal": "MAT-MET-BLK-046"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "home_office"
+   ],
+   "seats": 1,
+   "seat_height": 0.46,
+   "clearance": {
+    "front": 0.4,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "premium",
+   "price_sar": 3900,
+   "price_est": true,
+   "spec_en": "Office chair: the halo back chair in black gloss with grey boucle, (size to follow).",
+   "spec_ar": "كرسي مكتب: نفس الكرسي أسود لامع ببوكليه رمادي، (size to follow)."
+  },
+  {
+   "code": "DSK-BRG-FUT-160",
+   "type": "desk",
+   "section": "furniture",
+   "form_family": "FUT",
+   "name_en": "Glass bridge desk on gloss pedestals",
+   "name_ar": "مكتب كوبري زجاج على قواعد لامعة",
+   "source": {
+    "kind": "procedural",
+    "builder": "fut_b56.desk_bridge_glass",
+    "params": {}
+   },
+   "slots": {
+    "glass": [
+     "MAT-GLS-CLR-001"
+    ],
+    "shell": [
+     "MAT-PNT-GWH-001",
+     "MAT-PNT-GBK-001",
+     "MAT-SLD-WHT-001"
+    ],
+    "light": [
+     "MAT-GLS-OPL-001"
+    ]
+   },
+   "default_materials": {
+    "glass": "MAT-GLS-CLR-001",
+    "shell": "MAT-PNT-GWH-001",
+    "light": "MAT-GLS-OPL-001"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "home_office"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.7,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "premium",
+   "price_sar": 6200,
+   "price_est": true,
+   "spec_en": "Desk: a clear glass top bridging two soft gloss pedestal blocks, one with three push-open drawers, the other an open niche with an LED line, (size to follow).",
+   "spec_ar": "مكتب: سطح زجاج شفاف كوبري بين قاعدتين لامعين ناعمين، واحدة فيها 3 أدراج بالضغط والتانية نيش مفتوح بخط LED، (size to follow)."
+  },
+  {
+   "code": "DSK-BRG-FUT-140",
+   "type": "desk",
+   "section": "furniture",
+   "form_family": "FUT",
+   "name_en": "Compact glass bridge desk, black",
+   "name_ar": "مكتب كوبري زجاج صغير، أسود",
+   "source": {
+    "kind": "procedural",
+    "builder": "fut_b56.desk_bridge_glass",
+    "params": {
+     "W": 1.4,
+     "D": 0.68
+    }
+   },
+   "slots": {
+    "glass": [
+     "MAT-GLS-CLR-001"
+    ],
+    "shell": [
+     "MAT-PNT-GBK-001",
+     "MAT-PNT-GWH-001",
+     "MAT-SLD-WHT-001"
+    ],
+    "light": [
+     "MAT-GLS-OPL-001"
+    ]
+   },
+   "default_materials": {
+    "glass": "MAT-GLS-CLR-001",
+    "shell": "MAT-PNT-GBK-001",
+    "light": "MAT-GLS-OPL-001"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "home_office",
+    "master_bedroom"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.7,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "premium",
+   "price_sar": 5400,
+   "price_est": true,
+   "spec_en": "Desk 140 cm: the glass bridge desk on black gloss pedestals, (size to follow).",
+   "spec_ar": "مكتب 140 سم: نفس المكتب على قواعد سودا لامعة، (size to follow)."
+  },
+  {
+   "code": "DRU-PDR-FUT-042",
+   "type": "drawer_unit",
+   "section": "furniture",
+   "form_family": "FUT",
+   "name_en": "Rolling gloss drawer pod",
+   "name_ar": "وحدة أدراج لامعة بعجل",
+   "source": {
+    "kind": "procedural",
+    "builder": "fut_b56.filing_pod_rolling",
+    "params": {}
+   },
+   "slots": {
+    "shell": [
+     "MAT-PNT-GWH-001",
+     "MAT-PNT-GBK-001",
+     "MAT-SLD-WHT-001"
+    ],
+    "metal": [
+     "MAT-MET-BLK-046",
+     "MAT-MET-CHR-001"
+    ]
+   },
+   "default_materials": {
+    "shell": "MAT-PNT-GWH-001",
+    "metal": "MAT-MET-BLK-046"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "home_office",
+    "children_bedroom"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.4,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "mid",
+   "price_sar": 1600,
+   "price_est": true,
+   "spec_en": "Office drawer pod: a soft-cornered gloss pedestal with three push-open drawers separated by fine grooves, on hidden soft castors, (size to follow).",
+   "spec_ar": "وحدة أدراج مكتب: قاعدة لامعة بأركان ناعمة بـ3 أدراج بالضغط بينهم حزوز رفيعة، على عجل ناعم مخفي، (size to follow)."
+  },
+  {
+   "code": "SHF-ORB-FUT-090",
+   "type": "wall_shelf",
+   "section": "furniture",
+   "form_family": "FUT",
+   "name_en": "Orbit ring wall shelf",
+   "name_ar": "رف حيطة حلقة مدار",
+   "source": {
+    "kind": "procedural",
+    "builder": "fut_b56.shelf_wall_orbit",
+    "params": {}
+   },
+   "slots": {
+    "shell": [
+     "MAT-PNT-GWH-001",
+     "MAT-PNT-GBK-001",
+     "MAT-SLD-WHT-001"
+    ]
+   },
+   "default_materials": {
+    "shell": "MAT-PNT-GWH-001"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "home_office",
+    "living",
+    "children_bedroom",
+    "master_bedroom"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.1,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "mid",
+   "price_sar": 1100,
+   "price_est": true,
+   "spec_en": "Wall shelf: an open gloss ring with two inner arc shelves at different heights, (size to follow).",
+   "spec_ar": "رف حيطة: حلقة لامعة مفتوحة جواها رفين على ارتفاعين مختلفين، (size to follow)."
+  },
+  {
+   "code": "SHF-ORB-FUT-060",
+   "type": "wall_shelf",
+   "section": "furniture",
+   "form_family": "FUT",
+   "name_en": "Small orbit ring shelf, black",
+   "name_ar": "رف حلقة مدار صغير، أسود",
+   "source": {
+    "kind": "procedural",
+    "builder": "fut_b56.shelf_wall_orbit",
+    "params": {
+     "Dm": 0.6,
+     "D": 0.18
+    }
+   },
+   "slots": {
+    "shell": [
+     "MAT-PNT-GBK-001",
+     "MAT-PNT-GWH-001",
+     "MAT-SLD-WHT-001"
+    ]
+   },
+   "default_materials": {
+    "shell": "MAT-PNT-GBK-001"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "children_bedroom",
+    "bathroom",
+    "entrance"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.1,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "mid",
+   "price_sar": 850,
+   "price_est": true,
+   "spec_en": "Wall shelf 60 cm: the orbit ring shelf in black gloss, (size to follow).",
+   "spec_ar": "رف حيطة 60 سم: نفس الرف الحلقة أسود لامع، (size to follow)."
+  },
+  {
+   "code": "MJC-CPS-FUT-240",
+   "type": "majlis_corner",
+   "section": "furniture",
+   "form_family": "FUT",
+   "name_en": "Futuristic majlis corner unit",
+   "name_ar": "ركنة مجلس فيوتشرستك",
+   "source": {
+    "kind": "procedural",
+    "builder": "fut_b56.majlis_corner_capsule",
+    "params": {}
+   },
+   "slots": {
+    "shell": [
+     "MAT-PNT-GWH-001",
+     "MAT-PNT-GBK-001",
+     "MAT-SLD-WHT-001"
+    ],
+    "fabric": [
+     "MAT-LEA-WHT-029",
+     "MAT-BCL-GRY-001",
+     "MAT-FAB-FOG-066",
+     "MAT-LEA-BLK-029",
+     "MAT-FAB-GRY-084"
+    ],
+    "base": [
+     "MAT-MET-BLK-046",
+     "MAT-MET-CHR-001"
+    ],
+    "light": [
+     "MAT-GLS-OPL-001"
+    ]
+   },
+   "default_materials": {
+    "shell": "MAT-PNT-GWH-001",
+    "fabric": "MAT-LEA-WHT-029",
+    "base": "MAT-MET-BLK-046",
+    "light": "MAT-GLS-OPL-001"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "majlis"
+   ],
+   "seats": 6,
+   "seat_height": 0.36,
+   "clearance": {
+    "front": 1.0,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "luxury",
+   "price_sar": 19800,
+   "price_est": true,
+   "spec_en": "Majlis corner unit 240 x 240 cm: an L of low white leather seating with a continuous gloss capsule back shell wrapping the corner, on a recessed LED-lit plinth, seat 36 cm, (size to follow).",
+   "spec_ar": "ركنة مجلس 240 × 240 سم: جلسة L واطية جلد أبيض بضهر قشرة كبسولة لامع متصل بيلف على الركنة، على قاعدة داخلة منورة LED، القعدة 36 سم، (size to follow)."
+  },
+  {
+   "code": "MJC-CPS-FUT-320",
+   "type": "majlis_corner",
+   "section": "furniture",
+   "form_family": "FUT",
+   "name_en": "Large majlis corner unit, black and grey",
+   "name_ar": "ركنة مجلس كبيرة، أسود ورمادي",
+   "source": {
+    "kind": "procedural",
+    "builder": "fut_b56.majlis_corner_capsule",
+    "params": {
+     "A": 3.2,
+     "B": 2.6
+    }
+   },
+   "slots": {
+    "shell": [
+     "MAT-PNT-GBK-001",
+     "MAT-PNT-GWH-001",
+     "MAT-SLD-WHT-001"
+    ],
+    "fabric": [
+     "MAT-BCL-GRY-001",
+     "MAT-LEA-WHT-029",
+     "MAT-FAB-FOG-066",
+     "MAT-LEA-BLK-029",
+     "MAT-FAB-GRY-084"
+    ],
+    "base": [
+     "MAT-MET-BLK-046",
+     "MAT-MET-CHR-001"
+    ],
+    "light": [
+     "MAT-GLS-OPL-001"
+    ]
+   },
+   "default_materials": {
+    "shell": "MAT-PNT-GBK-001",
+    "fabric": "MAT-BCL-GRY-001",
+    "base": "MAT-MET-BLK-046",
+    "light": "MAT-GLS-OPL-001"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "majlis"
+   ],
+   "seats": 8,
+   "seat_height": 0.36,
+   "clearance": {
+    "front": 1.0,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "luxury",
+   "price_sar": 24600,
+   "price_est": true,
+   "spec_en": "Majlis corner unit 320 x 260 cm: the capsule corner in black gloss with grey boucle, (size to follow).",
+   "spec_ar": "ركنة مجلس 320 × 260 سم: نفس الركنة أسود لامع ببوكليه رمادي، (size to follow)."
+  },
+  {
+   "code": "MJA-PBL-FUT-060",
+   "type": "majlis_armrest",
+   "section": "furniture",
+   "form_family": "FUT",
+   "name_en": "Pebble majlis armrest with gloss tray",
+   "name_ar": "مسند مجلس حصاية بصينية لامعة",
+   "source": {
+    "kind": "procedural",
+    "builder": "fut_b56.majlis_armrest_pod",
+    "params": {}
+   },
+   "slots": {
+    "fabric": [
+     "MAT-LEA-WHT-029",
+     "MAT-BCL-GRY-001",
+     "MAT-FAB-FOG-066",
+     "MAT-LEA-BLK-029",
+     "MAT-FAB-GRY-084"
+    ],
+    "shell": [
+     "MAT-PNT-GBK-001",
+     "MAT-PNT-GWH-001",
+     "MAT-SLD-WHT-001"
+    ]
+   },
+   "default_materials": {
+    "fabric": "MAT-LEA-WHT-029",
+    "shell": "MAT-PNT-GBK-001"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "majlis"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.1,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "mid",
+   "price_sar": 780,
+   "price_est": true,
+   "spec_en": "Majlis armrest: a firm upholstered pebble bolster for floor seating with a gloss capsule tray set into its top, (size to follow).",
+   "spec_ar": "مسند مجلس: مسند منجد جامد على شكل حصاية للجلسة الأرضية بصينية كبسولة لامعة في سطحه، (size to follow)."
+  },
+  {
+   "code": "SRV-DLR-FUT-030",
+   "type": "serving_stand",
+   "section": "decor",
+   "form_family": "FUT",
+   "name_en": "Majlis coffee service ring stand",
+   "name_ar": "حامل ضيافة قهوة للمجلس بحلقة",
+   "source": {
+    "kind": "procedural",
+    "builder": "fut_b56.dallah_stand_ring",
+    "params": {}
+   },
+   "slots": {
+    "metal": [
+     "MAT-MET-CHR-001",
+     "MAT-MET-SST-001",
+     "MAT-MET-BLK-046"
+    ],
+    "shell": [
+     "MAT-PNT-GWH-001",
+     "MAT-PNT-GBK-001",
+     "MAT-SLD-WHT-001"
+    ]
+   },
+   "default_materials": {
+    "metal": "MAT-MET-CHR-001",
+    "shell": "MAT-PNT-GWH-001"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "majlis",
+    "living"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.1,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "budget",
+   "price_sar": 520,
+   "price_est": true,
+   "spec_en": "Coffee service stand for the majlis: a polished ring on three soft gloss feet holding a round gloss tray with a raised rim, for a dallah and cups, (size to follow).",
+   "spec_ar": "حامل ضيافة للمجلس: حلقة مصقولة على 3 رجول لامعة ناعمة شايلة صينية مدورة لامعة بحافة مرفوعة، للدلة والفناجين، (size to follow)."
+  },
+  {
+   "code": "SRV-DLR-FUT-040",
+   "type": "serving_stand",
+   "section": "decor",
+   "form_family": "FUT",
+   "name_en": "Large coffee service stand, black tray",
+   "name_ar": "حامل ضيافة كبير، صينية سودا",
+   "source": {
+    "kind": "procedural",
+    "builder": "fut_b56.dallah_stand_ring",
+    "params": {
+     "Dm": 0.4,
+     "H": 0.24
+    }
+   },
+   "slots": {
+    "metal": [
+     "MAT-MET-CHR-001",
+     "MAT-MET-SST-001"
+    ],
+    "shell": [
+     "MAT-PNT-GBK-001",
+     "MAT-PNT-GWH-001",
+     "MAT-SLD-WHT-001"
+    ]
+   },
+   "default_materials": {
+    "metal": "MAT-MET-CHR-001",
+    "shell": "MAT-PNT-GBK-001"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "majlis"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.1,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "budget",
+   "price_sar": 620,
+   "price_est": true,
+   "spec_en": "Coffee service stand 40 cm: the ring stand with a black gloss tray, (size to follow).",
+   "spec_ar": "حامل ضيافة 40 سم: نفس الحامل بصينية سودا لامعة، (size to follow)."
+  },
+  {
+   "code": "CTB-STR-FUT-100",
+   "type": "coffee_table",
+   "section": "furniture",
+   "form_family": "FUT",
+   "name_en": "Stepped rings coffee table",
+   "name_ar": "ترابيزة قهوة حلقات متدرجة",
+   "source": {
+    "kind": "procedural",
+    "builder": "fut_b56.coffee_stepped_rings",
+    "params": {}
+   },
+   "slots": {
+    "shell": [
+     "MAT-PNT-GWH-001",
+     "MAT-PNT-GBK-001",
+     "MAT-SLD-WHT-001"
+    ],
+    "base": [
+     "MAT-MET-BLK-046",
+     "MAT-MET-CHR-001"
+    ]
+   },
+   "default_materials": {
+    "shell": "MAT-PNT-GWH-001",
+    "base": "MAT-MET-BLK-046"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "living",
+    "majlis"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.6,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "premium",
+   "price_sar": 4100,
+   "price_est": true,
+   "spec_en": "Coffee table: three concentric gloss ring tiers stepping down from the centre outward, each tier with a soft rounded edge, (size to follow).",
+   "spec_ar": "ترابيزة قهوة: 3 حلقات لامعة متداخلة بتنزل درجات من النص لبره، كل درجة بحرف مدور ناعم، (size to follow)."
+  },
+  {
+   "code": "CTB-STR-FUT-120",
+   "type": "coffee_table",
+   "section": "furniture",
+   "form_family": "FUT",
+   "name_en": "Large stepped rings coffee table, black",
+   "name_ar": "ترابيزة قهوة حلقات متدرجة كبيرة، أسود",
+   "source": {
+    "kind": "procedural",
+    "builder": "fut_b56.coffee_stepped_rings",
+    "params": {
+     "Dm": 1.2
+    }
+   },
+   "slots": {
+    "shell": [
+     "MAT-PNT-GBK-001",
+     "MAT-PNT-GWH-001",
+     "MAT-SLD-WHT-001"
+    ],
+    "base": [
+     "MAT-MET-BLK-046",
+     "MAT-MET-CHR-001"
+    ]
+   },
+   "default_materials": {
+    "shell": "MAT-PNT-GBK-001",
+    "base": "MAT-MET-BLK-046"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "living",
+    "majlis"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.6,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "premium",
+   "price_sar": 4800,
+   "price_est": true,
+   "spec_en": "Coffee table 120 cm: the stepped rings table in black gloss, (size to follow).",
+   "spec_ar": "ترابيزة قهوة 120 سم: نفس الترابيزة أسود لامع، (size to follow)."
+  },
+  {
+   "code": "SBD-STP-FUT-200",
+   "type": "sideboard",
+   "section": "furniture",
+   "form_family": "FUT",
+   "name_en": "Stepped top gloss sideboard",
+   "name_ar": "بوفيه سطح متدرج لامع",
+   "source": {
+    "kind": "procedural",
+    "builder": "fut_b56.sideboard_stepped_top",
+    "params": {}
+   },
+   "slots": {
+    "shell": [
+     "MAT-PNT-GWH-001",
+     "MAT-PNT-GBK-001",
+     "MAT-SLD-WHT-001"
+    ],
+    "door": [
+     "MAT-PNT-GWH-001",
+     "MAT-PNT-GBK-001",
+     "MAT-SLD-WHT-001"
+    ],
+    "base": [
+     "MAT-MET-BLK-046",
+     "MAT-MET-CHR-001"
+    ],
+    "light": [
+     "MAT-GLS-OPL-001"
+    ]
+   },
+   "default_materials": {
+    "shell": "MAT-PNT-GWH-001",
+    "door": "MAT-PNT-GWH-001",
+    "base": "MAT-MET-BLK-046",
+    "light": "MAT-GLS-OPL-001"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "dining",
+    "living"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.8,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "luxury",
+   "price_sar": 7400,
+   "price_est": true,
+   "spec_en": "Sideboard: a gloss carcass whose top steps down in three levels from one end to the other, with push-open doors and a recessed LED plinth, (size to follow).",
+   "spec_ar": "بوفيه: جسم لامع سطحه بينزل 3 درجات من طرف للطرف التاني، بضلف بالضغط وقاعدة داخلة منورة LED، (size to follow)."
+  },
+  {
+   "code": "SBD-STP-FUT-240",
+   "type": "sideboard",
+   "section": "furniture",
+   "form_family": "FUT",
+   "name_en": "Long stepped top sideboard, black",
+   "name_ar": "بوفيه سطح متدرج طويل، أسود",
+   "source": {
+    "kind": "procedural",
+    "builder": "fut_b56.sideboard_stepped_top",
+    "params": {
+     "W": 2.4
+    }
+   },
+   "slots": {
+    "shell": [
+     "MAT-PNT-GBK-001",
+     "MAT-PNT-GWH-001",
+     "MAT-SLD-WHT-001"
+    ],
+    "door": [
+     "MAT-PNT-GBK-001",
+     "MAT-PNT-GWH-001",
+     "MAT-SLD-WHT-001"
+    ],
+    "base": [
+     "MAT-MET-BLK-046",
+     "MAT-MET-CHR-001"
+    ],
+    "light": [
+     "MAT-GLS-OPL-001"
+    ]
+   },
+   "default_materials": {
+    "shell": "MAT-PNT-GBK-001",
+    "door": "MAT-PNT-GBK-001",
+    "base": "MAT-MET-BLK-046",
+    "light": "MAT-GLS-OPL-001"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "dining",
+    "majlis"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.8,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "luxury",
+   "price_sar": 8600,
+   "price_est": true,
+   "spec_en": "Sideboard 240 cm: the stepped top sideboard in black gloss, (size to follow).",
+   "spec_ar": "بوفيه 240 سم: نفس البوفيه أسود لامع، (size to follow)."
+  },
+  {
+   "code": "BEN-CPB-FUT-160",
+   "type": "bench",
+   "section": "furniture",
+   "form_family": "FUT",
+   "name_en": "Capsule banquette bench with low back",
+   "name_ar": "بنش كنباية كبسولة بضهر واطي",
+   "source": {
+    "kind": "procedural",
+    "builder": "fut_b56.dining_bench_capsule_back",
+    "params": {}
+   },
+   "slots": {
+    "shell": [
+     "MAT-PNT-GWH-001",
+     "MAT-PNT-GBK-001",
+     "MAT-SLD-WHT-001"
+    ],
+    "fabric": [
+     "MAT-LEA-WHT-029",
+     "MAT-BCL-GRY-001",
+     "MAT-FAB-FOG-066",
+     "MAT-LEA-BLK-029",
+     "MAT-FAB-GRY-084"
+    ],
+    "metal": [
+     "MAT-MET-CHR-001",
+     "MAT-MET-BLK-046"
+    ],
+    "base": [
+     "MAT-MET-BLK-046",
+     "MAT-MET-CHR-001"
+    ]
+   },
+   "default_materials": {
+    "shell": "MAT-PNT-GWH-001",
+    "fabric": "MAT-LEA-WHT-029",
+    "metal": "MAT-MET-CHR-001",
+    "base": "MAT-MET-BLK-046"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "dining",
+    "entrance"
+   ],
+   "seats": 3,
+   "seat_height": 0.46,
+   "clearance": {
+    "front": 0.6,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "premium",
+   "price_sar": 4600,
+   "price_est": true,
+   "spec_en": "Dining banquette bench: a gloss capsule seat box with a white leather seat and a low rounded back cushion on polished posts, on a recessed plinth, (size to follow).",
+   "spec_ar": "بنش كنباية للسفرة: صندوق قعدة كبسولة لامع بقعدة جلد أبيض ومخدة ضهر واطية مدورة على عواميد مصقولة، على قاعدة داخلة، (size to follow)."
+  },
+  {
+   "code": "BEN-CPB-FUT-200",
+   "type": "bench",
+   "section": "furniture",
+   "form_family": "FUT",
+   "name_en": "Long capsule banquette bench, black",
+   "name_ar": "بنش كنباية كبسولة طويل، أسود",
+   "source": {
+    "kind": "procedural",
+    "builder": "fut_b56.dining_bench_capsule_back",
+    "params": {
+     "W": 2.0
+    }
+   },
+   "slots": {
+    "shell": [
+     "MAT-PNT-GBK-001",
+     "MAT-PNT-GWH-001",
+     "MAT-SLD-WHT-001"
+    ],
+    "fabric": [
+     "MAT-BCL-GRY-001",
+     "MAT-LEA-WHT-029",
+     "MAT-FAB-FOG-066",
+     "MAT-LEA-BLK-029",
+     "MAT-FAB-GRY-084"
+    ],
+    "metal": [
+     "MAT-MET-BLK-046",
+     "MAT-MET-CHR-001"
+    ],
+    "base": [
+     "MAT-MET-BLK-046",
+     "MAT-MET-CHR-001"
+    ]
+   },
+   "default_materials": {
+    "shell": "MAT-PNT-GBK-001",
+    "fabric": "MAT-BCL-GRY-001",
+    "metal": "MAT-MET-BLK-046",
+    "base": "MAT-MET-BLK-046"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "dining"
+   ],
+   "seats": 4,
+   "seat_height": 0.46,
+   "clearance": {
+    "front": 0.6,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "premium",
+   "price_sar": 5600,
+   "price_est": true,
+   "spec_en": "Dining banquette bench 200 cm: the capsule bench in black gloss with grey boucle, (size to follow).",
+   "spec_ar": "بنش كنباية 200 سم: نفس البنش أسود لامع ببوكليه رمادي، (size to follow)."
+  },
+  {
+   "code": "PND-STD-FUT-055",
+   "type": "pendant",
+   "section": "lighting",
+   "form_family": "FUT",
+   "name_en": "Stepped discs LED pendant",
+   "name_ar": "نجفة أقراص متدرجة LED",
+   "source": {
+    "kind": "procedural",
+    "builder": "fut_b56.pendant_stepped_discs",
+    "params": {}
+   },
+   "slots": {
+    "shell": [
+     "MAT-PNT-GWH-001",
+     "MAT-PNT-GBK-001",
+     "MAT-SLD-WHT-001"
+    ],
+    "glass": [
+     "MAT-GLS-OPL-001"
+    ],
+    "metal": [
+     "MAT-MET-CHR-001",
+     "MAT-MET-BLK-046"
+    ]
+   },
+   "default_materials": {
+    "shell": "MAT-PNT-GWH-001",
+    "glass": "MAT-GLS-OPL-001",
+    "metal": "MAT-MET-CHR-001"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "dining",
+    "living",
+    "master_bedroom"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.0,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "mid",
+   "price_sar": 2100,
+   "price_est": true,
+   "spec_en": "Pendant: three gloss discs of falling size stacked with fine glowing LED gaps between them, hung on one cable, (size to follow).",
+   "spec_ar": "نجفة: 3 أقراص لامعة بأحجام متدرجة فوق بعض بفواصل LED منورة رفيعة بينهم، متعلقة بكابل واحد، (size to follow)."
+  },
+  {
+   "code": "PND-STD-FUT-075",
+   "type": "pendant",
+   "section": "lighting",
+   "form_family": "FUT",
+   "name_en": "Large stepped discs pendant, black",
+   "name_ar": "نجفة أقراص متدرجة كبيرة، أسود",
+   "source": {
+    "kind": "procedural",
+    "builder": "fut_b56.pendant_stepped_discs",
+    "params": {
+     "Dm": 0.75
+    }
+   },
+   "slots": {
+    "shell": [
+     "MAT-PNT-GBK-001",
+     "MAT-PNT-GWH-001",
+     "MAT-SLD-WHT-001"
+    ],
+    "glass": [
+     "MAT-GLS-OPL-001"
+    ],
+    "metal": [
+     "MAT-MET-BLK-046",
+     "MAT-MET-CHR-001"
+    ]
+   },
+   "default_materials": {
+    "shell": "MAT-PNT-GBK-001",
+    "glass": "MAT-GLS-OPL-001",
+    "metal": "MAT-MET-BLK-046"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "dining",
+    "majlis"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.0,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "premium",
+   "price_sar": 2700,
+   "price_est": true,
+   "spec_en": "Pendant 75 cm: the stepped discs pendant in black gloss, (size to follow).",
+   "spec_ar": "نجفة 75 سم: نفس النجفة أسود لامع، (size to follow)."
+  },
+  {
+   "code": "CLG-RCL-FUT-090",
+   "type": "ceiling_light",
+   "section": "lighting",
+   "form_family": "FUT",
+   "name_en": "Overlapping rings ceiling light",
+   "name_ar": "إضاءة سقف حلقات متداخلة",
+   "source": {
+    "kind": "procedural",
+    "builder": "fut_b56.ceiling_ring_cluster",
+    "params": {}
+   },
+   "slots": {
+    "glass": [
+     "MAT-GLS-OPL-001"
+    ],
+    "metal": [
+     "MAT-MET-CHR-001",
+     "MAT-MET-BLK-046"
+    ]
+   },
+   "default_materials": {
+    "glass": "MAT-GLS-OPL-001",
+    "metal": "MAT-MET-CHR-001"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "living",
+    "master_bedroom",
+    "majlis",
+    "entrance"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.0,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "premium",
+   "price_sar": 2900,
+   "price_est": true,
+   "spec_en": "Flush ceiling light: three overlapping opal LED rings of different sizes on slim polished stems from one ceiling plate, (size to follow).",
+   "spec_ar": "إضاءة سقف: 3 حلقات LED أوبال متداخلة بأحجام مختلفة على عواميد رفيعة مصقولة من قاعدة سقف واحدة، (size to follow)."
+  },
+  {
+   "code": "CLG-RCL-FUT-130",
+   "type": "ceiling_light",
+   "section": "lighting",
+   "form_family": "FUT",
+   "name_en": "Large overlapping rings ceiling light",
+   "name_ar": "إضاءة سقف حلقات متداخلة كبيرة",
+   "source": {
+    "kind": "procedural",
+    "builder": "fut_b56.ceiling_ring_cluster",
+    "params": {
+     "Dm": 1.3
+    }
+   },
+   "slots": {
+    "glass": [
+     "MAT-GLS-OPL-001"
+    ],
+    "metal": [
+     "MAT-MET-BLK-046",
+     "MAT-MET-CHR-001"
+    ]
+   },
+   "default_materials": {
+    "glass": "MAT-GLS-OPL-001",
+    "metal": "MAT-MET-BLK-046"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "living",
+    "majlis"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.0,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "premium",
+   "price_sar": 3900,
+   "price_est": true,
+   "spec_en": "Flush ceiling light 130 cm: the ring cluster in a larger size with black stems, (size to follow).",
+   "spec_ar": "إضاءة سقف 130 سم: نفس الحلقات بحجم أكبر بعواميد سودا، (size to follow)."
+  },
+  {
+   "code": "FLP-STC-FUT-150",
+   "type": "floor_lamp",
+   "section": "lighting",
+   "form_family": "FUT",
+   "name_en": "Stepped glow column floor lamp",
+   "name_ar": "لمبة أرضية عمود متدرج منور",
+   "source": {
+    "kind": "procedural",
+    "builder": "fut_b56.floor_lamp_stepped_column",
+    "params": {}
+   },
+   "slots": {
+    "shell": [
+     "MAT-PNT-GWH-001",
+     "MAT-PNT-GBK-001",
+     "MAT-SLD-WHT-001"
+    ],
+    "glass": [
+     "MAT-GLS-OPL-001"
+    ],
+    "metal": [
+     "MAT-MET-CHR-001",
+     "MAT-MET-BLK-046"
+    ]
+   },
+   "default_materials": {
+    "shell": "MAT-PNT-GWH-001",
+    "glass": "MAT-GLS-OPL-001",
+    "metal": "MAT-MET-CHR-001"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "living",
+    "master_bedroom",
+    "entrance"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.1,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "mid",
+   "price_sar": 2100,
+   "price_est": true,
+   "spec_en": "Floor lamp: a column of five stacked gloss cylinders of falling diameter with glowing opal LED rings between them, on a polished disc base, (size to follow).",
+   "spec_ar": "لمبة أرضية: عمود من 5 أسطوانات لامعة فوق بعض بأقطار متدرجة بينهم حلقات LED أوبال منورة، على قاعدة قرص مصقولة، (size to follow)."
+  },
+  {
+   "code": "WSC-STB-FUT-060",
+   "type": "wall_light",
+   "section": "lighting",
+   "form_family": "FUT",
+   "name_en": "Stepped bar LED wall light",
+   "name_ar": "أبليك بار متدرج LED",
+   "source": {
+    "kind": "procedural",
+    "builder": "fut_b56.wall_light_stepped_bar",
+    "params": {}
+   },
+   "slots": {
+    "shell": [
+     "MAT-PNT-GWH-001",
+     "MAT-PNT-GBK-001",
+     "MAT-SLD-WHT-001"
+    ],
+    "glass": [
+     "MAT-GLS-OPL-001"
+    ]
+   },
+   "default_materials": {
+    "shell": "MAT-PNT-GWH-001",
+    "glass": "MAT-GLS-OPL-001"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "bathroom",
+    "master_bedroom",
+    "entrance",
+    "living"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.1,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "mid",
+   "price_sar": 890,
+   "price_est": true,
+   "spec_en": "Wall light: a horizontal gloss bar stepped in three depths with opal LED lines glowing between the steps, (size to follow).",
+   "spec_ar": "أبليك: بار لامع أفقي متدرج 3 أعماق بخطوط LED أوبال منورة بين الدرجات، (size to follow)."
+  },
+  {
+   "code": "WSC-STB-FUT-090",
+   "type": "wall_light",
+   "section": "lighting",
+   "form_family": "FUT",
+   "name_en": "Long stepped bar wall light, black",
+   "name_ar": "أبليك بار متدرج طويل، أسود",
+   "source": {
+    "kind": "procedural",
+    "builder": "fut_b56.wall_light_stepped_bar",
+    "params": {
+     "W": 0.9
+    }
+   },
+   "slots": {
+    "shell": [
+     "MAT-PNT-GBK-001",
+     "MAT-PNT-GWH-001",
+     "MAT-SLD-WHT-001"
+    ],
+    "glass": [
+     "MAT-GLS-OPL-001"
+    ]
+   },
+   "default_materials": {
+    "shell": "MAT-PNT-GBK-001",
+    "glass": "MAT-GLS-OPL-001"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "bathroom",
+    "living",
+    "dining"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.1,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "mid",
+   "price_sar": 1100,
+   "price_est": true,
+   "spec_en": "Wall light 90 cm: the stepped bar in black gloss, (size to follow).",
+   "spec_ar": "أبليك 90 سم: نفس البار المتدرج أسود لامع، (size to follow)."
+  },
+  {
+   "code": "LDR-RNG-FUT-050",
+   "type": "towel_ladder",
+   "section": "sanitary",
+   "form_family": "FUT",
+   "name_en": "Leaning towel ladder with gloss rungs",
+   "name_ar": "سلم فوط مسنود بدرجات لامعة",
+   "source": {
+    "kind": "procedural",
+    "builder": "fut_b56.towel_ladder_rings",
+    "params": {}
+   },
+   "slots": {
+    "metal": [
+     "MAT-MET-CHR-001",
+     "MAT-MET-BLK-046"
+    ],
+    "shell": [
+     "MAT-PNT-GWH-001",
+     "MAT-PNT-GBK-001",
+     "MAT-SLD-WHT-001"
+    ]
+   },
+   "default_materials": {
+    "metal": "MAT-MET-CHR-001",
+    "shell": "MAT-PNT-GWH-001"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "bathroom",
+    "master_bedroom"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.1,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "mid",
+   "price_sar": 980,
+   "price_est": true,
+   "spec_en": "Towel ladder: two polished side rails with four thick gloss rungs, leaning against the wall, (size to follow).",
+   "spec_ar": "سلم فوط: جنبين مصقولين بـ4 درجات لامعة تخينة، مسنود على الحيطة، (size to follow)."
+  },
+  {
+   "code": "STL-BCP-FUT-040",
+   "type": "stool",
+   "section": "furniture",
+   "form_family": "FUT",
+   "name_en": "Fluted column capsule bathroom stool",
+   "name_ar": "كرسي حمام كبسولة على عمود مضلع",
+   "source": {
+    "kind": "procedural",
+    "builder": "fut_b56.bath_stool_capsule",
+    "params": {}
+   },
+   "slots": {
+    "shell": [
+     "MAT-PNT-GWH-001",
+     "MAT-PNT-GBK-001",
+     "MAT-SLD-WHT-001"
+    ]
+   },
+   "default_materials": {
+    "shell": "MAT-PNT-GWH-001"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "bathroom",
+    "master_bedroom"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.1,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "mid",
+   "price_sar": 890,
+   "price_est": true,
+   "spec_en": "Bathroom stool: a gloss capsule seat top on a single fluted gloss column with a soft round foot, (size to follow).",
+   "spec_ar": "كرسي حمام: سطح قعدة كبسولة لامع على عمود لامع مضلع واحد برجل مدورة ناعمة، (size to follow)."
+  },
+  {
+   "code": "SCU-STO-FUT-030",
+   "type": "sculpture",
+   "section": "decor",
+   "form_family": "FUT",
+   "name_en": "Stepped slice orb sculpture",
+   "name_ar": "تمثال كرة شرايح متدرجة",
+   "source": {
+    "kind": "procedural",
+    "builder": "fut_b56.sculpture_stepped_orb",
+    "params": {}
+   },
+   "slots": {
+    "shell": [
+     "MAT-PNT-GWH-001",
+     "MAT-PNT-GBK-001",
+     "MAT-SLD-WHT-001"
+    ],
+    "metal": [
+     "MAT-MET-CHR-001",
+     "MAT-MET-BLK-046"
+    ]
+   },
+   "default_materials": {
+    "shell": "MAT-PNT-GWH-001",
+    "metal": "MAT-MET-CHR-001"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "living",
+    "entrance",
+    "home_office"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.0,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "mid",
+   "price_sar": 850,
+   "price_est": true,
+   "spec_en": "Sculpture: a gloss sphere cut into five horizontal slices each turned slightly, leaving a stepped spiral silhouette, on a slim plinth, (size to follow).",
+   "spec_ar": "تمثال: كرة لامعة متقطعة 5 شرايح أفقية كل واحدة لافة شوية، بتعمل حدود حلزونية متدرجة، على قاعدة رفيعة، (size to follow)."
+  },
+  {
+   "code": "RUG-STF-FUT-240",
+   "type": "rug",
+   "section": "textiles",
+   "form_family": "FUT",
+   "name_en": "Stepped frames rug, white",
+   "name_ar": "سجادة براويز متدرجة، أبيض",
+   "source": {
+    "kind": "procedural",
+    "builder": "fut_b56.rug_stepped_frames",
+    "params": {}
+   },
+   "slots": {
+    "fabric": [
+     "MAT-FAB-WHT-066",
+     "MAT-FAB-FOG-066",
+     "MAT-FAB-WHT-066"
+    ],
+    "accent": [
+     "MAT-FAB-CHR-066",
+     "MAT-FAB-CHR-066",
+     "MAT-FAB-FOG-066"
+    ],
+    "accent2": [
+     "MAT-FAB-CHR-066",
+     "MAT-FAB-CHR-066",
+     "MAT-FAB-WHT-066"
+    ]
+   },
+   "default_materials": {
+    "fabric": "MAT-FAB-WHT-066",
+    "accent": "MAT-FAB-CHR-066",
+    "accent2": "MAT-FAB-CHR-066"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "living",
+    "master_bedroom",
+    "home_office"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.0,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "premium",
+   "price_sar": 2600,
+   "price_est": true,
+   "spec_en": "Rug 240 x 170 cm: a rounded field with three nested rounded frames stepping toward one corner, in second tones, (size to follow).",
+   "spec_ar": "سجادة 240 × 170 سم: أرضية بأركان مدورة عليها 3 براويز مدورة متداخلة بتتدرج ناحية ركن، بألوان تانية، (size to follow)."
+  },
+  {
+   "code": "RUG-STF-FUT-300",
+   "type": "rug",
+   "section": "textiles",
+   "form_family": "FUT",
+   "name_en": "Large stepped frames rug, charcoal",
+   "name_ar": "سجادة براويز متدرجة كبيرة، فحمي",
+   "source": {
+    "kind": "procedural",
+    "builder": "fut_b56.rug_stepped_frames",
+    "params": {
+     "W": 3.0,
+     "D": 2.0
+    }
+   },
+   "slots": {
+    "fabric": [
+     "MAT-FAB-CHR-066",
+     "MAT-FAB-FOG-066",
+     "MAT-FAB-WHT-066"
+    ],
+    "accent": [
+     "MAT-FAB-WHT-066",
+     "MAT-FAB-CHR-066",
+     "MAT-FAB-FOG-066"
+    ],
+    "accent2": [
+     "MAT-FAB-CHR-066",
+     "MAT-FAB-WHT-066",
+     "MAT-FAB-WHT-066"
+    ]
+   },
+   "default_materials": {
+    "fabric": "MAT-FAB-CHR-066",
+    "accent": "MAT-FAB-WHT-066",
+    "accent2": "MAT-FAB-CHR-066"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "living",
+    "majlis"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.0,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "premium",
+   "price_sar": 3900,
+   "price_est": true,
+   "spec_en": "Rug 300 x 200 cm: the stepped frames rug on a charcoal field, (size to follow).",
+   "spec_ar": "سجادة 300 × 200 سم: نفس السجادة على أرضية فحمي، (size to follow)."
+  },
+  {
+   "code": "DRU-PDR-FUT-050",
+   "type": "drawer_unit",
+   "section": "furniture",
+   "form_family": "FUT",
+   "name_en": "Wide rolling drawer pod, black",
+   "name_ar": "وحدة أدراج بعجل عريضة، أسود",
+   "source": {
+    "kind": "procedural",
+    "builder": "fut_b56.filing_pod_rolling",
+    "params": {
+     "W": 0.5
+    }
+   },
+   "slots": {
+    "shell": [
+     "MAT-PNT-GBK-001",
+     "MAT-PNT-GWH-001",
+     "MAT-SLD-WHT-001"
+    ],
+    "metal": [
+     "MAT-MET-BLK-046",
+     "MAT-MET-CHR-001"
+    ]
+   },
+   "default_materials": {
+    "shell": "MAT-PNT-GBK-001",
+    "metal": "MAT-MET-BLK-046"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "home_office"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.4,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "mid",
+   "price_sar": 1800,
+   "price_est": true,
+   "spec_en": "Office drawer pod 50 cm: the rolling pod in black gloss, (size to follow).",
+   "spec_ar": "وحدة أدراج 50 سم: نفس الوحدة أسود لامع، (size to follow)."
+  },
+  {
+   "code": "STL-BCP-FUT-036",
+   "type": "stool",
+   "section": "furniture",
+   "form_family": "FUT",
+   "name_en": "Small capsule bathroom stool, black",
+   "name_ar": "كرسي حمام كبسولة صغير، أسود",
+   "source": {
+    "kind": "procedural",
+    "builder": "fut_b56.bath_stool_capsule",
+    "params": {
+     "W": 0.36,
+     "D": 0.26,
+     "H": 0.4
+    }
+   },
+   "slots": {
+    "shell": [
+     "MAT-PNT-GBK-001",
+     "MAT-PNT-GWH-001",
+     "MAT-SLD-WHT-001"
+    ]
+   },
+   "default_materials": {
+    "shell": "MAT-PNT-GBK-001"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "bathroom",
+    "children_bedroom"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.1,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "mid",
+   "price_sar": 790,
+   "price_est": true,
+   "spec_en": "Bathroom stool 36 cm: the fluted column stool in black gloss, lower, (size to follow).",
+   "spec_ar": "كرسي حمام 36 سم: نفس الكرسي أسود لامع أوطى، (size to follow)."
+  }
+ ]
+}

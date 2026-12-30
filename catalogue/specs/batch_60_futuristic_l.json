@@ -1,0 +1,2067 @@
+{
+ "batch": "60-futuristic-l",
+ "items": [
+  {
+   "code": "SOF-RBC-FUT-230",
+   "type": "sofa",
+   "section": "furniture",
+   "form_family": "FUT",
+   "name_en": "Rib cage sofa, chrome and white",
+   "name_ar": "كنبة قفص ضلوع، كروم وأبيض",
+   "source": {
+    "kind": "procedural",
+    "builder": "fut_b60.sofa_rib_cage",
+    "params": {}
+   },
+   "slots": {
+    "fabric": [
+     "MAT-LEA-WHT-029",
+     "MAT-BCL-GRY-001",
+     "MAT-FAB-FOG-066",
+     "MAT-LEA-BLK-029",
+     "MAT-FAB-GRY-084"
+    ],
+    "metal": [
+     "MAT-MET-CHR-001",
+     "MAT-MET-BLK-046"
+    ],
+    "shell": [
+     "MAT-PNT-GWH-001",
+     "MAT-PNT-GBK-001",
+     "MAT-SLD-WHT-001"
+    ]
+   },
+   "default_materials": {
+    "fabric": "MAT-LEA-WHT-029",
+    "metal": "MAT-MET-CHR-001",
+    "shell": "MAT-PNT-GWH-001"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "living",
+    "home_office"
+   ],
+   "seats": 3,
+   "seat_height": 0.42,
+   "clearance": {
+    "front": 0.9,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "luxury",
+   "price_sar": 11600,
+   "price_est": true,
+   "spec_en": "Sofa: a white leather seat block and back cushion held in an open cage of slim polished vertical ribs wrapping the back and arms on a gloss base rail, (size to follow).",
+   "spec_ar": "كنبة: بلوك قعدة جلد أبيض ومخدة ضهر جوه قفص مفتوح من ضلوع رأسية رفيعة مصقولة لافة على الضهر والمساند فوق قاعدة لامعة، (size to follow)."
+  },
+  {
+   "code": "SOF-RBC-FUT-290",
+   "type": "sofa",
+   "section": "furniture",
+   "form_family": "FUT",
+   "name_en": "Long rib cage sofa, black and grey",
+   "name_ar": "كنبة قفص ضلوع طويلة، أسود ورمادي",
+   "source": {
+    "kind": "procedural",
+    "builder": "fut_b60.sofa_rib_cage",
+    "params": {
+     "W": 2.9,
+     "n": 32
+    }
+   },
+   "slots": {
+    "fabric": [
+     "MAT-BCL-GRY-001",
+     "MAT-LEA-WHT-029",
+     "MAT-FAB-FOG-066",
+     "MAT-LEA-BLK-029",
+     "MAT-FAB-GRY-084"
+    ],
+    "metal": [
+     "MAT-MET-BLK-046",
+     "MAT-MET-CHR-001"
+    ],
+    "shell": [
+     "MAT-PNT-GBK-001",
+     "MAT-PNT-GWH-001",
+     "MAT-SLD-WHT-001"
+    ]
+   },
+   "default_materials": {
+    "fabric": "MAT-BCL-GRY-001",
+    "metal": "MAT-MET-BLK-046",
+    "shell": "MAT-PNT-GBK-001"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "living",
+    "majlis"
+   ],
+   "seats": 4,
+   "seat_height": 0.42,
+   "clearance": {
+    "front": 0.9,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "luxury",
+   "price_sar": 13900,
+   "price_est": true,
+   "spec_en": "Sofa 290 cm: the rib cage sofa with black ribs and grey boucle, (size to follow).",
+   "spec_ar": "كنبة 290 سم: نفس الكنبة بضلوع سودا وبوكليه رمادي، (size to follow)."
+  },
+  {
+   "code": "ARM-HEX-FUT-080",
+   "type": "armchair",
+   "section": "furniture",
+   "form_family": "FUT",
+   "name_en": "Hexagon tub lounge chair",
+   "name_ar": "فوتيه حوض سداسي",
+   "source": {
+    "kind": "procedural",
+    "builder": "fut_b60.chair_hex_cell",
+    "params": {}
+   },
+   "slots": {
+    "shell": [
+     "MAT-PNT-GWH-001",
+     "MAT-PNT-GBK-001",
+     "MAT-SLD-WHT-001"
+    ],
+    "fabric": [
+     "MAT-LEA-WHT-029",
+     "MAT-BCL-GRY-001",
+     "MAT-FAB-FOG-066",
+     "MAT-LEA-BLK-029",
+     "MAT-FAB-GRY-084"
+    ],
+    "base": [
+     "MAT-MET-BLK-046",
+     "MAT-MET-CHR-001"
+    ]
+   },
+   "default_materials": {
+    "shell": "MAT-PNT-GWH-001",
+    "fabric": "MAT-LEA-WHT-029",
+    "base": "MAT-MET-BLK-046"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "living",
+    "master_bedroom",
+    "home_office"
+   ],
+   "seats": 1,
+   "seat_height": 0.4,
+   "clearance": {
+    "front": 0.6,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "premium",
+   "price_sar": 5400,
+   "price_est": true,
+   "spec_en": "Lounge chair: a gloss hexagonal-plan tub with a white leather seat and a hexagon back cushion, on a recessed hexagonal plinth, (size to follow).",
+   "spec_ar": "فوتيه: حوض لامع بشكل سداسي بقعدة جلد أبيض ومخدة ضهر سداسية، على قاعدة سداسية داخلة، (size to follow)."
+  },
+  {
+   "code": "ARM-HEX-FUT-088",
+   "type": "armchair",
+   "section": "furniture",
+   "form_family": "FUT",
+   "name_en": "Wide hexagon tub chair, black",
+   "name_ar": "فوتيه حوض سداسي عريض، أسود",
+   "source": {
+    "kind": "procedural",
+    "builder": "fut_b60.chair_hex_cell",
+    "params": {
+     "W": 0.88,
+     "D": 0.84
+    }
+   },
+   "slots": {
+    "shell": [
+     "MAT-PNT-GBK-001",
+     "MAT-PNT-GWH-001",
+     "MAT-SLD-WHT-001"
+    ],
+    "fabric": [
+     "MAT-BCL-GRY-001",
+     "MAT-LEA-WHT-029",
+     "MAT-FAB-FOG-066",
+     "MAT-LEA-BLK-029",
+     "MAT-FAB-GRY-084"
+    ],
+    "base": [
+     "MAT-MET-BLK-046",
+     "MAT-MET-CHR-001"
+    ]
+   },
+   "default_materials": {
+    "shell": "MAT-PNT-GBK-001",
+    "fabric": "MAT-BCL-GRY-001",
+    "base": "MAT-MET-BLK-046"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "living",
+    "majlis"
+   ],
+   "seats": 1,
+   "seat_height": 0.4,
+   "clearance": {
+    "front": 0.6,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "premium",
+   "price_sar": 5900,
+   "price_est": true,
+   "spec_en": "Lounge chair 88 cm: the hexagon tub in black gloss with grey boucle, (size to follow).",
+   "spec_ar": "فوتيه 88 سم: نفس الحوض السداسي أسود لامع ببوكليه رمادي، (size to follow)."
+  },
+  {
+   "code": "CTB-HXC-FUT-110",
+   "type": "coffee_table",
+   "section": "furniture",
+   "form_family": "FUT",
+   "name_en": "Hexagon cluster coffee table, three heights",
+   "name_ar": "ترابيزة قهوة عنقود سداسي، 3 ارتفاعات",
+   "source": {
+    "kind": "procedural",
+    "builder": "fut_b60.coffee_hex_cluster",
+    "params": {}
+   },
+   "slots": {
+    "shell": [
+     "MAT-PNT-GWH-001",
+     "MAT-PNT-GBK-001",
+     "MAT-SLD-WHT-001"
+    ]
+   },
+   "default_materials": {
+    "shell": "MAT-PNT-GWH-001"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "living",
+    "majlis"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.6,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "premium",
+   "price_sar": 3900,
+   "price_est": true,
+   "spec_en": "Coffee table: three gloss hexagonal tables of slightly different heights nested edge to edge as one cluster, (size to follow).",
+   "spec_ar": "ترابيزة قهوة: 3 ترابيزات سداسية لامعة بارتفاعات مختلفة شوية متلزقة حرف في حرف كعنقود واحد، (size to follow)."
+  },
+  {
+   "code": "CTB-HXC-FUT-090",
+   "type": "coffee_table",
+   "section": "furniture",
+   "form_family": "FUT",
+   "name_en": "Small hexagon cluster coffee table, black",
+   "name_ar": "ترابيزة قهوة سداسية صغيرة، أسود",
+   "source": {
+    "kind": "procedural",
+    "builder": "fut_b60.coffee_hex_cluster",
+    "params": {
+     "R": 0.26
+    }
+   },
+   "slots": {
+    "shell": [
+     "MAT-PNT-GBK-001",
+     "MAT-PNT-GWH-001",
+     "MAT-SLD-WHT-001"
+    ]
+   },
+   "default_materials": {
+    "shell": "MAT-PNT-GBK-001"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "living",
+    "master_bedroom"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.6,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "premium",
+   "price_sar": 3200,
+   "price_est": true,
+   "spec_en": "Coffee table: the hexagon cluster with smaller cells in black gloss, (size to follow).",
+   "spec_ar": "ترابيزة قهوة: نفس العنقود بخلايا أصغر أسود لامع، (size to follow)."
+  },
+  {
+   "code": "STB-BIA-FUT-042",
+   "type": "side_table",
+   "section": "furniture",
+   "form_family": "FUT",
+   "name_en": "Bias slot cylinder side table",
+   "name_ar": "ترابيزة جنب أسطوانة بشق مايل",
+   "source": {
+    "kind": "procedural",
+    "builder": "fut_b60.side_bias_cylinder",
+    "params": {}
+   },
+   "slots": {
+    "shell": [
+     "MAT-PNT-GWH-001",
+     "MAT-PNT-GBK-001",
+     "MAT-SLD-WHT-001"
+    ]
+   },
+   "default_materials": {
+    "shell": "MAT-PNT-GWH-001"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "living",
+    "master_bedroom",
+    "home_office"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.2,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "mid",
+   "price_sar": 1300,
+   "price_est": true,
+   "spec_en": "Side table: a gloss cylinder with a slanted bias-cut slot through its front forming a tilted magazine recess under a level top, (size to follow).",
+   "spec_ar": "ترابيزة جنب: أسطوانة لامعة بشق مايل في وشها بيعمل مكان مايل للمجلات تحت سطح مستوي، (size to follow)."
+  },
+  {
+   "code": "STB-BIA-FUT-036",
+   "type": "side_table",
+   "section": "furniture",
+   "form_family": "FUT",
+   "name_en": "Small bias slot side table, black",
+   "name_ar": "ترابيزة جنب شق مايل صغيرة، أسود",
+   "source": {
+    "kind": "procedural",
+    "builder": "fut_b60.side_bias_cylinder",
+    "params": {
+     "Dm": 0.36,
+     "H": 0.52
+    }
+   },
+   "slots": {
+    "shell": [
+     "MAT-PNT-GBK-001",
+     "MAT-PNT-GWH-001",
+     "MAT-SLD-WHT-001"
+    ]
+   },
+   "default_materials": {
+    "shell": "MAT-PNT-GBK-001"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "living",
+    "master_bedroom"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.2,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "mid",
+   "price_sar": 1150,
+   "price_est": true,
+   "spec_en": "Side table 36 cm: the bias slot cylinder in black gloss, (size to follow).",
+   "spec_ar": "ترابيزة جنب 36 سم: نفس الأسطوانة أسود لامع، (size to follow)."
+  },
+  {
+   "code": "CNS-GLB-FUT-120",
+   "type": "console",
+   "section": "furniture",
+   "form_family": "FUT",
+   "name_en": "Clear glass block console",
+   "name_ar": "كونسول بلوكات زجاج شفاف",
+   "source": {
+    "kind": "procedural",
+    "builder": "fut_b60.console_glass_block",
+    "params": {}
+   },
+   "slots": {
+    "glass": [
+     "MAT-GLS-CLR-001"
+    ],
+    "metal": [
+     "MAT-MET-CHR-001",
+     "MAT-MET-BLK-046"
+    ]
+   },
+   "default_materials": {
+    "glass": "MAT-GLS-CLR-001",
+    "metal": "MAT-MET-CHR-001"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "entrance",
+    "living"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.4,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "premium",
+   "price_sar": 5200,
+   "price_est": true,
+   "spec_en": "Console: a thick clear glass slab top on two stacked clear glass block legs with polished foot caps, (size to follow).",
+   "spec_ar": "كونسول: سطح زجاج شفاف تخين على رجلين من بلوكات زجاج شفاف فوق بعض بقواعد مصقولة، (size to follow)."
+  },
+  {
+   "code": "CNS-GLB-FUT-150",
+   "type": "console",
+   "section": "furniture",
+   "form_family": "FUT",
+   "name_en": "Long glass block console, black caps",
+   "name_ar": "كونسول بلوكات زجاج طويل، قواعد سودا",
+   "source": {
+    "kind": "procedural",
+    "builder": "fut_b60.console_glass_block",
+    "params": {
+     "W": 1.5
+    }
+   },
+   "slots": {
+    "glass": [
+     "MAT-GLS-CLR-001"
+    ],
+    "metal": [
+     "MAT-MET-BLK-046",
+     "MAT-MET-CHR-001"
+    ]
+   },
+   "default_materials": {
+    "glass": "MAT-GLS-CLR-001",
+    "metal": "MAT-MET-BLK-046"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "entrance",
+    "living",
+    "dining"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.4,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "premium",
+   "price_sar": 6300,
+   "price_est": true,
+   "spec_en": "Console 150 cm: the glass block console with black foot caps, (size to follow).",
+   "spec_ar": "كونسول 150 سم: نفس الكونسول بقواعد سودا، (size to follow)."
+  },
+  {
+   "code": "WMU-HEX-FUT-240",
+   "type": "wall_unit",
+   "section": "furniture",
+   "form_family": "FUT",
+   "name_en": "Honeycomb hexagon wall unit",
+   "name_ar": "وحدة حيطة خلايا نحل سداسية",
+   "source": {
+    "kind": "procedural",
+    "builder": "fut_b60.media_hex_wall",
+    "params": {}
+   },
+   "slots": {
+    "shell": [
+     "MAT-PNT-GWH-001",
+     "MAT-PNT-GBK-001",
+     "MAT-SLD-WHT-001"
+    ],
+    "door": [
+     "MAT-PNT-GBK-001",
+     "MAT-PNT-GWH-001",
+     "MAT-SLD-WHT-001"
+    ],
+    "light": [
+     "MAT-GLS-OPL-001"
+    ]
+   },
+   "default_materials": {
+    "shell": "MAT-PNT-GWH-001",
+    "door": "MAT-PNT-GBK-001",
+    "light": "MAT-GLS-OPL-001"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "living",
+    "home_office",
+    "majlis"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.8,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "luxury",
+   "price_sar": 9800,
+   "price_est": true,
+   "spec_en": "Wall media and storage unit 240 x 105 cm: a field of gloss hexagonal cells, open lit niches and closed push-open fronts; fix to the wall, (size to follow).",
+   "spec_ar": "وحدة حيطة للتلفزيون والتخزين 240 × 105 سم: خلايا سداسية لامعة، نيشات مفتوحة منورة ووشوش مقفولة بالضغط؛ تتثبت في الحيطة، (size to follow)."
+  },
+  {
+   "code": "WMU-HEX-FUT-180",
+   "type": "wall_unit",
+   "section": "furniture",
+   "form_family": "FUT",
+   "name_en": "Compact honeycomb wall unit, black",
+   "name_ar": "وحدة حيطة خلايا نحل صغيرة، أسود",
+   "source": {
+    "kind": "procedural",
+    "builder": "fut_b60.media_hex_wall",
+    "params": {
+     "W": 1.8,
+     "H": 0.95
+    }
+   },
+   "slots": {
+    "shell": [
+     "MAT-PNT-GBK-001",
+     "MAT-PNT-GWH-001",
+     "MAT-SLD-WHT-001"
+    ],
+    "door": [
+     "MAT-PNT-GWH-001",
+     "MAT-PNT-GBK-001",
+     "MAT-SLD-WHT-001"
+    ],
+    "light": [
+     "MAT-GLS-OPL-001"
+    ]
+   },
+   "default_materials": {
+    "shell": "MAT-PNT-GBK-001",
+    "door": "MAT-PNT-GWH-001",
+    "light": "MAT-GLS-OPL-001"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "living",
+    "home_office",
+    "children_bedroom"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.8,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "luxury",
+   "price_sar": 7600,
+   "price_est": true,
+   "spec_en": "Wall unit 180 cm: the honeycomb unit in black gloss with white fronts, (size to follow).",
+   "spec_ar": "وحدة حيطة 180 سم: نفس الوحدة أسود لامع بوشوش بيضا، (size to follow)."
+  },
+  {
+   "code": "DTB-HEX-FUT-150",
+   "type": "dining_table",
+   "section": "furniture",
+   "form_family": "FUT",
+   "name_en": "Hexagon dining table for six",
+   "name_ar": "ترابيزة سفرة سداسية لـ6",
+   "source": {
+    "kind": "procedural",
+    "builder": "fut_b60.dining_hex_top",
+    "params": {}
+   },
+   "slots": {
+    "top": [
+     "MAT-PNT-GWH-001",
+     "MAT-PNT-GBK-001",
+     "MAT-SLD-WHT-001"
+    ],
+    "base": [
+     "MAT-PNT-GWH-001",
+     "MAT-PNT-GBK-001",
+     "MAT-SLD-WHT-001"
+    ]
+   },
+   "default_materials": {
+    "top": "MAT-PNT-GWH-001",
+    "base": "MAT-PNT-GWH-001"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "dining",
+    "majlis"
+   ],
+   "seats": 6,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.9,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "luxury",
+   "price_sar": 8600,
+   "price_est": true,
+   "spec_en": "Dining table: a gloss hexagonal top with soft corners on a hexagonal gloss column and plate, seats six, (size to follow).",
+   "spec_ar": "ترابيزة سفرة: سطح سداسي لامع بأركان ناعمة على عمود وقاعدة سداسية لامعة، لـ6 أفراد، (size to follow)."
+  },
+  {
+   "code": "DTB-HEX-FUT-130",
+   "type": "dining_table",
+   "section": "furniture",
+   "form_family": "FUT",
+   "name_en": "Hexagon dining table 130, black",
+   "name_ar": "ترابيزة سفرة سداسية 130، أسود",
+   "source": {
+    "kind": "procedural",
+    "builder": "fut_b60.dining_hex_top",
+    "params": {
+     "R": 0.66
+    }
+   },
+   "slots": {
+    "top": [
+     "MAT-PNT-GBK-001",
+     "MAT-PNT-GWH-001",
+     "MAT-SLD-WHT-001"
+    ],
+    "base": [
+     "MAT-PNT-GBK-001",
+     "MAT-PNT-GWH-001",
+     "MAT-SLD-WHT-001"
+    ]
+   },
+   "default_materials": {
+    "top": "MAT-PNT-GBK-001",
+    "base": "MAT-PNT-GBK-001"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "dining"
+   ],
+   "seats": 6,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.9,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "luxury",
+   "price_sar": 7400,
+   "price_est": true,
+   "spec_en": "Dining table: the hexagon table at 130 cm across in black gloss, (size to follow).",
+   "spec_ar": "ترابيزة سفرة: نفس الترابيزة السداسية بعرض 130 سم أسود لامع، (size to follow)."
+  },
+  {
+   "code": "DCH-RBB-FUT-048",
+   "type": "dining_chair",
+   "section": "furniture",
+   "form_family": "FUT",
+   "name_en": "Rib cage back dining chair",
+   "name_ar": "كرسي سفرة بضهر ضلوع",
+   "source": {
+    "kind": "procedural",
+    "builder": "fut_b60.dining_chair_rib_back",
+    "params": {}
+   },
+   "slots": {
+    "fabric": [
+     "MAT-LEA-WHT-029",
+     "MAT-BCL-GRY-001",
+     "MAT-FAB-FOG-066",
+     "MAT-LEA-BLK-029",
+     "MAT-FAB-GRY-084"
+    ],
+    "metal": [
+     "MAT-MET-CHR-001",
+     "MAT-MET-BLK-046"
+    ],
+    "shell": [
+     "MAT-PNT-GWH-001",
+     "MAT-PNT-GBK-001",
+     "MAT-SLD-WHT-001"
+    ]
+   },
+   "default_materials": {
+    "fabric": "MAT-LEA-WHT-029",
+    "metal": "MAT-MET-CHR-001",
+    "shell": "MAT-PNT-GWH-001"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "dining",
+    "home_office"
+   ],
+   "seats": 1,
+   "seat_height": 0.46,
+   "clearance": {
+    "front": 0.3,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "mid",
+   "price_sar": 1450,
+   "price_est": true,
+   "spec_en": "Dining chair: a white leather seat on a gloss seat frame with a curved cage back of slim polished vertical ribs, on four slim legs, (size to follow).",
+   "spec_ar": "كرسي سفرة: قعدة جلد أبيض على فريم قعدة لامع بضهر قفص منحني من ضلوع رأسية رفيعة مصقولة، على 4 رجول رفيعة، (size to follow)."
+  },
+  {
+   "code": "DCH-RBB-FUT-049",
+   "type": "dining_chair",
+   "section": "furniture",
+   "form_family": "FUT",
+   "name_en": "Rib cage back dining chair, black",
+   "name_ar": "كرسي سفرة ضهر ضلوع، أسود",
+   "source": {
+    "kind": "procedural",
+    "builder": "fut_b60.dining_chair_rib_back",
+    "params": {}
+   },
+   "slots": {
+    "fabric": [
+     "MAT-BCL-GRY-001",
+     "MAT-LEA-WHT-029",
+     "MAT-FAB-FOG-066",
+     "MAT-LEA-BLK-029",
+     "MAT-FAB-GRY-084"
+    ],
+    "metal": [
+     "MAT-MET-BLK-046",
+     "MAT-MET-CHR-001"
+    ],
+    "shell": [
+     "MAT-PNT-GBK-001",
+     "MAT-PNT-GWH-001",
+     "MAT-SLD-WHT-001"
+    ]
+   },
+   "default_materials": {
+    "fabric": "MAT-BCL-GRY-001",
+    "metal": "MAT-MET-BLK-046",
+    "shell": "MAT-PNT-GBK-001"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "dining"
+   ],
+   "seats": 1,
+   "seat_height": 0.46,
+   "clearance": {
+    "front": 0.3,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "mid",
+   "price_sar": 1450,
+   "price_est": true,
+   "spec_en": "Dining chair: the rib back chair in black with grey boucle, (size to follow).",
+   "spec_ar": "كرسي سفرة: نفس الكرسي أسود ببوكليه رمادي، (size to follow)."
+  },
+  {
+   "code": "BED-HXH-FUT-180",
+   "type": "bed",
+   "section": "furniture",
+   "form_family": "FUT",
+   "name_en": "Honeycomb headboard bed, king",
+   "name_ar": "سرير بضهر خلايا نحل، كينج",
+   "source": {
+    "kind": "procedural",
+    "builder": "fut_b60.bed_hex_headboard",
+    "params": {}
+   },
+   "slots": {
+    "shell": [
+     "MAT-PNT-GWH-001",
+     "MAT-PNT-GBK-001",
+     "MAT-SLD-WHT-001"
+    ],
+    "fabric": [
+     "MAT-LEA-WHT-029",
+     "MAT-BCL-GRY-001",
+     "MAT-FAB-FOG-066",
+     "MAT-LEA-BLK-029",
+     "MAT-FAB-GRY-084"
+    ],
+    "base": [
+     "MAT-MET-BLK-046",
+     "MAT-MET-CHR-001"
+    ],
+    "light": [
+     "MAT-GLS-OPL-001"
+    ],
+    "bedding": [
+     "MAT-FAB-WHT-066",
+     "MAT-FAB-FOG-066",
+     "MAT-FAB-STN-066"
+    ],
+    "cushion": [
+     "MAT-FAB-FOG-066",
+     "MAT-BCL-GRY-001",
+     "MAT-LEA-WHT-029"
+    ]
+   },
+   "default_materials": {
+    "shell": "MAT-PNT-GWH-001",
+    "fabric": "MAT-LEA-WHT-029",
+    "base": "MAT-MET-BLK-046",
+    "light": "MAT-GLS-OPL-001",
+    "bedding": "MAT-FAB-WHT-066",
+    "cushion": "MAT-FAB-FOG-066"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "master_bedroom"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.6,
+    "back": 0.0,
+    "left": 0.6,
+    "right": 0.6
+   },
+   "price_tier": "luxury",
+   "price_sar": 16200,
+   "price_est": true,
+   "spec_en": "Bed: a white leather base with a headboard of gloss hexagonal cells, some filled with puffed upholstered hexagon pads, LED glowing behind, (size to follow).",
+   "spec_ar": "سرير: قاعدة جلد أبيض بضهر من خلايا سداسية لامعة، بعضها مليان بمخدات سداسية منجدة، بإضاءة LED ورا، (size to follow)."
+  },
+  {
+   "code": "BED-HXH-FUT-160",
+   "type": "bed",
+   "section": "furniture",
+   "form_family": "FUT",
+   "name_en": "Honeycomb headboard bed, queen, black",
+   "name_ar": "سرير خلايا نحل كوين، أسود",
+   "source": {
+    "kind": "procedural",
+    "builder": "fut_b60.bed_hex_headboard",
+    "params": {
+     "mw": 1.6
+    }
+   },
+   "slots": {
+    "shell": [
+     "MAT-PNT-GBK-001",
+     "MAT-PNT-GWH-001",
+     "MAT-SLD-WHT-001"
+    ],
+    "fabric": [
+     "MAT-BCL-GRY-001",
+     "MAT-LEA-WHT-029",
+     "MAT-FAB-FOG-066",
+     "MAT-LEA-BLK-029",
+     "MAT-FAB-GRY-084"
+    ],
+    "base": [
+     "MAT-MET-BLK-046",
+     "MAT-MET-CHR-001"
+    ],
+    "light": [
+     "MAT-GLS-OPL-001"
+    ],
+    "bedding": [
+     "MAT-FAB-WHT-066",
+     "MAT-FAB-FOG-066",
+     "MAT-FAB-STN-066"
+    ],
+    "cushion": [
+     "MAT-FAB-FOG-066",
+     "MAT-BCL-GRY-001",
+     "MAT-LEA-WHT-029"
+    ]
+   },
+   "default_materials": {
+    "shell": "MAT-PNT-GBK-001",
+    "fabric": "MAT-BCL-GRY-001",
+    "base": "MAT-MET-BLK-046",
+    "light": "MAT-GLS-OPL-001",
+    "bedding": "MAT-FAB-WHT-066",
+    "cushion": "MAT-FAB-FOG-066"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "master_bedroom"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.6,
+    "back": 0.0,
+    "left": 0.6,
+    "right": 0.6
+   },
+   "price_tier": "luxury",
+   "price_sar": 14700,
+   "price_est": true,
+   "spec_en": "Bed 160: the honeycomb bed in black gloss with grey boucle pads, (size to follow).",
+   "spec_ar": "سرير 160: نفس السرير أسود لامع بمخدات بوكليه رمادي، (size to follow)."
+  },
+  {
+   "code": "WRD-GRB-FUT-160",
+   "type": "wardrobe",
+   "section": "furniture",
+   "form_family": "FUT",
+   "name_en": "Fluted glass door wardrobe with LED",
+   "name_ar": "دولاب ضلف زجاج مضلع بإضاءة LED",
+   "source": {
+    "kind": "procedural",
+    "builder": "fut_b60.wardrobe_glass_rib",
+    "params": {}
+   },
+   "slots": {
+    "shell": [
+     "MAT-PNT-GWH-001",
+     "MAT-PNT-GBK-001",
+     "MAT-SLD-WHT-001"
+    ],
+    "glass": [
+     "MAT-GLS-CLR-001"
+    ],
+    "metal": [
+     "MAT-MET-CHR-001",
+     "MAT-MET-BLK-046"
+    ],
+    "light": [
+     "MAT-GLS-OPL-001"
+    ],
+    "base": [
+     "MAT-MET-BLK-046",
+     "MAT-MET-CHR-001"
+    ]
+   },
+   "default_materials": {
+    "shell": "MAT-PNT-GWH-001",
+    "glass": "MAT-GLS-CLR-001",
+    "metal": "MAT-MET-CHR-001",
+    "light": "MAT-GLS-OPL-001",
+    "base": "MAT-MET-BLK-046"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "master_bedroom",
+    "entrance"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.9,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "luxury",
+   "price_sar": 15800,
+   "price_est": true,
+   "spec_en": "Wardrobe: a gloss carcass with fluted clear glass doors in slim polished frames and LED lines inside, on a recessed plinth, (size to follow).",
+   "spec_ar": "دولاب: جسم لامع بضلف زجاج شفاف مضلع في فريمات رفيعة مصقولة وخطوط LED جوه، على قاعدة داخلة، (size to follow)."
+  },
+  {
+   "code": "WRD-GRB-FUT-200",
+   "type": "wardrobe",
+   "section": "furniture",
+   "form_family": "FUT",
+   "name_en": "Wide fluted glass wardrobe, black",
+   "name_ar": "دولاب زجاج مضلع عريض، أسود",
+   "source": {
+    "kind": "procedural",
+    "builder": "fut_b60.wardrobe_glass_rib",
+    "params": {
+     "W": 2.0
+    }
+   },
+   "slots": {
+    "shell": [
+     "MAT-PNT-GBK-001",
+     "MAT-PNT-GWH-001",
+     "MAT-SLD-WHT-001"
+    ],
+    "glass": [
+     "MAT-GLS-CLR-001"
+    ],
+    "metal": [
+     "MAT-MET-BLK-046",
+     "MAT-MET-CHR-001"
+    ],
+    "light": [
+     "MAT-GLS-OPL-001"
+    ],
+    "base": [
+     "MAT-MET-BLK-046",
+     "MAT-MET-CHR-001"
+    ]
+   },
+   "default_materials": {
+    "shell": "MAT-PNT-GBK-001",
+    "glass": "MAT-GLS-CLR-001",
+    "metal": "MAT-MET-BLK-046",
+    "light": "MAT-GLS-OPL-001",
+    "base": "MAT-MET-BLK-046"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "master_bedroom"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.9,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "luxury",
+   "price_sar": 18900,
+   "price_est": true,
+   "spec_en": "Wardrobe 200 cm: the fluted glass wardrobe with a black carcass and black frames, (size to follow).",
+   "spec_ar": "دولاب 200 سم: نفس الدولاب بجسم أسود وفريمات سودا، (size to follow)."
+  },
+  {
+   "code": "NST-HEX-FUT-050",
+   "type": "nightstand",
+   "section": "furniture",
+   "form_family": "FUT",
+   "name_en": "Hexagon prism bedside table",
+   "name_ar": "كومودينو منشور سداسي",
+   "source": {
+    "kind": "procedural",
+    "builder": "fut_b60.nightstand_hex",
+    "params": {}
+   },
+   "slots": {
+    "shell": [
+     "MAT-PNT-GWH-001",
+     "MAT-PNT-GBK-001",
+     "MAT-SLD-WHT-001"
+    ],
+    "door": [
+     "MAT-PNT-GBK-001",
+     "MAT-PNT-GWH-001",
+     "MAT-SLD-WHT-001"
+    ]
+   },
+   "default_materials": {
+    "shell": "MAT-PNT-GWH-001",
+    "door": "MAT-PNT-GBK-001"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "master_bedroom",
+    "children_bedroom"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.2,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "mid",
+   "price_sar": 1500,
+   "price_est": true,
+   "spec_en": "Bedside table: a gloss hexagonal prism with one push-open drawer and an open niche below, (size to follow).",
+   "spec_ar": "كومودينو: منشور سداسي لامع بدرج واحد بالضغط ونيش مفتوح تحت، (size to follow)."
+  },
+  {
+   "code": "NST-HEX-FUT-044",
+   "type": "nightstand",
+   "section": "furniture",
+   "form_family": "FUT",
+   "name_en": "Small hexagon bedside table, black",
+   "name_ar": "كومودينو سداسي صغير، أسود",
+   "source": {
+    "kind": "procedural",
+    "builder": "fut_b60.nightstand_hex",
+    "params": {
+     "R": 0.22,
+     "H": 0.48
+    }
+   },
+   "slots": {
+    "shell": [
+     "MAT-PNT-GBK-001",
+     "MAT-PNT-GWH-001",
+     "MAT-SLD-WHT-001"
+    ],
+    "door": [
+     "MAT-PNT-GWH-001",
+     "MAT-PNT-GBK-001",
+     "MAT-SLD-WHT-001"
+    ]
+   },
+   "default_materials": {
+    "shell": "MAT-PNT-GBK-001",
+    "door": "MAT-PNT-GWH-001"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "master_bedroom"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.2,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "mid",
+   "price_sar": 1350,
+   "price_est": true,
+   "spec_en": "Bedside table: the hexagon nightstand, smaller, in black gloss with a white drawer, (size to follow).",
+   "spec_ar": "كومودينو: نفس الكومودينو السداسي أصغر أسود لامع بدرج أبيض، (size to follow)."
+  },
+  {
+   "code": "PND-HXC-FUT-070",
+   "type": "pendant",
+   "section": "lighting",
+   "form_family": "FUT",
+   "name_en": "Honeycomb opal tile pendant",
+   "name_ar": "نجفة بلاطات أوبال خلايا نحل",
+   "source": {
+    "kind": "procedural",
+    "builder": "fut_b60.pendant_hex_cluster",
+    "params": {}
+   },
+   "slots": {
+    "glass": [
+     "MAT-GLS-OPL-001"
+    ],
+    "metal": [
+     "MAT-MET-CHR-001",
+     "MAT-MET-BLK-046"
+    ]
+   },
+   "default_materials": {
+    "glass": "MAT-GLS-OPL-001",
+    "metal": "MAT-MET-CHR-001"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "dining",
+    "home_office",
+    "living",
+    "majlis"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.0,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "premium",
+   "price_sar": 3400,
+   "price_est": true,
+   "spec_en": "Pendant: seven opal glass hexagonal tiles in a honeycomb, each edged in a fine polished rim, hung flat on three cables, (size to follow).",
+   "spec_ar": "نجفة: 7 بلاطات زجاج أوبال سداسية زي خلية النحل، كل واحدة بحافة رفيعة مصقولة، متعلقة مسطحة بـ3 كابلات، (size to follow)."
+  },
+  {
+   "code": "PND-HXC-FUT-100",
+   "type": "pendant",
+   "section": "lighting",
+   "form_family": "FUT",
+   "name_en": "Large honeycomb pendant, black rims",
+   "name_ar": "نجفة خلايا نحل كبيرة، حواف سودا",
+   "source": {
+    "kind": "procedural",
+    "builder": "fut_b60.pendant_hex_cluster",
+    "params": {
+     "r": 0.2
+    }
+   },
+   "slots": {
+    "glass": [
+     "MAT-GLS-OPL-001"
+    ],
+    "metal": [
+     "MAT-MET-BLK-046",
+     "MAT-MET-CHR-001"
+    ]
+   },
+   "default_materials": {
+    "glass": "MAT-GLS-OPL-001",
+    "metal": "MAT-MET-BLK-046"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "dining",
+    "majlis"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.0,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "premium",
+   "price_sar": 4600,
+   "price_est": true,
+   "spec_en": "Pendant 100 cm: the honeycomb pendant with larger tiles and black rims, (size to follow).",
+   "spec_ar": "نجفة 100 سم: نفس النجفة ببلاطات أكبر وحواف سودا، (size to follow)."
+  },
+  {
+   "code": "FLP-GLB-FUT-140",
+   "type": "floor_lamp",
+   "section": "lighting",
+   "form_family": "FUT",
+   "name_en": "Twisting glass block floor lamp",
+   "name_ar": "لمبة أرضية بلوكات زجاج ملفوفة",
+   "source": {
+    "kind": "procedural",
+    "builder": "fut_b60.floor_lamp_glass_blocks",
+    "params": {}
+   },
+   "slots": {
+    "glass": [
+     "MAT-GLS-OPL-001"
+    ],
+    "metal": [
+     "MAT-MET-CHR-001",
+     "MAT-MET-BLK-046"
+    ]
+   },
+   "default_materials": {
+    "glass": "MAT-GLS-OPL-001",
+    "metal": "MAT-MET-CHR-001"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "living",
+    "master_bedroom",
+    "entrance"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.1,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "premium",
+   "price_sar": 2600,
+   "price_est": true,
+   "spec_en": "Floor lamp: a column of stacked opal glass blocks, each turned a few degrees on the one below, glowing, on a polished square base, (size to follow).",
+   "spec_ar": "لمبة أرضية: عمود بلوكات زجاج أوبال فوق بعض، كل واحد لافف درجات بسيطة عن اللي تحته، منورة، على قاعدة مربعة مصقولة، (size to follow)."
+  },
+  {
+   "code": "FLP-GLB-FUT-110",
+   "type": "floor_lamp",
+   "section": "lighting",
+   "form_family": "FUT",
+   "name_en": "Short twisting glass block lamp, black base",
+   "name_ar": "لمبة بلوكات زجاج قصيرة، قاعدة سودا",
+   "source": {
+    "kind": "procedural",
+    "builder": "fut_b60.floor_lamp_glass_blocks",
+    "params": {
+     "H": 1.1
+    }
+   },
+   "slots": {
+    "glass": [
+     "MAT-GLS-OPL-001"
+    ],
+    "metal": [
+     "MAT-MET-BLK-046",
+     "MAT-MET-CHR-001"
+    ]
+   },
+   "default_materials": {
+    "glass": "MAT-GLS-OPL-001",
+    "metal": "MAT-MET-BLK-046"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "master_bedroom",
+    "living",
+    "children_bedroom"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.1,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "mid",
+   "price_sar": 2100,
+   "price_est": true,
+   "spec_en": "Floor lamp 110 cm: the glass block column on a black base, (size to follow).",
+   "spec_ar": "لمبة أرضية 110 سم: نفس العمود على قاعدة سودا، (size to follow)."
+  },
+  {
+   "code": "TLP-BIA-FUT-040",
+   "type": "table_lamp",
+   "section": "lighting",
+   "form_family": "FUT",
+   "name_en": "Bias cut opal cylinder table lamp",
+   "name_ar": "أباجورة أسطوانة أوبال مقطوعة مايل",
+   "source": {
+    "kind": "procedural",
+    "builder": "fut_b60.table_lamp_bias_cylinder",
+    "params": {}
+   },
+   "slots": {
+    "glass": [
+     "MAT-GLS-OPL-001"
+    ],
+    "metal": [
+     "MAT-MET-CHR-001",
+     "MAT-MET-BLK-046"
+    ]
+   },
+   "default_materials": {
+    "glass": "MAT-GLS-OPL-001",
+    "metal": "MAT-MET-CHR-001"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "master_bedroom",
+    "living",
+    "home_office"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.1,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "mid",
+   "price_sar": 780,
+   "price_est": true,
+   "spec_en": "Table lamp: an opal glass cylinder cut on a bias with a polished cap on the slant, (size to follow).",
+   "spec_ar": "أباجورة: أسطوانة زجاج أوبال مقطوعة بالمايل بغطا مصقول على الميل، (size to follow)."
+  },
+  {
+   "code": "TLP-BIA-FUT-030",
+   "type": "table_lamp",
+   "section": "lighting",
+   "form_family": "FUT",
+   "name_en": "Small bias cut lamp, black cap",
+   "name_ar": "أباجورة مقطوعة مايل صغيرة، غطا أسود",
+   "source": {
+    "kind": "procedural",
+    "builder": "fut_b60.table_lamp_bias_cylinder",
+    "params": {
+     "H": 0.3
+    }
+   },
+   "slots": {
+    "glass": [
+     "MAT-GLS-OPL-001"
+    ],
+    "metal": [
+     "MAT-MET-BLK-046",
+     "MAT-MET-CHR-001"
+    ]
+   },
+   "default_materials": {
+    "glass": "MAT-GLS-OPL-001",
+    "metal": "MAT-MET-BLK-046"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "master_bedroom",
+    "children_bedroom"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.1,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "budget",
+   "price_sar": 650,
+   "price_est": true,
+   "spec_en": "Table lamp 30 cm: the bias cut cylinder with a black cap, (size to follow).",
+   "spec_ar": "أباجورة 30 سم: نفس الأسطوانة بغطا أسود، (size to follow)."
+  },
+  {
+   "code": "WSC-HEX-FUT-028",
+   "type": "wall_light",
+   "section": "lighting",
+   "form_family": "FUT",
+   "name_en": "Hexagon halo wall light",
+   "name_ar": "أبليك سداسي بهالة",
+   "source": {
+    "kind": "procedural",
+    "builder": "fut_b60.wall_light_hex",
+    "params": {}
+   },
+   "slots": {
+    "shell": [
+     "MAT-PNT-GWH-001",
+     "MAT-PNT-GBK-001",
+     "MAT-SLD-WHT-001"
+    ],
+    "light": [
+     "MAT-GLS-OPL-001"
+    ]
+   },
+   "default_materials": {
+    "shell": "MAT-PNT-GWH-001",
+    "light": "MAT-GLS-OPL-001"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "master_bedroom",
+    "entrance",
+    "bathroom",
+    "living"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.1,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "budget",
+   "price_sar": 650,
+   "price_est": true,
+   "spec_en": "Wall light: a gloss hexagonal plate with an opal LED glowing round its edge onto the wall, (size to follow).",
+   "spec_ar": "أبليك: لوح سداسي لامع بـLED أوبال منور حوالين حرفه على الحيطة، (size to follow)."
+  },
+  {
+   "code": "WSC-HEX-FUT-040",
+   "type": "wall_light",
+   "section": "lighting",
+   "form_family": "FUT",
+   "name_en": "Large hexagon halo wall light, black",
+   "name_ar": "أبليك سداسي كبير، أسود",
+   "source": {
+    "kind": "procedural",
+    "builder": "fut_b60.wall_light_hex",
+    "params": {
+     "r": 0.2
+    }
+   },
+   "slots": {
+    "shell": [
+     "MAT-PNT-GBK-001",
+     "MAT-PNT-GWH-001",
+     "MAT-SLD-WHT-001"
+    ],
+    "light": [
+     "MAT-GLS-OPL-001"
+    ]
+   },
+   "default_materials": {
+    "shell": "MAT-PNT-GBK-001",
+    "light": "MAT-GLS-OPL-001"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "living",
+    "majlis",
+    "entrance"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.1,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "mid",
+   "price_sar": 820,
+   "price_est": true,
+   "spec_en": "Wall light 40 cm: the hexagon halo light in black gloss, (size to follow).",
+   "spec_ar": "أبليك 40 سم: نفس الأبليك السداسي أسود لامع، (size to follow)."
+  },
+  {
+   "code": "MIR-HEX-FUT-080",
+   "type": "mirror",
+   "section": "decor",
+   "form_family": "FUT",
+   "name_en": "Hexagon LED halo mirror",
+   "name_ar": "مراية سداسية بهالة LED",
+   "source": {
+    "kind": "procedural",
+    "builder": "fut_b60.mirror_hex_led",
+    "params": {}
+   },
+   "slots": {
+    "glass": [
+     "MAT-GLS-MIR-001"
+    ],
+    "light": [
+     "MAT-GLS-OPL-001"
+    ],
+    "shell": [
+     "MAT-PNT-GBK-001",
+     "MAT-PNT-GWH-001"
+    ]
+   },
+   "default_materials": {
+    "glass": "MAT-GLS-MIR-001",
+    "light": "MAT-GLS-OPL-001",
+    "shell": "MAT-PNT-GBK-001"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "bathroom",
+    "entrance",
+    "master_bedroom"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.1,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "mid",
+   "price_sar": 1700,
+   "price_est": true,
+   "spec_en": "Bathroom mirror: a hexagonal mirror with an LED halo glowing round its edge, (size to follow).",
+   "spec_ar": "مراية حمام: مراية سداسية بهالة LED منورة حوالين حرفها، (size to follow)."
+  },
+  {
+   "code": "MIR-HEX-FUT-060",
+   "type": "mirror",
+   "section": "decor",
+   "form_family": "FUT",
+   "name_en": "Small hexagon LED mirror",
+   "name_ar": "مراية سداسية LED صغيرة",
+   "source": {
+    "kind": "procedural",
+    "builder": "fut_b60.mirror_hex_led",
+    "params": {
+     "r": 0.3
+    }
+   },
+   "slots": {
+    "glass": [
+     "MAT-GLS-MIR-001"
+    ],
+    "light": [
+     "MAT-GLS-OPL-001"
+    ],
+    "shell": [
+     "MAT-PNT-GBK-001",
+     "MAT-PNT-GWH-001"
+    ]
+   },
+   "default_materials": {
+    "glass": "MAT-GLS-MIR-001",
+    "light": "MAT-GLS-OPL-001",
+    "shell": "MAT-PNT-GBK-001"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "bathroom",
+    "children_bedroom"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.1,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "mid",
+   "price_sar": 1300,
+   "price_est": true,
+   "spec_en": "Bathroom mirror 60 cm: the hexagon halo mirror, smaller, (size to follow).",
+   "spec_ar": "مراية حمام 60 سم: نفس المراية السداسية أصغر، (size to follow)."
+  },
+  {
+   "code": "SHF-HXB-FUT-050",
+   "type": "wall_shelf",
+   "section": "furniture",
+   "form_family": "FUT",
+   "name_en": "Hexagon cell bathroom wall shelf",
+   "name_ar": "رف حمام خلايا سداسية",
+   "source": {
+    "kind": "procedural",
+    "builder": "fut_b60.shelf_bath_hex_cluster",
+    "params": {}
+   },
+   "slots": {
+    "shell": [
+     "MAT-CER-WHT-001",
+     "MAT-PNT-GBK-001",
+     "MAT-PNT-GWH-001"
+    ]
+   },
+   "default_materials": {
+    "shell": "MAT-CER-WHT-001"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "bathroom",
+    "children_bedroom",
+    "entrance"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.1,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "budget",
+   "price_sar": 680,
+   "price_est": true,
+   "spec_en": "Bathroom wall shelf: three gloss open hexagonal cells in a cluster, (size to follow).",
+   "spec_ar": "رف حيطة للحمام: 3 خلايا سداسية لامعة مفتوحة في عنقود، (size to follow)."
+  },
+  {
+   "code": "SHF-HXB-FUT-070",
+   "type": "wall_shelf",
+   "section": "furniture",
+   "form_family": "FUT",
+   "name_en": "Large hexagon cell shelf, black",
+   "name_ar": "رف خلايا سداسية كبير، أسود",
+   "source": {
+    "kind": "procedural",
+    "builder": "fut_b60.shelf_bath_hex_cluster",
+    "params": {
+     "r": 0.2,
+     "D": 0.18
+    }
+   },
+   "slots": {
+    "shell": [
+     "MAT-PNT-GBK-001",
+     "MAT-PNT-GWH-001"
+    ]
+   },
+   "default_materials": {
+    "shell": "MAT-PNT-GBK-001"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "bathroom",
+    "living",
+    "home_office"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.1,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "mid",
+   "price_sar": 860,
+   "price_est": true,
+   "spec_en": "Wall shelf: the hexagon cell cluster with larger cells in black gloss, (size to follow).",
+   "spec_ar": "رف حيطة: نفس العنقود بخلايا أكبر أسود لامع، (size to follow)."
+  },
+  {
+   "code": "VAS-BIA-FUT-034",
+   "type": "vase",
+   "section": "decor",
+   "form_family": "FUT",
+   "name_en": "Bias cut cylinder vase",
+   "name_ar": "فازة أسطوانة مقطوعة مايل",
+   "source": {
+    "kind": "procedural",
+    "builder": "fut_b60.vase_bias_cylinder",
+    "params": {}
+   },
+   "slots": {
+    "ceramic": [
+     "MAT-CER-WHT-001",
+     "MAT-PNT-GBK-001"
+    ]
+   },
+   "default_materials": {
+    "ceramic": "MAT-CER-WHT-001"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "living",
+    "entrance",
+    "dining"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.1,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "budget",
+   "price_sar": 420,
+   "price_est": true,
+   "spec_en": "Vase: a gloss ceramic cylinder whose top is cut on a steep bias, with a round opening, (size to follow).",
+   "spec_ar": "فازة: أسطوانة سيراميك لامعة سطحها مقطوع بميل حاد، بفتحة مدورة، (size to follow)."
+  },
+  {
+   "code": "VAS-BIA-FUT-046",
+   "type": "vase",
+   "section": "decor",
+   "form_family": "FUT",
+   "name_en": "Tall bias cut vase, black",
+   "name_ar": "فازة مقطوعة مايل عالية، أسود",
+   "source": {
+    "kind": "procedural",
+    "builder": "fut_b60.vase_bias_cylinder",
+    "params": {
+     "H": 0.46
+    }
+   },
+   "slots": {
+    "ceramic": [
+     "MAT-PNT-GBK-001",
+     "MAT-CER-WHT-001"
+    ]
+   },
+   "default_materials": {
+    "ceramic": "MAT-PNT-GBK-001"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "living",
+    "entrance",
+    "majlis"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.1,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "budget",
+   "price_sar": 520,
+   "price_est": true,
+   "spec_en": "Vase 46 cm: the bias cut vase in black gloss, (size to follow).",
+   "spec_ar": "فازة 46 سم: نفس الفازة أسود لامع، (size to follow)."
+  },
+  {
+   "code": "SCU-RBS-FUT-032",
+   "type": "sculpture",
+   "section": "decor",
+   "form_family": "FUT",
+   "name_en": "Meridian rib sphere sculpture",
+   "name_ar": "تمثال كرة ضلوع",
+   "source": {
+    "kind": "procedural",
+    "builder": "fut_b60.sculpture_rib_sphere",
+    "params": {}
+   },
+   "slots": {
+    "metal": [
+     "MAT-MET-CHR-001",
+     "MAT-MET-BLK-046"
+    ],
+    "shell": [
+     "MAT-PNT-GWH-001",
+     "MAT-PNT-GBK-001",
+     "MAT-SLD-WHT-001"
+    ]
+   },
+   "default_materials": {
+    "metal": "MAT-MET-CHR-001",
+    "shell": "MAT-PNT-GWH-001"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "living",
+    "home_office",
+    "entrance"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.0,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "mid",
+   "price_sar": 950,
+   "price_est": true,
+   "spec_en": "Sculpture: a sphere drawn by twelve slim polished meridian ribs on a gloss disc base, (size to follow).",
+   "spec_ar": "تمثال: كرة مرسومة بـ12 ضلع رفيع مصقول على قاعدة قرص لامعة، (size to follow)."
+  },
+  {
+   "code": "RUG-HEX-FUT-200",
+   "type": "rug",
+   "section": "textiles",
+   "form_family": "FUT",
+   "name_en": "Hexagon drift rug",
+   "name_ar": "سجادة سداسيات متناثرة",
+   "source": {
+    "kind": "procedural",
+    "builder": "fut_b60.rug_hex_field",
+    "params": {}
+   },
+   "slots": {
+    "fabric": [
+     "MAT-FAB-WHT-066",
+     "MAT-FAB-FOG-066",
+     "MAT-FAB-WHT-066"
+    ],
+    "accent": [
+     "MAT-FAB-CHR-066",
+     "MAT-FAB-CHR-066",
+     "MAT-FAB-FOG-066"
+    ]
+   },
+   "default_materials": {
+    "fabric": "MAT-FAB-WHT-066",
+    "accent": "MAT-FAB-CHR-066"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "living",
+    "home_office",
+    "children_bedroom"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.0,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "mid",
+   "price_sar": 2100,
+   "price_est": true,
+   "spec_en": "Rug 200 x 140 cm: a rounded field with a drift of hexagon outlines in a second tone, (size to follow).",
+   "spec_ar": "سجادة 200 × 140 سم: أرضية مدورة الأركان عليها سداسيات متناثرة بلون تاني، (size to follow)."
+  },
+  {
+   "code": "RUG-HEX-FUT-280",
+   "type": "rug",
+   "section": "textiles",
+   "form_family": "FUT",
+   "name_en": "Large hexagon drift rug, charcoal",
+   "name_ar": "سجادة سداسيات كبيرة، فحمي",
+   "source": {
+    "kind": "procedural",
+    "builder": "fut_b60.rug_hex_field",
+    "params": {
+     "W": 2.8,
+     "D": 2.0
+    }
+   },
+   "slots": {
+    "fabric": [
+     "MAT-FAB-CHR-066",
+     "MAT-FAB-FOG-066",
+     "MAT-FAB-WHT-066"
+    ],
+    "accent": [
+     "MAT-FAB-WHT-066",
+     "MAT-FAB-CHR-066",
+     "MAT-FAB-FOG-066"
+    ]
+   },
+   "default_materials": {
+    "fabric": "MAT-FAB-CHR-066",
+    "accent": "MAT-FAB-WHT-066"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "living",
+    "majlis"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.0,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "premium",
+   "price_sar": 3600,
+   "price_est": true,
+   "spec_en": "Rug 280 x 200 cm: the hexagon drift rug on a charcoal field, (size to follow).",
+   "spec_ar": "سجادة 280 × 200 سم: نفس السجادة على أرضية فحمي، (size to follow)."
+  },
+  {
+   "code": "SCU-RBS-FUT-048",
+   "type": "sculpture",
+   "section": "decor",
+   "form_family": "FUT",
+   "name_en": "Large meridian rib sphere, black",
+   "name_ar": "تمثال كرة ضلوع كبير، أسود",
+   "source": {
+    "kind": "procedural",
+    "builder": "fut_b60.sculpture_rib_sphere",
+    "params": {
+     "Dm": 0.48,
+     "n": 16
+    }
+   },
+   "slots": {
+    "metal": [
+     "MAT-MET-BLK-046",
+     "MAT-MET-CHR-001"
+    ],
+    "shell": [
+     "MAT-PNT-GBK-001",
+     "MAT-PNT-GWH-001",
+     "MAT-SLD-WHT-001"
+    ]
+   },
+   "default_materials": {
+    "metal": "MAT-MET-BLK-046",
+    "shell": "MAT-PNT-GBK-001"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "living",
+    "majlis",
+    "entrance"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.0,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "mid",
+   "price_sar": 1350,
+   "price_est": true,
+   "spec_en": "Sculpture 48 cm: the rib sphere with sixteen black ribs on a black base, (size to follow).",
+   "spec_ar": "تمثال 48 سم: نفس الكرة بـ16 ضلع أسود على قاعدة سودا، (size to follow)."
+  }
+ ]
+}

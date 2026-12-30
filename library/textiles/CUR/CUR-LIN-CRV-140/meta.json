@@ -1,0 +1,47 @@
+{
+ "code": "CUR-LIN-CRV-140",
+ "dims_m": [
+  1.4104,
+  0.191,
+  2.708
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "fabric"
+ ],
+ "full_tris": 177588,
+ "web_tris": 100000,
+ "web_bytes": 865268,
+ "web_tex_px": 1024,
+ "web_draco": true,
+ "textures": [
+  "CUR-LIN-CRV-140_Fabric066Oat_Color_2k.jpg",
+  "CUR-LIN-CRV-140_Fabric066Oat_NormalGL_2k.jpg",
+  "CUR-LIN-CRV-140_Fabric066Oat_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/arabic.py, curtain)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/textiles/CUR/CUR-LIN-CRV-140/CUR-LIN-CRV-140.blend",
+  "glb": "library/textiles/CUR/CUR-LIN-CRV-140/CUR-LIN-CRV-140.glb",
+  "web_glb": "library/textiles/CUR/CUR-LIN-CRV-140/CUR-LIN-CRV-140_web.glb",
+  "plan_svg": "library/textiles/CUR/CUR-LIN-CRV-140/CUR-LIN-CRV-140_plan.svg",
+  "ifc": "library/textiles/CUR/CUR-LIN-CRV-140/CUR-LIN-CRV-140.ifc",
+  "thumb": "library/textiles/CUR/CUR-LIN-CRV-140/CUR-LIN-CRV-140_thumb.png",
+  "textures": "library/textiles/CUR/CUR-LIN-CRV-140/textures/"
+ },
+ "build_log": [
+  "   3.1s geometry ok dims=[1.4104, 0.191, 2.708] faces=88786 slots=['fabric']",
+  "   3.1s seat height None",
+  "   5.8s blend + full glb ok, textures=3",
+  "  60.9s plan svg ok",
+  "  61.9s ifc ok",
+  " 593.3s thumbnail ok",
+  " 603.6s web glb 0.87 MB, tex 1024px q80, tris 100000, draco=True"
+ ]
+}

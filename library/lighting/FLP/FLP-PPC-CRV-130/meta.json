@@ -1,0 +1,55 @@
+{
+ "code": "FLP-PPC-CRV-130",
+ "dims_m": [
+  0.32,
+  0.32,
+  1.3
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "shade",
+  "base",
+  "bulb"
+ ],
+ "full_tris": 1680,
+ "web_tris": 1680,
+ "web_bytes": 590520,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "FLP-PPC-CRV-130_BulbWarm001_Color_2k.jpg",
+  "FLP-PPC-CRV-130_BulbWarm001_NormalGL_2k.jpg",
+  "FLP-PPC-CRV-130_BulbWarm001_Roughness_2k.jpg",
+  "FLP-PPC-CRV-130_RicePaper001_Color_2k.jpg",
+  "FLP-PPC-CRV-130_RicePaper001_NormalGL_2k.jpg",
+  "FLP-PPC-CRV-130_RicePaper001_Roughness_2k.jpg",
+  "FLP-PPC-CRV-130_Wood068Oak_Color_2k.jpg",
+  "FLP-PPC-CRV-130_Wood068Oak_NormalGL_2k.jpg",
+  "FLP-PPC-CRV-130_Wood068Oak_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/contemp_b40.py, floor_lamp_paper_column)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/lighting/FLP/FLP-PPC-CRV-130/FLP-PPC-CRV-130.blend",
+  "glb": "library/lighting/FLP/FLP-PPC-CRV-130/FLP-PPC-CRV-130.glb",
+  "web_glb": "library/lighting/FLP/FLP-PPC-CRV-130/FLP-PPC-CRV-130_web.glb",
+  "plan_svg": "library/lighting/FLP/FLP-PPC-CRV-130/FLP-PPC-CRV-130_plan.svg",
+  "ifc": "library/lighting/FLP/FLP-PPC-CRV-130/FLP-PPC-CRV-130.ifc",
+  "thumb": "library/lighting/FLP/FLP-PPC-CRV-130/FLP-PPC-CRV-130_thumb.png",
+  "textures": "library/lighting/FLP/FLP-PPC-CRV-130/textures/"
+ },
+ "build_log": [
+  "   0.3s geometry ok dims=[0.32, 0.32, 1.3] faces=1344 slots=['shade', 'base', 'bulb']",
+  "   0.3s seat height None",
+  "   5.0s blend + full glb ok, textures=9",
+  "   9.0s plan svg ok",
+  "   9.9s ifc ok",
+  " 682.7s thumbnail ok",
+  " 686.4s web glb 0.59 MB, tex 1024px q82, tris 1680, draco=False"
+ ]
+}

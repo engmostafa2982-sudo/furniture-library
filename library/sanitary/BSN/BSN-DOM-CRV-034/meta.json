@@ -1,0 +1,47 @@
+{
+ "code": "BSN-DOM-CRV-034",
+ "dims_m": [
+  0.34,
+  0.34,
+  0.13
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "ceramic"
+ ],
+ "full_tris": 1536,
+ "web_tris": 1536,
+ "web_bytes": 234872,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "BSN-DOM-CRV-034_Travertine009Honed_Color_2k.jpg",
+  "BSN-DOM-CRV-034_Travertine009Honed_NormalGL_2k.jpg",
+  "BSN-DOM-CRV-034_Travertine009Honed_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/contemp_b40.py, basin_dome_round)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/sanitary/BSN/BSN-DOM-CRV-034/BSN-DOM-CRV-034.blend",
+  "glb": "library/sanitary/BSN/BSN-DOM-CRV-034/BSN-DOM-CRV-034.glb",
+  "web_glb": "library/sanitary/BSN/BSN-DOM-CRV-034/BSN-DOM-CRV-034_web.glb",
+  "plan_svg": "library/sanitary/BSN/BSN-DOM-CRV-034/BSN-DOM-CRV-034_plan.svg",
+  "ifc": "library/sanitary/BSN/BSN-DOM-CRV-034/BSN-DOM-CRV-034.ifc",
+  "thumb": "library/sanitary/BSN/BSN-DOM-CRV-034/BSN-DOM-CRV-034_thumb.png",
+  "textures": "library/sanitary/BSN/BSN-DOM-CRV-034/textures/"
+ },
+ "build_log": [
+  "   0.4s geometry ok dims=[0.34, 0.34, 0.13] faces=864 slots=['ceramic']",
+  "   0.4s seat height None",
+  "   3.1s blend + full glb ok, textures=3",
+  "   5.7s plan svg ok",
+  "   6.3s ifc ok",
+  " 502.9s thumbnail ok",
+  " 505.4s web glb 0.23 MB, tex 1024px q82, tris 1536, draco=False"
+ ]
+}

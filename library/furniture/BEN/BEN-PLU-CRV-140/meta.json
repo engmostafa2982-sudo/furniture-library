@@ -1,0 +1,51 @@
+{
+ "code": "BEN-PLU-CRV-140",
+ "dims_m": [
+  1.4,
+  0.42,
+  0.4607
+ ],
+ "seat_height_m": 0.46,
+ "slots": [
+  "fabric",
+  "wood"
+ ],
+ "full_tris": 1020,
+ "web_tris": 1020,
+ "web_bytes": 229136,
+ "web_tex_px": 512,
+ "web_draco": false,
+ "textures": [
+  "BEN-PLU-CRV-140_Boucle001Oat_Color_2k.jpg",
+  "BEN-PLU-CRV-140_Boucle001Oat_NormalGL_2k.jpg",
+  "BEN-PLU-CRV-140_Boucle001Oat_Roughness_2k.jpg",
+  "BEN-PLU-CRV-140_Wood068Oak_Color_2k.jpg",
+  "BEN-PLU-CRV-140_Wood068Oak_NormalGL_2k.jpg",
+  "BEN-PLU-CRV-140_Wood068Oak_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/contemp_b40.py, bench_pill_upholstered)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/BEN/BEN-PLU-CRV-140/BEN-PLU-CRV-140.blend",
+  "glb": "library/furniture/BEN/BEN-PLU-CRV-140/BEN-PLU-CRV-140.glb",
+  "web_glb": "library/furniture/BEN/BEN-PLU-CRV-140/BEN-PLU-CRV-140_web.glb",
+  "plan_svg": "library/furniture/BEN/BEN-PLU-CRV-140/BEN-PLU-CRV-140_plan.svg",
+  "ifc": "library/furniture/BEN/BEN-PLU-CRV-140/BEN-PLU-CRV-140.ifc",
+  "thumb": "library/furniture/BEN/BEN-PLU-CRV-140/BEN-PLU-CRV-140_thumb.png",
+  "textures": "library/furniture/BEN/BEN-PLU-CRV-140/textures/"
+ },
+ "build_log": [
+  "   0.2s geometry ok dims=[1.4, 0.42, 0.4607] faces=558 slots=['fabric', 'wood']",
+  "   0.2s seat height 0.46",
+  "   2.3s blend + full glb ok, textures=6",
+  "   4.0s plan svg ok",
+  "   4.2s ifc ok",
+  " 501.5s thumbnail ok",
+  " 509.6s web glb 0.23 MB, tex 512px q75, tris 1020, draco=False"
+ ]
+}

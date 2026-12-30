@@ -1,0 +1,2099 @@
+{
+ "batch": "61-futuristic-m",
+ "items": [
+  {
+   "code": "SOF-MNS-FUT-240",
+   "type": "sofa",
+   "section": "furniture",
+   "form_family": "FUT",
+   "name_en": "Monolith sofa with light seam",
+   "name_ar": "كنبة مونوليث بخط نور",
+   "source": {
+    "kind": "procedural",
+    "builder": "fut_b61.sofa_monolith_seam",
+    "params": {}
+   },
+   "slots": {
+    "shell": [
+     "MAT-PNT-GWH-001",
+     "MAT-PNT-GBK-001",
+     "MAT-SLD-WHT-001"
+    ],
+    "light": [
+     "MAT-GLS-OPL-001"
+    ],
+    "fabric": [
+     "MAT-LEA-WHT-029",
+     "MAT-BCL-GRY-001",
+     "MAT-FAB-FOG-066",
+     "MAT-LEA-BLK-029",
+     "MAT-FAB-GRY-084"
+    ]
+   },
+   "default_materials": {
+    "shell": "MAT-PNT-GWH-001",
+    "light": "MAT-GLS-OPL-001",
+    "fabric": "MAT-LEA-WHT-029"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "living",
+    "home_office"
+   ],
+   "seats": 3,
+   "seat_height": 0.42,
+   "clearance": {
+    "front": 0.9,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "luxury",
+   "price_sar": 12400,
+   "price_est": true,
+   "spec_en": "Sofa: a solid gloss monolith base and frame split from the seat by a glowing LED seam, with white leather seat and back cushions set into it, (size to follow).",
+   "spec_ar": "كنبة: قاعدة وإطار مونوليث لامع مصمت مفصولين عن القعدة بخط LED منور، بمخدات قعدة وضهر جلد أبيض داخلة فيه، (size to follow)."
+  },
+  {
+   "code": "SOF-MNS-FUT-300",
+   "type": "sofa",
+   "section": "furniture",
+   "form_family": "FUT",
+   "name_en": "Long monolith seam sofa, black and grey",
+   "name_ar": "كنبة مونوليث طويلة، أسود ورمادي",
+   "source": {
+    "kind": "procedural",
+    "builder": "fut_b61.sofa_monolith_seam",
+    "params": {
+     "W": 3.0
+    }
+   },
+   "slots": {
+    "shell": [
+     "MAT-PNT-GBK-001",
+     "MAT-PNT-GWH-001",
+     "MAT-SLD-WHT-001"
+    ],
+    "light": [
+     "MAT-GLS-OPL-001"
+    ],
+    "fabric": [
+     "MAT-BCL-GRY-001",
+     "MAT-LEA-WHT-029",
+     "MAT-FAB-FOG-066",
+     "MAT-LEA-BLK-029",
+     "MAT-FAB-GRY-084"
+    ]
+   },
+   "default_materials": {
+    "shell": "MAT-PNT-GBK-001",
+    "light": "MAT-GLS-OPL-001",
+    "fabric": "MAT-BCL-GRY-001"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "living",
+    "majlis"
+   ],
+   "seats": 4,
+   "seat_height": 0.42,
+   "clearance": {
+    "front": 0.9,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "luxury",
+   "price_sar": 14900,
+   "price_est": true,
+   "spec_en": "Sofa 300 cm: the monolith sofa in black gloss with grey boucle, (size to follow).",
+   "spec_ar": "كنبة 300 سم: نفس الكنبة أسود لامع ببوكليه رمادي، (size to follow)."
+  },
+  {
+   "code": "ARM-MNS-FUT-082",
+   "type": "armchair",
+   "section": "furniture",
+   "form_family": "FUT",
+   "name_en": "Monolith seam lounge chair",
+   "name_ar": "فوتيه مونوليث بخط نور",
+   "source": {
+    "kind": "procedural",
+    "builder": "fut_b61.chair_monolith_seam",
+    "params": {}
+   },
+   "slots": {
+    "shell": [
+     "MAT-PNT-GWH-001",
+     "MAT-PNT-GBK-001",
+     "MAT-SLD-WHT-001"
+    ],
+    "light": [
+     "MAT-GLS-OPL-001"
+    ],
+    "fabric": [
+     "MAT-LEA-WHT-029",
+     "MAT-BCL-GRY-001",
+     "MAT-FAB-FOG-066",
+     "MAT-LEA-BLK-029",
+     "MAT-FAB-GRY-084"
+    ]
+   },
+   "default_materials": {
+    "shell": "MAT-PNT-GWH-001",
+    "light": "MAT-GLS-OPL-001",
+    "fabric": "MAT-LEA-WHT-029"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "living",
+    "master_bedroom",
+    "home_office"
+   ],
+   "seats": 1,
+   "seat_height": 0.4,
+   "clearance": {
+    "front": 0.6,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "premium",
+   "price_sar": 5600,
+   "price_est": true,
+   "spec_en": "Lounge chair: a gloss monolith shell with a glowing seam round the base, a white leather seat and back set into it, (size to follow).",
+   "spec_ar": "فوتيه: جسم مونوليث لامع بخط نور حوالين القاعدة، بقعدة وضهر جلد أبيض داخلين فيه، (size to follow)."
+  },
+  {
+   "code": "ARM-MNS-FUT-090",
+   "type": "armchair",
+   "section": "furniture",
+   "form_family": "FUT",
+   "name_en": "Wide monolith chair, black",
+   "name_ar": "فوتيه مونوليث عريض، أسود",
+   "source": {
+    "kind": "procedural",
+    "builder": "fut_b61.chair_monolith_seam",
+    "params": {
+     "W": 0.9,
+     "D": 0.88
+    }
+   },
+   "slots": {
+    "shell": [
+     "MAT-PNT-GBK-001",
+     "MAT-PNT-GWH-001",
+     "MAT-SLD-WHT-001"
+    ],
+    "light": [
+     "MAT-GLS-OPL-001"
+    ],
+    "fabric": [
+     "MAT-LEA-BLK-029",
+     "MAT-LEA-WHT-029",
+     "MAT-BCL-GRY-001",
+     "MAT-FAB-FOG-066",
+     "MAT-FAB-GRY-084"
+    ]
+   },
+   "default_materials": {
+    "shell": "MAT-PNT-GBK-001",
+    "light": "MAT-GLS-OPL-001",
+    "fabric": "MAT-LEA-BLK-029"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "living",
+    "home_office",
+    "majlis"
+   ],
+   "seats": 1,
+   "seat_height": 0.4,
+   "clearance": {
+    "front": 0.6,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "premium",
+   "price_sar": 6100,
+   "price_est": true,
+   "spec_en": "Lounge chair 90 cm: the monolith chair in black gloss with black leather, (size to follow).",
+   "spec_ar": "فوتيه 90 سم: نفس الفوتيه أسود لامع بجلد أسود، (size to follow)."
+  },
+  {
+   "code": "CTB-MNS-FUT-120",
+   "type": "coffee_table",
+   "section": "furniture",
+   "form_family": "FUT",
+   "name_en": "Monolith coffee table with light seams",
+   "name_ar": "ترابيزة قهوة مونوليث بخطوط نور",
+   "source": {
+    "kind": "procedural",
+    "builder": "fut_b61.coffee_monolith_seam",
+    "params": {}
+   },
+   "slots": {
+    "shell": [
+     "MAT-PNT-GWH-001",
+     "MAT-PNT-GBK-001",
+     "MAT-SLD-WHT-001"
+    ],
+    "light": [
+     "MAT-GLS-OPL-001"
+    ]
+   },
+   "default_materials": {
+    "shell": "MAT-PNT-GWH-001",
+    "light": "MAT-GLS-OPL-001"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "living",
+    "majlis"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.6,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "premium",
+   "price_sar": 4200,
+   "price_est": true,
+   "spec_en": "Coffee table: a solid gloss monolith split into three slabs by two glowing LED seams, (size to follow).",
+   "spec_ar": "ترابيزة قهوة: مونوليث لامع مصمت مقسوم 3 ألواح بخطين LED منورين، (size to follow)."
+  },
+  {
+   "code": "CTB-MNS-FUT-090",
+   "type": "coffee_table",
+   "section": "furniture",
+   "form_family": "FUT",
+   "name_en": "Square monolith coffee table, black",
+   "name_ar": "ترابيزة قهوة مونوليث مربعة، أسود",
+   "source": {
+    "kind": "procedural",
+    "builder": "fut_b61.coffee_monolith_seam",
+    "params": {
+     "W": 0.9,
+     "D": 0.9
+    }
+   },
+   "slots": {
+    "shell": [
+     "MAT-PNT-GBK-001",
+     "MAT-PNT-GWH-001",
+     "MAT-SLD-WHT-001"
+    ],
+    "light": [
+     "MAT-GLS-OPL-001"
+    ]
+   },
+   "default_materials": {
+    "shell": "MAT-PNT-GBK-001",
+    "light": "MAT-GLS-OPL-001"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "living",
+    "master_bedroom",
+    "majlis"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.6,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "premium",
+   "price_sar": 3900,
+   "price_est": true,
+   "spec_en": "Coffee table 90 x 90 cm: the seam monolith square in black gloss, (size to follow).",
+   "spec_ar": "ترابيزة قهوة 90 × 90 سم: نفس المونوليث مربع أسود لامع، (size to follow)."
+  },
+  {
+   "code": "STB-CON-FUT-042",
+   "type": "side_table",
+   "section": "furniture",
+   "form_family": "FUT",
+   "name_en": "Tapered cone side table with glow ring",
+   "name_ar": "ترابيزة جنب مخروط بحلقة نور",
+   "source": {
+    "kind": "procedural",
+    "builder": "fut_b61.side_cone_tapered",
+    "params": {}
+   },
+   "slots": {
+    "shell": [
+     "MAT-PNT-GWH-001",
+     "MAT-PNT-GBK-001",
+     "MAT-SLD-WHT-001"
+    ],
+    "light": [
+     "MAT-GLS-OPL-001"
+    ]
+   },
+   "default_materials": {
+    "shell": "MAT-PNT-GWH-001",
+    "light": "MAT-GLS-OPL-001"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "living",
+    "master_bedroom",
+    "home_office"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.2,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "mid",
+   "price_sar": 1300,
+   "price_est": true,
+   "spec_en": "Side table: a gloss cone tapering to a narrow foot under a flat round top, with a glowing ring where top and cone meet, (size to follow).",
+   "spec_ar": "ترابيزة جنب: مخروط لامع بيضيق لقاعدة رفيعة تحت سطح مدور، بحلقة نور مكان التقاء السطح بالمخروط، (size to follow)."
+  },
+  {
+   "code": "STB-CON-FUT-036",
+   "type": "side_table",
+   "section": "furniture",
+   "form_family": "FUT",
+   "name_en": "Small tapered cone side table, black",
+   "name_ar": "ترابيزة جنب مخروط صغيرة، أسود",
+   "source": {
+    "kind": "procedural",
+    "builder": "fut_b61.side_cone_tapered",
+    "params": {
+     "Dm": 0.36,
+     "H": 0.55
+    }
+   },
+   "slots": {
+    "shell": [
+     "MAT-PNT-GBK-001",
+     "MAT-PNT-GWH-001",
+     "MAT-SLD-WHT-001"
+    ],
+    "light": [
+     "MAT-GLS-OPL-001"
+    ]
+   },
+   "default_materials": {
+    "shell": "MAT-PNT-GBK-001",
+    "light": "MAT-GLS-OPL-001"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "living",
+    "master_bedroom"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.2,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "mid",
+   "price_sar": 1150,
+   "price_est": true,
+   "spec_en": "Side table 36 cm: the cone side table in black gloss, (size to follow).",
+   "spec_ar": "ترابيزة جنب 36 سم: نفس الترابيزة أسود لامع، (size to follow)."
+  },
+  {
+   "code": "CNS-MNF-FUT-140",
+   "type": "console",
+   "section": "furniture",
+   "form_family": "FUT",
+   "name_en": "Floating monolith console",
+   "name_ar": "كونسول مونوليث طاير",
+   "source": {
+    "kind": "procedural",
+    "builder": "fut_b61.console_monolith_float",
+    "params": {}
+   },
+   "slots": {
+    "shell": [
+     "MAT-PNT-GWH-001",
+     "MAT-PNT-GBK-001",
+     "MAT-SLD-WHT-001"
+    ],
+    "light": [
+     "MAT-GLS-OPL-001"
+    ]
+   },
+   "default_materials": {
+    "shell": "MAT-PNT-GWH-001",
+    "light": "MAT-GLS-OPL-001"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "entrance",
+    "living",
+    "dining"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.4,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "premium",
+   "price_sar": 4600,
+   "price_est": true,
+   "spec_en": "Console: a solid gloss monolith block on a recessed glowing plinth so it looks to float, with a glowing seam under the top, (size to follow).",
+   "spec_ar": "كونسول: بلوك مونوليث لامع على قاعدة داخلة منورة كأنه طاير، بخط نور تحت السطح، (size to follow)."
+  },
+  {
+   "code": "CNS-MNF-FUT-100",
+   "type": "console",
+   "section": "furniture",
+   "form_family": "FUT",
+   "name_en": "Short floating monolith console, black",
+   "name_ar": "كونسول مونوليث قصير، أسود",
+   "source": {
+    "kind": "procedural",
+    "builder": "fut_b61.console_monolith_float",
+    "params": {
+     "W": 1.0
+    }
+   },
+   "slots": {
+    "shell": [
+     "MAT-PNT-GBK-001",
+     "MAT-PNT-GWH-001",
+     "MAT-SLD-WHT-001"
+    ],
+    "light": [
+     "MAT-GLS-OPL-001"
+    ]
+   },
+   "default_materials": {
+    "shell": "MAT-PNT-GBK-001",
+    "light": "MAT-GLS-OPL-001"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "entrance",
+    "master_bedroom"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.4,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "premium",
+   "price_sar": 3800,
+   "price_est": true,
+   "spec_en": "Console 100 cm: the floating monolith in black gloss, (size to follow).",
+   "spec_ar": "كونسول 100 سم: نفس المونوليث أسود لامع، (size to follow)."
+  },
+  {
+   "code": "BKC-SEM-FUT-100",
+   "type": "bookcase",
+   "section": "furniture",
+   "form_family": "FUT",
+   "name_en": "Light seam box shelf stack",
+   "name_ar": "مكتبة صناديق بخطوط نور",
+   "source": {
+    "kind": "procedural",
+    "builder": "fut_b61.bookcase_seam_stack",
+    "params": {}
+   },
+   "slots": {
+    "shell": [
+     "MAT-PNT-GWH-001",
+     "MAT-PNT-GBK-001",
+     "MAT-SLD-WHT-001"
+    ],
+    "light": [
+     "MAT-GLS-OPL-001"
+    ]
+   },
+   "default_materials": {
+    "shell": "MAT-PNT-GWH-001",
+    "light": "MAT-GLS-OPL-001"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "living",
+    "home_office",
+    "children_bedroom"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.5,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "premium",
+   "price_sar": 4400,
+   "price_est": true,
+   "spec_en": "Bookcase: a stack of five open gloss box shelves separated by glowing LED seams, (size to follow).",
+   "spec_ar": "مكتبة: 5 صناديق رفوف لامعة مفتوحة فوق بعض مفصولة بخطوط LED منورة، (size to follow)."
+  },
+  {
+   "code": "BKC-SEM-FUT-070",
+   "type": "bookcase",
+   "section": "furniture",
+   "form_family": "FUT",
+   "name_en": "Narrow seam shelf stack, black",
+   "name_ar": "مكتبة صناديق ضيقة، أسود",
+   "source": {
+    "kind": "procedural",
+    "builder": "fut_b61.bookcase_seam_stack",
+    "params": {
+     "W": 0.7
+    }
+   },
+   "slots": {
+    "shell": [
+     "MAT-PNT-GBK-001",
+     "MAT-PNT-GWH-001",
+     "MAT-SLD-WHT-001"
+    ],
+    "light": [
+     "MAT-GLS-OPL-001"
+    ]
+   },
+   "default_materials": {
+    "shell": "MAT-PNT-GBK-001",
+    "light": "MAT-GLS-OPL-001"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "home_office",
+    "master_bedroom"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.5,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "premium",
+   "price_sar": 3400,
+   "price_est": true,
+   "spec_en": "Bookcase 70 cm: the seam box stack, narrower, in black gloss, (size to follow).",
+   "spec_ar": "مكتبة 70 سم: نفس المكتبة أضيق أسود لامع، (size to follow)."
+  },
+  {
+   "code": "TVU-MNS-FUT-200",
+   "type": "tv_unit",
+   "section": "furniture",
+   "form_family": "FUT",
+   "name_en": "Monolith media unit with light seam",
+   "name_ar": "وحدة تلفزيون مونوليث بخط نور",
+   "source": {
+    "kind": "procedural",
+    "builder": "fut_b61.tv_unit_monolith",
+    "params": {}
+   },
+   "slots": {
+    "shell": [
+     "MAT-PNT-GWH-001",
+     "MAT-PNT-GBK-001",
+     "MAT-SLD-WHT-001"
+    ],
+    "door": [
+     "MAT-PNT-GWH-001",
+     "MAT-PNT-GBK-001",
+     "MAT-SLD-WHT-001"
+    ],
+    "light": [
+     "MAT-GLS-OPL-001"
+    ]
+   },
+   "default_materials": {
+    "shell": "MAT-PNT-GWH-001",
+    "door": "MAT-PNT-GWH-001",
+    "light": "MAT-GLS-OPL-001"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "living",
+    "master_bedroom"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.6,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "premium",
+   "price_sar": 6200,
+   "price_est": true,
+   "spec_en": "Media unit: a solid gloss monolith low unit split by one glowing horizontal seam, push-open drawers below it, on a recessed glowing plinth, (size to follow).",
+   "spec_ar": "وحدة تلفزيون: مونوليث لامع واطي مقسوم بخط نور أفقي، بأدراج بالضغط تحته، على قاعدة داخلة منورة، (size to follow)."
+  },
+  {
+   "code": "TVU-MNS-FUT-260",
+   "type": "tv_unit",
+   "section": "furniture",
+   "form_family": "FUT",
+   "name_en": "Long monolith media unit, black",
+   "name_ar": "وحدة تلفزيون مونوليث طويلة، أسود",
+   "source": {
+    "kind": "procedural",
+    "builder": "fut_b61.tv_unit_monolith",
+    "params": {
+     "W": 2.6
+    }
+   },
+   "slots": {
+    "shell": [
+     "MAT-PNT-GBK-001",
+     "MAT-PNT-GWH-001",
+     "MAT-SLD-WHT-001"
+    ],
+    "door": [
+     "MAT-PNT-GBK-001",
+     "MAT-PNT-GWH-001",
+     "MAT-SLD-WHT-001"
+    ],
+    "light": [
+     "MAT-GLS-OPL-001"
+    ]
+   },
+   "default_materials": {
+    "shell": "MAT-PNT-GBK-001",
+    "door": "MAT-PNT-GBK-001",
+    "light": "MAT-GLS-OPL-001"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "living",
+    "majlis"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.6,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "luxury",
+   "price_sar": 7600,
+   "price_est": true,
+   "spec_en": "Media unit 260 cm: the monolith unit in black gloss, (size to follow).",
+   "spec_ar": "وحدة تلفزيون 260 سم: نفس الوحدة أسود لامع، (size to follow)."
+  },
+  {
+   "code": "MJL-MNS-FUT-200",
+   "type": "majlis_seating",
+   "section": "furniture",
+   "form_family": "FUT",
+   "name_en": "Monolith majlis seating with light seam",
+   "name_ar": "جلسة مجلس مونوليث بخط نور",
+   "source": {
+    "kind": "procedural",
+    "builder": "fut_b61.majlis_monolith_seat",
+    "params": {}
+   },
+   "slots": {
+    "shell": [
+     "MAT-PNT-GWH-001",
+     "MAT-PNT-GBK-001",
+     "MAT-SLD-WHT-001"
+    ],
+    "light": [
+     "MAT-GLS-OPL-001"
+    ],
+    "fabric": [
+     "MAT-LEA-WHT-029",
+     "MAT-BCL-GRY-001",
+     "MAT-FAB-FOG-066",
+     "MAT-LEA-BLK-029",
+     "MAT-FAB-GRY-084"
+    ]
+   },
+   "default_materials": {
+    "shell": "MAT-PNT-GWH-001",
+    "light": "MAT-GLS-OPL-001",
+    "fabric": "MAT-LEA-WHT-029"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "majlis"
+   ],
+   "seats": 3,
+   "seat_height": 0.3,
+   "clearance": {
+    "front": 0.8,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "luxury",
+   "price_sar": 8600,
+   "price_est": true,
+   "spec_en": "Majlis seating: a low gloss monolith platform with a glowing seam round its base and white upholstered seat and back cushions, seat 30 cm, (size to follow).",
+   "spec_ar": "جلسة مجلس: منصة مونوليث لامعة واطية بخط نور حوالين القاعدة ومخدات قعدة وضهر منجدة بيضا، القعدة 30 سم، (size to follow)."
+  },
+  {
+   "code": "MJL-MNS-FUT-320",
+   "type": "majlis_seating",
+   "section": "furniture",
+   "form_family": "FUT",
+   "name_en": "Long monolith majlis seating, black and grey",
+   "name_ar": "جلسة مجلس مونوليث طويلة، أسود ورمادي",
+   "source": {
+    "kind": "procedural",
+    "builder": "fut_b61.majlis_monolith_seat",
+    "params": {
+     "W": 3.2
+    }
+   },
+   "slots": {
+    "shell": [
+     "MAT-PNT-GBK-001",
+     "MAT-PNT-GWH-001",
+     "MAT-SLD-WHT-001"
+    ],
+    "light": [
+     "MAT-GLS-OPL-001"
+    ],
+    "fabric": [
+     "MAT-BCL-GRY-001",
+     "MAT-LEA-WHT-029",
+     "MAT-FAB-FOG-066",
+     "MAT-LEA-BLK-029",
+     "MAT-FAB-GRY-084"
+    ]
+   },
+   "default_materials": {
+    "shell": "MAT-PNT-GBK-001",
+    "light": "MAT-GLS-OPL-001",
+    "fabric": "MAT-BCL-GRY-001"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "majlis"
+   ],
+   "seats": 5,
+   "seat_height": 0.3,
+   "clearance": {
+    "front": 0.8,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "luxury",
+   "price_sar": 12800,
+   "price_est": true,
+   "spec_en": "Majlis seating 320 cm: the monolith platform in black gloss with grey boucle, (size to follow).",
+   "spec_ar": "جلسة مجلس 320 سم: نفس المنصة أسود لامع ببوكليه رمادي، (size to follow)."
+  },
+  {
+   "code": "DTB-MNS-FUT-200",
+   "type": "dining_table",
+   "section": "furniture",
+   "form_family": "FUT",
+   "name_en": "Floating top monolith dining table",
+   "name_ar": "ترابيزة سفرة مونوليث بسطح طاير",
+   "source": {
+    "kind": "procedural",
+    "builder": "fut_b61.dining_monolith_seam",
+    "params": {}
+   },
+   "slots": {
+    "top": [
+     "MAT-PNT-GWH-001",
+     "MAT-PNT-GBK-001",
+     "MAT-SLD-WHT-001"
+    ],
+    "base": [
+     "MAT-PNT-GWH-001",
+     "MAT-PNT-GBK-001",
+     "MAT-SLD-WHT-001"
+    ],
+    "light": [
+     "MAT-GLS-OPL-001"
+    ]
+   },
+   "default_materials": {
+    "top": "MAT-PNT-GWH-001",
+    "base": "MAT-PNT-GWH-001",
+    "light": "MAT-GLS-OPL-001"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "dining"
+   ],
+   "seats": 6,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.9,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "luxury",
+   "price_sar": 9800,
+   "price_est": true,
+   "spec_en": "Dining table: a gloss top floating on a glowing seam over a solid gloss monolith pedestal block, (size to follow).",
+   "spec_ar": "ترابيزة سفرة: سطح لامع طاير على خط نور فوق قاعدة مونوليث لامعة مصمتة، (size to follow)."
+  },
+  {
+   "code": "DTB-MNS-FUT-240",
+   "type": "dining_table",
+   "section": "furniture",
+   "form_family": "FUT",
+   "name_en": "Long monolith dining table, black",
+   "name_ar": "ترابيزة سفرة مونوليث طويلة، أسود",
+   "source": {
+    "kind": "procedural",
+    "builder": "fut_b61.dining_monolith_seam",
+    "params": {
+     "W": 2.4,
+     "D": 1.05
+    }
+   },
+   "slots": {
+    "top": [
+     "MAT-PNT-GBK-001",
+     "MAT-PNT-GWH-001",
+     "MAT-SLD-WHT-001"
+    ],
+    "base": [
+     "MAT-PNT-GBK-001",
+     "MAT-PNT-GWH-001",
+     "MAT-SLD-WHT-001"
+    ],
+    "light": [
+     "MAT-GLS-OPL-001"
+    ]
+   },
+   "default_materials": {
+    "top": "MAT-PNT-GBK-001",
+    "base": "MAT-PNT-GBK-001",
+    "light": "MAT-GLS-OPL-001"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "dining"
+   ],
+   "seats": 8,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.9,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "luxury",
+   "price_sar": 11900,
+   "price_est": true,
+   "spec_en": "Dining table 240 cm: the floating top monolith in black gloss, (size to follow).",
+   "spec_ar": "ترابيزة سفرة 240 سم: نفس الترابيزة أسود لامع، (size to follow)."
+  },
+  {
+   "code": "DCH-CON-FUT-048",
+   "type": "dining_chair",
+   "section": "furniture",
+   "form_family": "FUT",
+   "name_en": "Cone leg dining chair",
+   "name_ar": "كرسي سفرة برجل مخروط",
+   "source": {
+    "kind": "procedural",
+    "builder": "fut_b61.dining_chair_cone_leg",
+    "params": {}
+   },
+   "slots": {
+    "shell": [
+     "MAT-PNT-GWH-001",
+     "MAT-PNT-GBK-001",
+     "MAT-SLD-WHT-001"
+    ],
+    "fabric": [
+     "MAT-LEA-WHT-029",
+     "MAT-BCL-GRY-001",
+     "MAT-FAB-FOG-066",
+     "MAT-LEA-BLK-029",
+     "MAT-FAB-GRY-084"
+    ]
+   },
+   "default_materials": {
+    "shell": "MAT-PNT-GWH-001",
+    "fabric": "MAT-LEA-WHT-029"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "dining",
+    "home_office"
+   ],
+   "seats": 1,
+   "seat_height": 0.46,
+   "clearance": {
+    "front": 0.3,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "mid",
+   "price_sar": 1550,
+   "price_est": true,
+   "spec_en": "Dining chair: a white leather seat and back pad on a gloss shell carried by one central tapered cone leg, (size to follow).",
+   "spec_ar": "كرسي سفرة: قعدة وضهر جلد أبيض على جسم لامع شايله رجل مخروط واحدة في النص، (size to follow)."
+  },
+  {
+   "code": "DCH-CON-FUT-049",
+   "type": "dining_chair",
+   "section": "furniture",
+   "form_family": "FUT",
+   "name_en": "Cone leg dining chair, black",
+   "name_ar": "كرسي سفرة رجل مخروط، أسود",
+   "source": {
+    "kind": "procedural",
+    "builder": "fut_b61.dining_chair_cone_leg",
+    "params": {}
+   },
+   "slots": {
+    "shell": [
+     "MAT-PNT-GBK-001",
+     "MAT-PNT-GWH-001",
+     "MAT-SLD-WHT-001"
+    ],
+    "fabric": [
+     "MAT-LEA-BLK-029",
+     "MAT-LEA-WHT-029",
+     "MAT-BCL-GRY-001",
+     "MAT-FAB-FOG-066",
+     "MAT-FAB-GRY-084"
+    ]
+   },
+   "default_materials": {
+    "shell": "MAT-PNT-GBK-001",
+    "fabric": "MAT-LEA-BLK-029"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "dining"
+   ],
+   "seats": 1,
+   "seat_height": 0.46,
+   "clearance": {
+    "front": 0.3,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "mid",
+   "price_sar": 1550,
+   "price_est": true,
+   "spec_en": "Dining chair: the cone leg chair in black gloss with black leather, (size to follow).",
+   "spec_ar": "كرسي سفرة: نفس الكرسي أسود لامع بجلد أسود، (size to follow)."
+  },
+  {
+   "code": "BED-MNS-FUT-180",
+   "type": "bed",
+   "section": "furniture",
+   "form_family": "FUT",
+   "name_en": "Floating monolith bed with light seam headboard",
+   "name_ar": "سرير مونوليث طاير بضهر خط نور",
+   "source": {
+    "kind": "procedural",
+    "builder": "fut_b61.bed_monolith_seam",
+    "params": {}
+   },
+   "slots": {
+    "shell": [
+     "MAT-PNT-GWH-001",
+     "MAT-PNT-GBK-001",
+     "MAT-SLD-WHT-001"
+    ],
+    "light": [
+     "MAT-GLS-OPL-001"
+    ],
+    "base": [
+     "MAT-MET-BLK-046",
+     "MAT-MET-CHR-001"
+    ],
+    "bedding": [
+     "MAT-FAB-WHT-066",
+     "MAT-FAB-FOG-066",
+     "MAT-FAB-STN-066"
+    ],
+    "cushion": [
+     "MAT-FAB-FOG-066",
+     "MAT-BCL-GRY-001",
+     "MAT-LEA-WHT-029"
+    ]
+   },
+   "default_materials": {
+    "shell": "MAT-PNT-GWH-001",
+    "light": "MAT-GLS-OPL-001",
+    "base": "MAT-MET-BLK-046",
+    "bedding": "MAT-FAB-WHT-066",
+    "cushion": "MAT-FAB-FOG-066"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "master_bedroom"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.6,
+    "back": 0.0,
+    "left": 0.6,
+    "right": 0.6
+   },
+   "price_tier": "luxury",
+   "price_sar": 14800,
+   "price_est": true,
+   "spec_en": "Bed: a solid gloss monolith base floating on a glowing plinth, with a tall monolith headboard split by a glowing horizontal seam, (size to follow).",
+   "spec_ar": "سرير: قاعدة مونوليث لامعة كأنها طايرة فوق قاعدة منورة، بضهر مونوليث عالي مقسوم بخط نور أفقي، (size to follow)."
+  },
+  {
+   "code": "BED-MNS-FUT-160",
+   "type": "bed",
+   "section": "furniture",
+   "form_family": "FUT",
+   "name_en": "Floating monolith bed, queen, black",
+   "name_ar": "سرير مونوليث كوين، أسود",
+   "source": {
+    "kind": "procedural",
+    "builder": "fut_b61.bed_monolith_seam",
+    "params": {
+     "mw": 1.6
+    }
+   },
+   "slots": {
+    "shell": [
+     "MAT-PNT-GBK-001",
+     "MAT-PNT-GWH-001",
+     "MAT-SLD-WHT-001"
+    ],
+    "light": [
+     "MAT-GLS-OPL-001"
+    ],
+    "base": [
+     "MAT-MET-BLK-046",
+     "MAT-MET-CHR-001"
+    ],
+    "bedding": [
+     "MAT-FAB-WHT-066",
+     "MAT-FAB-FOG-066",
+     "MAT-FAB-STN-066"
+    ],
+    "cushion": [
+     "MAT-FAB-FOG-066",
+     "MAT-BCL-GRY-001",
+     "MAT-LEA-WHT-029"
+    ]
+   },
+   "default_materials": {
+    "shell": "MAT-PNT-GBK-001",
+    "light": "MAT-GLS-OPL-001",
+    "base": "MAT-MET-BLK-046",
+    "bedding": "MAT-FAB-WHT-066",
+    "cushion": "MAT-FAB-FOG-066"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "master_bedroom"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.6,
+    "back": 0.0,
+    "left": 0.6,
+    "right": 0.6
+   },
+   "price_tier": "luxury",
+   "price_sar": 13400,
+   "price_est": true,
+   "spec_en": "Bed 160: the monolith bed in black gloss, (size to follow).",
+   "spec_ar": "سرير 160: نفس السرير أسود لامع، (size to follow)."
+  },
+  {
+   "code": "NST-MNS-FUT-048",
+   "type": "nightstand",
+   "section": "furniture",
+   "form_family": "FUT",
+   "name_en": "Monolith seam bedside table",
+   "name_ar": "كومودينو مونوليث بخط نور",
+   "source": {
+    "kind": "procedural",
+    "builder": "fut_b61.nightstand_monolith",
+    "params": {}
+   },
+   "slots": {
+    "shell": [
+     "MAT-PNT-GWH-001",
+     "MAT-PNT-GBK-001",
+     "MAT-SLD-WHT-001"
+    ],
+    "light": [
+     "MAT-GLS-OPL-001"
+    ]
+   },
+   "default_materials": {
+    "shell": "MAT-PNT-GWH-001",
+    "light": "MAT-GLS-OPL-001"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "master_bedroom",
+    "children_bedroom"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.2,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "mid",
+   "price_sar": 1450,
+   "price_est": true,
+   "spec_en": "Bedside table: a gloss monolith cube split by a glowing seam into a push-open drawer and a base, (size to follow).",
+   "spec_ar": "كومودينو: مكعب مونوليث لامع مقسوم بخط نور لدرج بالضغط وقاعدة، (size to follow)."
+  },
+  {
+   "code": "NST-MNS-FUT-040",
+   "type": "nightstand",
+   "section": "furniture",
+   "form_family": "FUT",
+   "name_en": "Small monolith bedside table, black",
+   "name_ar": "كومودينو مونوليث صغير، أسود",
+   "source": {
+    "kind": "procedural",
+    "builder": "fut_b61.nightstand_monolith",
+    "params": {
+     "W": 0.4,
+     "D": 0.36,
+     "H": 0.46
+    }
+   },
+   "slots": {
+    "shell": [
+     "MAT-PNT-GBK-001",
+     "MAT-PNT-GWH-001",
+     "MAT-SLD-WHT-001"
+    ],
+    "light": [
+     "MAT-GLS-OPL-001"
+    ]
+   },
+   "default_materials": {
+    "shell": "MAT-PNT-GBK-001",
+    "light": "MAT-GLS-OPL-001"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "master_bedroom"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.2,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "mid",
+   "price_sar": 1300,
+   "price_est": true,
+   "spec_en": "Bedside table 40 cm: the monolith nightstand in black gloss, (size to follow).",
+   "spec_ar": "كومودينو 40 سم: نفس الكومودينو أسود لامع، (size to follow)."
+  },
+  {
+   "code": "DRS-SEM-FUT-140",
+   "type": "dresser",
+   "section": "furniture",
+   "form_family": "FUT",
+   "name_en": "Light seam dresser",
+   "name_ar": "تسريحة أدراج بخطوط نور",
+   "source": {
+    "kind": "procedural",
+    "builder": "fut_b61.dresser_seam_drawers",
+    "params": {}
+   },
+   "slots": {
+    "shell": [
+     "MAT-PNT-GWH-001",
+     "MAT-PNT-GBK-001",
+     "MAT-SLD-WHT-001"
+    ],
+    "light": [
+     "MAT-GLS-OPL-001"
+    ],
+    "base": [
+     "MAT-MET-BLK-046",
+     "MAT-MET-CHR-001"
+    ]
+   },
+   "default_materials": {
+    "shell": "MAT-PNT-GWH-001",
+    "light": "MAT-GLS-OPL-001",
+    "base": "MAT-MET-BLK-046"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "master_bedroom"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.6,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "premium",
+   "price_sar": 6800,
+   "price_est": true,
+   "spec_en": "Dresser: a gloss monolith chest whose push-open drawers are separated by glowing LED seams in place of handles, on a recessed plinth, (size to follow).",
+   "spec_ar": "تسريحة: صندوق مونوليث لامع أدراجه بالضغط مفصولة بخطوط LED منورة بدل المقابض، على قاعدة داخلة، (size to follow)."
+  },
+  {
+   "code": "DRS-SEM-FUT-100",
+   "type": "dresser",
+   "section": "furniture",
+   "form_family": "FUT",
+   "name_en": "Tall light seam chest, black",
+   "name_ar": "صندوق أدراج بخطوط نور عالي، أسود",
+   "source": {
+    "kind": "procedural",
+    "builder": "fut_b61.dresser_seam_drawers",
+    "params": {
+     "W": 1.0,
+     "H": 1.12,
+     "n": 4
+    }
+   },
+   "slots": {
+    "shell": [
+     "MAT-PNT-GBK-001",
+     "MAT-PNT-GWH-001",
+     "MAT-SLD-WHT-001"
+    ],
+    "light": [
+     "MAT-GLS-OPL-001"
+    ],
+    "base": [
+     "MAT-MET-BLK-046",
+     "MAT-MET-CHR-001"
+    ]
+   },
+   "default_materials": {
+    "shell": "MAT-PNT-GBK-001",
+    "light": "MAT-GLS-OPL-001",
+    "base": "MAT-MET-BLK-046"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "master_bedroom",
+    "children_bedroom"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.6,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "premium",
+   "price_sar": 6100,
+   "price_est": true,
+   "spec_en": "Chest 100 cm, four drawers: the seam dresser taller and narrower in black gloss, (size to follow).",
+   "spec_ar": "صندوق 100 سم بـ4 أدراج: نفس التسريحة أعلى وأضيق أسود لامع، (size to follow)."
+  },
+  {
+   "code": "WRD-SMV-FUT-180",
+   "type": "wardrobe",
+   "section": "furniture",
+   "form_family": "FUT",
+   "name_en": "Light seam handleless wardrobe",
+   "name_ar": "دولاب من غير مقابض بخطوط نور",
+   "source": {
+    "kind": "procedural",
+    "builder": "fut_b61.wardrobe_seam_vertical",
+    "params": {}
+   },
+   "slots": {
+    "shell": [
+     "MAT-PNT-GWH-001",
+     "MAT-PNT-GBK-001",
+     "MAT-SLD-WHT-001"
+    ],
+    "door": [
+     "MAT-PNT-GWH-001",
+     "MAT-PNT-GBK-001",
+     "MAT-SLD-WHT-001"
+    ],
+    "light": [
+     "MAT-GLS-OPL-001"
+    ],
+    "base": [
+     "MAT-MET-BLK-046",
+     "MAT-MET-CHR-001"
+    ]
+   },
+   "default_materials": {
+    "shell": "MAT-PNT-GWH-001",
+    "door": "MAT-PNT-GWH-001",
+    "light": "MAT-GLS-OPL-001",
+    "base": "MAT-MET-BLK-046"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "master_bedroom",
+    "entrance"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.9,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "luxury",
+   "price_sar": 13200,
+   "price_est": true,
+   "spec_en": "Wardrobe: tall gloss push-open doors separated by vertical glowing LED seams in place of handles, on a recessed plinth, (size to follow).",
+   "spec_ar": "دولاب: ضلف لامعة عالية بالضغط مفصولة بخطوط LED رأسية منورة بدل المقابض، على قاعدة داخلة، (size to follow)."
+  },
+  {
+   "code": "WRD-SMV-FUT-240",
+   "type": "wardrobe",
+   "section": "furniture",
+   "form_family": "FUT",
+   "name_en": "Wide light seam wardrobe, black",
+   "name_ar": "دولاب خطوط نور عريض، أسود",
+   "source": {
+    "kind": "procedural",
+    "builder": "fut_b61.wardrobe_seam_vertical",
+    "params": {
+     "W": 2.4,
+     "n": 4
+    }
+   },
+   "slots": {
+    "shell": [
+     "MAT-PNT-GBK-001",
+     "MAT-PNT-GWH-001",
+     "MAT-SLD-WHT-001"
+    ],
+    "door": [
+     "MAT-PNT-GBK-001",
+     "MAT-PNT-GWH-001",
+     "MAT-SLD-WHT-001"
+    ],
+    "light": [
+     "MAT-GLS-OPL-001"
+    ],
+    "base": [
+     "MAT-MET-BLK-046",
+     "MAT-MET-CHR-001"
+    ]
+   },
+   "default_materials": {
+    "shell": "MAT-PNT-GBK-001",
+    "door": "MAT-PNT-GBK-001",
+    "light": "MAT-GLS-OPL-001",
+    "base": "MAT-MET-BLK-046"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "master_bedroom"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.9,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "luxury",
+   "price_sar": 16800,
+   "price_est": true,
+   "spec_en": "Wardrobe 240 cm, four doors: the seam wardrobe in black gloss, (size to follow).",
+   "spec_ar": "دولاب 240 سم بـ4 ضلف: نفس الدولاب أسود لامع، (size to follow)."
+  },
+  {
+   "code": "PND-CNG-FUT-036",
+   "type": "pendant",
+   "section": "lighting",
+   "form_family": "FUT",
+   "name_en": "Slim cone pendant with opal disc",
+   "name_ar": "نجفة مخروط رفيع بقرص أوبال",
+   "source": {
+    "kind": "procedural",
+    "builder": "fut_b61.pendant_cone_glow",
+    "params": {}
+   },
+   "slots": {
+    "shell": [
+     "MAT-PNT-GWH-001",
+     "MAT-PNT-GBK-001",
+     "MAT-SLD-WHT-001"
+    ],
+    "glass": [
+     "MAT-GLS-OPL-001"
+    ],
+    "metal": [
+     "MAT-MET-CHR-001",
+     "MAT-MET-BLK-046"
+    ]
+   },
+   "default_materials": {
+    "shell": "MAT-PNT-GWH-001",
+    "glass": "MAT-GLS-OPL-001",
+    "metal": "MAT-MET-CHR-001"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "dining",
+    "living",
+    "master_bedroom",
+    "majlis"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.0,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "mid",
+   "price_sar": 1500,
+   "price_est": true,
+   "spec_en": "Pendant: a slim gloss cone shade with an opal disc glowing in its open base, on one cable, (size to follow).",
+   "spec_ar": "نجفة: غطا مخروط لامع رفيع بقرص أوبال منور في قاعدته المفتوحة، بكابل واحد، (size to follow)."
+  },
+  {
+   "code": "PND-CNG-FUT-024",
+   "type": "pendant",
+   "section": "lighting",
+   "form_family": "FUT",
+   "name_en": "Small cone pendant, black",
+   "name_ar": "نجفة مخروط صغيرة، أسود",
+   "source": {
+    "kind": "procedural",
+    "builder": "fut_b61.pendant_cone_glow",
+    "params": {
+     "Dm": 0.24
+    }
+   },
+   "slots": {
+    "shell": [
+     "MAT-PNT-GBK-001",
+     "MAT-PNT-GWH-001",
+     "MAT-SLD-WHT-001"
+    ],
+    "glass": [
+     "MAT-GLS-OPL-001"
+    ],
+    "metal": [
+     "MAT-MET-BLK-046",
+     "MAT-MET-CHR-001"
+    ]
+   },
+   "default_materials": {
+    "shell": "MAT-PNT-GBK-001",
+    "glass": "MAT-GLS-OPL-001",
+    "metal": "MAT-MET-BLK-046"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "dining",
+    "entrance",
+    "master_bedroom"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.0,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "mid",
+   "price_sar": 1100,
+   "price_est": true,
+   "spec_en": "Pendant 24 cm: the cone pendant in black gloss, for hanging in rows, (size to follow).",
+   "spec_ar": "نجفة 24 سم: نفس النجفة أسود لامع، للتعليق في صفوف، (size to follow)."
+  },
+  {
+   "code": "FLP-MNS-FUT-150",
+   "type": "floor_lamp",
+   "section": "lighting",
+   "form_family": "FUT",
+   "name_en": "Monolith column floor lamp with light seams",
+   "name_ar": "لمبة أرضية عمود مونوليث بخطوط نور",
+   "source": {
+    "kind": "procedural",
+    "builder": "fut_b61.floor_lamp_monolith_seam",
+    "params": {}
+   },
+   "slots": {
+    "shell": [
+     "MAT-PNT-GWH-001",
+     "MAT-PNT-GBK-001",
+     "MAT-SLD-WHT-001"
+    ],
+    "light": [
+     "MAT-GLS-OPL-001"
+    ]
+   },
+   "default_materials": {
+    "shell": "MAT-PNT-GWH-001",
+    "light": "MAT-GLS-OPL-001"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "living",
+    "master_bedroom",
+    "entrance"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.1,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "mid",
+   "price_sar": 2400,
+   "price_est": true,
+   "spec_en": "Floor lamp: a slender gloss monolith column split by three glowing horizontal light seams along its height, (size to follow).",
+   "spec_ar": "لمبة أرضية: عمود مونوليث لامع رفيع مقسوم بـ3 خطوط نور أفقية على طوله، (size to follow)."
+  },
+  {
+   "code": "FLP-MNS-FUT-120",
+   "type": "floor_lamp",
+   "section": "lighting",
+   "form_family": "FUT",
+   "name_en": "Short monolith column lamp, black",
+   "name_ar": "لمبة عمود مونوليث قصيرة، أسود",
+   "source": {
+    "kind": "procedural",
+    "builder": "fut_b61.floor_lamp_monolith_seam",
+    "params": {
+     "H": 1.2,
+     "W": 0.18
+    }
+   },
+   "slots": {
+    "shell": [
+     "MAT-PNT-GBK-001",
+     "MAT-PNT-GWH-001",
+     "MAT-SLD-WHT-001"
+    ],
+    "light": [
+     "MAT-GLS-OPL-001"
+    ]
+   },
+   "default_materials": {
+    "shell": "MAT-PNT-GBK-001",
+    "light": "MAT-GLS-OPL-001"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "master_bedroom",
+    "living",
+    "majlis"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.1,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "mid",
+   "price_sar": 2000,
+   "price_est": true,
+   "spec_en": "Floor lamp 120 cm: the monolith column in black gloss, (size to follow).",
+   "spec_ar": "لمبة أرضية 120 سم: نفس العمود أسود لامع، (size to follow)."
+  },
+  {
+   "code": "TLP-CON-FUT-044",
+   "type": "table_lamp",
+   "section": "lighting",
+   "form_family": "FUT",
+   "name_en": "Point to point cone table lamp",
+   "name_ar": "أباجورة مخروطين سن في سن",
+   "source": {
+    "kind": "procedural",
+    "builder": "fut_b61.table_lamp_cone_tapered",
+    "params": {}
+   },
+   "slots": {
+    "glass": [
+     "MAT-GLS-OPL-001"
+    ],
+    "shell": [
+     "MAT-PNT-GWH-001",
+     "MAT-PNT-GBK-001",
+     "MAT-SLD-WHT-001"
+    ]
+   },
+   "default_materials": {
+    "glass": "MAT-GLS-OPL-001",
+    "shell": "MAT-PNT-GWH-001"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "master_bedroom",
+    "living",
+    "home_office"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.1,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "mid",
+   "price_sar": 780,
+   "price_est": true,
+   "spec_en": "Table lamp: an inverted opal cone glowing on a slim gloss tapered cone base, point to point, (size to follow).",
+   "spec_ar": "أباجورة: مخروط أوبال مقلوب منور على قاعدة مخروط لامعة رفيعة، سن في سن، (size to follow)."
+  },
+  {
+   "code": "WSC-SMB-FUT-060",
+   "type": "wall_light",
+   "section": "lighting",
+   "form_family": "FUT",
+   "name_en": "Light seam wall bar",
+   "name_ar": "أبليك بار بخط نور",
+   "source": {
+    "kind": "procedural",
+    "builder": "fut_b61.wall_light_seam_bar",
+    "params": {}
+   },
+   "slots": {
+    "shell": [
+     "MAT-PNT-GWH-001",
+     "MAT-PNT-GBK-001",
+     "MAT-SLD-WHT-001"
+    ],
+    "light": [
+     "MAT-GLS-OPL-001"
+    ]
+   },
+   "default_materials": {
+    "shell": "MAT-PNT-GWH-001",
+    "light": "MAT-GLS-OPL-001"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "master_bedroom",
+    "entrance",
+    "bathroom",
+    "living"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.1,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "mid",
+   "price_sar": 720,
+   "price_est": true,
+   "spec_en": "Wall light: a gloss bar split by a glowing horizontal seam along its length, (size to follow).",
+   "spec_ar": "أبليك: بار لامع مقسوم بخط نور أفقي على طوله، (size to follow)."
+  },
+  {
+   "code": "WSC-SMB-FUT-100",
+   "type": "wall_light",
+   "section": "lighting",
+   "form_family": "FUT",
+   "name_en": "Long light seam wall bar, black",
+   "name_ar": "أبليك بار طويل بخط نور، أسود",
+   "source": {
+    "kind": "procedural",
+    "builder": "fut_b61.wall_light_seam_bar",
+    "params": {
+     "W": 1.0
+    }
+   },
+   "slots": {
+    "shell": [
+     "MAT-PNT-GBK-001",
+     "MAT-PNT-GWH-001",
+     "MAT-SLD-WHT-001"
+    ],
+    "light": [
+     "MAT-GLS-OPL-001"
+    ]
+   },
+   "default_materials": {
+    "shell": "MAT-PNT-GBK-001",
+    "light": "MAT-GLS-OPL-001"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "bathroom",
+    "master_bedroom",
+    "living"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.1,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "mid",
+   "price_sar": 980,
+   "price_est": true,
+   "spec_en": "Wall light 100 cm: the seam bar in black gloss, for over a mirror or a bed, (size to follow).",
+   "spec_ar": "أبليك 100 سم: نفس البار أسود لامع، فوق مراية أو سرير، (size to follow)."
+  },
+  {
+   "code": "VAN-MNS-FUT-120",
+   "type": "vanity",
+   "section": "furniture",
+   "form_family": "FUT",
+   "name_en": "Monolith vanity with light seam",
+   "name_ar": "وحدة حوض مونوليث بخط نور",
+   "source": {
+    "kind": "procedural",
+    "builder": "fut_b61.vanity_monolith_seam",
+    "params": {}
+   },
+   "slots": {
+    "shell": [
+     "MAT-PNT-GWH-001",
+     "MAT-PNT-GBK-001",
+     "MAT-SLD-WHT-001"
+    ],
+    "light": [
+     "MAT-GLS-OPL-001"
+    ],
+    "ceramic": [
+     "MAT-CER-WHT-001",
+     "MAT-PNT-GBK-001"
+    ]
+   },
+   "default_materials": {
+    "shell": "MAT-PNT-GWH-001",
+    "light": "MAT-GLS-OPL-001",
+    "ceramic": "MAT-CER-WHT-001"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "bathroom"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.7,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "premium",
+   "price_sar": 6600,
+   "price_est": true,
+   "spec_en": "Wall-hung vanity: a gloss monolith cabinet with a glowing seam under a gloss ceramic top with an integrated basin; fix at about 40 cm above the floor, (size to follow).",
+   "spec_ar": "وحدة حوض معلقة: دولاب مونوليث لامع بخط نور تحت سطح سيراميك لامع بحوض مدمج؛ يتركب على ارتفاع حوالي 40 سم، (size to follow)."
+  },
+  {
+   "code": "VAN-MNS-FUT-080",
+   "type": "vanity",
+   "section": "furniture",
+   "form_family": "FUT",
+   "name_en": "Compact monolith vanity, black",
+   "name_ar": "وحدة حوض مونوليث صغيرة، أسود",
+   "source": {
+    "kind": "procedural",
+    "builder": "fut_b61.vanity_monolith_seam",
+    "params": {
+     "W": 0.8,
+     "D": 0.46
+    }
+   },
+   "slots": {
+    "shell": [
+     "MAT-PNT-GBK-001",
+     "MAT-PNT-GWH-001",
+     "MAT-SLD-WHT-001"
+    ],
+    "light": [
+     "MAT-GLS-OPL-001"
+    ],
+    "ceramic": [
+     "MAT-CER-WHT-001",
+     "MAT-PNT-GBK-001"
+    ]
+   },
+   "default_materials": {
+    "shell": "MAT-PNT-GBK-001",
+    "light": "MAT-GLS-OPL-001",
+    "ceramic": "MAT-CER-WHT-001"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "bathroom"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.7,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "premium",
+   "price_sar": 5300,
+   "price_est": true,
+   "spec_en": "Wall-hung vanity 80 cm: the monolith vanity in black gloss with a white top, (size to follow).",
+   "spec_ar": "وحدة حوض معلقة 80 سم: نفس الوحدة أسود لامع بسطح أبيض، (size to follow)."
+  },
+  {
+   "code": "VAS-CNP-FUT-042",
+   "type": "vase",
+   "section": "decor",
+   "form_family": "FUT",
+   "name_en": "Cone vase pair",
+   "name_ar": "زوج فازات مخروط",
+   "source": {
+    "kind": "procedural",
+    "builder": "fut_b61.vase_cone_pair",
+    "params": {}
+   },
+   "slots": {
+    "ceramic": [
+     "MAT-CER-WHT-001",
+     "MAT-PNT-GBK-001"
+    ]
+   },
+   "default_materials": {
+    "ceramic": "MAT-CER-WHT-001"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "living",
+    "entrance",
+    "dining"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.1,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "budget",
+   "price_sar": 560,
+   "price_est": true,
+   "spec_en": "Vases: a tall gloss ceramic cone vase and a shorter inverted cone vase as a pair, (size to follow).",
+   "spec_ar": "فازات: فازة مخروط سيراميك لامع عالية وفازة مخروط مقلوب أقصر كزوج، (size to follow)."
+  },
+  {
+   "code": "SCU-MNS-FUT-046",
+   "type": "sculpture",
+   "section": "decor",
+   "form_family": "FUT",
+   "name_en": "Light seam obelisk sculpture",
+   "name_ar": "تمثال مسلة بخطوط نور",
+   "source": {
+    "kind": "procedural",
+    "builder": "fut_b61.sculpture_seam_monolith",
+    "params": {}
+   },
+   "slots": {
+    "shell": [
+     "MAT-PNT-GWH-001",
+     "MAT-PNT-GBK-001",
+     "MAT-SLD-WHT-001"
+    ],
+    "light": [
+     "MAT-GLS-OPL-001"
+    ]
+   },
+   "default_materials": {
+    "shell": "MAT-PNT-GWH-001",
+    "light": "MAT-GLS-OPL-001"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "living",
+    "home_office",
+    "entrance"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.0,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "mid",
+   "price_sar": 900,
+   "price_est": true,
+   "spec_en": "Sculpture: a small gloss obelisk split horizontally by two glowing light seams, (size to follow).",
+   "spec_ar": "تمثال: مسلة لامعة صغيرة مقسومة بخطين نور أفقيين، (size to follow)."
+  },
+  {
+   "code": "RUG-SML-FUT-200",
+   "type": "rug",
+   "section": "textiles",
+   "form_family": "FUT",
+   "name_en": "Seam line rug",
+   "name_ar": "سجادة خطوط رفيعة",
+   "source": {
+    "kind": "procedural",
+    "builder": "fut_b61.rug_seam_lines",
+    "params": {}
+   },
+   "slots": {
+    "fabric": [
+     "MAT-FAB-CHR-066",
+     "MAT-FAB-FOG-066",
+     "MAT-FAB-WHT-066"
+    ],
+    "accent": [
+     "MAT-FAB-WHT-066",
+     "MAT-FAB-CHR-066",
+     "MAT-FAB-FOG-066"
+    ]
+   },
+   "default_materials": {
+    "fabric": "MAT-FAB-CHR-066",
+    "accent": "MAT-FAB-WHT-066"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "living",
+    "home_office",
+    "master_bedroom"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.0,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "mid",
+   "price_sar": 2100,
+   "price_est": true,
+   "spec_en": "Rug 200 x 140 cm: a rounded field crossed by fine straight lines in a second tone, (size to follow).",
+   "spec_ar": "سجادة 200 × 140 سم: أرضية مدورة الأركان بتقطعها خطوط رفيعة مستقيمة بلون تاني، (size to follow)."
+  }
+ ]
+}
