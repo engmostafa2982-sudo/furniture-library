@@ -1,0 +1,51 @@
+{
+ "code": "FLS-MAJ-CRV-240",
+ "dims_m": [
+  2.412,
+  0.762,
+  0.733
+ ],
+ "seat_height_m": 0.2,
+ "slots": [
+  "fabric",
+  "cushion"
+ ],
+ "full_tris": 31608,
+ "web_tris": 31608,
+ "web_bytes": 960492,
+ "web_tex_px": 1024,
+ "web_draco": true,
+ "textures": [
+  "FLS-MAJ-CRV-240_Fabric066Sand_Color_2k.jpg",
+  "FLS-MAJ-CRV-240_Fabric066Sand_NormalGL_2k.jpg",
+  "FLS-MAJ-CRV-240_Fabric066Sand_Roughness_2k.jpg",
+  "FLS-MAJ-CRV-240_Fabric084Taupe_Color_2k.jpg",
+  "FLS-MAJ-CRV-240_Fabric084Taupe_NormalGL_2k.jpg",
+  "FLS-MAJ-CRV-240_Fabric084Taupe_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/contemp_b42.py, majlis_floor_seat)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/FLS/FLS-MAJ-CRV-240/FLS-MAJ-CRV-240.blend",
+  "glb": "library/furniture/FLS/FLS-MAJ-CRV-240/FLS-MAJ-CRV-240.glb",
+  "web_glb": "library/furniture/FLS/FLS-MAJ-CRV-240/FLS-MAJ-CRV-240_web.glb",
+  "plan_svg": "library/furniture/FLS/FLS-MAJ-CRV-240/FLS-MAJ-CRV-240_plan.svg",
+  "ifc": "library/furniture/FLS/FLS-MAJ-CRV-240/FLS-MAJ-CRV-240.ifc",
+  "thumb": "library/furniture/FLS/FLS-MAJ-CRV-240/FLS-MAJ-CRV-240_thumb.png",
+  "textures": "library/furniture/FLS/FLS-MAJ-CRV-240/textures/"
+ },
+ "build_log": [
+  "   0.6s geometry ok dims=[2.412, 0.762, 0.733] faces=16452 slots=['fabric', 'cushion']",
+  "   0.6s seat height 0.2",
+  "   3.8s blend + full glb ok, textures=6",
+  "  36.3s plan svg ok",
+  "  37.4s ifc ok",
+  " 564.3s thumbnail ok",
+  " 573.7s web glb 0.96 MB, tex 1024px q80, tris 31608, draco=True"
+ ]
+}

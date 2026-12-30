@@ -1,0 +1,51 @@
+{
+ "code": "KCH-RND-CRV-040",
+ "dims_m": [
+  0.4,
+  0.4,
+  0.66
+ ],
+ "seat_height_m": 0.36,
+ "slots": [
+  "wood",
+  "seat"
+ ],
+ "full_tris": 2112,
+ "web_tris": 2112,
+ "web_bytes": 518312,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "KCH-RND-CRV-040_PaintSage001_Color_2k.jpg",
+  "KCH-RND-CRV-040_PaintSage001_NormalGL_2k.jpg",
+  "KCH-RND-CRV-040_PaintSage001_Roughness_2k.jpg",
+  "KCH-RND-CRV-040_Wood068Oak_Color_2k.jpg",
+  "KCH-RND-CRV-040_Wood068Oak_NormalGL_2k.jpg",
+  "KCH-RND-CRV-040_Wood068Oak_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/contemp_b42.py, kids_chair_rounded)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/KCH/KCH-RND-CRV-040/KCH-RND-CRV-040.blend",
+  "glb": "library/furniture/KCH/KCH-RND-CRV-040/KCH-RND-CRV-040.glb",
+  "web_glb": "library/furniture/KCH/KCH-RND-CRV-040/KCH-RND-CRV-040_web.glb",
+  "plan_svg": "library/furniture/KCH/KCH-RND-CRV-040/KCH-RND-CRV-040_plan.svg",
+  "ifc": "library/furniture/KCH/KCH-RND-CRV-040/KCH-RND-CRV-040.ifc",
+  "thumb": "library/furniture/KCH/KCH-RND-CRV-040/KCH-RND-CRV-040_thumb.png",
+  "textures": "library/furniture/KCH/KCH-RND-CRV-040/textures/"
+ },
+ "build_log": [
+  "   0.2s geometry ok dims=[0.4, 0.4, 0.66] faces=1044 slots=['wood', 'seat']",
+  "   0.2s seat height 0.36",
+  "   2.7s blend + full glb ok, textures=6",
+  "   6.0s plan svg ok",
+  "   6.2s ifc ok",
+  " 356.2s thumbnail ok",
+  " 359.2s web glb 0.52 MB, tex 1024px q82, tris 2112, draco=False"
+ ]
+}

@@ -6920,6 +6920,78 @@
    "rules": [
     "majlis-storage"
    ]
+  },
+  "WSC-PIL-CRV-036": {
+   "add": [
+    "majlis",
+    "dining",
+    "home_office"
+   ],
+   "rules": [
+    "majlis-light",
+    "dining-light",
+    "office-light"
+   ]
+  },
+  "WSC-PIL-CRV-028": {
+   "add": [
+    "home_office"
+   ],
+   "rules": [
+    "office-light"
+   ]
+  },
+  "PND-DMO-CRV-050": {
+   "add": [
+    "majlis",
+    "entrance",
+    "master_bedroom",
+    "home_office"
+   ],
+   "rules": [
+    "majlis-light",
+    "entrance-light",
+    "bedroom-light",
+    "office-light"
+   ]
+  },
+  "PND-DMO-CRV-070": {
+   "add": [
+    "living",
+    "entrance",
+    "master_bedroom",
+    "home_office"
+   ],
+   "rules": [
+    "living-from-majlis",
+    "entrance-light",
+    "bedroom-light",
+    "office-light"
+   ]
+  },
+  "VAS-PBL-CRV-020": {
+   "add": [
+    "majlis",
+    "dining",
+    "home_office"
+   ],
+   "rules": [
+    "majlis-decor",
+    "dining-decor",
+    "office-walls"
+   ]
+  },
+  "VAS-PBL-CRV-015": {
+   "add": [
+    "entrance",
+    "master_bedroom",
+    "home_office"
+   ],
+   "rules": [
+    "entrance-pieces",
+    "bedroom-walls",
+    "office-walls"
+   ]
   }
  }
 }

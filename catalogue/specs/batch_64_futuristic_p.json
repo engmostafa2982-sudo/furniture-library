@@ -1,0 +1,2144 @@
+{
+ "batch": "64-futuristic-p",
+ "items": [
+  {
+   "code": "SOF-VSR-FUT-230",
+   "type": "sofa",
+   "section": "furniture",
+   "form_family": "FUT",
+   "name_en": "Visor slot shell sofa",
+   "name_ar": "كنبة صدفة بشق نور",
+   "source": {
+    "kind": "procedural",
+    "builder": "fut_b64.sofa_visor_back",
+    "params": {}
+   },
+   "slots": {
+    "shell": [
+     "MAT-PNT-GWH-001",
+     "MAT-PNT-GBK-001",
+     "MAT-SLD-WHT-001"
+    ],
+    "light": [
+     "MAT-GLS-OPL-001"
+    ],
+    "fabric": [
+     "MAT-LEA-WHT-029",
+     "MAT-BCL-GRY-001",
+     "MAT-FAB-FOG-066",
+     "MAT-LEA-BLK-029",
+     "MAT-FAB-GRY-084"
+    ],
+    "base": [
+     "MAT-MET-BLK-046",
+     "MAT-MET-CHR-001"
+    ]
+   },
+   "default_materials": {
+    "shell": "MAT-PNT-GWH-001",
+    "light": "MAT-GLS-OPL-001",
+    "fabric": "MAT-LEA-WHT-029",
+    "base": "MAT-MET-BLK-046"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "living",
+    "home_office"
+   ],
+   "seats": 3,
+   "seat_height": 0.42,
+   "clearance": {
+    "front": 0.9,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "luxury",
+   "price_sar": 12600,
+   "price_est": true,
+   "spec_en": "Sofa: a gloss shell wrapping the back and arms with a glowing visor slot along the back, white leather seat and back cushions inside, on a recessed plinth, (size to follow).",
+   "spec_ar": "كنبة: صدفة لامعة لافة على الضهر والمساند بشق نور على طول الضهر، بمخدات قعدة وضهر جلد أبيض جوه، على قاعدة داخلة، (size to follow)."
+  },
+  {
+   "code": "SOF-VSR-FUT-290",
+   "type": "sofa",
+   "section": "furniture",
+   "form_family": "FUT",
+   "name_en": "Long visor slot sofa, black",
+   "name_ar": "كنبة شق نور طويلة، أسود",
+   "source": {
+    "kind": "procedural",
+    "builder": "fut_b64.sofa_visor_back",
+    "params": {
+     "W": 2.9
+    }
+   },
+   "slots": {
+    "shell": [
+     "MAT-PNT-GBK-001",
+     "MAT-PNT-GWH-001",
+     "MAT-SLD-WHT-001"
+    ],
+    "light": [
+     "MAT-GLS-OPL-001"
+    ],
+    "fabric": [
+     "MAT-LEA-BLK-029",
+     "MAT-LEA-WHT-029",
+     "MAT-BCL-GRY-001",
+     "MAT-FAB-FOG-066",
+     "MAT-FAB-GRY-084"
+    ],
+    "base": [
+     "MAT-MET-BLK-046",
+     "MAT-MET-CHR-001"
+    ]
+   },
+   "default_materials": {
+    "shell": "MAT-PNT-GBK-001",
+    "light": "MAT-GLS-OPL-001",
+    "fabric": "MAT-LEA-BLK-029",
+    "base": "MAT-MET-BLK-046"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "living",
+    "majlis"
+   ],
+   "seats": 4,
+   "seat_height": 0.42,
+   "clearance": {
+    "front": 0.9,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "luxury",
+   "price_sar": 15100,
+   "price_est": true,
+   "spec_en": "Sofa 290 cm: the visor sofa in black gloss with black leather, (size to follow).",
+   "spec_ar": "كنبة 290 سم: نفس الكنبة أسود لامع بجلد أسود، (size to follow)."
+  },
+  {
+   "code": "ARM-VSR-FUT-082",
+   "type": "armchair",
+   "section": "furniture",
+   "form_family": "FUT",
+   "name_en": "Visor pod lounge chair",
+   "name_ar": "فوتيه كبسولة بشق نور",
+   "source": {
+    "kind": "procedural",
+    "builder": "fut_b64.chair_visor_pod",
+    "params": {}
+   },
+   "slots": {
+    "shell": [
+     "MAT-PNT-GWH-001",
+     "MAT-PNT-GBK-001",
+     "MAT-SLD-WHT-001"
+    ],
+    "light": [
+     "MAT-GLS-OPL-001"
+    ],
+    "fabric": [
+     "MAT-LEA-WHT-029",
+     "MAT-BCL-GRY-001",
+     "MAT-FAB-FOG-066",
+     "MAT-LEA-BLK-029",
+     "MAT-FAB-GRY-084"
+    ],
+    "base": [
+     "MAT-MET-BLK-046",
+     "MAT-MET-CHR-001"
+    ]
+   },
+   "default_materials": {
+    "shell": "MAT-PNT-GWH-001",
+    "light": "MAT-GLS-OPL-001",
+    "fabric": "MAT-LEA-WHT-029",
+    "base": "MAT-MET-BLK-046"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "living",
+    "master_bedroom",
+    "home_office"
+   ],
+   "seats": 1,
+   "seat_height": 0.4,
+   "clearance": {
+    "front": 0.6,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "premium",
+   "price_sar": 6400,
+   "price_est": true,
+   "spec_en": "Lounge chair: a tall soft-cornered gloss pod open at the front with a glowing visor slot round the back at head height, a white leather seat and back inside, (size to follow).",
+   "spec_ar": "فوتيه: كبسولة لامعة عالية بأركان ناعمة مفتوحة من قدام بشق نور ورا على مستوى الراس، بقعدة وضهر جلد أبيض جوه، (size to follow)."
+  },
+  {
+   "code": "ARM-VSR-FUT-090",
+   "type": "armchair",
+   "section": "furniture",
+   "form_family": "FUT",
+   "name_en": "Wide visor pod chair, black",
+   "name_ar": "فوتيه كبسولة عريض، أسود",
+   "source": {
+    "kind": "procedural",
+    "builder": "fut_b64.chair_visor_pod",
+    "params": {
+     "W": 0.9,
+     "D": 0.88
+    }
+   },
+   "slots": {
+    "shell": [
+     "MAT-PNT-GBK-001",
+     "MAT-PNT-GWH-001",
+     "MAT-SLD-WHT-001"
+    ],
+    "light": [
+     "MAT-GLS-OPL-001"
+    ],
+    "fabric": [
+     "MAT-BCL-GRY-001",
+     "MAT-LEA-WHT-029",
+     "MAT-FAB-FOG-066",
+     "MAT-LEA-BLK-029",
+     "MAT-FAB-GRY-084"
+    ],
+    "base": [
+     "MAT-MET-BLK-046",
+     "MAT-MET-CHR-001"
+    ]
+   },
+   "default_materials": {
+    "shell": "MAT-PNT-GBK-001",
+    "light": "MAT-GLS-OPL-001",
+    "fabric": "MAT-BCL-GRY-001",
+    "base": "MAT-MET-BLK-046"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "living",
+    "home_office",
+    "majlis"
+   ],
+   "seats": 1,
+   "seat_height": 0.4,
+   "clearance": {
+    "front": 0.6,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "premium",
+   "price_sar": 6900,
+   "price_est": true,
+   "spec_en": "Lounge chair 90 cm: the visor pod in black gloss with grey boucle, (size to follow).",
+   "spec_ar": "فوتيه 90 سم: نفس الكبسولة أسود لامع ببوكليه رمادي، (size to follow)."
+  },
+  {
+   "code": "CTB-VSR-FUT-110",
+   "type": "coffee_table",
+   "section": "furniture",
+   "form_family": "FUT",
+   "name_en": "Hovering visor block coffee table",
+   "name_ar": "ترابيزة قهوة بلوك بشق نور",
+   "source": {
+    "kind": "procedural",
+    "builder": "fut_b64.coffee_visor_block",
+    "params": {}
+   },
+   "slots": {
+    "shell": [
+     "MAT-PNT-GWH-001",
+     "MAT-PNT-GBK-001",
+     "MAT-SLD-WHT-001"
+    ],
+    "light": [
+     "MAT-GLS-OPL-001"
+    ]
+   },
+   "default_materials": {
+    "shell": "MAT-PNT-GWH-001",
+    "light": "MAT-GLS-OPL-001"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "living",
+    "majlis"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.6,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "premium",
+   "price_sar": 4100,
+   "price_est": true,
+   "spec_en": "Coffee table: a soft-edged gloss block cut all round by one deep glowing slot so the top seems to hover over the base, (size to follow).",
+   "spec_ar": "ترابيزة قهوة: بلوك لامع بحواف ناعمة مقطوع من كل ناحية بشق نور عميق فالسطح كأنه طاير فوق القاعدة، (size to follow)."
+  },
+  {
+   "code": "CTB-VSR-FUT-090",
+   "type": "coffee_table",
+   "section": "furniture",
+   "form_family": "FUT",
+   "name_en": "Square visor block coffee table, black",
+   "name_ar": "ترابيزة قهوة بشق نور مربعة، أسود",
+   "source": {
+    "kind": "procedural",
+    "builder": "fut_b64.coffee_visor_block",
+    "params": {
+     "W": 0.9,
+     "D": 0.9
+    }
+   },
+   "slots": {
+    "shell": [
+     "MAT-PNT-GBK-001",
+     "MAT-PNT-GWH-001",
+     "MAT-SLD-WHT-001"
+    ],
+    "light": [
+     "MAT-GLS-OPL-001"
+    ]
+   },
+   "default_materials": {
+    "shell": "MAT-PNT-GBK-001",
+    "light": "MAT-GLS-OPL-001"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "living",
+    "master_bedroom",
+    "majlis"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.6,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "premium",
+   "price_sar": 3800,
+   "price_est": true,
+   "spec_en": "Coffee table 90 x 90 cm: the visor block in black gloss, (size to follow).",
+   "spec_ar": "ترابيزة قهوة 90 × 90 سم: نفس البلوك أسود لامع، (size to follow)."
+  },
+  {
+   "code": "STB-GYR-FUT-044",
+   "type": "side_table",
+   "section": "furniture",
+   "form_family": "FUT",
+   "name_en": "Gyroscope ring side table",
+   "name_ar": "ترابيزة جنب حلقات جيروسكوب",
+   "source": {
+    "kind": "procedural",
+    "builder": "fut_b64.side_gyro",
+    "params": {}
+   },
+   "slots": {
+    "shell": [
+     "MAT-PNT-GWH-001",
+     "MAT-PNT-GBK-001",
+     "MAT-SLD-WHT-001"
+    ],
+    "metal": [
+     "MAT-MET-CHR-001",
+     "MAT-MET-BLK-046",
+     "MAT-MET-SST-001"
+    ]
+   },
+   "default_materials": {
+    "shell": "MAT-PNT-GWH-001",
+    "metal": "MAT-MET-CHR-001"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "living",
+    "master_bedroom",
+    "home_office"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.2,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "mid",
+   "price_sar": 1350,
+   "price_est": true,
+   "spec_en": "Side table: a gloss disc top on two polished rings set at right angles like a gyroscope, on a small disc foot, (size to follow).",
+   "spec_ar": "ترابيزة جنب: سطح قرص لامع على حلقتين مصقولتين متعامدتين زي الجيروسكوب، على قاعدة قرص صغيرة، (size to follow)."
+  },
+  {
+   "code": "STB-GYR-FUT-038",
+   "type": "side_table",
+   "section": "furniture",
+   "form_family": "FUT",
+   "name_en": "Small gyroscope side table, black",
+   "name_ar": "ترابيزة جنب جيروسكوب صغيرة، أسود",
+   "source": {
+    "kind": "procedural",
+    "builder": "fut_b64.side_gyro",
+    "params": {
+     "Dm": 0.38,
+     "H": 0.48
+    }
+   },
+   "slots": {
+    "shell": [
+     "MAT-PNT-GBK-001",
+     "MAT-PNT-GWH-001",
+     "MAT-SLD-WHT-001"
+    ],
+    "metal": [
+     "MAT-MET-BLK-046",
+     "MAT-MET-CHR-001",
+     "MAT-MET-SST-001"
+    ]
+   },
+   "default_materials": {
+    "shell": "MAT-PNT-GBK-001",
+    "metal": "MAT-MET-BLK-046"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "living",
+    "master_bedroom"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.2,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "mid",
+   "price_sar": 1200,
+   "price_est": true,
+   "spec_en": "Side table 38 cm: the gyroscope table in black, (size to follow).",
+   "spec_ar": "ترابيزة جنب 38 سم: نفس الترابيزة أسود، (size to follow)."
+  },
+  {
+   "code": "CNS-LEN-FUT-120",
+   "type": "console",
+   "section": "furniture",
+   "form_family": "FUT",
+   "name_en": "Leaning plane console",
+   "name_ar": "كونسول لوح مسنود",
+   "source": {
+    "kind": "procedural",
+    "builder": "fut_b64.console_lean",
+    "params": {}
+   },
+   "slots": {
+    "shell": [
+     "MAT-PNT-GWH-001",
+     "MAT-PNT-GBK-001",
+     "MAT-SLD-WHT-001"
+    ]
+   },
+   "default_materials": {
+    "shell": "MAT-PNT-GWH-001"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "entrance",
+    "living"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.3,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "premium",
+   "price_sar": 2600,
+   "price_est": true,
+   "spec_en": "Console: a gloss plane leaning back against the wall at six degrees on a floor rail, with a level top shelf slotted through it; fix the top to the wall, (size to follow).",
+   "spec_ar": "كونسول: لوح لامع مسنود على الحيطة بميل 6 درجات على قاعدة أرضية، برف علوي مستوي داخل فيه؛ يتثبت من فوق في الحيطة، (size to follow)."
+  },
+  {
+   "code": "CNS-LEN-FUT-160",
+   "type": "console",
+   "section": "furniture",
+   "form_family": "FUT",
+   "name_en": "Long leaning console, black",
+   "name_ar": "كونسول مسنود طويل، أسود",
+   "source": {
+    "kind": "procedural",
+    "builder": "fut_b64.console_lean",
+    "params": {
+     "W": 1.6
+    }
+   },
+   "slots": {
+    "shell": [
+     "MAT-PNT-GBK-001",
+     "MAT-PNT-GWH-001",
+     "MAT-SLD-WHT-001"
+    ]
+   },
+   "default_materials": {
+    "shell": "MAT-PNT-GBK-001"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "entrance",
+    "living",
+    "dining"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.3,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "premium",
+   "price_sar": 3100,
+   "price_est": true,
+   "spec_en": "Console 160 cm: the leaning plane console in black gloss, (size to follow).",
+   "spec_ar": "كونسول 160 سم: نفس الكونسول أسود لامع، (size to follow)."
+  },
+  {
+   "code": "BKC-LEN-FUT-080",
+   "type": "bookcase",
+   "section": "furniture",
+   "form_family": "FUT",
+   "name_en": "Leaning ladder bookcase",
+   "name_ar": "مكتبة سلم مسنودة",
+   "source": {
+    "kind": "procedural",
+    "builder": "fut_b64.bookcase_lean",
+    "params": {}
+   },
+   "slots": {
+    "shell": [
+     "MAT-PNT-GWH-001",
+     "MAT-PNT-GBK-001",
+     "MAT-SLD-WHT-001"
+    ]
+   },
+   "default_materials": {
+    "shell": "MAT-PNT-GWH-001"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "living",
+    "home_office",
+    "master_bedroom"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.4,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "premium",
+   "price_sar": 3200,
+   "price_est": true,
+   "spec_en": "Bookcase: a leaning ladder of gloss side planes and level gloss shelves that narrow towards the top, resting on the wall; fix the top to the wall, (size to follow).",
+   "spec_ar": "مكتبة: سلم مسنود من جنبين لامعين ورفوف لامعة مستوية بتضيق لفوق، ساندة على الحيطة؛ تتثبت من فوق في الحيطة، (size to follow)."
+  },
+  {
+   "code": "BKC-LEN-FUT-060",
+   "type": "bookcase",
+   "section": "furniture",
+   "form_family": "FUT",
+   "name_en": "Narrow leaning bookcase, black",
+   "name_ar": "مكتبة مسنودة ضيقة، أسود",
+   "source": {
+    "kind": "procedural",
+    "builder": "fut_b64.bookcase_lean",
+    "params": {
+     "W": 0.6
+    }
+   },
+   "slots": {
+    "shell": [
+     "MAT-PNT-GBK-001",
+     "MAT-PNT-GWH-001",
+     "MAT-SLD-WHT-001"
+    ]
+   },
+   "default_materials": {
+    "shell": "MAT-PNT-GBK-001"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "home_office",
+    "master_bedroom",
+    "children_bedroom"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.4,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "premium",
+   "price_sar": 2700,
+   "price_est": true,
+   "spec_en": "Bookcase 60 cm: the leaning ladder, narrower, in black gloss, (size to follow).",
+   "spec_ar": "مكتبة 60 سم: نفس السلم أضيق أسود لامع، (size to follow)."
+  },
+  {
+   "code": "TVU-VSR-FUT-200",
+   "type": "tv_unit",
+   "section": "furniture",
+   "form_family": "FUT",
+   "name_en": "Visor slot media unit",
+   "name_ar": "وحدة تلفزيون بشق نور",
+   "source": {
+    "kind": "procedural",
+    "builder": "fut_b64.tv_unit_visor",
+    "params": {}
+   },
+   "slots": {
+    "shell": [
+     "MAT-PNT-GWH-001",
+     "MAT-PNT-GBK-001",
+     "MAT-SLD-WHT-001"
+    ],
+    "door": [
+     "MAT-PNT-GWH-001",
+     "MAT-PNT-GBK-001",
+     "MAT-SLD-WHT-001"
+    ],
+    "light": [
+     "MAT-GLS-OPL-001"
+    ],
+    "base": [
+     "MAT-MET-BLK-046",
+     "MAT-MET-CHR-001"
+    ]
+   },
+   "default_materials": {
+    "shell": "MAT-PNT-GWH-001",
+    "door": "MAT-PNT-GWH-001",
+    "light": "MAT-GLS-OPL-001",
+    "base": "MAT-MET-BLK-046"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "living",
+    "master_bedroom"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.6,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "premium",
+   "price_sar": 6100,
+   "price_est": true,
+   "spec_en": "Media unit: a soft-ended gloss low unit cut along its length by a glowing visor slot above the push-open fronts, on a recessed plinth, (size to follow).",
+   "spec_ar": "وحدة تلفزيون: وحدة لامعة واطية بأطراف ناعمة مقطوعة بشق نور على طولها فوق الوشوش اللي بتتفتح بالضغط، على قاعدة داخلة، (size to follow)."
+  },
+  {
+   "code": "TVU-VSR-FUT-260",
+   "type": "tv_unit",
+   "section": "furniture",
+   "form_family": "FUT",
+   "name_en": "Long visor media unit, black",
+   "name_ar": "وحدة تلفزيون شق نور طويلة، أسود",
+   "source": {
+    "kind": "procedural",
+    "builder": "fut_b64.tv_unit_visor",
+    "params": {
+     "W": 2.6
+    }
+   },
+   "slots": {
+    "shell": [
+     "MAT-PNT-GBK-001",
+     "MAT-PNT-GWH-001",
+     "MAT-SLD-WHT-001"
+    ],
+    "door": [
+     "MAT-PNT-GBK-001",
+     "MAT-PNT-GWH-001",
+     "MAT-SLD-WHT-001"
+    ],
+    "light": [
+     "MAT-GLS-OPL-001"
+    ],
+    "base": [
+     "MAT-MET-BLK-046",
+     "MAT-MET-CHR-001"
+    ]
+   },
+   "default_materials": {
+    "shell": "MAT-PNT-GBK-001",
+    "door": "MAT-PNT-GBK-001",
+    "light": "MAT-GLS-OPL-001",
+    "base": "MAT-MET-BLK-046"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "living",
+    "majlis"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.6,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "luxury",
+   "price_sar": 7400,
+   "price_est": true,
+   "spec_en": "Media unit 260 cm: the visor unit in black gloss, (size to follow).",
+   "spec_ar": "وحدة تلفزيون 260 سم: نفس الوحدة أسود لامع، (size to follow)."
+  },
+  {
+   "code": "DTB-GYR-FUT-180",
+   "type": "dining_table",
+   "section": "furniture",
+   "form_family": "FUT",
+   "name_en": "Gyroscope ring base dining table",
+   "name_ar": "ترابيزة سفرة بقواعد جيروسكوب",
+   "source": {
+    "kind": "procedural",
+    "builder": "fut_b64.dining_gyro_base",
+    "params": {}
+   },
+   "slots": {
+    "top": [
+     "MAT-PNT-GWH-001",
+     "MAT-PNT-GBK-001",
+     "MAT-SLD-WHT-001"
+    ],
+    "base": [
+     "MAT-MET-CHR-001",
+     "MAT-MET-BLK-046",
+     "MAT-MET-SST-001"
+    ]
+   },
+   "default_materials": {
+    "top": "MAT-PNT-GWH-001",
+    "base": "MAT-MET-CHR-001"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "dining"
+   ],
+   "seats": 6,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.9,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "luxury",
+   "price_sar": 9400,
+   "price_est": true,
+   "spec_en": "Dining table: a gloss top on two polished gyroscope bases, each two rings crossed at right angles, (size to follow).",
+   "spec_ar": "ترابيزة سفرة: سطح لامع على قاعدتين جيروسكوب مصقولين، كل واحدة حلقتين متعامدتين، (size to follow)."
+  },
+  {
+   "code": "DTB-GYR-FUT-220",
+   "type": "dining_table",
+   "section": "furniture",
+   "form_family": "FUT",
+   "name_en": "Long gyroscope dining table, black",
+   "name_ar": "ترابيزة سفرة جيروسكوب طويلة، أسود",
+   "source": {
+    "kind": "procedural",
+    "builder": "fut_b64.dining_gyro_base",
+    "params": {
+     "W": 2.2,
+     "D": 1.0
+    }
+   },
+   "slots": {
+    "top": [
+     "MAT-PNT-GBK-001",
+     "MAT-PNT-GWH-001",
+     "MAT-SLD-WHT-001"
+    ],
+    "base": [
+     "MAT-MET-BLK-046",
+     "MAT-MET-CHR-001",
+     "MAT-MET-SST-001"
+    ]
+   },
+   "default_materials": {
+    "top": "MAT-PNT-GBK-001",
+    "base": "MAT-MET-BLK-046"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "dining"
+   ],
+   "seats": 8,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.9,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "luxury",
+   "price_sar": 11000,
+   "price_est": true,
+   "spec_en": "Dining table 220 cm: the gyroscope table in black, (size to follow).",
+   "spec_ar": "ترابيزة سفرة 220 سم: نفس الترابيزة أسود، (size to follow)."
+  },
+  {
+   "code": "DCH-VSR-FUT-050",
+   "type": "dining_chair",
+   "section": "furniture",
+   "form_family": "FUT",
+   "name_en": "Visor back sled dining chair",
+   "name_ar": "كرسي سفرة ضهر بشق نور",
+   "source": {
+    "kind": "procedural",
+    "builder": "fut_b64.dining_chair_visor",
+    "params": {}
+   },
+   "slots": {
+    "shell": [
+     "MAT-PNT-GWH-001",
+     "MAT-PNT-GBK-001",
+     "MAT-SLD-WHT-001"
+    ],
+    "light": [
+     "MAT-GLS-OPL-001"
+    ],
+    "fabric": [
+     "MAT-LEA-WHT-029",
+     "MAT-BCL-GRY-001",
+     "MAT-FAB-FOG-066",
+     "MAT-LEA-BLK-029",
+     "MAT-FAB-GRY-084"
+    ],
+    "metal": [
+     "MAT-MET-CHR-001",
+     "MAT-MET-BLK-046",
+     "MAT-MET-SST-001"
+    ]
+   },
+   "default_materials": {
+    "shell": "MAT-PNT-GWH-001",
+    "light": "MAT-GLS-OPL-001",
+    "fabric": "MAT-LEA-WHT-029",
+    "metal": "MAT-MET-CHR-001"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "dining",
+    "home_office"
+   ],
+   "seats": 1,
+   "seat_height": 0.46,
+   "clearance": {
+    "front": 0.3,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "mid",
+   "price_sar": 1650,
+   "price_est": true,
+   "spec_en": "Dining chair: a gloss shell chair whose back is cut by a glowing visor slot, a white seat pad, on a polished sled base, (size to follow).",
+   "spec_ar": "كرسي سفرة: كرسي صدفة لامع ضهره مقطوع بشق نور، بمخدة قعدة بيضا، على قاعدة زحافة مصقولة، (size to follow)."
+  },
+  {
+   "code": "DCH-VSR-FUT-051",
+   "type": "dining_chair",
+   "section": "furniture",
+   "form_family": "FUT",
+   "name_en": "Visor back dining chair, black",
+   "name_ar": "كرسي سفرة شق نور، أسود",
+   "source": {
+    "kind": "procedural",
+    "builder": "fut_b64.dining_chair_visor",
+    "params": {}
+   },
+   "slots": {
+    "shell": [
+     "MAT-PNT-GBK-001",
+     "MAT-PNT-GWH-001",
+     "MAT-SLD-WHT-001"
+    ],
+    "light": [
+     "MAT-GLS-OPL-001"
+    ],
+    "fabric": [
+     "MAT-LEA-BLK-029",
+     "MAT-LEA-WHT-029",
+     "MAT-BCL-GRY-001",
+     "MAT-FAB-FOG-066",
+     "MAT-FAB-GRY-084"
+    ],
+    "metal": [
+     "MAT-MET-BLK-046",
+     "MAT-MET-CHR-001",
+     "MAT-MET-SST-001"
+    ]
+   },
+   "default_materials": {
+    "shell": "MAT-PNT-GBK-001",
+    "light": "MAT-GLS-OPL-001",
+    "fabric": "MAT-LEA-BLK-029",
+    "metal": "MAT-MET-BLK-046"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "dining"
+   ],
+   "seats": 1,
+   "seat_height": 0.46,
+   "clearance": {
+    "front": 0.3,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "mid",
+   "price_sar": 1650,
+   "price_est": true,
+   "spec_en": "Dining chair: the visor chair in black gloss with black leather, (size to follow).",
+   "spec_ar": "كرسي سفرة: نفس الكرسي أسود لامع بجلد أسود، (size to follow)."
+  },
+  {
+   "code": "MJL-VSR-FUT-200",
+   "type": "majlis_seating",
+   "section": "furniture",
+   "form_family": "FUT",
+   "name_en": "Visor slot majlis seating",
+   "name_ar": "جلسة مجلس بشق نور",
+   "source": {
+    "kind": "procedural",
+    "builder": "fut_b64.majlis_seat_visor",
+    "params": {}
+   },
+   "slots": {
+    "shell": [
+     "MAT-PNT-GWH-001",
+     "MAT-PNT-GBK-001",
+     "MAT-SLD-WHT-001"
+    ],
+    "light": [
+     "MAT-GLS-OPL-001"
+    ],
+    "fabric": [
+     "MAT-LEA-WHT-029",
+     "MAT-BCL-GRY-001",
+     "MAT-FAB-FOG-066",
+     "MAT-LEA-BLK-029",
+     "MAT-FAB-GRY-084"
+    ]
+   },
+   "default_materials": {
+    "shell": "MAT-PNT-GWH-001",
+    "light": "MAT-GLS-OPL-001",
+    "fabric": "MAT-LEA-WHT-029"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "majlis"
+   ],
+   "seats": 3,
+   "seat_height": 0.3,
+   "clearance": {
+    "front": 0.8,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "luxury",
+   "price_sar": 8400,
+   "price_est": true,
+   "spec_en": "Majlis seating: a low gloss platform with a glowing visor slot along its front, white upholstered seat and back cushions, seat 30 cm, (size to follow).",
+   "spec_ar": "جلسة مجلس: منصة لامعة واطية بشق نور على طول وشها، بمخدات قعدة وضهر منجدة بيضا، القعدة 30 سم، (size to follow)."
+  },
+  {
+   "code": "MJL-VSR-FUT-320",
+   "type": "majlis_seating",
+   "section": "furniture",
+   "form_family": "FUT",
+   "name_en": "Long visor majlis seating, black and grey",
+   "name_ar": "جلسة مجلس شق نور طويلة، أسود ورمادي",
+   "source": {
+    "kind": "procedural",
+    "builder": "fut_b64.majlis_seat_visor",
+    "params": {
+     "W": 3.2
+    }
+   },
+   "slots": {
+    "shell": [
+     "MAT-PNT-GBK-001",
+     "MAT-PNT-GWH-001",
+     "MAT-SLD-WHT-001"
+    ],
+    "light": [
+     "MAT-GLS-OPL-001"
+    ],
+    "fabric": [
+     "MAT-BCL-GRY-001",
+     "MAT-LEA-WHT-029",
+     "MAT-FAB-FOG-066",
+     "MAT-LEA-BLK-029",
+     "MAT-FAB-GRY-084"
+    ]
+   },
+   "default_materials": {
+    "shell": "MAT-PNT-GBK-001",
+    "light": "MAT-GLS-OPL-001",
+    "fabric": "MAT-BCL-GRY-001"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "majlis"
+   ],
+   "seats": 5,
+   "seat_height": 0.3,
+   "clearance": {
+    "front": 0.8,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "luxury",
+   "price_sar": 12500,
+   "price_est": true,
+   "spec_en": "Majlis seating 320 cm: the visor platform in black gloss with grey boucle, (size to follow).",
+   "spec_ar": "جلسة مجلس 320 سم: نفس المنصة أسود لامع ببوكليه رمادي، (size to follow)."
+  },
+  {
+   "code": "BED-VSR-FUT-180",
+   "type": "bed",
+   "section": "furniture",
+   "form_family": "FUT",
+   "name_en": "Visor slot headboard bed, king",
+   "name_ar": "سرير بضهر شق نور، كينج",
+   "source": {
+    "kind": "procedural",
+    "builder": "fut_b64.bed_visor_headboard",
+    "params": {}
+   },
+   "slots": {
+    "shell": [
+     "MAT-PNT-GWH-001",
+     "MAT-PNT-GBK-001",
+     "MAT-SLD-WHT-001"
+    ],
+    "light": [
+     "MAT-GLS-OPL-001"
+    ],
+    "fabric": [
+     "MAT-FAB-WHT-066",
+     "MAT-BCL-GRY-001",
+     "MAT-FAB-FOG-066"
+    ],
+    "base": [
+     "MAT-MET-BLK-046",
+     "MAT-MET-CHR-001"
+    ],
+    "bedding": [
+     "MAT-FAB-WHT-066",
+     "MAT-FAB-FOG-066",
+     "MAT-FAB-STN-066"
+    ],
+    "cushion": [
+     "MAT-FAB-FOG-066",
+     "MAT-BCL-GRY-001",
+     "MAT-LEA-WHT-029"
+    ]
+   },
+   "default_materials": {
+    "shell": "MAT-PNT-GWH-001",
+    "light": "MAT-GLS-OPL-001",
+    "fabric": "MAT-FAB-WHT-066",
+    "base": "MAT-MET-BLK-046",
+    "bedding": "MAT-FAB-WHT-066",
+    "cushion": "MAT-FAB-FOG-066"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "master_bedroom"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.6,
+    "back": 0.0,
+    "left": 0.6,
+    "right": 0.6
+   },
+   "price_tier": "luxury",
+   "price_sar": 14900,
+   "price_est": true,
+   "spec_en": "Bed: a gloss base and headboard with a long glowing visor slot at reading height and an upholstered pad below it, on a recessed plinth, (size to follow).",
+   "spec_ar": "سرير: قاعدة وضهر لامعين بشق نور طويل على ارتفاع القراية ومخدة منجدة تحته، على قاعدة داخلة، (size to follow)."
+  },
+  {
+   "code": "BED-VSR-FUT-160",
+   "type": "bed",
+   "section": "furniture",
+   "form_family": "FUT",
+   "name_en": "Visor slot bed, queen, black",
+   "name_ar": "سرير شق نور كوين، أسود",
+   "source": {
+    "kind": "procedural",
+    "builder": "fut_b64.bed_visor_headboard",
+    "params": {
+     "mw": 1.6
+    }
+   },
+   "slots": {
+    "shell": [
+     "MAT-PNT-GBK-001",
+     "MAT-PNT-GWH-001",
+     "MAT-SLD-WHT-001"
+    ],
+    "light": [
+     "MAT-GLS-OPL-001"
+    ],
+    "fabric": [
+     "MAT-BCL-GRY-001",
+     "MAT-FAB-WHT-066"
+    ],
+    "base": [
+     "MAT-MET-BLK-046",
+     "MAT-MET-CHR-001"
+    ],
+    "bedding": [
+     "MAT-FAB-WHT-066",
+     "MAT-FAB-FOG-066",
+     "MAT-FAB-STN-066"
+    ],
+    "cushion": [
+     "MAT-FAB-FOG-066",
+     "MAT-BCL-GRY-001",
+     "MAT-LEA-WHT-029"
+    ]
+   },
+   "default_materials": {
+    "shell": "MAT-PNT-GBK-001",
+    "light": "MAT-GLS-OPL-001",
+    "fabric": "MAT-BCL-GRY-001",
+    "base": "MAT-MET-BLK-046",
+    "bedding": "MAT-FAB-WHT-066",
+    "cushion": "MAT-FAB-FOG-066"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "master_bedroom"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.6,
+    "back": 0.0,
+    "left": 0.6,
+    "right": 0.6
+   },
+   "price_tier": "luxury",
+   "price_sar": 13400,
+   "price_est": true,
+   "spec_en": "Bed 160: the visor bed in black gloss with a grey pad, (size to follow).",
+   "spec_ar": "سرير 160: نفس السرير أسود لامع بمخدة رمادي، (size to follow)."
+  },
+  {
+   "code": "NST-VSR-FUT-046",
+   "type": "nightstand",
+   "section": "furniture",
+   "form_family": "FUT",
+   "name_en": "Visor slot bedside table",
+   "name_ar": "كومودينو بشق نور",
+   "source": {
+    "kind": "procedural",
+    "builder": "fut_b64.nightstand_visor",
+    "params": {}
+   },
+   "slots": {
+    "shell": [
+     "MAT-PNT-GWH-001",
+     "MAT-PNT-GBK-001",
+     "MAT-SLD-WHT-001"
+    ],
+    "light": [
+     "MAT-GLS-OPL-001"
+    ],
+    "door": [
+     "MAT-PNT-GWH-001",
+     "MAT-PNT-GBK-001",
+     "MAT-SLD-WHT-001"
+    ]
+   },
+   "default_materials": {
+    "shell": "MAT-PNT-GWH-001",
+    "light": "MAT-GLS-OPL-001",
+    "door": "MAT-PNT-GWH-001"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "master_bedroom",
+    "children_bedroom"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.2,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "mid",
+   "price_sar": 1450,
+   "price_est": true,
+   "spec_en": "Bedside table: a soft-cornered gloss block cut by a glowing visor slot under the top, a push-open drawer below, (size to follow).",
+   "spec_ar": "كومودينو: بلوك لامع بأركان ناعمة مقطوع بشق نور تحت السطح، بدرج بالضغط تحته، (size to follow)."
+  },
+  {
+   "code": "NST-VSR-FUT-040",
+   "type": "nightstand",
+   "section": "furniture",
+   "form_family": "FUT",
+   "name_en": "Small visor bedside table, black",
+   "name_ar": "كومودينو شق نور صغير، أسود",
+   "source": {
+    "kind": "procedural",
+    "builder": "fut_b64.nightstand_visor",
+    "params": {
+     "W": 0.4,
+     "D": 0.36,
+     "H": 0.46
+    }
+   },
+   "slots": {
+    "shell": [
+     "MAT-PNT-GBK-001",
+     "MAT-PNT-GWH-001",
+     "MAT-SLD-WHT-001"
+    ],
+    "light": [
+     "MAT-GLS-OPL-001"
+    ],
+    "door": [
+     "MAT-PNT-GBK-001",
+     "MAT-PNT-GWH-001",
+     "MAT-SLD-WHT-001"
+    ]
+   },
+   "default_materials": {
+    "shell": "MAT-PNT-GBK-001",
+    "light": "MAT-GLS-OPL-001",
+    "door": "MAT-PNT-GBK-001"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "master_bedroom"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.2,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "mid",
+   "price_sar": 1300,
+   "price_est": true,
+   "spec_en": "Bedside table 40 cm: the visor nightstand in black gloss, (size to follow).",
+   "spec_ar": "كومودينو 40 سم: نفس الكومودينو أسود لامع، (size to follow)."
+  },
+  {
+   "code": "PND-GYR-FUT-060",
+   "type": "pendant",
+   "section": "lighting",
+   "form_family": "FUT",
+   "name_en": "Gyroscope ring pendant with opal orb",
+   "name_ar": "نجفة حلقات جيروسكوب بكورة أوبال",
+   "source": {
+    "kind": "procedural",
+    "builder": "fut_b64.pendant_gyro",
+    "params": {}
+   },
+   "slots": {
+    "glass": [
+     "MAT-GLS-OPL-001"
+    ],
+    "metal": [
+     "MAT-MET-CHR-001",
+     "MAT-MET-BLK-046",
+     "MAT-MET-SST-001"
+    ]
+   },
+   "default_materials": {
+    "glass": "MAT-GLS-OPL-001",
+    "metal": "MAT-MET-CHR-001"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "dining",
+    "living",
+    "majlis",
+    "entrance"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.0,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "premium",
+   "price_sar": 2900,
+   "price_est": true,
+   "spec_en": "Pendant: three polished rings nested like a gyroscope, each turned on a different axis, around a small opal glass orb, on one cable, (size to follow).",
+   "spec_ar": "نجفة: 3 حلقات مصقولة متداخلة زي الجيروسكوب، كل واحدة لافة على محور مختلف، حوالين كورة زجاج أوبال صغيرة، بكابل واحد، (size to follow)."
+  },
+  {
+   "code": "PND-GYR-FUT-090",
+   "type": "pendant",
+   "section": "lighting",
+   "form_family": "FUT",
+   "name_en": "Large gyroscope pendant, black",
+   "name_ar": "نجفة جيروسكوب كبيرة، أسود",
+   "source": {
+    "kind": "procedural",
+    "builder": "fut_b64.pendant_gyro",
+    "params": {
+     "Dm": 0.9
+    }
+   },
+   "slots": {
+    "glass": [
+     "MAT-GLS-OPL-001"
+    ],
+    "metal": [
+     "MAT-MET-BLK-046",
+     "MAT-MET-CHR-001",
+     "MAT-MET-SST-001"
+    ]
+   },
+   "default_materials": {
+    "glass": "MAT-GLS-OPL-001",
+    "metal": "MAT-MET-BLK-046"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "majlis",
+    "entrance",
+    "living"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.0,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "premium",
+   "price_sar": 3900,
+   "price_est": true,
+   "spec_en": "Pendant 90 cm: the gyroscope pendant in black, for a majlis or double height, (size to follow).",
+   "spec_ar": "نجفة 90 سم: نفس النجفة أسود، لمجلس أو سقف دبل، (size to follow)."
+  },
+  {
+   "code": "FLP-LEN-FUT-170",
+   "type": "floor_lamp",
+   "section": "lighting",
+   "form_family": "FUT",
+   "name_en": "Leaning LED bar floor lamp",
+   "name_ar": "لمبة أرضية بار LED مسنود",
+   "source": {
+    "kind": "procedural",
+    "builder": "fut_b64.floor_lamp_lean_bar",
+    "params": {}
+   },
+   "slots": {
+    "shell": [
+     "MAT-PNT-GWH-001",
+     "MAT-PNT-GBK-001",
+     "MAT-SLD-WHT-001"
+    ],
+    "glass": [
+     "MAT-GLS-OPL-001"
+    ]
+   },
+   "default_materials": {
+    "shell": "MAT-PNT-GWH-001",
+    "glass": "MAT-GLS-OPL-001"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "living",
+    "master_bedroom",
+    "home_office"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.1,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "mid",
+   "price_sar": 1700,
+   "price_est": true,
+   "spec_en": "Floor lamp: a slim gloss LED bar leaning against the wall at ten degrees on a small weighted foot, (size to follow).",
+   "spec_ar": "لمبة أرضية: بار LED لامع رفيع مسنود على الحيطة بميل 10 درجات على قاعدة صغيرة تقيلة، (size to follow)."
+  },
+  {
+   "code": "FLP-LEN-FUT-140",
+   "type": "floor_lamp",
+   "section": "lighting",
+   "form_family": "FUT",
+   "name_en": "Short leaning LED bar lamp, black",
+   "name_ar": "لمبة بار مسنود قصيرة، أسود",
+   "source": {
+    "kind": "procedural",
+    "builder": "fut_b64.floor_lamp_lean_bar",
+    "params": {
+     "H": 1.4
+    }
+   },
+   "slots": {
+    "shell": [
+     "MAT-PNT-GBK-001",
+     "MAT-PNT-GWH-001",
+     "MAT-SLD-WHT-001"
+    ],
+    "glass": [
+     "MAT-GLS-OPL-001"
+    ]
+   },
+   "default_materials": {
+    "shell": "MAT-PNT-GBK-001",
+    "glass": "MAT-GLS-OPL-001"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "master_bedroom",
+    "children_bedroom",
+    "living"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.1,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "mid",
+   "price_sar": 1450,
+   "price_est": true,
+   "spec_en": "Floor lamp 140 cm: the leaning bar in black gloss, (size to follow).",
+   "spec_ar": "لمبة أرضية 140 سم: نفس البار أسود لامع، (size to follow)."
+  },
+  {
+   "code": "TLP-VSR-FUT-036",
+   "type": "table_lamp",
+   "section": "lighting",
+   "form_family": "FUT",
+   "name_en": "Visor slot capsule table lamp",
+   "name_ar": "أباجورة كبسولة بشق نور",
+   "source": {
+    "kind": "procedural",
+    "builder": "fut_b64.table_lamp_visor",
+    "params": {}
+   },
+   "slots": {
+    "shell": [
+     "MAT-PNT-GWH-001",
+     "MAT-PNT-GBK-001",
+     "MAT-SLD-WHT-001"
+    ],
+    "light": [
+     "MAT-GLS-OPL-001"
+    ]
+   },
+   "default_materials": {
+    "shell": "MAT-PNT-GWH-001",
+    "light": "MAT-GLS-OPL-001"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "master_bedroom",
+    "living",
+    "home_office"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.1,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "mid",
+   "price_sar": 720,
+   "price_est": true,
+   "spec_en": "Table lamp: a gloss capsule cut by a glowing visor slot that wraps its front, the light washing out of the slot, (size to follow).",
+   "spec_ar": "أباجورة: كبسولة لامعة مقطوعة بشق نور لافف على وشها، والنور طالع من الشق، (size to follow)."
+  },
+  {
+   "code": "TLP-VSR-FUT-028",
+   "type": "table_lamp",
+   "section": "lighting",
+   "form_family": "FUT",
+   "name_en": "Small visor capsule lamp, black",
+   "name_ar": "أباجورة كبسولة شق نور صغيرة، أسود",
+   "source": {
+    "kind": "procedural",
+    "builder": "fut_b64.table_lamp_visor",
+    "params": {
+     "H": 0.28
+    }
+   },
+   "slots": {
+    "shell": [
+     "MAT-PNT-GBK-001",
+     "MAT-PNT-GWH-001",
+     "MAT-SLD-WHT-001"
+    ],
+    "light": [
+     "MAT-GLS-OPL-001"
+    ]
+   },
+   "default_materials": {
+    "shell": "MAT-PNT-GBK-001",
+    "light": "MAT-GLS-OPL-001"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "master_bedroom",
+    "children_bedroom"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.1,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "budget",
+   "price_sar": 620,
+   "price_est": true,
+   "spec_en": "Table lamp 28 cm: the visor capsule in black gloss, (size to follow).",
+   "spec_ar": "أباجورة 28 سم: نفس الكبسولة أسود لامع، (size to follow)."
+  },
+  {
+   "code": "WSC-VSR-FUT-040",
+   "type": "wall_light",
+   "section": "lighting",
+   "form_family": "FUT",
+   "name_en": "Visor slot wall light",
+   "name_ar": "أبليك بشق نور",
+   "source": {
+    "kind": "procedural",
+    "builder": "fut_b64.wall_light_visor",
+    "params": {}
+   },
+   "slots": {
+    "shell": [
+     "MAT-PNT-GWH-001",
+     "MAT-PNT-GBK-001",
+     "MAT-SLD-WHT-001"
+    ],
+    "light": [
+     "MAT-GLS-OPL-001"
+    ]
+   },
+   "default_materials": {
+    "shell": "MAT-PNT-GWH-001",
+    "light": "MAT-GLS-OPL-001"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "master_bedroom",
+    "entrance",
+    "living",
+    "bathroom"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.1,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "budget",
+   "price_sar": 690,
+   "price_est": true,
+   "spec_en": "Wall light: a soft gloss wall block cut by a glowing visor slot, (size to follow).",
+   "spec_ar": "أبليك: بلوك حيطة لامع ناعم مقطوع بشق نور، (size to follow)."
+  },
+  {
+   "code": "WSC-VSR-FUT-080",
+   "type": "wall_light",
+   "section": "lighting",
+   "form_family": "FUT",
+   "name_en": "Long visor wall light, black",
+   "name_ar": "أبليك شق نور طويل، أسود",
+   "source": {
+    "kind": "procedural",
+    "builder": "fut_b64.wall_light_visor",
+    "params": {
+     "W": 0.8
+    }
+   },
+   "slots": {
+    "shell": [
+     "MAT-PNT-GBK-001",
+     "MAT-PNT-GWH-001",
+     "MAT-SLD-WHT-001"
+    ],
+    "light": [
+     "MAT-GLS-OPL-001"
+    ]
+   },
+   "default_materials": {
+    "shell": "MAT-PNT-GBK-001",
+    "light": "MAT-GLS-OPL-001"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "bathroom",
+    "master_bedroom",
+    "living"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.1,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "mid",
+   "price_sar": 920,
+   "price_est": true,
+   "spec_en": "Wall light 80 cm: the visor wall light in black gloss, for over a mirror or bed, (size to follow).",
+   "spec_ar": "أبليك 80 سم: نفس الأبليك أسود لامع، فوق مراية أو سرير، (size to follow)."
+  },
+  {
+   "code": "SCU-GYR-FUT-036",
+   "type": "sculpture",
+   "section": "decor",
+   "form_family": "FUT",
+   "name_en": "Gyroscope ring sculpture",
+   "name_ar": "تمثال حلقات جيروسكوب",
+   "source": {
+    "kind": "procedural",
+    "builder": "fut_b64.sculpture_gyro",
+    "params": {}
+   },
+   "slots": {
+    "metal": [
+     "MAT-MET-CHR-001",
+     "MAT-MET-BLK-046",
+     "MAT-MET-SST-001"
+    ],
+    "shell": [
+     "MAT-PNT-GWH-001",
+     "MAT-PNT-GBK-001",
+     "MAT-SLD-WHT-001"
+    ]
+   },
+   "default_materials": {
+    "metal": "MAT-MET-CHR-001",
+    "shell": "MAT-PNT-GWH-001"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "living",
+    "home_office",
+    "entrance"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.0,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "mid",
+   "price_sar": 920,
+   "price_est": true,
+   "spec_en": "Sculpture: three polished rings nested like a gyroscope on a gloss disc base, (size to follow).",
+   "spec_ar": "تمثال: 3 حلقات مصقولة متداخلة زي الجيروسكوب على قاعدة قرص لامعة، (size to follow)."
+  },
+  {
+   "code": "SCU-GYR-FUT-050",
+   "type": "sculpture",
+   "section": "decor",
+   "form_family": "FUT",
+   "name_en": "Large gyroscope sculpture, black",
+   "name_ar": "تمثال جيروسكوب كبير، أسود",
+   "source": {
+    "kind": "procedural",
+    "builder": "fut_b64.sculpture_gyro",
+    "params": {
+     "Dm": 0.5
+    }
+   },
+   "slots": {
+    "metal": [
+     "MAT-MET-BLK-046",
+     "MAT-MET-CHR-001",
+     "MAT-MET-SST-001"
+    ],
+    "shell": [
+     "MAT-PNT-GBK-001",
+     "MAT-PNT-GWH-001",
+     "MAT-SLD-WHT-001"
+    ]
+   },
+   "default_materials": {
+    "metal": "MAT-MET-BLK-046",
+    "shell": "MAT-PNT-GBK-001"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "living",
+    "majlis",
+    "entrance"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.0,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "mid",
+   "price_sar": 1250,
+   "price_est": true,
+   "spec_en": "Sculpture 50 cm: the gyroscope sculpture in black, (size to follow).",
+   "spec_ar": "تمثال 50 سم: نفس التمثال أسود، (size to follow)."
+  },
+  {
+   "code": "MIR-LEN-FUT-180",
+   "type": "mirror",
+   "section": "decor",
+   "form_family": "FUT",
+   "name_en": "Leaning floor mirror with visor light",
+   "name_ar": "مراية أرضية مسنودة بشق نور",
+   "source": {
+    "kind": "procedural",
+    "builder": "fut_b64.mirror_lean_visor",
+    "params": {}
+   },
+   "slots": {
+    "glass": [
+     "MAT-GLS-MIR-001"
+    ],
+    "shell": [
+     "MAT-PNT-GWH-001",
+     "MAT-PNT-GBK-001",
+     "MAT-SLD-WHT-001"
+    ],
+    "light": [
+     "MAT-GLS-OPL-001"
+    ]
+   },
+   "default_materials": {
+    "glass": "MAT-GLS-MIR-001",
+    "shell": "MAT-PNT-GWH-001",
+    "light": "MAT-GLS-OPL-001"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "master_bedroom",
+    "entrance",
+    "living"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.2,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "premium",
+   "price_sar": 2600,
+   "price_est": true,
+   "spec_en": "Floor mirror: a tall gloss-framed mirror leaning against the wall, with a glowing visor slot across the frame top; fix the top to the wall, (size to follow).",
+   "spec_ar": "مراية أرضية: مراية عالية ببرواز لامع مسنودة على الحيطة، بشق نور في عرض البرواز من فوق؛ تتثبت من فوق في الحيطة، (size to follow)."
+  },
+  {
+   "code": "MIR-LEN-FUT-160",
+   "type": "mirror",
+   "section": "decor",
+   "form_family": "FUT",
+   "name_en": "Leaning floor mirror, black frame",
+   "name_ar": "مراية أرضية مسنودة، برواز أسود",
+   "source": {
+    "kind": "procedural",
+    "builder": "fut_b64.mirror_lean_visor",
+    "params": {
+     "W": 0.6,
+     "H": 1.6
+    }
+   },
+   "slots": {
+    "glass": [
+     "MAT-GLS-MIR-001"
+    ],
+    "shell": [
+     "MAT-PNT-GBK-001",
+     "MAT-PNT-GWH-001",
+     "MAT-SLD-WHT-001"
+    ],
+    "light": [
+     "MAT-GLS-OPL-001"
+    ]
+   },
+   "default_materials": {
+    "glass": "MAT-GLS-MIR-001",
+    "shell": "MAT-PNT-GBK-001",
+    "light": "MAT-GLS-OPL-001"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "master_bedroom",
+    "children_bedroom",
+    "entrance"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.2,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "mid",
+   "price_sar": 2200,
+   "price_est": true,
+   "spec_en": "Floor mirror 160 cm: the leaning mirror with a black frame, (size to follow).",
+   "spec_ar": "مراية أرضية 160 سم: نفس المراية ببرواز أسود، (size to follow)."
+  },
+  {
+   "code": "RUG-VSR-FUT-200",
+   "type": "rug",
+   "section": "textiles",
+   "form_family": "FUT",
+   "name_en": "Slim band rug",
+   "name_ar": "سجادة شرايط رفيعة",
+   "source": {
+    "kind": "procedural",
+    "builder": "fut_b64.rug_visor_bands",
+    "params": {}
+   },
+   "slots": {
+    "fabric": [
+     "MAT-FAB-WHT-066",
+     "MAT-FAB-FOG-066",
+     "MAT-FAB-WHT-066"
+    ],
+    "accent": [
+     "MAT-FAB-CHR-066",
+     "MAT-FAB-CHR-066",
+     "MAT-FAB-FOG-066"
+    ]
+   },
+   "default_materials": {
+    "fabric": "MAT-FAB-WHT-066",
+    "accent": "MAT-FAB-CHR-066"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "living",
+    "home_office",
+    "master_bedroom"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.0,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "mid",
+   "price_sar": 2000,
+   "price_est": true,
+   "spec_en": "Rug 200 x 140 cm: a rounded field with three long slim bands in a second tone, (size to follow).",
+   "spec_ar": "سجادة 200 × 140 سم: أرضية مدورة الأركان بـ3 شرايط طويلة رفيعة بلون تاني، (size to follow)."
+  },
+  {
+   "code": "RUG-VSR-FUT-280",
+   "type": "rug",
+   "section": "textiles",
+   "form_family": "FUT",
+   "name_en": "Large slim band rug, charcoal",
+   "name_ar": "سجادة شرايط كبيرة، فحمي",
+   "source": {
+    "kind": "procedural",
+    "builder": "fut_b64.rug_visor_bands",
+    "params": {
+     "W": 2.8,
+     "D": 2.0
+    }
+   },
+   "slots": {
+    "fabric": [
+     "MAT-FAB-CHR-066",
+     "MAT-FAB-FOG-066",
+     "MAT-FAB-WHT-066"
+    ],
+    "accent": [
+     "MAT-FAB-WHT-066",
+     "MAT-FAB-CHR-066",
+     "MAT-FAB-FOG-066"
+    ]
+   },
+   "default_materials": {
+    "fabric": "MAT-FAB-CHR-066",
+    "accent": "MAT-FAB-WHT-066"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "living",
+    "majlis"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.0,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "premium",
+   "price_sar": 3500,
+   "price_est": true,
+   "spec_en": "Rug 280 x 200 cm: the band rug on a charcoal field, (size to follow).",
+   "spec_ar": "سجادة 280 × 200 سم: نفس السجادة على أرضية فحمي، (size to follow)."
+  },
+  {
+   "code": "CTB-VSR-FUT-130",
+   "type": "coffee_table",
+   "section": "furniture",
+   "form_family": "FUT",
+   "name_en": "Long visor block coffee table",
+   "name_ar": "ترابيزة قهوة بشق نور طويلة",
+   "source": {
+    "kind": "procedural",
+    "builder": "fut_b64.coffee_visor_block",
+    "params": {
+     "W": 1.3,
+     "D": 0.7
+    }
+   },
+   "slots": {
+    "shell": [
+     "MAT-PNT-GWH-001",
+     "MAT-PNT-GBK-001",
+     "MAT-SLD-WHT-001"
+    ],
+    "light": [
+     "MAT-GLS-OPL-001"
+    ]
+   },
+   "default_materials": {
+    "shell": "MAT-PNT-GWH-001",
+    "light": "MAT-GLS-OPL-001"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "majlis",
+    "living"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.6,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "premium",
+   "price_sar": 4500,
+   "price_est": true,
+   "spec_en": "Coffee table 130 cm: the visor block, longer, for a majlis, (size to follow).",
+   "spec_ar": "ترابيزة قهوة 130 سم: نفس البلوك أطول، للمجلس، (size to follow)."
+  },
+  {
+   "code": "SOF-VSR-FUT-180",
+   "type": "sofa",
+   "section": "furniture",
+   "form_family": "FUT",
+   "name_en": "Compact visor slot loveseat",
+   "name_ar": "كنبة شق نور صغيرة",
+   "source": {
+    "kind": "procedural",
+    "builder": "fut_b64.sofa_visor_back",
+    "params": {
+     "W": 1.8
+    }
+   },
+   "slots": {
+    "shell": [
+     "MAT-PNT-GWH-001",
+     "MAT-PNT-GBK-001",
+     "MAT-SLD-WHT-001"
+    ],
+    "light": [
+     "MAT-GLS-OPL-001"
+    ],
+    "fabric": [
+     "MAT-LEA-WHT-029",
+     "MAT-BCL-GRY-001",
+     "MAT-FAB-FOG-066",
+     "MAT-LEA-BLK-029",
+     "MAT-FAB-GRY-084"
+    ],
+    "base": [
+     "MAT-MET-BLK-046",
+     "MAT-MET-CHR-001"
+    ]
+   },
+   "default_materials": {
+    "shell": "MAT-PNT-GWH-001",
+    "light": "MAT-GLS-OPL-001",
+    "fabric": "MAT-LEA-WHT-029",
+    "base": "MAT-MET-BLK-046"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "living",
+    "master_bedroom",
+    "home_office"
+   ],
+   "seats": 2,
+   "seat_height": 0.42,
+   "clearance": {
+    "front": 0.9,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "luxury",
+   "price_sar": 9800,
+   "price_est": true,
+   "spec_en": "Sofa 180 cm, two seats: the visor sofa in white gloss and white leather, (size to follow).",
+   "spec_ar": "كنبة 180 سم لاتنين: نفس الكنبة أبيض لامع بجلد أبيض، (size to follow)."
+  }
+ ]
+}

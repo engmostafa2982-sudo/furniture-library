@@ -1,0 +1,56 @@
+{
+ "code": "PND-DMO-CRV-070",
+ "dims_m": [
+  0.7,
+  0.7,
+  1.0925
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "wood",
+  "glass",
+  "metal"
+ ],
+ "full_tris": 2488,
+ "web_tris": 2488,
+ "web_bytes": 605824,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "PND-DMO-CRV-070_GlassOpal001_Color_2k.jpg",
+  "PND-DMO-CRV-070_GlassOpal001_NormalGL_2k.jpg",
+  "PND-DMO-CRV-070_GlassOpal001_Roughness_2k.jpg",
+  "PND-DMO-CRV-070_Metal007Aged_Color_2k.jpg",
+  "PND-DMO-CRV-070_Metal007Aged_Metalness_2k.jpg",
+  "PND-DMO-CRV-070_Metal007Aged_NormalGL_2k.jpg",
+  "PND-DMO-CRV-070_Metal007Aged_Roughness_2k.jpg",
+  "PND-DMO-CRV-070_Wood066_Color_2k.jpg",
+  "PND-DMO-CRV-070_Wood066_NormalGL_2k.jpg",
+  "PND-DMO-CRV-070_Wood066_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/contemp_b42.py, pendant_dome_oak)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/lighting/PND/PND-DMO-CRV-070/PND-DMO-CRV-070.blend",
+  "glb": "library/lighting/PND/PND-DMO-CRV-070/PND-DMO-CRV-070.glb",
+  "web_glb": "library/lighting/PND/PND-DMO-CRV-070/PND-DMO-CRV-070_web.glb",
+  "plan_svg": "library/lighting/PND/PND-DMO-CRV-070/PND-DMO-CRV-070_plan.svg",
+  "ifc": "library/lighting/PND/PND-DMO-CRV-070/PND-DMO-CRV-070.ifc",
+  "thumb": "library/lighting/PND/PND-DMO-CRV-070/PND-DMO-CRV-070_thumb.png",
+  "textures": "library/lighting/PND/PND-DMO-CRV-070/textures/"
+ },
+ "build_log": [
+  "   0.2s geometry ok dims=[0.7, 0.7, 1.0925] faces=1196 slots=['wood', 'glass', 'metal']",
+  "   0.2s seat height None",
+  "   3.4s blend + full glb ok, textures=10",
+  "   5.7s plan svg ok",
+  "   6.5s ifc ok",
+  " 242.3s thumbnail ok",
+  " 245.9s web glb 0.61 MB, tex 1024px q82, tris 2488, draco=False"
+ ]
+}

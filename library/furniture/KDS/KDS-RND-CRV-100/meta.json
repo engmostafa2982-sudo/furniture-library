@@ -1,0 +1,51 @@
+{
+ "code": "KDS-RND-CRV-100",
+ "dims_m": [
+  1.0,
+  0.55,
+  0.6514
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "top",
+  "wood"
+ ],
+ "full_tris": 1152,
+ "web_tris": 1152,
+ "web_bytes": 517724,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "KDS-RND-CRV-100_PaintWhite001_Color_2k.jpg",
+  "KDS-RND-CRV-100_PaintWhite001_NormalGL_2k.jpg",
+  "KDS-RND-CRV-100_PaintWhite001_Roughness_2k.jpg",
+  "KDS-RND-CRV-100_Wood068Oak_Color_2k.jpg",
+  "KDS-RND-CRV-100_Wood068Oak_NormalGL_2k.jpg",
+  "KDS-RND-CRV-100_Wood068Oak_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/contemp_b42.py, kids_desk_rounded)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/KDS/KDS-RND-CRV-100/KDS-RND-CRV-100.blend",
+  "glb": "library/furniture/KDS/KDS-RND-CRV-100/KDS-RND-CRV-100.glb",
+  "web_glb": "library/furniture/KDS/KDS-RND-CRV-100/KDS-RND-CRV-100_web.glb",
+  "plan_svg": "library/furniture/KDS/KDS-RND-CRV-100/KDS-RND-CRV-100_plan.svg",
+  "ifc": "library/furniture/KDS/KDS-RND-CRV-100/KDS-RND-CRV-100.ifc",
+  "thumb": "library/furniture/KDS/KDS-RND-CRV-100/KDS-RND-CRV-100_thumb.png",
+  "textures": "library/furniture/KDS/KDS-RND-CRV-100/textures/"
+ },
+ "build_log": [
+  "   0.1s geometry ok dims=[1.0, 0.55, 0.6514] faces=612 slots=['top', 'wood']",
+  "   0.1s seat height None",
+  "   2.4s blend + full glb ok, textures=6",
+  "   4.7s plan svg ok",
+  "   4.9s ifc ok",
+  " 409.7s thumbnail ok",
+  " 412.3s web glb 0.52 MB, tex 1024px q82, tris 1152, draco=False"
+ ]
+}
