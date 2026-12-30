@@ -1,0 +1,51 @@
+{
+ "code": "THR-STP-MDR-050",
+ "dims_m": [
+  0.5098,
+  0.3477,
+  0.0915
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "fabric",
+  "accent"
+ ],
+ "full_tris": 36956,
+ "web_tris": 24000,
+ "web_bytes": 913440,
+ "web_tex_px": 512,
+ "web_draco": false,
+ "textures": [
+  "THR-STP-MDR-050_Fabric066Black_Color_2k.jpg",
+  "THR-STP-MDR-050_Fabric066Black_NormalGL_2k.jpg",
+  "THR-STP-MDR-050_Fabric066Black_Roughness_2k.jpg",
+  "THR-STP-MDR-050_Fabric066Greige_Color_2k.jpg",
+  "THR-STP-MDR-050_Fabric066Greige_NormalGL_2k.jpg",
+  "THR-STP-MDR-050_Fabric066Greige_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/modern_b34.py, throw_stripe_folded)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/textiles/THR/THR-STP-MDR-050/THR-STP-MDR-050.blend",
+  "glb": "library/textiles/THR/THR-STP-MDR-050/THR-STP-MDR-050.glb",
+  "web_glb": "library/textiles/THR/THR-STP-MDR-050/THR-STP-MDR-050_web.glb",
+  "plan_svg": "library/textiles/THR/THR-STP-MDR-050/THR-STP-MDR-050_plan.svg",
+  "ifc": "library/textiles/THR/THR-STP-MDR-050/THR-STP-MDR-050.ifc",
+  "thumb": "library/textiles/THR/THR-STP-MDR-050/THR-STP-MDR-050_thumb.png",
+  "textures": "library/textiles/THR/THR-STP-MDR-050/textures/"
+ },
+ "build_log": [
+  "   0.9s geometry ok dims=[0.5098, 0.3477, 0.0915] faces=19262 slots=['fabric', 'accent']",
+  "   0.9s seat height None",
+  "   5.4s blend + full glb ok, textures=6",
+  "  30.4s plan svg ok",
+  "  31.0s ifc ok",
+  " 372.6s thumbnail ok",
+  " 387.9s web glb 0.91 MB, tex 512px q75, tris 24000, draco=False"
+ ]
+}

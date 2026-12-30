@@ -1,0 +1,47 @@
+{
+ "code": "CUS-FLG-MDR-060",
+ "dims_m": [
+  0.8557,
+  0.4202,
+  0.5912
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "fabric"
+ ],
+ "full_tris": 45712,
+ "web_tris": 45712,
+ "web_bytes": 704672,
+ "web_tex_px": 1024,
+ "web_draco": true,
+ "textures": [
+  "CUS-FLG-MDR-060_Fabric066Charcoal_Color_2k.jpg",
+  "CUS-FLG-MDR-060_Fabric066Charcoal_NormalGL_2k.jpg",
+  "CUS-FLG-MDR-060_Fabric066Charcoal_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/modern_b34.py, cushion_flange)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/textiles/CUS/CUS-FLG-MDR-060/CUS-FLG-MDR-060.blend",
+  "glb": "library/textiles/CUS/CUS-FLG-MDR-060/CUS-FLG-MDR-060.glb",
+  "web_glb": "library/textiles/CUS/CUS-FLG-MDR-060/CUS-FLG-MDR-060_web.glb",
+  "plan_svg": "library/textiles/CUS/CUS-FLG-MDR-060/CUS-FLG-MDR-060_plan.svg",
+  "ifc": "library/textiles/CUS/CUS-FLG-MDR-060/CUS-FLG-MDR-060.ifc",
+  "thumb": "library/textiles/CUS/CUS-FLG-MDR-060/CUS-FLG-MDR-060_thumb.png",
+  "textures": "library/textiles/CUS/CUS-FLG-MDR-060/textures/"
+ },
+ "build_log": [
+  "   0.6s geometry ok dims=[0.8557, 0.4202, 0.5912] faces=23824 slots=['fabric']",
+  "   0.6s seat height None",
+  "   2.8s blend + full glb ok, textures=3",
+  "  31.0s plan svg ok",
+  "  31.9s ifc ok",
+  " 417.6s thumbnail ok",
+  " 422.7s web glb 0.70 MB, tex 1024px q80, tris 45712, draco=True"
+ ]
+}

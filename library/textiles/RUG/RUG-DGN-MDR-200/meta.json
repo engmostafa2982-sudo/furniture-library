@@ -1,0 +1,56 @@
+{
+ "code": "RUG-DGN-MDR-200",
+ "dims_m": [
+  1.999,
+  2.999,
+  0.014
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "accent2",
+  "accent",
+  "fabric"
+ ],
+ "full_tris": 340,
+ "web_tris": 340,
+ "web_bytes": 378316,
+ "web_tex_px": 512,
+ "web_draco": false,
+ "textures": [
+  "RUG-DGN-MDR-200_Fabric066Charcoal_Color_2k.jpg",
+  "RUG-DGN-MDR-200_Fabric066Charcoal_NormalGL_2k.jpg",
+  "RUG-DGN-MDR-200_Fabric066Charcoal_Roughness_2k.jpg",
+  "RUG-DGN-MDR-200_Fabric066Greige_Color_2k.jpg",
+  "RUG-DGN-MDR-200_Fabric066Greige_NormalGL_2k.jpg",
+  "RUG-DGN-MDR-200_Fabric066Greige_Roughness_2k.jpg",
+  "RUG-DGN-MDR-200_Fabric066White_Color_2k.jpg",
+  "RUG-DGN-MDR-200_Fabric066White_NormalGL_2k.jpg",
+  "RUG-DGN-MDR-200_Fabric066White_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/modern_b34.py, rug_diagonal)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/textiles/RUG/RUG-DGN-MDR-200/RUG-DGN-MDR-200.blend",
+  "glb": "library/textiles/RUG/RUG-DGN-MDR-200/RUG-DGN-MDR-200.glb",
+  "web_glb": "library/textiles/RUG/RUG-DGN-MDR-200/RUG-DGN-MDR-200_web.glb",
+  "plan_svg": "library/textiles/RUG/RUG-DGN-MDR-200/RUG-DGN-MDR-200_plan.svg",
+  "ifc": "library/textiles/RUG/RUG-DGN-MDR-200/RUG-DGN-MDR-200.ifc",
+  "thumb": "library/textiles/RUG/RUG-DGN-MDR-200/RUG-DGN-MDR-200_thumb.png",
+  "textures": "library/textiles/RUG/RUG-DGN-MDR-200/textures/"
+ },
+ "build_log": [
+  "   0.2s geometry ok dims=[1.999, 2.999, 0.014] faces=208 slots=['accent2', 'accent', 'fabric']",
+  "   0.2s seat height None",
+  "full glb textures re-encoded JPEG q92 (14.9 MB)",
+  "   7.2s blend + full glb ok, textures=9",
+  "   7.6s plan svg ok",
+  "   7.7s ifc ok",
+  " 261.9s thumbnail ok",
+  " 279.0s web glb 0.38 MB, tex 512px q75, tris 340, draco=False"
+ ]
+}

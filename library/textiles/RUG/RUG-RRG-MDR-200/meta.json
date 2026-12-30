@@ -1,0 +1,51 @@
+{
+ "code": "RUG-RRG-MDR-200",
+ "dims_m": [
+  2.0,
+  2.0,
+  0.014
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "accent",
+  "fabric"
+ ],
+ "full_tris": 26620,
+ "web_tris": 26620,
+ "web_bytes": 326516,
+ "web_tex_px": 512,
+ "web_draco": true,
+ "textures": [
+  "RUG-RRG-MDR-200_Fabric066Charcoal_Color_2k.jpg",
+  "RUG-RRG-MDR-200_Fabric066Charcoal_NormalGL_2k.jpg",
+  "RUG-RRG-MDR-200_Fabric066Charcoal_Roughness_2k.jpg",
+  "RUG-RRG-MDR-200_Fabric066Oat_Color_2k.jpg",
+  "RUG-RRG-MDR-200_Fabric066Oat_NormalGL_2k.jpg",
+  "RUG-RRG-MDR-200_Fabric066Oat_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/modern_b34.py, rug_round_rings)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/textiles/RUG/RUG-RRG-MDR-200/RUG-RRG-MDR-200.blend",
+  "glb": "library/textiles/RUG/RUG-RRG-MDR-200/RUG-RRG-MDR-200.glb",
+  "web_glb": "library/textiles/RUG/RUG-RRG-MDR-200/RUG-RRG-MDR-200_web.glb",
+  "plan_svg": "library/textiles/RUG/RUG-RRG-MDR-200/RUG-RRG-MDR-200_plan.svg",
+  "ifc": "library/textiles/RUG/RUG-RRG-MDR-200/RUG-RRG-MDR-200.ifc",
+  "thumb": "library/textiles/RUG/RUG-RRG-MDR-200/RUG-RRG-MDR-200_thumb.png",
+  "textures": "library/textiles/RUG/RUG-RRG-MDR-200/textures/"
+ },
+ "build_log": [
+  "   0.4s geometry ok dims=[2.0, 2.0, 0.014] faces=16636 slots=['accent', 'fabric']",
+  "   0.4s seat height None",
+  "   4.3s blend + full glb ok, textures=6",
+  "  31.6s plan svg ok",
+  "  32.5s ifc ok",
+  " 279.3s thumbnail ok",
+  " 287.8s web glb 0.33 MB, tex 512px q75, tris 26620, draco=True"
+ ]
+}

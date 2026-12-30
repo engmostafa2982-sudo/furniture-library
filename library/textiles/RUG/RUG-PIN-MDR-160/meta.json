@@ -1,0 +1,51 @@
+{
+ "code": "RUG-PIN-MDR-160",
+ "dims_m": [
+  1.6,
+  2.3,
+  0.014
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "accent",
+  "fabric"
+ ],
+ "full_tris": 712,
+ "web_tris": 712,
+ "web_bytes": 954300,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "RUG-PIN-MDR-160_Fabric066Sand_Color_2k.jpg",
+  "RUG-PIN-MDR-160_Fabric066Sand_NormalGL_2k.jpg",
+  "RUG-PIN-MDR-160_Fabric066Sand_Roughness_2k.jpg",
+  "RUG-PIN-MDR-160_Fabric084Navy_Color_2k.jpg",
+  "RUG-PIN-MDR-160_Fabric084Navy_NormalGL_2k.jpg",
+  "RUG-PIN-MDR-160_Fabric084Navy_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/modern_b34.py, rug_pinstripe)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/textiles/RUG/RUG-PIN-MDR-160/RUG-PIN-MDR-160.blend",
+  "glb": "library/textiles/RUG/RUG-PIN-MDR-160/RUG-PIN-MDR-160.glb",
+  "web_glb": "library/textiles/RUG/RUG-PIN-MDR-160/RUG-PIN-MDR-160_web.glb",
+  "plan_svg": "library/textiles/RUG/RUG-PIN-MDR-160/RUG-PIN-MDR-160_plan.svg",
+  "ifc": "library/textiles/RUG/RUG-PIN-MDR-160/RUG-PIN-MDR-160.ifc",
+  "thumb": "library/textiles/RUG/RUG-PIN-MDR-160/RUG-PIN-MDR-160_thumb.png",
+  "textures": "library/textiles/RUG/RUG-PIN-MDR-160/textures/"
+ },
+ "build_log": [
+  "   0.3s geometry ok dims=[1.6, 2.3, 0.014] faces=442 slots=['accent', 'fabric']",
+  "   0.3s seat height None",
+  "   4.0s blend + full glb ok, textures=6",
+  "   6.7s plan svg ok",
+  "   7.3s ifc ok",
+  " 266.8s thumbnail ok",
+  " 271.5s web glb 0.95 MB, tex 1024px q82, tris 712, draco=False"
+ ]
+}

@@ -1,0 +1,51 @@
+{
+ "code": "RUG-RRG-MDR-240",
+ "dims_m": [
+  2.4,
+  2.4,
+  0.014
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "accent",
+  "fabric"
+ ],
+ "full_tris": 26620,
+ "web_tris": 26620,
+ "web_bytes": 301216,
+ "web_tex_px": 512,
+ "web_draco": true,
+ "textures": [
+  "RUG-RRG-MDR-240_Fabric066Greige_Color_2k.jpg",
+  "RUG-RRG-MDR-240_Fabric066Greige_NormalGL_2k.jpg",
+  "RUG-RRG-MDR-240_Fabric066Greige_Roughness_2k.jpg",
+  "RUG-RRG-MDR-240_Fabric066White_Color_2k.jpg",
+  "RUG-RRG-MDR-240_Fabric066White_NormalGL_2k.jpg",
+  "RUG-RRG-MDR-240_Fabric066White_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/modern_b34.py, rug_round_rings)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/textiles/RUG/RUG-RRG-MDR-240/RUG-RRG-MDR-240.blend",
+  "glb": "library/textiles/RUG/RUG-RRG-MDR-240/RUG-RRG-MDR-240.glb",
+  "web_glb": "library/textiles/RUG/RUG-RRG-MDR-240/RUG-RRG-MDR-240_web.glb",
+  "plan_svg": "library/textiles/RUG/RUG-RRG-MDR-240/RUG-RRG-MDR-240_plan.svg",
+  "ifc": "library/textiles/RUG/RUG-RRG-MDR-240/RUG-RRG-MDR-240.ifc",
+  "thumb": "library/textiles/RUG/RUG-RRG-MDR-240/RUG-RRG-MDR-240_thumb.png",
+  "textures": "library/textiles/RUG/RUG-RRG-MDR-240/textures/"
+ },
+ "build_log": [
+  "   0.9s geometry ok dims=[2.4, 2.4, 0.014] faces=16636 slots=['accent', 'fabric']",
+  "   0.9s seat height None",
+  "   5.8s blend + full glb ok, textures=6",
+  "  45.2s plan svg ok",
+  "  46.1s ifc ok",
+  " 289.5s thumbnail ok",
+  " 302.7s web glb 0.30 MB, tex 512px q75, tris 26620, draco=True"
+ ]
+}

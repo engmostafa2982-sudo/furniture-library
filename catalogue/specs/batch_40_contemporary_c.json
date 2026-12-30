@@ -1,0 +1,2038 @@
+{
+ "batch": "40-contemporary-c",
+ "items": [
+  {
+   "code": "BED-LCH-CRV-180",
+   "type": "bed",
+   "section": "furniture",
+   "form_family": "CRV",
+   "name_en": "Low channel-headboard bed, oat",
+   "name_ar": "سرير واطي بضهر قنوات، شوفاني",
+   "source": {
+    "kind": "procedural",
+    "builder": "contemp_b40.bed_low_channel",
+    "params": {}
+   },
+   "slots": {
+    "frame": [
+     "MAT-FAB-OAT-066",
+     "MAT-BCL-OAT-001",
+     "MAT-FAB-SND-066",
+     "MAT-FAB-STN-066",
+     "MAT-FAB-BCL-001"
+    ],
+    "base": [
+     "MAT-PNT-BLK-001",
+     "MAT-WOD-OAK-068"
+    ],
+    "bedding": [
+     "MAT-FAB-WHT-066",
+     "MAT-FAB-OAT-066",
+     "MAT-FAB-STN-066"
+    ],
+    "cushion": [
+     "MAT-FAB-OAT-066",
+     "MAT-FAB-BCL-001",
+     "MAT-FAB-STN-066",
+     "MAT-FAB-SND-066"
+    ]
+   },
+   "default_materials": {
+    "frame": "MAT-FAB-OAT-066",
+    "base": "MAT-PNT-BLK-001",
+    "bedding": "MAT-FAB-WHT-066",
+    "cushion": "MAT-FAB-OAT-066"
+   },
+   "styles": [
+    "warm_contemporary",
+    "modern"
+   ],
+   "rooms": [
+    "master_bedroom"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.6,
+    "back": 0,
+    "left": 0.6,
+    "right": 0.6
+   },
+   "price_tier": "luxury",
+   "price_sar": 8900,
+   "price_est": true,
+   "spec_en": "King bed (180 x 200 mattress): a rounded-corner upholstered frame and a low headboard of vertical soft channels, on a recessed plinth, oat fabric; shown made up, (size to follow).",
+   "spec_ar": "سرير كينج (مرتبة 180 × 200): فريم منجد بأركان مدورة وضهر واطي من قنوات طرية طولية، على قاعدة داخلة، قماش شوفاني؛ معروض بالمفارش، (size to follow)."
+  },
+  {
+   "code": "BED-LCH-CRV-160",
+   "type": "bed",
+   "section": "furniture",
+   "form_family": "CRV",
+   "name_en": "Low channel-headboard queen bed, boucle",
+   "name_ar": "سرير كوين واطي بضهر قنوات، بوكليه",
+   "source": {
+    "kind": "procedural",
+    "builder": "contemp_b40.bed_low_channel",
+    "params": {
+     "mw": 1.6,
+     "n": 8
+    }
+   },
+   "slots": {
+    "frame": [
+     "MAT-FAB-BCL-001",
+     "MAT-BCL-OAT-001",
+     "MAT-FAB-OAT-066",
+     "MAT-FAB-SND-066",
+     "MAT-FAB-STN-066"
+    ],
+    "base": [
+     "MAT-PNT-BLK-001",
+     "MAT-WOD-OAK-068"
+    ],
+    "bedding": [
+     "MAT-FAB-WHT-066",
+     "MAT-FAB-OAT-066",
+     "MAT-FAB-STN-066"
+    ],
+    "cushion": [
+     "MAT-FAB-OAT-066",
+     "MAT-FAB-BCL-001",
+     "MAT-FAB-STN-066",
+     "MAT-FAB-SND-066"
+    ]
+   },
+   "default_materials": {
+    "frame": "MAT-FAB-BCL-001",
+    "base": "MAT-PNT-BLK-001",
+    "bedding": "MAT-FAB-WHT-066",
+    "cushion": "MAT-FAB-OAT-066"
+   },
+   "styles": [
+    "warm_contemporary",
+    "modern"
+   ],
+   "rooms": [
+    "master_bedroom"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.6,
+    "back": 0,
+    "left": 0.6,
+    "right": 0.6
+   },
+   "price_tier": "luxury",
+   "price_sar": 7600,
+   "price_est": true,
+   "spec_en": "Queen bed (160 x 200 mattress): the low channel-headboard design in ivory boucle; shown made up, (size to follow).",
+   "spec_ar": "سرير كوين (مرتبة 160 × 200): نفس تصميم الضهر القنوات الواطي بوكليه أوف وايت؛ معروض بالمفارش، (size to follow)."
+  },
+  {
+   "code": "BED-FLT-CRV-180",
+   "type": "bed",
+   "section": "furniture",
+   "form_family": "CRV",
+   "name_en": "Floating oak platform bed, pillow headboard",
+   "name_ar": "سرير منصة بلوط عايم، ضهر مخدة",
+   "source": {
+    "kind": "procedural",
+    "builder": "contemp_b40.bed_oak_floating",
+    "params": {}
+   },
+   "slots": {
+    "wood": [
+     "MAT-WOD-OAK-068",
+     "MAT-WOD-WAL-066",
+     "MAT-WOD-SMK-068"
+    ],
+    "base": [
+     "MAT-PNT-BLK-001"
+    ],
+    "fabric": [
+     "MAT-FAB-OAT-066",
+     "MAT-BCL-OAT-001",
+     "MAT-FAB-SND-066",
+     "MAT-FAB-STN-066",
+     "MAT-FAB-BCL-001"
+    ],
+    "bedding": [
+     "MAT-FAB-WHT-066",
+     "MAT-FAB-OAT-066",
+     "MAT-FAB-STN-066"
+    ],
+    "cushion": [
+     "MAT-FAB-OAT-066",
+     "MAT-FAB-BCL-001",
+     "MAT-FAB-STN-066",
+     "MAT-FAB-SND-066"
+    ]
+   },
+   "default_materials": {
+    "wood": "MAT-WOD-OAK-068",
+    "base": "MAT-PNT-BLK-001",
+    "fabric": "MAT-FAB-OAT-066",
+    "bedding": "MAT-FAB-WHT-066",
+    "cushion": "MAT-FAB-OAT-066"
+   },
+   "styles": [
+    "warm_contemporary",
+    "modern"
+   ],
+   "rooms": [
+    "master_bedroom"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.6,
+    "back": 0,
+    "left": 0.6,
+    "right": 0.6
+   },
+   "price_tier": "luxury",
+   "price_sar": 10400,
+   "price_est": true,
+   "spec_en": "King bed (180 x 200 mattress): a solid oak platform with rounded corners that appears to float on a deeply recessed dark plinth, an upholstered pillow headboard on an oak back panel; shown made up, (size to follow).",
+   "spec_ar": "سرير كينج (مرتبة 180 × 200): منصة بلوط مصمت بأركان مدورة شكلها عايم على قاعدة غامقة داخلة كتير، وضهر مخدة منجد على لوح ضهر بلوط؛ معروض بالمفارش، (size to follow)."
+  },
+  {
+   "code": "BED-FLT-CRV-160",
+   "type": "bed",
+   "section": "furniture",
+   "form_family": "CRV",
+   "name_en": "Floating walnut platform queen bed",
+   "name_ar": "سرير كوين منصة جوز عايم",
+   "source": {
+    "kind": "procedural",
+    "builder": "contemp_b40.bed_oak_floating",
+    "params": {
+     "mw": 1.6
+    }
+   },
+   "slots": {
+    "wood": [
+     "MAT-WOD-WAL-066",
+     "MAT-WOD-OAK-068"
+    ],
+    "base": [
+     "MAT-PNT-BLK-001"
+    ],
+    "fabric": [
+     "MAT-FAB-SND-066",
+     "MAT-BCL-OAT-001",
+     "MAT-FAB-OAT-066",
+     "MAT-FAB-STN-066",
+     "MAT-FAB-BCL-001"
+    ],
+    "bedding": [
+     "MAT-FAB-WHT-066",
+     "MAT-FAB-OAT-066",
+     "MAT-FAB-STN-066"
+    ],
+    "cushion": [
+     "MAT-FAB-OAT-066",
+     "MAT-FAB-BCL-001",
+     "MAT-FAB-STN-066",
+     "MAT-FAB-SND-066"
+    ]
+   },
+   "default_materials": {
+    "wood": "MAT-WOD-WAL-066",
+    "base": "MAT-PNT-BLK-001",
+    "fabric": "MAT-FAB-SND-066",
+    "bedding": "MAT-FAB-WHT-066",
+    "cushion": "MAT-FAB-OAT-066"
+   },
+   "styles": [
+    "warm_contemporary",
+    "modern"
+   ],
+   "rooms": [
+    "master_bedroom"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.6,
+    "back": 0,
+    "left": 0.6,
+    "right": 0.6
+   },
+   "price_tier": "luxury",
+   "price_sar": 8800,
+   "price_est": true,
+   "spec_en": "Queen bed (160 x 200 mattress): the floating platform design in walnut with a sand pillow headboard; shown made up, (size to follow).",
+   "spec_ar": "سرير كوين (مرتبة 160 × 200): نفس تصميم المنصة العايمة جوز بضهر مخدة رملي؛ معروض بالمفارش، (size to follow)."
+  },
+  {
+   "code": "NST-DRM-CRV-045",
+   "type": "nightstand",
+   "section": "furniture",
+   "form_family": "CRV",
+   "name_en": "Round drum nightstand, oak",
+   "name_ar": "كومودينو درام مدور، بلوط",
+   "source": {
+    "kind": "procedural",
+    "builder": "contemp_b40.nightstand_drum",
+    "params": {}
+   },
+   "slots": {
+    "body": [
+     "MAT-WOD-OAK-068",
+     "MAT-WOD-WAL-066",
+     "MAT-PNT-WHT-001",
+     "MAT-PLS-LIM-001"
+    ],
+    "base": [
+     "MAT-PNT-BLK-001",
+     "MAT-WOD-OAK-068"
+    ]
+   },
+   "default_materials": {
+    "body": "MAT-WOD-OAK-068",
+    "base": "MAT-PNT-BLK-001"
+   },
+   "styles": [
+    "warm_contemporary",
+    "modern"
+   ],
+   "rooms": [
+    "master_bedroom"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.5,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "mid",
+   "price_sar": 1350,
+   "price_est": true,
+   "spec_en": "Nightstand: a round drum with one curved-front drawer and a shadow-gap pull, on a recessed round plinth, (size to follow).",
+   "spec_ar": "كومودينو: درام مدور بدرج واحد واجهته مقوسة ومقبض فاصل ضل، على قاعدة مدورة داخلة، (size to follow)."
+  },
+  {
+   "code": "NST-DRM-CRV-040",
+   "type": "nightstand",
+   "section": "furniture",
+   "form_family": "CRV",
+   "name_en": "Small drum nightstand, plaster",
+   "name_ar": "كومودينو درام صغير، جبس",
+   "source": {
+    "kind": "procedural",
+    "builder": "contemp_b40.nightstand_drum",
+    "params": {
+     "Dm": 0.4,
+     "H": 0.5
+    }
+   },
+   "slots": {
+    "body": [
+     "MAT-PLS-LIM-001",
+     "MAT-PNT-WHT-001",
+     "MAT-WOD-OAK-068"
+    ],
+    "base": [
+     "MAT-PNT-BLK-001"
+    ]
+   },
+   "default_materials": {
+    "body": "MAT-PLS-LIM-001",
+    "base": "MAT-PNT-BLK-001"
+   },
+   "styles": [
+    "warm_contemporary",
+    "modern"
+   ],
+   "rooms": [
+    "master_bedroom"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.5,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "mid",
+   "price_sar": 1150,
+   "price_est": true,
+   "spec_en": "Nightstand: the 40 cm round drum in limewash plaster finish, (size to follow).",
+   "spec_ar": "كومودينو: نفس الدرام المدور 40 سم تشطيب جبس جيري، (size to follow)."
+  },
+  {
+   "code": "CHS-TLR-CRV-080",
+   "type": "chest",
+   "section": "furniture",
+   "form_family": "CRV",
+   "name_en": "Tall rounded-corner chest, five drawers, oak",
+   "name_ar": "شوفونيرة طويلة بأركان مدورة، 5 أدراج، بلوط",
+   "source": {
+    "kind": "procedural",
+    "builder": "contemp_b40.chest_tall_rounded",
+    "params": {}
+   },
+   "slots": {
+    "body": [
+     "MAT-WOD-OAK-068",
+     "MAT-WOD-WAL-066",
+     "MAT-PNT-WHT-001"
+    ],
+    "base": [
+     "MAT-PNT-BLK-001",
+     "MAT-WOD-OAK-068"
+    ]
+   },
+   "default_materials": {
+    "body": "MAT-WOD-OAK-068",
+    "base": "MAT-PNT-BLK-001"
+   },
+   "styles": [
+    "warm_contemporary",
+    "modern"
+   ],
+   "rooms": [
+    "master_bedroom"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.6,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "premium",
+   "price_sar": 3800,
+   "price_est": true,
+   "spec_en": "Tall chest: five drawers with shadow-gap pulls in a case with rounded vertical corners, on a recessed plinth, (size to follow).",
+   "spec_ar": "شوفونيرة طويلة: 5 أدراج بمقابض فاصل ضل في علبة بأركان طولية مدورة، على قاعدة داخلة، (size to follow)."
+  },
+  {
+   "code": "CHS-TLR-CRV-100",
+   "type": "chest",
+   "section": "furniture",
+   "form_family": "CRV",
+   "name_en": "Wide rounded-corner chest, walnut",
+   "name_ar": "شوفونيرة عريضة بأركان مدورة، جوز",
+   "source": {
+    "kind": "procedural",
+    "builder": "contemp_b40.chest_tall_rounded",
+    "params": {
+     "W": 1.0,
+     "H": 1.3,
+     "n": 6
+    }
+   },
+   "slots": {
+    "body": [
+     "MAT-WOD-WAL-066",
+     "MAT-WOD-OAK-068"
+    ],
+    "base": [
+     "MAT-PNT-BLK-001"
+    ]
+   },
+   "default_materials": {
+    "body": "MAT-WOD-WAL-066",
+    "base": "MAT-PNT-BLK-001"
+   },
+   "styles": [
+    "warm_contemporary",
+    "modern"
+   ],
+   "rooms": [
+    "master_bedroom"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.6,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "premium",
+   "price_sar": 4500,
+   "price_est": true,
+   "spec_en": "Chest 100 cm: six drawers in the rounded-corner case, walnut, (size to follow).",
+   "spec_ar": "شوفونيرة 100 سم: 6 أدراج في نفس العلبة بالأركان المدورة، جوز، (size to follow)."
+  },
+  {
+   "code": "DTM-OVL-CRV-110",
+   "type": "dressing_table",
+   "section": "furniture",
+   "form_family": "CRV",
+   "name_en": "Dressing table with oval mirror, oak",
+   "name_ar": "تسريحة بمراية بيضاوي، بلوط",
+   "source": {
+    "kind": "procedural",
+    "builder": "contemp_b40.dressing_table_oval_mirror",
+    "params": {}
+   },
+   "slots": {
+    "wood": [
+     "MAT-WOD-OAK-068",
+     "MAT-WOD-WAL-066",
+     "MAT-PNT-WHT-001"
+    ],
+    "glass": [
+     "MAT-GLS-MIR-001"
+    ]
+   },
+   "default_materials": {
+    "wood": "MAT-WOD-OAK-068",
+    "glass": "MAT-GLS-MIR-001"
+   },
+   "styles": [
+    "warm_contemporary",
+    "modern"
+   ],
+   "rooms": [
+    "master_bedroom"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.7,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "premium",
+   "price_sar": 3200,
+   "price_est": true,
+   "spec_en": "Dressing table: a rounded-end oak top with a slim drawer box on four slim round legs, with an oval mirror on a stand fixed at the back, (size to follow).",
+   "spec_ar": "تسريحة: سطح بلوط بأطراف مدورة ودرج رفيع على 4 رجول مدورة رفيعة، ومراية بيضاوي على حامل مثبت ورا، (size to follow)."
+  },
+  {
+   "code": "BEN-PLU-CRV-140",
+   "type": "bench",
+   "section": "furniture",
+   "form_family": "CRV",
+   "name_en": "Upholstered pill bench, oat boucle",
+   "name_ar": "بنش منجد شكل كبسولة، بوكليه شوفاني",
+   "source": {
+    "kind": "procedural",
+    "builder": "contemp_b40.bench_pill_upholstered",
+    "params": {}
+   },
+   "slots": {
+    "fabric": [
+     "MAT-BCL-OAT-001",
+     "MAT-FAB-OAT-066",
+     "MAT-FAB-SND-066",
+     "MAT-FAB-STN-066",
+     "MAT-FAB-BCL-001"
+    ],
+    "wood": [
+     "MAT-WOD-OAK-068",
+     "MAT-WOD-WAL-066"
+    ]
+   },
+   "default_materials": {
+    "fabric": "MAT-BCL-OAT-001",
+    "wood": "MAT-WOD-OAK-068"
+   },
+   "styles": [
+    "warm_contemporary",
+    "modern"
+   ],
+   "rooms": [
+    "master_bedroom",
+    "entrance"
+   ],
+   "seats": 2,
+   "seat_height": 0.46,
+   "clearance": {
+    "front": 0.5,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "mid",
+   "price_sar": 1950,
+   "price_est": true,
+   "spec_en": "Bed-end bench: a fully upholstered pill-shaped seat on four slim round oak legs, oat boucle, (size to follow).",
+   "spec_ar": "بنش آخر السرير: قعدة منجدة بالكامل شكل كبسولة على 4 رجول بلوط مدورة رفيعة، بوكليه شوفاني، (size to follow)."
+  },
+  {
+   "code": "BEN-PLU-CRV-110",
+   "type": "bench",
+   "section": "furniture",
+   "form_family": "CRV",
+   "name_en": "Short upholstered pill bench, taupe velvet",
+   "name_ar": "بنش منجد كبسولة قصير، قطيفة توب",
+   "source": {
+    "kind": "procedural",
+    "builder": "contemp_b40.bench_pill_upholstered",
+    "params": {
+     "W": 1.1,
+     "D": 0.4
+    }
+   },
+   "slots": {
+    "fabric": [
+     "MAT-FAB-TAU-084",
+     "MAT-FAB-IVR-084",
+     "MAT-FAB-GRY-084"
+    ],
+    "wood": [
+     "MAT-WOD-WAL-066",
+     "MAT-WOD-OAK-068"
+    ]
+   },
+   "default_materials": {
+    "fabric": "MAT-FAB-TAU-084",
+    "wood": "MAT-WOD-WAL-066"
+   },
+   "styles": [
+    "warm_contemporary",
+    "modern"
+   ],
+   "rooms": [
+    "master_bedroom",
+    "entrance"
+   ],
+   "seats": 2,
+   "seat_height": 0.46,
+   "clearance": {
+    "front": 0.5,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "mid",
+   "price_sar": 1650,
+   "price_est": true,
+   "spec_en": "Bench 110 cm: the upholstered pill seat in taupe velvet on walnut legs, (size to follow).",
+   "spec_ar": "بنش 110 سم: نفس القعدة الكبسولة قطيفة توب على رجول جوز، (size to follow)."
+  },
+  {
+   "code": "ARM-SLP-CRV-062",
+   "type": "armchair",
+   "section": "furniture",
+   "form_family": "CRV",
+   "name_en": "Rounded slipper chair, oat",
+   "name_ar": "كرسي سليبر مدور، شوفاني",
+   "source": {
+    "kind": "procedural",
+    "builder": "contemp_b40.chair_slipper_round",
+    "params": {}
+   },
+   "slots": {
+    "fabric": [
+     "MAT-FAB-OAT-066",
+     "MAT-BCL-OAT-001",
+     "MAT-FAB-SND-066",
+     "MAT-FAB-STN-066",
+     "MAT-FAB-BCL-001"
+    ],
+    "wood": [
+     "MAT-WOD-OAK-068",
+     "MAT-WOD-WAL-066"
+    ]
+   },
+   "default_materials": {
+    "fabric": "MAT-FAB-OAT-066",
+    "wood": "MAT-WOD-OAK-068"
+   },
+   "styles": [
+    "warm_contemporary",
+    "modern"
+   ],
+   "rooms": [
+    "master_bedroom",
+    "living"
+   ],
+   "seats": 1,
+   "seat_height": 0.43,
+   "clearance": {
+    "front": 0.6,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "mid",
+   "price_sar": 2400,
+   "price_est": true,
+   "spec_en": "Slipper chair: an armless upholstered chair with a rounded tapering back flowing into a deep seat, on short round oak legs, (size to follow).",
+   "spec_ar": "كرسي سليبر: كرسي منجد من غير مساند بضهر مدور بيضيق لفوق ماشي في قعدة عميقة، على رجول بلوط مدورة قصيرة، (size to follow)."
+  },
+  {
+   "code": "ARM-SLP-CRV-066",
+   "type": "armchair",
+   "section": "furniture",
+   "form_family": "CRV",
+   "name_en": "Rounded slipper chair, sage boucle",
+   "name_ar": "كرسي سليبر مدور، بوكليه مريمية",
+   "source": {
+    "kind": "procedural",
+    "builder": "contemp_b40.chair_slipper_round",
+    "params": {
+     "W": 0.66,
+     "D": 0.7
+    }
+   },
+   "slots": {
+    "fabric": [
+     "MAT-BCL-SGE-001",
+     "MAT-BCL-OAT-001",
+     "MAT-FAB-OAT-066"
+    ],
+    "wood": [
+     "MAT-WOD-OAK-068",
+     "MAT-WOD-WAL-066"
+    ]
+   },
+   "default_materials": {
+    "fabric": "MAT-BCL-SGE-001",
+    "wood": "MAT-WOD-OAK-068"
+   },
+   "styles": [
+    "warm_contemporary",
+    "modern"
+   ],
+   "rooms": [
+    "master_bedroom",
+    "living"
+   ],
+   "seats": 1,
+   "seat_height": 0.43,
+   "clearance": {
+    "front": 0.6,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "premium",
+   "price_sar": 2600,
+   "price_est": true,
+   "spec_en": "Slipper chair: the rounded armless design at 66 cm in sage boucle, (size to follow).",
+   "spec_ar": "كرسي سليبر: نفس التصميم المدور من غير مساند 66 سم بوكليه مريمية، (size to follow)."
+  },
+  {
+   "code": "BSN-DOM-CRV-040",
+   "type": "basin",
+   "section": "sanitary",
+   "form_family": "CRV",
+   "name_en": "Round dome countertop basin, matt white",
+   "name_ar": "حوض فوق الرخامة مدور قبة، أبيض مطفي",
+   "source": {
+    "kind": "procedural",
+    "builder": "contemp_b40.basin_dome_round",
+    "params": {}
+   },
+   "slots": {
+    "ceramic": [
+     "MAT-CER-WHT-001",
+     "MAT-PLS-LIM-001",
+     "MAT-STN-TRV-009"
+    ]
+   },
+   "default_materials": {
+    "ceramic": "MAT-CER-WHT-001"
+   },
+   "styles": [
+    "warm_contemporary",
+    "modern"
+   ],
+   "rooms": [
+    "bathroom"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.0,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "mid",
+   "price_sar": 1250,
+   "price_est": true,
+   "spec_en": "Countertop basin 40 cm: a round vessel whose outside rises in a soft dome to a thin rim, matt white ceramic; waste and tap separate, (size to follow).",
+   "spec_ar": "حوض فوق الرخامة 40 سم: حوض مدور جسمه الخارجي طالع قبة ناعمة لحرف رفيع، سيراميك أبيض مطفي؛ الصرف والخلاط منفصلين، (size to follow)."
+  },
+  {
+   "code": "BSN-DOM-CRV-034",
+   "type": "basin",
+   "section": "sanitary",
+   "form_family": "CRV",
+   "name_en": "Small dome basin, travertine-look",
+   "name_ar": "حوض قبة صغير، شكل الترافرتين",
+   "source": {
+    "kind": "procedural",
+    "builder": "contemp_b40.basin_dome_round",
+    "params": {
+     "R": 0.17,
+     "H": 0.13
+    }
+   },
+   "slots": {
+    "ceramic": [
+     "MAT-STN-TRV-009",
+     "MAT-CER-WHT-001"
+    ]
+   },
+   "default_materials": {
+    "ceramic": "MAT-STN-TRV-009"
+   },
+   "styles": [
+    "warm_contemporary",
+    "modern"
+   ],
+   "rooms": [
+    "bathroom"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.0,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "mid",
+   "price_sar": 1450,
+   "price_est": true,
+   "spec_en": "Countertop basin 34 cm: the dome vessel in travertine-look cast stone, (size to follow).",
+   "spec_ar": "حوض فوق الرخامة 34 سم: نفس الحوض القبة حجر مصبوب شكل الترافرتين، (size to follow)."
+  },
+  {
+   "code": "TWR-RNG-CRV-020",
+   "type": "towel_ring",
+   "section": "sanitary",
+   "form_family": "CRV",
+   "name_en": "Round towel ring, brushed brass",
+   "name_ar": "حلقة فوط مدورة، نحاس مطفي",
+   "source": {
+    "kind": "procedural",
+    "builder": "contemp_b40.towel_ring_round",
+    "params": {}
+   },
+   "slots": {
+    "metal": [
+     "MAT-MET-BRS-007",
+     "MAT-MET-MBK-001",
+     "MAT-MET-CHR-001"
+    ]
+   },
+   "default_materials": {
+    "metal": "MAT-MET-BRS-007"
+   },
+   "styles": [
+    "warm_contemporary",
+    "modern"
+   ],
+   "rooms": [
+    "bathroom"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.0,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "budget",
+   "price_sar": 260,
+   "price_est": true,
+   "spec_en": "Towel ring: a solid round ring hung from a short arm on a round wall rose, brushed brass, (size to follow).",
+   "spec_ar": "حلقة فوط: حلقة مدورة مصمتة متعلقة بدراع قصير على قاعدة حيطة مدورة، نحاس مطفي، (size to follow)."
+  },
+  {
+   "code": "MIR-PSH-CRV-055",
+   "type": "mirror",
+   "section": "decor",
+   "form_family": "CRV",
+   "name_en": "Pill mirror with ledge shelf, oak",
+   "name_ar": "مراية كبسولة برف صغير، بلوط",
+   "source": {
+    "kind": "procedural",
+    "builder": "contemp_b40.mirror_pill_shelf",
+    "params": {}
+   },
+   "slots": {
+    "glass": [
+     "MAT-GLS-MIR-001"
+    ],
+    "wood": [
+     "MAT-WOD-OAK-068",
+     "MAT-WOD-WAL-066",
+     "MAT-PNT-WHT-001"
+    ]
+   },
+   "default_materials": {
+    "glass": "MAT-GLS-MIR-001",
+    "wood": "MAT-WOD-OAK-068"
+   },
+   "styles": [
+    "warm_contemporary",
+    "modern"
+   ],
+   "rooms": [
+    "bathroom",
+    "entrance"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.0,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "mid",
+   "price_sar": 950,
+   "price_est": true,
+   "spec_en": "Bathroom mirror: a pill-shaped mirror on a thin rounded-end oak ledge shelf at its base, (size to follow).",
+   "spec_ar": "مراية حمام: مراية شكل كبسولة على رف بلوط رفيع بأطراف مدورة تحتها، (size to follow)."
+  },
+  {
+   "code": "PND-OVC-CRV-060",
+   "type": "pendant",
+   "section": "lighting",
+   "form_family": "CRV",
+   "name_en": "Three-ovoid opal pendant, brass canopy",
+   "name_ar": "نجفة 3 بيضاوي أوبال، قاعدة نحاس",
+   "source": {
+    "kind": "procedural",
+    "builder": "contemp_b40.pendant_ovoid_cluster",
+    "params": {}
+   },
+   "slots": {
+    "glass": [
+     "MAT-GLS-OPL-001"
+    ],
+    "base": [
+     "MAT-MET-BRS-007",
+     "MAT-PNT-WHT-001",
+     "MAT-MET-MBK-001"
+    ]
+   },
+   "default_materials": {
+    "glass": "MAT-GLS-OPL-001",
+    "base": "MAT-MET-BRS-007"
+   },
+   "styles": [
+    "warm_contemporary",
+    "modern"
+   ],
+   "rooms": [
+    "dining",
+    "master_bedroom",
+    "living"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.0,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "mid",
+   "price_sar": 1650,
+   "price_est": true,
+   "spec_en": "Pendant: three opal glass ovoids at staggered heights hung from a pill-shaped brass canopy, E14, (size to follow).",
+   "spec_ar": "نجفة: 3 بيضاوي زجاج أوبال على ارتفاعات مختلفة متعلقين من قاعدة نحاس شكل كبسولة، E14، (size to follow)."
+  },
+  {
+   "code": "PND-OVC-CRV-090",
+   "type": "pendant",
+   "section": "lighting",
+   "form_family": "CRV",
+   "name_en": "Five-ovoid opal pendant for a long table",
+   "name_ar": "نجفة 5 بيضاوي أوبال لترابيزة طويلة",
+   "source": {
+    "kind": "procedural",
+    "builder": "contemp_b40.pendant_ovoid_cluster",
+    "params": {
+     "W": 0.9,
+     "n": 5
+    }
+   },
+   "slots": {
+    "glass": [
+     "MAT-GLS-OPL-001"
+    ],
+    "base": [
+     "MAT-MET-BRS-007",
+     "MAT-PNT-WHT-001",
+     "MAT-MET-MBK-001"
+    ]
+   },
+   "default_materials": {
+    "glass": "MAT-GLS-OPL-001",
+    "base": "MAT-MET-BRS-007"
+   },
+   "styles": [
+    "warm_contemporary",
+    "modern"
+   ],
+   "rooms": [
+    "dining"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.0,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "mid",
+   "price_sar": 2400,
+   "price_est": true,
+   "spec_en": "Pendant: five opal ovoids along a 90 cm pill canopy over a long dining table, E14, (size to follow).",
+   "spec_ar": "نجفة: 5 بيضاوي أوبال على قاعدة كبسولة 90 سم فوق ترابيزة سفرة طويلة، E14، (size to follow)."
+  },
+  {
+   "code": "FLP-PPC-CRV-130",
+   "type": "floor_lamp",
+   "section": "lighting",
+   "form_family": "CRV",
+   "name_en": "Paper column floor lamp",
+   "name_ar": "لامبدير عمود ورق",
+   "source": {
+    "kind": "procedural",
+    "builder": "contemp_b40.floor_lamp_paper_column",
+    "params": {}
+   },
+   "slots": {
+    "shade": [
+     "MAT-PAP-RIC-001",
+     "MAT-FAB-LIN-066"
+    ],
+    "base": [
+     "MAT-WOD-OAK-068",
+     "MAT-PNT-BLK-001",
+     "MAT-PNT-WHT-001"
+    ],
+    "bulb": [
+     "MAT-LGT-BLB-001"
+    ]
+   },
+   "default_materials": {
+    "shade": "MAT-PAP-RIC-001",
+    "base": "MAT-WOD-OAK-068",
+    "bulb": "MAT-LGT-BLB-001"
+   },
+   "styles": [
+    "warm_contemporary",
+    "modern"
+   ],
+   "rooms": [
+    "living",
+    "master_bedroom"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.0,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "mid",
+   "price_sar": 890,
+   "price_est": true,
+   "spec_en": "Floor lamp: a tall cylinder of ribbed rice paper on a slim round oak foot ring, E27, (size to follow).",
+   "spec_ar": "لامبدير: أسطوانة طويلة من ورق الأرز المضلع على حلقة قدم بلوط مدورة رفيعة، E27، (size to follow)."
+  },
+  {
+   "code": "FLP-PPC-CRV-160",
+   "type": "floor_lamp",
+   "section": "lighting",
+   "form_family": "CRV",
+   "name_en": "Tall paper column floor lamp",
+   "name_ar": "لامبدير عمود ورق طويل",
+   "source": {
+    "kind": "procedural",
+    "builder": "contemp_b40.floor_lamp_paper_column",
+    "params": {
+     "H": 1.6,
+     "Dm": 0.35
+    }
+   },
+   "slots": {
+    "shade": [
+     "MAT-PAP-RIC-001",
+     "MAT-FAB-LIN-066"
+    ],
+    "base": [
+     "MAT-WOD-OAK-068",
+     "MAT-PNT-BLK-001"
+    ],
+    "bulb": [
+     "MAT-LGT-BLB-001"
+    ]
+   },
+   "default_materials": {
+    "shade": "MAT-PAP-RIC-001",
+    "base": "MAT-WOD-OAK-068",
+    "bulb": "MAT-LGT-BLB-001"
+   },
+   "styles": [
+    "warm_contemporary",
+    "modern"
+   ],
+   "rooms": [
+    "living"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.0,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "mid",
+   "price_sar": 1150,
+   "price_est": true,
+   "spec_en": "Floor lamp: the ribbed paper column at 160 cm, 35 cm across, (size to follow).",
+   "spec_ar": "لامبدير: نفس العمود الورق المضلع 160 سم وقطره 35 سم، (size to follow)."
+  },
+  {
+   "code": "TLP-ORB-CRV-036",
+   "type": "table_lamp",
+   "section": "lighting",
+   "form_family": "CRV",
+   "name_en": "Opal orb lamp on a travertine plinth",
+   "name_ar": "أباجورة كورة أوبال على قاعدة ترافرتين",
+   "source": {
+    "kind": "procedural",
+    "builder": "contemp_b40.table_lamp_orb_plinth",
+    "params": {}
+   },
+   "slots": {
+    "glass": [
+     "MAT-GLS-OPL-001"
+    ],
+    "base": [
+     "MAT-STN-TRV-009",
+     "MAT-WOD-OAK-068",
+     "MAT-STN-BLK-016",
+     "MAT-PLS-LIM-001"
+    ]
+   },
+   "default_materials": {
+    "glass": "MAT-GLS-OPL-001",
+    "base": "MAT-STN-TRV-009"
+   },
+   "styles": [
+    "warm_contemporary",
+    "modern"
+   ],
+   "rooms": [
+    "master_bedroom",
+    "living"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.0,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "budget",
+   "price_sar": 690,
+   "price_est": true,
+   "spec_en": "Table lamp: an opal glass orb resting in a shallow cup on a rounded-square travertine-look plinth, E14, (size to follow).",
+   "spec_ar": "أباجورة: كورة زجاج أوبال مرتاحة في كاس واطي على قاعدة مربعة مدورة الأركان شكل الترافرتين، E14، (size to follow)."
+  },
+  {
+   "code": "CLG-DOM-CRV-040",
+   "type": "ceiling_light",
+   "section": "lighting",
+   "form_family": "CRV",
+   "name_en": "Soft opal dome flush ceiling light",
+   "name_ar": "لمبة سقف لازقة قبة أوبال ناعمة",
+   "source": {
+    "kind": "procedural",
+    "builder": "contemp_b40.ceiling_dome_soft",
+    "params": {}
+   },
+   "slots": {
+    "glass": [
+     "MAT-GLS-OPL-001"
+    ],
+    "metal": [
+     "MAT-PNT-WHT-001",
+     "MAT-MET-BRS-007"
+    ]
+   },
+   "default_materials": {
+    "glass": "MAT-GLS-OPL-001",
+    "metal": "MAT-PNT-WHT-001"
+   },
+   "styles": [
+    "warm_contemporary",
+    "modern"
+   ],
+   "rooms": [
+    "master_bedroom",
+    "entrance",
+    "bathroom"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.0,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "budget",
+   "price_sar": 650,
+   "price_est": true,
+   "spec_en": "Flush ceiling light: a soft opal glass dome in a slim plaster-white rim, LED, (size to follow).",
+   "spec_ar": "لمبة سقف لازقة: قبة زجاج أوبال ناعمة في إطار أبيض جبسي رفيع، LED، (size to follow)."
+  },
+  {
+   "code": "CLG-DOM-CRV-060",
+   "type": "ceiling_light",
+   "section": "lighting",
+   "form_family": "CRV",
+   "name_en": "Large soft opal dome ceiling light",
+   "name_ar": "لمبة سقف قبة أوبال ناعمة كبيرة",
+   "source": {
+    "kind": "procedural",
+    "builder": "contemp_b40.ceiling_dome_soft",
+    "params": {
+     "Dm": 0.6,
+     "H": 0.15
+    }
+   },
+   "slots": {
+    "glass": [
+     "MAT-GLS-OPL-001"
+    ],
+    "metal": [
+     "MAT-MET-BRS-007",
+     "MAT-PNT-WHT-001"
+    ]
+   },
+   "default_materials": {
+    "glass": "MAT-GLS-OPL-001",
+    "metal": "MAT-MET-BRS-007"
+   },
+   "styles": [
+    "warm_contemporary",
+    "modern"
+   ],
+   "rooms": [
+    "living",
+    "master_bedroom"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.0,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "mid",
+   "price_sar": 950,
+   "price_est": true,
+   "spec_en": "Flush ceiling light: the 60 cm soft opal dome with a brass rim, LED, (size to follow).",
+   "spec_ar": "لمبة سقف لازقة: نفس القبة الأوبال 60 سم بإطار نحاس، LED، (size to follow)."
+  },
+  {
+   "code": "MIR-WAV-CRV-070",
+   "type": "mirror",
+   "section": "decor",
+   "form_family": "CRV",
+   "name_en": "Wavy-edge oval mirror, brass",
+   "name_ar": "مراية بيضاوي بحرف مموج، نحاس",
+   "source": {
+    "kind": "procedural",
+    "builder": "contemp_b40.mirror_wavy",
+    "params": {}
+   },
+   "slots": {
+    "frame": [
+     "MAT-MET-BRS-007",
+     "MAT-WOD-OAK-068",
+     "MAT-PNT-WHT-001",
+     "MAT-MET-MBK-001"
+    ],
+    "glass": [
+     "MAT-GLS-MIR-001"
+    ]
+   },
+   "default_materials": {
+    "frame": "MAT-MET-BRS-007",
+    "glass": "MAT-GLS-MIR-001"
+   },
+   "styles": [
+    "warm_contemporary",
+    "modern"
+   ],
+   "rooms": [
+    "entrance",
+    "master_bedroom",
+    "bathroom"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.0,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "mid",
+   "price_sar": 1150,
+   "price_est": true,
+   "spec_en": "Wall mirror: an oval with a softly wavy edge in a slim continuous brushed-brass frame, (size to follow).",
+   "spec_ar": "مراية حيطة: بيضاوي بحرف مموج ناعم في برواز نحاس مطفي رفيع متصل، (size to follow)."
+  },
+  {
+   "code": "MIR-WAV-CRV-090",
+   "type": "mirror",
+   "section": "decor",
+   "form_family": "CRV",
+   "name_en": "Large wavy-edge mirror, oak",
+   "name_ar": "مراية كبيرة بحرف مموج، بلوط",
+   "source": {
+    "kind": "procedural",
+    "builder": "contemp_b40.mirror_wavy",
+    "params": {
+     "W": 0.9,
+     "H": 1.2,
+     "n": 7
+    }
+   },
+   "slots": {
+    "frame": [
+     "MAT-WOD-OAK-068",
+     "MAT-MET-BRS-007",
+     "MAT-PNT-WHT-001"
+    ],
+    "glass": [
+     "MAT-GLS-MIR-001"
+    ]
+   },
+   "default_materials": {
+    "frame": "MAT-WOD-OAK-068",
+    "glass": "MAT-GLS-MIR-001"
+   },
+   "styles": [
+    "warm_contemporary",
+    "modern"
+   ],
+   "rooms": [
+    "entrance",
+    "living"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.0,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "mid",
+   "price_sar": 1550,
+   "price_est": true,
+   "spec_en": "Wall mirror: the wavy-edge oval at 90 x 120 cm in an oak frame, (size to follow).",
+   "spec_ar": "مراية حيطة: نفس البيضاوي المموج 90 × 120 سم في برواز بلوط، (size to follow)."
+  },
+  {
+   "code": "ART-PLA-CRV-070",
+   "type": "wall_art",
+   "section": "decor",
+   "form_family": "CRV",
+   "name_en": "Plaster arcs relief art, oak frame",
+   "name_ar": "لوحة أقواس جبس بارزة، برواز بلوط",
+   "source": {
+    "kind": "procedural",
+    "builder": "contemp_b40.art_plaster_arcs",
+    "params": {}
+   },
+   "slots": {
+    "panel": [
+     "MAT-PLS-LIM-001",
+     "MAT-PNT-WHT-001"
+    ],
+    "relief": [
+     "MAT-PLS-LIM-001",
+     "MAT-PNT-WHT-001"
+    ],
+    "frame": [
+     "MAT-WOD-OAK-068",
+     "MAT-WOD-WAL-066",
+     "MAT-PNT-WHT-001"
+    ]
+   },
+   "default_materials": {
+    "panel": "MAT-PLS-LIM-001",
+    "relief": "MAT-PLS-LIM-001",
+    "frame": "MAT-WOD-OAK-068"
+   },
+   "styles": [
+    "warm_contemporary",
+    "modern"
+   ],
+   "rooms": [
+    "living",
+    "master_bedroom",
+    "entrance"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.0,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "mid",
+   "price_sar": 850,
+   "price_est": true,
+   "spec_en": "Wall art: a framed plaster panel with three nested raised arcs in low relief, oak frame, (size to follow).",
+   "spec_ar": "لوحة حيطة: لوح جبس في برواز عليه 3 أقواس متداخلة بارزة نقش واطي، برواز بلوط، (size to follow)."
+  },
+  {
+   "code": "VAS-AMP-CRV-045",
+   "type": "vase",
+   "section": "decor",
+   "form_family": "CRV",
+   "name_en": "Soft amphora vase, matt glaze",
+   "name_ar": "فازة أمفورا ناعمة، جليز مطفي",
+   "source": {
+    "kind": "procedural",
+    "builder": "contemp_b40.vase_amphora_soft",
+    "params": {}
+   },
+   "slots": {
+    "ceramic": [
+     "MAT-CER-WHT-001",
+     "MAT-PNT-TER-001",
+     "MAT-PLS-LIM-001",
+     "MAT-PNT-GRG-001"
+    ]
+   },
+   "default_materials": {
+    "ceramic": "MAT-CER-WHT-001"
+   },
+   "styles": [
+    "warm_contemporary",
+    "modern"
+   ],
+   "rooms": [
+    "living",
+    "entrance",
+    "dining"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.0,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "budget",
+   "price_sar": 520,
+   "price_est": true,
+   "spec_en": "Vase: a soft amphora-like body with a narrow neck and wide rolled lip, matt sand glaze, (size to follow).",
+   "spec_ar": "فازة: جسم ناعم شكل الأمفورا برقبة ضيقة وشفة عريضة ملفوفة، جليز رملي مطفي، (size to follow)."
+  },
+  {
+   "code": "VAS-AMP-CRV-030",
+   "type": "vase",
+   "section": "decor",
+   "form_family": "CRV",
+   "name_en": "Small soft amphora vase",
+   "name_ar": "فازة أمفورا ناعمة صغيرة",
+   "source": {
+    "kind": "procedural",
+    "builder": "contemp_b40.vase_amphora_soft",
+    "params": {
+     "H": 0.3,
+     "R": 0.09
+    }
+   },
+   "slots": {
+    "ceramic": [
+     "MAT-CER-WHT-001",
+     "MAT-PLS-LIM-001",
+     "MAT-PNT-TER-001"
+    ]
+   },
+   "default_materials": {
+    "ceramic": "MAT-CER-WHT-001"
+   },
+   "styles": [
+    "warm_contemporary",
+    "modern"
+   ],
+   "rooms": [
+    "living",
+    "master_bedroom"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.0,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "budget",
+   "price_sar": 320,
+   "price_est": true,
+   "spec_en": "Vase: the soft amphora form at 30 cm in matt white glaze, (size to follow).",
+   "spec_ar": "فازة: نفس شكل الأمفورا الناعم 30 سم جليز أبيض مطفي، (size to follow)."
+  },
+  {
+   "code": "CDL-SPH-CRV-030",
+   "type": "candleholder",
+   "section": "decor",
+   "form_family": "CRV",
+   "name_en": "Sphere candles on an oak tray",
+   "name_ar": "شموع كور على صينية بلوط",
+   "source": {
+    "kind": "procedural",
+    "builder": "contemp_b40.candle_spheres",
+    "params": {}
+   },
+   "slots": {
+    "wax": [
+     "MAT-WAX-IVR-001"
+    ],
+    "wood": [
+     "MAT-WOD-OAK-068",
+     "MAT-WOD-WAL-066",
+     "MAT-STN-TRV-009"
+    ]
+   },
+   "default_materials": {
+    "wax": "MAT-WAX-IVR-001",
+    "wood": "MAT-WOD-OAK-068"
+   },
+   "styles": [
+    "warm_contemporary",
+    "modern"
+   ],
+   "rooms": [
+    "living",
+    "master_bedroom",
+    "bathroom"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.0,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "budget",
+   "price_sar": 260,
+   "price_est": true,
+   "spec_en": "Candle set: three ivory sphere candles of different sizes on a round oak tray, (size to follow).",
+   "spec_ar": "طقم شموع: 3 شموع كور عاجي بمقاسات مختلفة على صينية بلوط مدورة، (size to follow)."
+  },
+  {
+   "code": "TRY-OVL-CRV-050",
+   "type": "tray",
+   "section": "decor",
+   "form_family": "CRV",
+   "name_en": "Oval oak tray with finger slots",
+   "name_ar": "صينية بلوط بيضاوي بفتحات للصوابع",
+   "source": {
+    "kind": "procedural",
+    "builder": "contemp_b40.tray_oval_oak",
+    "params": {}
+   },
+   "slots": {
+    "wood": [
+     "MAT-WOD-OAK-068",
+     "MAT-WOD-WAL-066",
+     "MAT-WOD-SMK-068"
+    ]
+   },
+   "default_materials": {
+    "wood": "MAT-WOD-OAK-068"
+   },
+   "styles": [
+    "warm_contemporary",
+    "modern"
+   ],
+   "rooms": [
+    "living",
+    "master_bedroom",
+    "dining"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.0,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "budget",
+   "price_sar": 290,
+   "price_est": true,
+   "spec_en": "Tray: a solid oak oval tray with a softly raised rim and two finger slots, (size to follow).",
+   "spec_ar": "صينية: صينية بلوط مصمت بيضاوي بحرف مرفوع ناعم وفتحتين للصوابع، (size to follow)."
+  },
+  {
+   "code": "RUG-PBR-CRV-200",
+   "type": "rug",
+   "section": "textiles",
+   "form_family": "CRV",
+   "name_en": "Round rug with carved pebbles, oat",
+   "name_ar": "سجادة مدورة بزلط محفور، شوفاني",
+   "source": {
+    "kind": "procedural",
+    "builder": "contemp_b40.rug_pebble_round",
+    "params": {}
+   },
+   "slots": {
+    "field": [
+     "MAT-FAB-OAT-066",
+     "MAT-FAB-STN-066",
+     "MAT-FAB-BCL-001",
+     "MAT-FAB-SND-066"
+    ],
+    "pebble": [
+     "MAT-FAB-STN-066",
+     "MAT-FAB-OAT-066",
+     "MAT-FAB-SND-066"
+    ]
+   },
+   "default_materials": {
+    "field": "MAT-FAB-OAT-066",
+    "pebble": "MAT-FAB-STN-066"
+   },
+   "styles": [
+    "warm_contemporary",
+    "modern"
+   ],
+   "rooms": [
+    "living",
+    "master_bedroom"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.0,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "premium",
+   "price_sar": 2600,
+   "price_est": true,
+   "spec_en": "Round rug 200 cm: a soft circle with three carved pebble shapes in a lower pile, oat and stone, (size to follow).",
+   "spec_ar": "سجادة مدورة 200 سم: دايرة ناعمة عليها 3 أشكال زلط محفورة بوبر أوطى، شوفاني وحجري، (size to follow)."
+  },
+  {
+   "code": "RUG-PBR-CRV-160",
+   "type": "rug",
+   "section": "textiles",
+   "form_family": "CRV",
+   "name_en": "Small round pebble rug, sand",
+   "name_ar": "سجادة مدورة صغيرة بزلط، رملي",
+   "source": {
+    "kind": "procedural",
+    "builder": "contemp_b40.rug_pebble_round",
+    "params": {
+     "Dm": 1.6,
+     "seed": 9
+    }
+   },
+   "slots": {
+    "field": [
+     "MAT-FAB-SND-066",
+     "MAT-FAB-OAT-066"
+    ],
+    "pebble": [
+     "MAT-FAB-OAT-066",
+     "MAT-FAB-STN-066"
+    ]
+   },
+   "default_materials": {
+    "field": "MAT-FAB-SND-066",
+    "pebble": "MAT-FAB-OAT-066"
+   },
+   "styles": [
+    "warm_contemporary",
+    "modern"
+   ],
+   "rooms": [
+    "master_bedroom"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.0,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "mid",
+   "price_sar": 1750,
+   "price_est": true,
+   "spec_en": "Round rug 160 cm: the carved-pebble design in sand and oat, (size to follow).",
+   "spec_ar": "سجادة مدورة 160 سم: نفس تصميم الزلط المحفور رملي وشوفاني، (size to follow)."
+  },
+  {
+   "code": "THR-KNT-CRV-060",
+   "type": "throw",
+   "section": "textiles",
+   "form_family": "CRV",
+   "name_en": "Chunky knit throw, folded, oat",
+   "name_ar": "بطانية تريكو تخينة متطبقة، شوفاني",
+   "source": {
+    "kind": "procedural",
+    "builder": "contemp_b40.throw_soft_folded",
+    "params": {}
+   },
+   "slots": {
+    "fabric": [
+     "MAT-FAB-OAT-066",
+     "MAT-BCL-OAT-001",
+     "MAT-FAB-SND-066",
+     "MAT-FAB-STN-066",
+     "MAT-FAB-BCL-001"
+    ]
+   },
+   "default_materials": {
+    "fabric": "MAT-FAB-OAT-066"
+   },
+   "styles": [
+    "warm_contemporary",
+    "modern"
+   ],
+   "rooms": [
+    "living",
+    "master_bedroom"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.0,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "budget",
+   "price_sar": 420,
+   "price_est": true,
+   "spec_en": "Throw 130 x 170 cm: a heavy soft knit throw, shown folded in a neat stack, (size to follow).",
+   "spec_ar": "بطانية 130 × 170 سم: تريكو تقيل طري، معروضة متطبقة بشكل مرتب، (size to follow)."
+  },
+  {
+   "code": "THR-KNT-CRV-061",
+   "type": "throw",
+   "section": "textiles",
+   "form_family": "CRV",
+   "name_en": "Chunky knit throw, folded, sage",
+   "name_ar": "بطانية تريكو تخينة متطبقة، مريمية",
+   "source": {
+    "kind": "procedural",
+    "builder": "contemp_b40.throw_soft_folded",
+    "params": {}
+   },
+   "slots": {
+    "fabric": [
+     "MAT-FAB-SGE-066",
+     "MAT-FAB-OAT-066",
+     "MAT-FAB-STN-066"
+    ]
+   },
+   "default_materials": {
+    "fabric": "MAT-FAB-SGE-066"
+   },
+   "styles": [
+    "warm_contemporary",
+    "modern"
+   ],
+   "rooms": [
+    "living",
+    "master_bedroom"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.0,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "budget",
+   "price_sar": 420,
+   "price_est": true,
+   "spec_en": "Throw 130 x 170 cm: the heavy knit throw in sage, folded, (size to follow).",
+   "spec_ar": "بطانية 130 × 170 سم: نفس التريكو التقيل لون مريمية، متطبقة، (size to follow)."
+  },
+  {
+   "code": "CUR-SHR-CRV-140",
+   "type": "curtain",
+   "section": "textiles",
+   "form_family": "CRV",
+   "name_en": "Sheer curtain panel, warm white (wave fold)",
+   "name_ar": "ستارة شفافة، أبيض دافي (طية موجة)",
+   "source": {
+    "kind": "procedural",
+    "builder": "arabic.curtain",
+    "params": {
+     "W": 1.4,
+     "H": 2.7,
+     "seed": 31
+    }
+   },
+   "slots": {
+    "fabric": [
+     "MAT-FAB-IVS-001",
+     "MAT-FAB-GAU-001"
+    ]
+   },
+   "default_materials": {
+    "fabric": "MAT-FAB-IVS-001"
+   },
+   "styles": [
+    "warm_contemporary",
+    "modern"
+   ],
+   "rooms": [
+    "living",
+    "master_bedroom",
+    "dining"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.0,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "budget",
+   "price_sar": 480,
+   "price_est": true,
+   "spec_en": "Ripple-fold sheer curtain panel 140 cm finished width, 270 cm drop, warm white voile, (size to follow).",
+   "spec_ar": "ستارة شفافة طية موجة عرض نهائي 140 سم ونزول 270 سم، فوال أبيض دافي، (size to follow)."
+  },
+  {
+   "code": "CUR-LIN-CRV-140",
+   "type": "curtain",
+   "section": "textiles",
+   "form_family": "CRV",
+   "name_en": "Linen-look curtain panel, oat (wave fold)",
+   "name_ar": "ستارة شكل الكتان، شوفاني (طية موجة)",
+   "source": {
+    "kind": "procedural",
+    "builder": "arabic.curtain",
+    "params": {
+     "W": 1.4,
+     "H": 2.7,
+     "seed": 37
+    }
+   },
+   "slots": {
+    "fabric": [
+     "MAT-FAB-OAT-066",
+     "MAT-FAB-LIN-066",
+     "MAT-FAB-SND-066"
+    ]
+   },
+   "default_materials": {
+    "fabric": "MAT-FAB-OAT-066"
+   },
+   "styles": [
+    "warm_contemporary",
+    "modern"
+   ],
+   "rooms": [
+    "living",
+    "master_bedroom",
+    "dining"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.0,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "budget",
+   "price_sar": 690,
+   "price_est": true,
+   "spec_en": "Ripple-fold linen-look curtain panel 140 cm finished width, 270 cm drop, oat, lined, (size to follow).",
+   "spec_ar": "ستارة شكل الكتان طية موجة عرض نهائي 140 سم ونزول 270 سم، شوفاني، ببطانة، (size to follow)."
+  },
+  {
+   "code": "CUR-DIM-CRV-140",
+   "type": "curtain",
+   "section": "textiles",
+   "form_family": "CRV",
+   "name_en": "Dim-out curtain panel, sand (wave fold)",
+   "name_ar": "ستارة نص معتمة، رملي (طية موجة)",
+   "source": {
+    "kind": "procedural",
+    "builder": "arabic.curtain",
+    "params": {
+     "W": 1.4,
+     "H": 2.7,
+     "seed": 41
+    }
+   },
+   "slots": {
+    "fabric": [
+     "MAT-FAB-SND-066",
+     "MAT-FAB-STN-066",
+     "MAT-FAB-TAU-084"
+    ]
+   },
+   "default_materials": {
+    "fabric": "MAT-FAB-SND-066"
+   },
+   "styles": [
+    "warm_contemporary",
+    "modern"
+   ],
+   "rooms": [
+    "master_bedroom"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.0,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "mid",
+   "price_sar": 780,
+   "price_est": true,
+   "spec_en": "Ripple-fold dim-out curtain panel 140 cm finished width, 270 cm drop, sand, (size to follow).",
+   "spec_ar": "ستارة نص معتمة طية موجة عرض نهائي 140 سم ونزول 270 سم، رملي، (size to follow)."
+  },
+  {
+   "code": "ART-PLA-CRV-090",
+   "type": "wall_art",
+   "section": "decor",
+   "form_family": "CRV",
+   "name_en": "Large plaster arcs relief art, white frame",
+   "name_ar": "لوحة أقواس جبس بارزة كبيرة، برواز أبيض",
+   "source": {
+    "kind": "procedural",
+    "builder": "contemp_b40.art_plaster_arcs",
+    "params": {
+     "W": 0.9,
+     "H": 1.2
+    }
+   },
+   "slots": {
+    "panel": [
+     "MAT-PLS-LIM-001",
+     "MAT-PNT-WHT-001"
+    ],
+    "relief": [
+     "MAT-PLS-LIM-001",
+     "MAT-PNT-WHT-001"
+    ],
+    "frame": [
+     "MAT-PNT-WHT-001",
+     "MAT-WOD-OAK-068"
+    ]
+   },
+   "default_materials": {
+    "panel": "MAT-PLS-LIM-001",
+    "relief": "MAT-PLS-LIM-001",
+    "frame": "MAT-PNT-WHT-001"
+   },
+   "styles": [
+    "warm_contemporary",
+    "modern"
+   ],
+   "rooms": [
+    "living",
+    "dining"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.0,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "mid",
+   "price_sar": 1150,
+   "price_est": true,
+   "spec_en": "Wall art: the nested-arcs plaster relief at 90 x 120 cm in a white frame, (size to follow).",
+   "spec_ar": "لوحة حيطة: نفس الأقواس الجبس المتداخلة 90 × 120 سم في برواز أبيض، (size to follow)."
+  },
+  {
+   "code": "TLP-ORB-CRV-030",
+   "type": "table_lamp",
+   "section": "lighting",
+   "form_family": "CRV",
+   "name_en": "Small opal orb lamp, oak plinth",
+   "name_ar": "أباجورة كورة أوبال صغيرة، قاعدة بلوط",
+   "source": {
+    "kind": "procedural",
+    "builder": "contemp_b40.table_lamp_orb_plinth",
+    "params": {
+     "R": 0.1
+    }
+   },
+   "slots": {
+    "glass": [
+     "MAT-GLS-OPL-001"
+    ],
+    "base": [
+     "MAT-WOD-OAK-068",
+     "MAT-WOD-WAL-066",
+     "MAT-STN-TRV-009"
+    ]
+   },
+   "default_materials": {
+    "glass": "MAT-GLS-OPL-001",
+    "base": "MAT-WOD-OAK-068"
+   },
+   "styles": [
+    "warm_contemporary",
+    "modern"
+   ],
+   "rooms": [
+    "master_bedroom",
+    "home_office"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.0,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "budget",
+   "price_sar": 560,
+   "price_est": true,
+   "spec_en": "Table lamp: a smaller opal orb on a rounded-square oak plinth, E14, (size to follow).",
+   "spec_ar": "أباجورة: كورة أوبال أصغر على قاعدة بلوط مربعة مدورة الأركان، E14، (size to follow)."
+  }
+ ]
+}

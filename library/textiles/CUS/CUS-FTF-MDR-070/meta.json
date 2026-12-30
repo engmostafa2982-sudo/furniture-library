@@ -1,0 +1,48 @@
+{
+ "code": "CUS-FTF-MDR-070",
+ "dims_m": [
+  0.712,
+  0.744,
+  0.17
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "fabric",
+  "accent"
+ ],
+ "full_tris": 26100,
+ "web_tris": 26100,
+ "web_bytes": 805224,
+ "web_tex_px": 1024,
+ "web_draco": true,
+ "textures": [
+  "CUS-FTF-MDR-070_FeltCharcoal001_Color_2k.jpg",
+  "CUS-FTF-MDR-070_FeltCharcoal001_NormalGL_2k.jpg",
+  "CUS-FTF-MDR-070_FeltCharcoal001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/modern_b34.py, floor_cushion_square)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/textiles/CUS/CUS-FTF-MDR-070/CUS-FTF-MDR-070.blend",
+  "glb": "library/textiles/CUS/CUS-FTF-MDR-070/CUS-FTF-MDR-070.glb",
+  "web_glb": "library/textiles/CUS/CUS-FTF-MDR-070/CUS-FTF-MDR-070_web.glb",
+  "plan_svg": "library/textiles/CUS/CUS-FTF-MDR-070/CUS-FTF-MDR-070_plan.svg",
+  "ifc": "library/textiles/CUS/CUS-FTF-MDR-070/CUS-FTF-MDR-070.ifc",
+  "thumb": "library/textiles/CUS/CUS-FTF-MDR-070/CUS-FTF-MDR-070_thumb.png",
+  "textures": "library/textiles/CUS/CUS-FTF-MDR-070/textures/"
+ },
+ "build_log": [
+  "   1.1s geometry ok dims=[0.712, 0.744, 0.17] faces=13432 slots=['fabric', 'accent']",
+  "   1.1s seat height None",
+  "   2.2s blend + full glb ok, textures=3",
+  "  30.9s plan svg ok",
+  "  31.9s ifc ok",
+  " 297.3s thumbnail ok",
+  " 298.9s web glb 0.81 MB, tex 1024px q80, tris 26100, draco=True"
+ ]
+}

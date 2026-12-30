@@ -1,0 +1,48 @@
+{
+ "code": "CUS-BOL-MDR-070",
+ "dims_m": [
+  0.704,
+  0.4,
+  0.2
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "fabric",
+  "accent"
+ ],
+ "full_tris": 2176,
+ "web_tris": 2176,
+ "web_bytes": 230576,
+ "web_tex_px": 512,
+ "web_draco": false,
+ "textures": [
+  "CUS-BOL-MDR-070_Boucle001_Color_2k.jpg",
+  "CUS-BOL-MDR-070_Boucle001_NormalGL_2k.jpg",
+  "CUS-BOL-MDR-070_Boucle001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/modern_b34.py, cushion_bolster_pair)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/textiles/CUS/CUS-BOL-MDR-070/CUS-BOL-MDR-070.blend",
+  "glb": "library/textiles/CUS/CUS-BOL-MDR-070/CUS-BOL-MDR-070.glb",
+  "web_glb": "library/textiles/CUS/CUS-BOL-MDR-070/CUS-BOL-MDR-070_web.glb",
+  "plan_svg": "library/textiles/CUS/CUS-BOL-MDR-070/CUS-BOL-MDR-070_plan.svg",
+  "ifc": "library/textiles/CUS/CUS-BOL-MDR-070/CUS-BOL-MDR-070.ifc",
+  "thumb": "library/textiles/CUS/CUS-BOL-MDR-070/CUS-BOL-MDR-070_thumb.png",
+  "textures": "library/textiles/CUS/CUS-BOL-MDR-070/textures/"
+ },
+ "build_log": [
+  "   0.7s geometry ok dims=[0.704, 0.4, 0.2] faces=1216 slots=['fabric', 'accent']",
+  "   0.7s seat height None",
+  "   2.1s blend + full glb ok, textures=3",
+  "   3.8s plan svg ok",
+  "   4.2s ifc ok",
+  " 372.8s thumbnail ok",
+  " 374.7s web glb 0.23 MB, tex 512px q75, tris 2176, draco=False"
+ ]
+}

@@ -1,0 +1,60 @@
+{
+ "code": "RUG-CRC-MDR-200",
+ "dims_m": [
+  2.0,
+  3.0,
+  0.014
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "accent3",
+  "accent2",
+  "accent",
+  "fabric"
+ ],
+ "full_tris": 8532,
+ "web_tris": 8532,
+ "web_bytes": 882752,
+ "web_tex_px": 512,
+ "web_draco": false,
+ "textures": [
+  "RUG-CRC-MDR-200_Fabric066Charcoal_Color_2k.jpg",
+  "RUG-CRC-MDR-200_Fabric066Charcoal_NormalGL_2k.jpg",
+  "RUG-CRC-MDR-200_Fabric066Charcoal_Roughness_2k.jpg",
+  "RUG-CRC-MDR-200_Fabric066Ochre_Color_2k.jpg",
+  "RUG-CRC-MDR-200_Fabric066Ochre_NormalGL_2k.jpg",
+  "RUG-CRC-MDR-200_Fabric066Ochre_Roughness_2k.jpg",
+  "RUG-CRC-MDR-200_Fabric066Olive_Color_2k.jpg",
+  "RUG-CRC-MDR-200_Fabric066Olive_NormalGL_2k.jpg",
+  "RUG-CRC-MDR-200_Fabric066Olive_Roughness_2k.jpg",
+  "RUG-CRC-MDR-200_Fabric066White_Color_2k.jpg",
+  "RUG-CRC-MDR-200_Fabric066White_NormalGL_2k.jpg",
+  "RUG-CRC-MDR-200_Fabric066White_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/modern_b34.py, rug_circles)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/textiles/RUG/RUG-CRC-MDR-200/RUG-CRC-MDR-200.blend",
+  "glb": "library/textiles/RUG/RUG-CRC-MDR-200/RUG-CRC-MDR-200.glb",
+  "web_glb": "library/textiles/RUG/RUG-CRC-MDR-200/RUG-CRC-MDR-200_web.glb",
+  "plan_svg": "library/textiles/RUG/RUG-CRC-MDR-200/RUG-CRC-MDR-200_plan.svg",
+  "ifc": "library/textiles/RUG/RUG-CRC-MDR-200/RUG-CRC-MDR-200.ifc",
+  "thumb": "library/textiles/RUG/RUG-CRC-MDR-200/RUG-CRC-MDR-200_thumb.png",
+  "textures": "library/textiles/RUG/RUG-CRC-MDR-200/textures/"
+ },
+ "build_log": [
+  "   0.2s geometry ok dims=[2.0, 3.0, 0.014] faces=5328 slots=['accent3', 'accent2', 'accent', 'fabric']",
+  "   0.2s seat height None",
+  "full glb textures re-encoded JPEG q92 (21.5 MB)",
+  "   9.1s blend + full glb ok, textures=12",
+  "  17.4s plan svg ok",
+  "  17.8s ifc ok",
+  " 274.9s thumbnail ok",
+  " 291.1s web glb 0.88 MB, tex 512px q75, tris 8532, draco=False"
+ ]
+}

@@ -1,0 +1,51 @@
+{
+ "code": "CUS-LMB-MDR-080",
+ "dims_m": [
+  0.816,
+  0.2258,
+  0.3206
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "fabric",
+  "accent"
+ ],
+ "full_tris": 24424,
+ "web_tris": 24000,
+ "web_bytes": 904008,
+ "web_tex_px": 512,
+ "web_draco": false,
+ "textures": [
+  "CUS-LMB-MDR-080_Fabric066Charcoal_Color_2k.jpg",
+  "CUS-LMB-MDR-080_Fabric066Charcoal_NormalGL_2k.jpg",
+  "CUS-LMB-MDR-080_Fabric066Charcoal_Roughness_2k.jpg",
+  "CUS-LMB-MDR-080_Fabric066White_Color_2k.jpg",
+  "CUS-LMB-MDR-080_Fabric066White_NormalGL_2k.jpg",
+  "CUS-LMB-MDR-080_Fabric066White_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/modern_b34.py, cushion_lumbar_stripe)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/textiles/CUS/CUS-LMB-MDR-080/CUS-LMB-MDR-080.blend",
+  "glb": "library/textiles/CUS/CUS-LMB-MDR-080/CUS-LMB-MDR-080.glb",
+  "web_glb": "library/textiles/CUS/CUS-LMB-MDR-080/CUS-LMB-MDR-080_web.glb",
+  "plan_svg": "library/textiles/CUS/CUS-LMB-MDR-080/CUS-LMB-MDR-080_plan.svg",
+  "ifc": "library/textiles/CUS/CUS-LMB-MDR-080/CUS-LMB-MDR-080.ifc",
+  "thumb": "library/textiles/CUS/CUS-LMB-MDR-080/CUS-LMB-MDR-080_thumb.png",
+  "textures": "library/textiles/CUS/CUS-LMB-MDR-080/textures/"
+ },
+ "build_log": [
+  "   2.9s geometry ok dims=[0.816, 0.2258, 0.3206] faces=12696 slots=['fabric', 'accent']",
+  "   2.9s seat height None",
+  "   5.8s blend + full glb ok, textures=6",
+  "  20.8s plan svg ok",
+  "  21.4s ifc ok",
+  " 418.0s thumbnail ok",
+  " 433.9s web glb 0.90 MB, tex 512px q75, tris 24000, draco=False"
+ ]
+}
