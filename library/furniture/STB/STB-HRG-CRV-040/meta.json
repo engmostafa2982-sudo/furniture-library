@@ -1,0 +1,47 @@
+{
+ "code": "STB-HRG-CRV-040",
+ "dims_m": [
+  0.4,
+  0.4,
+  0.5
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "body"
+ ],
+ "full_tris": 1152,
+ "web_tris": 1152,
+ "web_bytes": 380060,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "STB-HRG-CRV-040_Plaster001_Color_2k.jpg",
+  "STB-HRG-CRV-040_Plaster001_NormalGL_2k.jpg",
+  "STB-HRG-CRV-040_Plaster001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/contemp_b38.py, side_hourglass)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/STB/STB-HRG-CRV-040/STB-HRG-CRV-040.blend",
+  "glb": "library/furniture/STB/STB-HRG-CRV-040/STB-HRG-CRV-040.glb",
+  "web_glb": "library/furniture/STB/STB-HRG-CRV-040/STB-HRG-CRV-040_web.glb",
+  "plan_svg": "library/furniture/STB/STB-HRG-CRV-040/STB-HRG-CRV-040_plan.svg",
+  "ifc": "library/furniture/STB/STB-HRG-CRV-040/STB-HRG-CRV-040.ifc",
+  "thumb": "library/furniture/STB/STB-HRG-CRV-040/STB-HRG-CRV-040_thumb.png",
+  "textures": "library/furniture/STB/STB-HRG-CRV-040/textures/"
+ },
+ "build_log": [
+  "   0.2s geometry ok dims=[0.4, 0.4, 0.5] faces=672 slots=['body']",
+  "   0.2s seat height None",
+  "   2.2s blend + full glb ok, textures=3",
+  "   3.6s plan svg ok",
+  "   4.2s ifc ok",
+  " 409.4s thumbnail ok",
+  " 413.8s web glb 0.38 MB, tex 1024px q82, tris 1152, draco=False"
+ ]
+}

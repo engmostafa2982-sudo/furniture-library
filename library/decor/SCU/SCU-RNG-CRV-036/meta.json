@@ -1,0 +1,51 @@
+{
+ "code": "SCU-RNG-CRV-036",
+ "dims_m": [
+  0.32,
+  0.08,
+  0.36
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "ring",
+  "base"
+ ],
+ "full_tris": 3180,
+ "web_tris": 3180,
+ "web_bytes": 528368,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "SCU-RNG-CRV-036_Travertine009Honed_Color_2k.jpg",
+  "SCU-RNG-CRV-036_Travertine009Honed_NormalGL_2k.jpg",
+  "SCU-RNG-CRV-036_Travertine009Honed_Roughness_2k.jpg",
+  "SCU-RNG-CRV-036_Wood068Oak_Color_2k.jpg",
+  "SCU-RNG-CRV-036_Wood068Oak_NormalGL_2k.jpg",
+  "SCU-RNG-CRV-036_Wood068Oak_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/contemp_b38.py, sculpture_ring_base)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/decor/SCU/SCU-RNG-CRV-036/SCU-RNG-CRV-036.blend",
+  "glb": "library/decor/SCU/SCU-RNG-CRV-036/SCU-RNG-CRV-036.glb",
+  "web_glb": "library/decor/SCU/SCU-RNG-CRV-036/SCU-RNG-CRV-036_web.glb",
+  "plan_svg": "library/decor/SCU/SCU-RNG-CRV-036/SCU-RNG-CRV-036_plan.svg",
+  "ifc": "library/decor/SCU/SCU-RNG-CRV-036/SCU-RNG-CRV-036.ifc",
+  "thumb": "library/decor/SCU/SCU-RNG-CRV-036/SCU-RNG-CRV-036_thumb.png",
+  "textures": "library/decor/SCU/SCU-RNG-CRV-036/textures/"
+ },
+ "build_log": [
+  "   0.3s geometry ok dims=[0.32, 0.08, 0.36] faces=1974 slots=['ring', 'base']",
+  "   0.3s seat height None",
+  "   3.8s blend + full glb ok, textures=6",
+  "   7.3s plan svg ok",
+  "   7.9s ifc ok",
+  " 340.5s thumbnail ok",
+  " 343.1s web glb 0.53 MB, tex 1024px q82, tris 3180, draco=False"
+ ]
+}

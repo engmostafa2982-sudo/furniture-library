@@ -1,0 +1,51 @@
+{
+ "code": "MIR-DBL-CRV-080",
+ "dims_m": [
+  0.8,
+  0.025,
+  1.0
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "frame",
+  "glass"
+ ],
+ "full_tris": 6756,
+ "web_tris": 6756,
+ "web_bytes": 523936,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "MIR-DBL-CRV-080_Mirror001_Color_2k.jpg",
+  "MIR-DBL-CRV-080_Mirror001_NormalGL_2k.jpg",
+  "MIR-DBL-CRV-080_Mirror001_Roughness_2k.jpg",
+  "MIR-DBL-CRV-080_Wood068Oak_Color_2k.jpg",
+  "MIR-DBL-CRV-080_Wood068Oak_NormalGL_2k.jpg",
+  "MIR-DBL-CRV-080_Wood068Oak_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/contemp_b38.py, mirror_double_circle)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/decor/MIR/MIR-DBL-CRV-080/MIR-DBL-CRV-080.blend",
+  "glb": "library/decor/MIR/MIR-DBL-CRV-080/MIR-DBL-CRV-080.glb",
+  "web_glb": "library/decor/MIR/MIR-DBL-CRV-080/MIR-DBL-CRV-080_web.glb",
+  "plan_svg": "library/decor/MIR/MIR-DBL-CRV-080/MIR-DBL-CRV-080_plan.svg",
+  "ifc": "library/decor/MIR/MIR-DBL-CRV-080/MIR-DBL-CRV-080.ifc",
+  "thumb": "library/decor/MIR/MIR-DBL-CRV-080/MIR-DBL-CRV-080_thumb.png",
+  "textures": "library/decor/MIR/MIR-DBL-CRV-080/textures/"
+ },
+ "build_log": [
+  "   0.3s geometry ok dims=[0.8, 0.025, 1.0] faces=4398 slots=['frame', 'glass']",
+  "   0.3s seat height None",
+  "   2.4s blend + full glb ok, textures=6",
+  "   8.0s plan svg ok",
+  "   8.6s ifc ok",
+  " 359.7s thumbnail ok",
+  " 362.7s web glb 0.52 MB, tex 1024px q82, tris 6756, draco=False"
+ ]
+}

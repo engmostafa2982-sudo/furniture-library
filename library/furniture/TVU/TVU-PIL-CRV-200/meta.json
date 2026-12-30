@@ -1,0 +1,51 @@
+{
+ "code": "TVU-PIL-CRV-200",
+ "dims_m": [
+  2.0,
+  0.42,
+  0.45
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "base",
+  "body"
+ ],
+ "full_tris": 1400,
+ "web_tris": 1400,
+ "web_bytes": 459032,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "TVU-PIL-CRV-200_PaintBlack001_Color_2k.jpg",
+  "TVU-PIL-CRV-200_PaintBlack001_NormalGL_2k.jpg",
+  "TVU-PIL-CRV-200_PaintBlack001_Roughness_2k.jpg",
+  "TVU-PIL-CRV-200_Wood068Oak_Color_2k.jpg",
+  "TVU-PIL-CRV-200_Wood068Oak_NormalGL_2k.jpg",
+  "TVU-PIL-CRV-200_Wood068Oak_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/contemp_b38.py, media_pill_low)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/TVU/TVU-PIL-CRV-200/TVU-PIL-CRV-200.blend",
+  "glb": "library/furniture/TVU/TVU-PIL-CRV-200/TVU-PIL-CRV-200.glb",
+  "web_glb": "library/furniture/TVU/TVU-PIL-CRV-200/TVU-PIL-CRV-200_web.glb",
+  "plan_svg": "library/furniture/TVU/TVU-PIL-CRV-200/TVU-PIL-CRV-200_plan.svg",
+  "ifc": "library/furniture/TVU/TVU-PIL-CRV-200/TVU-PIL-CRV-200.ifc",
+  "thumb": "library/furniture/TVU/TVU-PIL-CRV-200/TVU-PIL-CRV-200_thumb.png",
+  "textures": "library/furniture/TVU/TVU-PIL-CRV-200/textures/"
+ },
+ "build_log": [
+  "   0.7s geometry ok dims=[2.0, 0.42, 0.45] faces=790 slots=['base', 'body']",
+  "   0.7s seat height None",
+  "   3.1s blend + full glb ok, textures=6",
+  "   5.1s plan svg ok",
+  "   5.7s ifc ok",
+  " 395.5s thumbnail ok",
+  " 397.5s web glb 0.46 MB, tex 1024px q82, tris 1400, draco=False"
+ ]
+}

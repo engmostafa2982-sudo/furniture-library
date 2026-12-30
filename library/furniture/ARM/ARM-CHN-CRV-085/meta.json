@@ -1,0 +1,51 @@
+{
+ "code": "ARM-CHN-CRV-085",
+ "dims_m": [
+  0.85,
+  0.9,
+  0.78
+ ],
+ "seat_height_m": 0.43,
+ "slots": [
+  "wood",
+  "upholstery"
+ ],
+ "full_tris": 79656,
+ "web_tris": 79656,
+ "web_bytes": 671376,
+ "web_tex_px": 1024,
+ "web_draco": true,
+ "textures": [
+  "ARM-CHN-CRV-085_Fabric084Taupe_Color_2k.jpg",
+  "ARM-CHN-CRV-085_Fabric084Taupe_NormalGL_2k.jpg",
+  "ARM-CHN-CRV-085_Fabric084Taupe_Roughness_2k.jpg",
+  "ARM-CHN-CRV-085_Wood068Oak_Color_2k.jpg",
+  "ARM-CHN-CRV-085_Wood068Oak_NormalGL_2k.jpg",
+  "ARM-CHN-CRV-085_Wood068Oak_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/sofa_kit.py, sofa)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/ARM/ARM-CHN-CRV-085/ARM-CHN-CRV-085.blend",
+  "glb": "library/furniture/ARM/ARM-CHN-CRV-085/ARM-CHN-CRV-085.glb",
+  "web_glb": "library/furniture/ARM/ARM-CHN-CRV-085/ARM-CHN-CRV-085_web.glb",
+  "plan_svg": "library/furniture/ARM/ARM-CHN-CRV-085/ARM-CHN-CRV-085_plan.svg",
+  "ifc": "library/furniture/ARM/ARM-CHN-CRV-085/ARM-CHN-CRV-085.ifc",
+  "thumb": "library/furniture/ARM/ARM-CHN-CRV-085/ARM-CHN-CRV-085_thumb.png",
+  "textures": "library/furniture/ARM/ARM-CHN-CRV-085/textures/"
+ },
+ "build_log": [
+  "   0.5s geometry ok dims=[0.85, 0.9, 0.78] faces=41492 slots=['wood', 'upholstery']",
+  "   0.5s seat height 0.43",
+  "   1.8s blend + full glb ok, textures=6",
+  "  13.6s plan svg ok",
+  "  14.5s ifc ok",
+  " 434.3s thumbnail ok",
+  " 439.9s web glb 0.67 MB, tex 1024px q80, tris 79656, draco=True"
+ ]
+}
