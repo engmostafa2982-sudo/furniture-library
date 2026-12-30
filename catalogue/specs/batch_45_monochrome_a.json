@@ -1,0 +1,2174 @@
+{
+ "batch": "45-monochrome-a",
+ "items": [
+  {
+   "code": "ARM-BLK-MON-090",
+   "type": "armchair",
+   "section": "furniture",
+   "form_family": "MON",
+   "name_en": "Monochrome block-arm armchair on a plinth, black",
+   "name_ar": "فوتيه بمساند بلوك على قاعدة مونوكروم، أسود",
+   "source": {
+    "kind": "procedural",
+    "builder": "sofa_kit.sofa",
+    "params": {
+     "W": 0.9,
+     "D": 0.88,
+     "H": 0.7,
+     "seat_h": 0.41,
+     "back_n": 1,
+     "seat_n": 1,
+     "arm": "block",
+     "arm_w": 0.2,
+     "arm_h": 0.56,
+     "back": "low",
+     "seat": "bench",
+     "base": "plinth",
+     "plinth_h": 0.06,
+     "plinth_inset": 0.05,
+     "soft": 0.03
+    }
+   },
+   "slots": {
+    "upholstery": [
+     "MAT-FAB-CHR-066",
+     "MAT-FAB-FOG-066",
+     "MAT-BCL-GRY-001",
+     "MAT-FAB-BLK-066",
+     "MAT-FAB-STN-066"
+    ],
+    "wood": [
+     "MAT-MET-BLK-046",
+     "MAT-MET-CHR-001",
+     "MAT-MET-SST-001"
+    ]
+   },
+   "default_materials": {
+    "upholstery": "MAT-FAB-CHR-066",
+    "wood": "MAT-MET-BLK-046"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "living",
+    "master_bedroom",
+    "home_office"
+   ],
+   "seats": 1,
+   "seat_height": 0.41,
+   "clearance": {
+    "front": 0.6,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "premium",
+   "price_sar": 3900,
+   "price_est": true,
+   "spec_en": "Block-arm armchair on a plinth in a monochrome black-led finish: wool-look upholstery fabric, charcoal, black powder-coated steel. Same construction and size as library piece ARM-BLK-MDR-090.",
+   "spec_ar": "فوتيه بمساند بلوك على قاعدة بتشطيب مونوكروم أسود: قماش تنجيد بمظهر الصوف، لون فحمي، حديد مطلي بالبودرة أسود. نفس التصنيع والمقاس بتوع القطعة ARM-BLK-MDR-090 في المكتبة.",
+   "refinish_of": "ARM-BLK-MDR-090"
+  },
+  {
+   "code": "BWC-OPN-MON-080",
+   "type": "bathroom_cabinet",
+   "section": "sanitary",
+   "form_family": "MON",
+   "name_en": "Monochrome wide bathroom wall cabinet, white",
+   "name_ar": "دولاب حمام حيطة عريض مونوكروم، أبيض",
+   "source": {
+    "kind": "procedural",
+    "builder": "modern_b37.bath_open_wall_cabinet",
+    "params": {
+     "W": 0.8
+    }
+   },
+   "slots": {
+    "body": [
+     "MAT-PNT-WHT-001",
+     "MAT-PNT-CHR-001",
+     "MAT-PNT-GBK-001",
+     "MAT-PNT-GWH-001"
+    ],
+    "glass": [
+     "MAT-GLS-MIR-001"
+    ]
+   },
+   "default_materials": {
+    "body": "MAT-PNT-WHT-001",
+    "glass": "MAT-GLS-MIR-001"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "bathroom"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.0,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "mid",
+   "price_sar": 1450,
+   "price_est": true,
+   "spec_en": "Wide bathroom wall cabinet in a monochrome white-led finish: white satin lacquer, mirror glass. Same construction and size as library piece BWC-OPN-MDR-080.",
+   "spec_ar": "دولاب حمام حيطة عريض بتشطيب مونوكروم أبيض: طلاء لاكيه أبيض نصف لامع، زجاج مرآة. نفس التصنيع والمقاس بتوع القطعة BWC-OPN-MDR-080 في المكتبة.",
+   "refinish_of": "BWC-OPN-MDR-080"
+  },
+  {
+   "code": "BED-PNL-MON-180",
+   "type": "bed",
+   "section": "furniture",
+   "form_family": "MON",
+   "name_en": "Monochrome low platform bed, black",
+   "name_ar": "سرير منصة واطي مونوكروم، أسود",
+   "source": {
+    "kind": "procedural",
+    "builder": "modern_b32.bed_panel_low",
+    "params": {}
+   },
+   "slots": {
+    "wood": [
+     "MAT-PNT-CHR-001",
+     "MAT-PNT-WHT-001",
+     "MAT-PNT-GBK-001",
+     "MAT-PNT-GWH-001"
+    ],
+    "fabric": [
+     "MAT-FAB-CHR-066",
+     "MAT-FAB-FOG-066",
+     "MAT-BCL-GRY-001",
+     "MAT-FAB-BLK-066",
+     "MAT-FAB-STN-066"
+    ],
+    "legs": [
+     "MAT-MET-BLK-046",
+     "MAT-MET-CHR-001",
+     "MAT-MET-SST-001"
+    ],
+    "bedding": [
+     "MAT-FAB-WHT-066"
+    ],
+    "cushion": [
+     "MAT-FAB-CHR-066",
+     "MAT-FAB-FOG-066",
+     "MAT-BCL-GRY-001",
+     "MAT-FAB-BLK-066",
+     "MAT-FAB-STN-066"
+    ]
+   },
+   "default_materials": {
+    "wood": "MAT-PNT-CHR-001",
+    "fabric": "MAT-FAB-CHR-066",
+    "legs": "MAT-MET-BLK-046",
+    "bedding": "MAT-FAB-WHT-066",
+    "cushion": "MAT-FAB-CHR-066"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "master_bedroom"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.7,
+    "back": 0,
+    "left": 0.6,
+    "right": 0.6
+   },
+   "price_tier": "luxury",
+   "price_sar": 8900,
+   "price_est": true,
+   "spec_en": "Low platform bed in a monochrome black-led finish: charcoal matt lacquer, wool-look upholstery fabric, charcoal, black powder-coated steel. Same construction and size as library piece BED-PNL-MDR-180.",
+   "spec_ar": "سرير منصة واطي بتشطيب مونوكروم أسود: طلاء لاكيه فحمي مطفي، قماش تنجيد بمظهر الصوف، لون فحمي، حديد مطلي بالبودرة أسود. نفس التصنيع والمقاس بتوع القطعة BED-PNL-MDR-180 في المكتبة.",
+   "refinish_of": "BED-PNL-MDR-180"
+  },
+  {
+   "code": "BEN-UPS-MON-130",
+   "type": "bench",
+   "section": "furniture",
+   "form_family": "MON",
+   "name_en": "Monochrome upholstered bench on a steel frame, white",
+   "name_ar": "بنش منجد على فريم حديد مونوكروم، أبيض",
+   "source": {
+    "kind": "procedural",
+    "builder": "modern_b33.bench_upholstered_steel",
+    "params": {}
+   },
+   "slots": {
+    "fabric": [
+     "MAT-FAB-FOG-066",
+     "MAT-FAB-CHR-066",
+     "MAT-BCL-GRY-001",
+     "MAT-FAB-BLK-066",
+     "MAT-FAB-STN-066"
+    ],
+    "metal": [
+     "MAT-MET-BLK-046",
+     "MAT-MET-CHR-001",
+     "MAT-MET-SST-001"
+    ]
+   },
+   "default_materials": {
+    "fabric": "MAT-FAB-FOG-066",
+    "metal": "MAT-MET-BLK-046"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "entrance",
+    "master_bedroom"
+   ],
+   "seats": 2,
+   "seat_height": 0.46,
+   "clearance": {
+    "front": 0.5,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "mid",
+   "price_sar": 2100,
+   "price_est": true,
+   "spec_en": "Upholstered bench on a steel frame in a monochrome white-led finish: linen-look fabric, light fog grey, black powder-coated steel. Same construction and size as library piece BEN-UPS-MDR-130.",
+   "spec_ar": "بنش منجد على فريم حديد بتشطيب مونوكروم أبيض: قماش بمظهر الكتان، رمادي فاتح ضبابي، حديد مطلي بالبودرة أسود. نفس التصنيع والمقاس بتوع القطعة BEN-UPS-MDR-130 في المكتبة.",
+   "refinish_of": "BEN-UPS-MDR-130"
+  },
+  {
+   "code": "CHT-FLS-MON-120",
+   "type": "blanket_chest",
+   "section": "furniture",
+   "form_family": "MON",
+   "name_en": "Monochrome flush lacquered blanket chest, black",
+   "name_ar": "صندوق بطاطين لاكيه مونوكروم، أسود",
+   "source": {
+    "kind": "procedural",
+    "builder": "modern_b30.chest_flush",
+    "params": {}
+   },
+   "slots": {
+    "body": [
+     "MAT-PNT-GBK-001",
+     "MAT-PNT-WHT-001",
+     "MAT-PNT-CHR-001",
+     "MAT-PNT-GWH-001"
+    ],
+    "lid": [
+     "MAT-PNT-GBK-001",
+     "MAT-PNT-WHT-001",
+     "MAT-PNT-CHR-001",
+     "MAT-PNT-GWH-001"
+    ]
+   },
+   "default_materials": {
+    "body": "MAT-PNT-GBK-001",
+    "lid": "MAT-PNT-GBK-001"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "master_bedroom"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.6,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "premium",
+   "price_sar": 2600,
+   "price_est": true,
+   "spec_en": "Flush lacquered blanket chest in a monochrome black-led finish: black high-gloss lacquer. Same construction and size as library piece CHT-FLS-MDR-120.",
+   "spec_ar": "صندوق بطاطين لاكيه بتشطيب مونوكروم أسود: طلاء لاكيه أسود لامع جدًا. نفس التصنيع والمقاس بتوع القطعة CHT-FLS-MDR-120 في المكتبة.",
+   "refinish_of": "CHT-FLS-MDR-120"
+  },
+  {
+   "code": "BLD-ROL-MON-120",
+   "type": "blind",
+   "section": "textiles",
+   "form_family": "MON",
+   "name_en": "Monochrome roller blind in a metal cassette, white",
+   "name_ar": "ستارة رول في كاسيت معدن مونوكروم، أبيض",
+   "source": {
+    "kind": "procedural",
+    "builder": "modern_b34.blind_roller",
+    "params": {}
+   },
+   "slots": {
+    "fabric": [
+     "MAT-FAB-FOG-066",
+     "MAT-FAB-CHR-066",
+     "MAT-BCL-GRY-001",
+     "MAT-FAB-BLK-066",
+     "MAT-FAB-STN-066"
+    ],
+    "metal": [
+     "MAT-MET-SST-001",
+     "MAT-MET-BLK-046",
+     "MAT-MET-CHR-001"
+    ]
+   },
+   "default_materials": {
+    "fabric": "MAT-FAB-FOG-066",
+    "metal": "MAT-MET-SST-001"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "living",
+    "master_bedroom",
+    "home_office"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.0,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "budget",
+   "price_sar": 520,
+   "price_est": true,
+   "spec_en": "Roller blind in a metal cassette in a monochrome white-led finish: linen-look fabric, light fog grey, brushed stainless steel. Same construction and size as library piece BLD-ROL-MDR-120.",
+   "spec_ar": "ستارة رول في كاسيت معدن بتشطيب مونوكروم أبيض: قماش بمظهر الكتان، رمادي فاتح ضبابي، ستانلس ستيل مصنفر. نفس التصنيع والمقاس بتوع القطعة BLD-ROL-MDR-120 في المكتبة.",
+   "refinish_of": "BLD-ROL-MDR-120"
+  },
+  {
+   "code": "BKC-GRD-MON-120",
+   "type": "bookcase",
+   "section": "furniture",
+   "form_family": "MON",
+   "name_en": "Monochrome steel grid bookcase, black",
+   "name_ar": "مكتبة شبكة حديد مونوكروم، أسود",
+   "source": {
+    "kind": "procedural",
+    "builder": "modern_b30.bookcase_grid",
+    "params": {}
+   },
+   "slots": {
+    "metal": [
+     "MAT-MET-BLK-046",
+     "MAT-MET-CHR-001",
+     "MAT-MET-SST-001"
+    ],
+    "wood": [
+     "MAT-PNT-CHR-001",
+     "MAT-PNT-WHT-001",
+     "MAT-PNT-GBK-001",
+     "MAT-PNT-GWH-001"
+    ]
+   },
+   "default_materials": {
+    "metal": "MAT-MET-BLK-046",
+    "wood": "MAT-PNT-CHR-001"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "living",
+    "home_office"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.6,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "premium",
+   "price_sar": 4200,
+   "price_est": true,
+   "spec_en": "Steel grid bookcase in a monochrome black-led finish: black powder-coated steel, charcoal matt lacquer. Same construction and size as library piece BKC-GRD-MDR-120.",
+   "spec_ar": "مكتبة شبكة حديد بتشطيب مونوكروم أسود: حديد مطلي بالبودرة أسود، طلاء لاكيه فحمي مطفي. نفس التصنيع والمقاس بتوع القطعة BKC-GRD-MDR-120 في المكتبة.",
+   "refinish_of": "BKC-GRD-MDR-120"
+  },
+  {
+   "code": "DEC-BKE-MON-042",
+   "type": "bookends",
+   "section": "decor",
+   "form_family": "MON",
+   "name_en": "Monochrome bookends with books, white",
+   "name_ar": "حاملات كتب بكتب مونوكروم، أبيض",
+   "source": {
+    "kind": "procedural",
+    "builder": "scandi_office.bookends_books",
+    "params": {}
+   },
+   "slots": {
+    "wood": [
+     "MAT-MET-BLK-046",
+     "MAT-MET-CHR-001",
+     "MAT-MET-SST-001"
+    ],
+    "metal": [
+     "MAT-MET-BLK-046",
+     "MAT-MET-CHR-001",
+     "MAT-MET-SST-001"
+    ],
+    "book": [
+     "MAT-FAB-CHR-066",
+     "MAT-BCL-GRY-001",
+     "MAT-FAB-BLK-066",
+     "MAT-FAB-STN-066"
+    ],
+    "cover": [
+     "MAT-FAB-FOG-066",
+     "MAT-FAB-CHR-066",
+     "MAT-BCL-GRY-001",
+     "MAT-FAB-BLK-066",
+     "MAT-FAB-STN-066"
+    ],
+    "paper": [
+     "MAT-PAP-RIC-001"
+    ]
+   },
+   "default_materials": {
+    "wood": "MAT-MET-BLK-046",
+    "metal": "MAT-MET-BLK-046",
+    "book": "MAT-FAB-CHR-066",
+    "cover": "MAT-FAB-FOG-066",
+    "paper": "MAT-PAP-RIC-001"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "home_office",
+    "living"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.0,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "budget",
+   "price_sar": 250,
+   "price_est": true,
+   "spec_en": "Bookends with books in a monochrome white-led finish: black powder-coated steel, wool-look upholstery fabric, charcoal, linen-look fabric, light fog grey. Same construction and size as library piece DEC-BKE-MDR-042.",
+   "spec_ar": "حاملات كتب بكتب بتشطيب مونوكروم أبيض: حديد مطلي بالبودرة أسود، قماش تنجيد بمظهر الصوف، لون فحمي، قماش بمظهر الكتان، رمادي فاتح ضبابي. نفس التصنيع والمقاس بتوع القطعة DEC-BKE-MDR-042 في المكتبة.",
+   "refinish_of": "DEC-BKE-MDR-042"
+  },
+  {
+   "code": "CDL-COL-MON-031",
+   "type": "candle_holder",
+   "section": "decor",
+   "form_family": "MON",
+   "name_en": "Monochrome three column candle holders, black",
+   "name_ar": "3 شمعدانات عمود مونوكروم، أسود",
+   "source": {
+    "kind": "procedural",
+    "builder": "modern_b30.candle_columns",
+    "params": {}
+   },
+   "slots": {
+    "metal": [
+     "MAT-MET-BLK-046",
+     "MAT-MET-CHR-001",
+     "MAT-MET-SST-001"
+    ],
+    "wax": [
+     "MAT-WAX-IVR-001"
+    ]
+   },
+   "default_materials": {
+    "metal": "MAT-MET-BLK-046",
+    "wax": "MAT-WAX-IVR-001"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "living",
+    "dining",
+    "dining"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.0,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "budget",
+   "price_sar": 360,
+   "price_est": true,
+   "spec_en": "Three column candle holders in a monochrome black-led finish: black powder-coated steel. Same construction and size as library piece CDL-COL-MDR-031.",
+   "spec_ar": "3 شمعدانات عمود بتشطيب مونوكروم أسود: حديد مطلي بالبودرة أسود. نفس التصنيع والمقاس بتوع القطعة CDL-COL-MDR-031 في المكتبة.",
+   "refinish_of": "CDL-COL-MDR-031"
+  },
+  {
+   "code": "CDL-MRB-MON-023",
+   "type": "candles",
+   "section": "decor",
+   "form_family": "MON",
+   "name_en": "Monochrome candle trio, white",
+   "name_ar": "3 شمع مونوكروم، أبيض",
+   "source": {
+    "kind": "procedural",
+    "builder": "bath_warm.candle_trio",
+    "params": {}
+   },
+   "slots": {
+    "stone": [
+     "MAT-STN-BLK-016",
+     "MAT-STN-WHT-021",
+     "MAT-CON-GRY-001"
+    ],
+    "wax": [
+     "MAT-WAX-IVR-001"
+    ]
+   },
+   "default_materials": {
+    "stone": "MAT-STN-BLK-016",
+    "wax": "MAT-WAX-IVR-001"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "bathroom",
+    "living",
+    "dining",
+    "master_bedroom"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.0,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "budget",
+   "price_sar": 280,
+   "price_est": true,
+   "spec_en": "Candle trio in a monochrome white-led finish: black marble. Same construction and size as library piece CDL-MRB-MDR-023.",
+   "spec_ar": "3 شمع بتشطيب مونوكروم أبيض: رخام أسود بعروق بيضاء. نفس التصنيع والمقاس بتوع القطعة CDL-MRB-MDR-023 في المكتبة.",
+   "refinish_of": "CDL-MRB-MDR-023"
+  },
+  {
+   "code": "CLG-GLB-MON-060",
+   "type": "ceiling_light",
+   "section": "lighting",
+   "form_family": "MON",
+   "name_en": "Monochrome three-globe ceiling light, black",
+   "name_ar": "لمبة سقف 3 كور مونوكروم، أسود",
+   "source": {
+    "kind": "procedural",
+    "builder": "modern_b37.ceiling_globe_cluster",
+    "params": {}
+   },
+   "slots": {
+    "metal": [
+     "MAT-MET-BLK-046",
+     "MAT-MET-CHR-001",
+     "MAT-MET-SST-001"
+    ],
+    "glass": [
+     "MAT-GLS-OPL-001"
+    ]
+   },
+   "default_materials": {
+    "metal": "MAT-MET-BLK-046",
+    "glass": "MAT-GLS-OPL-001"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "master_bedroom",
+    "entrance",
+    "dining"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.0,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "mid",
+   "price_sar": 1350,
+   "price_est": true,
+   "spec_en": "Three-globe ceiling light in a monochrome black-led finish: black powder-coated steel, opal. Same construction and size as library piece CLG-GLB-MDR-060.",
+   "spec_ar": "لمبة سقف 3 كور بتشطيب مونوكروم أسود: حديد مطلي بالبودرة أسود، زجاج أوبال أبيض مصنفر. نفس التصنيع والمقاس بتوع القطعة CLG-GLB-MDR-060 في المكتبة.",
+   "refinish_of": "CLG-GLB-MDR-060"
+  },
+  {
+   "code": "DCH-CRD-MON-052",
+   "type": "chair",
+   "section": "furniture",
+   "form_family": "MON",
+   "name_en": "Monochrome cord-seat chair, white",
+   "name_ar": "كرسي بقعدة حبال مونوكروم، أبيض",
+   "source": {
+    "kind": "procedural",
+    "builder": "scandi_dining.chair_cord",
+    "params": {}
+   },
+   "slots": {
+    "wood": [
+     "MAT-MET-BLK-046",
+     "MAT-MET-CHR-001",
+     "MAT-MET-SST-001"
+    ],
+    "legs": [
+     "MAT-MET-BLK-046",
+     "MAT-MET-CHR-001",
+     "MAT-MET-SST-001"
+    ],
+    "seat": [
+     "MAT-FAB-FOG-066",
+     "MAT-FAB-CHR-066"
+    ]
+   },
+   "default_materials": {
+    "wood": "MAT-MET-BLK-046",
+    "legs": "MAT-MET-BLK-046",
+    "seat": "MAT-FAB-FOG-066"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "dining",
+    "home_office"
+   ],
+   "seats": 1,
+   "seat_height": 0.45,
+   "clearance": {
+    "front": 0.6,
+    "back": 0.3,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "mid",
+   "price_sar": 1550,
+   "price_est": true,
+   "spec_en": "Cord-seat chair in a monochrome white-led finish: black powder-coated steel, linen-look fabric, light fog grey. Same construction and size as library piece DCH-CRD-MDR-052.",
+   "spec_ar": "كرسي بقعدة حبال بتشطيب مونوكروم أبيض: حديد مطلي بالبودرة أسود، قماش بمظهر الكتان، رمادي فاتح ضبابي. نفس التصنيع والمقاس بتوع القطعة DCH-CRD-MDR-052 في المكتبة.",
+   "refinish_of": "DCH-CRD-MDR-052"
+  },
+  {
+   "code": "PND-RNG-MON-080",
+   "type": "chandelier",
+   "section": "lighting",
+   "form_family": "MON",
+   "name_en": "Monochrome two-ring LED chandelier, black",
+   "name_ar": "نجفة حلقتين LED مونوكروم، أسود",
+   "source": {
+    "kind": "procedural",
+    "builder": "modern_b30.chandelier_rings",
+    "params": {}
+   },
+   "slots": {
+    "metal": [
+     "MAT-MET-BLK-046",
+     "MAT-MET-CHR-001",
+     "MAT-MET-SST-001"
+    ],
+    "glass": [
+     "MAT-GLS-OPL-001"
+    ],
+    "base": [
+     "MAT-MET-BLK-046",
+     "MAT-MET-CHR-001",
+     "MAT-MET-SST-001"
+    ]
+   },
+   "default_materials": {
+    "metal": "MAT-MET-BLK-046",
+    "glass": "MAT-GLS-OPL-001",
+    "base": "MAT-MET-BLK-046"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "dining",
+    "living"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.0,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "premium",
+   "price_sar": 3400,
+   "price_est": true,
+   "spec_en": "Two-ring LED chandelier in a monochrome black-led finish: black powder-coated steel, opal. Same construction and size as library piece PND-RNG-MDR-080.",
+   "spec_ar": "نجفة حلقتين LED بتشطيب مونوكروم أسود: حديد مطلي بالبودرة أسود، زجاج أوبال أبيض مصنفر. نفس التصنيع والمقاس بتوع القطعة PND-RNG-MDR-080 في المكتبة.",
+   "refinish_of": "PND-RNG-MDR-080"
+  },
+  {
+   "code": "CLK-BAR-MON-060",
+   "type": "clock",
+   "section": "decor",
+   "form_family": "MON",
+   "name_en": "Monochrome large bar-index wall clock, white",
+   "name_ar": "ساعة حيطة كبيرة بعلامات مونوكروم، أبيض",
+   "source": {
+    "kind": "procedural",
+    "builder": "modern_b30.clock_bar",
+    "params": {
+     "Dm": 0.6
+    }
+   },
+   "slots": {
+    "face": [
+     "MAT-MET-BLK-046",
+     "MAT-MET-CHR-001",
+     "MAT-MET-SST-001"
+    ],
+    "metal": [
+     "MAT-MET-BLK-046",
+     "MAT-MET-CHR-001",
+     "MAT-MET-SST-001"
+    ]
+   },
+   "default_materials": {
+    "face": "MAT-MET-BLK-046",
+    "metal": "MAT-MET-BLK-046"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "living",
+    "dining"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.0,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "budget",
+   "price_sar": 480,
+   "price_est": true,
+   "spec_en": "Large bar-index wall clock in a monochrome white-led finish: black powder-coated steel. Same construction and size as library piece CLK-BAR-MDR-060.",
+   "spec_ar": "ساعة حيطة كبيرة بعلامات بتشطيب مونوكروم أبيض: حديد مطلي بالبودرة أسود. نفس التصنيع والمقاس بتوع القطعة CLK-BAR-MDR-060 في المكتبة.",
+   "refinish_of": "CLK-BAR-MDR-060"
+  },
+  {
+   "code": "HKR-RAL-MON-090",
+   "type": "coat_hook",
+   "section": "decor",
+   "form_family": "MON",
+   "name_en": "Monochrome wall coat rail with shelf, black",
+   "name_ar": "شماعة حيطة برف مونوكروم، أسود",
+   "source": {
+    "kind": "procedural",
+    "builder": "modern_b35.coat_rail_wall",
+    "params": {}
+   },
+   "slots": {
+    "wood": [
+     "MAT-PNT-CHR-001",
+     "MAT-PNT-WHT-001",
+     "MAT-PNT-GBK-001",
+     "MAT-PNT-GWH-001"
+    ],
+    "metal": [
+     "MAT-MET-BLK-046",
+     "MAT-MET-CHR-001",
+     "MAT-MET-SST-001"
+    ]
+   },
+   "default_materials": {
+    "wood": "MAT-PNT-CHR-001",
+    "metal": "MAT-MET-BLK-046"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "entrance",
+    "master_bedroom"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.0,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "budget",
+   "price_sar": 520,
+   "price_est": true,
+   "spec_en": "Wall coat rail with shelf in a monochrome black-led finish: charcoal matt lacquer, black powder-coated steel. Same construction and size as library piece HKR-RAL-MDR-090.",
+   "spec_ar": "شماعة حيطة برف بتشطيب مونوكروم أسود: طلاء لاكيه فحمي مطفي، حديد مطلي بالبودرة أسود. نفس التصنيع والمقاس بتوع القطعة HKR-RAL-MDR-090 في المكتبة.",
+   "refinish_of": "HKR-RAL-MDR-090"
+  },
+  {
+   "code": "CTB-PBL-MON-121",
+   "type": "coffee_table",
+   "section": "furniture",
+   "form_family": "MON",
+   "name_en": "Monochrome pebble coffee table, white",
+   "name_ar": "ترابيزة قهوة شكل زلطة مونوكروم، أبيض",
+   "source": {
+    "kind": "procedural",
+    "builder": "warm_living.coffee_pebble",
+    "params": {}
+   },
+   "slots": {
+    "top": [
+     "MAT-PNT-WHT-001",
+     "MAT-PNT-CHR-001",
+     "MAT-PNT-GBK-001",
+     "MAT-PNT-GWH-001"
+    ],
+    "base": [
+     "MAT-PNT-WHT-001",
+     "MAT-PNT-CHR-001",
+     "MAT-PNT-GBK-001",
+     "MAT-PNT-GWH-001"
+    ]
+   },
+   "default_materials": {
+    "top": "MAT-PNT-WHT-001",
+    "base": "MAT-PNT-WHT-001"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "living"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.45,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "premium",
+   "price_sar": 3900,
+   "price_est": true,
+   "spec_en": "Pebble coffee table in a monochrome white-led finish: white satin lacquer. Same construction and size as library piece CTB-PBL-MDR-121.",
+   "spec_ar": "ترابيزة قهوة شكل زلطة بتشطيب مونوكروم أبيض: طلاء لاكيه أبيض نصف لامع. نفس التصنيع والمقاس بتوع القطعة CTB-PBL-MDR-121 في المكتبة.",
+   "refinish_of": "CTB-PBL-MDR-121"
+  },
+  {
+   "code": "CNS-CNT-MON-130",
+   "type": "console",
+   "section": "furniture",
+   "form_family": "MON",
+   "name_en": "Monochrome cantilever console, black",
+   "name_ar": "كونسول كابولي مونوكروم، أسود",
+   "source": {
+    "kind": "procedural",
+    "builder": "modern_b32.console_cantilever",
+    "params": {}
+   },
+   "slots": {
+    "body": [
+     "MAT-MET-BLK-046",
+     "MAT-MET-CHR-001",
+     "MAT-MET-SST-001"
+    ],
+    "drawer": [
+     "MAT-PNT-CHR-001",
+     "MAT-PNT-WHT-001",
+     "MAT-PNT-GBK-001",
+     "MAT-PNT-GWH-001"
+    ]
+   },
+   "default_materials": {
+    "body": "MAT-MET-BLK-046",
+    "drawer": "MAT-PNT-CHR-001"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "entrance",
+    "living"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.5,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "premium",
+   "price_sar": 2900,
+   "price_est": true,
+   "spec_en": "Cantilever console in a monochrome black-led finish: black powder-coated steel, charcoal matt lacquer. Same construction and size as library piece CNS-CNT-MDR-130.",
+   "spec_ar": "كونسول كابولي بتشطيب مونوكروم أسود: حديد مطلي بالبودرة أسود، طلاء لاكيه فحمي مطفي. نفس التصنيع والمقاس بتوع القطعة CNS-CNT-MDR-130 في المكتبة.",
+   "refinish_of": "CNS-CNT-MDR-130"
+  },
+  {
+   "code": "CUR-SHR-MON-140",
+   "type": "curtain",
+   "section": "textiles",
+   "form_family": "MON",
+   "name_en": "Monochrome sheer voile curtain panel, white",
+   "name_ar": "ستارة شيفون فوال مونوكروم، أبيض",
+   "source": {
+    "kind": "procedural",
+    "builder": "arabic.curtain",
+    "params": {
+     "W": 1.4,
+     "H": 2.7,
+     "seed": 17
+    }
+   },
+   "slots": {
+    "fabric": [
+     "MAT-FAB-GAU-001",
+     "MAT-FAB-CHR-066",
+     "MAT-BCL-GRY-001",
+     "MAT-FAB-BLK-066",
+     "MAT-FAB-STN-066"
+    ]
+   },
+   "default_materials": {
+    "fabric": "MAT-FAB-GAU-001"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "living",
+    "master_bedroom",
+    "dining"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.0,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "budget",
+   "price_sar": 480,
+   "price_est": true,
+   "spec_en": "Sheer voile curtain panel in a monochrome white-led finish: sheer cotton gauze, white. Same construction and size as library piece CUR-SHR-MDR-140.",
+   "spec_ar": "ستارة شيفون فوال بتشطيب مونوكروم أبيض: شاش قطني شفاف، أبيض. نفس التصنيع والمقاس بتوع القطعة CUR-SHR-MDR-140 في المكتبة.",
+   "refinish_of": "CUR-SHR-MDR-140"
+  },
+  {
+   "code": "DBD-STL-MON-195",
+   "type": "daybed",
+   "section": "furniture",
+   "form_family": "MON",
+   "name_en": "Monochrome steel daybed with bolsters, black",
+   "name_ar": "ديبد حديد بخداديات أسطوانة مونوكروم، أسود",
+   "source": {
+    "kind": "procedural",
+    "builder": "modern_b35.daybed_steel",
+    "params": {}
+   },
+   "slots": {
+    "metal": [
+     "MAT-MET-BLK-046",
+     "MAT-MET-CHR-001",
+     "MAT-MET-SST-001"
+    ],
+    "fabric": [
+     "MAT-FAB-CHR-066",
+     "MAT-FAB-FOG-066",
+     "MAT-BCL-GRY-001",
+     "MAT-FAB-BLK-066",
+     "MAT-FAB-STN-066"
+    ],
+    "accent": [
+     "MAT-FAB-FOG-066",
+     "MAT-BCL-GRY-001",
+     "MAT-FAB-BLK-066",
+     "MAT-FAB-STN-066"
+    ]
+   },
+   "default_materials": {
+    "metal": "MAT-MET-BLK-046",
+    "fabric": "MAT-FAB-CHR-066",
+    "accent": "MAT-FAB-FOG-066"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "living",
+    "home_office",
+    "master_bedroom"
+   ],
+   "seats": 2,
+   "seat_height": 0.42,
+   "clearance": {
+    "front": 0.8,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "premium",
+   "price_sar": 4600,
+   "price_est": true,
+   "spec_en": "Steel daybed with bolsters in a monochrome black-led finish: black powder-coated steel, wool-look upholstery fabric, charcoal, linen-look fabric, light fog grey. Same construction and size as library piece DBD-STL-MDR-195.",
+   "spec_ar": "ديبد حديد بخداديات أسطوانة بتشطيب مونوكروم أسود: حديد مطلي بالبودرة أسود، قماش تنجيد بمظهر الصوف، لون فحمي، قماش بمظهر الكتان، رمادي فاتح ضبابي. نفس التصنيع والمقاس بتوع القطعة DBD-STL-MDR-195 في المكتبة.",
+   "refinish_of": "DBD-STL-MDR-195"
+  },
+  {
+   "code": "DSK-FLT-MON-140",
+   "type": "desk",
+   "section": "furniture",
+   "form_family": "MON",
+   "name_en": "Monochrome slab-end desk with a hung drawer, white",
+   "name_ar": "مكتب بجوانب لوح ودرج متعلق مونوكروم، أبيض",
+   "source": {
+    "kind": "procedural",
+    "builder": "modern_b32.desk_floating_drawer",
+    "params": {}
+   },
+   "slots": {
+    "top": [
+     "MAT-PNT-WHT-001",
+     "MAT-PNT-GBK-001",
+     "MAT-PNT-CHR-001",
+     "MAT-PNT-GWH-001"
+    ],
+    "body": [
+     "MAT-PNT-WHT-001",
+     "MAT-PNT-GBK-001",
+     "MAT-PNT-CHR-001",
+     "MAT-PNT-GWH-001"
+    ],
+    "drawer": [
+     "MAT-PNT-WHT-001",
+     "MAT-PNT-CHR-001",
+     "MAT-PNT-GBK-001",
+     "MAT-PNT-GWH-001"
+    ]
+   },
+   "default_materials": {
+    "top": "MAT-PNT-WHT-001",
+    "body": "MAT-PNT-WHT-001",
+    "drawer": "MAT-PNT-WHT-001"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "home_office",
+    "master_bedroom"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.8,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "premium",
+   "price_sar": 2900,
+   "price_est": true,
+   "spec_en": "Slab-end desk with a hung drawer in a monochrome white-led finish: white satin lacquer. Same construction and size as library piece DSK-FLT-MDR-140.",
+   "spec_ar": "مكتب بجوانب لوح ودرج متعلق بتشطيب مونوكروم أبيض: طلاء لاكيه أبيض نصف لامع. نفس التصنيع والمقاس بتوع القطعة DSK-FLT-MDR-140 في المكتبة.",
+   "refinish_of": "DSK-FLT-MDR-140"
+  },
+  {
+   "code": "DCH-PLY-MON-050",
+   "type": "dining_chair",
+   "section": "furniture",
+   "form_family": "MON",
+   "name_en": "Monochrome moulded plywood shell chair, black",
+   "name_ar": "كرسي قشرة أبلكاش مشكل مونوكروم، أسود",
+   "source": {
+    "kind": "procedural",
+    "builder": "modern_b30.chair_ply_shell",
+    "params": {}
+   },
+   "slots": {
+    "wood": [
+     "MAT-PNT-CHR-001",
+     "MAT-PNT-WHT-001",
+     "MAT-PNT-GBK-001",
+     "MAT-PNT-GWH-001"
+    ],
+    "metal": [
+     "MAT-MET-BLK-046",
+     "MAT-MET-CHR-001",
+     "MAT-MET-SST-001"
+    ]
+   },
+   "default_materials": {
+    "wood": "MAT-PNT-CHR-001",
+    "metal": "MAT-MET-BLK-046"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "dining",
+    "home_office"
+   ],
+   "seats": 1,
+   "seat_height": 0.45,
+   "clearance": {
+    "front": 0.6,
+    "back": 0.3,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "mid",
+   "price_sar": 1150,
+   "price_est": true,
+   "spec_en": "Moulded plywood shell chair in a monochrome black-led finish: charcoal matt lacquer, black powder-coated steel. Same construction and size as library piece DCH-PLY-MDR-050.",
+   "spec_ar": "كرسي قشرة أبلكاش مشكل بتشطيب مونوكروم أسود: طلاء لاكيه فحمي مطفي، حديد مطلي بالبودرة أسود. نفس التصنيع والمقاس بتوع القطعة DCH-PLY-MDR-050 في المكتبة.",
+   "refinish_of": "DCH-PLY-MDR-050"
+  },
+  {
+   "code": "DTB-STL-MON-200",
+   "type": "dining_table",
+   "section": "furniture",
+   "form_family": "MON",
+   "name_en": "Monochrome dining table on a slim black steel frame, white",
+   "name_ar": "ترابيزة سفرة على فريم حديد أسود رفيع مونوكروم، أبيض",
+   "source": {
+    "kind": "procedural",
+    "builder": "modern_b32.table_frame_steel",
+    "params": {}
+   },
+   "slots": {
+    "top": [
+     "MAT-PNT-WHT-001",
+     "MAT-PNT-CHR-001",
+     "MAT-PNT-GBK-001",
+     "MAT-PNT-GWH-001"
+    ],
+    "metal": [
+     "MAT-MET-BLK-046",
+     "MAT-MET-CHR-001",
+     "MAT-MET-SST-001"
+    ]
+   },
+   "default_materials": {
+    "top": "MAT-PNT-WHT-001",
+    "metal": "MAT-MET-BLK-046"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "dining"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.9,
+    "back": 0.9,
+    "left": 0.6,
+    "right": 0.6
+   },
+   "price_tier": "premium",
+   "price_sar": 5200,
+   "price_est": true,
+   "spec_en": "Dining table on a slim black steel frame in a monochrome white-led finish: white satin lacquer, black powder-coated steel. Same construction and size as library piece DTB-STL-MDR-200.",
+   "spec_ar": "ترابيزة سفرة على فريم حديد أسود رفيع بتشطيب مونوكروم أبيض: طلاء لاكيه أبيض نصف لامع، حديد مطلي بالبودرة أسود. نفس التصنيع والمقاس بتوع القطعة DTB-STL-MDR-200 في المكتبة.",
+   "refinish_of": "DTB-STL-MDR-200"
+  },
+  {
+   "code": "CAB-VTR-MON-090",
+   "type": "display_cabinet",
+   "section": "furniture",
+   "form_family": "MON",
+   "name_en": "Monochrome steel and glass vitrine, black",
+   "name_ar": "فاترينة حديد وزجاج مونوكروم، أسود",
+   "source": {
+    "kind": "procedural",
+    "builder": "modern_b30.vitrine_steel",
+    "params": {}
+   },
+   "slots": {
+    "metal": [
+     "MAT-MET-BLK-046",
+     "MAT-MET-CHR-001",
+     "MAT-MET-SST-001"
+    ],
+    "glass": [
+     "MAT-GLS-CLR-001"
+    ],
+    "wood": [
+     "MAT-PNT-CHR-001",
+     "MAT-PNT-WHT-001",
+     "MAT-PNT-GBK-001",
+     "MAT-PNT-GWH-001"
+    ]
+   },
+   "default_materials": {
+    "metal": "MAT-MET-BLK-046",
+    "glass": "MAT-GLS-CLR-001",
+    "wood": "MAT-PNT-CHR-001"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "living",
+    "dining"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.7,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "premium",
+   "price_sar": 6400,
+   "price_est": true,
+   "spec_en": "Steel and glass vitrine in a monochrome black-led finish: black powder-coated steel, clear glass, charcoal matt lacquer. Same construction and size as library piece CAB-VTR-MDR-090.",
+   "spec_ar": "فاترينة حديد وزجاج بتشطيب مونوكروم أسود: حديد مطلي بالبودرة أسود، زجاج شفاف، طلاء لاكيه فحمي مطفي. نفس التصنيع والمقاس بتوع القطعة CAB-VTR-MDR-090 في المكتبة.",
+   "refinish_of": "CAB-VTR-MDR-090"
+  },
+  {
+   "code": "DRS-GRV-MON-180",
+   "type": "dresser",
+   "section": "furniture",
+   "form_family": "MON",
+   "name_en": "Monochrome nine-drawer wide dresser, white",
+   "name_ar": "دريسر عريض 9 أدراج مونوكروم، أبيض",
+   "source": {
+    "kind": "procedural",
+    "builder": "modern_b30.dresser_grooved",
+    "params": {
+     "W": 1.8,
+     "n_col": 3
+    }
+   },
+   "slots": {
+    "body": [
+     "MAT-PNT-WHT-001",
+     "MAT-PNT-CHR-001",
+     "MAT-PNT-GBK-001",
+     "MAT-PNT-GWH-001"
+    ],
+    "drawer": [
+     "MAT-PNT-WHT-001",
+     "MAT-PNT-CHR-001",
+     "MAT-PNT-GBK-001",
+     "MAT-PNT-GWH-001"
+    ],
+    "legs": [
+     "MAT-MET-BLK-046",
+     "MAT-MET-CHR-001",
+     "MAT-MET-SST-001"
+    ]
+   },
+   "default_materials": {
+    "body": "MAT-PNT-WHT-001",
+    "drawer": "MAT-PNT-WHT-001",
+    "legs": "MAT-MET-BLK-046"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "master_bedroom"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.8,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "premium",
+   "price_sar": 5900,
+   "price_est": true,
+   "spec_en": "Nine-drawer wide dresser in a monochrome white-led finish: white satin lacquer, black powder-coated steel. Same construction and size as library piece DRS-GRV-MDR-180.",
+   "spec_ar": "دريسر عريض 9 أدراج بتشطيب مونوكروم أبيض: طلاء لاكيه أبيض نصف لامع، حديد مطلي بالبودرة أسود. نفس التصنيع والمقاس بتوع القطعة DRS-GRV-MDR-180 في المكتبة.",
+   "refinish_of": "DRS-GRV-MDR-180"
+  },
+  {
+   "code": "DTM-RND-MON-100",
+   "type": "dressing_table",
+   "section": "furniture",
+   "form_family": "MON",
+   "name_en": "Monochrome dressing table with round mirror, black",
+   "name_ar": "تسريحة بمراية مدورة مونوكروم، أسود",
+   "source": {
+    "kind": "procedural",
+    "builder": "modern_b36.dressing_mirror_table",
+    "params": {}
+   },
+   "slots": {
+    "body": [
+     "MAT-PNT-CHR-001",
+     "MAT-PNT-WHT-001",
+     "MAT-PNT-GBK-001",
+     "MAT-PNT-GWH-001"
+    ],
+    "metal": [
+     "MAT-MET-BLK-046",
+     "MAT-MET-CHR-001",
+     "MAT-MET-SST-001"
+    ],
+    "glass": [
+     "MAT-GLS-MIR-001"
+    ]
+   },
+   "default_materials": {
+    "body": "MAT-PNT-CHR-001",
+    "metal": "MAT-MET-BLK-046",
+    "glass": "MAT-GLS-MIR-001"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "master_bedroom"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.8,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "premium",
+   "price_sar": 3200,
+   "price_est": true,
+   "spec_en": "Dressing table with round mirror in a monochrome black-led finish: charcoal matt lacquer, black powder-coated steel, mirror glass. Same construction and size as library piece DTM-RND-MDR-100.",
+   "spec_ar": "تسريحة بمراية مدورة بتشطيب مونوكروم أسود: طلاء لاكيه فحمي مطفي، حديد مطلي بالبودرة أسود، زجاج مرآة. نفس التصنيع والمقاس بتوع القطعة DTM-RND-MDR-100 في المكتبة.",
+   "refinish_of": "DTM-RND-MDR-100"
+  },
+  {
+   "code": "FLP-TRP-MON-160",
+   "type": "floor_lamp",
+   "section": "lighting",
+   "form_family": "MON",
+   "name_en": "Monochrome tall tripod floor lamp, white",
+   "name_ar": "أباجورة أرضية عالية 3 رجول مونوكروم، أبيض",
+   "source": {
+    "kind": "procedural",
+    "builder": "bedroom.floor_lamp_tripod",
+    "params": {}
+   },
+   "slots": {
+    "legs": [
+     "MAT-PNT-WHT-001",
+     "MAT-PNT-CHR-001",
+     "MAT-PNT-GBK-001",
+     "MAT-PNT-GWH-001"
+    ],
+    "metal": [
+     "MAT-MET-CHR-001",
+     "MAT-MET-BLK-046",
+     "MAT-MET-SST-001"
+    ],
+    "shade": [
+     "MAT-FAB-FOG-066",
+     "MAT-FAB-CHR-066",
+     "MAT-BCL-GRY-001",
+     "MAT-FAB-BLK-066",
+     "MAT-FAB-STN-066"
+    ],
+    "bulb": [
+     "MAT-LGT-BLB-001"
+    ]
+   },
+   "default_materials": {
+    "legs": "MAT-PNT-WHT-001",
+    "metal": "MAT-MET-CHR-001",
+    "shade": "MAT-FAB-FOG-066",
+    "bulb": "MAT-LGT-BLB-001"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "master_bedroom",
+    "living"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.0,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "mid",
+   "price_sar": 1250,
+   "price_est": true,
+   "spec_en": "Tall tripod floor lamp in a monochrome white-led finish: white satin lacquer, polished chrome, linen-look fabric, light fog grey. Same construction and size as library piece FLP-TRP-MDR-160.",
+   "spec_ar": "أباجورة أرضية عالية 3 رجول بتشطيب مونوكروم أبيض: طلاء لاكيه أبيض نصف لامع، كروم لامع، قماش بمظهر الكتان، رمادي فاتح ضبابي. نفس التصنيع والمقاس بتوع القطعة FLP-TRP-MDR-160 في المكتبة.",
+   "refinish_of": "FLP-TRP-MDR-160"
+  },
+  {
+   "code": "POF-FTS-MON-055",
+   "type": "footstool",
+   "section": "furniture",
+   "form_family": "MON",
+   "name_en": "Monochrome footstool, black",
+   "name_ar": "مسند رجل مونوكروم، أسود",
+   "source": {
+    "kind": "procedural",
+    "builder": "scandi_office.footstool_oak",
+    "params": {}
+   },
+   "slots": {
+    "legs": [
+     "MAT-PNT-CHR-001",
+     "MAT-PNT-WHT-001",
+     "MAT-PNT-GBK-001",
+     "MAT-PNT-GWH-001"
+    ],
+    "frame": [
+     "MAT-PNT-CHR-001",
+     "MAT-PNT-WHT-001",
+     "MAT-PNT-GBK-001",
+     "MAT-PNT-GWH-001"
+    ],
+    "fabric": [
+     "MAT-FAB-CHR-066",
+     "MAT-FAB-FOG-066",
+     "MAT-BCL-GRY-001",
+     "MAT-FAB-BLK-066",
+     "MAT-FAB-STN-066"
+    ]
+   },
+   "default_materials": {
+    "legs": "MAT-PNT-CHR-001",
+    "frame": "MAT-PNT-CHR-001",
+    "fabric": "MAT-FAB-CHR-066"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "living",
+    "home_office"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.0,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "mid",
+   "price_sar": 1150,
+   "price_est": true,
+   "spec_en": "Footstool in a monochrome black-led finish: charcoal matt lacquer, wool-look upholstery fabric, charcoal. Same construction and size as library piece POF-FTS-MDR-055.",
+   "spec_ar": "مسند رجل بتشطيب مونوكروم أسود: طلاء لاكيه فحمي مطفي، قماش تنجيد بمظهر الصوف، لون فحمي. نفس التصنيع والمقاس بتوع القطعة POF-FTS-MDR-055 في المكتبة.",
+   "refinish_of": "POF-FTS-MDR-055"
+  },
+  {
+   "code": "HST-BEN-MON-100",
+   "type": "hall_stand",
+   "section": "furniture",
+   "form_family": "MON",
+   "name_en": "Monochrome hall stand with bench and hooks, white",
+   "name_ar": "ستاند مدخل ببنش وشماعات مونوكروم، أبيض",
+   "source": {
+    "kind": "procedural",
+    "builder": "modern_b37.hall_stand",
+    "params": {}
+   },
+   "slots": {
+    "metal": [
+     "MAT-MET-BLK-046",
+     "MAT-MET-CHR-001",
+     "MAT-MET-SST-001"
+    ],
+    "wood": [
+     "MAT-PNT-WHT-001",
+     "MAT-PNT-CHR-001",
+     "MAT-PNT-GBK-001",
+     "MAT-PNT-GWH-001"
+    ]
+   },
+   "default_materials": {
+    "metal": "MAT-MET-BLK-046",
+    "wood": "MAT-PNT-WHT-001"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "entrance"
+   ],
+   "seats": 2,
+   "seat_height": 0.47,
+   "clearance": {
+    "front": 0.6,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "mid",
+   "price_sar": 1850,
+   "price_est": true,
+   "spec_en": "Hall stand with bench and hooks in a monochrome white-led finish: black powder-coated steel, white satin lacquer. Same construction and size as library piece HST-BEN-MDR-100.",
+   "spec_ar": "ستاند مدخل ببنش وشماعات بتشطيب مونوكروم أبيض: حديد مطلي بالبودرة أسود، طلاء لاكيه أبيض نصف لامع. نفس التصنيع والمقاس بتوع القطعة HST-BEN-MDR-100 في المكتبة.",
+   "refinish_of": "HST-BEN-MDR-100"
+  },
+  {
+   "code": "HBD-CHN-MON-190",
+   "type": "headboard",
+   "section": "furniture",
+   "form_family": "MON",
+   "name_en": "Monochrome channel-tufted wall headboard, black",
+   "name_ar": "ضهر سرير حيطة بقنوات مونوكروم، أسود",
+   "source": {
+    "kind": "procedural",
+    "builder": "modern_b30.headboard_channel",
+    "params": {}
+   },
+   "slots": {
+    "fabric": [
+     "MAT-FAB-CHR-066",
+     "MAT-FAB-FOG-066",
+     "MAT-BCL-GRY-001",
+     "MAT-FAB-BLK-066",
+     "MAT-FAB-STN-066"
+    ],
+    "wood": [
+     "MAT-PNT-CHR-001",
+     "MAT-PNT-WHT-001",
+     "MAT-PNT-GBK-001",
+     "MAT-PNT-GWH-001"
+    ]
+   },
+   "default_materials": {
+    "fabric": "MAT-FAB-CHR-066",
+    "wood": "MAT-PNT-CHR-001"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "master_bedroom"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.0,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "premium",
+   "price_sar": 3900,
+   "price_est": true,
+   "spec_en": "Channel-tufted wall headboard in a monochrome black-led finish: wool-look upholstery fabric, charcoal, charcoal matt lacquer. Same construction and size as library piece HBD-CHN-MDR-190.",
+   "spec_ar": "ضهر سرير حيطة بقنوات بتشطيب مونوكروم أسود: قماش تنجيد بمظهر الصوف، لون فحمي، طلاء لاكيه فحمي مطفي. نفس التصنيع والمقاس بتوع القطعة HBD-CHN-MDR-190 في المكتبة.",
+   "refinish_of": "HBD-CHN-MDR-190"
+  },
+  {
+   "code": "LNT-CUB-MON-026",
+   "type": "lantern",
+   "section": "lighting",
+   "form_family": "MON",
+   "name_en": "Monochrome cube lantern, white",
+   "name_ar": "فانوس مكعب مونوكروم، أبيض",
+   "source": {
+    "kind": "procedural",
+    "builder": "modern_b30.lantern_cube",
+    "params": {}
+   },
+   "slots": {
+    "metal": [
+     "MAT-MET-BLK-046",
+     "MAT-MET-CHR-001",
+     "MAT-MET-SST-001"
+    ],
+    "glass": [
+     "MAT-GLS-CLR-001"
+    ],
+    "wax": [
+     "MAT-WAX-IVR-001"
+    ]
+   },
+   "default_materials": {
+    "metal": "MAT-MET-BLK-046",
+    "glass": "MAT-GLS-CLR-001",
+    "wax": "MAT-WAX-IVR-001"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "living",
+    "entrance",
+    "dining"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.0,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "budget",
+   "price_sar": 420,
+   "price_est": true,
+   "spec_en": "Cube lantern in a monochrome white-led finish: black powder-coated steel, clear glass. Same construction and size as library piece LNT-CUB-MDR-026.",
+   "spec_ar": "فانوس مكعب بتشطيب مونوكروم أبيض: حديد مطلي بالبودرة أسود، زجاج شفاف. نفس التصنيع والمقاس بتوع القطعة LNT-CUB-MDR-026 في المكتبة.",
+   "refinish_of": "LNT-CUB-MDR-026"
+  },
+  {
+   "code": "MIR-WAL-MON-060",
+   "type": "mirror",
+   "section": "decor",
+   "form_family": "MON",
+   "name_en": "Monochrome round mirror, black",
+   "name_ar": "مراية مدورة مونوكروم، أسود",
+   "source": {
+    "kind": "procedural",
+    "builder": "scandi_dining.mirror_round_oak",
+    "params": {}
+   },
+   "slots": {
+    "wood": [
+     "MAT-PNT-CHR-001",
+     "MAT-PNT-WHT-001",
+     "MAT-PNT-GBK-001",
+     "MAT-PNT-GWH-001"
+    ],
+    "glass": [
+     "MAT-GLS-MIR-001"
+    ]
+   },
+   "default_materials": {
+    "wood": "MAT-PNT-CHR-001",
+    "glass": "MAT-GLS-MIR-001"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "dining",
+    "entrance",
+    "master_bedroom"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.0,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "mid",
+   "price_sar": 720,
+   "price_est": true,
+   "spec_en": "Round mirror in a monochrome black-led finish: charcoal matt lacquer, mirror glass. Same construction and size as library piece MIR-WAL-MDR-060.",
+   "spec_ar": "مراية مدورة بتشطيب مونوكروم أسود: طلاء لاكيه فحمي مطفي، زجاج مرآة. نفس التصنيع والمقاس بتوع القطعة MIR-WAL-MDR-060 في المكتبة.",
+   "refinish_of": "MIR-WAL-MDR-060"
+  },
+  {
+   "code": "NST-PED-MON-044",
+   "type": "nightstand",
+   "section": "furniture",
+   "form_family": "MON",
+   "name_en": "Monochrome round pedestal bedside, white",
+   "name_ar": "كومودينو مدور على عمود مونوكروم، أبيض",
+   "source": {
+    "kind": "procedural",
+    "builder": "modern_b32.nightstand_pedestal",
+    "params": {}
+   },
+   "slots": {
+    "body": [
+     "MAT-PNT-WHT-001",
+     "MAT-PNT-CHR-001",
+     "MAT-PNT-GBK-001",
+     "MAT-PNT-GWH-001"
+    ],
+    "drawer": [
+     "MAT-PNT-WHT-001",
+     "MAT-PNT-CHR-001",
+     "MAT-PNT-GBK-001",
+     "MAT-PNT-GWH-001"
+    ],
+    "metal": [
+     "MAT-MET-BLK-046",
+     "MAT-MET-CHR-001",
+     "MAT-MET-SST-001"
+    ]
+   },
+   "default_materials": {
+    "body": "MAT-PNT-WHT-001",
+    "drawer": "MAT-PNT-WHT-001",
+    "metal": "MAT-MET-BLK-046"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "master_bedroom"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.0,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "mid",
+   "price_sar": 1450,
+   "price_est": true,
+   "spec_en": "Round pedestal bedside in a monochrome white-led finish: white satin lacquer, black powder-coated steel. Same construction and size as library piece NST-PED-MDR-044.",
+   "spec_ar": "كومودينو مدور على عمود بتشطيب مونوكروم أبيض: طلاء لاكيه أبيض نصف لامع، حديد مطلي بالبودرة أسود. نفس التصنيع والمقاس بتوع القطعة NST-PED-MDR-044 في المكتبة.",
+   "refinish_of": "NST-PED-MDR-044"
+  },
+  {
+   "code": "SHF-PEG-MON-090",
+   "type": "pegboard",
+   "section": "furniture",
+   "form_family": "MON",
+   "name_en": "Monochrome pegboard, black",
+   "name_ar": "لوح بيج بورد مونوكروم، أسود",
+   "source": {
+    "kind": "procedural",
+    "builder": "scandi_office.pegboard_wall",
+    "params": {}
+   },
+   "slots": {
+    "panel": [
+     "MAT-MET-BLK-046",
+     "MAT-MET-CHR-001",
+     "MAT-MET-SST-001"
+    ],
+    "wood": [
+     "MAT-PNT-CHR-001",
+     "MAT-PNT-WHT-001",
+     "MAT-PNT-GBK-001",
+     "MAT-PNT-GWH-001"
+    ]
+   },
+   "default_materials": {
+    "panel": "MAT-MET-BLK-046",
+    "wood": "MAT-PNT-CHR-001"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "home_office",
+    "entrance"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.0,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "budget",
+   "price_sar": 450,
+   "price_est": true,
+   "spec_en": "Pegboard in a monochrome black-led finish: black powder-coated steel, charcoal matt lacquer. Same construction and size as library piece SHF-PEG-MDR-090.",
+   "spec_ar": "لوح بيج بورد بتشطيب مونوكروم أسود: حديد مطلي بالبودرة أسود، طلاء لاكيه فحمي مطفي. نفس التصنيع والمقاس بتوع القطعة SHF-PEG-MDR-090 في المكتبة.",
+   "refinish_of": "SHF-PEG-MDR-090"
+  },
+  {
+   "code": "PND-RIB-MON-040",
+   "type": "pendant",
+   "section": "lighting",
+   "form_family": "MON",
+   "name_en": "Monochrome ribbon pendant, white",
+   "name_ar": "نجفة شرايح مونوكروم، أبيض",
+   "source": {
+    "kind": "procedural",
+    "builder": "scandi_office.pendant_oak_ribbon",
+    "params": {}
+   },
+   "slots": {
+    "wood": [
+     "MAT-PNT-WHT-001",
+     "MAT-PNT-CHR-001",
+     "MAT-PNT-GBK-001",
+     "MAT-PNT-GWH-001"
+    ],
+    "metal": [
+     "MAT-MET-BLK-046",
+     "MAT-MET-CHR-001",
+     "MAT-MET-SST-001"
+    ],
+    "trim": [
+     "MAT-MET-BLK-046",
+     "MAT-MET-CHR-001",
+     "MAT-MET-SST-001"
+    ],
+    "bulb": [
+     "MAT-LGT-BLB-001"
+    ]
+   },
+   "default_materials": {
+    "wood": "MAT-PNT-WHT-001",
+    "metal": "MAT-MET-BLK-046",
+    "trim": "MAT-MET-BLK-046",
+    "bulb": "MAT-LGT-BLB-001"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "dining",
+    "living",
+    "master_bedroom"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.0,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "mid",
+   "price_sar": 1050,
+   "price_est": true,
+   "spec_en": "Ribbon pendant in a monochrome white-led finish: white satin lacquer, black powder-coated steel. Same construction and size as library piece PND-RIB-MDR-040.",
+   "spec_ar": "نجفة شرايح بتشطيب مونوكروم أبيض: طلاء لاكيه أبيض نصف لامع، حديد مطلي بالبودرة أسود. نفس التصنيع والمقاس بتوع القطعة PND-RIB-MDR-040 في المكتبة.",
+   "refinish_of": "PND-RIB-MDR-040"
+  },
+  {
+   "code": "PLM-SET-MON-045",
+   "type": "placemat",
+   "section": "textiles",
+   "form_family": "MON",
+   "name_en": "Monochrome placemats, black",
+   "name_ar": "مفارش سفرة مونوكروم، أسود",
+   "source": {
+    "kind": "procedural",
+    "builder": "modern_b34.placemat_set",
+    "params": {}
+   },
+   "slots": {
+    "fabric": [
+     "MAT-FAB-CHR-066",
+     "MAT-FAB-FOG-066",
+     "MAT-BCL-GRY-001",
+     "MAT-FAB-BLK-066",
+     "MAT-FAB-STN-066"
+    ]
+   },
+   "default_materials": {
+    "fabric": "MAT-FAB-CHR-066"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "dining"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.0,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "budget",
+   "price_sar": 160,
+   "price_est": true,
+   "spec_en": "Placemats in a monochrome black-led finish: wool-look upholstery fabric, charcoal. Same construction and size as library piece PLM-SET-MDR-045.",
+   "spec_ar": "مفارش سفرة بتشطيب مونوكروم أسود: قماش تنجيد بمظهر الصوف، لون فحمي. نفس التصنيع والمقاس بتوع القطعة PLM-SET-MDR-045 في المكتبة.",
+   "refinish_of": "PLM-SET-MDR-045"
+  },
+  {
+   "code": "POF-SQR-MON-055",
+   "type": "pouf",
+   "section": "furniture",
+   "form_family": "MON",
+   "name_en": "Monochrome square tailored pouf, white",
+   "name_ar": "بوف مربع منجد مونوكروم، أبيض",
+   "source": {
+    "kind": "procedural",
+    "builder": "modern_b33.pouf_square_tailored",
+    "params": {}
+   },
+   "slots": {
+    "fabric": [
+     "MAT-FAB-FOG-066",
+     "MAT-FAB-CHR-066",
+     "MAT-BCL-GRY-001",
+     "MAT-FAB-BLK-066",
+     "MAT-FAB-STN-066"
+    ],
+    "metal": [
+     "MAT-MET-BLK-046",
+     "MAT-MET-CHR-001",
+     "MAT-MET-SST-001"
+    ]
+   },
+   "default_materials": {
+    "fabric": "MAT-FAB-FOG-066",
+    "metal": "MAT-MET-BLK-046"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "living",
+    "master_bedroom"
+   ],
+   "seats": 1,
+   "seat_height": 0.4,
+   "clearance": {
+    "front": 0.0,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "mid",
+   "price_sar": 850,
+   "price_est": true,
+   "spec_en": "Square tailored pouf in a monochrome white-led finish: linen-look fabric, light fog grey, black powder-coated steel. Same construction and size as library piece POF-SQR-MDR-055.",
+   "spec_ar": "بوف مربع منجد بتشطيب مونوكروم أبيض: قماش بمظهر الكتان، رمادي فاتح ضبابي، حديد مطلي بالبودرة أسود. نفس التصنيع والمقاس بتوع القطعة POF-SQR-MDR-055 في المكتبة.",
+   "refinish_of": "POF-SQR-MDR-055"
+  },
+  {
+   "code": "SCR-SLT-MON-150",
+   "type": "room_divider",
+   "section": "furniture",
+   "form_family": "MON",
+   "name_en": "Monochrome three-panel slatted screen, black",
+   "name_ar": "بارتيشن 3 ضلف بشرايح مونوكروم، أسود",
+   "source": {
+    "kind": "procedural",
+    "builder": "modern_b30.screen_slat_frame",
+    "params": {}
+   },
+   "slots": {
+    "metal": [
+     "MAT-MET-BLK-046",
+     "MAT-MET-CHR-001",
+     "MAT-MET-SST-001"
+    ],
+    "wood": [
+     "MAT-PNT-CHR-001",
+     "MAT-PNT-WHT-001",
+     "MAT-PNT-GBK-001",
+     "MAT-PNT-GWH-001"
+    ]
+   },
+   "default_materials": {
+    "metal": "MAT-MET-BLK-046",
+    "wood": "MAT-PNT-CHR-001"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "living",
+    "master_bedroom",
+    "home_office"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.0,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "premium",
+   "price_sar": 3600,
+   "price_est": true,
+   "spec_en": "Three-panel slatted screen in a monochrome black-led finish: black powder-coated steel, charcoal matt lacquer. Same construction and size as library piece SCR-SLT-MDR-150.",
+   "spec_ar": "بارتيشن 3 ضلف بشرايح بتشطيب مونوكروم أسود: حديد مطلي بالبودرة أسود، طلاء لاكيه فحمي مطفي. نفس التصنيع والمقاس بتوع القطعة SCR-SLT-MDR-150 في المكتبة.",
+   "refinish_of": "SCR-SLT-MDR-150"
+  },
+  {
+   "code": "RUG-BRD-MON-200",
+   "type": "rug",
+   "section": "textiles",
+   "form_family": "MON",
+   "name_en": "Monochrome inset-border rug, white",
+   "name_ar": "سجادة بحرف داخلي مونوكروم، أبيض",
+   "source": {
+    "kind": "procedural",
+    "builder": "modern_b34.rug_border_inset",
+    "params": {}
+   },
+   "slots": {
+    "fabric": [
+     "MAT-FAB-FOG-066",
+     "MAT-FAB-CHR-066",
+     "MAT-BCL-GRY-001",
+     "MAT-FAB-BLK-066",
+     "MAT-FAB-STN-066"
+    ],
+    "accent": [
+     "MAT-FAB-CHR-066",
+     "MAT-BCL-GRY-001",
+     "MAT-FAB-BLK-066",
+     "MAT-FAB-STN-066"
+    ]
+   },
+   "default_materials": {
+    "fabric": "MAT-FAB-FOG-066",
+    "accent": "MAT-FAB-CHR-066"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "living",
+    "master_bedroom"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.0,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "premium",
+   "price_sar": 3200,
+   "price_est": true,
+   "spec_en": "Inset-border rug in a monochrome white-led finish: linen-look fabric, light fog grey, wool-look upholstery fabric, charcoal. Same construction and size as library piece RUG-BRD-MDR-200.",
+   "spec_ar": "سجادة بحرف داخلي بتشطيب مونوكروم أبيض: قماش بمظهر الكتان، رمادي فاتح ضبابي، قماش تنجيد بمظهر الصوف، لون فحمي. نفس التصنيع والمقاس بتوع القطعة RUG-BRD-MDR-200 في المكتبة.",
+   "refinish_of": "RUG-BRD-MDR-200"
+  },
+  {
+   "code": "SCU-ARC-MON-040",
+   "type": "sculpture",
+   "section": "decor",
+   "form_family": "MON",
+   "name_en": "Monochrome interlocking arcs sculpture, black",
+   "name_ar": "مجسم قوسين متداخلين مونوكروم، أسود",
+   "source": {
+    "kind": "procedural",
+    "builder": "modern_b30.sculpture_arcs",
+    "params": {}
+   },
+   "slots": {
+    "metal": [
+     "MAT-MET-BLK-046",
+     "MAT-MET-CHR-001",
+     "MAT-MET-SST-001"
+    ],
+    "base": [
+     "MAT-MET-BLK-046",
+     "MAT-MET-CHR-001",
+     "MAT-MET-SST-001"
+    ]
+   },
+   "default_materials": {
+    "metal": "MAT-MET-BLK-046",
+    "base": "MAT-MET-BLK-046"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "living",
+    "home_office"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.0,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "budget",
+   "price_sar": 590,
+   "price_est": true,
+   "spec_en": "Interlocking arcs sculpture in a monochrome black-led finish: black powder-coated steel. Same construction and size as library piece SCU-ARC-MDR-040.",
+   "spec_ar": "مجسم قوسين متداخلين بتشطيب مونوكروم أسود: حديد مطلي بالبودرة أسود. نفس التصنيع والمقاس بتوع القطعة SCU-ARC-MDR-040 في المكتبة.",
+   "refinish_of": "SCU-ARC-MDR-040"
+  },
+  {
+   "code": "SHC-FLP-MON-120",
+   "type": "shoe_cabinet",
+   "section": "furniture",
+   "form_family": "MON",
+   "name_en": "Monochrome wide slim shoe cabinet, white",
+   "name_ar": "جزامة رفيعة عريضة مونوكروم، أبيض",
+   "source": {
+    "kind": "procedural",
+    "builder": "modern_b37.shoe_cabinet_flip",
+    "params": {
+     "W": 1.2
+    }
+   },
+   "slots": {
+    "body": [
+     "MAT-PNT-WHT-001",
+     "MAT-PNT-CHR-001",
+     "MAT-PNT-GBK-001",
+     "MAT-PNT-GWH-001"
+    ],
+    "base": [
+     "MAT-MET-BLK-046",
+     "MAT-MET-CHR-001",
+     "MAT-MET-SST-001"
+    ]
+   },
+   "default_materials": {
+    "body": "MAT-PNT-WHT-001",
+    "base": "MAT-MET-BLK-046"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "entrance"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.6,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "mid",
+   "price_sar": 2300,
+   "price_est": true,
+   "spec_en": "Wide slim shoe cabinet in a monochrome white-led finish: white satin lacquer, black powder-coated steel. Same construction and size as library piece SHC-FLP-MDR-120.",
+   "spec_ar": "جزامة رفيعة عريضة بتشطيب مونوكروم أبيض: طلاء لاكيه أبيض نصف لامع، حديد مطلي بالبودرة أسود. نفس التصنيع والمقاس بتوع القطعة SHC-FLP-MDR-120 في المكتبة.",
+   "refinish_of": "SHC-FLP-MDR-120"
+  }
+ ]
+}

@@ -1,0 +1,51 @@
+{
+ "code": "STB-DRT-CRV-045",
+ "dims_m": [
+  0.45,
+  0.45,
+  0.52
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "fabric",
+  "wood"
+ ],
+ "full_tris": 1916,
+ "web_tris": 1916,
+ "web_bytes": 257128,
+ "web_tex_px": 512,
+ "web_draco": false,
+ "textures": [
+  "STB-DRT-CRV-045_Boucle001_Color_2k.jpg",
+  "STB-DRT-CRV-045_Boucle001_NormalGL_2k.jpg",
+  "STB-DRT-CRV-045_Boucle001_Roughness_2k.jpg",
+  "STB-DRT-CRV-045_Wood068Oak_Color_2k.jpg",
+  "STB-DRT-CRV-045_Wood068Oak_NormalGL_2k.jpg",
+  "STB-DRT-CRV-045_Wood068Oak_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/contemp_b39.py, side_drum_tray)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/STB/STB-DRT-CRV-045/STB-DRT-CRV-045.blend",
+  "glb": "library/furniture/STB/STB-DRT-CRV-045/STB-DRT-CRV-045.glb",
+  "web_glb": "library/furniture/STB/STB-DRT-CRV-045/STB-DRT-CRV-045_web.glb",
+  "plan_svg": "library/furniture/STB/STB-DRT-CRV-045/STB-DRT-CRV-045_plan.svg",
+  "ifc": "library/furniture/STB/STB-DRT-CRV-045/STB-DRT-CRV-045.ifc",
+  "thumb": "library/furniture/STB/STB-DRT-CRV-045/STB-DRT-CRV-045_thumb.png",
+  "textures": "library/furniture/STB/STB-DRT-CRV-045/textures/"
+ },
+ "build_log": [
+  "   0.2s geometry ok dims=[0.45, 0.45, 0.52] faces=962 slots=['fabric', 'wood']",
+  "   0.2s seat height None",
+  "   2.4s blend + full glb ok, textures=6",
+  "   4.3s plan svg ok",
+  "   5.0s ifc ok",
+  " 501.7s thumbnail ok",
+  " 509.0s web glb 0.26 MB, tex 512px q75, tris 1916, draco=False"
+ ]
+}

@@ -1,0 +1,51 @@
+{
+ "code": "DCH-SHL-CRV-056",
+ "dims_m": [
+  0.6199,
+  0.5698,
+  0.8009
+ ],
+ "seat_height_m": 0.47,
+ "slots": [
+  "wood",
+  "fabric"
+ ],
+ "full_tris": 2184,
+ "web_tris": 2184,
+ "web_bytes": 694876,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "DCH-SHL-CRV-056_Fabric084Taupe_Color_2k.jpg",
+  "DCH-SHL-CRV-056_Fabric084Taupe_NormalGL_2k.jpg",
+  "DCH-SHL-CRV-056_Fabric084Taupe_Roughness_2k.jpg",
+  "DCH-SHL-CRV-056_Wood066_Color_2k.jpg",
+  "DCH-SHL-CRV-056_Wood066_NormalGL_2k.jpg",
+  "DCH-SHL-CRV-056_Wood066_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/contemp_b39.py, chair_soft_shell)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/DCH/DCH-SHL-CRV-056/DCH-SHL-CRV-056.blend",
+  "glb": "library/furniture/DCH/DCH-SHL-CRV-056/DCH-SHL-CRV-056.glb",
+  "web_glb": "library/furniture/DCH/DCH-SHL-CRV-056/DCH-SHL-CRV-056_web.glb",
+  "plan_svg": "library/furniture/DCH/DCH-SHL-CRV-056/DCH-SHL-CRV-056_plan.svg",
+  "ifc": "library/furniture/DCH/DCH-SHL-CRV-056/DCH-SHL-CRV-056.ifc",
+  "thumb": "library/furniture/DCH/DCH-SHL-CRV-056/DCH-SHL-CRV-056_thumb.png",
+  "textures": "library/furniture/DCH/DCH-SHL-CRV-056/textures/"
+ },
+ "build_log": [
+  "   0.2s geometry ok dims=[0.6199, 0.5698, 0.8009] faces=1284 slots=['wood', 'fabric']",
+  "   0.2s seat height 0.47",
+  "   3.5s blend + full glb ok, textures=6",
+  "   6.1s plan svg ok",
+  "   6.6s ifc ok",
+  " 428.3s thumbnail ok",
+  " 435.5s web glb 0.69 MB, tex 1024px q82, tris 2184, draco=False"
+ ]
+}

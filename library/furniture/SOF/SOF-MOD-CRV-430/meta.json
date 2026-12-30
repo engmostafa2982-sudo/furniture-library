@@ -1,0 +1,52 @@
+{
+ "code": "SOF-MOD-CRV-430",
+ "dims_m": [
+  4.28,
+  1.08,
+  0.8136
+ ],
+ "seat_height_m": 0.41,
+ "slots": [
+  "legs",
+  "fabric",
+  "cushion"
+ ],
+ "full_tris": 108428,
+ "web_tris": 24000,
+ "web_bytes": 969464,
+ "web_tex_px": 512,
+ "web_draco": false,
+ "textures": [
+  "SOF-MOD-CRV-430_Fabric066Stone_Color_2k.jpg",
+  "SOF-MOD-CRV-430_Fabric066Stone_NormalGL_2k.jpg",
+  "SOF-MOD-CRV-430_Fabric066Stone_Roughness_2k.jpg",
+  "SOF-MOD-CRV-430_Wood068Oak_Color_2k.jpg",
+  "SOF-MOD-CRV-430_Wood068Oak_NormalGL_2k.jpg",
+  "SOF-MOD-CRV-430_Wood068Oak_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/warm_living.py, sofa_modular)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/SOF/SOF-MOD-CRV-430/SOF-MOD-CRV-430.blend",
+  "glb": "library/furniture/SOF/SOF-MOD-CRV-430/SOF-MOD-CRV-430.glb",
+  "web_glb": "library/furniture/SOF/SOF-MOD-CRV-430/SOF-MOD-CRV-430_web.glb",
+  "plan_svg": "library/furniture/SOF/SOF-MOD-CRV-430/SOF-MOD-CRV-430_plan.svg",
+  "ifc": "library/furniture/SOF/SOF-MOD-CRV-430/SOF-MOD-CRV-430.ifc",
+  "thumb": "library/furniture/SOF/SOF-MOD-CRV-430/SOF-MOD-CRV-430_thumb.png",
+  "textures": "library/furniture/SOF/SOF-MOD-CRV-430/textures/"
+ },
+ "build_log": [
+  "   4.2s geometry ok dims=[4.28, 1.08, 0.8136] faces=56270 slots=['legs', 'fabric', 'cushion']",
+  "   4.2s seat height 0.41",
+  "   8.3s blend + full glb ok, textures=6",
+  "  53.0s plan svg ok",
+  "  54.0s ifc ok",
+  " 449.8s thumbnail ok",
+  " 471.6s web glb 0.97 MB, tex 512px q75, tris 24000, draco=False"
+ ]
+}

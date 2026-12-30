@@ -1,0 +1,51 @@
+{
+ "code": "BEN-SHR-CRV-100",
+ "dims_m": [
+  1.0,
+  0.36,
+  0.48
+ ],
+ "seat_height_m": 0.48,
+ "slots": [
+  "wood",
+  "fabric"
+ ],
+ "full_tris": 1588,
+ "web_tris": 1588,
+ "web_bytes": 881128,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "BEN-SHR-CRV-100_Fabric066Oat_Color_2k.jpg",
+  "BEN-SHR-CRV-100_Fabric066Oat_NormalGL_2k.jpg",
+  "BEN-SHR-CRV-100_Fabric066Oat_Roughness_2k.jpg",
+  "BEN-SHR-CRV-100_Wood068Oak_Color_2k.jpg",
+  "BEN-SHR-CRV-100_Wood068Oak_NormalGL_2k.jpg",
+  "BEN-SHR-CRV-100_Wood068Oak_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/contemp_b39.py, shoe_bench_rounded)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/BEN/BEN-SHR-CRV-100/BEN-SHR-CRV-100.blend",
+  "glb": "library/furniture/BEN/BEN-SHR-CRV-100/BEN-SHR-CRV-100.glb",
+  "web_glb": "library/furniture/BEN/BEN-SHR-CRV-100/BEN-SHR-CRV-100_web.glb",
+  "plan_svg": "library/furniture/BEN/BEN-SHR-CRV-100/BEN-SHR-CRV-100_plan.svg",
+  "ifc": "library/furniture/BEN/BEN-SHR-CRV-100/BEN-SHR-CRV-100.ifc",
+  "thumb": "library/furniture/BEN/BEN-SHR-CRV-100/BEN-SHR-CRV-100_thumb.png",
+  "textures": "library/furniture/BEN/BEN-SHR-CRV-100/textures/"
+ },
+ "build_log": [
+  "   0.3s geometry ok dims=[1.0, 0.36, 0.48] faces=984 slots=['wood', 'fabric']",
+  "   0.3s seat height 0.48",
+  "   5.4s blend + full glb ok, textures=6",
+  "   8.1s plan svg ok",
+  "   8.9s ifc ok",
+  " 467.8s thumbnail ok",
+  " 473.0s web glb 0.88 MB, tex 1024px q82, tris 1588, draco=False"
+ ]
+}

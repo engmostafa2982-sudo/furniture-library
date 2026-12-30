@@ -136,7 +136,7 @@ N("CTB-CLD-CRV-120", "coffee_table", "coffee_cloud", "Cloud coffee table, plaste
   {"top": [PLS, TRV, OAK], "base": [PLS, TRV, OAK]}, LIV, 3300, clr=C(0.45, 0.45, 0.45, 0.45))
 N("CTB-CLD-CRV-090", "coffee_table", "coffee_cloud", "Small cloud coffee table, oak", "ترابيزة قهوة سحابة صغيرة، بلوط",
   "Coffee table 90 cm: the cloud-outline form in solid oak", "ترابيزة قهوة 90 سم: نفس شكل السحابة بلوط مصمت",
-  {"top": [OAK, WAL], "base": [OAK, WAL]}, LIV + BED, 2600, {"W": 0.90, "D": 0.65, "H": 0.32, "seed": 9}, clr=C(0.45, 0.45, 0.45, 0.45))
+  {"top": [OAK, WAL], "base": [OAK, WAL]}, LIV + BED, 2600, {"W": 0.90, "D": 0.65, "H": 0.32, "seed": 4}, clr=C(0.45, 0.45, 0.45, 0.45))
 N("STB-PST-CRV-050", "side_table", "side_pill_stack", "Stacked pill side table, travertine-look", "ترابيزة جنب كبسولتين فوق بعض، شكل الترافرتين",
   "Side table: two stacked pill-shaped solid blocks of different size, the upper offset, in travertine-look stone", "ترابيزة جنب: بلوكين مصمتين شكل كبسولة بمقاسين مختلفين فوق بعض والعلوي مزاح، حجر شكل الترافرتين",
   {"body": [TRV, PLS, OAK]}, LIV + BED, 1450)

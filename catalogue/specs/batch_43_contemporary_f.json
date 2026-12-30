@@ -1,0 +1,2110 @@
+{
+ "batch": "43-contemporary-f",
+ "items": [
+  {
+   "code": "SOF-CMD-CRV-300",
+   "type": "sofa",
+   "section": "furniture",
+   "form_family": "CRV",
+   "name_en": "Curved modular sofa, three modules, oat boucle",
+   "name_ar": "كنبة مقوسة موديولار 3 قطع، بوكليه شوفاني",
+   "source": {
+    "kind": "procedural",
+    "builder": "contemp_b43.sofa_curved_modular",
+    "params": {}
+   },
+   "slots": {
+    "fabric": [
+     "MAT-BCL-OAT-001",
+     "MAT-FAB-OAT-066",
+     "MAT-FAB-SND-066",
+     "MAT-FAB-STN-066",
+     "MAT-FAB-BCL-001"
+    ],
+    "base": [
+     "MAT-PNT-BLK-001",
+     "MAT-WOD-OAK-068"
+    ]
+   },
+   "default_materials": {
+    "fabric": "MAT-BCL-OAT-001",
+    "base": "MAT-PNT-BLK-001"
+   },
+   "styles": [
+    "warm_contemporary",
+    "modern"
+   ],
+   "rooms": [
+    "living",
+    "majlis"
+   ],
+   "seats": 4,
+   "seat_height": 0.42,
+   "clearance": {
+    "front": 0.9,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "luxury",
+   "price_sar": 13500,
+   "price_est": true,
+   "spec_en": "Curved modular sofa: three soft seat modules on a gentle arc, each with its own curved back, on a recessed dark plinth; modules can be used apart, (size to follow).",
+   "spec_ar": "كنبة مقوسة موديولار: 3 قطع قعدة طرية على قوس هادي كل واحدة بضهرها المقوس، على قاعدة غامقة داخلة؛ القطع ينفع تتفصل، (size to follow)."
+  },
+  {
+   "code": "SOF-CMD-CRV-400",
+   "type": "sofa",
+   "section": "furniture",
+   "form_family": "CRV",
+   "name_en": "Large curved modular sofa, four modules, sand",
+   "name_ar": "كنبة مقوسة موديولار كبيرة 4 قطع، رملي",
+   "source": {
+    "kind": "procedural",
+    "builder": "contemp_b43.sofa_curved_modular",
+    "params": {
+     "R": 2.0,
+     "n": 4,
+     "span": 110
+    }
+   },
+   "slots": {
+    "fabric": [
+     "MAT-FAB-SND-066",
+     "MAT-BCL-OAT-001",
+     "MAT-FAB-OAT-066",
+     "MAT-FAB-STN-066",
+     "MAT-FAB-BCL-001"
+    ],
+    "base": [
+     "MAT-PNT-BLK-001",
+     "MAT-WOD-OAK-068"
+    ]
+   },
+   "default_materials": {
+    "fabric": "MAT-FAB-SND-066",
+    "base": "MAT-PNT-BLK-001"
+   },
+   "styles": [
+    "warm_contemporary",
+    "modern"
+   ],
+   "rooms": [
+    "living",
+    "majlis"
+   ],
+   "seats": 5,
+   "seat_height": 0.42,
+   "clearance": {
+    "front": 0.9,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "luxury",
+   "price_sar": 17500,
+   "price_est": true,
+   "spec_en": "Curved modular sofa: four modules on a wider arc in sand linen for a large living room or majlis, (size to follow).",
+   "spec_ar": "كنبة مقوسة موديولار: 4 قطع على قوس أوسع كتان رملي لليفنج أو مجلس كبير، (size to follow)."
+  },
+  {
+   "code": "SOF-CMD-CRV-220",
+   "type": "sofa",
+   "section": "furniture",
+   "form_family": "CRV",
+   "name_en": "Curved two-module sofa, taupe velvet",
+   "name_ar": "كنبة مقوسة قطعتين، قطيفة توب",
+   "source": {
+    "kind": "procedural",
+    "builder": "contemp_b43.sofa_curved_modular",
+    "params": {
+     "R": 1.3,
+     "n": 2,
+     "span": 90
+    }
+   },
+   "slots": {
+    "fabric": [
+     "MAT-FAB-TAU-084",
+     "MAT-FAB-IVR-084",
+     "MAT-FAB-GRY-084"
+    ],
+    "base": [
+     "MAT-PNT-BLK-001"
+    ]
+   },
+   "default_materials": {
+    "fabric": "MAT-FAB-TAU-084",
+    "base": "MAT-PNT-BLK-001"
+   },
+   "styles": [
+    "warm_contemporary",
+    "modern"
+   ],
+   "rooms": [
+    "living",
+    "master_bedroom"
+   ],
+   "seats": 2,
+   "seat_height": 0.42,
+   "clearance": {
+    "front": 0.9,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "luxury",
+   "price_sar": 9800,
+   "price_est": true,
+   "spec_en": "Curved modular sofa: two modules on a tight arc in taupe velvet, (size to follow).",
+   "spec_ar": "كنبة مقوسة موديولار: قطعتين على قوس ضيق قطيفة توب، (size to follow)."
+  },
+  {
+   "code": "ARM-HSH-CRV-086",
+   "type": "armchair",
+   "section": "furniture",
+   "form_family": "CRV",
+   "name_en": "Low horseshoe lounge chair, oat",
+   "name_ar": "كرسي استرخاء واطي حدوة، شوفاني",
+   "source": {
+    "kind": "procedural",
+    "builder": "contemp_b43.armchair_horseshoe_low",
+    "params": {}
+   },
+   "slots": {
+    "fabric": [
+     "MAT-FAB-OAT-066",
+     "MAT-BCL-OAT-001",
+     "MAT-FAB-SND-066",
+     "MAT-FAB-STN-066",
+     "MAT-FAB-BCL-001"
+    ],
+    "cushion": [
+     "MAT-FAB-OAT-066",
+     "MAT-BCL-OAT-001",
+     "MAT-FAB-SND-066",
+     "MAT-FAB-STN-066",
+     "MAT-FAB-BCL-001"
+    ],
+    "base": [
+     "MAT-WOD-OAK-068",
+     "MAT-WOD-WAL-066",
+     "MAT-PNT-BLK-001"
+    ]
+   },
+   "default_materials": {
+    "fabric": "MAT-FAB-OAT-066",
+    "cushion": "MAT-FAB-OAT-066",
+    "base": "MAT-WOD-OAK-068"
+   },
+   "styles": [
+    "warm_contemporary",
+    "modern"
+   ],
+   "rooms": [
+    "living",
+    "majlis"
+   ],
+   "seats": 1,
+   "seat_height": 0.4,
+   "clearance": {
+    "front": 0.7,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "premium",
+   "price_sar": 3800,
+   "price_est": true,
+   "spec_en": "Lounge chair: back and arms in one rounded horseshoe of equal height around a deep loose seat cushion, on a recessed oak plinth, (size to follow).",
+   "spec_ar": "كرسي استرخاء: الضهر والمساند حدوة واحدة مدورة بنفس الارتفاع حوالين مخدة قعدة عميقة، على قاعدة بلوط داخلة، (size to follow)."
+  },
+  {
+   "code": "ARM-HSH-CRV-092",
+   "type": "armchair",
+   "section": "furniture",
+   "form_family": "CRV",
+   "name_en": "Wide horseshoe lounge chair, ivory boucle",
+   "name_ar": "كرسي استرخاء حدوة عريض، بوكليه أوف وايت",
+   "source": {
+    "kind": "procedural",
+    "builder": "contemp_b43.armchair_horseshoe_low",
+    "params": {
+     "W": 0.92,
+     "D": 0.86
+    }
+   },
+   "slots": {
+    "fabric": [
+     "MAT-FAB-BCL-001",
+     "MAT-BCL-OAT-001",
+     "MAT-FAB-OAT-066",
+     "MAT-FAB-SND-066",
+     "MAT-FAB-STN-066"
+    ],
+    "cushion": [
+     "MAT-FAB-BCL-001",
+     "MAT-BCL-OAT-001",
+     "MAT-FAB-OAT-066",
+     "MAT-FAB-SND-066",
+     "MAT-FAB-STN-066"
+    ],
+    "base": [
+     "MAT-WOD-WAL-066",
+     "MAT-WOD-OAK-068"
+    ]
+   },
+   "default_materials": {
+    "fabric": "MAT-FAB-BCL-001",
+    "cushion": "MAT-FAB-BCL-001",
+    "base": "MAT-WOD-WAL-066"
+   },
+   "styles": [
+    "warm_contemporary",
+    "modern"
+   ],
+   "rooms": [
+    "living",
+    "master_bedroom"
+   ],
+   "seats": 1,
+   "seat_height": 0.4,
+   "clearance": {
+    "front": 0.7,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "premium",
+   "price_sar": 4200,
+   "price_est": true,
+   "spec_en": "Lounge chair 92 cm: the horseshoe design in ivory boucle on walnut, (size to follow).",
+   "spec_ar": "كرسي استرخاء 92 سم: نفس تصميم الحدوة بوكليه أوف وايت على جوز، (size to follow)."
+  },
+  {
+   "code": "DBD-BOL-CRV-190",
+   "type": "daybed",
+   "section": "furniture",
+   "form_family": "CRV",
+   "name_en": "Upholstered pill daybed with bolster, oat",
+   "name_ar": "شيزلونج كبسولة منجد بمسند مدور، شوفاني",
+   "source": {
+    "kind": "procedural",
+    "builder": "contemp_b43.daybed_bolster",
+    "params": {}
+   },
+   "slots": {
+    "fabric": [
+     "MAT-FAB-OAT-066",
+     "MAT-BCL-OAT-001",
+     "MAT-FAB-SND-066",
+     "MAT-FAB-STN-066",
+     "MAT-FAB-BCL-001"
+    ],
+    "cushion": [
+     "MAT-FAB-SND-066",
+     "MAT-BCL-OAT-001",
+     "MAT-FAB-OAT-066",
+     "MAT-FAB-STN-066",
+     "MAT-FAB-BCL-001"
+    ],
+    "wood": [
+     "MAT-WOD-OAK-068",
+     "MAT-WOD-WAL-066"
+    ]
+   },
+   "default_materials": {
+    "fabric": "MAT-FAB-OAT-066",
+    "cushion": "MAT-FAB-SND-066",
+    "wood": "MAT-WOD-OAK-068"
+   },
+   "styles": [
+    "warm_contemporary",
+    "modern"
+   ],
+   "rooms": [
+    "living",
+    "master_bedroom",
+    "majlis"
+   ],
+   "seats": 2,
+   "seat_height": 0.42,
+   "clearance": {
+    "front": 0.7,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "premium",
+   "price_sar": 4900,
+   "price_est": true,
+   "spec_en": "Daybed: an upholstered pill-shaped top on a slim recessed oak plinth with one round bolster at the end, (size to follow).",
+   "spec_ar": "شيزلونج: سطح منجد شكل كبسولة على قاعدة بلوط رفيعة داخلة بمسند مدور واحد عند الطرف، (size to follow)."
+  },
+  {
+   "code": "DBD-BOL-CRV-170",
+   "type": "daybed",
+   "section": "furniture",
+   "form_family": "CRV",
+   "name_en": "Compact daybed, sage boucle",
+   "name_ar": "شيزلونج صغير، بوكليه مريمية",
+   "source": {
+    "kind": "procedural",
+    "builder": "contemp_b43.daybed_bolster",
+    "params": {
+     "W": 1.7,
+     "D": 0.75
+    }
+   },
+   "slots": {
+    "fabric": [
+     "MAT-BCL-SGE-001",
+     "MAT-BCL-OAT-001",
+     "MAT-FAB-OAT-066",
+     "MAT-FAB-SND-066",
+     "MAT-FAB-STN-066"
+    ],
+    "cushion": [
+     "MAT-BCL-OAT-001",
+     "MAT-FAB-OAT-066",
+     "MAT-FAB-SND-066",
+     "MAT-FAB-STN-066",
+     "MAT-FAB-BCL-001"
+    ],
+    "wood": [
+     "MAT-WOD-OAK-068"
+    ]
+   },
+   "default_materials": {
+    "fabric": "MAT-BCL-SGE-001",
+    "cushion": "MAT-BCL-OAT-001",
+    "wood": "MAT-WOD-OAK-068"
+   },
+   "styles": [
+    "warm_contemporary",
+    "modern"
+   ],
+   "rooms": [
+    "master_bedroom",
+    "living"
+   ],
+   "seats": 2,
+   "seat_height": 0.42,
+   "clearance": {
+    "front": 0.7,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "premium",
+   "price_sar": 4300,
+   "price_est": true,
+   "spec_en": "Daybed 170 cm: the pill daybed in sage boucle with an oat bolster, (size to follow).",
+   "spec_ar": "شيزلونج 170 سم: نفس الشيزلونج الكبسولة بوكليه مريمية بمسند شوفاني، (size to follow)."
+  },
+  {
+   "code": "CTB-PNS-CRV-110",
+   "type": "coffee_table",
+   "section": "furniture",
+   "form_family": "CRV",
+   "name_en": "Pebble nesting coffee tables, oak",
+   "name_ar": "ترابيزات قهوة حصاية متداخلة، بلوط",
+   "source": {
+    "kind": "procedural",
+    "builder": "contemp_b43.coffee_pebble_nesting",
+    "params": {}
+   },
+   "slots": {
+    "top": [
+     "MAT-WOD-OAK-068",
+     "MAT-WOD-WAL-066",
+     "MAT-STN-TRV-009"
+    ],
+    "base": [
+     "MAT-WOD-OAK-068",
+     "MAT-PLS-LIM-001",
+     "MAT-PNT-BLK-001"
+    ]
+   },
+   "default_materials": {
+    "top": "MAT-WOD-OAK-068",
+    "base": "MAT-WOD-OAK-068"
+   },
+   "styles": [
+    "warm_contemporary",
+    "modern"
+   ],
+   "rooms": [
+    "living",
+    "majlis"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.5,
+    "back": 0.5,
+    "left": 0.5,
+    "right": 0.5
+   },
+   "price_tier": "premium",
+   "price_sar": 3600,
+   "price_est": true,
+   "spec_en": "Nesting coffee tables: a large pebble-shaped top and a smaller one 7 cm lower tucked under its edge, each on a solid recessed base, (size to follow).",
+   "spec_ar": "ترابيزات قهوة متداخلة: سطح كبير شكل حصاية وسطح أصغر أوطى 7 سم داخل تحت طرفه، كل واحد على قاعدة مصمتة داخلة، (size to follow)."
+  },
+  {
+   "code": "CTB-PNS-CRV-130",
+   "type": "coffee_table",
+   "section": "furniture",
+   "form_family": "CRV",
+   "name_en": "Large pebble nesting tables, travertine",
+   "name_ar": "ترابيزات حصاية متداخلة كبيرة، ترافرتين",
+   "source": {
+    "kind": "procedural",
+    "builder": "contemp_b43.coffee_pebble_nesting",
+    "params": {
+     "W": 1.3,
+     "D": 0.8
+    }
+   },
+   "slots": {
+    "top": [
+     "MAT-STN-TRV-009",
+     "MAT-WOD-OAK-068"
+    ],
+    "base": [
+     "MAT-PLS-LIM-001",
+     "MAT-WOD-OAK-068"
+    ]
+   },
+   "default_materials": {
+    "top": "MAT-STN-TRV-009",
+    "base": "MAT-PLS-LIM-001"
+   },
+   "styles": [
+    "warm_contemporary",
+    "modern"
+   ],
+   "rooms": [
+    "living",
+    "majlis"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.5,
+    "back": 0.5,
+    "left": 0.5,
+    "right": 0.5
+   },
+   "price_tier": "premium",
+   "price_sar": 4800,
+   "price_est": true,
+   "spec_en": "Nesting coffee tables 130 cm: the pebble pair with travertine tops on plaster bases, (size to follow).",
+   "spec_ar": "ترابيزات قهوة متداخلة 130 سم: نفس الزوج الحصاية بأسطح ترافرتين على قواعد جبس، (size to follow)."
+  },
+  {
+   "code": "STB-MSH-CRV-042",
+   "type": "side_table",
+   "section": "furniture",
+   "form_family": "CRV",
+   "name_en": "Turned mushroom side table, oak",
+   "name_ar": "ترابيزة جنب مشروم مخروطة، بلوط",
+   "source": {
+    "kind": "procedural",
+    "builder": "contemp_b43.side_mushroom_wood",
+    "params": {}
+   },
+   "slots": {
+    "wood": [
+     "MAT-WOD-OAK-068",
+     "MAT-WOD-WAL-066",
+     "MAT-PLS-LIM-001"
+    ]
+   },
+   "default_materials": {
+    "wood": "MAT-WOD-OAK-068"
+   },
+   "styles": [
+    "warm_contemporary",
+    "modern"
+   ],
+   "rooms": [
+    "living",
+    "master_bedroom"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.3,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "mid",
+   "price_sar": 1150,
+   "price_est": true,
+   "spec_en": "Side table: one turned mushroom form, a soft domed round top over a slim waisted stem and a round foot, (size to follow).",
+   "spec_ar": "ترابيزة جنب: شكل مشروم مخروط قطعة واحدة، سطح مدور مقبب طري فوق ساق رفيعة بوسط ضيق وقاعدة مدورة، (size to follow)."
+  },
+  {
+   "code": "STB-MSH-CRV-036",
+   "type": "side_table",
+   "section": "furniture",
+   "form_family": "CRV",
+   "name_en": "Small mushroom side table, walnut",
+   "name_ar": "ترابيزة جنب مشروم صغيرة، جوز",
+   "source": {
+    "kind": "procedural",
+    "builder": "contemp_b43.side_mushroom_wood",
+    "params": {
+     "Dm": 0.36,
+     "H": 0.44
+    }
+   },
+   "slots": {
+    "wood": [
+     "MAT-WOD-WAL-066",
+     "MAT-WOD-OAK-068"
+    ]
+   },
+   "default_materials": {
+    "wood": "MAT-WOD-WAL-066"
+   },
+   "styles": [
+    "warm_contemporary",
+    "modern"
+   ],
+   "rooms": [
+    "living",
+    "master_bedroom"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.3,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "mid",
+   "price_sar": 980,
+   "price_est": true,
+   "spec_en": "Side table 36 cm: the mushroom form in walnut, (size to follow).",
+   "spec_ar": "ترابيزة جنب 36 سم: نفس شكل المشروم جوز، (size to follow)."
+  },
+  {
+   "code": "CUS-LMB-CRV-060",
+   "type": "throw_cushion",
+   "section": "textiles",
+   "form_family": "CRV",
+   "name_en": "Lumbar and square cushion set, oat and sand",
+   "name_ar": "طقم خدديات لومبار ومربعة، شوفاني ورملي",
+   "source": {
+    "kind": "procedural",
+    "builder": "contemp_b43.cushions_lumbar_set",
+    "params": {}
+   },
+   "slots": {
+    "cushion_a": [
+     "MAT-FAB-OAT-066",
+     "MAT-BCL-OAT-001",
+     "MAT-FAB-SND-066"
+    ],
+    "cushion_b": [
+     "MAT-FAB-RST-066",
+     "MAT-FAB-SND-066",
+     "MAT-FAB-TAU-084"
+    ]
+   },
+   "default_materials": {
+    "cushion_a": "MAT-FAB-OAT-066",
+    "cushion_b": "MAT-FAB-RST-066"
+   },
+   "styles": [
+    "warm_contemporary",
+    "modern"
+   ],
+   "rooms": [
+    "living",
+    "master_bedroom",
+    "majlis"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.1,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "budget",
+   "price_sar": 520,
+   "price_est": true,
+   "spec_en": "Cushion set: one long lumbar cushion leaning in front of two 50 cm square cushions, plain woven fabrics with piped edges, (size to follow).",
+   "spec_ar": "طقم خدديات: خدادية لومبار طويلة مسنودة قدام خدديتين مربعين 50 سم، أقمشة منسوجة سادة بحواف بايبينج، (size to follow)."
+  },
+  {
+   "code": "CUS-LMB-CRV-061",
+   "type": "throw_cushion",
+   "section": "textiles",
+   "form_family": "CRV",
+   "name_en": "Lumbar cushion set, sage and ivory",
+   "name_ar": "طقم خدديات لومبار، مريمية وأوف وايت",
+   "source": {
+    "kind": "procedural",
+    "builder": "contemp_b43.cushions_lumbar_set",
+    "params": {}
+   },
+   "slots": {
+    "cushion_a": [
+     "MAT-FAB-BCL-001",
+     "MAT-FAB-OAT-066"
+    ],
+    "cushion_b": [
+     "MAT-FAB-SGE-066",
+     "MAT-BCL-SGE-001"
+    ]
+   },
+   "default_materials": {
+    "cushion_a": "MAT-FAB-BCL-001",
+    "cushion_b": "MAT-FAB-SGE-066"
+   },
+   "styles": [
+    "warm_contemporary",
+    "modern"
+   ],
+   "rooms": [
+    "living",
+    "master_bedroom"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.1,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "budget",
+   "price_sar": 540,
+   "price_est": true,
+   "spec_en": "Cushion set: the lumbar set with ivory boucle squares and a sage lumbar, (size to follow).",
+   "spec_ar": "طقم خدديات: نفس الطقم بمربعات بوكليه أوف وايت ولومبار مريمية، (size to follow)."
+  },
+  {
+   "code": "RUG-WVY-CRV-240",
+   "type": "rug",
+   "section": "textiles",
+   "form_family": "CRV",
+   "name_en": "Wavy-edge two-tone rug, 240 x 170",
+   "name_ar": "سجادة بحرف مموج لونين، 240 × 170",
+   "source": {
+    "kind": "procedural",
+    "builder": "contemp_b43.rug_wavy_edge",
+    "params": {}
+   },
+   "slots": {
+    "rug": [
+     "MAT-FAB-OAT-066",
+     "MAT-FAB-SND-066",
+     "MAT-FAB-STN-066"
+    ],
+    "inner": [
+     "MAT-FAB-SND-066",
+     "MAT-FAB-OAT-066",
+     "MAT-FAB-TAU-084"
+    ]
+   },
+   "default_materials": {
+    "rug": "MAT-FAB-OAT-066",
+    "inner": "MAT-FAB-SND-066"
+   },
+   "styles": [
+    "warm_contemporary",
+    "modern"
+   ],
+   "rooms": [
+    "living",
+    "master_bedroom"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.0,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "premium",
+   "price_sar": 3200,
+   "price_est": true,
+   "spec_en": "Rug: a soft wavy outline with a slightly lower inner panel in a second tone, hand-tufted wool, (size to follow).",
+   "spec_ar": "سجادة: حرف مموج طري ولوح داخلي أوطى شوية بلون تاني، صوف تافتد يدوي، (size to follow)."
+  },
+  {
+   "code": "RUG-WVY-CRV-300",
+   "type": "rug",
+   "section": "textiles",
+   "form_family": "CRV",
+   "name_en": "Large wavy-edge rug, 300 x 220, sage",
+   "name_ar": "سجادة كبيرة بحرف مموج، 300 × 220، مريمية",
+   "source": {
+    "kind": "procedural",
+    "builder": "contemp_b43.rug_wavy_edge",
+    "params": {
+     "W": 3.0,
+     "D": 2.2
+    }
+   },
+   "slots": {
+    "rug": [
+     "MAT-FAB-OAT-066",
+     "MAT-FAB-STN-066"
+    ],
+    "inner": [
+     "MAT-FAB-SGE-066",
+     "MAT-FAB-SND-066"
+    ]
+   },
+   "default_materials": {
+    "rug": "MAT-FAB-OAT-066",
+    "inner": "MAT-FAB-SGE-066"
+   },
+   "styles": [
+    "warm_contemporary",
+    "modern"
+   ],
+   "rooms": [
+    "living",
+    "majlis"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.0,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "premium",
+   "price_sar": 4900,
+   "price_est": true,
+   "spec_en": "Rug 300 x 220 cm: the wavy two-tone rug in ivory and sage, (size to follow).",
+   "spec_ar": "سجادة 300 × 220 سم: نفس السجادة المموجة أوف وايت ومريمية، (size to follow)."
+  },
+  {
+   "code": "DTB-TRP-CRV-120",
+   "type": "dining_table",
+   "section": "furniture",
+   "form_family": "CRV",
+   "name_en": "Round trumpet-base dining table, oak",
+   "name_ar": "ترابيزة سفرة مدورة بقاعدة بوق، بلوط",
+   "source": {
+    "kind": "procedural",
+    "builder": "contemp_b43.dining_round_trumpet",
+    "params": {}
+   },
+   "slots": {
+    "top": [
+     "MAT-WOD-OAK-068",
+     "MAT-WOD-WAL-066",
+     "MAT-STN-TRV-009"
+    ],
+    "base": [
+     "MAT-WOD-OAK-068",
+     "MAT-PLS-LIM-001",
+     "MAT-PNT-BLK-001"
+    ]
+   },
+   "default_materials": {
+    "top": "MAT-WOD-OAK-068",
+    "base": "MAT-WOD-OAK-068"
+   },
+   "styles": [
+    "warm_contemporary",
+    "modern"
+   ],
+   "rooms": [
+    "dining"
+   ],
+   "seats": 5,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.9,
+    "back": 0.9,
+    "left": 0.9,
+    "right": 0.9
+   },
+   "price_tier": "premium",
+   "price_sar": 4200,
+   "price_est": true,
+   "spec_en": "Dining table for 4-5: a round oak top on a single flared trumpet pedestal with a wide round foot, (size to follow).",
+   "spec_ar": "ترابيزة سفرة لـ4-5: سطح بلوط مدور على قاعدة واحدة شكل بوق مفرود بقدم مدور عريض، (size to follow)."
+  },
+  {
+   "code": "DTB-TRP-CRV-130",
+   "type": "dining_table",
+   "section": "furniture",
+   "form_family": "CRV",
+   "name_en": "Round trumpet-base dining table, travertine",
+   "name_ar": "ترابيزة سفرة مدورة بقاعدة بوق، ترافرتين",
+   "source": {
+    "kind": "procedural",
+    "builder": "contemp_b43.dining_round_trumpet",
+    "params": {
+     "Dm": 1.3
+    }
+   },
+   "slots": {
+    "top": [
+     "MAT-STN-TRV-009",
+     "MAT-WOD-OAK-068"
+    ],
+    "base": [
+     "MAT-PLS-LIM-001",
+     "MAT-WOD-OAK-068"
+    ]
+   },
+   "default_materials": {
+    "top": "MAT-STN-TRV-009",
+    "base": "MAT-PLS-LIM-001"
+   },
+   "styles": [
+    "warm_contemporary",
+    "modern"
+   ],
+   "rooms": [
+    "dining"
+   ],
+   "seats": 6,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.9,
+    "back": 0.9,
+    "left": 0.9,
+    "right": 0.9
+   },
+   "price_tier": "premium",
+   "price_sar": 6200,
+   "price_est": true,
+   "spec_en": "Dining table for 5-6: the 130 cm round top in travertine on a limewash plaster trumpet base, (size to follow).",
+   "spec_ar": "ترابيزة سفرة لـ5-6: سطح مدور 130 سم ترافرتين على قاعدة بوق جبس جيري، (size to follow)."
+  },
+  {
+   "code": "DCH-TUB-CRV-056",
+   "type": "dining_chair",
+   "section": "furniture",
+   "form_family": "CRV",
+   "name_en": "Upholstered tub dining armchair, oat",
+   "name_ar": "كرسي سفرة بمساند تب منجد، شوفاني",
+   "source": {
+    "kind": "procedural",
+    "builder": "contemp_b43.dining_tub_chair",
+    "params": {}
+   },
+   "slots": {
+    "fabric": [
+     "MAT-FAB-OAT-066",
+     "MAT-BCL-OAT-001",
+     "MAT-FAB-SND-066",
+     "MAT-FAB-STN-066",
+     "MAT-FAB-BCL-001"
+    ],
+    "wood": [
+     "MAT-WOD-OAK-068",
+     "MAT-WOD-WAL-066"
+    ]
+   },
+   "default_materials": {
+    "fabric": "MAT-FAB-OAT-066",
+    "wood": "MAT-WOD-OAK-068"
+   },
+   "styles": [
+    "warm_contemporary",
+    "modern"
+   ],
+   "rooms": [
+    "dining",
+    "home_office"
+   ],
+   "seats": 1,
+   "seat_height": 0.47,
+   "clearance": {
+    "front": 0.6,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "mid",
+   "price_sar": 1650,
+   "price_est": true,
+   "spec_en": "Dining armchair: a low upholstered tub whose back curves round into short arms, on four slim round oak legs, (size to follow).",
+   "spec_ar": "كرسي سفرة بمساند: تب منجد واطي ضهره بيلف لمساند قصيرة، على 4 رجول بلوط مدورة رفيعة، (size to follow)."
+  },
+  {
+   "code": "DCH-TUB-CRV-059",
+   "type": "dining_chair",
+   "section": "furniture",
+   "form_family": "CRV",
+   "name_en": "Tub dining armchair, taupe velvet and walnut",
+   "name_ar": "كرسي سفرة تب، قطيفة توب وجوز",
+   "source": {
+    "kind": "procedural",
+    "builder": "contemp_b43.dining_tub_chair",
+    "params": {
+     "W": 0.58,
+     "D": 0.57
+    }
+   },
+   "slots": {
+    "fabric": [
+     "MAT-FAB-TAU-084",
+     "MAT-FAB-IVR-084",
+     "MAT-FAB-GRY-084"
+    ],
+    "wood": [
+     "MAT-WOD-WAL-066",
+     "MAT-WOD-OAK-068"
+    ]
+   },
+   "default_materials": {
+    "fabric": "MAT-FAB-TAU-084",
+    "wood": "MAT-WOD-WAL-066"
+   },
+   "styles": [
+    "warm_contemporary",
+    "modern"
+   ],
+   "rooms": [
+    "dining"
+   ],
+   "seats": 1,
+   "seat_height": 0.47,
+   "clearance": {
+    "front": 0.6,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "mid",
+   "price_sar": 1750,
+   "price_est": true,
+   "spec_en": "Dining armchair: the tub design in taupe velvet on walnut legs, (size to follow).",
+   "spec_ar": "كرسي سفرة: نفس تصميم التب قطيفة توب على رجول جوز، (size to follow)."
+  },
+  {
+   "code": "DCH-TUB-CRV-055",
+   "type": "dining_chair",
+   "section": "furniture",
+   "form_family": "CRV",
+   "name_en": "Tub dining armchair, sage boucle",
+   "name_ar": "كرسي سفرة تب، بوكليه مريمية",
+   "source": {
+    "kind": "procedural",
+    "builder": "contemp_b43.dining_tub_chair",
+    "params": {
+     "W": 0.55,
+     "D": 0.55
+    }
+   },
+   "slots": {
+    "fabric": [
+     "MAT-BCL-SGE-001",
+     "MAT-BCL-OAT-001",
+     "MAT-FAB-OAT-066",
+     "MAT-FAB-SND-066",
+     "MAT-FAB-STN-066"
+    ],
+    "wood": [
+     "MAT-WOD-OAK-068"
+    ]
+   },
+   "default_materials": {
+    "fabric": "MAT-BCL-SGE-001",
+    "wood": "MAT-WOD-OAK-068"
+   },
+   "styles": [
+    "warm_contemporary",
+    "modern"
+   ],
+   "rooms": [
+    "dining",
+    "master_bedroom"
+   ],
+   "seats": 1,
+   "seat_height": 0.47,
+   "clearance": {
+    "front": 0.6,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "mid",
+   "price_sar": 1700,
+   "price_est": true,
+   "spec_en": "Dining armchair: the tub design in sage boucle on oak legs, (size to follow).",
+   "spec_ar": "كرسي سفرة: نفس تصميم التب بوكليه مريمية على رجول بلوط، (size to follow)."
+  },
+  {
+   "code": "SBD-ARC-CRV-180",
+   "type": "sideboard",
+   "section": "furniture",
+   "form_family": "CRV",
+   "name_en": "Sideboard with arched door panels, plaster",
+   "name_ar": "بوفيه بأبواب عليها أقواس بارزة، جبس",
+   "source": {
+    "kind": "procedural",
+    "builder": "contemp_b43.sideboard_arched_relief",
+    "params": {}
+   },
+   "slots": {
+    "body": [
+     "MAT-PLS-LIM-001",
+     "MAT-WOD-OAK-068",
+     "MAT-PNT-WHT-001"
+    ],
+    "relief": [
+     "MAT-PLS-LIM-001",
+     "MAT-WOD-OAK-068",
+     "MAT-PNT-WHT-001"
+    ],
+    "base": [
+     "MAT-WOD-OAK-068",
+     "MAT-PNT-BLK-001"
+    ]
+   },
+   "default_materials": {
+    "body": "MAT-PLS-LIM-001",
+    "relief": "MAT-PLS-LIM-001",
+    "base": "MAT-WOD-OAK-068"
+   },
+   "styles": [
+    "warm_contemporary",
+    "modern"
+   ],
+   "rooms": [
+    "dining",
+    "living"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.7,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "premium",
+   "price_sar": 6900,
+   "price_est": true,
+   "spec_en": "Sideboard: a rounded-corner case with four push-open doors each carrying a raised round-arched panel, on a recessed plinth, (size to follow).",
+   "spec_ar": "بوفيه: علبة بأركان مدورة بـ4 أبواب بتتفتح بالضغط كل باب عليه لوح قوس بارز، على قاعدة داخلة، (size to follow)."
+  },
+  {
+   "code": "SBD-ARC-CRV-150",
+   "type": "sideboard",
+   "section": "furniture",
+   "form_family": "CRV",
+   "name_en": "Arched-panel sideboard, oak, three doors",
+   "name_ar": "بوفيه بأقواس بارزة، بلوط، 3 أبواب",
+   "source": {
+    "kind": "procedural",
+    "builder": "contemp_b43.sideboard_arched_relief",
+    "params": {
+     "W": 1.5,
+     "n": 3
+    }
+   },
+   "slots": {
+    "body": [
+     "MAT-WOD-OAK-068",
+     "MAT-WOD-WAL-066"
+    ],
+    "relief": [
+     "MAT-WOD-OAK-068",
+     "MAT-WOD-WAL-066"
+    ],
+    "base": [
+     "MAT-PNT-BLK-001"
+    ]
+   },
+   "default_materials": {
+    "body": "MAT-WOD-OAK-068",
+    "relief": "MAT-WOD-OAK-068",
+    "base": "MAT-PNT-BLK-001"
+   },
+   "styles": [
+    "warm_contemporary",
+    "modern"
+   ],
+   "rooms": [
+    "dining",
+    "living",
+    "entrance"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.7,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "premium",
+   "price_sar": 5900,
+   "price_est": true,
+   "spec_en": "Sideboard 150 cm: the arched-panel design in oak with three doors, (size to follow).",
+   "spec_ar": "بوفيه 150 سم: نفس تصميم الأقواس البارزة بلوط بـ3 أبواب، (size to follow)."
+  },
+  {
+   "code": "CNS-ARL-CRV-130",
+   "type": "console",
+   "section": "furniture",
+   "form_family": "CRV",
+   "name_en": "Console on arched panel legs, oak",
+   "name_ar": "كونسول على رجول ألواح بفتحات قوس، بلوط",
+   "source": {
+    "kind": "procedural",
+    "builder": "contemp_b43.console_arch_legs",
+    "params": {}
+   },
+   "slots": {
+    "top": [
+     "MAT-WOD-OAK-068",
+     "MAT-STN-TRV-009",
+     "MAT-WOD-WAL-066"
+    ],
+    "legs": [
+     "MAT-WOD-OAK-068",
+     "MAT-PLS-LIM-001",
+     "MAT-WOD-WAL-066"
+    ]
+   },
+   "default_materials": {
+    "top": "MAT-WOD-OAK-068",
+    "legs": "MAT-WOD-OAK-068"
+   },
+   "styles": [
+    "warm_contemporary",
+    "modern"
+   ],
+   "rooms": [
+    "entrance",
+    "living"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.5,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "premium",
+   "price_sar": 3300,
+   "price_est": true,
+   "spec_en": "Console: a thick rounded-corner top on two solid panel legs each pierced by a round-topped arch opening, (size to follow).",
+   "spec_ar": "كونسول: سطح تخين بأركان مدورة على رجلين ألواح مصمتة كل واحدة فيها فتحة قوس، (size to follow)."
+  },
+  {
+   "code": "CNS-ARL-CRV-110",
+   "type": "console",
+   "section": "furniture",
+   "form_family": "CRV",
+   "name_en": "Arched-leg console, plaster and travertine",
+   "name_ar": "كونسول برجول أقواس، جبس وترافرتين",
+   "source": {
+    "kind": "procedural",
+    "builder": "contemp_b43.console_arch_legs",
+    "params": {
+     "W": 1.1
+    }
+   },
+   "slots": {
+    "top": [
+     "MAT-STN-TRV-009",
+     "MAT-WOD-OAK-068"
+    ],
+    "legs": [
+     "MAT-PLS-LIM-001",
+     "MAT-WOD-OAK-068"
+    ]
+   },
+   "default_materials": {
+    "top": "MAT-STN-TRV-009",
+    "legs": "MAT-PLS-LIM-001"
+   },
+   "styles": [
+    "warm_contemporary",
+    "modern"
+   ],
+   "rooms": [
+    "entrance",
+    "dining"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.5,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "premium",
+   "price_sar": 3600,
+   "price_est": true,
+   "spec_en": "Console 110 cm: the arched-leg design with a travertine top on plaster legs, (size to follow).",
+   "spec_ar": "كونسول 110 سم: نفس تصميم رجول الأقواس بسطح ترافرتين على رجول جبس، (size to follow)."
+  },
+  {
+   "code": "BED-ARH-CRV-180",
+   "type": "bed",
+   "section": "furniture",
+   "form_family": "CRV",
+   "name_en": "Bed with tall arched upholstered headboard, oat",
+   "name_ar": "سرير بضهر منجد عالي مقوس، شوفاني",
+   "source": {
+    "kind": "procedural",
+    "builder": "contemp_b43.bed_arched_headboard",
+    "params": {}
+   },
+   "slots": {
+    "frame": [
+     "MAT-FAB-OAT-066",
+     "MAT-BCL-OAT-001",
+     "MAT-FAB-SND-066",
+     "MAT-FAB-STN-066",
+     "MAT-FAB-BCL-001"
+    ],
+    "wood": [
+     "MAT-WOD-OAK-068",
+     "MAT-WOD-WAL-066"
+    ],
+    "bedding": [
+     "MAT-FAB-WHT-066",
+     "MAT-FAB-OAT-066",
+     "MAT-FAB-STN-066"
+    ],
+    "cushion": [
+     "MAT-FAB-OAT-066",
+     "MAT-FAB-BCL-001",
+     "MAT-FAB-STN-066",
+     "MAT-FAB-SND-066"
+    ]
+   },
+   "default_materials": {
+    "frame": "MAT-FAB-OAT-066",
+    "wood": "MAT-WOD-OAK-068",
+    "bedding": "MAT-FAB-WHT-066",
+    "cushion": "MAT-FAB-OAT-066"
+   },
+   "styles": [
+    "warm_contemporary",
+    "modern"
+   ],
+   "rooms": [
+    "master_bedroom"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.6,
+    "back": 0,
+    "left": 0.6,
+    "right": 0.6
+   },
+   "price_tier": "luxury",
+   "price_sar": 8400,
+   "price_est": true,
+   "spec_en": "King bed (180 x 200 mattress): a tall upholstered headboard with a full round-arched top on a slim upholstered frame with low round oak feet; shown made up, (size to follow).",
+   "spec_ar": "سرير كينج (مرتبة 180 × 200): ضهر منجد عالي فوقه قوس دايري كامل على فريم منجد رفيع برجول بلوط مدورة واطية؛ معروض بالمفارش، (size to follow)."
+  },
+  {
+   "code": "BED-ARH-CRV-160",
+   "type": "bed",
+   "section": "furniture",
+   "form_family": "CRV",
+   "name_en": "Queen bed with arched headboard, sage boucle",
+   "name_ar": "سرير كوين بضهر مقوس، بوكليه مريمية",
+   "source": {
+    "kind": "procedural",
+    "builder": "contemp_b43.bed_arched_headboard",
+    "params": {
+     "mw": 1.6,
+     "head_h": 1.3
+    }
+   },
+   "slots": {
+    "frame": [
+     "MAT-BCL-SGE-001",
+     "MAT-BCL-OAT-001",
+     "MAT-FAB-OAT-066",
+     "MAT-FAB-SND-066",
+     "MAT-FAB-STN-066"
+    ],
+    "wood": [
+     "MAT-WOD-OAK-068"
+    ],
+    "bedding": [
+     "MAT-FAB-WHT-066",
+     "MAT-FAB-OAT-066",
+     "MAT-FAB-STN-066"
+    ],
+    "cushion": [
+     "MAT-FAB-OAT-066",
+     "MAT-FAB-BCL-001",
+     "MAT-FAB-STN-066",
+     "MAT-FAB-SND-066"
+    ]
+   },
+   "default_materials": {
+    "frame": "MAT-BCL-SGE-001",
+    "wood": "MAT-WOD-OAK-068",
+    "bedding": "MAT-FAB-WHT-066",
+    "cushion": "MAT-FAB-OAT-066"
+   },
+   "styles": [
+    "warm_contemporary",
+    "modern"
+   ],
+   "rooms": [
+    "master_bedroom"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.6,
+    "back": 0,
+    "left": 0.6,
+    "right": 0.6
+   },
+   "price_tier": "luxury",
+   "price_sar": 7300,
+   "price_est": true,
+   "spec_en": "Queen bed (160 x 200 mattress): the arched-headboard design in sage boucle; shown made up, (size to follow).",
+   "spec_ar": "سرير كوين (مرتبة 160 × 200): نفس تصميم الضهر المقوس بوكليه مريمية؛ معروض بالمفارش، (size to follow)."
+  },
+  {
+   "code": "NSW-PIL-CRV-048",
+   "type": "wall_nightstand",
+   "section": "furniture",
+   "form_family": "CRV",
+   "name_en": "Wall-hung pill nightstand, oak",
+   "name_ar": "كومودينو معلق شكل كبسولة، بلوط",
+   "source": {
+    "kind": "procedural",
+    "builder": "contemp_b43.nightstand_wall_pill",
+    "params": {}
+   },
+   "slots": {
+    "body": [
+     "MAT-WOD-OAK-068",
+     "MAT-WOD-WAL-066",
+     "MAT-PNT-WHT-001",
+     "MAT-PLS-LIM-001"
+    ]
+   },
+   "default_materials": {
+    "body": "MAT-WOD-OAK-068"
+   },
+   "styles": [
+    "warm_contemporary",
+    "modern"
+   ],
+   "rooms": [
+    "master_bedroom"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.5,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "mid",
+   "price_sar": 850,
+   "price_est": true,
+   "spec_en": "Wall-hung nightstand: a pill-plan drawer box with a shadow-gap pull, its top at 66 cm, (size to follow).",
+   "spec_ar": "كومودينو معلق: علبة درج شكل كبسولة بمقبض فاصل ضل، سطحها على 66 سم، (size to follow)."
+  },
+  {
+   "code": "NSW-PIL-CRV-060",
+   "type": "wall_nightstand",
+   "section": "furniture",
+   "form_family": "CRV",
+   "name_en": "Wide wall-hung pill nightstand, walnut",
+   "name_ar": "كومودينو معلق كبسولة عريض، جوز",
+   "source": {
+    "kind": "procedural",
+    "builder": "contemp_b43.nightstand_wall_pill",
+    "params": {
+     "W": 0.6,
+     "D": 0.35
+    }
+   },
+   "slots": {
+    "body": [
+     "MAT-WOD-WAL-066",
+     "MAT-WOD-OAK-068"
+    ]
+   },
+   "default_materials": {
+    "body": "MAT-WOD-WAL-066"
+   },
+   "styles": [
+    "warm_contemporary",
+    "modern"
+   ],
+   "rooms": [
+    "master_bedroom"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.5,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "mid",
+   "price_sar": 980,
+   "price_est": true,
+   "spec_en": "Wall-hung nightstand 60 cm: the pill drawer in walnut, (size to follow).",
+   "spec_ar": "كومودينو معلق 60 سم: نفس الدرج الكبسولة جوز، (size to follow)."
+  },
+  {
+   "code": "WRD-RED-CRV-150",
+   "type": "wardrobe",
+   "section": "furniture",
+   "form_family": "CRV",
+   "name_en": "Reeded three-door wardrobe, oak",
+   "name_ar": "دولاب 3 أبواب مضلع رفيع، بلوط",
+   "source": {
+    "kind": "procedural",
+    "builder": "contemp_b43.wardrobe_reeded",
+    "params": {}
+   },
+   "slots": {
+    "body": [
+     "MAT-WOD-OAK-068",
+     "MAT-WOD-WAL-066",
+     "MAT-PNT-WHT-001"
+    ],
+    "door": [
+     "MAT-WOD-OAK-068",
+     "MAT-WOD-WAL-066",
+     "MAT-PNT-WHT-001"
+    ],
+    "handle": [
+     "MAT-MET-BRS-007",
+     "MAT-WOD-OAK-068",
+     "MAT-MET-MBK-001"
+    ],
+    "base": [
+     "MAT-PNT-BLK-001",
+     "MAT-WOD-OAK-068"
+    ]
+   },
+   "default_materials": {
+    "body": "MAT-WOD-OAK-068",
+    "door": "MAT-WOD-OAK-068",
+    "handle": "MAT-MET-BRS-007",
+    "base": "MAT-PNT-BLK-001"
+   },
+   "styles": [
+    "warm_contemporary",
+    "modern"
+   ],
+   "rooms": [
+    "master_bedroom"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.9,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "luxury",
+   "price_sar": 9800,
+   "price_est": true,
+   "spec_en": "Wardrobe: three tall doors cut with fine vertical reeds, a plain top band, slim pulls in the door seams and a recessed plinth, (size to follow).",
+   "spec_ar": "دولاب: 3 أبواب طويلة مضلعة طولي رفيع، شريط فوق سادة، مقابض رفيعة عند فواصل الأبواب وقاعدة داخلة، (size to follow)."
+  },
+  {
+   "code": "WRD-RED-CRV-200",
+   "type": "wardrobe",
+   "section": "furniture",
+   "form_family": "CRV",
+   "name_en": "Reeded four-door wardrobe, white",
+   "name_ar": "دولاب 4 أبواب مضلع، أبيض",
+   "source": {
+    "kind": "procedural",
+    "builder": "contemp_b43.wardrobe_reeded",
+    "params": {
+     "W": 2.0,
+     "n": 4
+    }
+   },
+   "slots": {
+    "body": [
+     "MAT-PNT-WHT-001",
+     "MAT-WOD-OAK-068"
+    ],
+    "door": [
+     "MAT-PNT-WHT-001",
+     "MAT-WOD-OAK-068"
+    ],
+    "handle": [
+     "MAT-WOD-OAK-068",
+     "MAT-MET-BRS-007"
+    ],
+    "base": [
+     "MAT-WOD-OAK-068",
+     "MAT-PNT-BLK-001"
+    ]
+   },
+   "default_materials": {
+    "body": "MAT-PNT-WHT-001",
+    "door": "MAT-PNT-WHT-001",
+    "handle": "MAT-WOD-OAK-068",
+    "base": "MAT-WOD-OAK-068"
+   },
+   "styles": [
+    "warm_contemporary",
+    "modern"
+   ],
+   "rooms": [
+    "master_bedroom",
+    "children_bedroom"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.9,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "luxury",
+   "price_sar": 12400,
+   "price_est": true,
+   "spec_en": "Wardrobe 200 cm: the reeded design with four doors in white lacquer and oak pulls, (size to follow).",
+   "spec_ar": "دولاب 200 سم: نفس التصميم المضلع بـ4 أبواب لاكيه أبيض ومقابض بلوط، (size to follow)."
+  },
+  {
+   "code": "OST-RND-CRV-160",
+   "type": "storage_unit",
+   "section": "furniture",
+   "form_family": "CRV",
+   "name_en": "Rounded-end office storage with niches, oak",
+   "name_ar": "وحدة تخزين مكتب بأطراف مدورة ونيشات، بلوط",
+   "source": {
+    "kind": "procedural",
+    "builder": "contemp_b43.office_storage_rounded",
+    "params": {}
+   },
+   "slots": {
+    "body": [
+     "MAT-WOD-OAK-068",
+     "MAT-WOD-WAL-066",
+     "MAT-PNT-WHT-001"
+    ],
+    "door": [
+     "MAT-WOD-OAK-068",
+     "MAT-WOD-WAL-066",
+     "MAT-PLS-LIM-001"
+    ],
+    "base": [
+     "MAT-PNT-BLK-001",
+     "MAT-WOD-OAK-068"
+    ]
+   },
+   "default_materials": {
+    "body": "MAT-WOD-OAK-068",
+    "door": "MAT-WOD-OAK-068",
+    "base": "MAT-PNT-BLK-001"
+   },
+   "styles": [
+    "warm_contemporary",
+    "modern"
+   ],
+   "rooms": [
+    "home_office",
+    "living"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.7,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "premium",
+   "price_sar": 4700,
+   "price_est": true,
+   "spec_en": "Office storage: a low rounded-end case with two doors in the middle and an open rounded niche at each end, on a recessed plinth, (size to follow).",
+   "spec_ar": "وحدة تخزين مكتب: علبة واطية بأطراف مدورة ببابين في النص ونيشة مفتوحة مدورة عند كل طرف، على قاعدة داخلة، (size to follow)."
+  },
+  {
+   "code": "OST-RND-CRV-200",
+   "type": "storage_unit",
+   "section": "furniture",
+   "form_family": "CRV",
+   "name_en": "Long rounded office storage, walnut",
+   "name_ar": "وحدة تخزين مكتب طويلة مدورة، جوز",
+   "source": {
+    "kind": "procedural",
+    "builder": "contemp_b43.office_storage_rounded",
+    "params": {
+     "W": 2.0
+    }
+   },
+   "slots": {
+    "body": [
+     "MAT-WOD-WAL-066",
+     "MAT-WOD-OAK-068"
+    ],
+    "door": [
+     "MAT-WOD-WAL-066",
+     "MAT-WOD-OAK-068"
+    ],
+    "base": [
+     "MAT-PNT-BLK-001"
+    ]
+   },
+   "default_materials": {
+    "body": "MAT-WOD-WAL-066",
+    "door": "MAT-WOD-WAL-066",
+    "base": "MAT-PNT-BLK-001"
+   },
+   "styles": [
+    "warm_contemporary",
+    "modern"
+   ],
+   "rooms": [
+    "home_office",
+    "living",
+    "dining"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.7,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "premium",
+   "price_sar": 5600,
+   "price_est": true,
+   "spec_en": "Office storage 200 cm: the rounded-end design in walnut, (size to follow).",
+   "spec_ar": "وحدة تخزين مكتب 200 سم: نفس التصميم بالأطراف المدورة جوز، (size to follow)."
+  },
+  {
+   "code": "FLP-COL-CRV-150",
+   "type": "floor_lamp",
+   "section": "lighting",
+   "form_family": "CRV",
+   "name_en": "Linen column floor lamp, oak foot",
+   "name_ar": "أباجورة أرضي عمود كتان، قاعدة بلوط",
+   "source": {
+    "kind": "procedural",
+    "builder": "contemp_b43.floor_lamp_column",
+    "params": {}
+   },
+   "slots": {
+    "shade": [
+     "MAT-FAB-LIN-066",
+     "MAT-PAP-RIC-001",
+     "MAT-FAB-OAT-066"
+    ],
+    "wood": [
+     "MAT-WOD-OAK-068",
+     "MAT-WOD-WAL-066",
+     "MAT-PNT-BLK-001"
+    ]
+   },
+   "default_materials": {
+    "shade": "MAT-FAB-LIN-066",
+    "wood": "MAT-WOD-OAK-068"
+   },
+   "styles": [
+    "warm_contemporary",
+    "modern"
+   ],
+   "rooms": [
+    "living",
+    "master_bedroom",
+    "majlis"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.3,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "mid",
+   "price_sar": 1450,
+   "price_est": true,
+   "spec_en": "Floor lamp: a tall linen column shade from 25 cm to the top on a round oak foot; the whole column glows, (size to follow).",
+   "spec_ar": "أباجورة أرضي: شيد كتان عمود طويل من 25 سم لفوق على قاعدة بلوط مدورة؛ العمود كله بينور، (size to follow)."
+  },
+  {
+   "code": "FLP-COL-CRV-120",
+   "type": "floor_lamp",
+   "section": "lighting",
+   "form_family": "CRV",
+   "name_en": "Short paper column floor lamp",
+   "name_ar": "أباجورة أرضي عمود ورق قصيرة",
+   "source": {
+    "kind": "procedural",
+    "builder": "contemp_b43.floor_lamp_column",
+    "params": {
+     "H": 1.2,
+     "Dm": 0.26
+    }
+   },
+   "slots": {
+    "shade": [
+     "MAT-PAP-RIC-001",
+     "MAT-FAB-LIN-066"
+    ],
+    "wood": [
+     "MAT-PNT-BLK-001",
+     "MAT-WOD-OAK-068"
+    ]
+   },
+   "default_materials": {
+    "shade": "MAT-PAP-RIC-001",
+    "wood": "MAT-PNT-BLK-001"
+   },
+   "styles": [
+    "warm_contemporary",
+    "modern"
+   ],
+   "rooms": [
+    "master_bedroom",
+    "living"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.3,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "mid",
+   "price_sar": 1150,
+   "price_est": true,
+   "spec_en": "Floor lamp 120 cm: the column lamp with a rice-paper shade on a black foot, (size to follow).",
+   "spec_ar": "أباجورة أرضي 120 سم: نفس العمود بشيد ورق أرز على قاعدة سودا، (size to follow)."
+  },
+  {
+   "code": "PND-GCS-CRV-050",
+   "type": "pendant",
+   "section": "lighting",
+   "form_family": "CRV",
+   "name_en": "Opal globe cascade pendant, brass",
+   "name_ar": "نجفة كور أوبال متدرجة، نحاسي",
+   "source": {
+    "kind": "procedural",
+    "builder": "contemp_b43.pendant_globe_cascade",
+    "params": {}
+   },
+   "slots": {
+    "glass": [
+     "MAT-GLS-OPL-001"
+    ],
+    "metal": [
+     "MAT-MET-BRS-007",
+     "MAT-MET-MBK-001"
+    ]
+   },
+   "default_materials": {
+    "glass": "MAT-GLS-OPL-001",
+    "metal": "MAT-MET-BRS-007"
+   },
+   "styles": [
+    "warm_contemporary",
+    "modern"
+   ],
+   "rooms": [
+    "entrance",
+    "dining",
+    "living"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.4,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "premium",
+   "price_sar": 4200,
+   "price_est": true,
+   "spec_en": "Pendant cluster: five opal glass globes of mixed sizes hung at stepped drops from one round brushed-brass canopy, for stairwells and double-height spaces, (size to follow).",
+   "spec_ar": "نجفة عنقودية: 5 كور زجاج أوبال بأحجام مختلفة متعلقة على ارتفاعات متدرجة من سقفية نحاس مطفي مدورة واحدة، للسلالم والأسقف العالية، (size to follow)."
+  },
+  {
+   "code": "PND-GCS-CRV-035",
+   "type": "pendant",
+   "section": "lighting",
+   "form_family": "CRV",
+   "name_en": "Three-globe cascade pendant, black",
+   "name_ar": "نجفة 3 كور أوبال متدرجة، أسود",
+   "source": {
+    "kind": "procedural",
+    "builder": "contemp_b43.pendant_globe_cascade",
+    "params": {
+     "n": 3,
+     "Dm": 0.35,
+     "drop": 0.8
+    }
+   },
+   "slots": {
+    "glass": [
+     "MAT-GLS-OPL-001"
+    ],
+    "metal": [
+     "MAT-MET-MBK-001",
+     "MAT-MET-BRS-007"
+    ]
+   },
+   "default_materials": {
+    "glass": "MAT-GLS-OPL-001",
+    "metal": "MAT-MET-MBK-001"
+   },
+   "styles": [
+    "warm_contemporary",
+    "modern"
+   ],
+   "rooms": [
+    "master_bedroom",
+    "living"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.3,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "mid",
+   "price_sar": 2400,
+   "price_est": true,
+   "spec_en": "Pendant cluster: three opal globes at stepped drops from a matt black canopy, over a nightstand or side table, (size to follow).",
+   "spec_ar": "نجفة عنقودية: 3 كور أوبال على ارتفاعات متدرجة من سقفية سودا مطفي، فوق كومودينو أو ترابيزة جنب، (size to follow)."
+  },
+  {
+   "code": "WSC-PLS-CRV-031",
+   "type": "wall_sconce",
+   "section": "lighting",
+   "form_family": "CRV",
+   "name_en": "Plaster half-bowl wall up-light",
+   "name_ar": "أبليك حيطة نص طبق جبس لفوق",
+   "source": {
+    "kind": "procedural",
+    "builder": "contemp_b43.sconce_plaster_shell",
+    "params": {}
+   },
+   "slots": {
+    "plaster": [
+     "MAT-PLS-LIM-001",
+     "MAT-PNT-WHT-001",
+     "MAT-PNT-TER-001"
+    ],
+    "metal": [
+     "MAT-MET-BRS-007",
+     "MAT-MET-MBK-001"
+    ]
+   },
+   "default_materials": {
+    "plaster": "MAT-PLS-LIM-001",
+    "metal": "MAT-MET-BRS-007"
+   },
+   "styles": [
+    "warm_contemporary",
+    "modern"
+   ],
+   "rooms": [
+    "living",
+    "master_bedroom",
+    "entrance",
+    "majlis"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.2,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "budget",
+   "price_sar": 680,
+   "price_est": true,
+   "spec_en": "Wall up-light: a half-round limewash plaster bowl open at the top on a small back plate, fixed at 1.8 m, (size to follow).",
+   "spec_ar": "أبليك حيطة: طبق جبس جيري نص دايرة مفتوح لفوق على قرص ضهر صغير، بيتركب على 1.8 م، (size to follow)."
+  },
+  {
+   "code": "MIR-ARO-CRV-070",
+   "type": "mirror",
+   "section": "decor",
+   "form_family": "CRV",
+   "name_en": "Arched mirror, thick oak frame",
+   "name_ar": "مراية مقوسة ببرواز بلوط تخين",
+   "source": {
+    "kind": "procedural",
+    "builder": "contemp_b43.mirror_arch_oak",
+    "params": {}
+   },
+   "slots": {
+    "frame": [
+     "MAT-WOD-OAK-068",
+     "MAT-WOD-WAL-066",
+     "MAT-PLS-LIM-001"
+    ],
+    "glass": [
+     "MAT-GLS-MIR-001"
+    ]
+   },
+   "default_materials": {
+    "frame": "MAT-WOD-OAK-068",
+    "glass": "MAT-GLS-MIR-001"
+   },
+   "styles": [
+    "warm_contemporary",
+    "modern"
+   ],
+   "rooms": [
+    "entrance",
+    "master_bedroom",
+    "bathroom"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.3,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "mid",
+   "price_sar": 1350,
+   "price_est": true,
+   "spec_en": "Wall mirror: a round-arched mirror 70 x 120 cm in a thick rounded oak frame, (size to follow).",
+   "spec_ar": "مراية حيطة: مراية مقوسة 70 × 120 سم في برواز بلوط تخين مدور، (size to follow)."
+  },
+  {
+   "code": "MIR-ARO-CRV-090",
+   "type": "mirror",
+   "section": "decor",
+   "form_family": "CRV",
+   "name_en": "Large arched mirror, walnut frame",
+   "name_ar": "مراية مقوسة كبيرة، برواز جوز",
+   "source": {
+    "kind": "procedural",
+    "builder": "contemp_b43.mirror_arch_oak",
+    "params": {
+     "W": 0.9,
+     "H": 1.6
+    }
+   },
+   "slots": {
+    "frame": [
+     "MAT-WOD-WAL-066",
+     "MAT-WOD-OAK-068"
+    ],
+    "glass": [
+     "MAT-GLS-MIR-001"
+    ]
+   },
+   "default_materials": {
+    "frame": "MAT-WOD-WAL-066",
+    "glass": "MAT-GLS-MIR-001"
+   },
+   "styles": [
+    "warm_contemporary",
+    "modern"
+   ],
+   "rooms": [
+    "entrance",
+    "living",
+    "dining"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.3,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "mid",
+   "price_sar": 1850,
+   "price_est": true,
+   "spec_en": "Wall mirror 90 x 160 cm: the arched mirror in a walnut frame, (size to follow).",
+   "spec_ar": "مراية حيطة 90 × 160 سم: نفس المراية المقوسة ببرواز جوز، (size to follow)."
+  },
+  {
+   "code": "SCU-ARP-CRV-034",
+   "type": "sculpture",
+   "section": "decor",
+   "form_family": "CRV",
+   "name_en": "Interlocked stone arcs sculpture, travertine",
+   "name_ar": "منحوتة قوسين حجر متشابكين، ترافرتين",
+   "source": {
+    "kind": "procedural",
+    "builder": "contemp_b43.sculpture_arcs_pair",
+    "params": {}
+   },
+   "slots": {
+    "stone": [
+     "MAT-STN-TRV-009",
+     "MAT-PLS-LIM-001"
+    ],
+    "base": [
+     "MAT-PNT-BLK-001",
+     "MAT-WOD-OAK-068"
+    ]
+   },
+   "default_materials": {
+    "stone": "MAT-STN-TRV-009",
+    "base": "MAT-PNT-BLK-001"
+   },
+   "styles": [
+    "warm_contemporary",
+    "modern"
+   ],
+   "rooms": [
+    "living",
+    "entrance",
+    "home_office"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.1,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "mid",
+   "price_sar": 780,
+   "price_est": true,
+   "spec_en": "Sculpture: two thick travertine half-rings standing interlocked at right angles on a square plinth, (size to follow).",
+   "spec_ar": "منحوتة: نصين دايرة ترافرتين تخان واقفين متشابكين بزاوية قايمة على قاعدة مربعة، (size to follow)."
+  }
+ ]
+}

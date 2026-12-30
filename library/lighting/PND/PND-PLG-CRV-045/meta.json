@@ -1,0 +1,60 @@
+{
+ "code": "PND-PLG-CRV-045",
+ "dims_m": [
+  0.4554,
+  0.4554,
+  1.3451
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "shade",
+  "metal",
+  "bulb",
+  "base"
+ ],
+ "full_tris": 11208,
+ "web_tris": 11208,
+ "web_bytes": 829388,
+ "web_tex_px": 1024,
+ "web_draco": true,
+ "textures": [
+  "PND-PLG-CRV-045_BulbWarm001_Color_2k.jpg",
+  "PND-PLG-CRV-045_BulbWarm001_NormalGL_2k.jpg",
+  "PND-PLG-CRV-045_BulbWarm001_Roughness_2k.jpg",
+  "PND-PLG-CRV-045_Metal007Aged_Color_2k.jpg",
+  "PND-PLG-CRV-045_Metal007Aged_Metalness_2k.jpg",
+  "PND-PLG-CRV-045_Metal007Aged_NormalGL_2k.jpg",
+  "PND-PLG-CRV-045_Metal007Aged_Roughness_2k.jpg",
+  "PND-PLG-CRV-045_PaintWhite001_Color_2k.jpg",
+  "PND-PLG-CRV-045_PaintWhite001_NormalGL_2k.jpg",
+  "PND-PLG-CRV-045_PaintWhite001_Roughness_2k.jpg",
+  "PND-PLG-CRV-045_RicePaper001_Color_2k.jpg",
+  "PND-PLG-CRV-045_RicePaper001_NormalGL_2k.jpg",
+  "PND-PLG-CRV-045_RicePaper001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/contemp_b39.py, pendant_pleated_globe)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/lighting/PND/PND-PLG-CRV-045/PND-PLG-CRV-045.blend",
+  "glb": "library/lighting/PND/PND-PLG-CRV-045/PND-PLG-CRV-045.glb",
+  "web_glb": "library/lighting/PND/PND-PLG-CRV-045/PND-PLG-CRV-045_web.glb",
+  "plan_svg": "library/lighting/PND/PND-PLG-CRV-045/PND-PLG-CRV-045_plan.svg",
+  "ifc": "library/lighting/PND/PND-PLG-CRV-045/PND-PLG-CRV-045.ifc",
+  "thumb": "library/lighting/PND/PND-PLG-CRV-045/PND-PLG-CRV-045_thumb.png",
+  "textures": "library/lighting/PND/PND-PLG-CRV-045/textures/"
+ },
+ "build_log": [
+  "   0.4s geometry ok dims=[0.4554, 0.4554, 1.3451] faces=10636 slots=['shade', 'metal', 'bulb', 'base']",
+  "   0.5s seat height None",
+  "   2.9s blend + full glb ok, textures=13",
+  "  21.2s plan svg ok",
+  "  21.9s ifc ok",
+  " 362.7s thumbnail ok",
+  " 368.8s web glb 0.83 MB, tex 1024px q80, tris 11208, draco=True"
+ ]
+}

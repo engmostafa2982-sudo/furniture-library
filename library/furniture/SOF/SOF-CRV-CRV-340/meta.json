@@ -1,0 +1,52 @@
+{
+ "code": "SOF-CRV-CRV-340",
+ "dims_m": [
+  3.3373,
+  1.3173,
+  0.76
+ ],
+ "seat_height_m": 0.42,
+ "slots": [
+  "legs",
+  "fabric",
+  "cushion"
+ ],
+ "full_tris": 11572,
+ "web_tris": 11572,
+ "web_bytes": 853632,
+ "web_tex_px": 1024,
+ "web_draco": true,
+ "textures": [
+  "SOF-CRV-CRV-340_Fabric066Sand_Color_2k.jpg",
+  "SOF-CRV-CRV-340_Fabric066Sand_NormalGL_2k.jpg",
+  "SOF-CRV-CRV-340_Fabric066Sand_Roughness_2k.jpg",
+  "SOF-CRV-CRV-340_Wood068Oak_Color_2k.jpg",
+  "SOF-CRV-CRV-340_Wood068Oak_NormalGL_2k.jpg",
+  "SOF-CRV-CRV-340_Wood068Oak_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/warm_living.py, sofa_curved)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/SOF/SOF-CRV-CRV-340/SOF-CRV-CRV-340.blend",
+  "glb": "library/furniture/SOF/SOF-CRV-CRV-340/SOF-CRV-CRV-340.glb",
+  "web_glb": "library/furniture/SOF/SOF-CRV-CRV-340/SOF-CRV-CRV-340_web.glb",
+  "plan_svg": "library/furniture/SOF/SOF-CRV-CRV-340/SOF-CRV-CRV-340_plan.svg",
+  "ifc": "library/furniture/SOF/SOF-CRV-CRV-340/SOF-CRV-CRV-340.ifc",
+  "thumb": "library/furniture/SOF/SOF-CRV-CRV-340/SOF-CRV-CRV-340_thumb.png",
+  "textures": "library/furniture/SOF/SOF-CRV-CRV-340/textures/"
+ },
+ "build_log": [
+  "   0.6s geometry ok dims=[3.3373, 1.3173, 0.76] faces=7198 slots=['legs', 'fabric', 'cushion']",
+  "   0.6s seat height 0.42",
+  "   7.5s blend + full glb ok, textures=6",
+  "  29.8s plan svg ok",
+  "  31.1s ifc ok",
+  " 455.5s thumbnail ok",
+  " 473.4s web glb 0.85 MB, tex 1024px q80, tris 11572, draco=True"
+ ]
+}

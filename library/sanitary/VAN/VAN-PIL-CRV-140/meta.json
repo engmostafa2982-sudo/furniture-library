@@ -1,0 +1,51 @@
+{
+ "code": "VAN-PIL-CRV-140",
+ "dims_m": [
+  1.408,
+  0.488,
+  0.5
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "body",
+  "top"
+ ],
+ "full_tris": 1294,
+ "web_tris": 1294,
+ "web_bytes": 480928,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "VAN-PIL-CRV-140_Marble021_Color_2k.jpg",
+  "VAN-PIL-CRV-140_Marble021_NormalGL_2k.jpg",
+  "VAN-PIL-CRV-140_Marble021_Roughness_2k.jpg",
+  "VAN-PIL-CRV-140_PaintWhite001_Color_2k.jpg",
+  "VAN-PIL-CRV-140_PaintWhite001_NormalGL_2k.jpg",
+  "VAN-PIL-CRV-140_PaintWhite001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/contemp_b39.py, vanity_pill_front)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/sanitary/VAN/VAN-PIL-CRV-140/VAN-PIL-CRV-140.blend",
+  "glb": "library/sanitary/VAN/VAN-PIL-CRV-140/VAN-PIL-CRV-140.glb",
+  "web_glb": "library/sanitary/VAN/VAN-PIL-CRV-140/VAN-PIL-CRV-140_web.glb",
+  "plan_svg": "library/sanitary/VAN/VAN-PIL-CRV-140/VAN-PIL-CRV-140_plan.svg",
+  "ifc": "library/sanitary/VAN/VAN-PIL-CRV-140/VAN-PIL-CRV-140.ifc",
+  "thumb": "library/sanitary/VAN/VAN-PIL-CRV-140/VAN-PIL-CRV-140_thumb.png",
+  "textures": "library/sanitary/VAN/VAN-PIL-CRV-140/textures/"
+ },
+ "build_log": [
+  "   0.3s geometry ok dims=[1.408, 0.488, 0.5] faces=787 slots=['body', 'top']",
+  "   0.3s seat height None",
+  "   2.8s blend + full glb ok, textures=6",
+  "   4.6s plan svg ok",
+  "   5.2s ifc ok",
+  " 364.6s thumbnail ok",
+  " 367.9s web glb 0.48 MB, tex 1024px q82, tris 1294, draco=False"
+ ]
+}
