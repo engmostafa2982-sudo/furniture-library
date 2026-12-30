@@ -1,0 +1,52 @@
+{
+ "code": "FLP-BWL-MDR-180",
+ "dims_m": [
+  0.48,
+  0.48,
+  1.8
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "metal",
+  "glass"
+ ],
+ "full_tris": 2068,
+ "web_tris": 2068,
+ "web_bytes": 290904,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "FLP-BWL-MDR-180_GlassOpal001_Color_2k.jpg",
+  "FLP-BWL-MDR-180_GlassOpal001_NormalGL_2k.jpg",
+  "FLP-BWL-MDR-180_GlassOpal001_Roughness_2k.jpg",
+  "FLP-BWL-MDR-180_Metal007Aged_Color_2k.jpg",
+  "FLP-BWL-MDR-180_Metal007Aged_Metalness_2k.jpg",
+  "FLP-BWL-MDR-180_Metal007Aged_NormalGL_2k.jpg",
+  "FLP-BWL-MDR-180_Metal007Aged_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/modern_b35.py, floor_lamp_bowl_uplight)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/lighting/FLP/FLP-BWL-MDR-180/FLP-BWL-MDR-180.blend",
+  "glb": "library/lighting/FLP/FLP-BWL-MDR-180/FLP-BWL-MDR-180.glb",
+  "web_glb": "library/lighting/FLP/FLP-BWL-MDR-180/FLP-BWL-MDR-180_web.glb",
+  "plan_svg": "library/lighting/FLP/FLP-BWL-MDR-180/FLP-BWL-MDR-180_plan.svg",
+  "ifc": "library/lighting/FLP/FLP-BWL-MDR-180/FLP-BWL-MDR-180.ifc",
+  "thumb": "library/lighting/FLP/FLP-BWL-MDR-180/FLP-BWL-MDR-180_thumb.png",
+  "textures": "library/lighting/FLP/FLP-BWL-MDR-180/textures/"
+ },
+ "build_log": [
+  "   0.1s geometry ok dims=[0.48, 0.48, 1.8] faces=894 slots=['metal', 'glass']",
+  "   0.1s seat height None",
+  "   2.4s blend + full glb ok, textures=7",
+  "   6.5s plan svg ok",
+  "   6.8s ifc ok",
+  " 285.5s thumbnail ok",
+  " 288.5s web glb 0.29 MB, tex 1024px q82, tris 2068, draco=False"
+ ]
+}

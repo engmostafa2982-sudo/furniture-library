@@ -1,0 +1,51 @@
+{
+ "code": "CNS-WTF-MDR-120",
+ "dims_m": [
+  1.2,
+  0.35,
+  0.78
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "wood",
+  "shelf"
+ ],
+ "full_tris": 168,
+ "web_tris": 168,
+ "web_bytes": 376032,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "CNS-WTF-MDR-120_PaintBlack001_Color_2k.jpg",
+  "CNS-WTF-MDR-120_PaintBlack001_NormalGL_2k.jpg",
+  "CNS-WTF-MDR-120_PaintBlack001_Roughness_2k.jpg",
+  "CNS-WTF-MDR-120_Travertine009Honed_Color_2k.jpg",
+  "CNS-WTF-MDR-120_Travertine009Honed_NormalGL_2k.jpg",
+  "CNS-WTF-MDR-120_Travertine009Honed_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/modern_b35.py, console_waterfall)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/CNS/CNS-WTF-MDR-120/CNS-WTF-MDR-120.blend",
+  "glb": "library/furniture/CNS/CNS-WTF-MDR-120/CNS-WTF-MDR-120.glb",
+  "web_glb": "library/furniture/CNS/CNS-WTF-MDR-120/CNS-WTF-MDR-120_web.glb",
+  "plan_svg": "library/furniture/CNS/CNS-WTF-MDR-120/CNS-WTF-MDR-120_plan.svg",
+  "ifc": "library/furniture/CNS/CNS-WTF-MDR-120/CNS-WTF-MDR-120.ifc",
+  "thumb": "library/furniture/CNS/CNS-WTF-MDR-120/CNS-WTF-MDR-120_thumb.png",
+  "textures": "library/furniture/CNS/CNS-WTF-MDR-120/textures/"
+ },
+ "build_log": [
+  "   0.3s geometry ok dims=[1.2, 0.35, 0.78] faces=90 slots=['wood', 'shelf']",
+  "   0.3s seat height None",
+  "   2.6s blend + full glb ok, textures=6",
+  "   2.8s plan svg ok",
+  "   3.3s ifc ok",
+  " 381.4s thumbnail ok",
+  " 384.7s web glb 0.38 MB, tex 1024px q82, tris 168, draco=False"
+ ]
+}

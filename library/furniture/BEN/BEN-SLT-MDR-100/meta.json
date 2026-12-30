@@ -1,0 +1,51 @@
+{
+ "code": "BEN-SLT-MDR-100",
+ "dims_m": [
+  1.0,
+  0.36,
+  0.48
+ ],
+ "seat_height_m": 0.48,
+ "slots": [
+  "wood",
+  "metal"
+ ],
+ "full_tris": 928,
+ "web_tris": 928,
+ "web_bytes": 504856,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "BEN-SLT-MDR-100_MatteBlackPVD001_Color_2k.jpg",
+  "BEN-SLT-MDR-100_MatteBlackPVD001_NormalGL_2k.jpg",
+  "BEN-SLT-MDR-100_MatteBlackPVD001_Roughness_2k.jpg",
+  "BEN-SLT-MDR-100_Wood068Oak_Color_2k.jpg",
+  "BEN-SLT-MDR-100_Wood068Oak_NormalGL_2k.jpg",
+  "BEN-SLT-MDR-100_Wood068Oak_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/modern_b35.py, shoe_bench_slatted)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/BEN/BEN-SLT-MDR-100/BEN-SLT-MDR-100.blend",
+  "glb": "library/furniture/BEN/BEN-SLT-MDR-100/BEN-SLT-MDR-100.glb",
+  "web_glb": "library/furniture/BEN/BEN-SLT-MDR-100/BEN-SLT-MDR-100_web.glb",
+  "plan_svg": "library/furniture/BEN/BEN-SLT-MDR-100/BEN-SLT-MDR-100_plan.svg",
+  "ifc": "library/furniture/BEN/BEN-SLT-MDR-100/BEN-SLT-MDR-100.ifc",
+  "thumb": "library/furniture/BEN/BEN-SLT-MDR-100/BEN-SLT-MDR-100_thumb.png",
+  "textures": "library/furniture/BEN/BEN-SLT-MDR-100/textures/"
+ },
+ "build_log": [
+  "   0.2s geometry ok dims=[1.0, 0.36, 0.48] faces=480 slots=['wood', 'metal']",
+  "   0.2s seat height 0.48",
+  "   1.5s blend + full glb ok, textures=6",
+  "   3.5s plan svg ok",
+  "   4.1s ifc ok",
+  " 433.3s thumbnail ok",
+  " 435.6s web glb 0.50 MB, tex 1024px q82, tris 928, draco=False"
+ ]
+}

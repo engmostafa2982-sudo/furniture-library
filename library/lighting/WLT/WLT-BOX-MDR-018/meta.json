@@ -1,0 +1,51 @@
+{
+ "code": "WLT-BOX-MDR-018",
+ "dims_m": [
+  0.1,
+  0.11,
+  0.18
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "metal",
+  "glass"
+ ],
+ "full_tris": 260,
+ "web_tris": 260,
+ "web_bytes": 281372,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "WLT-BOX-MDR-018_GlassOpal001_Color_2k.jpg",
+  "WLT-BOX-MDR-018_GlassOpal001_NormalGL_2k.jpg",
+  "WLT-BOX-MDR-018_GlassOpal001_Roughness_2k.jpg",
+  "WLT-BOX-MDR-018_MatteBlackPVD001_Color_2k.jpg",
+  "WLT-BOX-MDR-018_MatteBlackPVD001_NormalGL_2k.jpg",
+  "WLT-BOX-MDR-018_MatteBlackPVD001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/modern_b35.py, wall_box_updown)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/lighting/WLT/WLT-BOX-MDR-018/WLT-BOX-MDR-018.blend",
+  "glb": "library/lighting/WLT/WLT-BOX-MDR-018/WLT-BOX-MDR-018.glb",
+  "web_glb": "library/lighting/WLT/WLT-BOX-MDR-018/WLT-BOX-MDR-018_web.glb",
+  "plan_svg": "library/lighting/WLT/WLT-BOX-MDR-018/WLT-BOX-MDR-018_plan.svg",
+  "ifc": "library/lighting/WLT/WLT-BOX-MDR-018/WLT-BOX-MDR-018.ifc",
+  "thumb": "library/lighting/WLT/WLT-BOX-MDR-018/WLT-BOX-MDR-018_thumb.png",
+  "textures": "library/lighting/WLT/WLT-BOX-MDR-018/textures/"
+ },
+ "build_log": [
+  "   0.3s geometry ok dims=[0.1, 0.11, 0.18] faces=126 slots=['metal', 'glass']",
+  "   0.3s seat height None",
+  "   1.0s blend + full glb ok, textures=6",
+  "   1.6s plan svg ok",
+  "   2.4s ifc ok",
+  " 375.0s thumbnail ok",
+  " 375.2s web glb 0.28 MB, tex 1024px q82, tris 260, draco=False"
+ ]
+}

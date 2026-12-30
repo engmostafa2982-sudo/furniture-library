@@ -1,0 +1,52 @@
+{
+ "code": "TVU-DRL-MDR-220",
+ "dims_m": [
+  2.22,
+  0.43,
+  0.45
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "base",
+  "wood",
+  "top"
+ ],
+ "full_tris": 400,
+ "web_tris": 400,
+ "web_bytes": 372216,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "TVU-DRL-MDR-220_Marble021_Color_2k.jpg",
+  "TVU-DRL-MDR-220_Marble021_NormalGL_2k.jpg",
+  "TVU-DRL-MDR-220_Marble021_Roughness_2k.jpg",
+  "TVU-DRL-MDR-220_PaintBlack001_Color_2k.jpg",
+  "TVU-DRL-MDR-220_PaintBlack001_NormalGL_2k.jpg",
+  "TVU-DRL-MDR-220_PaintBlack001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/modern_b35.py, tv_unit_drawers_long)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/TVU/TVU-DRL-MDR-220/TVU-DRL-MDR-220.blend",
+  "glb": "library/furniture/TVU/TVU-DRL-MDR-220/TVU-DRL-MDR-220.glb",
+  "web_glb": "library/furniture/TVU/TVU-DRL-MDR-220/TVU-DRL-MDR-220_web.glb",
+  "plan_svg": "library/furniture/TVU/TVU-DRL-MDR-220/TVU-DRL-MDR-220_plan.svg",
+  "ifc": "library/furniture/TVU/TVU-DRL-MDR-220/TVU-DRL-MDR-220.ifc",
+  "thumb": "library/furniture/TVU/TVU-DRL-MDR-220/TVU-DRL-MDR-220_thumb.png",
+  "textures": "library/furniture/TVU/TVU-DRL-MDR-220/textures/"
+ },
+ "build_log": [
+  "   0.6s geometry ok dims=[2.22, 0.43, 0.45] faces=166 slots=['base', 'wood', 'top']",
+  "   0.6s seat height None",
+  "   2.9s blend + full glb ok, textures=6",
+  "   3.5s plan svg ok",
+  "   4.0s ifc ok",
+  " 305.7s thumbnail ok",
+  " 309.1s web glb 0.37 MB, tex 1024px q82, tris 400, draco=False"
+ ]
+}

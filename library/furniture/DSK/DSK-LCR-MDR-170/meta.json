@@ -1,0 +1,51 @@
+{
+ "code": "DSK-LCR-MDR-170",
+ "dims_m": [
+  1.7,
+  1.5,
+  0.75
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "top",
+  "metal"
+ ],
+ "full_tris": 816,
+ "web_tris": 816,
+ "web_bytes": 582824,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "DSK-LCR-MDR-170_MatteBlackPVD001_Color_2k.jpg",
+  "DSK-LCR-MDR-170_MatteBlackPVD001_NormalGL_2k.jpg",
+  "DSK-LCR-MDR-170_MatteBlackPVD001_Roughness_2k.jpg",
+  "DSK-LCR-MDR-170_Wood066_Color_2k.jpg",
+  "DSK-LCR-MDR-170_Wood066_NormalGL_2k.jpg",
+  "DSK-LCR-MDR-170_Wood066_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/modern_b35.py, desk_l_steel)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/DSK/DSK-LCR-MDR-170/DSK-LCR-MDR-170.blend",
+  "glb": "library/furniture/DSK/DSK-LCR-MDR-170/DSK-LCR-MDR-170.glb",
+  "web_glb": "library/furniture/DSK/DSK-LCR-MDR-170/DSK-LCR-MDR-170_web.glb",
+  "plan_svg": "library/furniture/DSK/DSK-LCR-MDR-170/DSK-LCR-MDR-170_plan.svg",
+  "ifc": "library/furniture/DSK/DSK-LCR-MDR-170/DSK-LCR-MDR-170.ifc",
+  "thumb": "library/furniture/DSK/DSK-LCR-MDR-170/DSK-LCR-MDR-170_thumb.png",
+  "textures": "library/furniture/DSK/DSK-LCR-MDR-170/textures/"
+ },
+ "build_log": [
+  "   0.3s geometry ok dims=[1.7, 1.5, 0.75] faces=412 slots=['top', 'metal']",
+  "   0.3s seat height None",
+  "   2.8s blend + full glb ok, textures=6",
+  "   4.2s plan svg ok",
+  "   4.7s ifc ok",
+  " 383.3s thumbnail ok",
+  " 387.3s web glb 0.58 MB, tex 1024px q82, tris 816, draco=False"
+ ]
+}

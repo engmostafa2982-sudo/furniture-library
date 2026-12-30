@@ -1,0 +1,59 @@
+{
+ "code": "FLP-DRM-MDR-160",
+ "dims_m": [
+  0.42,
+  0.42,
+  1.6
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "base",
+  "metal",
+  "shade",
+  "bulb"
+ ],
+ "full_tris": 1960,
+ "web_tris": 1960,
+ "web_bytes": 298840,
+ "web_tex_px": 512,
+ "web_draco": false,
+ "textures": [
+  "FLP-DRM-MDR-160_BulbWarm001_Color_2k.jpg",
+  "FLP-DRM-MDR-160_BulbWarm001_NormalGL_2k.jpg",
+  "FLP-DRM-MDR-160_BulbWarm001_Roughness_2k.jpg",
+  "FLP-DRM-MDR-160_Fabric066White_Color_2k.jpg",
+  "FLP-DRM-MDR-160_Fabric066White_NormalGL_2k.jpg",
+  "FLP-DRM-MDR-160_Fabric066White_Roughness_2k.jpg",
+  "FLP-DRM-MDR-160_Marble016_Color_2k.jpg",
+  "FLP-DRM-MDR-160_Marble016_NormalGL_2k.jpg",
+  "FLP-DRM-MDR-160_Marble016_Roughness_2k.jpg",
+  "FLP-DRM-MDR-160_MatteBlackPVD001_Color_2k.jpg",
+  "FLP-DRM-MDR-160_MatteBlackPVD001_NormalGL_2k.jpg",
+  "FLP-DRM-MDR-160_MatteBlackPVD001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/modern_b35.py, floor_lamp_tall_drum)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/lighting/FLP/FLP-DRM-MDR-160/FLP-DRM-MDR-160.blend",
+  "glb": "library/lighting/FLP/FLP-DRM-MDR-160/FLP-DRM-MDR-160.glb",
+  "web_glb": "library/lighting/FLP/FLP-DRM-MDR-160/FLP-DRM-MDR-160_web.glb",
+  "plan_svg": "library/lighting/FLP/FLP-DRM-MDR-160/FLP-DRM-MDR-160_plan.svg",
+  "ifc": "library/lighting/FLP/FLP-DRM-MDR-160/FLP-DRM-MDR-160.ifc",
+  "thumb": "library/lighting/FLP/FLP-DRM-MDR-160/FLP-DRM-MDR-160_thumb.png",
+  "textures": "library/lighting/FLP/FLP-DRM-MDR-160/textures/"
+ },
+ "build_log": [
+  "   0.3s geometry ok dims=[0.42, 0.42, 1.6] faces=924 slots=['base', 'metal', 'shade', 'bulb']",
+  "   0.3s seat height None",
+  "   5.6s blend + full glb ok, textures=12",
+  "   8.9s plan svg ok",
+  "   9.7s ifc ok",
+  " 325.9s thumbnail ok",
+  " 341.1s web glb 0.30 MB, tex 512px q75, tris 1960, draco=False"
+ ]
+}

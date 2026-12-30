@@ -1,0 +1,51 @@
+{
+ "code": "DSK-LDG-MDR-100",
+ "dims_m": [
+  1.0,
+  0.55,
+  0.7885
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "wood",
+  "metal"
+ ],
+ "full_tris": 648,
+ "web_tris": 648,
+ "web_bytes": 491632,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "DSK-LDG-MDR-100_MatteBlackPVD001_Color_2k.jpg",
+  "DSK-LDG-MDR-100_MatteBlackPVD001_NormalGL_2k.jpg",
+  "DSK-LDG-MDR-100_MatteBlackPVD001_Roughness_2k.jpg",
+  "DSK-LDG-MDR-100_Wood068Oak_Color_2k.jpg",
+  "DSK-LDG-MDR-100_Wood068Oak_NormalGL_2k.jpg",
+  "DSK-LDG-MDR-100_Wood068Oak_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/modern_b35.py, desk_wall_ledge)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/DSK/DSK-LDG-MDR-100/DSK-LDG-MDR-100.blend",
+  "glb": "library/furniture/DSK/DSK-LDG-MDR-100/DSK-LDG-MDR-100.glb",
+  "web_glb": "library/furniture/DSK/DSK-LDG-MDR-100/DSK-LDG-MDR-100_web.glb",
+  "plan_svg": "library/furniture/DSK/DSK-LDG-MDR-100/DSK-LDG-MDR-100_plan.svg",
+  "ifc": "library/furniture/DSK/DSK-LDG-MDR-100/DSK-LDG-MDR-100.ifc",
+  "thumb": "library/furniture/DSK/DSK-LDG-MDR-100/DSK-LDG-MDR-100_thumb.png",
+  "textures": "library/furniture/DSK/DSK-LDG-MDR-100/textures/"
+ },
+ "build_log": [
+  "   0.4s geometry ok dims=[1.0, 0.55, 0.7885] faces=324 slots=['wood', 'metal']",
+  "   0.4s seat height None",
+  "   3.5s blend + full glb ok, textures=6",
+  "   4.8s plan svg ok",
+  "   5.2s ifc ok",
+  " 379.1s thumbnail ok",
+  " 381.9s web glb 0.49 MB, tex 1024px q82, tris 648, draco=False"
+ ]
+}

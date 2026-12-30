@@ -1,0 +1,47 @@
+{
+ "code": "STL-BTH-MDR-042",
+ "dims_m": [
+  0.42,
+  0.3,
+  0.4509
+ ],
+ "seat_height_m": 0.45,
+ "slots": [
+  "wood"
+ ],
+ "full_tris": 804,
+ "web_tris": 804,
+ "web_bytes": 245880,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "STL-BTH-MDR-042_Wood068Teak_Color_2k.jpg",
+  "STL-BTH-MDR-042_Wood068Teak_NormalGL_2k.jpg",
+  "STL-BTH-MDR-042_Wood068Teak_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/modern_b35.py, bath_stool_slatted)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/STL/STL-BTH-MDR-042/STL-BTH-MDR-042.blend",
+  "glb": "library/furniture/STL/STL-BTH-MDR-042/STL-BTH-MDR-042.glb",
+  "web_glb": "library/furniture/STL/STL-BTH-MDR-042/STL-BTH-MDR-042_web.glb",
+  "plan_svg": "library/furniture/STL/STL-BTH-MDR-042/STL-BTH-MDR-042_plan.svg",
+  "ifc": "library/furniture/STL/STL-BTH-MDR-042/STL-BTH-MDR-042.ifc",
+  "thumb": "library/furniture/STL/STL-BTH-MDR-042/STL-BTH-MDR-042_thumb.png",
+  "textures": "library/furniture/STL/STL-BTH-MDR-042/textures/"
+ },
+ "build_log": [
+  "   0.3s geometry ok dims=[0.42, 0.3, 0.4509] faces=402 slots=['wood']",
+  "   0.3s seat height 0.45",
+  "   2.0s blend + full glb ok, textures=3",
+  "   3.1s plan svg ok",
+  "   3.6s ifc ok",
+  " 343.3s thumbnail ok",
+  " 345.6s web glb 0.25 MB, tex 1024px q82, tris 804, draco=False"
+ ]
+}

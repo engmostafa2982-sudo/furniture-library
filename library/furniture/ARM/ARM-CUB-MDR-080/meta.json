@@ -1,0 +1,51 @@
+{
+ "code": "ARM-CUB-MDR-080",
+ "dims_m": [
+  0.808,
+  0.828,
+  0.708
+ ],
+ "seat_height_m": 0.42,
+ "slots": [
+  "base",
+  "fabric"
+ ],
+ "full_tris": 85976,
+ "web_tris": 85976,
+ "web_bytes": 988508,
+ "web_tex_px": 1024,
+ "web_draco": true,
+ "textures": [
+  "ARM-CUB-MDR-080_Fabric066Charcoal_Color_2k.jpg",
+  "ARM-CUB-MDR-080_Fabric066Charcoal_NormalGL_2k.jpg",
+  "ARM-CUB-MDR-080_Fabric066Charcoal_Roughness_2k.jpg",
+  "ARM-CUB-MDR-080_PaintBlack001_Color_2k.jpg",
+  "ARM-CUB-MDR-080_PaintBlack001_NormalGL_2k.jpg",
+  "ARM-CUB-MDR-080_PaintBlack001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/modern_b35.py, lounge_cube)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/ARM/ARM-CUB-MDR-080/ARM-CUB-MDR-080.blend",
+  "glb": "library/furniture/ARM/ARM-CUB-MDR-080/ARM-CUB-MDR-080.glb",
+  "web_glb": "library/furniture/ARM/ARM-CUB-MDR-080/ARM-CUB-MDR-080_web.glb",
+  "plan_svg": "library/furniture/ARM/ARM-CUB-MDR-080/ARM-CUB-MDR-080_plan.svg",
+  "ifc": "library/furniture/ARM/ARM-CUB-MDR-080/ARM-CUB-MDR-080.ifc",
+  "thumb": "library/furniture/ARM/ARM-CUB-MDR-080/ARM-CUB-MDR-080_thumb.png",
+  "textures": "library/furniture/ARM/ARM-CUB-MDR-080/textures/"
+ },
+ "build_log": [
+  "   0.8s geometry ok dims=[0.808, 0.828, 0.708] faces=44608 slots=['base', 'fabric']",
+  "   0.8s seat height 0.42",
+  "   2.3s blend + full glb ok, textures=6",
+  "  26.2s plan svg ok",
+  "  27.5s ifc ok",
+  " 476.6s thumbnail ok",
+  " 484.1s web glb 0.99 MB, tex 1024px q80, tris 85976, draco=True"
+ ]
+}

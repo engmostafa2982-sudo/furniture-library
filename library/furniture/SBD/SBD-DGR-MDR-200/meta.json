@@ -1,0 +1,51 @@
+{
+ "code": "SBD-DGR-MDR-200",
+ "dims_m": [
+  2.0,
+  0.45,
+  0.75
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "wood",
+  "metal"
+ ],
+ "full_tris": 1136,
+ "web_tris": 1136,
+ "web_bytes": 602028,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "SBD-DGR-MDR-200_MatteBlackPVD001_Color_2k.jpg",
+  "SBD-DGR-MDR-200_MatteBlackPVD001_NormalGL_2k.jpg",
+  "SBD-DGR-MDR-200_MatteBlackPVD001_Roughness_2k.jpg",
+  "SBD-DGR-MDR-200_Wood066_Color_2k.jpg",
+  "SBD-DGR-MDR-200_Wood066_NormalGL_2k.jpg",
+  "SBD-DGR-MDR-200_Wood066_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/modern_b35.py, sideboard_drawer_grid)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/SBD/SBD-DGR-MDR-200/SBD-DGR-MDR-200.blend",
+  "glb": "library/furniture/SBD/SBD-DGR-MDR-200/SBD-DGR-MDR-200.glb",
+  "web_glb": "library/furniture/SBD/SBD-DGR-MDR-200/SBD-DGR-MDR-200_web.glb",
+  "plan_svg": "library/furniture/SBD/SBD-DGR-MDR-200/SBD-DGR-MDR-200_plan.svg",
+  "ifc": "library/furniture/SBD/SBD-DGR-MDR-200/SBD-DGR-MDR-200.ifc",
+  "thumb": "library/furniture/SBD/SBD-DGR-MDR-200/SBD-DGR-MDR-200_thumb.png",
+  "textures": "library/furniture/SBD/SBD-DGR-MDR-200/textures/"
+ },
+ "build_log": [
+  "   0.7s geometry ok dims=[2.0, 0.45, 0.75] faces=507 slots=['wood', 'metal']",
+  "   0.7s seat height None",
+  "   3.2s blend + full glb ok, textures=6",
+  "   4.4s plan svg ok",
+  "   4.9s ifc ok",
+  " 362.4s thumbnail ok",
+  " 366.2s web glb 0.60 MB, tex 1024px q82, tris 1136, draco=False"
+ ]
+}

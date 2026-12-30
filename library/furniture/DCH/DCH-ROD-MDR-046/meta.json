@@ -1,0 +1,51 @@
+{
+ "code": "DCH-ROD-MDR-046",
+ "dims_m": [
+  0.448,
+  0.5066,
+  0.7863
+ ],
+ "seat_height_m": 0.46,
+ "slots": [
+  "metal",
+  "fabric"
+ ],
+ "full_tris": 33340,
+ "web_tris": 33340,
+ "web_bytes": 956660,
+ "web_tex_px": 1024,
+ "web_draco": true,
+ "textures": [
+  "DCH-ROD-MDR-046_Fabric066Charcoal_Color_2k.jpg",
+  "DCH-ROD-MDR-046_Fabric066Charcoal_NormalGL_2k.jpg",
+  "DCH-ROD-MDR-046_Fabric066Charcoal_Roughness_2k.jpg",
+  "DCH-ROD-MDR-046_MatteBlackPVD001_Color_2k.jpg",
+  "DCH-ROD-MDR-046_MatteBlackPVD001_NormalGL_2k.jpg",
+  "DCH-ROD-MDR-046_MatteBlackPVD001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/modern_b35.py, chair_rod_pad)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/DCH/DCH-ROD-MDR-046/DCH-ROD-MDR-046.blend",
+  "glb": "library/furniture/DCH/DCH-ROD-MDR-046/DCH-ROD-MDR-046.glb",
+  "web_glb": "library/furniture/DCH/DCH-ROD-MDR-046/DCH-ROD-MDR-046_web.glb",
+  "plan_svg": "library/furniture/DCH/DCH-ROD-MDR-046/DCH-ROD-MDR-046_plan.svg",
+  "ifc": "library/furniture/DCH/DCH-ROD-MDR-046/DCH-ROD-MDR-046.ifc",
+  "thumb": "library/furniture/DCH/DCH-ROD-MDR-046/DCH-ROD-MDR-046_thumb.png",
+  "textures": "library/furniture/DCH/DCH-ROD-MDR-046/textures/"
+ },
+ "build_log": [
+  "   0.4s geometry ok dims=[0.448, 0.5066, 0.7863] faces=17250 slots=['metal', 'fabric']",
+  "   0.4s seat height 0.46",
+  "   1.6s blend + full glb ok, textures=6",
+  "  15.9s plan svg ok",
+  "  16.7s ifc ok",
+  " 379.0s thumbnail ok",
+  " 385.7s web glb 0.96 MB, tex 1024px q80, tris 33340, draco=True"
+ ]
+}

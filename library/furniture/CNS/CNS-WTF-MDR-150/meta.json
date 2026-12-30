@@ -1,0 +1,48 @@
+{
+ "code": "CNS-WTF-MDR-150",
+ "dims_m": [
+  1.5,
+  0.35,
+  0.78
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "wood",
+  "shelf"
+ ],
+ "full_tris": 168,
+ "web_tris": 168,
+ "web_bytes": 296532,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "CNS-WTF-MDR-150_Wood066_Color_2k.jpg",
+  "CNS-WTF-MDR-150_Wood066_NormalGL_2k.jpg",
+  "CNS-WTF-MDR-150_Wood066_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/modern_b35.py, console_waterfall)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/CNS/CNS-WTF-MDR-150/CNS-WTF-MDR-150.blend",
+  "glb": "library/furniture/CNS/CNS-WTF-MDR-150/CNS-WTF-MDR-150.glb",
+  "web_glb": "library/furniture/CNS/CNS-WTF-MDR-150/CNS-WTF-MDR-150_web.glb",
+  "plan_svg": "library/furniture/CNS/CNS-WTF-MDR-150/CNS-WTF-MDR-150_plan.svg",
+  "ifc": "library/furniture/CNS/CNS-WTF-MDR-150/CNS-WTF-MDR-150.ifc",
+  "thumb": "library/furniture/CNS/CNS-WTF-MDR-150/CNS-WTF-MDR-150_thumb.png",
+  "textures": "library/furniture/CNS/CNS-WTF-MDR-150/textures/"
+ },
+ "build_log": [
+  "   0.3s geometry ok dims=[1.5, 0.35, 0.78] faces=90 slots=['wood', 'shelf']",
+  "   0.3s seat height None",
+  "   3.6s blend + full glb ok, textures=3",
+  "   3.8s plan svg ok",
+  "   4.5s ifc ok",
+  " 387.2s thumbnail ok",
+  " 392.2s web glb 0.30 MB, tex 1024px q82, tris 168, draco=False"
+ ]
+}

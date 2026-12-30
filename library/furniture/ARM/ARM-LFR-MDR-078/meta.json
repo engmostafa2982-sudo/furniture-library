@@ -1,0 +1,56 @@
+{
+ "code": "ARM-LFR-MDR-078",
+ "dims_m": [
+  0.78,
+  0.9309,
+  0.7914
+ ],
+ "seat_height_m": 0.36,
+ "slots": [
+  "wood",
+  "leather",
+  "fabric"
+ ],
+ "full_tris": 34680,
+ "web_tris": 34680,
+ "web_bytes": 373164,
+ "web_tex_px": 512,
+ "web_draco": true,
+ "textures": [
+  "ARM-LFR-MDR-078_Fabric066Greige_Color_2k.jpg",
+  "ARM-LFR-MDR-078_Fabric066Greige_NormalGL_2k.jpg",
+  "ARM-LFR-MDR-078_Fabric066Greige_Roughness_2k.jpg",
+  "ARM-LFR-MDR-078_Leather029Black_Color_2k.jpg",
+  "ARM-LFR-MDR-078_Leather029Black_NormalGL_2k.jpg",
+  "ARM-LFR-MDR-078_Leather029Black_Roughness_2k.jpg",
+  "ARM-LFR-MDR-078_Wood066_Color_2k.jpg",
+  "ARM-LFR-MDR-078_Wood066_NormalGL_2k.jpg",
+  "ARM-LFR-MDR-078_Wood066_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/modern_b35.py, lounge_low_frame)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/ARM/ARM-LFR-MDR-078/ARM-LFR-MDR-078.blend",
+  "glb": "library/furniture/ARM/ARM-LFR-MDR-078/ARM-LFR-MDR-078.glb",
+  "web_glb": "library/furniture/ARM/ARM-LFR-MDR-078/ARM-LFR-MDR-078_web.glb",
+  "plan_svg": "library/furniture/ARM/ARM-LFR-MDR-078/ARM-LFR-MDR-078_plan.svg",
+  "ifc": "library/furniture/ARM/ARM-LFR-MDR-078/ARM-LFR-MDR-078.ifc",
+  "thumb": "library/furniture/ARM/ARM-LFR-MDR-078/ARM-LFR-MDR-078_thumb.png",
+  "textures": "library/furniture/ARM/ARM-LFR-MDR-078/textures/"
+ },
+ "build_log": [
+  "   0.8s geometry ok dims=[0.78, 0.9309, 0.7914] faces=17988 slots=['wood', 'leather', 'fabric']",
+  "   0.8s seat height 0.36",
+  "full glb textures re-encoded JPEG q92 (15.1 MB)",
+  "  14.1s blend + full glb ok, textures=9",
+  "  35.3s plan svg ok",
+  "  35.8s ifc ok",
+  " 455.6s thumbnail ok",
+  " 475.6s web glb 0.37 MB, tex 512px q75, tris 34680, draco=True"
+ ]
+}

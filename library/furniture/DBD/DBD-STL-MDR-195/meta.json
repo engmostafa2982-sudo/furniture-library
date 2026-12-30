@@ -1,0 +1,55 @@
+{
+ "code": "DBD-STL-MDR-195",
+ "dims_m": [
+  1.95,
+  0.85,
+  0.65
+ ],
+ "seat_height_m": 0.42,
+ "slots": [
+  "metal",
+  "fabric",
+  "accent"
+ ],
+ "full_tris": 18408,
+ "web_tris": 18408,
+ "web_bytes": 827756,
+ "web_tex_px": 512,
+ "web_draco": false,
+ "textures": [
+  "DBD-STL-MDR-195_Fabric066Charcoal_Color_2k.jpg",
+  "DBD-STL-MDR-195_Fabric066Charcoal_NormalGL_2k.jpg",
+  "DBD-STL-MDR-195_Fabric066Charcoal_Roughness_2k.jpg",
+  "DBD-STL-MDR-195_Fabric066Greige_Color_2k.jpg",
+  "DBD-STL-MDR-195_Fabric066Greige_NormalGL_2k.jpg",
+  "DBD-STL-MDR-195_Fabric066Greige_Roughness_2k.jpg",
+  "DBD-STL-MDR-195_MatteBlackPVD001_Color_2k.jpg",
+  "DBD-STL-MDR-195_MatteBlackPVD001_NormalGL_2k.jpg",
+  "DBD-STL-MDR-195_MatteBlackPVD001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/modern_b35.py, daybed_steel)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/DBD/DBD-STL-MDR-195/DBD-STL-MDR-195.blend",
+  "glb": "library/furniture/DBD/DBD-STL-MDR-195/DBD-STL-MDR-195.glb",
+  "web_glb": "library/furniture/DBD/DBD-STL-MDR-195/DBD-STL-MDR-195_web.glb",
+  "plan_svg": "library/furniture/DBD/DBD-STL-MDR-195/DBD-STL-MDR-195_plan.svg",
+  "ifc": "library/furniture/DBD/DBD-STL-MDR-195/DBD-STL-MDR-195.ifc",
+  "thumb": "library/furniture/DBD/DBD-STL-MDR-195/DBD-STL-MDR-195_thumb.png",
+  "textures": "library/furniture/DBD/DBD-STL-MDR-195/textures/"
+ },
+ "build_log": [
+  "   0.3s geometry ok dims=[1.95, 0.85, 0.65] faces=9620 slots=['metal', 'fabric', 'accent']",
+  "   0.3s seat height 0.42",
+  "   6.1s blend + full glb ok, textures=9",
+  "  32.9s plan svg ok",
+  "  34.2s ifc ok",
+  " 417.2s thumbnail ok",
+  " 425.9s web glb 0.83 MB, tex 512px q75, tris 18408, draco=False"
+ ]
+}
