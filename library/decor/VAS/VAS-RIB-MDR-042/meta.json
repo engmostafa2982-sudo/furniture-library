@@ -1,0 +1,47 @@
+{
+ "code": "VAS-RIB-MDR-042",
+ "dims_m": [
+  0.6147,
+  0.3829,
+  0.42
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "ceramic"
+ ],
+ "full_tris": 74448,
+ "web_tris": 24000,
+ "web_bytes": 997276,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "VAS-RIB-MDR-042_PaintBlack001_Color_2k.jpg",
+  "VAS-RIB-MDR-042_PaintBlack001_NormalGL_2k.jpg",
+  "VAS-RIB-MDR-042_PaintBlack001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/warm_living.py, vases_ribbed)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/decor/VAS/VAS-RIB-MDR-042/VAS-RIB-MDR-042.blend",
+  "glb": "library/decor/VAS/VAS-RIB-MDR-042/VAS-RIB-MDR-042.glb",
+  "web_glb": "library/decor/VAS/VAS-RIB-MDR-042/VAS-RIB-MDR-042_web.glb",
+  "plan_svg": "library/decor/VAS/VAS-RIB-MDR-042/VAS-RIB-MDR-042_plan.svg",
+  "ifc": "library/decor/VAS/VAS-RIB-MDR-042/VAS-RIB-MDR-042.ifc",
+  "thumb": "library/decor/VAS/VAS-RIB-MDR-042/VAS-RIB-MDR-042_thumb.png",
+  "textures": "library/decor/VAS/VAS-RIB-MDR-042/textures/"
+ },
+ "build_log": [
+  "   2.1s geometry ok dims=[0.6147, 0.3829, 0.42] faces=74448 slots=['ceramic']",
+  "   2.1s seat height None",
+  "   3.0s blend + full glb ok, textures=3",
+  "  37.5s plan svg ok",
+  "  38.3s ifc ok",
+  " 357.4s thumbnail ok",
+  " 357.7s web glb 1.00 MB, tex 1024px q82, tris 24000, draco=False"
+ ]
+}

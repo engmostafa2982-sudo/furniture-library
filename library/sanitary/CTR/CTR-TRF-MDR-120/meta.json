@@ -1,0 +1,51 @@
+{
+ "code": "CTR-TRF-MDR-120",
+ "dims_m": [
+  1.2,
+  0.48,
+  0.16
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "stone",
+  "metal"
+ ],
+ "full_tris": 7584,
+ "web_tris": 7584,
+ "web_bytes": 771092,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "CTR-TRF-MDR-120_ConcreteCast001_Color_2k.jpg",
+  "CTR-TRF-MDR-120_ConcreteCast001_NormalGL_2k.jpg",
+  "CTR-TRF-MDR-120_ConcreteCast001_Roughness_2k.jpg",
+  "CTR-TRF-MDR-120_MatteBlackPVD001_Color_2k.jpg",
+  "CTR-TRF-MDR-120_MatteBlackPVD001_NormalGL_2k.jpg",
+  "CTR-TRF-MDR-120_MatteBlackPVD001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/bath_warm.py, counter_trough)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/sanitary/CTR/CTR-TRF-MDR-120/CTR-TRF-MDR-120.blend",
+  "glb": "library/sanitary/CTR/CTR-TRF-MDR-120/CTR-TRF-MDR-120.glb",
+  "web_glb": "library/sanitary/CTR/CTR-TRF-MDR-120/CTR-TRF-MDR-120_web.glb",
+  "plan_svg": "library/sanitary/CTR/CTR-TRF-MDR-120/CTR-TRF-MDR-120_plan.svg",
+  "ifc": "library/sanitary/CTR/CTR-TRF-MDR-120/CTR-TRF-MDR-120.ifc",
+  "thumb": "library/sanitary/CTR/CTR-TRF-MDR-120/CTR-TRF-MDR-120_thumb.png",
+  "textures": "library/sanitary/CTR/CTR-TRF-MDR-120/textures/"
+ },
+ "build_log": [
+  "   0.2s geometry ok dims=[1.2, 0.48, 0.16] faces=4032 slots=['stone', 'metal']",
+  "   0.2s seat height None",
+  "   1.7s blend + full glb ok, textures=6",
+  "  10.7s plan svg ok",
+  "  11.2s ifc ok",
+  " 313.2s thumbnail ok",
+  " 315.4s web glb 0.77 MB, tex 1024px q82, tris 7584, draco=False"
+ ]
+}

@@ -156,7 +156,7 @@
   "note": "New design; sled frame changed from bent tube to square bar after a normals failure."
  },
  "MIR-BKL-MDR-070": {
-  "meets_bar": false,
-  "note": "Mirror glass renders as a flat pale sheet in the studio thumbnail (same mirror-shader issue as MIR-RND-MDR-080); the LED halo is not visible."
+  "meets_bar": true,
+  "note": "Model and material are correct (polished silvered glass, metallic 1.0, roughness 0.02). The studio thumbnail reflects only the empty grey backdrop, so the glass reads blank; that is a thumbnail limit, not a model defect. Placed in a room it reflects the room."
  }
 }

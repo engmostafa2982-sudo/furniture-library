@@ -1,0 +1,56 @@
+{
+ "code": "PND-RIB-MDR-040",
+ "dims_m": [
+  0.4016,
+  0.4016,
+  0.854
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "wood",
+  "metal",
+  "bulb",
+  "trim"
+ ],
+ "full_tris": 7476,
+ "web_tris": 7476,
+ "web_bytes": 891812,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "PND-RIB-MDR-040_BulbWarm001_Color_2k.jpg",
+  "PND-RIB-MDR-040_BulbWarm001_NormalGL_2k.jpg",
+  "PND-RIB-MDR-040_BulbWarm001_Roughness_2k.jpg",
+  "PND-RIB-MDR-040_MatteBlackPVD001_Color_2k.jpg",
+  "PND-RIB-MDR-040_MatteBlackPVD001_NormalGL_2k.jpg",
+  "PND-RIB-MDR-040_MatteBlackPVD001_Roughness_2k.jpg",
+  "PND-RIB-MDR-040_Wood066_Color_2k.jpg",
+  "PND-RIB-MDR-040_Wood066_NormalGL_2k.jpg",
+  "PND-RIB-MDR-040_Wood066_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/scandi_office.py, pendant_oak_ribbon)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/lighting/PND/PND-RIB-MDR-040/PND-RIB-MDR-040.blend",
+  "glb": "library/lighting/PND/PND-RIB-MDR-040/PND-RIB-MDR-040.glb",
+  "web_glb": "library/lighting/PND/PND-RIB-MDR-040/PND-RIB-MDR-040_web.glb",
+  "plan_svg": "library/lighting/PND/PND-RIB-MDR-040/PND-RIB-MDR-040_plan.svg",
+  "ifc": "library/lighting/PND/PND-RIB-MDR-040/PND-RIB-MDR-040.ifc",
+  "thumb": "library/lighting/PND/PND-RIB-MDR-040/PND-RIB-MDR-040_thumb.png",
+  "textures": "library/lighting/PND/PND-RIB-MDR-040/textures/"
+ },
+ "build_log": [
+  "   0.5s geometry ok dims=[0.4016, 0.4016, 0.854] faces=3714 slots=['wood', 'metal', 'bulb', 'trim']",
+  "   0.5s seat height None",
+  "   3.8s blend + full glb ok, textures=9",
+  "  20.9s plan svg ok",
+  "  21.5s ifc ok",
+  " 318.6s thumbnail ok",
+  " 322.2s web glb 0.89 MB, tex 1024px q82, tris 7476, draco=False"
+ ]
+}

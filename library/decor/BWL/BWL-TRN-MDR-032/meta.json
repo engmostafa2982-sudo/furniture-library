@@ -1,0 +1,47 @@
+{
+ "code": "BWL-TRN-MDR-032",
+ "dims_m": [
+  0.32,
+  0.32,
+  0.1115
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "wood"
+ ],
+ "full_tris": 11008,
+ "web_tris": 11008,
+ "web_bytes": 507968,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "BWL-TRN-MDR-032_PaintBlack001_Color_2k.jpg",
+  "BWL-TRN-MDR-032_PaintBlack001_NormalGL_2k.jpg",
+  "BWL-TRN-MDR-032_PaintBlack001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/scandi_dining.py, bowl_turned)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/decor/BWL/BWL-TRN-MDR-032/BWL-TRN-MDR-032.blend",
+  "glb": "library/decor/BWL/BWL-TRN-MDR-032/BWL-TRN-MDR-032.glb",
+  "web_glb": "library/decor/BWL/BWL-TRN-MDR-032/BWL-TRN-MDR-032_web.glb",
+  "plan_svg": "library/decor/BWL/BWL-TRN-MDR-032/BWL-TRN-MDR-032_plan.svg",
+  "ifc": "library/decor/BWL/BWL-TRN-MDR-032/BWL-TRN-MDR-032.ifc",
+  "thumb": "library/decor/BWL/BWL-TRN-MDR-032/BWL-TRN-MDR-032_thumb.png",
+  "textures": "library/decor/BWL/BWL-TRN-MDR-032/textures/"
+ },
+ "build_log": [
+  "   0.1s geometry ok dims=[0.32, 0.32, 0.1115] faces=5632 slots=['wood']",
+  "   0.1s seat height None",
+  "   0.5s blend + full glb ok, textures=3",
+  "   7.5s plan svg ok",
+  "   7.9s ifc ok",
+  " 331.8s thumbnail ok",
+  " 332.0s web glb 0.51 MB, tex 1024px q82, tris 11008, draco=False"
+ ]
+}

@@ -1,0 +1,51 @@
+{
+ "code": "CDL-MRB-MDR-023",
+ "dims_m": [
+  0.234,
+  0.124,
+  0.213
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "stone",
+  "wax"
+ ],
+ "full_tris": 3456,
+ "web_tris": 3456,
+ "web_bytes": 500576,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "CDL-MRB-MDR-023_CandleWax001_Color_2k.jpg",
+  "CDL-MRB-MDR-023_CandleWax001_NormalGL_2k.jpg",
+  "CDL-MRB-MDR-023_CandleWax001_Roughness_2k.jpg",
+  "CDL-MRB-MDR-023_Marble016_Color_2k.jpg",
+  "CDL-MRB-MDR-023_Marble016_NormalGL_2k.jpg",
+  "CDL-MRB-MDR-023_Marble016_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/bath_warm.py, candle_trio)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/decor/CDL/CDL-MRB-MDR-023/CDL-MRB-MDR-023.blend",
+  "glb": "library/decor/CDL/CDL-MRB-MDR-023/CDL-MRB-MDR-023.glb",
+  "web_glb": "library/decor/CDL/CDL-MRB-MDR-023/CDL-MRB-MDR-023_web.glb",
+  "plan_svg": "library/decor/CDL/CDL-MRB-MDR-023/CDL-MRB-MDR-023_plan.svg",
+  "ifc": "library/decor/CDL/CDL-MRB-MDR-023/CDL-MRB-MDR-023.ifc",
+  "thumb": "library/decor/CDL/CDL-MRB-MDR-023/CDL-MRB-MDR-023_thumb.png",
+  "textures": "library/decor/CDL/CDL-MRB-MDR-023/textures/"
+ },
+ "build_log": [
+  "   0.2s geometry ok dims=[0.234, 0.124, 0.213] faces=2064 slots=['stone', 'wax']",
+  "   0.2s seat height None",
+  "   2.0s blend + full glb ok, textures=6",
+  "   6.5s plan svg ok",
+  "   7.0s ifc ok",
+  " 480.4s thumbnail ok",
+  " 483.0s web glb 0.50 MB, tex 1024px q82, tris 3456, draco=False"
+ ]
+}

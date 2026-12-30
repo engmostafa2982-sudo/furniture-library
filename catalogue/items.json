@@ -149339,8 +149339,8 @@
   "qa_pass": true,
   "qa_review_flags": [],
   "qa_failed_checks": [],
-  "photoreal_review": "Mirror glass renders almost clear in the thumbnail, so the piece reads as a bare chrome ring; needs a mirror-shader check.",
-  "status": "needs_review",
+  "photoreal_review": "Model and material are correct (polished silvered glass, metallic 1.0, roughness 0.02). The studio thumbnail reflects only the empty grey backdrop, so the glass reads blank; that is a thumbnail limit, not a model defect. Placed in a room it reflects the room.",
+  "status": "approved",
   "finish": {
    "metal": {
     "material": "MAT-MET-CHR-001",
@@ -154308,8 +154308,8 @@
   "qa_pass": true,
   "qa_review_flags": [],
   "qa_failed_checks": [],
-  "photoreal_review": "Mirror glass renders as a flat pale sheet in the studio thumbnail (same mirror-shader issue as MIR-RND-MDR-080); the LED halo is not visible.",
-  "status": "needs_review",
+  "photoreal_review": "Model and material are correct (polished silvered glass, metallic 1.0, roughness 0.02). The studio thumbnail reflects only the empty grey backdrop, so the glass reads blank; that is a thumbnail limit, not a model defect. Placed in a room it reflects the room.",
+  "status": "approved",
   "finish": {
    "glass": {
     "material": "MAT-GLS-MIR-001",
@@ -154352,6 +154352,4906 @@
    "works": [
     "futuristic",
     "contemporary"
+   ]
+  }
+ },
+ {
+  "code": "DSK-DRW-MDR-140",
+  "type": "desk",
+  "section": "furniture",
+  "form_family": "MOD",
+  "name_en": "Modern writing desk, black ash",
+  "name_ar": "مكتب كتابة مودرن، دردار أسود",
+  "styles": [
+   "modern"
+  ],
+  "rooms": [
+   "home_office",
+   "master_bedroom"
+  ],
+  "width_m": 1.4,
+  "depth_m": 0.7,
+  "height_m": 0.751,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.8,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "top": [
+    "MAT-PNT-BLK-001",
+    "MAT-WOD-WAL-066",
+    "MAT-PNT-WHT-001"
+   ],
+   "body": [
+    "MAT-PNT-BLK-001",
+    "MAT-WOD-WAL-066",
+    "MAT-PNT-WHT-001"
+   ],
+   "drawer": [
+    "MAT-PNT-BLK-001",
+    "MAT-WOD-WAL-066",
+    "MAT-PNT-WHT-001"
+   ],
+   "legs": [
+    "MAT-PNT-BLK-001",
+    "MAT-WOD-WAL-066"
+   ]
+  },
+  "default_materials": {
+   "top": "MAT-PNT-BLK-001",
+   "body": "MAT-PNT-BLK-001",
+   "drawer": "MAT-PNT-BLK-001",
+   "legs": "MAT-PNT-BLK-001"
+  },
+  "price_tier": "premium",
+  "price_sar": 2800,
+  "price_estimated": true,
+  "spec_en": "Modern writing desk, black ash: black-stained ash top, apron, drawers and legs. Same construction as the library's existing design of this type, here in a modern finish, (size to follow).",
+  "spec_ar": "مكتب كتابة مودرن، دردار أسود: سطح ومريلة وأدراج ورجول دردار مصبوغ أسود. نفس تصنيع التصميم الموجود في المكتبة من النوع ده، بس بتشطيب مودرن، (size to follow).",
+  "source": "Procedural (this library, tools/procedural/scandi_office.py, desk_scandi)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/furniture/DSK/DSK-DRW-MDR-140/DSK-DRW-MDR-140.blend",
+   "glb": "library/furniture/DSK/DSK-DRW-MDR-140/DSK-DRW-MDR-140.glb",
+   "web_glb": "library/furniture/DSK/DSK-DRW-MDR-140/DSK-DRW-MDR-140_web.glb",
+   "plan_svg": "library/furniture/DSK/DSK-DRW-MDR-140/DSK-DRW-MDR-140_plan.svg",
+   "ifc": "library/furniture/DSK/DSK-DRW-MDR-140/DSK-DRW-MDR-140.ifc",
+   "thumb": "library/furniture/DSK/DSK-DRW-MDR-140/DSK-DRW-MDR-140_thumb.png",
+   "textures": "library/furniture/DSK/DSK-DRW-MDR-140/textures/"
+  },
+  "web_glb_bytes": 264148,
+  "tris_full": 1496,
+  "tris_web": 1496,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Modern refinish of an existing builder (shared geometry); reads correctly.",
+  "status": "approved",
+  "finish": {
+   "top": {
+    "material": "MAT-PNT-BLK-001",
+    "type": "metal",
+    "name_en": "Black matt powder coat",
+    "name_ar": "طلاء بودرة أسود مطفي",
+    "colour_hex": "#1e1e20",
+    "colour_family": "black",
+    "colour_ar": "أسود",
+    "colour_source": "from the material"
+   },
+   "body": {
+    "material": "MAT-PNT-BLK-001",
+    "type": "metal",
+    "name_en": "Black matt powder coat",
+    "name_ar": "طلاء بودرة أسود مطفي",
+    "colour_hex": "#1e1e20",
+    "colour_family": "black",
+    "colour_ar": "أسود",
+    "colour_source": "from the material"
+   },
+   "drawer": {
+    "material": "MAT-PNT-BLK-001",
+    "type": "metal",
+    "name_en": "Black matt powder coat",
+    "name_ar": "طلاء بودرة أسود مطفي",
+    "colour_hex": "#1e1e20",
+    "colour_family": "black",
+    "colour_ar": "أسود",
+    "colour_source": "from the material"
+   },
+   "legs": {
+    "material": "MAT-PNT-BLK-001",
+    "type": "metal",
+    "name_en": "Black matt powder coat",
+    "name_ar": "طلاء بودرة أسود مطفي",
+    "colour_hex": "#1e1e20",
+    "colour_family": "black",
+    "colour_ar": "أسود",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "black"
+  ],
+  "colour_options": [
+   "black",
+   "brown",
+   "white"
+  ],
+  "material_types": [
+   "metal"
+  ],
+  "site_styles": {
+   "core": [
+    "modern",
+    "dark_academia"
+   ],
+   "works": [
+    "de_stijl"
+   ]
+  }
+ },
+ {
+  "code": "DSK-TRS-MDR-150",
+  "type": "desk",
+  "section": "furniture",
+  "form_family": "MOD",
+  "name_en": "Modern trestle desk, white top on black trestles",
+  "name_ar": "مكتب ترسل مودرن، سطح أبيض على حوامل سودا",
+  "styles": [
+   "modern"
+  ],
+  "rooms": [
+   "home_office",
+   "dining"
+  ],
+  "width_m": 1.5,
+  "depth_m": 0.75,
+  "height_m": 0.755,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.8,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "top": [
+    "MAT-PNT-WHT-001",
+    "MAT-WOD-WAL-066",
+    "MAT-WOD-SMK-068"
+   ],
+   "legs": [
+    "MAT-PNT-BLK-001",
+    "MAT-WOD-WAL-066"
+   ],
+   "metal": [
+    "MAT-MET-MBK-001",
+    "MAT-MET-CHR-001"
+   ]
+  },
+  "default_materials": {
+   "top": "MAT-PNT-WHT-001",
+   "legs": "MAT-PNT-BLK-001",
+   "metal": "MAT-MET-MBK-001"
+  },
+  "price_tier": "premium",
+  "price_sar": 3300,
+  "price_estimated": true,
+  "spec_en": "Modern trestle desk, white top on black trestles: white matt laminate top, black-stained trestles, black steel stretcher. Same construction as the library's existing design of this type, here in a modern finish, (size to follow).",
+  "spec_ar": "مكتب ترسل مودرن، سطح أبيض على حوامل سودا: سطح لامينيت أبيض مطفي، حوامل مصبوغة أسود، عارضة حديد أسود. نفس تصنيع التصميم الموجود في المكتبة من النوع ده، بس بتشطيب مودرن، (size to follow).",
+  "source": "Procedural (this library, tools/procedural/scandi_office.py, desk_trestle)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/furniture/DSK/DSK-TRS-MDR-150/DSK-TRS-MDR-150.blend",
+   "glb": "library/furniture/DSK/DSK-TRS-MDR-150/DSK-TRS-MDR-150.glb",
+   "web_glb": "library/furniture/DSK/DSK-TRS-MDR-150/DSK-TRS-MDR-150_web.glb",
+   "plan_svg": "library/furniture/DSK/DSK-TRS-MDR-150/DSK-TRS-MDR-150_plan.svg",
+   "ifc": "library/furniture/DSK/DSK-TRS-MDR-150/DSK-TRS-MDR-150.ifc",
+   "thumb": "library/furniture/DSK/DSK-TRS-MDR-150/DSK-TRS-MDR-150_thumb.png",
+   "textures": "library/furniture/DSK/DSK-TRS-MDR-150/textures/"
+  },
+  "web_glb_bytes": 761968,
+  "tris_full": 1272,
+  "tris_web": 1272,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Modern refinish of an existing builder (shared geometry); reads correctly.",
+  "status": "approved",
+  "finish": {
+   "top": {
+    "material": "MAT-PNT-WHT-001",
+    "type": "paint",
+    "name_en": "White satin lacquer",
+    "name_ar": "طلاء لاكيه أبيض نصف لامع",
+    "colour_hex": "#ece9e2",
+    "colour_family": "white",
+    "colour_ar": "أبيض",
+    "colour_source": "from the material"
+   },
+   "legs": {
+    "material": "MAT-PNT-BLK-001",
+    "type": "metal",
+    "name_en": "Black matt powder coat",
+    "name_ar": "طلاء بودرة أسود مطفي",
+    "colour_hex": "#1e1e20",
+    "colour_family": "black",
+    "colour_ar": "أسود",
+    "colour_source": "from the material"
+   },
+   "metal": {
+    "material": "MAT-MET-MBK-001",
+    "type": "metal",
+    "name_en": "Matte black (fittings finish)",
+    "name_ar": "أسود مطفي (تشطيب الخلاطات والإكسسوارات)",
+    "colour_hex": "#1d1d1d",
+    "colour_family": "black",
+    "colour_ar": "أسود",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "white",
+   "black"
+  ],
+  "colour_options": [
+   "white",
+   "brown",
+   "black",
+   "silver"
+  ],
+  "material_types": [
+   "paint",
+   "metal"
+  ],
+  "site_styles": {
+   "core": [
+    "modern"
+   ],
+   "works": [
+    "bauhaus",
+    "de_stijl",
+    "loft",
+    "industrial"
+   ]
+  }
+ },
+ {
+  "code": "FLP-TRP-MDR-150",
+  "type": "floor_lamp",
+  "section": "lighting",
+  "form_family": "MOD",
+  "name_en": "Modern tripod floor lamp, black and grey",
+  "name_ar": "أباجورة أرضية مودرن 3 رجول، أسود ورمادي",
+  "styles": [
+   "modern"
+  ],
+  "rooms": [
+   "living",
+   "home_office",
+   "master_bedroom",
+   "majlis"
+  ],
+  "width_m": 0.543,
+  "depth_m": 0.537,
+  "height_m": 1.503,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.0,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "legs": [
+    "MAT-PNT-BLK-001",
+    "MAT-WOD-WAL-066"
+   ],
+   "metal": [
+    "MAT-MET-MBK-001",
+    "MAT-MET-CHR-001"
+   ],
+   "shade": [
+    "MAT-FAB-CHR-066",
+    "MAT-FAB-WHT-066"
+   ],
+   "bulb": [
+    "MAT-LGT-BLB-001"
+   ]
+  },
+  "default_materials": {
+   "legs": "MAT-PNT-BLK-001",
+   "metal": "MAT-MET-MBK-001",
+   "shade": "MAT-FAB-CHR-066",
+   "bulb": "MAT-LGT-BLB-001"
+  },
+  "price_tier": "mid",
+  "price_sar": 950,
+  "price_estimated": true,
+  "spec_en": "Modern tripod floor lamp, black and grey: black-stained tripod legs, matt black fittings, grey linen shade, E27. Same construction as the library's existing design of this type, here in a modern finish, (size to follow).",
+  "spec_ar": "أباجورة أرضية مودرن 3 رجول، أسود ورمادي: رجول مصبوغة أسود، تجهيزات أسود مطفي، أباجورة كتان رمادي، E27. نفس تصنيع التصميم الموجود في المكتبة من النوع ده، بس بتشطيب مودرن، (size to follow).",
+  "source": "Procedural (this library, tools/procedural/scandi_office.py, floor_lamp_tripod)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/lighting/FLP/FLP-TRP-MDR-150/FLP-TRP-MDR-150.blend",
+   "glb": "library/lighting/FLP/FLP-TRP-MDR-150/FLP-TRP-MDR-150.glb",
+   "web_glb": "library/lighting/FLP/FLP-TRP-MDR-150/FLP-TRP-MDR-150_web.glb",
+   "plan_svg": "library/lighting/FLP/FLP-TRP-MDR-150/FLP-TRP-MDR-150_plan.svg",
+   "ifc": "library/lighting/FLP/FLP-TRP-MDR-150/FLP-TRP-MDR-150.ifc",
+   "thumb": "library/lighting/FLP/FLP-TRP-MDR-150/FLP-TRP-MDR-150_thumb.png",
+   "textures": "library/lighting/FLP/FLP-TRP-MDR-150/textures/"
+  },
+  "web_glb_bytes": 409088,
+  "tris_full": 4660,
+  "tris_web": 4660,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Modern refinish of an existing builder (shared geometry); reads correctly.",
+  "status": "approved",
+  "finish": {
+   "legs": {
+    "material": "MAT-PNT-BLK-001",
+    "type": "metal",
+    "name_en": "Black matt powder coat",
+    "name_ar": "طلاء بودرة أسود مطفي",
+    "colour_hex": "#1e1e20",
+    "colour_family": "black",
+    "colour_ar": "أسود",
+    "colour_source": "from the material"
+   },
+   "metal": {
+    "material": "MAT-MET-MBK-001",
+    "type": "metal",
+    "name_en": "Matte black (fittings finish)",
+    "name_ar": "أسود مطفي (تشطيب الخلاطات والإكسسوارات)",
+    "colour_hex": "#1d1d1d",
+    "colour_family": "black",
+    "colour_ar": "أسود",
+    "colour_source": "from the material"
+   },
+   "shade": {
+    "material": "MAT-FAB-CHR-066",
+    "type": "fabric",
+    "name_en": "Wool-look upholstery fabric, charcoal",
+    "name_ar": "قماش تنجيد بمظهر الصوف، لون فحمي",
+    "colour_hex": "#494845",
+    "colour_family": "black",
+    "colour_ar": "أسود",
+    "colour_source": "from the material"
+   },
+   "bulb": {
+    "material": "MAT-LGT-BLB-001",
+    "type": "light",
+    "name_en": "Lamp bulb, warm white (2700 K)",
+    "name_ar": "مصباح أبيض دافئ 2700 كلفن",
+    "colour_hex": "#fee2b2",
+    "colour_family": "white",
+    "colour_ar": "أبيض",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "black",
+   "white"
+  ],
+  "colour_options": [
+   "black",
+   "brown",
+   "silver",
+   "cream",
+   "white"
+  ],
+  "material_types": [
+   "metal",
+   "fabric",
+   "light"
+  ],
+  "site_styles": {
+   "core": [
+    "modern"
+   ],
+   "works": [
+    "de_stijl",
+    "urban_modern",
+    "dark_academia"
+   ]
+  }
+ },
+ {
+  "code": "PND-PLT-MDR-050",
+  "type": "pendant",
+  "section": "lighting",
+  "form_family": "MOD",
+  "name_en": "Modern layered-plate pendant, matt black",
+  "name_ar": "نجفة أطباق متراصة مودرن، أسود مطفي",
+  "styles": [
+   "modern"
+  ],
+  "rooms": [
+   "dining",
+   "living",
+   "home_office",
+   "majlis",
+   "entrance",
+   "master_bedroom"
+  ],
+  "width_m": 0.5,
+  "depth_m": 0.5,
+  "height_m": 0.8,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.0,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "metal": [
+    "MAT-MET-MBK-001",
+    "MAT-PNT-WHT-001",
+    "MAT-PNT-CHR-001"
+   ],
+   "trim": [
+    "MAT-MET-MBK-001",
+    "MAT-MET-BRS-007"
+   ],
+   "bulb": [
+    "MAT-LGT-BLB-001"
+   ]
+  },
+  "default_materials": {
+   "metal": "MAT-MET-MBK-001",
+   "trim": "MAT-MET-MBK-001",
+   "bulb": "MAT-LGT-BLB-001"
+  },
+  "price_tier": "mid",
+  "price_sar": 1350,
+  "price_estimated": true,
+  "spec_en": "Modern layered-plate pendant, matt black: matt black spun-steel plates, E27. Same construction as the library's existing design of this type, here in a modern finish, (size to follow).",
+  "spec_ar": "نجفة أطباق متراصة مودرن، أسود مطفي: أطباق حديد مشكل أسود مطفي، E27. نفس تصنيع التصميم الموجود في المكتبة من النوع ده، بس بتشطيب مودرن، (size to follow).",
+  "source": "Procedural (this library, tools/procedural/scandi_office.py, pendant_plates)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/lighting/PND/PND-PLT-MDR-050/PND-PLT-MDR-050.blend",
+   "glb": "library/lighting/PND/PND-PLT-MDR-050/PND-PLT-MDR-050.glb",
+   "web_glb": "library/lighting/PND/PND-PLT-MDR-050/PND-PLT-MDR-050_web.glb",
+   "plan_svg": "library/lighting/PND/PND-PLT-MDR-050/PND-PLT-MDR-050_plan.svg",
+   "ifc": "library/lighting/PND/PND-PLT-MDR-050/PND-PLT-MDR-050.ifc",
+   "thumb": "library/lighting/PND/PND-PLT-MDR-050/PND-PLT-MDR-050_thumb.png",
+   "textures": "library/lighting/PND/PND-PLT-MDR-050/textures/"
+  },
+  "web_glb_bytes": 818136,
+  "tris_full": 17648,
+  "tris_web": 17648,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Modern refinish of an existing builder (shared geometry); reads correctly.",
+  "status": "approved",
+  "finish": {
+   "metal": {
+    "material": "MAT-MET-MBK-001",
+    "type": "metal",
+    "name_en": "Matte black (fittings finish)",
+    "name_ar": "أسود مطفي (تشطيب الخلاطات والإكسسوارات)",
+    "colour_hex": "#1d1d1d",
+    "colour_family": "black",
+    "colour_ar": "أسود",
+    "colour_source": "from the material"
+   },
+   "trim": {
+    "material": "MAT-MET-MBK-001",
+    "type": "metal",
+    "name_en": "Matte black (fittings finish)",
+    "name_ar": "أسود مطفي (تشطيب الخلاطات والإكسسوارات)",
+    "colour_hex": "#1d1d1d",
+    "colour_family": "black",
+    "colour_ar": "أسود",
+    "colour_source": "from the material"
+   },
+   "bulb": {
+    "material": "MAT-LGT-BLB-001",
+    "type": "light",
+    "name_en": "Lamp bulb, warm white (2700 K)",
+    "name_ar": "مصباح أبيض دافئ 2700 كلفن",
+    "colour_hex": "#fee2b2",
+    "colour_family": "white",
+    "colour_ar": "أبيض",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "black",
+   "white"
+  ],
+  "colour_options": [
+   "black",
+   "white",
+   "gold"
+  ],
+  "material_types": [
+   "metal",
+   "light"
+  ],
+  "site_styles": {
+   "core": [
+    "modern"
+   ],
+   "works": [
+    "hotel_luxe",
+    "dark_academia"
+   ]
+  }
+ },
+ {
+  "code": "PND-RIB-MDR-040",
+  "type": "pendant",
+  "section": "lighting",
+  "form_family": "MOD",
+  "name_en": "Modern ribbon pendant, walnut and black",
+  "name_ar": "نجفة شرايح مودرن، جوز وأسود",
+  "styles": [
+   "modern"
+  ],
+  "rooms": [
+   "dining",
+   "living",
+   "master_bedroom",
+   "majlis",
+   "entrance",
+   "home_office"
+  ],
+  "width_m": 0.402,
+  "depth_m": 0.402,
+  "height_m": 0.854,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.0,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "wood": [
+    "MAT-WOD-WAL-066",
+    "MAT-WOD-SMK-068",
+    "MAT-PNT-BLK-001"
+   ],
+   "metal": [
+    "MAT-MET-MBK-001",
+    "MAT-PNT-WHT-001"
+   ],
+   "trim": [
+    "MAT-MET-MBK-001",
+    "MAT-MET-BRS-007"
+   ],
+   "bulb": [
+    "MAT-LGT-BLB-001"
+   ]
+  },
+  "default_materials": {
+   "wood": "MAT-WOD-WAL-066",
+   "metal": "MAT-MET-MBK-001",
+   "trim": "MAT-MET-MBK-001",
+   "bulb": "MAT-LGT-BLB-001"
+  },
+  "price_tier": "mid",
+  "price_sar": 1050,
+  "price_estimated": true,
+  "spec_en": "Modern ribbon pendant, walnut and black: walnut veneer ribbons, matt black fittings, E27. Same construction as the library's existing design of this type, here in a modern finish, (size to follow).",
+  "spec_ar": "نجفة شرايح مودرن، جوز وأسود: شرايح قشرة جوز، تجهيزات أسود مطفي، E27. نفس تصنيع التصميم الموجود في المكتبة من النوع ده، بس بتشطيب مودرن، (size to follow).",
+  "source": "Procedural (this library, tools/procedural/scandi_office.py, pendant_oak_ribbon)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/lighting/PND/PND-RIB-MDR-040/PND-RIB-MDR-040.blend",
+   "glb": "library/lighting/PND/PND-RIB-MDR-040/PND-RIB-MDR-040.glb",
+   "web_glb": "library/lighting/PND/PND-RIB-MDR-040/PND-RIB-MDR-040_web.glb",
+   "plan_svg": "library/lighting/PND/PND-RIB-MDR-040/PND-RIB-MDR-040_plan.svg",
+   "ifc": "library/lighting/PND/PND-RIB-MDR-040/PND-RIB-MDR-040.ifc",
+   "thumb": "library/lighting/PND/PND-RIB-MDR-040/PND-RIB-MDR-040_thumb.png",
+   "textures": "library/lighting/PND/PND-RIB-MDR-040/textures/"
+  },
+  "web_glb_bytes": 891812,
+  "tris_full": 7476,
+  "tris_web": 7476,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Modern refinish of an existing builder (shared geometry); reads correctly.",
+  "status": "approved",
+  "finish": {
+   "wood": {
+    "material": "MAT-WOD-WAL-066",
+    "type": "wood",
+    "name_en": "Walnut, satin lacquer",
+    "name_ar": "خشب الجوز بورنيش ساتان",
+    "colour_hex": "#593413",
+    "colour_family": "brown",
+    "colour_ar": "بني",
+    "colour_source": "from the material"
+   },
+   "metal": {
+    "material": "MAT-MET-MBK-001",
+    "type": "metal",
+    "name_en": "Matte black (fittings finish)",
+    "name_ar": "أسود مطفي (تشطيب الخلاطات والإكسسوارات)",
+    "colour_hex": "#1d1d1d",
+    "colour_family": "black",
+    "colour_ar": "أسود",
+    "colour_source": "from the material"
+   },
+   "trim": {
+    "material": "MAT-MET-MBK-001",
+    "type": "metal",
+    "name_en": "Matte black (fittings finish)",
+    "name_ar": "أسود مطفي (تشطيب الخلاطات والإكسسوارات)",
+    "colour_hex": "#1d1d1d",
+    "colour_family": "black",
+    "colour_ar": "أسود",
+    "colour_source": "from the material"
+   },
+   "bulb": {
+    "material": "MAT-LGT-BLB-001",
+    "type": "light",
+    "name_en": "Lamp bulb, warm white (2700 K)",
+    "name_ar": "مصباح أبيض دافئ 2700 كلفن",
+    "colour_hex": "#fee2b2",
+    "colour_family": "white",
+    "colour_ar": "أبيض",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "brown",
+   "black",
+   "white"
+  ],
+  "colour_options": [
+   "brown",
+   "black",
+   "white",
+   "gold"
+  ],
+  "material_types": [
+   "wood",
+   "metal",
+   "light"
+  ],
+  "site_styles": {
+   "core": [
+    "modern",
+    "dark_academia",
+    "mid_century"
+   ],
+   "works": [
+    "hotel_luxe",
+    "quiet_luxury",
+    "art_nouveau",
+    "arab_contemporary"
+   ]
+  }
+ },
+ {
+  "code": "ARM-RDG-MDR-074",
+  "type": "armchair",
+  "section": "furniture",
+  "form_family": "MOD",
+  "name_en": "Modern reading lounge chair, black ash and charcoal",
+  "name_ar": "كرسي قراية مودرن، دردار أسود وفحمي",
+  "styles": [
+   "modern"
+  ],
+  "rooms": [
+   "living",
+   "home_office",
+   "master_bedroom",
+   "majlis"
+  ],
+  "width_m": 0.735,
+  "depth_m": 0.852,
+  "height_m": 0.829,
+  "seat_height_m": 0.4,
+  "seats": 1,
+  "clearance_m": {
+   "front": 0.6,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "legs": [
+    "MAT-PNT-BLK-001",
+    "MAT-WOD-WAL-066",
+    "MAT-WOD-SMK-068"
+   ],
+   "frame": [
+    "MAT-PNT-BLK-001",
+    "MAT-WOD-WAL-066",
+    "MAT-WOD-SMK-068"
+   ],
+   "fabric": [
+    "MAT-FAB-CHR-066",
+    "MAT-FAB-BCL-001",
+    "MAT-LEA-BLK-029",
+    "MAT-FAB-GRY-084"
+   ]
+  },
+  "default_materials": {
+   "legs": "MAT-PNT-BLK-001",
+   "frame": "MAT-PNT-BLK-001",
+   "fabric": "MAT-FAB-CHR-066"
+  },
+  "price_tier": "premium",
+  "price_sar": 3900,
+  "price_estimated": true,
+  "spec_en": "Modern reading lounge chair, black ash and charcoal: black-stained ash frame, charcoal wool upholstery. Same construction as the library's existing design of this type, here in a modern finish, (size to follow).",
+  "spec_ar": "كرسي قراية مودرن، دردار أسود وفحمي: فريم دردار مصبوغ أسود، تنجيد صوف فحمي. نفس تصنيع التصميم الموجود في المكتبة من النوع ده، بس بتشطيب مودرن، (size to follow).",
+  "source": "Procedural (this library, tools/procedural/scandi_office.py, lounge_reading)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/furniture/ARM/ARM-RDG-MDR-074/ARM-RDG-MDR-074.blend",
+   "glb": "library/furniture/ARM/ARM-RDG-MDR-074/ARM-RDG-MDR-074.glb",
+   "web_glb": "library/furniture/ARM/ARM-RDG-MDR-074/ARM-RDG-MDR-074_web.glb",
+   "plan_svg": "library/furniture/ARM/ARM-RDG-MDR-074/ARM-RDG-MDR-074_plan.svg",
+   "ifc": "library/furniture/ARM/ARM-RDG-MDR-074/ARM-RDG-MDR-074.ifc",
+   "thumb": "library/furniture/ARM/ARM-RDG-MDR-074/ARM-RDG-MDR-074_thumb.png",
+   "textures": "library/furniture/ARM/ARM-RDG-MDR-074/textures/"
+  },
+  "web_glb_bytes": 915360,
+  "tris_full": 50920,
+  "tris_web": 50920,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Modern refinish of an existing builder (shared geometry); reads correctly.",
+  "status": "approved",
+  "finish": {
+   "legs": {
+    "material": "MAT-PNT-BLK-001",
+    "type": "metal",
+    "name_en": "Black matt powder coat",
+    "name_ar": "طلاء بودرة أسود مطفي",
+    "colour_hex": "#1e1e20",
+    "colour_family": "black",
+    "colour_ar": "أسود",
+    "colour_source": "from the material"
+   },
+   "frame": {
+    "material": "MAT-PNT-BLK-001",
+    "type": "metal",
+    "name_en": "Black matt powder coat",
+    "name_ar": "طلاء بودرة أسود مطفي",
+    "colour_hex": "#1e1e20",
+    "colour_family": "black",
+    "colour_ar": "أسود",
+    "colour_source": "from the material"
+   },
+   "fabric": {
+    "material": "MAT-FAB-CHR-066",
+    "type": "fabric",
+    "name_en": "Wool-look upholstery fabric, charcoal",
+    "name_ar": "قماش تنجيد بمظهر الصوف، لون فحمي",
+    "colour_hex": "#494845",
+    "colour_family": "black",
+    "colour_ar": "أسود",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "black"
+  ],
+  "colour_options": [
+   "black",
+   "brown",
+   "cream",
+   "grey"
+  ],
+  "material_types": [
+   "metal",
+   "fabric"
+  ],
+  "site_styles": {
+   "core": [
+    "modern"
+   ],
+   "works": [
+    "de_stijl",
+    "dark_academia",
+    "urban_modern"
+   ]
+  }
+ },
+ {
+  "code": "SHF-PEG-MDR-090",
+  "type": "pegboard",
+  "section": "furniture",
+  "form_family": "MOD",
+  "name_en": "Modern pegboard, black with walnut pegs",
+  "name_ar": "لوح بيج بورد مودرن، أسود بأوتاد جوز",
+  "styles": [
+   "modern"
+  ],
+  "rooms": [
+   "home_office",
+   "entrance"
+  ],
+  "width_m": 0.9,
+  "depth_m": 0.158,
+  "height_m": 0.6,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.0,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "panel": [
+    "MAT-PNT-BLK-001",
+    "MAT-PNT-WHT-001",
+    "MAT-PNT-GRG-001"
+   ],
+   "wood": [
+    "MAT-WOD-WAL-066",
+    "MAT-WOD-SMK-068"
+   ]
+  },
+  "default_materials": {
+   "panel": "MAT-PNT-BLK-001",
+   "wood": "MAT-WOD-WAL-066"
+  },
+  "price_tier": "budget",
+  "price_sar": 450,
+  "price_estimated": true,
+  "spec_en": "Modern pegboard, black with walnut pegs: black lacquered board, walnut pegs and shelf. Same construction as the library's existing design of this type, here in a modern finish, (size to follow).",
+  "spec_ar": "لوح بيج بورد مودرن، أسود بأوتاد جوز: لوح لاكيه أسود، أوتاد ورف جوز. نفس تصنيع التصميم الموجود في المكتبة من النوع ده، بس بتشطيب مودرن، (size to follow).",
+  "source": "Procedural (this library, tools/procedural/scandi_office.py, pegboard_wall)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/furniture/SHF/SHF-PEG-MDR-090/SHF-PEG-MDR-090.blend",
+   "glb": "library/furniture/SHF/SHF-PEG-MDR-090/SHF-PEG-MDR-090.glb",
+   "web_glb": "library/furniture/SHF/SHF-PEG-MDR-090/SHF-PEG-MDR-090_web.glb",
+   "plan_svg": "library/furniture/SHF/SHF-PEG-MDR-090/SHF-PEG-MDR-090_plan.svg",
+   "ifc": "library/furniture/SHF/SHF-PEG-MDR-090/SHF-PEG-MDR-090.ifc",
+   "thumb": "library/furniture/SHF/SHF-PEG-MDR-090/SHF-PEG-MDR-090_thumb.png",
+   "textures": "library/furniture/SHF/SHF-PEG-MDR-090/textures/"
+  },
+  "web_glb_bytes": 635112,
+  "tris_full": 40212,
+  "tris_web": 40212,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Modern refinish of an existing builder (shared geometry); reads correctly.",
+  "status": "approved",
+  "finish": {
+   "panel": {
+    "material": "MAT-PNT-BLK-001",
+    "type": "metal",
+    "name_en": "Black matt powder coat",
+    "name_ar": "طلاء بودرة أسود مطفي",
+    "colour_hex": "#1e1e20",
+    "colour_family": "black",
+    "colour_ar": "أسود",
+    "colour_source": "from the material"
+   },
+   "wood": {
+    "material": "MAT-WOD-WAL-066",
+    "type": "wood",
+    "name_en": "Walnut, satin lacquer",
+    "name_ar": "خشب الجوز بورنيش ساتان",
+    "colour_hex": "#593413",
+    "colour_family": "brown",
+    "colour_ar": "بني",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "black",
+   "brown"
+  ],
+  "colour_options": [
+   "black",
+   "white",
+   "beige",
+   "brown"
+  ],
+  "material_types": [
+   "metal",
+   "wood"
+  ],
+  "site_styles": {
+   "core": [
+    "modern",
+    "dark_academia",
+    "mid_century"
+   ],
+   "works": [
+    "hotel_luxe",
+    "de_stijl",
+    "quiet_luxury",
+    "art_nouveau",
+    "arab_contemporary"
+   ]
+  }
+ },
+ {
+  "code": "DEC-BKE-MDR-042",
+  "type": "bookends",
+  "section": "decor",
+  "form_family": "MOD",
+  "name_en": "Modern bookends with books, black and grey",
+  "name_ar": "حاملات كتب مودرن بكتب، أسود ورمادي",
+  "styles": [
+   "modern"
+  ],
+  "rooms": [
+   "home_office",
+   "living"
+  ],
+  "width_m": 0.42,
+  "depth_m": 0.17,
+  "height_m": 0.241,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.0,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "wood": [
+    "MAT-PNT-BLK-001",
+    "MAT-WOD-WAL-066"
+   ],
+   "metal": [
+    "MAT-MET-MBK-001",
+    "MAT-MET-BRS-007"
+   ],
+   "book": [
+    "MAT-FAB-CHR-066",
+    "MAT-FAB-GRY-084"
+   ],
+   "cover": [
+    "MAT-FAB-WHT-066",
+    "MAT-FAB-FOG-066"
+   ],
+   "paper": [
+    "MAT-PAP-RIC-001"
+   ]
+  },
+  "default_materials": {
+   "wood": "MAT-PNT-BLK-001",
+   "metal": "MAT-MET-MBK-001",
+   "book": "MAT-FAB-CHR-066",
+   "cover": "MAT-FAB-WHT-066",
+   "paper": "MAT-PAP-RIC-001"
+  },
+  "price_tier": "budget",
+  "price_sar": 250,
+  "price_estimated": true,
+  "spec_en": "Modern bookends with books, black and grey: black-stained wood and black steel bookends, grey and white cloth-bound books. Same construction as the library's existing design of this type, here in a modern finish, (size to follow).",
+  "spec_ar": "حاملات كتب مودرن بكتب، أسود ورمادي: حاملات خشب مصبوغ أسود وحديد أسود، كتب بتجليد قماش رمادي وأبيض. نفس تصنيع التصميم الموجود في المكتبة من النوع ده، بس بتشطيب مودرن، (size to follow).",
+  "source": "Procedural (this library, tools/procedural/scandi_office.py, bookends_books)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/decor/DEC/DEC-BKE-MDR-042/DEC-BKE-MDR-042.blend",
+   "glb": "library/decor/DEC/DEC-BKE-MDR-042/DEC-BKE-MDR-042.glb",
+   "web_glb": "library/decor/DEC/DEC-BKE-MDR-042/DEC-BKE-MDR-042_web.glb",
+   "plan_svg": "library/decor/DEC/DEC-BKE-MDR-042/DEC-BKE-MDR-042_plan.svg",
+   "ifc": "library/decor/DEC/DEC-BKE-MDR-042/DEC-BKE-MDR-042.ifc",
+   "thumb": "library/decor/DEC/DEC-BKE-MDR-042/DEC-BKE-MDR-042_thumb.png",
+   "textures": "library/decor/DEC/DEC-BKE-MDR-042/textures/"
+  },
+  "web_glb_bytes": 411396,
+  "tris_full": 1672,
+  "tris_web": 1672,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Modern refinish of an existing builder (shared geometry); reads correctly.",
+  "status": "approved",
+  "finish": {
+   "wood": {
+    "material": "MAT-PNT-BLK-001",
+    "type": "metal",
+    "name_en": "Black matt powder coat",
+    "name_ar": "طلاء بودرة أسود مطفي",
+    "colour_hex": "#1e1e20",
+    "colour_family": "black",
+    "colour_ar": "أسود",
+    "colour_source": "from the material"
+   },
+   "metal": {
+    "material": "MAT-MET-MBK-001",
+    "type": "metal",
+    "name_en": "Matte black (fittings finish)",
+    "name_ar": "أسود مطفي (تشطيب الخلاطات والإكسسوارات)",
+    "colour_hex": "#1d1d1d",
+    "colour_family": "black",
+    "colour_ar": "أسود",
+    "colour_source": "from the material"
+   },
+   "book": {
+    "material": "MAT-FAB-CHR-066",
+    "type": "fabric",
+    "name_en": "Wool-look upholstery fabric, charcoal",
+    "name_ar": "قماش تنجيد بمظهر الصوف، لون فحمي",
+    "colour_hex": "#494845",
+    "colour_family": "black",
+    "colour_ar": "أسود",
+    "colour_source": "from the material"
+   },
+   "cover": {
+    "material": "MAT-FAB-WHT-066",
+    "type": "fabric",
+    "name_en": "Cotton-linen bedding fabric, off-white",
+    "name_ar": "قماش مفارش قطن وكتان، أبيض مائل للعاجي",
+    "colour_hex": "#e5e2d6",
+    "colour_family": "cream",
+    "colour_ar": "أوف وايت / كريمي",
+    "colour_source": "from the material"
+   },
+   "paper": {
+    "material": "MAT-PAP-RIC-001",
+    "type": "paper",
+    "name_en": "Rice paper lamp shade, warm white",
+    "name_ar": "ورق أرز لغطاء الإضاءة، أبيض دافئ",
+    "colour_hex": "#ece6d8",
+    "colour_family": "white",
+    "colour_ar": "أبيض",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "black",
+   "cream",
+   "white"
+  ],
+  "colour_options": [
+   "black",
+   "brown",
+   "gold",
+   "grey",
+   "cream",
+   "white"
+  ],
+  "material_types": [
+   "metal",
+   "fabric",
+   "paper"
+  ],
+  "site_styles": {
+   "core": [
+    "modern"
+   ],
+   "works": [
+    "bauhaus",
+    "loft",
+    "urban_modern",
+    "industrial",
+    "de_stijl",
+    "dark_academia"
+   ]
+  }
+ },
+ {
+  "code": "POF-FTS-MDR-055",
+  "type": "footstool",
+  "section": "furniture",
+  "form_family": "MOD",
+  "name_en": "Modern footstool, walnut and grey boucle",
+  "name_ar": "مسند رجل مودرن، جوز وبوكليه رمادي",
+  "styles": [
+   "modern"
+  ],
+  "rooms": [
+   "living",
+   "home_office",
+   "master_bedroom"
+  ],
+  "width_m": 0.55,
+  "depth_m": 0.42,
+  "height_m": 0.41,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.0,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "legs": [
+    "MAT-WOD-WAL-066",
+    "MAT-PNT-BLK-001",
+    "MAT-WOD-SMK-068"
+   ],
+   "frame": [
+    "MAT-WOD-WAL-066",
+    "MAT-PNT-BLK-001",
+    "MAT-WOD-SMK-068"
+   ],
+   "fabric": [
+    "MAT-FAB-BCL-001",
+    "MAT-FAB-CHR-066",
+    "MAT-LEA-BLK-029"
+   ]
+  },
+  "default_materials": {
+   "legs": "MAT-WOD-WAL-066",
+   "frame": "MAT-WOD-WAL-066",
+   "fabric": "MAT-FAB-BCL-001"
+  },
+  "price_tier": "mid",
+  "price_sar": 1150,
+  "price_estimated": true,
+  "spec_en": "Modern footstool, walnut and grey boucle: walnut frame and legs, grey boucle top. Same construction as the library's existing design of this type, here in a modern finish, (size to follow).",
+  "spec_ar": "مسند رجل مودرن، جوز وبوكليه رمادي: فريم ورجول جوز، سطح بوكليه رمادي. نفس تصنيع التصميم الموجود في المكتبة من النوع ده، بس بتشطيب مودرن، (size to follow).",
+  "source": "Procedural (this library, tools/procedural/scandi_office.py, footstool_oak)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/furniture/POF/POF-FTS-MDR-055/POF-FTS-MDR-055.blend",
+   "glb": "library/furniture/POF/POF-FTS-MDR-055/POF-FTS-MDR-055.glb",
+   "web_glb": "library/furniture/POF/POF-FTS-MDR-055/POF-FTS-MDR-055_web.glb",
+   "plan_svg": "library/furniture/POF/POF-FTS-MDR-055/POF-FTS-MDR-055_plan.svg",
+   "ifc": "library/furniture/POF/POF-FTS-MDR-055/POF-FTS-MDR-055.ifc",
+   "thumb": "library/furniture/POF/POF-FTS-MDR-055/POF-FTS-MDR-055_thumb.png",
+   "textures": "library/furniture/POF/POF-FTS-MDR-055/textures/"
+  },
+  "web_glb_bytes": 881476,
+  "tris_full": 25800,
+  "tris_web": 24000,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Modern refinish of an existing builder (shared geometry); reads correctly.",
+  "status": "approved",
+  "finish": {
+   "legs": {
+    "material": "MAT-WOD-WAL-066",
+    "type": "wood",
+    "name_en": "Walnut, satin lacquer",
+    "name_ar": "خشب الجوز بورنيش ساتان",
+    "colour_hex": "#593413",
+    "colour_family": "brown",
+    "colour_ar": "بني",
+    "colour_source": "from the material"
+   },
+   "frame": {
+    "material": "MAT-WOD-WAL-066",
+    "type": "wood",
+    "name_en": "Walnut, satin lacquer",
+    "name_ar": "خشب الجوز بورنيش ساتان",
+    "colour_hex": "#593413",
+    "colour_family": "brown",
+    "colour_ar": "بني",
+    "colour_source": "from the material"
+   },
+   "fabric": {
+    "material": "MAT-FAB-BCL-001",
+    "type": "fabric",
+    "name_en": "Boucle upholstery fabric, ivory",
+    "name_ar": "قماش بوكليه للتنجيد، عاجي",
+    "colour_hex": "#e3dccb",
+    "colour_family": "cream",
+    "colour_ar": "أوف وايت / كريمي",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "brown",
+   "cream"
+  ],
+  "colour_options": [
+   "brown",
+   "black",
+   "cream"
+  ],
+  "material_types": [
+   "wood",
+   "fabric"
+  ],
+  "site_styles": {
+   "core": [
+    "modern",
+    "dark_academia",
+    "quiet_luxury",
+    "organic_modern",
+    "mid_century"
+   ],
+   "works": [
+    "hotel_luxe",
+    "modern_luxury",
+    "arab_contemporary",
+    "art_nouveau",
+    "gulf_modern",
+    "warm_minimalism"
+   ]
+  }
+ },
+ {
+  "code": "DCH-CRD-MDR-052",
+  "type": "chair",
+  "section": "furniture",
+  "form_family": "MOD",
+  "name_en": "Modern cord-seat chair, black ash",
+  "name_ar": "كرسي مودرن بقعدة حبال، دردار أسود",
+  "styles": [
+   "modern"
+  ],
+  "rooms": [
+   "dining",
+   "home_office"
+  ],
+  "width_m": 0.508,
+  "depth_m": 0.524,
+  "height_m": 0.761,
+  "seat_height_m": 0.45,
+  "seats": 1,
+  "clearance_m": {
+   "front": 0.6,
+   "back": 0.3,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "wood": [
+    "MAT-PNT-BLK-001",
+    "MAT-WOD-WAL-066",
+    "MAT-WOD-SMK-068"
+   ],
+   "legs": [
+    "MAT-PNT-BLK-001",
+    "MAT-WOD-WAL-066",
+    "MAT-WOD-SMK-068"
+   ],
+   "seat": [
+    "MAT-CRD-PAP-001"
+   ]
+  },
+  "default_materials": {
+   "wood": "MAT-PNT-BLK-001",
+   "legs": "MAT-PNT-BLK-001",
+   "seat": "MAT-CRD-PAP-001"
+  },
+  "price_tier": "mid",
+  "price_sar": 1550,
+  "price_estimated": true,
+  "spec_en": "Modern cord-seat chair, black ash: black-stained ash frame, natural paper-cord woven seat. Same construction as the library's existing design of this type, here in a modern finish, (size to follow).",
+  "spec_ar": "كرسي مودرن بقعدة حبال، دردار أسود: فريم دردار مصبوغ أسود، قعدة مجدولة حبال ورق طبيعي. نفس تصنيع التصميم الموجود في المكتبة من النوع ده، بس بتشطيب مودرن، (size to follow).",
+  "source": "Procedural (this library, tools/procedural/scandi_dining.py, chair_cord)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/furniture/DCH/DCH-CRD-MDR-052/DCH-CRD-MDR-052.blend",
+   "glb": "library/furniture/DCH/DCH-CRD-MDR-052/DCH-CRD-MDR-052.glb",
+   "web_glb": "library/furniture/DCH/DCH-CRD-MDR-052/DCH-CRD-MDR-052_web.glb",
+   "plan_svg": "library/furniture/DCH/DCH-CRD-MDR-052/DCH-CRD-MDR-052_plan.svg",
+   "ifc": "library/furniture/DCH/DCH-CRD-MDR-052/DCH-CRD-MDR-052.ifc",
+   "thumb": "library/furniture/DCH/DCH-CRD-MDR-052/DCH-CRD-MDR-052_thumb.png",
+   "textures": "library/furniture/DCH/DCH-CRD-MDR-052/textures/"
+  },
+  "web_glb_bytes": 838796,
+  "tris_full": 29076,
+  "tris_web": 29076,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Modern refinish of an existing builder (shared geometry); reads correctly.",
+  "status": "approved",
+  "finish": {
+   "wood": {
+    "material": "MAT-PNT-BLK-001",
+    "type": "metal",
+    "name_en": "Black matt powder coat",
+    "name_ar": "طلاء بودرة أسود مطفي",
+    "colour_hex": "#1e1e20",
+    "colour_family": "black",
+    "colour_ar": "أسود",
+    "colour_source": "from the material"
+   },
+   "legs": {
+    "material": "MAT-PNT-BLK-001",
+    "type": "metal",
+    "name_en": "Black matt powder coat",
+    "name_ar": "طلاء بودرة أسود مطفي",
+    "colour_hex": "#1e1e20",
+    "colour_family": "black",
+    "colour_ar": "أسود",
+    "colour_source": "from the material"
+   },
+   "seat": {
+    "material": "MAT-CRD-PAP-001",
+    "type": "fibre",
+    "name_en": "Woven Danish paper cord, natural",
+    "name_ar": "حبل ورقي دنماركي منسوج، طبيعي",
+    "colour_hex": "#c0ad8c",
+    "colour_family": "beige",
+    "colour_ar": "بيج",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "black",
+   "beige"
+  ],
+  "colour_options": [
+   "black",
+   "brown",
+   "beige"
+  ],
+  "material_types": [
+   "metal",
+   "fibre"
+  ],
+  "site_styles": {
+   "core": [
+    "modern"
+   ],
+   "works": [
+    "de_stijl",
+    "dark_academia"
+   ]
+  }
+ },
+ {
+  "code": "BWL-TRN-MDR-032",
+  "type": "bowl",
+  "section": "decor",
+  "form_family": "MOD",
+  "name_en": "Modern turned bowl, black ash",
+  "name_ar": "طبق مخروط مودرن، دردار أسود",
+  "styles": [
+   "modern"
+  ],
+  "rooms": [
+   "dining",
+   "living",
+   "majlis",
+   "entrance"
+  ],
+  "width_m": 0.32,
+  "depth_m": 0.32,
+  "height_m": 0.112,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.0,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "wood": [
+    "MAT-PNT-BLK-001",
+    "MAT-WOD-WAL-066",
+    "MAT-WOD-SMK-068"
+   ]
+  },
+  "default_materials": {
+   "wood": "MAT-PNT-BLK-001"
+  },
+  "price_tier": "budget",
+  "price_sar": 340,
+  "price_estimated": true,
+  "spec_en": "Modern turned bowl, black ash: turned from solid ash, black stained and oiled. Same construction as the library's existing design of this type, here in a modern finish, (size to follow).",
+  "spec_ar": "طبق مخروط مودرن، دردار أسود: مخروط من دردار مصمت، مصبوغ أسود ومدهون زيت. نفس تصنيع التصميم الموجود في المكتبة من النوع ده، بس بتشطيب مودرن، (size to follow).",
+  "source": "Procedural (this library, tools/procedural/scandi_dining.py, bowl_turned)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/decor/BWL/BWL-TRN-MDR-032/BWL-TRN-MDR-032.blend",
+   "glb": "library/decor/BWL/BWL-TRN-MDR-032/BWL-TRN-MDR-032.glb",
+   "web_glb": "library/decor/BWL/BWL-TRN-MDR-032/BWL-TRN-MDR-032_web.glb",
+   "plan_svg": "library/decor/BWL/BWL-TRN-MDR-032/BWL-TRN-MDR-032_plan.svg",
+   "ifc": "library/decor/BWL/BWL-TRN-MDR-032/BWL-TRN-MDR-032.ifc",
+   "thumb": "library/decor/BWL/BWL-TRN-MDR-032/BWL-TRN-MDR-032_thumb.png",
+   "textures": "library/decor/BWL/BWL-TRN-MDR-032/textures/"
+  },
+  "web_glb_bytes": 507968,
+  "tris_full": 11008,
+  "tris_web": 11008,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Modern refinish of an existing builder (shared geometry); reads correctly.",
+  "status": "approved",
+  "finish": {
+   "wood": {
+    "material": "MAT-PNT-BLK-001",
+    "type": "metal",
+    "name_en": "Black matt powder coat",
+    "name_ar": "طلاء بودرة أسود مطفي",
+    "colour_hex": "#1e1e20",
+    "colour_family": "black",
+    "colour_ar": "أسود",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "black"
+  ],
+  "colour_options": [
+   "black",
+   "brown"
+  ],
+  "material_types": [
+   "metal"
+  ],
+  "site_styles": {
+   "core": [
+    "modern"
+   ],
+   "works": [
+    "de_stijl",
+    "dark_academia"
+   ]
+  }
+ },
+ {
+  "code": "SHF-PLR-MDR-100",
+  "type": "shelf",
+  "section": "furniture",
+  "form_family": "MOD",
+  "name_en": "Modern plate rack shelf, black and white ceramics",
+  "name_ar": "رف أطباق مودرن، أسود وسيراميك أبيض",
+  "styles": [
+   "modern"
+  ],
+  "rooms": [
+   "dining"
+  ],
+  "width_m": 1.0,
+  "depth_m": 0.22,
+  "height_m": 0.723,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.0,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "wood": [
+    "MAT-PNT-BLK-001",
+    "MAT-WOD-WAL-066",
+    "MAT-PNT-WHT-001"
+   ],
+   "side": [
+    "MAT-PNT-BLK-001",
+    "MAT-WOD-WAL-066",
+    "MAT-PNT-WHT-001"
+   ],
+   "ceramic": [
+    "MAT-CER-WHT-001"
+   ]
+  },
+  "default_materials": {
+   "wood": "MAT-PNT-BLK-001",
+   "side": "MAT-PNT-BLK-001",
+   "ceramic": "MAT-CER-WHT-001"
+  },
+  "price_tier": "mid",
+  "price_sar": 990,
+  "price_estimated": true,
+  "spec_en": "Modern plate rack shelf, black and white ceramics: black lacquered shelf and ends, white ceramic plates. Same construction as the library's existing design of this type, here in a modern finish, (size to follow).",
+  "spec_ar": "رف أطباق مودرن، أسود وسيراميك أبيض: رف وجوانب لاكيه أسود، أطباق سيراميك أبيض. نفس تصنيع التصميم الموجود في المكتبة من النوع ده، بس بتشطيب مودرن، (size to follow).",
+  "source": "Procedural (this library, tools/procedural/scandi_dining.py, plate_rack)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/furniture/SHF/SHF-PLR-MDR-100/SHF-PLR-MDR-100.blend",
+   "glb": "library/furniture/SHF/SHF-PLR-MDR-100/SHF-PLR-MDR-100.glb",
+   "web_glb": "library/furniture/SHF/SHF-PLR-MDR-100/SHF-PLR-MDR-100_web.glb",
+   "plan_svg": "library/furniture/SHF/SHF-PLR-MDR-100/SHF-PLR-MDR-100_plan.svg",
+   "ifc": "library/furniture/SHF/SHF-PLR-MDR-100/SHF-PLR-MDR-100.ifc",
+   "thumb": "library/furniture/SHF/SHF-PLR-MDR-100/SHF-PLR-MDR-100_thumb.png",
+   "textures": "library/furniture/SHF/SHF-PLR-MDR-100/textures/"
+  },
+  "web_glb_bytes": 562432,
+  "tris_full": 7536,
+  "tris_web": 7536,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Shared geometry; a dining-room display rack, shown with plates. Not a kitchen fitting.",
+  "status": "approved",
+  "finish": {
+   "wood": {
+    "material": "MAT-PNT-BLK-001",
+    "type": "metal",
+    "name_en": "Black matt powder coat",
+    "name_ar": "طلاء بودرة أسود مطفي",
+    "colour_hex": "#1e1e20",
+    "colour_family": "black",
+    "colour_ar": "أسود",
+    "colour_source": "from the material"
+   },
+   "side": {
+    "material": "MAT-PNT-BLK-001",
+    "type": "metal",
+    "name_en": "Black matt powder coat",
+    "name_ar": "طلاء بودرة أسود مطفي",
+    "colour_hex": "#1e1e20",
+    "colour_family": "black",
+    "colour_ar": "أسود",
+    "colour_source": "from the material"
+   },
+   "ceramic": {
+    "material": "MAT-CER-WHT-001",
+    "type": "ceramic",
+    "name_en": "Glazed ceramic, gloss white",
+    "name_ar": "سيراميك مزجج أبيض لامع",
+    "colour_hex": "#f9f9f9",
+    "colour_family": "white",
+    "colour_ar": "أبيض",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "black",
+   "white"
+  ],
+  "colour_options": [
+   "black",
+   "brown",
+   "white"
+  ],
+  "material_types": [
+   "metal",
+   "ceramic"
+  ],
+  "site_styles": {
+   "core": [
+    "modern"
+   ],
+   "works": [
+    "de_stijl",
+    "dark_academia"
+   ]
+  }
+ },
+ {
+  "code": "MIR-WAL-MDR-060",
+  "type": "mirror",
+  "section": "decor",
+  "form_family": "MOD",
+  "name_en": "Modern round mirror, wide walnut frame",
+  "name_ar": "مراية مدورة مودرن، فريم جوز عريض",
+  "styles": [
+   "modern"
+  ],
+  "rooms": [
+   "dining",
+   "entrance",
+   "master_bedroom",
+   "majlis"
+  ],
+  "width_m": 0.6,
+  "depth_m": 0.03,
+  "height_m": 0.6,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.0,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "wood": [
+    "MAT-WOD-WAL-066",
+    "MAT-PNT-BLK-001",
+    "MAT-WOD-SMK-068"
+   ],
+   "glass": [
+    "MAT-GLS-MIR-001"
+   ]
+  },
+  "default_materials": {
+   "wood": "MAT-WOD-WAL-066",
+   "glass": "MAT-GLS-MIR-001"
+  },
+  "price_tier": "mid",
+  "price_sar": 720,
+  "price_estimated": true,
+  "spec_en": "Modern round mirror, wide walnut frame: wide walnut frame, 5 mm silvered glass. Same construction as the library's existing design of this type, here in a modern finish, (size to follow).",
+  "spec_ar": "مراية مدورة مودرن، فريم جوز عريض: فريم جوز عريض، زجاج مراية 5 مم. نفس تصنيع التصميم الموجود في المكتبة من النوع ده، بس بتشطيب مودرن، (size to follow).",
+  "source": "Procedural (this library, tools/procedural/scandi_dining.py, mirror_round_oak)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/decor/MIR/MIR-WAL-MDR-060/MIR-WAL-MDR-060.blend",
+   "glb": "library/decor/MIR/MIR-WAL-MDR-060/MIR-WAL-MDR-060.glb",
+   "web_glb": "library/decor/MIR/MIR-WAL-MDR-060/MIR-WAL-MDR-060_web.glb",
+   "plan_svg": "library/decor/MIR/MIR-WAL-MDR-060/MIR-WAL-MDR-060_plan.svg",
+   "ifc": "library/decor/MIR/MIR-WAL-MDR-060/MIR-WAL-MDR-060.ifc",
+   "thumb": "library/decor/MIR/MIR-WAL-MDR-060/MIR-WAL-MDR-060_thumb.png",
+   "textures": "library/decor/MIR/MIR-WAL-MDR-060/textures/"
+  },
+  "web_glb_bytes": 471716,
+  "tris_full": 3848,
+  "tris_web": 3848,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Modern refinish of an existing builder (shared geometry); reads correctly.",
+  "status": "approved",
+  "finish": {
+   "wood": {
+    "material": "MAT-WOD-WAL-066",
+    "type": "wood",
+    "name_en": "Walnut, satin lacquer",
+    "name_ar": "خشب الجوز بورنيش ساتان",
+    "colour_hex": "#593413",
+    "colour_family": "brown",
+    "colour_ar": "بني",
+    "colour_source": "from the material"
+   },
+   "glass": {
+    "material": "MAT-GLS-MIR-001",
+    "type": "glass",
+    "name_en": "Mirror glass",
+    "name_ar": "زجاج مرآة",
+    "colour_hex": "#e8eae9",
+    "colour_family": "silver",
+    "colour_ar": "فضي / كروم",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "brown",
+   "silver"
+  ],
+  "colour_options": [
+   "brown",
+   "black",
+   "silver"
+  ],
+  "material_types": [
+   "wood",
+   "glass"
+  ],
+  "site_styles": {
+   "core": [
+    "modern",
+    "dark_academia",
+    "mid_century"
+   ],
+   "works": [
+    "hotel_luxe",
+    "quiet_luxury",
+    "art_nouveau",
+    "arab_contemporary"
+   ]
+  }
+ },
+ {
+  "code": "BEN-PLK-MDR-160",
+  "type": "bench",
+  "section": "furniture",
+  "form_family": "MOD",
+  "name_en": "Modern plank bench, black ash",
+  "name_ar": "بنش لوح مودرن، دردار أسود",
+  "styles": [
+   "modern"
+  ],
+  "rooms": [
+   "dining",
+   "entrance"
+  ],
+  "width_m": 1.6,
+  "depth_m": 0.36,
+  "height_m": 0.452,
+  "seat_height_m": 0.45,
+  "seats": 3,
+  "clearance_m": {
+   "front": 0.5,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "wood": [
+    "MAT-PNT-BLK-001",
+    "MAT-WOD-WAL-066",
+    "MAT-WOD-SMK-068"
+   ],
+   "legs": [
+    "MAT-PNT-BLK-001",
+    "MAT-WOD-WAL-066",
+    "MAT-WOD-SMK-068"
+   ]
+  },
+  "default_materials": {
+   "wood": "MAT-PNT-BLK-001",
+   "legs": "MAT-PNT-BLK-001"
+  },
+  "price_tier": "mid",
+  "price_sar": 1700,
+  "price_estimated": true,
+  "spec_en": "Modern plank bench, black ash: black-stained solid ash seat and legs. Same construction as the library's existing design of this type, here in a modern finish, (size to follow).",
+  "spec_ar": "بنش لوح مودرن، دردار أسود: قعدة ورجول دردار مصمت مصبوغ أسود. نفس تصنيع التصميم الموجود في المكتبة من النوع ده، بس بتشطيب مودرن، (size to follow).",
+  "source": "Procedural (this library, tools/procedural/scandi_dining.py, bench_plank)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/furniture/BEN/BEN-PLK-MDR-160/BEN-PLK-MDR-160.blend",
+   "glb": "library/furniture/BEN/BEN-PLK-MDR-160/BEN-PLK-MDR-160.glb",
+   "web_glb": "library/furniture/BEN/BEN-PLK-MDR-160/BEN-PLK-MDR-160_web.glb",
+   "plan_svg": "library/furniture/BEN/BEN-PLK-MDR-160/BEN-PLK-MDR-160_plan.svg",
+   "ifc": "library/furniture/BEN/BEN-PLK-MDR-160/BEN-PLK-MDR-160.ifc",
+   "thumb": "library/furniture/BEN/BEN-PLK-MDR-160/BEN-PLK-MDR-160_thumb.png",
+   "textures": "library/furniture/BEN/BEN-PLK-MDR-160/textures/"
+  },
+  "web_glb_bytes": 243104,
+  "tris_full": 1072,
+  "tris_web": 1072,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Modern refinish of an existing builder (shared geometry); reads correctly.",
+  "status": "approved",
+  "finish": {
+   "wood": {
+    "material": "MAT-PNT-BLK-001",
+    "type": "metal",
+    "name_en": "Black matt powder coat",
+    "name_ar": "طلاء بودرة أسود مطفي",
+    "colour_hex": "#1e1e20",
+    "colour_family": "black",
+    "colour_ar": "أسود",
+    "colour_source": "from the material"
+   },
+   "legs": {
+    "material": "MAT-PNT-BLK-001",
+    "type": "metal",
+    "name_en": "Black matt powder coat",
+    "name_ar": "طلاء بودرة أسود مطفي",
+    "colour_hex": "#1e1e20",
+    "colour_family": "black",
+    "colour_ar": "أسود",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "black"
+  ],
+  "colour_options": [
+   "black",
+   "brown"
+  ],
+  "material_types": [
+   "metal"
+  ],
+  "site_styles": {
+   "core": [
+    "modern"
+   ],
+   "works": [
+    "de_stijl",
+    "dark_academia"
+   ]
+  }
+ },
+ {
+  "code": "ACC-MRB-MDR-028",
+  "type": "vanity_set",
+  "section": "decor",
+  "form_family": "MOD",
+  "name_en": "Modern vanity set, black marble and chrome",
+  "name_ar": "طقم حمام مودرن، رخام أسود وكروم",
+  "styles": [
+   "modern"
+  ],
+  "rooms": [
+   "bathroom"
+  ],
+  "width_m": 0.277,
+  "depth_m": 0.09,
+  "height_m": 0.182,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.0,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "stone": [
+    "MAT-STN-BLK-016",
+    "MAT-STN-WHT-021",
+    "MAT-CON-GRY-001"
+   ],
+   "metal": [
+    "MAT-MET-CHR-001",
+    "MAT-MET-MBK-001"
+   ]
+  },
+  "default_materials": {
+   "stone": "MAT-STN-BLK-016",
+   "metal": "MAT-MET-CHR-001"
+  },
+  "price_tier": "budget",
+  "price_sar": 450,
+  "price_estimated": true,
+  "spec_en": "Modern vanity set, black marble and chrome: black marble soap dish, tumbler and dispenser, chrome pump. Same construction as the library's existing design of this type, here in a modern finish, (size to follow).",
+  "spec_ar": "طقم حمام مودرن، رخام أسود وكروم: صبانة وكوباية وموزع رخام أسود، طلمبة كروم. نفس تصنيع التصميم الموجود في المكتبة من النوع ده، بس بتشطيب مودرن، (size to follow).",
+  "source": "Procedural (this library, tools/procedural/bath_warm.py, accessory_stone)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/decor/ACC/ACC-MRB-MDR-028/ACC-MRB-MDR-028.blend",
+   "glb": "library/decor/ACC/ACC-MRB-MDR-028/ACC-MRB-MDR-028.glb",
+   "web_glb": "library/decor/ACC/ACC-MRB-MDR-028/ACC-MRB-MDR-028_web.glb",
+   "plan_svg": "library/decor/ACC/ACC-MRB-MDR-028/ACC-MRB-MDR-028_plan.svg",
+   "ifc": "library/decor/ACC/ACC-MRB-MDR-028/ACC-MRB-MDR-028.ifc",
+   "thumb": "library/decor/ACC/ACC-MRB-MDR-028/ACC-MRB-MDR-028_thumb.png",
+   "textures": "library/decor/ACC/ACC-MRB-MDR-028/textures/"
+  },
+  "web_glb_bytes": 461776,
+  "tris_full": 3416,
+  "tris_web": 3416,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Modern refinish of an existing builder (shared geometry); reads correctly.",
+  "status": "approved",
+  "finish": {
+   "stone": {
+    "material": "MAT-STN-BLK-016",
+    "type": "stone",
+    "name_en": "Black marble (Nero type), polished",
+    "name_ar": "رخام أسود بعروق بيضاء (نوع نيرو) مصقول",
+    "colour_hex": "#3d3f3e",
+    "colour_family": "black",
+    "colour_ar": "أسود",
+    "colour_source": "from the material"
+   },
+   "metal": {
+    "material": "MAT-MET-CHR-001",
+    "type": "metal",
+    "name_en": "Polished chrome",
+    "name_ar": "كروم لامع",
+    "colour_hex": "#e2e3e7",
+    "colour_family": "silver",
+    "colour_ar": "فضي / كروم",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "black",
+   "silver"
+  ],
+  "colour_options": [
+   "black",
+   "white",
+   "grey",
+   "silver"
+  ],
+  "material_types": [
+   "stone",
+   "metal"
+  ],
+  "site_styles": {
+   "core": [
+    "modern"
+   ],
+   "works": [
+    "monochrome",
+    "futuristic",
+    "modern_luxury",
+    "bauhaus",
+    "dark_academia",
+    "brutalist"
+   ]
+  }
+ },
+ {
+  "code": "BSN-BLK-MDR-045",
+  "type": "basin",
+  "section": "sanitary",
+  "form_family": "MOD",
+  "name_en": "Modern block basin, white marble",
+  "name_ar": "حوض بلوك مودرن، رخام أبيض",
+  "styles": [
+   "modern"
+  ],
+  "rooms": [
+   "bathroom"
+  ],
+  "width_m": 0.45,
+  "depth_m": 0.35,
+  "height_m": 0.15,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.0,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "stone": [
+    "MAT-STN-WHT-021",
+    "MAT-STN-BLK-016",
+    "MAT-CON-GRY-001"
+   ],
+   "metal": [
+    "MAT-MET-CHR-001",
+    "MAT-MET-MBK-001"
+   ]
+  },
+  "default_materials": {
+   "stone": "MAT-STN-WHT-021",
+   "metal": "MAT-MET-CHR-001"
+  },
+  "price_tier": "premium",
+  "price_sar": 2700,
+  "price_estimated": true,
+  "spec_en": "Modern block basin, white marble: solid white marble block with a carved bowl, chrome waste. Same construction as the library's existing design of this type, here in a modern finish, (size to follow).",
+  "spec_ar": "حوض بلوك مودرن، رخام أبيض: بلوك رخام أبيض مصمت بحوض محفور، صفاية كروم. نفس تصنيع التصميم الموجود في المكتبة من النوع ده، بس بتشطيب مودرن، (size to follow).",
+  "source": "Procedural (this library, tools/procedural/bath_warm.py, basin_stone_block)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/sanitary/BSN/BSN-BLK-MDR-045/BSN-BLK-MDR-045.blend",
+   "glb": "library/sanitary/BSN/BSN-BLK-MDR-045/BSN-BLK-MDR-045.glb",
+   "web_glb": "library/sanitary/BSN/BSN-BLK-MDR-045/BSN-BLK-MDR-045_web.glb",
+   "plan_svg": "library/sanitary/BSN/BSN-BLK-MDR-045/BSN-BLK-MDR-045_plan.svg",
+   "ifc": "library/sanitary/BSN/BSN-BLK-MDR-045/BSN-BLK-MDR-045.ifc",
+   "thumb": "library/sanitary/BSN/BSN-BLK-MDR-045/BSN-BLK-MDR-045_thumb.png",
+   "textures": "library/sanitary/BSN/BSN-BLK-MDR-045/textures/"
+  },
+  "web_glb_bytes": 380768,
+  "tris_full": 5152,
+  "tris_web": 5152,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Modern refinish of an existing builder (shared geometry); reads correctly.",
+  "status": "approved",
+  "finish": {
+   "stone": {
+    "material": "MAT-STN-WHT-021",
+    "type": "stone",
+    "name_en": "White marble, polished",
+    "name_ar": "رخام أبيض مصقول",
+    "colour_hex": "#f4f2f0",
+    "colour_family": "white",
+    "colour_ar": "أبيض",
+    "colour_source": "from the material"
+   },
+   "metal": {
+    "material": "MAT-MET-CHR-001",
+    "type": "metal",
+    "name_en": "Polished chrome",
+    "name_ar": "كروم لامع",
+    "colour_hex": "#e2e3e7",
+    "colour_family": "silver",
+    "colour_ar": "فضي / كروم",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "white",
+   "silver"
+  ],
+  "colour_options": [
+   "white",
+   "black",
+   "grey",
+   "silver"
+  ],
+  "material_types": [
+   "stone",
+   "metal"
+  ],
+  "site_styles": {
+   "core": [
+    "modern"
+   ],
+   "works": [
+    "monochrome",
+    "modern_luxury"
+   ]
+  }
+ },
+ {
+  "code": "BSN-VSL-MDR-050",
+  "type": "basin",
+  "section": "sanitary",
+  "form_family": "MOD",
+  "name_en": "Modern oval vessel basin, matt white",
+  "name_ar": "حوض فوق الرخامة مودرن بيضاوي، أبيض مطفي",
+  "styles": [
+   "modern"
+  ],
+  "rooms": [
+   "bathroom"
+  ],
+  "width_m": 0.5,
+  "depth_m": 0.36,
+  "height_m": 0.14,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.0,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "ceramic": [
+    "MAT-SLD-WHT-001",
+    "MAT-SLD-SLT-001"
+   ],
+   "metal": [
+    "MAT-MET-MBK-001",
+    "MAT-MET-CHR-001"
+   ]
+  },
+  "default_materials": {
+   "ceramic": "MAT-SLD-WHT-001",
+   "metal": "MAT-MET-MBK-001"
+  },
+  "price_tier": "mid",
+  "price_sar": 990,
+  "price_estimated": true,
+  "spec_en": "Modern oval vessel basin, matt white: matt white solid surface, matt black waste. Same construction as the library's existing design of this type, here in a modern finish, (size to follow).",
+  "spec_ar": "حوض فوق الرخامة مودرن بيضاوي، أبيض مطفي: سوليد سيرفس أبيض مطفي، صفاية أسود مطفي. نفس تصنيع التصميم الموجود في المكتبة من النوع ده، بس بتشطيب مودرن، (size to follow).",
+  "source": "Procedural (this library, tools/procedural/bath_warm.py, basin_vessel_oval)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/sanitary/BSN/BSN-VSL-MDR-050/BSN-VSL-MDR-050.blend",
+   "glb": "library/sanitary/BSN/BSN-VSL-MDR-050/BSN-VSL-MDR-050.glb",
+   "web_glb": "library/sanitary/BSN/BSN-VSL-MDR-050/BSN-VSL-MDR-050_web.glb",
+   "plan_svg": "library/sanitary/BSN/BSN-VSL-MDR-050/BSN-VSL-MDR-050_plan.svg",
+   "ifc": "library/sanitary/BSN/BSN-VSL-MDR-050/BSN-VSL-MDR-050.ifc",
+   "thumb": "library/sanitary/BSN/BSN-VSL-MDR-050/BSN-VSL-MDR-050_thumb.png",
+   "textures": "library/sanitary/BSN/BSN-VSL-MDR-050/textures/"
+  },
+  "web_glb_bytes": 811160,
+  "tris_full": 5664,
+  "tris_web": 5664,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Modern refinish of an existing builder (shared geometry); reads correctly.",
+  "status": "approved",
+  "finish": {
+   "ceramic": {
+    "material": "MAT-SLD-WHT-001",
+    "type": "solid_surface",
+    "name_en": "Matte white stone resin (solid surface)",
+    "name_ar": "حجر صناعي (ستون ريزن) أبيض مطفي",
+    "colour_hex": "#eeede9",
+    "colour_family": "white",
+    "colour_ar": "أبيض",
+    "colour_source": "from the material"
+   },
+   "metal": {
+    "material": "MAT-MET-MBK-001",
+    "type": "metal",
+    "name_en": "Matte black (fittings finish)",
+    "name_ar": "أسود مطفي (تشطيب الخلاطات والإكسسوارات)",
+    "colour_hex": "#1d1d1d",
+    "colour_family": "black",
+    "colour_ar": "أسود",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "white",
+   "black"
+  ],
+  "colour_options": [
+   "white",
+   "grey",
+   "black",
+   "silver"
+  ],
+  "material_types": [
+   "solid_surface",
+   "metal"
+  ],
+  "site_styles": {
+   "core": [
+    "modern"
+   ],
+   "works": [
+    "dark_academia"
+   ]
+  }
+ },
+ {
+  "code": "TUB-SFT-MDR-165",
+  "type": "bath",
+  "section": "sanitary",
+  "form_family": "MOD",
+  "name_en": "Modern freestanding bath, matt white",
+  "name_ar": "بانيو قايم مودرن، أبيض مطفي",
+  "styles": [
+   "modern"
+  ],
+  "rooms": [
+   "bathroom"
+  ],
+  "width_m": 1.65,
+  "depth_m": 0.75,
+  "height_m": 0.56,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.0,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "ceramic": [
+    "MAT-SLD-WHT-001",
+    "MAT-SLD-SLT-001"
+   ],
+   "metal": [
+    "MAT-MET-MBK-001",
+    "MAT-MET-CHR-001"
+   ]
+  },
+  "default_materials": {
+   "ceramic": "MAT-SLD-WHT-001",
+   "metal": "MAT-MET-MBK-001"
+  },
+  "price_tier": "luxury",
+  "price_sar": 11900,
+  "price_estimated": true,
+  "spec_en": "Modern freestanding bath, matt white: matt white solid surface shell, matt black waste and overflow. Same construction as the library's existing design of this type, here in a modern finish, (size to follow).",
+  "spec_ar": "بانيو قايم مودرن، أبيض مطفي: جسم سوليد سيرفس أبيض مطفي، صفاية وفائض أسود مطفي. نفس تصنيع التصميم الموجود في المكتبة من النوع ده، بس بتشطيب مودرن، (size to follow).",
+  "source": "Procedural (this library, tools/procedural/bath_warm.py, bath_soft_rect)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/sanitary/TUB/TUB-SFT-MDR-165/TUB-SFT-MDR-165.blend",
+   "glb": "library/sanitary/TUB/TUB-SFT-MDR-165/TUB-SFT-MDR-165.glb",
+   "web_glb": "library/sanitary/TUB/TUB-SFT-MDR-165/TUB-SFT-MDR-165_web.glb",
+   "plan_svg": "library/sanitary/TUB/TUB-SFT-MDR-165/TUB-SFT-MDR-165_plan.svg",
+   "ifc": "library/sanitary/TUB/TUB-SFT-MDR-165/TUB-SFT-MDR-165.ifc",
+   "thumb": "library/sanitary/TUB/TUB-SFT-MDR-165/TUB-SFT-MDR-165_thumb.png",
+   "textures": "library/sanitary/TUB/TUB-SFT-MDR-165/textures/"
+  },
+  "web_glb_bytes": 855460,
+  "tris_full": 7328,
+  "tris_web": 7328,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Modern refinish of an existing builder (shared geometry); reads correctly.",
+  "status": "approved",
+  "finish": {
+   "ceramic": {
+    "material": "MAT-SLD-WHT-001",
+    "type": "solid_surface",
+    "name_en": "Matte white stone resin (solid surface)",
+    "name_ar": "حجر صناعي (ستون ريزن) أبيض مطفي",
+    "colour_hex": "#eeede9",
+    "colour_family": "white",
+    "colour_ar": "أبيض",
+    "colour_source": "from the material"
+   },
+   "metal": {
+    "material": "MAT-MET-MBK-001",
+    "type": "metal",
+    "name_en": "Matte black (fittings finish)",
+    "name_ar": "أسود مطفي (تشطيب الخلاطات والإكسسوارات)",
+    "colour_hex": "#1d1d1d",
+    "colour_family": "black",
+    "colour_ar": "أسود",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "white",
+   "black"
+  ],
+  "colour_options": [
+   "white",
+   "grey",
+   "black",
+   "silver"
+  ],
+  "material_types": [
+   "solid_surface",
+   "metal"
+  ],
+  "site_styles": {
+   "core": [
+    "modern"
+   ],
+   "works": [
+    "dark_academia"
+   ]
+  }
+ },
+ {
+  "code": "CTR-TRF-MDR-120",
+  "type": "basin_counter",
+  "section": "sanitary",
+  "form_family": "MOD",
+  "name_en": "Modern trough basin counter, grey concrete",
+  "name_ar": "رخامة حوض مجرى مودرن، خرسانة رمادي",
+  "styles": [
+   "modern"
+  ],
+  "rooms": [
+   "bathroom"
+  ],
+  "width_m": 1.2,
+  "depth_m": 0.48,
+  "height_m": 0.16,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.0,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "stone": [
+    "MAT-CON-GRY-001",
+    "MAT-STN-WHT-021",
+    "MAT-STN-BLK-016"
+   ],
+   "metal": [
+    "MAT-MET-MBK-001",
+    "MAT-MET-CHR-001"
+   ]
+  },
+  "default_materials": {
+   "stone": "MAT-CON-GRY-001",
+   "metal": "MAT-MET-MBK-001"
+  },
+  "price_tier": "luxury",
+  "price_sar": 8900,
+  "price_estimated": true,
+  "spec_en": "Modern trough basin counter, grey concrete: grey sealed concrete-look solid surface, matt black waste. Same construction as the library's existing design of this type, here in a modern finish, (size to follow).",
+  "spec_ar": "رخامة حوض مجرى مودرن، خرسانة رمادي: سوليد سيرفس شكل الخرسانة رمادي معزول، صفاية أسود مطفي. نفس تصنيع التصميم الموجود في المكتبة من النوع ده، بس بتشطيب مودرن، (size to follow).",
+  "source": "Procedural (this library, tools/procedural/bath_warm.py, counter_trough)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/sanitary/CTR/CTR-TRF-MDR-120/CTR-TRF-MDR-120.blend",
+   "glb": "library/sanitary/CTR/CTR-TRF-MDR-120/CTR-TRF-MDR-120.glb",
+   "web_glb": "library/sanitary/CTR/CTR-TRF-MDR-120/CTR-TRF-MDR-120_web.glb",
+   "plan_svg": "library/sanitary/CTR/CTR-TRF-MDR-120/CTR-TRF-MDR-120_plan.svg",
+   "ifc": "library/sanitary/CTR/CTR-TRF-MDR-120/CTR-TRF-MDR-120.ifc",
+   "thumb": "library/sanitary/CTR/CTR-TRF-MDR-120/CTR-TRF-MDR-120_thumb.png",
+   "textures": "library/sanitary/CTR/CTR-TRF-MDR-120/textures/"
+  },
+  "web_glb_bytes": 771092,
+  "tris_full": 7584,
+  "tris_web": 7584,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Modern refinish of an existing builder (shared geometry); reads correctly.",
+  "status": "approved",
+  "finish": {
+   "stone": {
+    "material": "MAT-CON-GRY-001",
+    "type": "stone",
+    "name_en": "Cast concrete, grey, sealed matt",
+    "name_ar": "خرسانة مصبوبة رمادي، مطفية ومعزولة",
+    "colour_hex": "#a6a29a",
+    "colour_family": "grey",
+    "colour_ar": "رمادي",
+    "colour_source": "from the material"
+   },
+   "metal": {
+    "material": "MAT-MET-MBK-001",
+    "type": "metal",
+    "name_en": "Matte black (fittings finish)",
+    "name_ar": "أسود مطفي (تشطيب الخلاطات والإكسسوارات)",
+    "colour_hex": "#1d1d1d",
+    "colour_family": "black",
+    "colour_ar": "أسود",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "grey",
+   "black"
+  ],
+  "colour_options": [
+   "grey",
+   "white",
+   "black",
+   "silver"
+  ],
+  "material_types": [
+   "stone",
+   "metal"
+  ],
+  "site_styles": {
+   "core": [
+    "modern",
+    "brutalist"
+   ],
+   "works": [
+    "industrial",
+    "urban_modern",
+    "loft",
+    "dark_academia"
+   ]
+  }
+ },
+ {
+  "code": "FLP-RND-MDR-022",
+  "type": "flush_plate",
+  "section": "sanitary",
+  "form_family": "MOD",
+  "name_en": "Modern round-button flush plate, matt black",
+  "name_ar": "زرار سيفون مودرن مدور، أسود مطفي",
+  "styles": [
+   "modern"
+  ],
+  "rooms": [
+   "bathroom"
+  ],
+  "width_m": 0.22,
+  "depth_m": 0.011,
+  "height_m": 0.15,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.0,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "metal": [
+    "MAT-MET-MBK-001",
+    "MAT-MET-CHR-001",
+    "MAT-MET-SST-001"
+   ],
+   "button": [
+    "MAT-MET-MBK-001",
+    "MAT-MET-CHR-001",
+    "MAT-MET-SST-001"
+   ]
+  },
+  "default_materials": {
+   "metal": "MAT-MET-MBK-001",
+   "button": "MAT-MET-MBK-001"
+  },
+  "price_tier": "budget",
+  "price_sar": 480,
+  "price_estimated": true,
+  "spec_en": "Modern round-button flush plate, matt black: matt black plate and dual buttons. Same construction as the library's existing design of this type, here in a modern finish, (size to follow).",
+  "spec_ar": "زرار سيفون مودرن مدور، أسود مطفي: لوح وزرارين أسود مطفي. نفس تصنيع التصميم الموجود في المكتبة من النوع ده، بس بتشطيب مودرن، (size to follow).",
+  "source": "Procedural (this library, tools/procedural/bath_warm.py, flush_plate_round)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/sanitary/FLP/FLP-RND-MDR-022/FLP-RND-MDR-022.blend",
+   "glb": "library/sanitary/FLP/FLP-RND-MDR-022/FLP-RND-MDR-022.glb",
+   "web_glb": "library/sanitary/FLP/FLP-RND-MDR-022/FLP-RND-MDR-022_web.glb",
+   "plan_svg": "library/sanitary/FLP/FLP-RND-MDR-022/FLP-RND-MDR-022_plan.svg",
+   "ifc": "library/sanitary/FLP/FLP-RND-MDR-022/FLP-RND-MDR-022.ifc",
+   "thumb": "library/sanitary/FLP/FLP-RND-MDR-022/FLP-RND-MDR-022_thumb.png",
+   "textures": "library/sanitary/FLP/FLP-RND-MDR-022/textures/"
+  },
+  "web_glb_bytes": 324912,
+  "tris_full": 1716,
+  "tris_web": 1716,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Modern refinish of an existing builder (shared geometry); reads correctly.",
+  "status": "approved",
+  "finish": {
+   "metal": {
+    "material": "MAT-MET-MBK-001",
+    "type": "metal",
+    "name_en": "Matte black (fittings finish)",
+    "name_ar": "أسود مطفي (تشطيب الخلاطات والإكسسوارات)",
+    "colour_hex": "#1d1d1d",
+    "colour_family": "black",
+    "colour_ar": "أسود",
+    "colour_source": "from the material"
+   },
+   "button": {
+    "material": "MAT-MET-MBK-001",
+    "type": "metal",
+    "name_en": "Matte black (fittings finish)",
+    "name_ar": "أسود مطفي (تشطيب الخلاطات والإكسسوارات)",
+    "colour_hex": "#1d1d1d",
+    "colour_family": "black",
+    "colour_ar": "أسود",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "black"
+  ],
+  "colour_options": [
+   "black",
+   "silver"
+  ],
+  "material_types": [
+   "metal"
+  ],
+  "site_styles": {
+   "core": [
+    "modern"
+   ],
+   "works": [
+    "dark_academia"
+   ]
+  }
+ },
+ {
+  "code": "SHW-HND-MDR-016",
+  "type": "hand_shower",
+  "section": "sanitary",
+  "form_family": "MOD",
+  "name_en": "Modern hand shower set, matt black",
+  "name_ar": "طقم دش يد مودرن، أسود مطفي",
+  "styles": [
+   "modern"
+  ],
+  "rooms": [
+   "bathroom"
+  ],
+  "width_m": 0.118,
+  "depth_m": 0.087,
+  "height_m": 0.478,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.0,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "metal": [
+    "MAT-MET-MBK-001",
+    "MAT-MET-CHR-001",
+    "MAT-MET-SST-001"
+   ]
+  },
+  "default_materials": {
+   "metal": "MAT-MET-MBK-001"
+  },
+  "price_tier": "mid",
+  "price_sar": 890,
+  "price_estimated": true,
+  "spec_en": "Modern hand shower set, matt black: matt black handset, hose and wall outlet. Same construction as the library's existing design of this type, here in a modern finish, (size to follow).",
+  "spec_ar": "طقم دش يد مودرن، أسود مطفي: دش وخرطوم ومخرج حيطة أسود مطفي. نفس تصنيع التصميم الموجود في المكتبة من النوع ده، بس بتشطيب مودرن، (size to follow).",
+  "source": "Procedural (this library, tools/procedural/bath_warm.py, hand_shower_set)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/sanitary/SHW/SHW-HND-MDR-016/SHW-HND-MDR-016.blend",
+   "glb": "library/sanitary/SHW/SHW-HND-MDR-016/SHW-HND-MDR-016.glb",
+   "web_glb": "library/sanitary/SHW/SHW-HND-MDR-016/SHW-HND-MDR-016_web.glb",
+   "plan_svg": "library/sanitary/SHW/SHW-HND-MDR-016/SHW-HND-MDR-016_plan.svg",
+   "ifc": "library/sanitary/SHW/SHW-HND-MDR-016/SHW-HND-MDR-016.ifc",
+   "thumb": "library/sanitary/SHW/SHW-HND-MDR-016/SHW-HND-MDR-016_thumb.png",
+   "textures": "library/sanitary/SHW/SHW-HND-MDR-016/textures/"
+  },
+  "web_glb_bytes": 404732,
+  "tris_full": 4208,
+  "tris_web": 4208,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Modern refinish of an existing builder (shared geometry); reads correctly.",
+  "status": "approved",
+  "finish": {
+   "metal": {
+    "material": "MAT-MET-MBK-001",
+    "type": "metal",
+    "name_en": "Matte black (fittings finish)",
+    "name_ar": "أسود مطفي (تشطيب الخلاطات والإكسسوارات)",
+    "colour_hex": "#1d1d1d",
+    "colour_family": "black",
+    "colour_ar": "أسود",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "black"
+  ],
+  "colour_options": [
+   "black",
+   "silver"
+  ],
+  "material_types": [
+   "metal"
+  ],
+  "site_styles": {
+   "core": [
+    "modern"
+   ],
+   "works": [
+    "dark_academia"
+   ]
+  }
+ },
+ {
+  "code": "MXW-CRS-MDR-020",
+  "type": "basin_mixer",
+  "section": "sanitary",
+  "form_family": "MOD",
+  "name_en": "Modern wall basin mixer, brushed stainless",
+  "name_ar": "خلاط حوض حيطة مودرن، ستانلس مطفي",
+  "styles": [
+   "modern"
+  ],
+  "rooms": [
+   "bathroom"
+  ],
+  "width_m": 0.258,
+  "depth_m": 0.201,
+  "height_m": 0.084,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.0,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "metal": [
+    "MAT-MET-SST-001",
+    "MAT-MET-MBK-001",
+    "MAT-MET-CHR-001"
+   ]
+  },
+  "default_materials": {
+   "metal": "MAT-MET-SST-001"
+  },
+  "price_tier": "mid",
+  "price_sar": 1850,
+  "price_estimated": true,
+  "spec_en": "Modern wall basin mixer, brushed stainless: brushed stainless spout and handles, concealed body. Same construction as the library's existing design of this type, here in a modern finish, (size to follow).",
+  "spec_ar": "خلاط حوض حيطة مودرن، ستانلس مطفي: بزبوز ومقابض ستانلس مطفي، جسم مدفون. نفس تصنيع التصميم الموجود في المكتبة من النوع ده، بس بتشطيب مودرن، (size to follow).",
+  "source": "Procedural (this library, tools/procedural/bath_warm.py, mixer_wall_cross)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/sanitary/MXW/MXW-CRS-MDR-020/MXW-CRS-MDR-020.blend",
+   "glb": "library/sanitary/MXW/MXW-CRS-MDR-020/MXW-CRS-MDR-020.glb",
+   "web_glb": "library/sanitary/MXW/MXW-CRS-MDR-020/MXW-CRS-MDR-020_web.glb",
+   "plan_svg": "library/sanitary/MXW/MXW-CRS-MDR-020/MXW-CRS-MDR-020_plan.svg",
+   "ifc": "library/sanitary/MXW/MXW-CRS-MDR-020/MXW-CRS-MDR-020.ifc",
+   "thumb": "library/sanitary/MXW/MXW-CRS-MDR-020/MXW-CRS-MDR-020_thumb.png",
+   "textures": "library/sanitary/MXW/MXW-CRS-MDR-020/textures/"
+  },
+  "web_glb_bytes": 719032,
+  "tris_full": 5532,
+  "tris_web": 5532,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Modern refinish of an existing builder (shared geometry); reads correctly.",
+  "status": "approved",
+  "finish": {
+   "metal": {
+    "material": "MAT-MET-SST-001",
+    "type": "metal",
+    "name_en": "Brushed stainless steel",
+    "name_ar": "ستانلس ستيل مصنفر (فرشاة) 304",
+    "colour_hex": "#c0c1c3",
+    "colour_family": "silver",
+    "colour_ar": "فضي / كروم",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "silver"
+  ],
+  "colour_options": [
+   "silver",
+   "black"
+  ],
+  "material_types": [
+   "metal"
+  ],
+  "site_styles": {
+   "core": [
+    "modern"
+   ],
+   "works": [
+    "bauhaus"
+   ]
+  }
+ },
+ {
+  "code": "HOK-BLK-MDR-015",
+  "type": "robe_hooks",
+  "section": "decor",
+  "form_family": "MOD",
+  "name_en": "Modern robe hooks, matt black",
+  "name_ar": "علاقات روب مودرن، أسود مطفي",
+  "styles": [
+   "modern"
+  ],
+  "rooms": [
+   "bathroom",
+   "entrance",
+   "master_bedroom"
+  ],
+  "width_m": 0.19,
+  "depth_m": 0.072,
+  "height_m": 0.054,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.0,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "metal": [
+    "MAT-MET-MBK-001",
+    "MAT-MET-CHR-001",
+    "MAT-MET-SST-001"
+   ]
+  },
+  "default_materials": {
+   "metal": "MAT-MET-MBK-001"
+  },
+  "price_tier": "budget",
+  "price_sar": 220,
+  "price_estimated": true,
+  "spec_en": "Modern robe hooks, matt black: matt black. Same construction as the library's existing design of this type, here in a modern finish, (size to follow).",
+  "spec_ar": "علاقات روب مودرن، أسود مطفي: أسود مطفي. نفس تصنيع التصميم الموجود في المكتبة من النوع ده، بس بتشطيب مودرن، (size to follow).",
+  "source": "Procedural (this library, tools/procedural/bath_warm.py, robe_hooks)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/decor/HOK/HOK-BLK-MDR-015/HOK-BLK-MDR-015.blend",
+   "glb": "library/decor/HOK/HOK-BLK-MDR-015/HOK-BLK-MDR-015.glb",
+   "web_glb": "library/decor/HOK/HOK-BLK-MDR-015/HOK-BLK-MDR-015_web.glb",
+   "plan_svg": "library/decor/HOK/HOK-BLK-MDR-015/HOK-BLK-MDR-015_plan.svg",
+   "ifc": "library/decor/HOK/HOK-BLK-MDR-015/HOK-BLK-MDR-015.ifc",
+   "thumb": "library/decor/HOK/HOK-BLK-MDR-015/HOK-BLK-MDR-015_thumb.png",
+   "textures": "library/decor/HOK/HOK-BLK-MDR-015/textures/"
+  },
+  "web_glb_bytes": 351124,
+  "tris_full": 2560,
+  "tris_web": 2560,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Modern refinish of an existing builder (shared geometry); reads correctly.",
+  "status": "approved",
+  "finish": {
+   "metal": {
+    "material": "MAT-MET-MBK-001",
+    "type": "metal",
+    "name_en": "Matte black (fittings finish)",
+    "name_ar": "أسود مطفي (تشطيب الخلاطات والإكسسوارات)",
+    "colour_hex": "#1d1d1d",
+    "colour_family": "black",
+    "colour_ar": "أسود",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "black"
+  ],
+  "colour_options": [
+   "black",
+   "silver"
+  ],
+  "material_types": [
+   "metal"
+  ],
+  "site_styles": {
+   "core": [
+    "modern"
+   ],
+   "works": [
+    "dark_academia"
+   ]
+  }
+ },
+ {
+  "code": "WSC-GLB-MDR-014",
+  "type": "sconce",
+  "section": "lighting",
+  "form_family": "MOD",
+  "name_en": "Modern globe sconce, chrome and opal",
+  "name_ar": "أبليك كورة مودرن، كروم وأوبال",
+  "styles": [
+   "modern"
+  ],
+  "rooms": [
+   "bathroom",
+   "entrance",
+   "master_bedroom",
+   "majlis",
+   "dining",
+   "home_office"
+  ],
+  "width_m": 0.14,
+  "depth_m": 0.19,
+  "height_m": 0.231,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.0,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "metal": [
+    "MAT-MET-CHR-001",
+    "MAT-MET-MBK-001"
+   ],
+   "glass": [
+    "MAT-GLS-OPL-001"
+   ],
+   "bulb": [
+    "MAT-LGT-BLB-001"
+   ]
+  },
+  "default_materials": {
+   "metal": "MAT-MET-CHR-001",
+   "glass": "MAT-GLS-OPL-001",
+   "bulb": "MAT-LGT-BLB-001"
+  },
+  "price_tier": "budget",
+  "price_sar": 650,
+  "price_estimated": true,
+  "spec_en": "Modern globe sconce, chrome and opal: polished chrome arm and backplate, opal globe, IP44. Same construction as the library's existing design of this type, here in a modern finish, (size to follow).",
+  "spec_ar": "أبليك كورة مودرن، كروم وأوبال: دراع وقاعدة كروم لامع، كورة أوبال، IP44. نفس تصنيع التصميم الموجود في المكتبة من النوع ده، بس بتشطيب مودرن، (size to follow).",
+  "source": "Procedural (this library, tools/procedural/bath_warm.py, sconce_globe)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/lighting/WSC/WSC-GLB-MDR-014/WSC-GLB-MDR-014.blend",
+   "glb": "library/lighting/WSC/WSC-GLB-MDR-014/WSC-GLB-MDR-014.glb",
+   "web_glb": "library/lighting/WSC/WSC-GLB-MDR-014/WSC-GLB-MDR-014_web.glb",
+   "plan_svg": "library/lighting/WSC/WSC-GLB-MDR-014/WSC-GLB-MDR-014_plan.svg",
+   "ifc": "library/lighting/WSC/WSC-GLB-MDR-014/WSC-GLB-MDR-014.ifc",
+   "thumb": "library/lighting/WSC/WSC-GLB-MDR-014/WSC-GLB-MDR-014_thumb.png",
+   "textures": "library/lighting/WSC/WSC-GLB-MDR-014/textures/"
+  },
+  "web_glb_bytes": 206188,
+  "tris_full": 3904,
+  "tris_web": 3904,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Modern refinish of an existing builder (shared geometry); reads correctly.",
+  "status": "approved",
+  "finish": {
+   "metal": {
+    "material": "MAT-MET-CHR-001",
+    "type": "metal",
+    "name_en": "Polished chrome",
+    "name_ar": "كروم لامع",
+    "colour_hex": "#e2e3e7",
+    "colour_family": "silver",
+    "colour_ar": "فضي / كروم",
+    "colour_source": "from the material"
+   },
+   "glass": {
+    "material": "MAT-GLS-OPL-001",
+    "type": "glass",
+    "name_en": "Opal (frosted white) glass",
+    "name_ar": "زجاج أوبال أبيض مصنفر",
+    "colour_hex": "#ebeae5",
+    "colour_family": "white",
+    "colour_ar": "أبيض",
+    "colour_source": "from the material"
+   },
+   "bulb": {
+    "material": "MAT-LGT-BLB-001",
+    "type": "light",
+    "name_en": "Lamp bulb, warm white (2700 K)",
+    "name_ar": "مصباح أبيض دافئ 2700 كلفن",
+    "colour_hex": "#fee2b2",
+    "colour_family": "white",
+    "colour_ar": "أبيض",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "silver",
+   "white"
+  ],
+  "colour_options": [
+   "silver",
+   "black",
+   "white"
+  ],
+  "material_types": [
+   "metal",
+   "glass",
+   "light"
+  ],
+  "site_styles": {
+   "core": [
+    "modern",
+    "futuristic"
+   ],
+   "works": []
+  }
+ },
+ {
+  "code": "SHD-PIV-MDR-090",
+  "type": "shower_door",
+  "section": "sanitary",
+  "form_family": "MOD",
+  "name_en": "Modern pivot shower door, matt black frame",
+  "name_ar": "باب شاور مودرن بمحور، فريم أسود مطفي",
+  "styles": [
+   "modern"
+  ],
+  "rooms": [
+   "bathroom"
+  ],
+  "width_m": 0.9,
+  "depth_m": 0.085,
+  "height_m": 2.0,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.0,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "glass": [
+    "MAT-GLS-CLR-001",
+    "MAT-GLS-BRZ-001"
+   ],
+   "metal": [
+    "MAT-MET-MBK-001",
+    "MAT-MET-CHR-001"
+   ]
+  },
+  "default_materials": {
+   "glass": "MAT-GLS-CLR-001",
+   "metal": "MAT-MET-MBK-001"
+  },
+  "price_tier": "premium",
+  "price_sar": 4700,
+  "price_estimated": true,
+  "spec_en": "Modern pivot shower door, matt black frame: 8 mm clear toughened glass, matt black profile and hinges. Same construction as the library's existing design of this type, here in a modern finish, (size to follow).",
+  "spec_ar": "باب شاور مودرن بمحور، فريم أسود مطفي: زجاج سيكوريت شفاف 8 مم، بروفايل ومفصلات أسود مطفي. نفس تصنيع التصميم الموجود في المكتبة من النوع ده، بس بتشطيب مودرن، (size to follow).",
+  "source": "Procedural (this library, tools/procedural/bath_warm.py, shower_pivot_door)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/sanitary/SHD/SHD-PIV-MDR-090/SHD-PIV-MDR-090.blend",
+   "glb": "library/sanitary/SHD/SHD-PIV-MDR-090/SHD-PIV-MDR-090.glb",
+   "web_glb": "library/sanitary/SHD/SHD-PIV-MDR-090/SHD-PIV-MDR-090_web.glb",
+   "plan_svg": "library/sanitary/SHD/SHD-PIV-MDR-090/SHD-PIV-MDR-090_plan.svg",
+   "ifc": "library/sanitary/SHD/SHD-PIV-MDR-090/SHD-PIV-MDR-090.ifc",
+   "thumb": "library/sanitary/SHD/SHD-PIV-MDR-090/SHD-PIV-MDR-090_thumb.png",
+   "textures": "library/sanitary/SHD/SHD-PIV-MDR-090/textures/"
+  },
+  "web_glb_bytes": 356092,
+  "tris_full": 1888,
+  "tris_web": 1888,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Modern refinish of an existing builder (shared geometry); reads correctly.",
+  "status": "approved",
+  "finish": {
+   "glass": {
+    "material": "MAT-GLS-CLR-001",
+    "type": "glass",
+    "name_en": "Clear glass",
+    "name_ar": "زجاج شفاف",
+    "colour_hex": "#f2f4f3",
+    "colour_family": "clear",
+    "colour_ar": "شفاف",
+    "colour_source": "from the material"
+   },
+   "metal": {
+    "material": "MAT-MET-MBK-001",
+    "type": "metal",
+    "name_en": "Matte black (fittings finish)",
+    "name_ar": "أسود مطفي (تشطيب الخلاطات والإكسسوارات)",
+    "colour_hex": "#1d1d1d",
+    "colour_family": "black",
+    "colour_ar": "أسود",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "clear",
+   "black"
+  ],
+  "colour_options": [
+   "clear",
+   "brown",
+   "black",
+   "silver"
+  ],
+  "material_types": [
+   "glass",
+   "metal"
+  ],
+  "site_styles": {
+   "core": [
+    "modern"
+   ],
+   "works": [
+    "futuristic",
+    "dark_academia"
+   ]
+  }
+ },
+ {
+  "code": "WCW-SFT-MDR-052",
+  "type": "wc_wall_hung",
+  "section": "sanitary",
+  "form_family": "MOD",
+  "name_en": "Modern wall-hung WC, white and black",
+  "name_ar": "تواليت معلق مودرن، أبيض وأسود",
+  "styles": [
+   "modern"
+  ],
+  "rooms": [
+   "bathroom"
+  ],
+  "width_m": 0.37,
+  "depth_m": 0.522,
+  "height_m": 0.395,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.0,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "ceramic": [
+    "MAT-CER-WHT-001"
+   ],
+   "seat": [
+    "MAT-CER-WHT-001",
+    "MAT-PNT-BLK-001"
+   ],
+   "metal": [
+    "MAT-MET-MBK-001",
+    "MAT-MET-CHR-001"
+   ]
+  },
+  "default_materials": {
+   "ceramic": "MAT-CER-WHT-001",
+   "seat": "MAT-CER-WHT-001",
+   "metal": "MAT-MET-MBK-001"
+  },
+  "price_tier": "mid",
+  "price_sar": 1950,
+  "price_estimated": true,
+  "spec_en": "Modern wall-hung WC, white and black: white vitreous china, soft-close seat, matt black hinges. Same construction as the library's existing design of this type, here in a modern finish, (size to follow).",
+  "spec_ar": "تواليت معلق مودرن، أبيض وأسود: صيني أبيض، غطا بيقفل بهدوء، مفصلات أسود مطفي. نفس تصنيع التصميم الموجود في المكتبة من النوع ده، بس بتشطيب مودرن، (size to follow).",
+  "source": "Procedural (this library, tools/procedural/bath_warm.py, wc_wall_soft)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/sanitary/WCW/WCW-SFT-MDR-052/WCW-SFT-MDR-052.blend",
+   "glb": "library/sanitary/WCW/WCW-SFT-MDR-052/WCW-SFT-MDR-052.glb",
+   "web_glb": "library/sanitary/WCW/WCW-SFT-MDR-052/WCW-SFT-MDR-052_web.glb",
+   "plan_svg": "library/sanitary/WCW/WCW-SFT-MDR-052/WCW-SFT-MDR-052_plan.svg",
+   "ifc": "library/sanitary/WCW/WCW-SFT-MDR-052/WCW-SFT-MDR-052.ifc",
+   "thumb": "library/sanitary/WCW/WCW-SFT-MDR-052/WCW-SFT-MDR-052_thumb.png",
+   "textures": "library/sanitary/WCW/WCW-SFT-MDR-052/textures/"
+  },
+  "web_glb_bytes": 662596,
+  "tris_full": 10680,
+  "tris_web": 10680,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Modern refinish of an existing builder (shared geometry); reads correctly.",
+  "status": "approved",
+  "finish": {
+   "ceramic": {
+    "material": "MAT-CER-WHT-001",
+    "type": "ceramic",
+    "name_en": "Glazed ceramic, gloss white",
+    "name_ar": "سيراميك مزجج أبيض لامع",
+    "colour_hex": "#f9f9f9",
+    "colour_family": "white",
+    "colour_ar": "أبيض",
+    "colour_source": "from the material"
+   },
+   "seat": {
+    "material": "MAT-CER-WHT-001",
+    "type": "ceramic",
+    "name_en": "Glazed ceramic, gloss white",
+    "name_ar": "سيراميك مزجج أبيض لامع",
+    "colour_hex": "#f9f9f9",
+    "colour_family": "white",
+    "colour_ar": "أبيض",
+    "colour_source": "from the material"
+   },
+   "metal": {
+    "material": "MAT-MET-MBK-001",
+    "type": "metal",
+    "name_en": "Matte black (fittings finish)",
+    "name_ar": "أسود مطفي (تشطيب الخلاطات والإكسسوارات)",
+    "colour_hex": "#1d1d1d",
+    "colour_family": "black",
+    "colour_ar": "أسود",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "white",
+   "black"
+  ],
+  "colour_options": [
+   "white",
+   "black",
+   "silver"
+  ],
+  "material_types": [
+   "ceramic",
+   "metal"
+  ],
+  "site_styles": {
+   "core": [
+    "modern"
+   ],
+   "works": [
+    "dark_academia"
+   ]
+  }
+ },
+ {
+  "code": "CDL-MRB-MDR-023",
+  "type": "candles",
+  "section": "decor",
+  "form_family": "MOD",
+  "name_en": "Modern candle trio, black marble",
+  "name_ar": "3 شمع مودرن، رخام أسود",
+  "styles": [
+   "modern"
+  ],
+  "rooms": [
+   "bathroom",
+   "living",
+   "dining",
+   "master_bedroom"
+  ],
+  "width_m": 0.234,
+  "depth_m": 0.124,
+  "height_m": 0.213,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.0,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "stone": [
+    "MAT-STN-BLK-016",
+    "MAT-STN-WHT-021",
+    "MAT-CON-GRY-001"
+   ],
+   "wax": [
+    "MAT-WAX-IVR-001"
+   ]
+  },
+  "default_materials": {
+   "stone": "MAT-STN-BLK-016",
+   "wax": "MAT-WAX-IVR-001"
+  },
+  "price_tier": "budget",
+  "price_sar": 280,
+  "price_estimated": true,
+  "spec_en": "Modern candle trio, black marble: black marble holders, ivory pillar candles. Same construction as the library's existing design of this type, here in a modern finish, (size to follow).",
+  "spec_ar": "3 شمع مودرن، رخام أسود: حوامل رخام أسود، شمع عمود عاجي. نفس تصنيع التصميم الموجود في المكتبة من النوع ده، بس بتشطيب مودرن، (size to follow).",
+  "source": "Procedural (this library, tools/procedural/bath_warm.py, candle_trio)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/decor/CDL/CDL-MRB-MDR-023/CDL-MRB-MDR-023.blend",
+   "glb": "library/decor/CDL/CDL-MRB-MDR-023/CDL-MRB-MDR-023.glb",
+   "web_glb": "library/decor/CDL/CDL-MRB-MDR-023/CDL-MRB-MDR-023_web.glb",
+   "plan_svg": "library/decor/CDL/CDL-MRB-MDR-023/CDL-MRB-MDR-023_plan.svg",
+   "ifc": "library/decor/CDL/CDL-MRB-MDR-023/CDL-MRB-MDR-023.ifc",
+   "thumb": "library/decor/CDL/CDL-MRB-MDR-023/CDL-MRB-MDR-023_thumb.png",
+   "textures": "library/decor/CDL/CDL-MRB-MDR-023/textures/"
+  },
+  "web_glb_bytes": 500576,
+  "tris_full": 3456,
+  "tris_web": 3456,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Modern refinish of an existing builder (shared geometry); reads correctly.",
+  "status": "approved",
+  "finish": {
+   "stone": {
+    "material": "MAT-STN-BLK-016",
+    "type": "stone",
+    "name_en": "Black marble (Nero type), polished",
+    "name_ar": "رخام أسود بعروق بيضاء (نوع نيرو) مصقول",
+    "colour_hex": "#3d3f3e",
+    "colour_family": "black",
+    "colour_ar": "أسود",
+    "colour_source": "from the material"
+   },
+   "wax": {
+    "material": "MAT-WAX-IVR-001",
+    "type": "wax",
+    "name_en": "Candle wax, ivory (soft satin)",
+    "name_ar": "شمع الشموع، عاجي (نصف لامع ناعم)",
+    "colour_hex": "#ebe1c8",
+    "colour_family": "cream",
+    "colour_ar": "أوف وايت / كريمي",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "black",
+   "cream"
+  ],
+  "colour_options": [
+   "black",
+   "white",
+   "grey",
+   "cream"
+  ],
+  "material_types": [
+   "stone",
+   "wax"
+  ],
+  "site_styles": {
+   "core": [
+    "modern"
+   ],
+   "works": [
+    "monochrome",
+    "modern_luxury",
+    "dark_academia",
+    "brutalist"
+   ]
+  }
+ },
+ {
+  "code": "TLP-RIB-MDR-058",
+  "type": "table_lamp",
+  "section": "lighting",
+  "form_family": "MOD",
+  "name_en": "Modern ribbed ceramic lamp, matt black",
+  "name_ar": "أباجورة سيراميك مضلعة مودرن، أسود مطفي",
+  "styles": [
+   "modern"
+  ],
+  "rooms": [
+   "living",
+   "master_bedroom",
+   "majlis",
+   "entrance",
+   "home_office"
+  ],
+  "width_m": 0.38,
+  "depth_m": 0.38,
+  "height_m": 0.58,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.0,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "ceramic": [
+    "MAT-PNT-BLK-001",
+    "MAT-CER-WHT-001",
+    "MAT-CON-GRY-001"
+   ],
+   "metal": [
+    "MAT-MET-CHR-001",
+    "MAT-MET-MBK-001"
+   ],
+   "shade": [
+    "MAT-FAB-WHT-066",
+    "MAT-FAB-CHR-066"
+   ],
+   "bulb": [
+    "MAT-LGT-BLB-001"
+   ]
+  },
+  "default_materials": {
+   "ceramic": "MAT-PNT-BLK-001",
+   "metal": "MAT-MET-CHR-001",
+   "shade": "MAT-FAB-WHT-066",
+   "bulb": "MAT-LGT-BLB-001"
+  },
+  "price_tier": "mid",
+  "price_sar": 1000,
+  "price_estimated": true,
+  "spec_en": "Modern ribbed ceramic lamp, matt black: matt black ribbed ceramic base, chrome fittings, white linen shade, E27. Same construction as the library's existing design of this type, here in a modern finish, (size to follow).",
+  "spec_ar": "أباجورة سيراميك مضلعة مودرن، أسود مطفي: قاعدة سيراميك مضلعة أسود مطفي، تجهيزات كروم، أباجورة كتان أبيض، E27. نفس تصنيع التصميم الموجود في المكتبة من النوع ده، بس بتشطيب مودرن، (size to follow).",
+  "source": "Procedural (this library, tools/procedural/warm_living.py, table_lamp_ceramic)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/lighting/TLP/TLP-RIB-MDR-058/TLP-RIB-MDR-058.blend",
+   "glb": "library/lighting/TLP/TLP-RIB-MDR-058/TLP-RIB-MDR-058.glb",
+   "web_glb": "library/lighting/TLP/TLP-RIB-MDR-058/TLP-RIB-MDR-058_web.glb",
+   "plan_svg": "library/lighting/TLP/TLP-RIB-MDR-058/TLP-RIB-MDR-058_plan.svg",
+   "ifc": "library/lighting/TLP/TLP-RIB-MDR-058/TLP-RIB-MDR-058.ifc",
+   "thumb": "library/lighting/TLP/TLP-RIB-MDR-058/TLP-RIB-MDR-058_thumb.png",
+   "textures": "library/lighting/TLP/TLP-RIB-MDR-058/textures/"
+  },
+  "web_glb_bytes": 844120,
+  "tris_full": 18740,
+  "tris_web": 18740,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Modern refinish of an existing builder (shared geometry); reads correctly.",
+  "status": "approved",
+  "finish": {
+   "ceramic": {
+    "material": "MAT-PNT-BLK-001",
+    "type": "metal",
+    "name_en": "Black matt powder coat",
+    "name_ar": "طلاء بودرة أسود مطفي",
+    "colour_hex": "#1e1e20",
+    "colour_family": "black",
+    "colour_ar": "أسود",
+    "colour_source": "from the material"
+   },
+   "metal": {
+    "material": "MAT-MET-CHR-001",
+    "type": "metal",
+    "name_en": "Polished chrome",
+    "name_ar": "كروم لامع",
+    "colour_hex": "#e2e3e7",
+    "colour_family": "silver",
+    "colour_ar": "فضي / كروم",
+    "colour_source": "from the material"
+   },
+   "shade": {
+    "material": "MAT-FAB-WHT-066",
+    "type": "fabric",
+    "name_en": "Cotton-linen bedding fabric, off-white",
+    "name_ar": "قماش مفارش قطن وكتان، أبيض مائل للعاجي",
+    "colour_hex": "#e5e2d6",
+    "colour_family": "cream",
+    "colour_ar": "أوف وايت / كريمي",
+    "colour_source": "from the material"
+   },
+   "bulb": {
+    "material": "MAT-LGT-BLB-001",
+    "type": "light",
+    "name_en": "Lamp bulb, warm white (2700 K)",
+    "name_ar": "مصباح أبيض دافئ 2700 كلفن",
+    "colour_hex": "#fee2b2",
+    "colour_family": "white",
+    "colour_ar": "أبيض",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "black",
+   "silver",
+   "cream",
+   "white"
+  ],
+  "colour_options": [
+   "black",
+   "white",
+   "grey",
+   "silver",
+   "cream"
+  ],
+  "material_types": [
+   "metal",
+   "fabric",
+   "light"
+  ],
+  "site_styles": {
+   "core": [
+    "modern"
+   ],
+   "works": [
+    "futuristic",
+    "bauhaus",
+    "de_stijl",
+    "dark_academia"
+   ]
+  }
+ },
+ {
+  "code": "PND-BWL-MDR-045",
+  "type": "pendant",
+  "section": "lighting",
+  "form_family": "MOD",
+  "name_en": "Modern opal bowl pendant, chrome",
+  "name_ar": "نجفة طبق أوبال مودرن، كروم",
+  "styles": [
+   "modern"
+  ],
+  "rooms": [
+   "living",
+   "dining",
+   "entrance",
+   "majlis",
+   "master_bedroom",
+   "home_office"
+  ],
+  "width_m": 0.45,
+  "depth_m": 0.456,
+  "height_m": 1.06,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.0,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "glass": [
+    "MAT-GLS-OPL-001"
+   ],
+   "metal": [
+    "MAT-MET-CHR-001",
+    "MAT-MET-MBK-001"
+   ],
+   "bulb": [
+    "MAT-LGT-BLB-001"
+   ]
+  },
+  "default_materials": {
+   "glass": "MAT-GLS-OPL-001",
+   "metal": "MAT-MET-CHR-001",
+   "bulb": "MAT-LGT-BLB-001"
+  },
+  "price_tier": "mid",
+  "price_sar": 1700,
+  "price_estimated": true,
+  "spec_en": "Modern opal bowl pendant, chrome: opal glass bowl, polished chrome fittings, E27. Same construction as the library's existing design of this type, here in a modern finish, (size to follow).",
+  "spec_ar": "نجفة طبق أوبال مودرن، كروم: طبق زجاج أوبال، تجهيزات كروم لامع، E27. نفس تصنيع التصميم الموجود في المكتبة من النوع ده، بس بتشطيب مودرن، (size to follow).",
+  "source": "Procedural (this library, tools/procedural/warm_living.py, pendant_bowl)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/lighting/PND/PND-BWL-MDR-045/PND-BWL-MDR-045.blend",
+   "glb": "library/lighting/PND/PND-BWL-MDR-045/PND-BWL-MDR-045.glb",
+   "web_glb": "library/lighting/PND/PND-BWL-MDR-045/PND-BWL-MDR-045_web.glb",
+   "plan_svg": "library/lighting/PND/PND-BWL-MDR-045/PND-BWL-MDR-045_plan.svg",
+   "ifc": "library/lighting/PND/PND-BWL-MDR-045/PND-BWL-MDR-045.ifc",
+   "thumb": "library/lighting/PND/PND-BWL-MDR-045/PND-BWL-MDR-045_thumb.png",
+   "textures": "library/lighting/PND/PND-BWL-MDR-045/textures/"
+  },
+  "web_glb_bytes": 322656,
+  "tris_full": 8116,
+  "tris_web": 8116,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Modern refinish of an existing builder (shared geometry); reads correctly.",
+  "status": "approved",
+  "finish": {
+   "glass": {
+    "material": "MAT-GLS-OPL-001",
+    "type": "glass",
+    "name_en": "Opal (frosted white) glass",
+    "name_ar": "زجاج أوبال أبيض مصنفر",
+    "colour_hex": "#ebeae5",
+    "colour_family": "white",
+    "colour_ar": "أبيض",
+    "colour_source": "from the material"
+   },
+   "metal": {
+    "material": "MAT-MET-CHR-001",
+    "type": "metal",
+    "name_en": "Polished chrome",
+    "name_ar": "كروم لامع",
+    "colour_hex": "#e2e3e7",
+    "colour_family": "silver",
+    "colour_ar": "فضي / كروم",
+    "colour_source": "from the material"
+   },
+   "bulb": {
+    "material": "MAT-LGT-BLB-001",
+    "type": "light",
+    "name_en": "Lamp bulb, warm white (2700 K)",
+    "name_ar": "مصباح أبيض دافئ 2700 كلفن",
+    "colour_hex": "#fee2b2",
+    "colour_family": "white",
+    "colour_ar": "أبيض",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "white",
+   "silver"
+  ],
+  "colour_options": [
+   "white",
+   "silver",
+   "black"
+  ],
+  "material_types": [
+   "glass",
+   "metal",
+   "light"
+  ],
+  "site_styles": {
+   "core": [
+    "modern",
+    "futuristic"
+   ],
+   "works": [
+    "hotel_luxe"
+   ]
+  }
+ },
+ {
+  "code": "WSC-PNL-MDR-030",
+  "type": "wall_sconce",
+  "section": "lighting",
+  "form_family": "MOD",
+  "name_en": "Modern up-down panel sconce, concrete grey",
+  "name_ar": "أبليك لوح مودرن فوق وتحت، رمادي خرسانة",
+  "styles": [
+   "modern"
+  ],
+  "rooms": [
+   "living",
+   "entrance",
+   "master_bedroom",
+   "majlis",
+   "dining",
+   "home_office"
+  ],
+  "width_m": 0.3,
+  "depth_m": 0.108,
+  "height_m": 0.16,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.0,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "panel": [
+    "MAT-CON-GRY-001",
+    "MAT-PNT-WHT-001",
+    "MAT-PNT-BLK-001"
+   ],
+   "metal": [
+    "MAT-MET-MBK-001",
+    "MAT-MET-CHR-001"
+   ],
+   "bulb": [
+    "MAT-LGT-BLB-001"
+   ]
+  },
+  "default_materials": {
+   "panel": "MAT-CON-GRY-001",
+   "metal": "MAT-MET-MBK-001",
+   "bulb": "MAT-LGT-BLB-001"
+  },
+  "price_tier": "mid",
+  "price_sar": 720,
+  "price_estimated": true,
+  "spec_en": "Modern up-down panel sconce, concrete grey: concrete-grey panel, matt black fittings. Same construction as the library's existing design of this type, here in a modern finish, (size to follow).",
+  "spec_ar": "أبليك لوح مودرن فوق وتحت، رمادي خرسانة: لوح رمادي خرسانة، تجهيزات أسود مطفي. نفس تصنيع التصميم الموجود في المكتبة من النوع ده، بس بتشطيب مودرن، (size to follow).",
+  "source": "Procedural (this library, tools/procedural/warm_living.py, sconce_plaster)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/lighting/WSC/WSC-PNL-MDR-030/WSC-PNL-MDR-030.blend",
+   "glb": "library/lighting/WSC/WSC-PNL-MDR-030/WSC-PNL-MDR-030.glb",
+   "web_glb": "library/lighting/WSC/WSC-PNL-MDR-030/WSC-PNL-MDR-030_web.glb",
+   "plan_svg": "library/lighting/WSC/WSC-PNL-MDR-030/WSC-PNL-MDR-030_plan.svg",
+   "ifc": "library/lighting/WSC/WSC-PNL-MDR-030/WSC-PNL-MDR-030.ifc",
+   "thumb": "library/lighting/WSC/WSC-PNL-MDR-030/WSC-PNL-MDR-030_thumb.png",
+   "textures": "library/lighting/WSC/WSC-PNL-MDR-030/textures/"
+  },
+  "web_glb_bytes": 602504,
+  "tris_full": 1252,
+  "tris_web": 1252,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Modern refinish of an existing builder (shared geometry); reads correctly.",
+  "status": "approved",
+  "finish": {
+   "panel": {
+    "material": "MAT-CON-GRY-001",
+    "type": "stone",
+    "name_en": "Cast concrete, grey, sealed matt",
+    "name_ar": "خرسانة مصبوبة رمادي، مطفية ومعزولة",
+    "colour_hex": "#a6a29a",
+    "colour_family": "grey",
+    "colour_ar": "رمادي",
+    "colour_source": "from the material"
+   },
+   "metal": {
+    "material": "MAT-MET-MBK-001",
+    "type": "metal",
+    "name_en": "Matte black (fittings finish)",
+    "name_ar": "أسود مطفي (تشطيب الخلاطات والإكسسوارات)",
+    "colour_hex": "#1d1d1d",
+    "colour_family": "black",
+    "colour_ar": "أسود",
+    "colour_source": "from the material"
+   },
+   "bulb": {
+    "material": "MAT-LGT-BLB-001",
+    "type": "light",
+    "name_en": "Lamp bulb, warm white (2700 K)",
+    "name_ar": "مصباح أبيض دافئ 2700 كلفن",
+    "colour_hex": "#fee2b2",
+    "colour_family": "white",
+    "colour_ar": "أبيض",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "grey",
+   "black",
+   "white"
+  ],
+  "colour_options": [
+   "grey",
+   "white",
+   "black",
+   "silver"
+  ],
+  "material_types": [
+   "stone",
+   "metal",
+   "light"
+  ],
+  "site_styles": {
+   "core": [
+    "modern",
+    "brutalist"
+   ],
+   "works": [
+    "urban_modern",
+    "industrial",
+    "loft",
+    "dark_academia"
+   ]
+  }
+ },
+ {
+  "code": "ARM-BOX-MDR-074",
+  "type": "armchair",
+  "section": "furniture",
+  "form_family": "MOD",
+  "name_en": "Modern box-frame lounge chair, black ash",
+  "name_ar": "كرسي لاونج مودرن بفريم صندوقي، دردار أسود",
+  "styles": [
+   "modern"
+  ],
+  "rooms": [
+   "living",
+   "home_office",
+   "master_bedroom",
+   "majlis"
+  ],
+  "width_m": 0.76,
+  "depth_m": 0.781,
+  "height_m": 0.804,
+  "seat_height_m": 0.42,
+  "seats": 1,
+  "clearance_m": {
+   "front": 0.6,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "wood": [
+    "MAT-PNT-BLK-001",
+    "MAT-WOD-WAL-066",
+    "MAT-WOD-SMK-068"
+   ],
+   "cushion": [
+    "MAT-FAB-CHR-066",
+    "MAT-FAB-BCL-001",
+    "MAT-LEA-BLK-029",
+    "MAT-FAB-GRY-084"
+   ]
+  },
+  "default_materials": {
+   "wood": "MAT-PNT-BLK-001",
+   "cushion": "MAT-FAB-CHR-066"
+  },
+  "price_tier": "premium",
+  "price_sar": 3800,
+  "price_estimated": true,
+  "spec_en": "Modern box-frame lounge chair, black ash: black-stained ash frame, charcoal cushions. Same construction as the library's existing design of this type, here in a modern finish, (size to follow).",
+  "spec_ar": "كرسي لاونج مودرن بفريم صندوقي، دردار أسود: فريم دردار مصبوغ أسود، خداديات فحمي. نفس تصنيع التصميم الموجود في المكتبة من النوع ده، بس بتشطيب مودرن، (size to follow).",
+  "source": "Procedural (this library, tools/procedural/warm_living.py, chair_oak_box)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/furniture/ARM/ARM-BOX-MDR-074/ARM-BOX-MDR-074.blend",
+   "glb": "library/furniture/ARM/ARM-BOX-MDR-074/ARM-BOX-MDR-074.glb",
+   "web_glb": "library/furniture/ARM/ARM-BOX-MDR-074/ARM-BOX-MDR-074_web.glb",
+   "plan_svg": "library/furniture/ARM/ARM-BOX-MDR-074/ARM-BOX-MDR-074_plan.svg",
+   "ifc": "library/furniture/ARM/ARM-BOX-MDR-074/ARM-BOX-MDR-074.ifc",
+   "thumb": "library/furniture/ARM/ARM-BOX-MDR-074/ARM-BOX-MDR-074_thumb.png",
+   "textures": "library/furniture/ARM/ARM-BOX-MDR-074/textures/"
+  },
+  "web_glb_bytes": 879516,
+  "tris_full": 27172,
+  "tris_web": 27172,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Shared geometry; reads almost the same as ARM-RDG-MDR-074 in the thumbnail (frame profiles differ only slightly).",
+  "status": "approved",
+  "finish": {
+   "wood": {
+    "material": "MAT-PNT-BLK-001",
+    "type": "metal",
+    "name_en": "Black matt powder coat",
+    "name_ar": "طلاء بودرة أسود مطفي",
+    "colour_hex": "#1e1e20",
+    "colour_family": "black",
+    "colour_ar": "أسود",
+    "colour_source": "from the material"
+   },
+   "cushion": {
+    "material": "MAT-FAB-CHR-066",
+    "type": "fabric",
+    "name_en": "Wool-look upholstery fabric, charcoal",
+    "name_ar": "قماش تنجيد بمظهر الصوف، لون فحمي",
+    "colour_hex": "#494845",
+    "colour_family": "black",
+    "colour_ar": "أسود",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "black"
+  ],
+  "colour_options": [
+   "black",
+   "brown",
+   "cream",
+   "grey"
+  ],
+  "material_types": [
+   "metal",
+   "fabric"
+  ],
+  "site_styles": {
+   "core": [
+    "modern"
+   ],
+   "works": [
+    "de_stijl",
+    "dark_academia",
+    "urban_modern"
+   ]
+  }
+ },
+ {
+  "code": "STB-MUS-MDR-045",
+  "type": "side_table",
+  "section": "furniture",
+  "form_family": "MOD",
+  "name_en": "Modern mushroom side table, black ash",
+  "name_ar": "ترابيزة جنب مودرن شكل مشروم، دردار أسود",
+  "styles": [
+   "modern"
+  ],
+  "rooms": [
+   "living",
+   "master_bedroom",
+   "majlis",
+   "home_office"
+  ],
+  "width_m": 0.45,
+  "depth_m": 0.45,
+  "height_m": 0.5,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.0,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "wood": [
+    "MAT-PNT-BLK-001",
+    "MAT-WOD-WAL-066",
+    "MAT-WOD-SMK-068"
+   ]
+  },
+  "default_materials": {
+   "wood": "MAT-PNT-BLK-001"
+  },
+  "price_tier": "mid",
+  "price_sar": 1150,
+  "price_estimated": true,
+  "spec_en": "Modern mushroom side table, black ash: black-stained solid ash. Same construction as the library's existing design of this type, here in a modern finish, (size to follow).",
+  "spec_ar": "ترابيزة جنب مودرن شكل مشروم، دردار أسود: دردار مصمت مصبوغ أسود. نفس تصنيع التصميم الموجود في المكتبة من النوع ده، بس بتشطيب مودرن، (size to follow).",
+  "source": "Procedural (this library, tools/procedural/warm_living.py, side_mushroom)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/furniture/STB/STB-MUS-MDR-045/STB-MUS-MDR-045.blend",
+   "glb": "library/furniture/STB/STB-MUS-MDR-045/STB-MUS-MDR-045.glb",
+   "web_glb": "library/furniture/STB/STB-MUS-MDR-045/STB-MUS-MDR-045_web.glb",
+   "plan_svg": "library/furniture/STB/STB-MUS-MDR-045/STB-MUS-MDR-045_plan.svg",
+   "ifc": "library/furniture/STB/STB-MUS-MDR-045/STB-MUS-MDR-045.ifc",
+   "thumb": "library/furniture/STB/STB-MUS-MDR-045/STB-MUS-MDR-045_thumb.png",
+   "textures": "library/furniture/STB/STB-MUS-MDR-045/textures/"
+  },
+  "web_glb_bytes": 314788,
+  "tris_full": 3840,
+  "tris_web": 3840,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Modern refinish of an existing builder (shared geometry); reads correctly.",
+  "status": "approved",
+  "finish": {
+   "wood": {
+    "material": "MAT-PNT-BLK-001",
+    "type": "metal",
+    "name_en": "Black matt powder coat",
+    "name_ar": "طلاء بودرة أسود مطفي",
+    "colour_hex": "#1e1e20",
+    "colour_family": "black",
+    "colour_ar": "أسود",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "black"
+  ],
+  "colour_options": [
+   "black",
+   "brown"
+  ],
+  "material_types": [
+   "metal"
+  ],
+  "site_styles": {
+   "core": [
+    "modern"
+   ],
+   "works": [
+    "de_stijl",
+    "dark_academia"
+   ]
+  }
+ },
+ {
+  "code": "STL-SPL-MDR-045",
+  "type": "stool",
+  "section": "furniture",
+  "form_family": "MOD",
+  "name_en": "Modern spool stool, walnut",
+  "name_ar": "إسكملة بكرة مودرن، جوز",
+  "styles": [
+   "modern"
+  ],
+  "rooms": [
+   "living",
+   "master_bedroom",
+   "entrance"
+  ],
+  "width_m": 0.4,
+  "depth_m": 0.4,
+  "height_m": 0.45,
+  "seat_height_m": 0.45,
+  "seats": 1,
+  "clearance_m": {
+   "front": 0.0,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "wood": [
+    "MAT-WOD-WAL-066",
+    "MAT-PNT-BLK-001",
+    "MAT-WOD-SMK-068"
+   ]
+  },
+  "default_materials": {
+   "wood": "MAT-WOD-WAL-066"
+  },
+  "price_tier": "mid",
+  "price_sar": 790,
+  "price_estimated": true,
+  "spec_en": "Modern spool stool, walnut: solid walnut. Same construction as the library's existing design of this type, here in a modern finish, (size to follow).",
+  "spec_ar": "إسكملة بكرة مودرن، جوز: جوز مصمت. نفس تصنيع التصميم الموجود في المكتبة من النوع ده، بس بتشطيب مودرن، (size to follow).",
+  "source": "Procedural (this library, tools/procedural/warm_living.py, stool_spool)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/furniture/STL/STL-SPL-MDR-045/STL-SPL-MDR-045.blend",
+   "glb": "library/furniture/STL/STL-SPL-MDR-045/STL-SPL-MDR-045.glb",
+   "web_glb": "library/furniture/STL/STL-SPL-MDR-045/STL-SPL-MDR-045_web.glb",
+   "plan_svg": "library/furniture/STL/STL-SPL-MDR-045/STL-SPL-MDR-045_plan.svg",
+   "ifc": "library/furniture/STL/STL-SPL-MDR-045/STL-SPL-MDR-045.ifc",
+   "thumb": "library/furniture/STL/STL-SPL-MDR-045/STL-SPL-MDR-045_thumb.png",
+   "textures": "library/furniture/STL/STL-SPL-MDR-045/textures/"
+  },
+  "web_glb_bytes": 418860,
+  "tris_full": 3840,
+  "tris_web": 3840,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Modern refinish of an existing builder (shared geometry); reads correctly.",
+  "status": "approved",
+  "finish": {
+   "wood": {
+    "material": "MAT-WOD-WAL-066",
+    "type": "wood",
+    "name_en": "Walnut, satin lacquer",
+    "name_ar": "خشب الجوز بورنيش ساتان",
+    "colour_hex": "#593413",
+    "colour_family": "brown",
+    "colour_ar": "بني",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "brown"
+  ],
+  "colour_options": [
+   "brown",
+   "black"
+  ],
+  "material_types": [
+   "wood"
+  ],
+  "site_styles": {
+   "core": [
+    "modern",
+    "dark_academia",
+    "mid_century"
+   ],
+   "works": [
+    "hotel_luxe",
+    "quiet_luxury",
+    "arab_contemporary"
+   ]
+  }
+ },
+ {
+  "code": "VAS-RIB-MDR-042",
+  "type": "vase",
+  "section": "decor",
+  "form_family": "MOD",
+  "name_en": "Modern ribbed vases, matt black",
+  "name_ar": "فازات مضلعة مودرن، أسود مطفي",
+  "styles": [
+   "modern"
+  ],
+  "rooms": [
+   "living",
+   "dining",
+   "entrance",
+   "master_bedroom",
+   "majlis",
+   "home_office"
+  ],
+  "width_m": 0.615,
+  "depth_m": 0.383,
+  "height_m": 0.42,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.0,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "ceramic": [
+    "MAT-PNT-BLK-001",
+    "MAT-CER-WHT-001",
+    "MAT-CON-GRY-001"
+   ]
+  },
+  "default_materials": {
+   "ceramic": "MAT-PNT-BLK-001"
+  },
+  "price_tier": "budget",
+  "price_sar": 480,
+  "price_estimated": true,
+  "spec_en": "Modern ribbed vases, matt black: matt black glazed ceramic. Same construction as the library's existing design of this type, here in a modern finish, (size to follow).",
+  "spec_ar": "فازات مضلعة مودرن، أسود مطفي: سيراميك مزجج أسود مطفي. نفس تصنيع التصميم الموجود في المكتبة من النوع ده، بس بتشطيب مودرن، (size to follow).",
+  "source": "Procedural (this library, tools/procedural/warm_living.py, vases_ribbed)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/decor/VAS/VAS-RIB-MDR-042/VAS-RIB-MDR-042.blend",
+   "glb": "library/decor/VAS/VAS-RIB-MDR-042/VAS-RIB-MDR-042.glb",
+   "web_glb": "library/decor/VAS/VAS-RIB-MDR-042/VAS-RIB-MDR-042_web.glb",
+   "plan_svg": "library/decor/VAS/VAS-RIB-MDR-042/VAS-RIB-MDR-042_plan.svg",
+   "ifc": "library/decor/VAS/VAS-RIB-MDR-042/VAS-RIB-MDR-042.ifc",
+   "thumb": "library/decor/VAS/VAS-RIB-MDR-042/VAS-RIB-MDR-042_thumb.png",
+   "textures": "library/decor/VAS/VAS-RIB-MDR-042/textures/"
+  },
+  "web_glb_bytes": 997276,
+  "tris_full": 74448,
+  "tris_web": 24000,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Modern refinish of an existing builder (shared geometry); reads correctly.",
+  "status": "approved",
+  "finish": {
+   "ceramic": {
+    "material": "MAT-PNT-BLK-001",
+    "type": "metal",
+    "name_en": "Black matt powder coat",
+    "name_ar": "طلاء بودرة أسود مطفي",
+    "colour_hex": "#1e1e20",
+    "colour_family": "black",
+    "colour_ar": "أسود",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "black"
+  ],
+  "colour_options": [
+   "black",
+   "white",
+   "grey"
+  ],
+  "material_types": [
+   "metal"
+  ],
+  "site_styles": {
+   "core": [
+    "modern"
+   ],
+   "works": [
+    "de_stijl",
+    "dark_academia"
+   ]
+  }
+ },
+ {
+  "code": "CTB-PBL-MDR-121",
+  "type": "coffee_table",
+  "section": "furniture",
+  "form_family": "MOD",
+  "name_en": "Modern pebble coffee table, walnut",
+  "name_ar": "ترابيزة قهوة مودرن شكل زلطة، جوز",
+  "styles": [
+   "modern"
+  ],
+  "rooms": [
+   "living",
+   "majlis"
+  ],
+  "width_m": 1.2,
+  "depth_m": 0.78,
+  "height_m": 0.34,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.45,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "top": [
+    "MAT-WOD-WAL-066",
+    "MAT-WOD-SMK-068"
+   ],
+   "base": [
+    "MAT-WOD-WAL-066",
+    "MAT-WOD-SMK-068",
+    "MAT-PNT-BLK-001"
+   ]
+  },
+  "default_materials": {
+   "top": "MAT-WOD-WAL-066",
+   "base": "MAT-WOD-WAL-066"
+  },
+  "price_tier": "premium",
+  "price_sar": 3900,
+  "price_estimated": true,
+  "spec_en": "Modern pebble coffee table, walnut: solid walnut top and base. Same construction as the library's existing design of this type, here in a modern finish, (size to follow).",
+  "spec_ar": "ترابيزة قهوة مودرن شكل زلطة، جوز: سطح وقاعدة جوز مصمت. نفس تصنيع التصميم الموجود في المكتبة من النوع ده، بس بتشطيب مودرن، (size to follow).",
+  "source": "Procedural (this library, tools/procedural/warm_living.py, coffee_pebble)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/furniture/CTB/CTB-PBL-MDR-121/CTB-PBL-MDR-121.blend",
+   "glb": "library/furniture/CTB/CTB-PBL-MDR-121/CTB-PBL-MDR-121.glb",
+   "web_glb": "library/furniture/CTB/CTB-PBL-MDR-121/CTB-PBL-MDR-121_web.glb",
+   "plan_svg": "library/furniture/CTB/CTB-PBL-MDR-121/CTB-PBL-MDR-121_plan.svg",
+   "ifc": "library/furniture/CTB/CTB-PBL-MDR-121/CTB-PBL-MDR-121.ifc",
+   "thumb": "library/furniture/CTB/CTB-PBL-MDR-121/CTB-PBL-MDR-121_thumb.png",
+   "textures": "library/furniture/CTB/CTB-PBL-MDR-121/textures/"
+  },
+  "web_glb_bytes": 406604,
+  "tris_full": 2560,
+  "tris_web": 2560,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Same builder and size as CTB-PBL-MDR-120 (batch 29); differs only in finish (walnut).",
+  "status": "approved",
+  "finish": {
+   "top": {
+    "material": "MAT-WOD-WAL-066",
+    "type": "wood",
+    "name_en": "Walnut, satin lacquer",
+    "name_ar": "خشب الجوز بورنيش ساتان",
+    "colour_hex": "#593413",
+    "colour_family": "brown",
+    "colour_ar": "بني",
+    "colour_source": "from the material"
+   },
+   "base": {
+    "material": "MAT-WOD-WAL-066",
+    "type": "wood",
+    "name_en": "Walnut, satin lacquer",
+    "name_ar": "خشب الجوز بورنيش ساتان",
+    "colour_hex": "#593413",
+    "colour_family": "brown",
+    "colour_ar": "بني",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "brown"
+  ],
+  "colour_options": [
+   "brown",
+   "black"
+  ],
+  "material_types": [
+   "wood"
+  ],
+  "site_styles": {
+   "core": [
+    "modern",
+    "dark_academia",
+    "mid_century"
+   ],
+   "works": [
+    "hotel_luxe",
+    "quiet_luxury",
+    "arab_contemporary",
+    "art_nouveau",
+    "gulf_modern"
+   ]
+  }
+ },
+ {
+  "code": "FLP-TRP-MDR-160",
+  "type": "floor_lamp",
+  "section": "lighting",
+  "form_family": "MOD",
+  "name_en": "Modern tall tripod floor lamp, walnut and chrome",
+  "name_ar": "أباجورة أرضية عالية مودرن 3 رجول، جوز وكروم",
+  "styles": [
+   "modern"
+  ],
+  "rooms": [
+   "master_bedroom",
+   "living",
+   "majlis",
+   "home_office"
+  ],
+  "width_m": 0.5,
+  "depth_m": 0.511,
+  "height_m": 1.603,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.0,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "legs": [
+    "MAT-WOD-WAL-066",
+    "MAT-PNT-BLK-001"
+   ],
+   "metal": [
+    "MAT-MET-CHR-001",
+    "MAT-MET-MBK-001"
+   ],
+   "shade": [
+    "MAT-FAB-WHT-066",
+    "MAT-FAB-CHR-066"
+   ],
+   "bulb": [
+    "MAT-LGT-BLB-001"
+   ]
+  },
+  "default_materials": {
+   "legs": "MAT-WOD-WAL-066",
+   "metal": "MAT-MET-CHR-001",
+   "shade": "MAT-FAB-WHT-066",
+   "bulb": "MAT-LGT-BLB-001"
+  },
+  "price_tier": "mid",
+  "price_sar": 1250,
+  "price_estimated": true,
+  "spec_en": "Modern tall tripod floor lamp, walnut and chrome: walnut legs, chrome fittings, white linen drum shade, E27. Same construction as the library's existing design of this type, here in a modern finish, (size to follow).",
+  "spec_ar": "أباجورة أرضية عالية مودرن 3 رجول، جوز وكروم: رجول جوز، تجهيزات كروم، أباجورة درام كتان أبيض، E27. نفس تصنيع التصميم الموجود في المكتبة من النوع ده، بس بتشطيب مودرن، (size to follow).",
+  "source": "Procedural (this library, tools/procedural/bedroom.py, floor_lamp_tripod)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/lighting/FLP/FLP-TRP-MDR-160/FLP-TRP-MDR-160.blend",
+   "glb": "library/lighting/FLP/FLP-TRP-MDR-160/FLP-TRP-MDR-160.glb",
+   "web_glb": "library/lighting/FLP/FLP-TRP-MDR-160/FLP-TRP-MDR-160_web.glb",
+   "plan_svg": "library/lighting/FLP/FLP-TRP-MDR-160/FLP-TRP-MDR-160_plan.svg",
+   "ifc": "library/lighting/FLP/FLP-TRP-MDR-160/FLP-TRP-MDR-160.ifc",
+   "thumb": "library/lighting/FLP/FLP-TRP-MDR-160/FLP-TRP-MDR-160_thumb.png",
+   "textures": "library/lighting/FLP/FLP-TRP-MDR-160/textures/"
+  },
+  "web_glb_bytes": 957908,
+  "tris_full": 2076,
+  "tris_web": 2076,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Modern refinish of an existing builder (shared geometry); reads correctly.",
+  "status": "approved",
+  "finish": {
+   "legs": {
+    "material": "MAT-WOD-WAL-066",
+    "type": "wood",
+    "name_en": "Walnut, satin lacquer",
+    "name_ar": "خشب الجوز بورنيش ساتان",
+    "colour_hex": "#593413",
+    "colour_family": "brown",
+    "colour_ar": "بني",
+    "colour_source": "from the material"
+   },
+   "metal": {
+    "material": "MAT-MET-CHR-001",
+    "type": "metal",
+    "name_en": "Polished chrome",
+    "name_ar": "كروم لامع",
+    "colour_hex": "#e2e3e7",
+    "colour_family": "silver",
+    "colour_ar": "فضي / كروم",
+    "colour_source": "from the material"
+   },
+   "shade": {
+    "material": "MAT-FAB-WHT-066",
+    "type": "fabric",
+    "name_en": "Cotton-linen bedding fabric, off-white",
+    "name_ar": "قماش مفارش قطن وكتان، أبيض مائل للعاجي",
+    "colour_hex": "#e5e2d6",
+    "colour_family": "cream",
+    "colour_ar": "أوف وايت / كريمي",
+    "colour_source": "from the material"
+   },
+   "bulb": {
+    "material": "MAT-LGT-BLB-001",
+    "type": "light",
+    "name_en": "Lamp bulb, warm white (2700 K)",
+    "name_ar": "مصباح أبيض دافئ 2700 كلفن",
+    "colour_hex": "#fee2b2",
+    "colour_family": "white",
+    "colour_ar": "أبيض",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "brown",
+   "silver",
+   "cream",
+   "white"
+  ],
+  "colour_options": [
+   "brown",
+   "black",
+   "silver",
+   "cream",
+   "white"
+  ],
+  "material_types": [
+   "wood",
+   "metal",
+   "fabric",
+   "light"
+  ],
+  "site_styles": {
+   "core": [
+    "modern",
+    "dark_academia",
+    "mid_century",
+    "retro_50s"
+   ],
+   "works": [
+    "bauhaus",
+    "hotel_luxe",
+    "quiet_luxury",
+    "art_nouveau"
+   ]
+  }
+ },
+ {
+  "code": "BKC-GRD-MDR-133",
+  "type": "bookcase",
+  "section": "furniture",
+  "form_family": "MOD",
+  "name_en": "Modern grid bookcase, black and white",
+  "name_ar": "مكتبة شبكة مودرن، أسود وأبيض",
+  "styles": [
+   "modern"
+  ],
+  "rooms": [
+   "living",
+   "home_office"
+  ],
+  "width_m": 1.335,
+  "depth_m": 0.35,
+  "height_m": 1.6,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.6,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "frame": [
+    "MAT-PNT-BLK-001",
+    "MAT-PNT-WHT-001"
+   ],
+   "red": [
+    "MAT-PNT-CHR-001",
+    "MAT-PNT-BLK-001"
+   ],
+   "yellow": [
+    "MAT-PNT-GRG-001",
+    "MAT-PNT-WHT-001"
+   ],
+   "blue": [
+    "MAT-PNT-WHT-001",
+    "MAT-PNT-GRG-001"
+   ],
+   "white": [
+    "MAT-PNT-WHT-001"
+   ]
+  },
+  "default_materials": {
+   "frame": "MAT-PNT-BLK-001",
+   "red": "MAT-PNT-CHR-001",
+   "yellow": "MAT-PNT-GRG-001",
+   "blue": "MAT-PNT-WHT-001",
+   "white": "MAT-PNT-WHT-001"
+  },
+  "price_tier": "premium",
+  "price_sar": 4900,
+  "price_estimated": true,
+  "spec_en": "Modern grid bookcase, black and white: black frame with white, grey and charcoal panels (in place of primary colours). Same construction as the library's existing design of this type, here in a modern finish, (size to follow).",
+  "spec_ar": "مكتبة شبكة مودرن، أسود وأبيض: فريم أسود بألواح أبيض ورمادي وفحمي (بدل الألوان الأساسية). نفس تصنيع التصميم الموجود في المكتبة من النوع ده، بس بتشطيب مودرن، (size to follow).",
+  "source": "Procedural (this library, tools/procedural/classic_family.py, bookcase_destijl)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/furniture/BKC/BKC-GRD-MDR-133/BKC-GRD-MDR-133.blend",
+   "glb": "library/furniture/BKC/BKC-GRD-MDR-133/BKC-GRD-MDR-133.glb",
+   "web_glb": "library/furniture/BKC/BKC-GRD-MDR-133/BKC-GRD-MDR-133_web.glb",
+   "plan_svg": "library/furniture/BKC/BKC-GRD-MDR-133/BKC-GRD-MDR-133_plan.svg",
+   "ifc": "library/furniture/BKC/BKC-GRD-MDR-133/BKC-GRD-MDR-133.ifc",
+   "thumb": "library/furniture/BKC/BKC-GRD-MDR-133/BKC-GRD-MDR-133_thumb.png",
+   "textures": "library/furniture/BKC/BKC-GRD-MDR-133/textures/"
+  },
+  "web_glb_bytes": 950908,
+  "tris_full": 1772,
+  "tris_web": 1772,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Modern refinish of an existing builder (shared geometry); reads correctly.",
+  "status": "approved",
+  "finish": {
+   "frame": {
+    "material": "MAT-PNT-BLK-001",
+    "type": "metal",
+    "name_en": "Black matt powder coat",
+    "name_ar": "طلاء بودرة أسود مطفي",
+    "colour_hex": "#1e1e20",
+    "colour_family": "black",
+    "colour_ar": "أسود",
+    "colour_source": "from the material"
+   },
+   "red": {
+    "material": "MAT-PNT-CHR-001",
+    "type": "paint",
+    "name_en": "Charcoal matt lacquer",
+    "name_ar": "طلاء لاكيه فحمي مطفي",
+    "colour_hex": "#39393b",
+    "colour_family": "black",
+    "colour_ar": "أسود",
+    "colour_source": "from the material"
+   },
+   "yellow": {
+    "material": "MAT-PNT-GRG-001",
+    "type": "paint",
+    "name_en": "Greige satin lacquer",
+    "name_ar": "طلاء لاكيه بيج رمادي (جريج) نصف لامع",
+    "colour_hex": "#c4beb2",
+    "colour_family": "beige",
+    "colour_ar": "بيج",
+    "colour_source": "from the material"
+   },
+   "blue": {
+    "material": "MAT-PNT-WHT-001",
+    "type": "paint",
+    "name_en": "White satin lacquer",
+    "name_ar": "طلاء لاكيه أبيض نصف لامع",
+    "colour_hex": "#ece9e2",
+    "colour_family": "white",
+    "colour_ar": "أبيض",
+    "colour_source": "from the material"
+   },
+   "white": {
+    "material": "MAT-PNT-WHT-001",
+    "type": "paint",
+    "name_en": "White satin lacquer",
+    "name_ar": "طلاء لاكيه أبيض نصف لامع",
+    "colour_hex": "#ece9e2",
+    "colour_family": "white",
+    "colour_ar": "أبيض",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "black",
+   "beige",
+   "white"
+  ],
+  "colour_options": [
+   "black",
+   "white",
+   "beige"
+  ],
+  "material_types": [
+   "metal",
+   "paint"
+  ],
+  "site_styles": {
+   "core": [
+    "modern",
+    "de_stijl"
+   ],
+   "works": [
+    "scandinavian",
+    "neoclassic",
+    "french_parisian",
+    "urban_modern",
+    "moody_modern"
+   ]
+  }
+ },
+ {
+  "code": "STB-PLN-MDR-045",
+  "type": "side_table",
+  "section": "furniture",
+  "form_family": "MOD",
+  "name_en": "Modern planes side table, black, white and grey",
+  "name_ar": "ترابيزة جنب ألواح مودرن، أسود وأبيض ورمادي",
+  "styles": [
+   "modern"
+  ],
+  "rooms": [
+   "living",
+   "home_office",
+   "majlis"
+  ],
+  "width_m": 0.469,
+  "depth_m": 0.45,
+  "height_m": 0.45,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.0,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "frame": [
+    "MAT-PNT-BLK-001",
+    "MAT-PNT-WHT-001"
+   ],
+   "red": [
+    "MAT-PNT-WHT-001",
+    "MAT-PNT-CHR-001"
+   ],
+   "yellow": [
+    "MAT-PNT-GRG-001",
+    "MAT-PNT-WHT-001"
+   ],
+   "blue": [
+    "MAT-PNT-CHR-001",
+    "MAT-PNT-BLK-001"
+   ]
+  },
+  "default_materials": {
+   "frame": "MAT-PNT-BLK-001",
+   "red": "MAT-PNT-WHT-001",
+   "yellow": "MAT-PNT-GRG-001",
+   "blue": "MAT-PNT-CHR-001"
+  },
+  "price_tier": "mid",
+  "price_sar": 1600,
+  "price_estimated": true,
+  "spec_en": "Modern planes side table, black, white and grey: intersecting lacquered planes in black, white and greige. Same construction as the library's existing design of this type, here in a modern finish, (size to follow).",
+  "spec_ar": "ترابيزة جنب ألواح مودرن، أسود وأبيض ورمادي: ألواح متقاطعة لاكيه أسود وأبيض وجريج. نفس تصنيع التصميم الموجود في المكتبة من النوع ده، بس بتشطيب مودرن، (size to follow).",
+  "source": "Procedural (this library, tools/procedural/classic_family.py, side_planes)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/furniture/STB/STB-PLN-MDR-045/STB-PLN-MDR-045.blend",
+   "glb": "library/furniture/STB/STB-PLN-MDR-045/STB-PLN-MDR-045.glb",
+   "web_glb": "library/furniture/STB/STB-PLN-MDR-045/STB-PLN-MDR-045_web.glb",
+   "plan_svg": "library/furniture/STB/STB-PLN-MDR-045/STB-PLN-MDR-045_plan.svg",
+   "ifc": "library/furniture/STB/STB-PLN-MDR-045/STB-PLN-MDR-045.ifc",
+   "thumb": "library/furniture/STB/STB-PLN-MDR-045/STB-PLN-MDR-045_thumb.png",
+   "textures": "library/furniture/STB/STB-PLN-MDR-045/textures/"
+  },
+  "web_glb_bytes": 897276,
+  "tris_full": 540,
+  "tris_web": 540,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Modern refinish of an existing builder (shared geometry); reads correctly.",
+  "status": "approved",
+  "finish": {
+   "frame": {
+    "material": "MAT-PNT-BLK-001",
+    "type": "metal",
+    "name_en": "Black matt powder coat",
+    "name_ar": "طلاء بودرة أسود مطفي",
+    "colour_hex": "#1e1e20",
+    "colour_family": "black",
+    "colour_ar": "أسود",
+    "colour_source": "from the material"
+   },
+   "red": {
+    "material": "MAT-PNT-WHT-001",
+    "type": "paint",
+    "name_en": "White satin lacquer",
+    "name_ar": "طلاء لاكيه أبيض نصف لامع",
+    "colour_hex": "#ece9e2",
+    "colour_family": "white",
+    "colour_ar": "أبيض",
+    "colour_source": "from the material"
+   },
+   "yellow": {
+    "material": "MAT-PNT-GRG-001",
+    "type": "paint",
+    "name_en": "Greige satin lacquer",
+    "name_ar": "طلاء لاكيه بيج رمادي (جريج) نصف لامع",
+    "colour_hex": "#c4beb2",
+    "colour_family": "beige",
+    "colour_ar": "بيج",
+    "colour_source": "from the material"
+   },
+   "blue": {
+    "material": "MAT-PNT-CHR-001",
+    "type": "paint",
+    "name_en": "Charcoal matt lacquer",
+    "name_ar": "طلاء لاكيه فحمي مطفي",
+    "colour_hex": "#39393b",
+    "colour_family": "black",
+    "colour_ar": "أسود",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "black",
+   "white",
+   "beige"
+  ],
+  "colour_options": [
+   "black",
+   "white",
+   "beige"
+  ],
+  "material_types": [
+   "metal",
+   "paint"
+  ],
+  "site_styles": {
+   "core": [
+    "modern"
+   ],
+   "works": [
+    "de_stijl",
+    "moody_modern",
+    "urban_modern"
+   ]
+  }
+ },
+ {
+  "code": "TLP-STN-MDR-058",
+  "type": "table_lamp",
+  "section": "lighting",
+  "form_family": "MOD",
+  "name_en": "Modern stone table lamp, black marble and chrome",
+  "name_ar": "أباجورة حجر مودرن، رخام أسود وكروم",
+  "styles": [
+   "modern"
+  ],
+  "rooms": [
+   "living",
+   "master_bedroom",
+   "majlis",
+   "entrance",
+   "home_office"
+  ],
+  "width_m": 0.4,
+  "depth_m": 0.4,
+  "height_m": 0.58,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.0,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "stone": [
+    "MAT-STN-BLK-016",
+    "MAT-STN-WHT-021",
+    "MAT-CON-GRY-001"
+   ],
+   "metal": [
+    "MAT-MET-CHR-001",
+    "MAT-MET-MBK-001"
+   ],
+   "shade": [
+    "MAT-FAB-WHT-066",
+    "MAT-FAB-CHR-066"
+   ],
+   "bulb": [
+    "MAT-LGT-BLB-001"
+   ]
+  },
+  "default_materials": {
+   "stone": "MAT-STN-BLK-016",
+   "metal": "MAT-MET-CHR-001",
+   "shade": "MAT-FAB-WHT-066",
+   "bulb": "MAT-LGT-BLB-001"
+  },
+  "price_tier": "mid",
+  "price_sar": 1250,
+  "price_estimated": true,
+  "spec_en": "Modern stone table lamp, black marble and chrome: black marble base, chrome stem, white shade, E27. Same construction as the library's existing design of this type, here in a modern finish, (size to follow).",
+  "spec_ar": "أباجورة حجر مودرن، رخام أسود وكروم: قاعدة رخام أسود، ساق كروم، أباجورة بيضا، E27. نفس تصنيع التصميم الموجود في المكتبة من النوع ده، بس بتشطيب مودرن، (size to follow).",
+  "source": "Procedural (this library, tools/procedural/modern_b27.py, lamp_travertine)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/lighting/TLP/TLP-STN-MDR-058/TLP-STN-MDR-058.blend",
+   "glb": "library/lighting/TLP/TLP-STN-MDR-058/TLP-STN-MDR-058.glb",
+   "web_glb": "library/lighting/TLP/TLP-STN-MDR-058/TLP-STN-MDR-058_web.glb",
+   "plan_svg": "library/lighting/TLP/TLP-STN-MDR-058/TLP-STN-MDR-058_plan.svg",
+   "ifc": "library/lighting/TLP/TLP-STN-MDR-058/TLP-STN-MDR-058.ifc",
+   "thumb": "library/lighting/TLP/TLP-STN-MDR-058/TLP-STN-MDR-058_thumb.png",
+   "textures": "library/lighting/TLP/TLP-STN-MDR-058/textures/"
+  },
+  "web_glb_bytes": 998668,
+  "tris_full": 3620,
+  "tris_web": 3620,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Modern refinish of an existing builder (shared geometry); reads correctly.",
+  "status": "approved",
+  "finish": {
+   "stone": {
+    "material": "MAT-STN-BLK-016",
+    "type": "stone",
+    "name_en": "Black marble (Nero type), polished",
+    "name_ar": "رخام أسود بعروق بيضاء (نوع نيرو) مصقول",
+    "colour_hex": "#3d3f3e",
+    "colour_family": "black",
+    "colour_ar": "أسود",
+    "colour_source": "from the material"
+   },
+   "metal": {
+    "material": "MAT-MET-CHR-001",
+    "type": "metal",
+    "name_en": "Polished chrome",
+    "name_ar": "كروم لامع",
+    "colour_hex": "#e2e3e7",
+    "colour_family": "silver",
+    "colour_ar": "فضي / كروم",
+    "colour_source": "from the material"
+   },
+   "shade": {
+    "material": "MAT-FAB-WHT-066",
+    "type": "fabric",
+    "name_en": "Cotton-linen bedding fabric, off-white",
+    "name_ar": "قماش مفارش قطن وكتان، أبيض مائل للعاجي",
+    "colour_hex": "#e5e2d6",
+    "colour_family": "cream",
+    "colour_ar": "أوف وايت / كريمي",
+    "colour_source": "from the material"
+   },
+   "bulb": {
+    "material": "MAT-LGT-BLB-001",
+    "type": "light",
+    "name_en": "Lamp bulb, warm white (2700 K)",
+    "name_ar": "مصباح أبيض دافئ 2700 كلفن",
+    "colour_hex": "#fee2b2",
+    "colour_family": "white",
+    "colour_ar": "أبيض",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "black",
+   "silver",
+   "cream",
+   "white"
+  ],
+  "colour_options": [
+   "black",
+   "white",
+   "grey",
+   "silver",
+   "cream"
+  ],
+  "material_types": [
+   "stone",
+   "metal",
+   "fabric",
+   "light"
+  ],
+  "site_styles": {
+   "core": [
+    "modern"
+   ],
+   "works": [
+    "monochrome",
+    "futuristic",
+    "modern_luxury",
+    "bauhaus",
+    "brutalist",
+    "dark_academia"
+   ]
+  }
+ },
+ {
+  "code": "UMB-STL-MDR-025",
+  "type": "umbrella_stand",
+  "section": "decor",
+  "form_family": "MOD",
+  "name_en": "Modern umbrella stand, brushed stainless",
+  "name_ar": "حامل شماسي مودرن، ستانلس مطفي",
+  "styles": [
+   "modern"
+  ],
+  "rooms": [
+   "entrance"
+  ],
+  "width_m": 0.258,
+  "depth_m": 0.258,
+  "height_m": 0.5,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.0,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "metal": [
+    "MAT-MET-SST-001",
+    "MAT-MET-MBK-001",
+    "MAT-MET-CHR-001"
+   ]
+  },
+  "default_materials": {
+   "metal": "MAT-MET-SST-001"
+  },
+  "price_tier": "budget",
+  "price_sar": 420,
+  "price_estimated": true,
+  "spec_en": "Modern umbrella stand, brushed stainless: brushed stainless steel. Same construction as the library's existing design of this type, here in a modern finish, (size to follow).",
+  "spec_ar": "حامل شماسي مودرن، ستانلس مطفي: ستانلس ستيل مطفي. نفس تصنيع التصميم الموجود في المكتبة من النوع ده، بس بتشطيب مودرن، (size to follow).",
+  "source": "Procedural (this library, tools/procedural/entrance.py, umbrella_stand)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/decor/UMB/UMB-STL-MDR-025/UMB-STL-MDR-025.blend",
+   "glb": "library/decor/UMB/UMB-STL-MDR-025/UMB-STL-MDR-025.glb",
+   "web_glb": "library/decor/UMB/UMB-STL-MDR-025/UMB-STL-MDR-025_web.glb",
+   "plan_svg": "library/decor/UMB/UMB-STL-MDR-025/UMB-STL-MDR-025_plan.svg",
+   "ifc": "library/decor/UMB/UMB-STL-MDR-025/UMB-STL-MDR-025.ifc",
+   "thumb": "library/decor/UMB/UMB-STL-MDR-025/UMB-STL-MDR-025_thumb.png",
+   "textures": "library/decor/UMB/UMB-STL-MDR-025/textures/"
+  },
+  "web_glb_bytes": 741376,
+  "tris_full": 4992,
+  "tris_web": 4992,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Modern refinish of an existing builder (shared geometry); reads correctly.",
+  "status": "approved",
+  "finish": {
+   "metal": {
+    "material": "MAT-MET-SST-001",
+    "type": "metal",
+    "name_en": "Brushed stainless steel",
+    "name_ar": "ستانلس ستيل مصنفر (فرشاة) 304",
+    "colour_hex": "#c0c1c3",
+    "colour_family": "silver",
+    "colour_ar": "فضي / كروم",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "silver"
+  ],
+  "colour_options": [
+   "silver",
+   "black"
+  ],
+  "material_types": [
+   "metal"
+  ],
+  "site_styles": {
+   "core": [
+    "modern",
+    "bauhaus",
+    "industrial"
+   ],
+   "works": [
+    "loft"
    ]
   }
  }

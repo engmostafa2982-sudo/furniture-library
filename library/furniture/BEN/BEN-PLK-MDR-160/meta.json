@@ -1,0 +1,48 @@
+{
+ "code": "BEN-PLK-MDR-160",
+ "dims_m": [
+  1.6,
+  0.36,
+  0.4522
+ ],
+ "seat_height_m": 0.45,
+ "slots": [
+  "wood",
+  "legs"
+ ],
+ "full_tris": 1072,
+ "web_tris": 1072,
+ "web_bytes": 243104,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "BEN-PLK-MDR-160_PaintBlack001_Color_2k.jpg",
+  "BEN-PLK-MDR-160_PaintBlack001_NormalGL_2k.jpg",
+  "BEN-PLK-MDR-160_PaintBlack001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/scandi_dining.py, bench_plank)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/BEN/BEN-PLK-MDR-160/BEN-PLK-MDR-160.blend",
+  "glb": "library/furniture/BEN/BEN-PLK-MDR-160/BEN-PLK-MDR-160.glb",
+  "web_glb": "library/furniture/BEN/BEN-PLK-MDR-160/BEN-PLK-MDR-160_web.glb",
+  "plan_svg": "library/furniture/BEN/BEN-PLK-MDR-160/BEN-PLK-MDR-160_plan.svg",
+  "ifc": "library/furniture/BEN/BEN-PLK-MDR-160/BEN-PLK-MDR-160.ifc",
+  "thumb": "library/furniture/BEN/BEN-PLK-MDR-160/BEN-PLK-MDR-160_thumb.png",
+  "textures": "library/furniture/BEN/BEN-PLK-MDR-160/textures/"
+ },
+ "build_log": [
+  "   0.2s geometry ok dims=[1.6, 0.36, 0.4522] faces=472 slots=['wood', 'legs']",
+  "   0.2s seat height 0.45",
+  "   1.1s blend + full glb ok, textures=3",
+  "   2.1s plan svg ok",
+  "   2.3s ifc ok",
+  " 292.9s thumbnail ok",
+  " 293.1s web glb 0.24 MB, tex 1024px q82, tris 1072, draco=False"
+ ]
+}

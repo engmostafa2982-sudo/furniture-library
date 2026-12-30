@@ -1,0 +1,47 @@
+{
+ "code": "HOK-BLK-MDR-015",
+ "dims_m": [
+  0.19,
+  0.0725,
+  0.0545
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "metal"
+ ],
+ "full_tris": 2560,
+ "web_tris": 2560,
+ "web_bytes": 351124,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "HOK-BLK-MDR-015_MatteBlackPVD001_Color_2k.jpg",
+  "HOK-BLK-MDR-015_MatteBlackPVD001_NormalGL_2k.jpg",
+  "HOK-BLK-MDR-015_MatteBlackPVD001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/bath_warm.py, robe_hooks)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/decor/HOK/HOK-BLK-MDR-015/HOK-BLK-MDR-015.blend",
+  "glb": "library/decor/HOK/HOK-BLK-MDR-015/HOK-BLK-MDR-015.glb",
+  "web_glb": "library/decor/HOK/HOK-BLK-MDR-015/HOK-BLK-MDR-015_web.glb",
+  "plan_svg": "library/decor/HOK/HOK-BLK-MDR-015/HOK-BLK-MDR-015_plan.svg",
+  "ifc": "library/decor/HOK/HOK-BLK-MDR-015/HOK-BLK-MDR-015.ifc",
+  "thumb": "library/decor/HOK/HOK-BLK-MDR-015/HOK-BLK-MDR-015_thumb.png",
+  "textures": "library/decor/HOK/HOK-BLK-MDR-015/textures/"
+ },
+ "build_log": [
+  "   0.3s geometry ok dims=[0.19, 0.0725, 0.0545] faces=1168 slots=['metal']",
+  "   0.3s seat height None",
+  "   1.2s blend + full glb ok, textures=3",
+  "   4.4s plan svg ok",
+  "   4.9s ifc ok",
+  " 281.0s thumbnail ok",
+  " 281.2s web glb 0.35 MB, tex 1024px q82, tris 2560, draco=False"
+ ]
+}

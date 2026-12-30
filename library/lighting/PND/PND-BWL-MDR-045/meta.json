@@ -1,0 +1,55 @@
+{
+ "code": "PND-BWL-MDR-045",
+ "dims_m": [
+  0.45,
+  0.456,
+  1.06
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "glass",
+  "metal",
+  "bulb"
+ ],
+ "full_tris": 8116,
+ "web_tris": 8116,
+ "web_bytes": 322656,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "PND-BWL-MDR-045_BulbWarm001_Color_2k.jpg",
+  "PND-BWL-MDR-045_BulbWarm001_NormalGL_2k.jpg",
+  "PND-BWL-MDR-045_BulbWarm001_Roughness_2k.jpg",
+  "PND-BWL-MDR-045_ChromePolished001_Color_2k.jpg",
+  "PND-BWL-MDR-045_ChromePolished001_NormalGL_2k.jpg",
+  "PND-BWL-MDR-045_ChromePolished001_Roughness_2k.jpg",
+  "PND-BWL-MDR-045_GlassOpal001_Color_2k.jpg",
+  "PND-BWL-MDR-045_GlassOpal001_NormalGL_2k.jpg",
+  "PND-BWL-MDR-045_GlassOpal001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/warm_living.py, pendant_bowl)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/lighting/PND/PND-BWL-MDR-045/PND-BWL-MDR-045.blend",
+  "glb": "library/lighting/PND/PND-BWL-MDR-045/PND-BWL-MDR-045.glb",
+  "web_glb": "library/lighting/PND/PND-BWL-MDR-045/PND-BWL-MDR-045_web.glb",
+  "plan_svg": "library/lighting/PND/PND-BWL-MDR-045/PND-BWL-MDR-045_plan.svg",
+  "ifc": "library/lighting/PND/PND-BWL-MDR-045/PND-BWL-MDR-045.ifc",
+  "thumb": "library/lighting/PND/PND-BWL-MDR-045/PND-BWL-MDR-045_thumb.png",
+  "textures": "library/lighting/PND/PND-BWL-MDR-045/textures/"
+ },
+ "build_log": [
+  "   0.3s geometry ok dims=[0.45, 0.456, 1.06] faces=4222 slots=['glass', 'metal', 'bulb']",
+  "   0.3s seat height None",
+  "   0.9s blend + full glb ok, textures=9",
+  "  10.7s plan svg ok",
+  "  11.3s ifc ok",
+  " 315.7s thumbnail ok",
+  " 315.8s web glb 0.32 MB, tex 1024px q82, tris 8116, draco=False"
+ ]
+}
