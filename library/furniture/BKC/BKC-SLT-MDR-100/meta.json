@@ -1,0 +1,52 @@
+{
+ "code": "BKC-SLT-MDR-100",
+ "dims_m": [
+  1.0,
+  0.378,
+  1.9
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "wood",
+  "door",
+  "handle"
+ ],
+ "full_tris": 2684,
+ "web_tris": 2684,
+ "web_bytes": 501536,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "BKC-SLT-MDR-100_PaintBlack001_Color_2k.jpg",
+  "BKC-SLT-MDR-100_PaintBlack001_NormalGL_2k.jpg",
+  "BKC-SLT-MDR-100_PaintBlack001_Roughness_2k.jpg",
+  "BKC-SLT-MDR-100_Wood068Smoked_Color_2k.jpg",
+  "BKC-SLT-MDR-100_Wood068Smoked_NormalGL_2k.jpg",
+  "BKC-SLT-MDR-100_Wood068Smoked_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/scandi_office.py, bookcase_slatted)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/BKC/BKC-SLT-MDR-100/BKC-SLT-MDR-100.blend",
+  "glb": "library/furniture/BKC/BKC-SLT-MDR-100/BKC-SLT-MDR-100.glb",
+  "web_glb": "library/furniture/BKC/BKC-SLT-MDR-100/BKC-SLT-MDR-100_web.glb",
+  "plan_svg": "library/furniture/BKC/BKC-SLT-MDR-100/BKC-SLT-MDR-100_plan.svg",
+  "ifc": "library/furniture/BKC/BKC-SLT-MDR-100/BKC-SLT-MDR-100.ifc",
+  "thumb": "library/furniture/BKC/BKC-SLT-MDR-100/BKC-SLT-MDR-100_thumb.png",
+  "textures": "library/furniture/BKC/BKC-SLT-MDR-100/textures/"
+ },
+ "build_log": [
+  "   1.9s geometry ok dims=[1.0, 0.378, 1.9] faces=1406 slots=['wood', 'door', 'handle']",
+  "   1.9s seat height None",
+  "   3.9s blend + full glb ok, textures=6",
+  "   5.5s plan svg ok",
+  "   5.7s ifc ok",
+  " 315.8s thumbnail ok",
+  " 319.3s web glb 0.50 MB, tex 1024px q82, tris 2684, draco=False"
+ ]
+}

@@ -1,0 +1,56 @@
+{
+ "code": "TLP-PIV-MDR-048",
+ "dims_m": [
+  0.16,
+  0.5324,
+  0.4228
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "base",
+  "metal",
+  "shade",
+  "bulb"
+ ],
+ "full_tris": 13560,
+ "web_tris": 13560,
+ "web_bytes": 615196,
+ "web_tex_px": 1024,
+ "web_draco": true,
+ "textures": [
+  "TLP-PIV-MDR-048_BulbWarm001_Color_2k.jpg",
+  "TLP-PIV-MDR-048_BulbWarm001_NormalGL_2k.jpg",
+  "TLP-PIV-MDR-048_BulbWarm001_Roughness_2k.jpg",
+  "TLP-PIV-MDR-048_Marble016_Color_2k.jpg",
+  "TLP-PIV-MDR-048_Marble016_NormalGL_2k.jpg",
+  "TLP-PIV-MDR-048_Marble016_Roughness_2k.jpg",
+  "TLP-PIV-MDR-048_MatteBlackPVD001_Color_2k.jpg",
+  "TLP-PIV-MDR-048_MatteBlackPVD001_NormalGL_2k.jpg",
+  "TLP-PIV-MDR-048_MatteBlackPVD001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/scandi_office.py, lamp_desk_pivot)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/lighting/TLP/TLP-PIV-MDR-048/TLP-PIV-MDR-048.blend",
+  "glb": "library/lighting/TLP/TLP-PIV-MDR-048/TLP-PIV-MDR-048.glb",
+  "web_glb": "library/lighting/TLP/TLP-PIV-MDR-048/TLP-PIV-MDR-048_web.glb",
+  "plan_svg": "library/lighting/TLP/TLP-PIV-MDR-048/TLP-PIV-MDR-048_plan.svg",
+  "ifc": "library/lighting/TLP/TLP-PIV-MDR-048/TLP-PIV-MDR-048.ifc",
+  "thumb": "library/lighting/TLP/TLP-PIV-MDR-048/TLP-PIV-MDR-048_thumb.png",
+  "textures": "library/lighting/TLP/TLP-PIV-MDR-048/textures/"
+ },
+ "build_log": [
+  "   1.2s geometry ok dims=[0.16, 0.5324, 0.4228] faces=6616 slots=['base', 'metal', 'shade', 'bulb']",
+  "   1.2s seat height None",
+  "   3.5s blend + full glb ok, textures=9",
+  "  18.3s plan svg ok",
+  "  18.6s ifc ok",
+  " 281.9s thumbnail ok",
+  " 289.3s web glb 0.62 MB, tex 1024px q80, tris 13560, draco=True"
+ ]
+}

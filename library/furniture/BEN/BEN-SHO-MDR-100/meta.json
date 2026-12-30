@@ -1,0 +1,51 @@
+{
+ "code": "BEN-SHO-MDR-100",
+ "dims_m": [
+  1.0,
+  0.38,
+  0.492
+ ],
+ "seat_height_m": 0.45,
+ "slots": [
+  "wood",
+  "cushion"
+ ],
+ "full_tris": 27536,
+ "web_tris": 27536,
+ "web_bytes": 870004,
+ "web_tex_px": 1024,
+ "web_draco": true,
+ "textures": [
+  "BEN-SHO-MDR-100_Fabric066Charcoal_Color_2k.jpg",
+  "BEN-SHO-MDR-100_Fabric066Charcoal_NormalGL_2k.jpg",
+  "BEN-SHO-MDR-100_Fabric066Charcoal_Roughness_2k.jpg",
+  "BEN-SHO-MDR-100_PaintBlack001_Color_2k.jpg",
+  "BEN-SHO-MDR-100_PaintBlack001_NormalGL_2k.jpg",
+  "BEN-SHO-MDR-100_PaintBlack001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/entrance.py, bench_shoe)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/BEN/BEN-SHO-MDR-100/BEN-SHO-MDR-100.blend",
+  "glb": "library/furniture/BEN/BEN-SHO-MDR-100/BEN-SHO-MDR-100.glb",
+  "web_glb": "library/furniture/BEN/BEN-SHO-MDR-100/BEN-SHO-MDR-100_web.glb",
+  "plan_svg": "library/furniture/BEN/BEN-SHO-MDR-100/BEN-SHO-MDR-100_plan.svg",
+  "ifc": "library/furniture/BEN/BEN-SHO-MDR-100/BEN-SHO-MDR-100.ifc",
+  "thumb": "library/furniture/BEN/BEN-SHO-MDR-100/BEN-SHO-MDR-100_thumb.png",
+  "textures": "library/furniture/BEN/BEN-SHO-MDR-100/textures/"
+ },
+ "build_log": [
+  "   1.1s geometry ok dims=[1.0, 0.38, 0.492] faces=14252 slots=['wood', 'cushion']",
+  "   1.1s seat height 0.45",
+  "   3.9s blend + full glb ok, textures=6",
+  "  29.6s plan svg ok",
+  "  30.5s ifc ok",
+  " 406.5s thumbnail ok",
+  " 412.0s web glb 0.87 MB, tex 1024px q80, tris 27536, draco=True"
+ ]
+}

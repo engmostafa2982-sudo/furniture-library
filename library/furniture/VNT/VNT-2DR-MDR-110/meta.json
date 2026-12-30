@@ -1,0 +1,57 @@
+{
+ "code": "VNT-2DR-MDR-110",
+ "dims_m": [
+  1.1,
+  0.461,
+  0.76
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "body",
+  "drawer",
+  "handle",
+  "legs"
+ ],
+ "full_tris": 1376,
+ "web_tris": 1376,
+ "web_bytes": 781584,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "VNT-2DR-MDR-110_MatteBlackPVD001_Color_2k.jpg",
+  "VNT-2DR-MDR-110_MatteBlackPVD001_NormalGL_2k.jpg",
+  "VNT-2DR-MDR-110_MatteBlackPVD001_Roughness_2k.jpg",
+  "VNT-2DR-MDR-110_Metal046A_Color_2k.jpg",
+  "VNT-2DR-MDR-110_Metal046A_Metalness_2k.jpg",
+  "VNT-2DR-MDR-110_Metal046A_NormalGL_2k.jpg",
+  "VNT-2DR-MDR-110_Metal046A_Roughness_2k.jpg",
+  "VNT-2DR-MDR-110_Wood066_Color_2k.jpg",
+  "VNT-2DR-MDR-110_Wood066_NormalGL_2k.jpg",
+  "VNT-2DR-MDR-110_Wood066_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/bedroom.py, dressing_table)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/VNT/VNT-2DR-MDR-110/VNT-2DR-MDR-110.blend",
+  "glb": "library/furniture/VNT/VNT-2DR-MDR-110/VNT-2DR-MDR-110.glb",
+  "web_glb": "library/furniture/VNT/VNT-2DR-MDR-110/VNT-2DR-MDR-110_web.glb",
+  "plan_svg": "library/furniture/VNT/VNT-2DR-MDR-110/VNT-2DR-MDR-110_plan.svg",
+  "ifc": "library/furniture/VNT/VNT-2DR-MDR-110/VNT-2DR-MDR-110.ifc",
+  "thumb": "library/furniture/VNT/VNT-2DR-MDR-110/VNT-2DR-MDR-110_thumb.png",
+  "textures": "library/furniture/VNT/VNT-2DR-MDR-110/textures/"
+ },
+ "build_log": [
+  "   0.2s geometry ok dims=[1.1, 0.461, 0.76] faces=752 slots=['body', 'drawer', 'handle', 'legs']",
+  "   0.2s seat height None",
+  "   5.4s blend + full glb ok, textures=10",
+  "   8.2s plan svg ok",
+  "   8.9s ifc ok",
+  " 324.6s thumbnail ok",
+  " 331.4s web glb 0.78 MB, tex 1024px q82, tris 1376, draco=False"
+ ]
+}

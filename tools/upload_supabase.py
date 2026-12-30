@@ -44,7 +44,7 @@ for bucket, key, path, code in plan():
     ct = CT.get(ext) or mimetypes.guess_type(path)[0] or "application/octet-stream"
     r = subprocess.run(["curl", "-s", "-w", "\n%{http_code}", "-X", "POST",
                         f"{URL}/storage/v1/object/{bucket}/{key}",
-                        "-H", f"apikey: {KEY}", "-H", f"Authorization: Bearer {KEY}",
+                        "-H", f"apikey: {KEY}", *([] if KEY.startswith("sb_secret_") else ["-H", f"Authorization: Bearer {KEY}"]),
                         "-H", f"Content-Type: {ct}", "-H", "x-upsert: false",
                         "--data-binary", f"@{path}"], capture_output=True, text=True)
     body, _, status = r.stdout.strip().rpartition("\n")

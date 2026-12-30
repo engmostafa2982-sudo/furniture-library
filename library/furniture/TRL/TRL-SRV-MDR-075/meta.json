@@ -1,0 +1,54 @@
+{
+ "code": "TRL-SRV-MDR-075",
+ "dims_m": [
+  0.7309,
+  0.57,
+  0.7836
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "wood",
+  "legs",
+  "trim",
+  "metal"
+ ],
+ "full_tris": 5924,
+ "web_tris": 5924,
+ "web_bytes": 613768,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "TRL-SRV-MDR-075_Metal046A_Color_2k.jpg",
+  "TRL-SRV-MDR-075_Metal046A_Metalness_2k.jpg",
+  "TRL-SRV-MDR-075_Metal046A_NormalGL_2k.jpg",
+  "TRL-SRV-MDR-075_Metal046A_Roughness_2k.jpg",
+  "TRL-SRV-MDR-075_Wood068Smoked_Color_2k.jpg",
+  "TRL-SRV-MDR-075_Wood068Smoked_NormalGL_2k.jpg",
+  "TRL-SRV-MDR-075_Wood068Smoked_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/scandi_dining.py, trolley_serving_oak)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/TRL/TRL-SRV-MDR-075/TRL-SRV-MDR-075.blend",
+  "glb": "library/furniture/TRL/TRL-SRV-MDR-075/TRL-SRV-MDR-075.glb",
+  "web_glb": "library/furniture/TRL/TRL-SRV-MDR-075/TRL-SRV-MDR-075_web.glb",
+  "plan_svg": "library/furniture/TRL/TRL-SRV-MDR-075/TRL-SRV-MDR-075_plan.svg",
+  "ifc": "library/furniture/TRL/TRL-SRV-MDR-075/TRL-SRV-MDR-075.ifc",
+  "thumb": "library/furniture/TRL/TRL-SRV-MDR-075/TRL-SRV-MDR-075_thumb.png",
+  "textures": "library/furniture/TRL/TRL-SRV-MDR-075/textures/"
+ },
+ "build_log": [
+  "   0.4s geometry ok dims=[0.7309, 0.57, 0.7836] faces=2942 slots=['wood', 'legs', 'trim', 'metal']",
+  "   0.4s seat height None",
+  "   5.8s blend + full glb ok, textures=7",
+  "  14.4s plan svg ok",
+  "  15.2s ifc ok",
+  " 346.9s thumbnail ok",
+  " 354.6s web glb 0.61 MB, tex 1024px q82, tris 5924, draco=False"
+ ]
+}

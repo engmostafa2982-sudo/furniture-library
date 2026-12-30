@@ -1,0 +1,1973 @@
+{
+ "batch": "30-modern-new",
+ "items": [
+  {
+   "code": "DCH-CNT-MDR-050",
+   "type": "dining_chair",
+   "section": "furniture",
+   "form_family": "MOD",
+   "name_en": "Cantilever dining chair, chrome tube, grey upholstery",
+   "name_ar": "كرسي سفرة كانتيليفر، مواسير كروم وتنجيد رمادي",
+   "source": {
+    "kind": "procedural",
+    "builder": "modern_b30.chair_cantilever",
+    "params": {}
+   },
+   "slots": {
+    "metal": [
+     "MAT-MET-CHR-001",
+     "MAT-MET-MBK-001"
+    ],
+    "fabric": [
+     "MAT-FAB-CHR-066",
+     "MAT-FAB-FOG-066",
+     "MAT-LEA-BLK-029"
+    ]
+   },
+   "default_materials": {
+    "metal": "MAT-MET-CHR-001",
+    "fabric": "MAT-FAB-CHR-066"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "dining",
+    "home_office"
+   ],
+   "seats": 1,
+   "seat_height": 0.46,
+   "clearance": {
+    "front": 0.6,
+    "back": 0.3,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "mid",
+   "price_sar": 1450,
+   "price_est": true,
+   "spec_en": "Cantilever dining chair: one continuous chromed steel tube per side forming skid, front, seat support and back post, with an upholstered seat pad and back pad in grey woven fabric, (size to follow).",
+   "spec_ar": "كرسي سفرة كانتيليفر: ماسورة كروم واحدة متصلة في كل جنب بتعمل الأرضية والقدام والقعدة والضهر، بخدادية قعدة وضهر منجدين قماش رمادي، (size to follow)."
+  },
+  {
+   "code": "DCH-CNL-MDR-050",
+   "type": "dining_chair",
+   "section": "furniture",
+   "form_family": "MOD",
+   "name_en": "Cantilever dining chair, black frame, black leather",
+   "name_ar": "كرسي سفرة كانتيليفر، فريم أسود وجلد أسود",
+   "source": {
+    "kind": "procedural",
+    "builder": "modern_b30.chair_cantilever",
+    "params": {}
+   },
+   "slots": {
+    "metal": [
+     "MAT-MET-MBK-001",
+     "MAT-MET-CHR-001"
+    ],
+    "fabric": [
+     "MAT-LEA-BLK-029",
+     "MAT-LEA-GRY-029",
+     "MAT-LEA-TAN-029"
+    ]
+   },
+   "default_materials": {
+    "metal": "MAT-MET-MBK-001",
+    "fabric": "MAT-LEA-BLK-029"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "dining",
+    "home_office"
+   ],
+   "seats": 1,
+   "seat_height": 0.46,
+   "clearance": {
+    "front": 0.6,
+    "back": 0.3,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "mid",
+   "price_sar": 1750,
+   "price_est": true,
+   "spec_en": "Cantilever dining chair in matt black steel tube with seat and back pads in black leather, (size to follow).",
+   "spec_ar": "كرسي سفرة كانتيليفر مواسير حديد أسود مطفي بخدادية قعدة وضهر جلد أسود، (size to follow)."
+  },
+  {
+   "code": "DCH-PLY-MDR-050",
+   "type": "dining_chair",
+   "section": "furniture",
+   "form_family": "MOD",
+   "name_en": "Moulded plywood shell chair, black legs",
+   "name_ar": "كرسي قشرة أبلكاش مشكل، رجول سودا",
+   "source": {
+    "kind": "procedural",
+    "builder": "modern_b30.chair_ply_shell",
+    "params": {}
+   },
+   "slots": {
+    "wood": [
+     "MAT-WOD-WAL-066",
+     "MAT-WOD-SMK-068",
+     "MAT-PNT-BLK-001",
+     "MAT-PNT-WHT-001"
+    ],
+    "metal": [
+     "MAT-MET-MBK-001",
+     "MAT-MET-CHR-001"
+    ]
+   },
+   "default_materials": {
+    "wood": "MAT-WOD-WAL-066",
+    "metal": "MAT-MET-MBK-001"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "dining",
+    "home_office"
+   ],
+   "seats": 1,
+   "seat_height": 0.45,
+   "clearance": {
+    "front": 0.6,
+    "back": 0.3,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "mid",
+   "price_sar": 1150,
+   "price_est": true,
+   "spec_en": "Dining chair: one-piece moulded walnut-veneer plywood seat and back on four slim black steel legs with a welded under-frame, (size to follow).",
+   "spec_ar": "كرسي سفرة: قعدة وضهر قطعة واحدة أبلكاش مشكل بقشرة جوز، على 4 رجول حديد أسود رفيعة بشاسيه ملحوم، (size to follow)."
+  },
+  {
+   "code": "DCH-PLW-MDR-050",
+   "type": "dining_chair",
+   "section": "furniture",
+   "form_family": "MOD",
+   "name_en": "Moulded shell chair, white lacquer, chrome legs",
+   "name_ar": "كرسي قشرة مشكلة، لاكيه أبيض ورجول كروم",
+   "source": {
+    "kind": "procedural",
+    "builder": "modern_b30.chair_ply_shell",
+    "params": {}
+   },
+   "slots": {
+    "wood": [
+     "MAT-PNT-WHT-001",
+     "MAT-PNT-BLK-001",
+     "MAT-PNT-GRG-001"
+    ],
+    "metal": [
+     "MAT-MET-CHR-001",
+     "MAT-MET-MBK-001"
+    ]
+   },
+   "default_materials": {
+    "wood": "MAT-PNT-WHT-001",
+    "metal": "MAT-MET-CHR-001"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "dining",
+    "home_office"
+   ],
+   "seats": 1,
+   "seat_height": 0.45,
+   "clearance": {
+    "front": 0.6,
+    "back": 0.3,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "mid",
+   "price_sar": 1150,
+   "price_est": true,
+   "spec_en": "Dining chair: one-piece moulded plywood seat and back in white satin lacquer on four slim chromed steel legs, (size to follow).",
+   "spec_ar": "كرسي سفرة: قعدة وضهر قطعة واحدة أبلكاش مشكل لاكيه أبيض ساتان، على 4 رجول كروم رفيعة، (size to follow)."
+  },
+  {
+   "code": "STL-TRI-MDR-036",
+   "type": "stool",
+   "section": "furniture",
+   "form_family": "MOD",
+   "name_en": "Three-leg steel stool, leather pad",
+   "name_ar": "إسكملة حديد 3 رجول، قعدة جلد",
+   "source": {
+    "kind": "procedural",
+    "builder": "modern_b30.stool_tri_steel",
+    "params": {}
+   },
+   "slots": {
+    "metal": [
+     "MAT-MET-MBK-001",
+     "MAT-MET-CHR-001",
+     "MAT-MET-BRS-007"
+    ],
+    "leather": [
+     "MAT-LEA-BLK-029",
+     "MAT-LEA-TAN-029",
+     "MAT-LEA-GRY-029"
+    ]
+   },
+   "default_materials": {
+    "metal": "MAT-MET-MBK-001",
+    "leather": "MAT-LEA-BLK-029"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "living",
+    "master_bedroom",
+    "home_office"
+   ],
+   "seats": 1,
+   "seat_height": 0.46,
+   "clearance": {
+    "front": 0.0,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "budget",
+   "price_sar": 650,
+   "price_est": true,
+   "spec_en": "Low stool: three splayed black steel rod legs with a ring stretcher under a round black leather seat pad, (size to follow).",
+   "spec_ar": "إسكملة واطية: 3 رجول سيخ حديد أسود مفتوحة بحلقة ربط، تحت قعدة مدورة جلد أسود، (size to follow)."
+  },
+  {
+   "code": "STL-ARC-MDR-042",
+   "type": "stool",
+   "section": "furniture",
+   "form_family": "MOD",
+   "name_en": "Arched block stool, black oak",
+   "name_ar": "إسكملة بلوك بقوس، بلوط أسود",
+   "source": {
+    "kind": "procedural",
+    "builder": "modern_b30.stool_block_arch",
+    "params": {}
+   },
+   "slots": {
+    "wood": [
+     "MAT-PNT-BLK-001",
+     "MAT-WOD-SMK-068",
+     "MAT-WOD-WAL-066",
+     "MAT-CON-GRY-001"
+    ]
+   },
+   "default_materials": {
+    "wood": "MAT-PNT-BLK-001"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "living",
+    "master_bedroom",
+    "entrance"
+   ],
+   "seats": 1,
+   "seat_height": 0.45,
+   "clearance": {
+    "front": 0.0,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "mid",
+   "price_sar": 980,
+   "price_est": true,
+   "spec_en": "Stool / side table: a solid block cut through by a deep round-headed arch, black-stained oak, (size to follow).",
+   "spec_ar": "إسكملة أو ترابيزة جنب: بلوك مصمت مخرم بقوس عميق، بلوط مصبوغ أسود، (size to follow)."
+  },
+  {
+   "code": "POF-BLK-MDR-110",
+   "type": "ottoman",
+   "section": "furniture",
+   "form_family": "MOD",
+   "name_en": "Tailored ottoman on a recessed plinth, grey",
+   "name_ar": "أوتومان منجد على قاعدة داخلة، رمادي",
+   "source": {
+    "kind": "procedural",
+    "builder": "modern_b30.ottoman_block",
+    "params": {}
+   },
+   "slots": {
+    "fabric": [
+     "MAT-FAB-CHR-066",
+     "MAT-FAB-FOG-066",
+     "MAT-FAB-BCL-001",
+     "MAT-LEA-BLK-029"
+    ],
+    "base": [
+     "MAT-PNT-BLK-001",
+     "MAT-WOD-SMK-068"
+    ]
+   },
+   "default_materials": {
+    "fabric": "MAT-FAB-CHR-066",
+    "base": "MAT-PNT-BLK-001"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "living",
+    "master_bedroom"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.4,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "mid",
+   "price_sar": 2400,
+   "price_est": true,
+   "spec_en": "Ottoman: a tailored upholstered block with welted edges in grey woven fabric, floating on a recessed black plinth, (size to follow).",
+   "spec_ar": "أوتومان: بلوك منجد بكرانيش قماش رمادي، طاير على قاعدة سودا داخلة لجوه، (size to follow)."
+  },
+  {
+   "code": "WSC-HLO-MDR-030",
+   "type": "wall_light",
+   "section": "lighting",
+   "form_family": "MOD",
+   "name_en": "Halo disc wall light, matt black",
+   "name_ar": "أبليك ديسك بهالة نور، أسود مطفي",
+   "source": {
+    "kind": "procedural",
+    "builder": "modern_b30.wall_light_halo",
+    "params": {}
+   },
+   "slots": {
+    "metal": [
+     "MAT-MET-MBK-001",
+     "MAT-PNT-WHT-001",
+     "MAT-MET-BRS-007"
+    ],
+    "glass": [
+     "MAT-GLS-OPL-001"
+    ]
+   },
+   "default_materials": {
+    "metal": "MAT-MET-MBK-001",
+    "glass": "MAT-GLS-OPL-001"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "living",
+    "master_bedroom",
+    "entrance"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.0,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "budget",
+   "price_sar": 690,
+   "price_est": true,
+   "spec_en": "Wall light: a flat 30 cm metal disc stood off the wall on a hidden drum, washing a halo of LED light (2700 K) on the wall behind, (size to follow).",
+   "spec_ar": "أبليك: ديسك معدن 30 سم بعيد عن الحيطة على أسطوانة مخفية، بيعمل هالة نور LED (2700 كلفن) على الحيطة اللي وراه، (size to follow)."
+  },
+  {
+   "code": "WSC-HLB-MDR-022",
+   "type": "wall_light",
+   "section": "lighting",
+   "form_family": "MOD",
+   "name_en": "Small halo wall light, brushed brass",
+   "name_ar": "أبليك هالة صغير، نحاس مطفي",
+   "source": {
+    "kind": "procedural",
+    "builder": "modern_b30.wall_light_halo",
+    "params": {
+     "Dm": 0.22,
+     "depth": 0.05
+    }
+   },
+   "slots": {
+    "metal": [
+     "MAT-MET-BRS-007",
+     "MAT-MET-MBK-001",
+     "MAT-MET-CHR-001"
+    ],
+    "glass": [
+     "MAT-GLS-OPL-001"
+    ]
+   },
+   "default_materials": {
+    "metal": "MAT-MET-BRS-007",
+    "glass": "MAT-GLS-OPL-001"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "master_bedroom",
+    "entrance",
+    "bathroom"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.0,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "budget",
+   "price_sar": 520,
+   "price_est": true,
+   "spec_en": "Wall light: a 22 cm brushed-brass disc on a hidden drum, LED halo (2700 K), (size to follow).",
+   "spec_ar": "أبليك: ديسك نحاس مطفي 22 سم على أسطوانة مخفية، هالة نور LED (2700 كلفن)، (size to follow)."
+  },
+  {
+   "code": "WSC-TUB-MDR-060",
+   "type": "wall_light",
+   "section": "lighting",
+   "form_family": "MOD",
+   "name_en": "Linear opal tube wall light, chrome",
+   "name_ar": "أبليك أنبوبة أوبال طولية، كروم",
+   "source": {
+    "kind": "procedural",
+    "builder": "modern_b30.wall_light_tube",
+    "params": {}
+   },
+   "slots": {
+    "metal": [
+     "MAT-MET-CHR-001",
+     "MAT-MET-MBK-001",
+     "MAT-MET-BRS-007"
+    ],
+    "glass": [
+     "MAT-GLS-OPL-001"
+    ]
+   },
+   "default_materials": {
+    "metal": "MAT-MET-CHR-001",
+    "glass": "MAT-GLS-OPL-001"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "bathroom",
+    "master_bedroom",
+    "living"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.0,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "mid",
+   "price_sar": 780,
+   "price_est": true,
+   "spec_en": "Wall light: a horizontal 60 cm opal tube held in chrome end caps on short arms from a slim backplate, LED, (size to follow).",
+   "spec_ar": "أبليك: أنبوبة أوبال أفقية 60 سم ماسكاها نهايات كروم على دراعات قصيرة من قاعدة رفيعة، LED، (size to follow)."
+  },
+  {
+   "code": "CLG-RNG-MDR-060",
+   "type": "ceiling_light",
+   "section": "lighting",
+   "form_family": "MOD",
+   "name_en": "Slim ring ceiling light, white",
+   "name_ar": "نجفة سقف حلقة رفيعة، أبيض",
+   "source": {
+    "kind": "procedural",
+    "builder": "modern_b30.ceiling_ring_flush",
+    "params": {}
+   },
+   "slots": {
+    "metal": [
+     "MAT-PNT-WHT-001",
+     "MAT-MET-MBK-001",
+     "MAT-MET-BRS-007"
+    ],
+    "glass": [
+     "MAT-GLS-OPL-001"
+    ]
+   },
+   "default_materials": {
+    "metal": "MAT-PNT-WHT-001",
+    "glass": "MAT-GLS-OPL-001"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "living",
+    "master_bedroom",
+    "home_office"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.0,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "mid",
+   "price_sar": 1150,
+   "price_est": true,
+   "spec_en": "Ceiling light: a slim 60 cm aluminium ring with an opal LED diffuser, held off the ceiling on three fine rods, (size to follow).",
+   "spec_ar": "نجفة سقف: حلقة ألومنيوم رفيعة 60 سم بناشر LED أوبال، بعيدة عن السقف على 3 أسياخ رفيعة، (size to follow)."
+  },
+  {
+   "code": "CLG-RNG-MDR-090",
+   "type": "ceiling_light",
+   "section": "lighting",
+   "form_family": "MOD",
+   "name_en": "Large ring ceiling light, black",
+   "name_ar": "نجفة سقف حلقة كبيرة، أسود",
+   "source": {
+    "kind": "procedural",
+    "builder": "modern_b30.ceiling_ring_flush",
+    "params": {
+     "Dm": 0.9
+    }
+   },
+   "slots": {
+    "metal": [
+     "MAT-MET-MBK-001",
+     "MAT-PNT-WHT-001"
+    ],
+    "glass": [
+     "MAT-GLS-OPL-001"
+    ]
+   },
+   "default_materials": {
+    "metal": "MAT-MET-MBK-001",
+    "glass": "MAT-GLS-OPL-001"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "living",
+    "dining",
+    "dining"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.0,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "mid",
+   "price_sar": 1650,
+   "price_est": true,
+   "spec_en": "Ceiling light: a 90 cm matt black aluminium ring with an opal LED diffuser on three rods, (size to follow).",
+   "spec_ar": "نجفة سقف: حلقة ألومنيوم أسود مطفي 90 سم بناشر LED أوبال على 3 أسياخ، (size to follow)."
+  },
+  {
+   "code": "CLG-SQR-MDR-045",
+   "type": "ceiling_light",
+   "section": "lighting",
+   "form_family": "MOD",
+   "name_en": "Square flush ceiling light, white",
+   "name_ar": "نجفة سقف مربعة لازقة، أبيض",
+   "source": {
+    "kind": "procedural",
+    "builder": "modern_b30.ceiling_square_flush",
+    "params": {}
+   },
+   "slots": {
+    "metal": [
+     "MAT-PNT-WHT-001",
+     "MAT-MET-MBK-001",
+     "MAT-PNT-CHR-001"
+    ],
+    "glass": [
+     "MAT-GLS-OPL-001"
+    ]
+   },
+   "default_materials": {
+    "metal": "MAT-PNT-WHT-001",
+    "glass": "MAT-GLS-OPL-001"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "home_office",
+    "entrance",
+    "master_bedroom"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.0,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "mid",
+   "price_sar": 750,
+   "price_est": true,
+   "spec_en": "Ceiling light: a shallow square tray with softened corners and a flush opal LED diffuser, stepped off the ceiling on a smaller neck, (size to follow).",
+   "spec_ar": "نجفة سقف: صينية مربعة قليلة العمق بأركان مدورة وناشر LED أوبال لازق، بعيدة عن السقف برقبة أصغر، (size to follow)."
+  },
+  {
+   "code": "PND-RNG-MDR-080",
+   "type": "chandelier",
+   "section": "lighting",
+   "form_family": "MOD",
+   "name_en": "Two-ring LED chandelier, brushed brass",
+   "name_ar": "نجفة حلقتين LED، نحاس مطفي",
+   "source": {
+    "kind": "procedural",
+    "builder": "modern_b30.chandelier_rings",
+    "params": {}
+   },
+   "slots": {
+    "metal": [
+     "MAT-MET-BRS-007",
+     "MAT-MET-MBK-001",
+     "MAT-MET-CHR-001"
+    ],
+    "glass": [
+     "MAT-GLS-OPL-001"
+    ],
+    "base": [
+     "MAT-MET-BRS-007",
+     "MAT-MET-MBK-001",
+     "MAT-MET-CHR-001"
+    ]
+   },
+   "default_materials": {
+    "metal": "MAT-MET-BRS-007",
+    "glass": "MAT-GLS-OPL-001",
+    "base": "MAT-MET-BRS-007"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "dining",
+    "living"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.0,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "premium",
+   "price_sar": 3400,
+   "price_est": true,
+   "spec_en": "Chandelier: two concentric slim LED rings (80 and 55 cm) hung at different heights on fine wires from a round canopy; drop cut on site, (size to follow).",
+   "spec_ar": "نجفة: حلقتين LED رفيعين متداخلين (80 و55 سم) متعلقين على ارتفاعات مختلفة بأسلاك رفيعة من قاعدة سقف مدورة؛ الطول بيتظبط في الموقع، (size to follow)."
+  },
+  {
+   "code": "LNT-CUB-MDR-026",
+   "type": "lantern",
+   "section": "lighting",
+   "form_family": "MOD",
+   "name_en": "Cube lantern, black steel and glass",
+   "name_ar": "فانوس مكعب، حديد أسود وزجاج",
+   "source": {
+    "kind": "procedural",
+    "builder": "modern_b30.lantern_cube",
+    "params": {}
+   },
+   "slots": {
+    "metal": [
+     "MAT-MET-MBK-001",
+     "MAT-MET-BRS-007",
+     "MAT-MET-SST-001"
+    ],
+    "glass": [
+     "MAT-GLS-CLR-001"
+    ],
+    "wax": [
+     "MAT-WAX-IVR-001"
+    ]
+   },
+   "default_materials": {
+    "metal": "MAT-MET-MBK-001",
+    "glass": "MAT-GLS-CLR-001",
+    "wax": "MAT-WAX-IVR-001"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "living",
+    "entrance",
+    "dining"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.0,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "budget",
+   "price_sar": 420,
+   "price_est": true,
+   "spec_en": "Lantern: a black steel square-section frame with clear glass panes and a flat loop handle, with a pillar candle, (size to follow).",
+   "spec_ar": "فانوس: فريم حديد أسود مربع بألواح زجاج شفاف ومسكة حلقة مسطحة، وجواه شمعة عمود، (size to follow)."
+  },
+  {
+   "code": "BWL-LOW-MDR-046",
+   "type": "bowl",
+   "section": "decor",
+   "form_family": "MOD",
+   "name_en": "Wide low stone bowl, black marble",
+   "name_ar": "طبق حجر واسع واطي، رخام أسود",
+   "source": {
+    "kind": "procedural",
+    "builder": "modern_b30.bowl_wide_low",
+    "params": {}
+   },
+   "slots": {
+    "stone": [
+     "MAT-STN-BLK-016",
+     "MAT-STN-WHT-021",
+     "MAT-STN-TRV-009",
+     "MAT-CON-GRY-001"
+    ]
+   },
+   "default_materials": {
+    "stone": "MAT-STN-BLK-016"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "living",
+    "dining",
+    "entrance"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.0,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "mid",
+   "price_sar": 890,
+   "price_est": true,
+   "spec_en": "Centrepiece bowl turned from solid black marble, wide and shallow with a flat foot ring and squared rim, (size to follow).",
+   "spec_ar": "طبق سنتر مخروط من رخام أسود مصمت، واسع وقليل العمق بقاعدة مسطحة وحرف مربع، (size to follow)."
+  },
+  {
+   "code": "BWL-FTD-MDR-032",
+   "type": "bowl",
+   "section": "decor",
+   "form_family": "MOD",
+   "name_en": "Footed steel bowl, polished stainless",
+   "name_ar": "طبق بقاعدة، ستانلس لامع",
+   "source": {
+    "kind": "procedural",
+    "builder": "modern_b30.bowl_footed_steel",
+    "params": {}
+   },
+   "slots": {
+    "metal": [
+     "MAT-MET-SST-001",
+     "MAT-MET-MBK-001",
+     "MAT-MET-BRS-007"
+    ]
+   },
+   "default_materials": {
+    "metal": "MAT-MET-SST-001"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "dining",
+    "living"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.0,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "budget",
+   "price_sar": 380,
+   "price_est": true,
+   "spec_en": "Footed bowl: a spun polished-stainless hemisphere on a slim stem and round foot, (size to follow).",
+   "spec_ar": "طبق بقاعدة: نص كورة ستانلس لامع مشكل على ساق رفيعة وقاعدة مدورة، (size to follow)."
+  },
+  {
+   "code": "SCU-RNG-MDR-040",
+   "type": "sculpture",
+   "section": "decor",
+   "form_family": "MOD",
+   "name_en": "Ring on block sculpture, black steel and white marble",
+   "name_ar": "مجسم حلقة على بلوك، حديد أسود ورخام أبيض",
+   "source": {
+    "kind": "procedural",
+    "builder": "modern_b30.sculpture_ring_block",
+    "params": {}
+   },
+   "slots": {
+    "metal": [
+     "MAT-MET-MBK-001",
+     "MAT-MET-BRS-007",
+     "MAT-MET-SST-001"
+    ],
+    "stone": [
+     "MAT-STN-WHT-021",
+     "MAT-STN-BLK-016",
+     "MAT-STN-TRV-009"
+    ]
+   },
+   "default_materials": {
+    "metal": "MAT-MET-MBK-001",
+    "stone": "MAT-STN-WHT-021"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "living",
+    "home_office",
+    "entrance"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.0,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "budget",
+   "price_sar": 650,
+   "price_est": true,
+   "spec_en": "Table sculpture: a heavy flat black steel ring stood upright in a slot in a white marble block, (size to follow).",
+   "spec_ar": "مجسم ديكور: حلقة حديد أسود تقيلة مسطحة واقفة في شق في بلوك رخام أبيض، (size to follow)."
+  },
+  {
+   "code": "SCU-ARC-MDR-040",
+   "type": "sculpture",
+   "section": "decor",
+   "form_family": "MOD",
+   "name_en": "Interlocking arcs sculpture, brass",
+   "name_ar": "مجسم قوسين متداخلين، نحاس",
+   "source": {
+    "kind": "procedural",
+    "builder": "modern_b30.sculpture_arcs",
+    "params": {}
+   },
+   "slots": {
+    "metal": [
+     "MAT-MET-BRS-007",
+     "MAT-MET-MBK-001",
+     "MAT-MET-SST-001"
+    ],
+    "base": [
+     "MAT-MET-MBK-001",
+     "MAT-STN-BLK-016"
+    ]
+   },
+   "default_materials": {
+    "metal": "MAT-MET-BRS-007",
+    "base": "MAT-MET-MBK-001"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "living",
+    "home_office"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.0,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "budget",
+   "price_sar": 590,
+   "price_est": true,
+   "spec_en": "Table sculpture: two flat brushed-brass arcs of different radii, one inside the other, on a thin black base, (size to follow).",
+   "spec_ar": "مجسم ديكور: قوسين نحاس مطفي مسطحين بقطرين مختلفين، واحد جوه التاني، على قاعدة سودا رفيعة، (size to follow)."
+  },
+  {
+   "code": "CDL-COL-MDR-031",
+   "type": "candle_holder",
+   "section": "decor",
+   "form_family": "MOD",
+   "name_en": "Three column candle holders, black steel",
+   "name_ar": "3 شمعدانات عمود، حديد أسود",
+   "source": {
+    "kind": "procedural",
+    "builder": "modern_b30.candle_columns",
+    "params": {}
+   },
+   "slots": {
+    "metal": [
+     "MAT-MET-MBK-001",
+     "MAT-MET-BRS-007",
+     "MAT-MET-SST-001"
+    ],
+    "wax": [
+     "MAT-WAX-IVR-001"
+    ]
+   },
+   "default_materials": {
+    "metal": "MAT-MET-MBK-001",
+    "wax": "MAT-WAX-IVR-001"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "living",
+    "dining",
+    "dining"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.0,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "budget",
+   "price_sar": 360,
+   "price_est": true,
+   "spec_en": "Three solid black steel cylinders of graduated height, each holding a pillar candle, (size to follow).",
+   "spec_ar": "3 أسطوانات حديد أسود مصمت بارتفاعات متدرجة، كل واحدة شايلة شمعة عمود، (size to follow)."
+  },
+  {
+   "code": "CLK-BAR-MDR-040",
+   "type": "clock",
+   "section": "decor",
+   "form_family": "MOD",
+   "name_en": "Minimal bar-index wall clock, white and black",
+   "name_ar": "ساعة حيطة مينيمال بعلامات، أبيض وأسود",
+   "source": {
+    "kind": "procedural",
+    "builder": "modern_b30.clock_bar",
+    "params": {}
+   },
+   "slots": {
+    "face": [
+     "MAT-PNT-WHT-001",
+     "MAT-PNT-BLK-001",
+     "MAT-WOD-WAL-066"
+    ],
+    "metal": [
+     "MAT-MET-MBK-001",
+     "MAT-MET-BRS-007"
+    ]
+   },
+   "default_materials": {
+    "face": "MAT-PNT-WHT-001",
+    "metal": "MAT-MET-MBK-001"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "living",
+    "home_office",
+    "dining"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.0,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "budget",
+   "price_sar": 290,
+   "price_est": true,
+   "spec_en": "Wall clock: a white face with twelve slim black bar indices, two flat black hands and a thin black bezel, silent movement, (size to follow).",
+   "spec_ar": "ساعة حيطة: وش أبيض بـ12 علامة رفيعة سودا وعقربين مسطحين سود وإطار أسود رفيع، ماكينة صامتة، (size to follow)."
+  },
+  {
+   "code": "CLK-BAR-MDR-060",
+   "type": "clock",
+   "section": "decor",
+   "form_family": "MOD",
+   "name_en": "Large bar-index wall clock, black and brass",
+   "name_ar": "ساعة حيطة كبيرة بعلامات، أسود ونحاس",
+   "source": {
+    "kind": "procedural",
+    "builder": "modern_b30.clock_bar",
+    "params": {
+     "Dm": 0.6
+    }
+   },
+   "slots": {
+    "face": [
+     "MAT-PNT-BLK-001",
+     "MAT-PNT-WHT-001"
+    ],
+    "metal": [
+     "MAT-MET-BRS-007",
+     "MAT-MET-MBK-001"
+    ]
+   },
+   "default_materials": {
+    "face": "MAT-PNT-BLK-001",
+    "metal": "MAT-MET-BRS-007"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "living",
+    "dining"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.0,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "budget",
+   "price_sar": 480,
+   "price_est": true,
+   "spec_en": "Wall clock, 60 cm: black face with brushed-brass indices, hands and bezel, silent movement, (size to follow).",
+   "spec_ar": "ساعة حيطة 60 سم: وش أسود بعلامات وعقارب وإطار نحاس مطفي، ماكينة صامتة، (size to follow)."
+  },
+  {
+   "code": "TRY-RIM-MDR-050",
+   "type": "tray",
+   "section": "decor",
+   "form_family": "MOD",
+   "name_en": "Rectangular tray, black steel and marble",
+   "name_ar": "صينية مستطيلة، حديد أسود ورخام",
+   "source": {
+    "kind": "procedural",
+    "builder": "modern_b30.tray_rect_rim",
+    "params": {}
+   },
+   "slots": {
+    "metal": [
+     "MAT-MET-MBK-001",
+     "MAT-MET-BRS-007",
+     "MAT-MET-SST-001"
+    ],
+    "base": [
+     "MAT-STN-WHT-021",
+     "MAT-STN-BLK-016",
+     "MAT-LEA-BLK-029"
+    ]
+   },
+   "default_materials": {
+    "metal": "MAT-MET-MBK-001",
+    "base": "MAT-STN-WHT-021"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "living",
+    "dining"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.0,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "budget",
+   "price_sar": 420,
+   "price_est": true,
+   "spec_en": "Serving tray with a folded matt black steel rim and rounded corners, inset white marble base, (size to follow).",
+   "spec_ar": "صينية تقديم بحرف حديد أسود مطفي مطوي وأركان مدورة، وقاعدة رخام أبيض، (size to follow)."
+  },
+  {
+   "code": "HKR-DOT-MDR-060",
+   "type": "coat_hook",
+   "section": "decor",
+   "form_family": "MOD",
+   "name_en": "Five round wall knobs, matt black",
+   "name_ar": "5 علاقات حيطة مدورة، أسود مطفي",
+   "source": {
+    "kind": "procedural",
+    "builder": "modern_b30.hooks_dots",
+    "params": {}
+   },
+   "slots": {
+    "metal": [
+     "MAT-MET-MBK-001",
+     "MAT-MET-BRS-007",
+     "MAT-MET-CHR-001"
+    ]
+   },
+   "default_materials": {
+    "metal": "MAT-MET-MBK-001"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "entrance",
+    "master_bedroom",
+    "bathroom"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.0,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "budget",
+   "price_sar": 260,
+   "price_est": true,
+   "spec_en": "Wall hooks: five round solid knobs on short stems, each on its own round backplate, 60 cm run, (size to follow).",
+   "spec_ar": "علاقات حيطة: 5 زراير مدورة مصمتة على سيقان قصيرة، كل واحدة على قاعدة مدورة، على طول 60 سم، (size to follow)."
+  },
+  {
+   "code": "PED-CUB-MDR-040",
+   "type": "pedestal",
+   "section": "furniture",
+   "form_family": "MOD",
+   "name_en": "Display plinth, white with black marble top",
+   "name_ar": "قاعدة عرض، أبيض بسطح رخام أسود",
+   "source": {
+    "kind": "procedural",
+    "builder": "modern_b30.plinth_cube",
+    "params": {}
+   },
+   "slots": {
+    "body": [
+     "MAT-PNT-WHT-001",
+     "MAT-PNT-BLK-001",
+     "MAT-CON-GRY-001"
+    ],
+    "top": [
+     "MAT-STN-BLK-016",
+     "MAT-STN-WHT-021",
+     "MAT-STN-TRV-009"
+    ]
+   },
+   "default_materials": {
+    "body": "MAT-PNT-WHT-001",
+    "top": "MAT-STN-BLK-016"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "living",
+    "entrance"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.0,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "mid",
+   "price_sar": 1350,
+   "price_est": true,
+   "spec_en": "Display plinth: a square white lacquered column with a recessed shadow-gap toe and a black marble top slab, (size to follow).",
+   "spec_ar": "قاعدة عرض: عمود مربع لاكيه أبيض بقاعدة داخلة وسطح رخام أسود، (size to follow)."
+  },
+  {
+   "code": "DRS-GRV-MDR-140",
+   "type": "dresser",
+   "section": "furniture",
+   "form_family": "MOD",
+   "name_en": "Six-drawer dresser, routed finger grooves, white",
+   "name_ar": "دريسر 6 أدراج بمسكات محفورة، أبيض",
+   "source": {
+    "kind": "procedural",
+    "builder": "modern_b30.dresser_grooved",
+    "params": {}
+   },
+   "slots": {
+    "body": [
+     "MAT-PNT-WHT-001",
+     "MAT-PNT-GRG-001",
+     "MAT-PNT-CHR-001"
+    ],
+    "drawer": [
+     "MAT-PNT-WHT-001",
+     "MAT-PNT-GRG-001",
+     "MAT-WOD-WAL-066"
+    ],
+    "legs": [
+     "MAT-PNT-BLK-001",
+     "MAT-WOD-SMK-068"
+    ]
+   },
+   "default_materials": {
+    "body": "MAT-PNT-WHT-001",
+    "drawer": "MAT-PNT-WHT-001",
+    "legs": "MAT-PNT-BLK-001"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "master_bedroom"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.8,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "premium",
+   "price_sar": 4300,
+   "price_est": true,
+   "spec_en": "Low chest of six drawers in white satin lacquer with a routed finger groove along each front (no handles), on a recessed black plinth, (size to follow).",
+   "spec_ar": "دريسر واطي 6 أدراج لاكيه أبيض ساتان بمسكة محفورة على حرف كل درج (من غير مقابض)، على قاعدة سودا داخلة، (size to follow)."
+  },
+  {
+   "code": "DRS-GRV-MDR-180",
+   "type": "dresser",
+   "section": "furniture",
+   "form_family": "MOD",
+   "name_en": "Nine-drawer wide dresser, walnut",
+   "name_ar": "دريسر عريض 9 أدراج، جوز",
+   "source": {
+    "kind": "procedural",
+    "builder": "modern_b30.dresser_grooved",
+    "params": {
+     "W": 1.8,
+     "n_col": 3
+    }
+   },
+   "slots": {
+    "body": [
+     "MAT-WOD-WAL-066",
+     "MAT-WOD-SMK-068",
+     "MAT-PNT-WHT-001"
+    ],
+    "drawer": [
+     "MAT-WOD-WAL-066",
+     "MAT-WOD-SMK-068",
+     "MAT-PNT-WHT-001"
+    ],
+    "legs": [
+     "MAT-PNT-BLK-001"
+    ]
+   },
+   "default_materials": {
+    "body": "MAT-WOD-WAL-066",
+    "drawer": "MAT-WOD-WAL-066",
+    "legs": "MAT-PNT-BLK-001"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "master_bedroom"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.8,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "premium",
+   "price_sar": 5900,
+   "price_est": true,
+   "spec_en": "Wide chest of nine drawers in walnut with routed finger grooves, on a recessed black plinth, (size to follow).",
+   "spec_ar": "دريسر عريض 9 أدراج جوز بمسكات محفورة، على قاعدة سودا داخلة، (size to follow)."
+  },
+  {
+   "code": "DRS-TLL-MDR-080",
+   "type": "dresser",
+   "section": "furniture",
+   "form_family": "MOD",
+   "name_en": "Tall five-drawer chest, charcoal",
+   "name_ar": "شيفونيرة 5 أدراج، فحمي",
+   "source": {
+    "kind": "procedural",
+    "builder": "modern_b30.dresser_tall_chest",
+    "params": {}
+   },
+   "slots": {
+    "body": [
+     "MAT-PNT-CHR-001",
+     "MAT-PNT-WHT-001",
+     "MAT-WOD-WAL-066"
+    ],
+    "drawer": [
+     "MAT-PNT-CHR-001",
+     "MAT-PNT-WHT-001",
+     "MAT-WOD-WAL-066"
+    ],
+    "legs": [
+     "MAT-WOD-WAL-066",
+     "MAT-PNT-BLK-001"
+    ]
+   },
+   "default_materials": {
+    "body": "MAT-PNT-CHR-001",
+    "drawer": "MAT-PNT-CHR-001",
+    "legs": "MAT-WOD-WAL-066"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "master_bedroom"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.7,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "premium",
+   "price_sar": 3900,
+   "price_est": true,
+   "spec_en": "Tall chest of five drawers in charcoal lacquer, each front bevelled along one edge as a finger pull, on slim tapered walnut legs, (size to follow).",
+   "spec_ar": "شيفونيرة 5 أدراج لاكيه فحمي، كل درج مشطوف من جنب كمسكة، على رجول جوز رفيعة مسلوبة، (size to follow)."
+  },
+  {
+   "code": "CAB-VTR-MDR-090",
+   "type": "display_cabinet",
+   "section": "furniture",
+   "form_family": "MOD",
+   "name_en": "Steel and glass vitrine, black",
+   "name_ar": "فاترينة حديد وزجاج، أسود",
+   "source": {
+    "kind": "procedural",
+    "builder": "modern_b30.vitrine_steel",
+    "params": {}
+   },
+   "slots": {
+    "metal": [
+     "MAT-MET-MBK-001",
+     "MAT-MET-BRS-007"
+    ],
+    "glass": [
+     "MAT-GLS-CLR-001",
+     "MAT-GLS-BRZ-001"
+    ],
+    "wood": [
+     "MAT-WOD-WAL-066",
+     "MAT-WOD-SMK-068",
+     "MAT-PNT-BLK-001"
+    ]
+   },
+   "default_materials": {
+    "metal": "MAT-MET-MBK-001",
+    "glass": "MAT-GLS-CLR-001",
+    "wood": "MAT-WOD-WAL-066"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "living",
+    "dining"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.7,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "premium",
+   "price_sar": 6400,
+   "price_est": true,
+   "spec_en": "Display cabinet: slim black steel square-tube frame, clear glass sides, back, top and doors, two glass shelves and a walnut base drawer. Fix to the wall, (size to follow).",
+   "spec_ar": "فاترينة: فريم مواسير حديد أسود رفيعة، جوانب وضهر وسقف وأبواب زجاج شفاف، رفين زجاج ودرج تحت جوز. لازم تتثبت في الحيطة، (size to follow)."
+  },
+  {
+   "code": "CAB-REE-MDR-100",
+   "type": "cabinet",
+   "section": "furniture",
+   "form_family": "MOD",
+   "name_en": "Reeded two-door cabinet, black",
+   "name_ar": "دولاب بابين مضلع، أسود",
+   "source": {
+    "kind": "procedural",
+    "builder": "modern_b30.cabinet_reeded",
+    "params": {}
+   },
+   "slots": {
+    "body": [
+     "MAT-PNT-BLK-001",
+     "MAT-PNT-WHT-001",
+     "MAT-WOD-WAL-066"
+    ],
+    "door": [
+     "MAT-PNT-BLK-001",
+     "MAT-PNT-WHT-001",
+     "MAT-WOD-WAL-066",
+     "MAT-WOD-SMK-068"
+    ],
+    "legs": [
+     "MAT-MET-MBK-001",
+     "MAT-MET-BRS-007"
+    ]
+   },
+   "default_materials": {
+    "body": "MAT-PNT-BLK-001",
+    "door": "MAT-PNT-BLK-001",
+    "legs": "MAT-MET-MBK-001"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "living",
+    "dining",
+    "master_bedroom"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.7,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "premium",
+   "price_sar": 4600,
+   "price_est": true,
+   "spec_en": "Cabinet: two doors faced in close vertical reeds, black satin lacquer, inner shelves, on a slim black steel base frame, (size to follow).",
+   "spec_ar": "دولاب: بابين عليهم أضلاع طولية قريبة، لاكيه أسود ساتان، أرفف جوه، على شاسيه حديد أسود رفيع، (size to follow)."
+  },
+  {
+   "code": "CHT-FLS-MDR-120",
+   "type": "blanket_chest",
+   "section": "furniture",
+   "form_family": "MOD",
+   "name_en": "Flush lacquered blanket chest, greige",
+   "name_ar": "صندوق بطاطين لاكيه، جريج",
+   "source": {
+    "kind": "procedural",
+    "builder": "modern_b30.chest_flush",
+    "params": {}
+   },
+   "slots": {
+    "body": [
+     "MAT-PNT-GRG-001",
+     "MAT-PNT-WHT-001",
+     "MAT-PNT-BLK-001",
+     "MAT-WOD-WAL-066"
+    ],
+    "lid": [
+     "MAT-PNT-GRG-001",
+     "MAT-PNT-WHT-001",
+     "MAT-PNT-BLK-001",
+     "MAT-WOD-WAL-066"
+    ]
+   },
+   "default_materials": {
+    "body": "MAT-PNT-GRG-001",
+    "lid": "MAT-PNT-GRG-001"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "master_bedroom"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.6,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "premium",
+   "price_sar": 2600,
+   "price_est": true,
+   "spec_en": "Blanket chest: a plain greige-lacquered box with a lift-up lid on soft-close stays, a crisp shadow gap and a recessed finger pull, on a recessed plinth, (size to follow).",
+   "spec_ar": "صندوق بطاطين: صندوق لاكيه جريج بغطا بيترفع على مفصلات هادية، وفاصل ضل ومسكة محفورة، على قاعدة داخلة، (size to follow)."
+  },
+  {
+   "code": "STB-TRX-MDR-060",
+   "type": "tray_table",
+   "section": "furniture",
+   "form_family": "MOD",
+   "name_en": "X-stand tray table, brass tray, black frame",
+   "name_ar": "ترابيزة صينية على حامل X، صينية نحاس وفريم أسود",
+   "source": {
+    "kind": "procedural",
+    "builder": "modern_b30.tray_table_x",
+    "params": {}
+   },
+   "slots": {
+    "metal": [
+     "MAT-MET-BRS-007",
+     "MAT-MET-SST-001",
+     "MAT-MET-MBK-001"
+    ],
+    "frame": [
+     "MAT-MET-MBK-001",
+     "MAT-MET-BRS-007"
+    ]
+   },
+   "default_materials": {
+    "metal": "MAT-MET-BRS-007",
+    "frame": "MAT-MET-MBK-001"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "living",
+    "master_bedroom"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.0,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "mid",
+   "price_sar": 1350,
+   "price_est": true,
+   "spec_en": "Tray table: a round 60 cm brushed-brass tray with a raised rim, lifting off a folding X-stand of flat black steel bars, (size to follow).",
+   "spec_ar": "ترابيزة صينية: صينية نحاس مطفي مدورة 60 سم بحرف مرفوع، بتتشال من على حامل X بيتطبق من شرايح حديد أسود، (size to follow)."
+  },
+  {
+   "code": "BKC-GRD-MDR-120",
+   "type": "bookcase",
+   "section": "furniture",
+   "form_family": "MOD",
+   "name_en": "Steel grid bookcase, black and walnut",
+   "name_ar": "مكتبة شبكة حديد، أسود وجوز",
+   "source": {
+    "kind": "procedural",
+    "builder": "modern_b30.bookcase_grid",
+    "params": {}
+   },
+   "slots": {
+    "metal": [
+     "MAT-MET-MBK-001",
+     "MAT-MET-BRS-007"
+    ],
+    "wood": [
+     "MAT-WOD-WAL-066",
+     "MAT-WOD-SMK-068",
+     "MAT-PNT-WHT-001"
+    ]
+   },
+   "default_materials": {
+    "metal": "MAT-MET-MBK-001",
+    "wood": "MAT-WOD-WAL-066"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "living",
+    "home_office"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.6,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "premium",
+   "price_sar": 4200,
+   "price_est": true,
+   "spec_en": "Open bookcase: a black steel grid of square-tube uprights and rails with walnut shelves dropped into each bay and three bays backed by steel panels. Fix to the wall, (size to follow).",
+   "spec_ar": "مكتبة مفتوحة: شبكة حديد أسود من قوايم وعوارض مربعة، وأرفف جوز في كل خانة، و3 خانات بضهر صاج. لازم تتثبت في الحيطة، (size to follow)."
+  },
+  {
+   "code": "BKC-GRD-MDR-080",
+   "type": "bookcase",
+   "section": "furniture",
+   "form_family": "MOD",
+   "name_en": "Narrow steel grid bookcase, black and smoked oak",
+   "name_ar": "مكتبة شبكة حديد ضيقة، أسود وبلوط مدخن",
+   "source": {
+    "kind": "procedural",
+    "builder": "modern_b30.bookcase_grid",
+    "params": {
+     "W": 0.8,
+     "cols": 2
+    }
+   },
+   "slots": {
+    "metal": [
+     "MAT-MET-MBK-001",
+     "MAT-MET-BRS-007"
+    ],
+    "wood": [
+     "MAT-WOD-SMK-068",
+     "MAT-WOD-WAL-066",
+     "MAT-PNT-WHT-001"
+    ]
+   },
+   "default_materials": {
+    "metal": "MAT-MET-MBK-001",
+    "wood": "MAT-WOD-SMK-068"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "home_office",
+    "master_bedroom"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.6,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "premium",
+   "price_sar": 2900,
+   "price_est": true,
+   "spec_en": "Narrow open bookcase, two bays wide: black steel grid with smoked-oak shelves. Fix to the wall, (size to follow).",
+   "spec_ar": "مكتبة مفتوحة ضيقة بعمودين: شبكة حديد أسود بأرفف بلوط مدخن. لازم تتثبت في الحيطة، (size to follow)."
+  },
+  {
+   "code": "BKC-STG-MDR-160",
+   "type": "bookcase",
+   "section": "furniture",
+   "form_family": "MOD",
+   "name_en": "Staggered bookcase, white lacquer and oak",
+   "name_ar": "مكتبة بفواصل متبادلة، لاكيه أبيض وبلوط",
+   "source": {
+    "kind": "procedural",
+    "builder": "modern_b30.bookcase_stagger",
+    "params": {}
+   },
+   "slots": {
+    "wood": [
+     "MAT-PNT-WHT-001",
+     "MAT-PNT-BLK-001",
+     "MAT-WOD-WAL-066"
+    ],
+    "divider": [
+     "MAT-WOD-SMK-068",
+     "MAT-WOD-WAL-066",
+     "MAT-PNT-BLK-001"
+    ]
+   },
+   "default_materials": {
+    "wood": "MAT-PNT-WHT-001",
+    "divider": "MAT-WOD-SMK-068"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "living",
+    "home_office"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.6,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "premium",
+   "price_sar": 4400,
+   "price_est": true,
+   "spec_en": "Bookcase: thick white-lacquered shelves between slim smoked-oak dividers that step left and right from shelf to shelf like brickwork. Fix to the wall, (size to follow).",
+   "spec_ar": "مكتبة: أرفف تخينة لاكيه أبيض بين فواصل بلوط مدخن رفيعة بتتبادل يمين وشمال من رف لرف زي رص الطوب. لازم تتثبت في الحيطة، (size to follow)."
+  },
+  {
+   "code": "SHF-FLT-MDR-120",
+   "type": "wall_shelf",
+   "section": "furniture",
+   "form_family": "MOD",
+   "name_en": "Set of three floating shelves, walnut",
+   "name_ar": "طقم 3 أرفف طايرة، جوز",
+   "source": {
+    "kind": "procedural",
+    "builder": "modern_b30.shelves_floating",
+    "params": {}
+   },
+   "slots": {
+    "wood": [
+     "MAT-WOD-WAL-066",
+     "MAT-WOD-SMK-068",
+     "MAT-PNT-WHT-001",
+     "MAT-PNT-BLK-001"
+    ]
+   },
+   "default_materials": {
+    "wood": "MAT-WOD-WAL-066"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "living",
+    "home_office",
+    "master_bedroom"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.0,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "mid",
+   "price_sar": 950,
+   "price_est": true,
+   "spec_en": "Three thick walnut floating shelves on hidden steel brackets, stepped in length (120, 98 and 77 cm), (size to follow).",
+   "spec_ar": "3 أرفف جوز تخينة طايرة على كوابيل حديد مخفية، بأطوال متدرجة (120 و98 و77 سم)، (size to follow)."
+  },
+  {
+   "code": "SCR-SLT-MDR-150",
+   "type": "room_divider",
+   "section": "furniture",
+   "form_family": "MOD",
+   "name_en": "Three-panel slatted screen, black steel and walnut",
+   "name_ar": "بارتيشن 3 ضلف بشرايح، حديد أسود وجوز",
+   "source": {
+    "kind": "procedural",
+    "builder": "modern_b30.screen_slat_frame",
+    "params": {}
+   },
+   "slots": {
+    "metal": [
+     "MAT-MET-MBK-001",
+     "MAT-MET-BRS-007"
+    ],
+    "wood": [
+     "MAT-WOD-WAL-066",
+     "MAT-WOD-SMK-068",
+     "MAT-PNT-WHT-001"
+    ]
+   },
+   "default_materials": {
+    "metal": "MAT-MET-MBK-001",
+    "wood": "MAT-WOD-WAL-066"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "living",
+    "master_bedroom",
+    "home_office"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.0,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "premium",
+   "price_sar": 3600,
+   "price_est": true,
+   "spec_en": "Room divider: three hinged panels, each a black steel frame filled with vertical walnut slats spaced their own width apart, (size to follow).",
+   "spec_ar": "بارتيشن: 3 ضلف بمفصلات، كل ضلفة فريم حديد أسود مليان شرايح جوز طولية بينها مسافة قد عرضها، (size to follow)."
+  },
+  {
+   "code": "HBD-CHN-MDR-190",
+   "type": "headboard",
+   "section": "furniture",
+   "form_family": "MOD",
+   "name_en": "Channel-tufted wall headboard, grey and walnut",
+   "name_ar": "ضهر سرير حيطة بقنوات، رمادي وجوز",
+   "source": {
+    "kind": "procedural",
+    "builder": "modern_b30.headboard_channel",
+    "params": {}
+   },
+   "slots": {
+    "fabric": [
+     "MAT-FAB-CHR-066",
+     "MAT-FAB-FOG-066",
+     "MAT-FAB-BCL-001",
+     "MAT-FAB-GRY-084"
+    ],
+    "wood": [
+     "MAT-WOD-WAL-066",
+     "MAT-WOD-SMK-068",
+     "MAT-PNT-BLK-001"
+    ]
+   },
+   "default_materials": {
+    "fabric": "MAT-FAB-CHR-066",
+    "wood": "MAT-WOD-WAL-066"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "master_bedroom"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.0,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "premium",
+   "price_sar": 3900,
+   "price_est": true,
+   "spec_en": "Wall-mounted headboard for a 160 to 180 cm bed: an upholstered panel of eight deep vertical channels in grey woven fabric in a slim walnut frame, (size to follow).",
+   "spec_ar": "ضهر سرير بيتركب على الحيطة لسرير 160 لـ180 سم: لوح منجد من 8 قنوات طولية عميقة قماش رمادي في فريم جوز رفيع، (size to follow)."
+  },
+  {
+   "code": "VNT-SLD-MDR-100",
+   "type": "dressing_table",
+   "section": "furniture",
+   "form_family": "MOD",
+   "name_en": "Sled-leg dressing table, white and black steel",
+   "name_ar": "تسريحة برجول زحافة، أبيض وحديد أسود",
+   "source": {
+    "kind": "procedural",
+    "builder": "modern_b30.dressing_floating",
+    "params": {}
+   },
+   "slots": {
+    "body": [
+     "MAT-PNT-WHT-001",
+     "MAT-PNT-BLK-001",
+     "MAT-WOD-WAL-066"
+    ],
+    "drawer": [
+     "MAT-PNT-WHT-001",
+     "MAT-PNT-BLK-001",
+     "MAT-WOD-WAL-066"
+    ],
+    "metal": [
+     "MAT-MET-MBK-001",
+     "MAT-MET-BRS-007",
+     "MAT-MET-CHR-001"
+    ]
+   },
+   "default_materials": {
+    "body": "MAT-PNT-WHT-001",
+    "drawer": "MAT-PNT-WHT-001",
+    "metal": "MAT-MET-MBK-001"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "master_bedroom"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.7,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "mid",
+   "price_sar": 2400,
+   "price_est": true,
+   "spec_en": "Dressing table: a slim white-lacquered top with one shallow drawer (routed pull), on a bent black steel sled frame at each end, (size to follow).",
+   "spec_ar": "تسريحة: سطح رفيع لاكيه أبيض بدرج واحد قليل العمق (مسكة محفورة)، على فريم حديد أسود متني على شكل زحافة في كل جنب، (size to follow)."
+  },
+  {
+   "code": "MIR-BKL-MDR-070",
+   "type": "mirror",
+   "section": "decor",
+   "form_family": "MOD",
+   "name_en": "Backlit frameless mirror, rounded rectangle",
+   "name_ar": "مراية من غير فريم بإضاءة خلفية، مستطيلة بأركان مدورة",
+   "source": {
+    "kind": "procedural",
+    "builder": "modern_b30.mirror_backlit",
+    "params": {}
+   },
+   "slots": {
+    "glass": [
+     "MAT-GLS-MIR-001"
+    ],
+    "metal": [
+     "MAT-PNT-WHT-001",
+     "MAT-MET-MBK-001"
+    ]
+   },
+   "default_materials": {
+    "glass": "MAT-GLS-MIR-001",
+    "metal": "MAT-PNT-WHT-001"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "bathroom",
+    "master_bedroom",
+    "entrance"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.0,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "mid",
+   "price_sar": 1650,
+   "price_est": true,
+   "spec_en": "Wall mirror: a frameless rounded-rectangle 5 mm silvered glass on a hidden box that throws an LED halo (2700 K) onto the wall, (size to follow).",
+   "spec_ar": "مراية حيطة: زجاج مراية 5 مم من غير فريم مستطيل بأركان مدورة، على صندوق مخفي بيعمل هالة نور LED (2700 كلفن) على الحيطة، (size to follow)."
+  }
+ ]
+}

@@ -1,0 +1,51 @@
+{
+ "code": "CLK-WAL-MDR-030",
+ "dims_m": [
+  0.3,
+  0.04,
+  0.3
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "wood",
+  "metal"
+ ],
+ "full_tris": 2368,
+ "web_tris": 2368,
+ "web_bytes": 648688,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "CLK-WAL-MDR-030_MatteBlackPVD001_Color_2k.jpg",
+  "CLK-WAL-MDR-030_MatteBlackPVD001_NormalGL_2k.jpg",
+  "CLK-WAL-MDR-030_MatteBlackPVD001_Roughness_2k.jpg",
+  "CLK-WAL-MDR-030_Wood066_Color_2k.jpg",
+  "CLK-WAL-MDR-030_Wood066_NormalGL_2k.jpg",
+  "CLK-WAL-MDR-030_Wood066_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/scandi_office.py, clock_oak)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/decor/CLK/CLK-WAL-MDR-030/CLK-WAL-MDR-030.blend",
+  "glb": "library/decor/CLK/CLK-WAL-MDR-030/CLK-WAL-MDR-030.glb",
+  "web_glb": "library/decor/CLK/CLK-WAL-MDR-030/CLK-WAL-MDR-030_web.glb",
+  "plan_svg": "library/decor/CLK/CLK-WAL-MDR-030/CLK-WAL-MDR-030_plan.svg",
+  "ifc": "library/decor/CLK/CLK-WAL-MDR-030/CLK-WAL-MDR-030.ifc",
+  "thumb": "library/decor/CLK/CLK-WAL-MDR-030/CLK-WAL-MDR-030_thumb.png",
+  "textures": "library/decor/CLK/CLK-WAL-MDR-030/textures/"
+ },
+ "build_log": [
+  "   0.2s geometry ok dims=[0.3, 0.04, 0.3] faces=832 slots=['wood', 'metal']",
+  "   0.2s seat height None",
+  "   1.6s blend + full glb ok, textures=6",
+  "   3.4s plan svg ok",
+  "   3.6s ifc ok",
+  " 326.3s thumbnail ok",
+  " 329.0s web glb 0.65 MB, tex 1024px q82, tris 2368, draco=False"
+ ]
+}

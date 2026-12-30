@@ -1,0 +1,51 @@
+{
+ "code": "ARM-SLG-MDR-068",
+ "dims_m": [
+  0.68,
+  0.7613,
+  0.7336
+ ],
+ "seat_height_m": 0.36,
+ "slots": [
+  "wood",
+  "leather"
+ ],
+ "full_tris": 1124,
+ "web_tris": 1124,
+ "web_bytes": 840792,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "ARM-SLG-MDR-068_Leather029Black_Color_2k.jpg",
+  "ARM-SLG-MDR-068_Leather029Black_NormalGL_2k.jpg",
+  "ARM-SLG-MDR-068_Leather029Black_Roughness_2k.jpg",
+  "ARM-SLG-MDR-068_PaintBlack001_Color_2k.jpg",
+  "ARM-SLG-MDR-068_PaintBlack001_NormalGL_2k.jpg",
+  "ARM-SLG-MDR-068_PaintBlack001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/warm_living.py, chair_sling)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/ARM/ARM-SLG-MDR-068/ARM-SLG-MDR-068.blend",
+  "glb": "library/furniture/ARM/ARM-SLG-MDR-068/ARM-SLG-MDR-068.glb",
+  "web_glb": "library/furniture/ARM/ARM-SLG-MDR-068/ARM-SLG-MDR-068_web.glb",
+  "plan_svg": "library/furniture/ARM/ARM-SLG-MDR-068/ARM-SLG-MDR-068_plan.svg",
+  "ifc": "library/furniture/ARM/ARM-SLG-MDR-068/ARM-SLG-MDR-068.ifc",
+  "thumb": "library/furniture/ARM/ARM-SLG-MDR-068/ARM-SLG-MDR-068_thumb.png",
+  "textures": "library/furniture/ARM/ARM-SLG-MDR-068/textures/"
+ },
+ "build_log": [
+  "   0.2s geometry ok dims=[0.68, 0.7613, 0.7336] faces=634 slots=['wood', 'leather']",
+  "   0.2s seat height 0.36",
+  "   3.2s blend + full glb ok, textures=6",
+  "   4.2s plan svg ok",
+  "   4.7s ifc ok",
+  " 326.1s thumbnail ok",
+  " 328.1s web glb 0.84 MB, tex 1024px q82, tris 1124, draco=False"
+ ]
+}
