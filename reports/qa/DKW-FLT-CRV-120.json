@@ -44,7 +44,7 @@
   {
    "check": "normals_consistent",
    "pass": true,
-   "detail": "0.00% of sampled faces point into the solid (0/626)"
+   "detail": "0.00% of sampled faces point into the solid (0/674)"
   },
   {
    "check": "no_duplicate_faces",
@@ -99,12 +99,12 @@
   {
    "check": "gltf_round_trip",
    "pass": true,
-   "detail": "tris 1052->1052, slots equal=True"
+   "detail": "tris 1148->1148, slots equal=True"
   },
   {
    "check": "web_glb_under_1MB",
    "pass": true,
-   "detail": "0.255 MB"
+   "detail": "0.258 MB"
   },
   {
    "check": "web_same_name_slots",
@@ -114,7 +114,7 @@
   {
    "check": "web_same_silhouette_origin",
    "pass": true,
-   "detail": "bbox diff max 0.0 mm, tris 1052"
+   "detail": "bbox diff max 0.0 mm, tris 1148"
   },
   {
    "check": "plan_svg_true_scale",
@@ -142,7 +142,7 @@
   "width 1.200 m outside typical 0.6-1.2 m"
  ],
  "pass": true,
- "web_bytes": 254864,
- "tris_full": 1052,
- "tris_web": 1052
+ "web_bytes": 258320,
+ "tris_full": 1148,
+ "tris_web": 1148
 }

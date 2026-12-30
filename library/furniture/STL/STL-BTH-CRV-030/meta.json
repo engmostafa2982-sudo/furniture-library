@@ -1,0 +1,47 @@
+{
+ "code": "STL-BTH-CRV-030",
+ "dims_m": [
+  0.2989,
+  0.296,
+  0.4016
+ ],
+ "seat_height_m": 0.4,
+ "slots": [
+  "wood"
+ ],
+ "full_tris": 2768,
+ "web_tris": 2768,
+ "web_bytes": 330144,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "STL-BTH-CRV-030_Wood068Oak_Color_2k.jpg",
+  "STL-BTH-CRV-030_Wood068Oak_NormalGL_2k.jpg",
+  "STL-BTH-CRV-030_Wood068Oak_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/contemp_b42.py, bath_stool_round)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/STL/STL-BTH-CRV-030/STL-BTH-CRV-030.blend",
+  "glb": "library/furniture/STL/STL-BTH-CRV-030/STL-BTH-CRV-030.glb",
+  "web_glb": "library/furniture/STL/STL-BTH-CRV-030/STL-BTH-CRV-030_web.glb",
+  "plan_svg": "library/furniture/STL/STL-BTH-CRV-030/STL-BTH-CRV-030_plan.svg",
+  "ifc": "library/furniture/STL/STL-BTH-CRV-030/STL-BTH-CRV-030.ifc",
+  "thumb": "library/furniture/STL/STL-BTH-CRV-030/STL-BTH-CRV-030_thumb.png",
+  "textures": "library/furniture/STL/STL-BTH-CRV-030/textures/"
+ },
+ "build_log": [
+  "   0.2s geometry ok dims=[0.2989, 0.296, 0.4016] faces=1604 slots=['wood']",
+  "   0.2s seat height 0.4",
+  "   2.2s blend + full glb ok, textures=3",
+  "   6.3s plan svg ok",
+  "   6.8s ifc ok",
+  " 340.3s thumbnail ok",
+  " 343.2s web glb 0.33 MB, tex 1024px q82, tris 2768, draco=False"
+ ]
+}

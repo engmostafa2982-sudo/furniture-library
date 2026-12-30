@@ -1,0 +1,60 @@
+{
+ "code": "VAN-WRD-CRV-100",
+ "dims_m": [
+  1.0,
+  0.488,
+  0.59
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "body",
+  "top",
+  "basin",
+  "metal"
+ ],
+ "full_tris": 2520,
+ "web_tris": 2520,
+ "web_bytes": 758724,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "VAN-WRD-CRV-100_Metal007Aged_Color_2k.jpg",
+  "VAN-WRD-CRV-100_Metal007Aged_Metalness_2k.jpg",
+  "VAN-WRD-CRV-100_Metal007Aged_NormalGL_2k.jpg",
+  "VAN-WRD-CRV-100_Metal007Aged_Roughness_2k.jpg",
+  "VAN-WRD-CRV-100_Porcelain001_Color_2k.jpg",
+  "VAN-WRD-CRV-100_Porcelain001_NormalGL_2k.jpg",
+  "VAN-WRD-CRV-100_Porcelain001_Roughness_2k.jpg",
+  "VAN-WRD-CRV-100_Travertine009Honed_Color_2k.jpg",
+  "VAN-WRD-CRV-100_Travertine009Honed_NormalGL_2k.jpg",
+  "VAN-WRD-CRV-100_Travertine009Honed_Roughness_2k.jpg",
+  "VAN-WRD-CRV-100_Wood068Oak_Color_2k.jpg",
+  "VAN-WRD-CRV-100_Wood068Oak_NormalGL_2k.jpg",
+  "VAN-WRD-CRV-100_Wood068Oak_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/contemp_b42.py, vanity_wall_rounded)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/VAN/VAN-WRD-CRV-100/VAN-WRD-CRV-100.blend",
+  "glb": "library/furniture/VAN/VAN-WRD-CRV-100/VAN-WRD-CRV-100.glb",
+  "web_glb": "library/furniture/VAN/VAN-WRD-CRV-100/VAN-WRD-CRV-100_web.glb",
+  "plan_svg": "library/furniture/VAN/VAN-WRD-CRV-100/VAN-WRD-CRV-100_plan.svg",
+  "ifc": "library/furniture/VAN/VAN-WRD-CRV-100/VAN-WRD-CRV-100.ifc",
+  "thumb": "library/furniture/VAN/VAN-WRD-CRV-100/VAN-WRD-CRV-100_thumb.png",
+  "textures": "library/furniture/VAN/VAN-WRD-CRV-100/textures/"
+ },
+ "build_log": [
+  "   0.1s geometry ok dims=[1.0, 0.488, 0.59] faces=1390 slots=['body', 'top', 'basin', 'metal']",
+  "   0.1s seat height None",
+  "   3.2s blend + full glb ok, textures=13",
+  "   5.0s plan svg ok",
+  "   5.5s ifc ok",
+  " 479.6s thumbnail ok",
+  " 486.9s web glb 0.76 MB, tex 1024px q82, tris 2520, draco=False"
+ ]
+}

@@ -1,0 +1,52 @@
+{
+ "code": "CRD-FLT-CRV-150",
+ "dims_m": [
+  1.5,
+  0.4699,
+  0.72
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "base",
+  "body",
+  "door"
+ ],
+ "full_tris": 1864,
+ "web_tris": 1864,
+ "web_bytes": 632116,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "CRD-FLT-CRV-150_Plaster001_Color_2k.jpg",
+  "CRD-FLT-CRV-150_Plaster001_NormalGL_2k.jpg",
+  "CRD-FLT-CRV-150_Plaster001_Roughness_2k.jpg",
+  "CRD-FLT-CRV-150_Wood068Oak_Color_2k.jpg",
+  "CRD-FLT-CRV-150_Wood068Oak_NormalGL_2k.jpg",
+  "CRD-FLT-CRV-150_Wood068Oak_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/contemp_b42.py, credenza_fluted_rounded)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/CRD/CRD-FLT-CRV-150/CRD-FLT-CRV-150.blend",
+  "glb": "library/furniture/CRD/CRD-FLT-CRV-150/CRD-FLT-CRV-150.glb",
+  "web_glb": "library/furniture/CRD/CRD-FLT-CRV-150/CRD-FLT-CRV-150_web.glb",
+  "plan_svg": "library/furniture/CRD/CRD-FLT-CRV-150/CRD-FLT-CRV-150_plan.svg",
+  "ifc": "library/furniture/CRD/CRD-FLT-CRV-150/CRD-FLT-CRV-150.ifc",
+  "thumb": "library/furniture/CRD/CRD-FLT-CRV-150/CRD-FLT-CRV-150_thumb.png",
+  "textures": "library/furniture/CRD/CRD-FLT-CRV-150/textures/"
+ },
+ "build_log": [
+  "   0.7s geometry ok dims=[1.5, 0.4699, 0.72] faces=1022 slots=['base', 'body', 'door']",
+  "   0.7s seat height None",
+  "   5.2s blend + full glb ok, textures=6",
+  "   7.5s plan svg ok",
+  "   8.0s ifc ok",
+  " 387.1s thumbnail ok",
+  " 392.5s web glb 0.63 MB, tex 1024px q82, tris 1864, draco=False"
+ ]
+}

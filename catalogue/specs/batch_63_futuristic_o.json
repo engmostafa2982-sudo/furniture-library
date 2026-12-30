@@ -1,0 +1,2077 @@
+{
+ "batch": "63-futuristic-o",
+ "items": [
+  {
+   "code": "SOF-SPF-FUT-230",
+   "type": "sofa",
+   "section": "furniture",
+   "form_family": "FUT",
+   "name_en": "Space-frame base sofa",
+   "name_ar": "كنبة على قاعدة شبكة فراغية",
+   "source": {
+    "kind": "procedural",
+    "builder": "fut_b63.sofa_spaceframe",
+    "params": {}
+   },
+   "slots": {
+    "fabric": [
+     "MAT-LEA-WHT-029",
+     "MAT-BCL-GRY-001",
+     "MAT-FAB-FOG-066",
+     "MAT-LEA-BLK-029",
+     "MAT-FAB-GRY-084"
+    ],
+    "metal": [
+     "MAT-MET-CHR-001",
+     "MAT-MET-BLK-046",
+     "MAT-MET-SST-001"
+    ]
+   },
+   "default_materials": {
+    "fabric": "MAT-LEA-WHT-029",
+    "metal": "MAT-MET-CHR-001"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "living",
+    "home_office"
+   ],
+   "seats": 3,
+   "seat_height": 0.42,
+   "clearance": {
+    "front": 0.9,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "luxury",
+   "price_sar": 11800,
+   "price_est": true,
+   "spec_en": "Sofa: white leather seat and back cushions on a polished space-frame base of slim struts and ball nodes, (size to follow).",
+   "spec_ar": "كنبة: مخدات قعدة وضهر جلد أبيض على قاعدة شبكة فراغية مصقولة من أسياخ رفيعة وعُقد كروية، (size to follow)."
+  },
+  {
+   "code": "SOF-SPF-FUT-290",
+   "type": "sofa",
+   "section": "furniture",
+   "form_family": "FUT",
+   "name_en": "Long space-frame sofa, black and grey",
+   "name_ar": "كنبة شبكة فراغية طويلة، أسود ورمادي",
+   "source": {
+    "kind": "procedural",
+    "builder": "fut_b63.sofa_spaceframe",
+    "params": {
+     "W": 2.9
+    }
+   },
+   "slots": {
+    "fabric": [
+     "MAT-BCL-GRY-001",
+     "MAT-LEA-WHT-029",
+     "MAT-FAB-FOG-066",
+     "MAT-LEA-BLK-029",
+     "MAT-FAB-GRY-084"
+    ],
+    "metal": [
+     "MAT-MET-BLK-046",
+     "MAT-MET-CHR-001",
+     "MAT-MET-SST-001"
+    ]
+   },
+   "default_materials": {
+    "fabric": "MAT-BCL-GRY-001",
+    "metal": "MAT-MET-BLK-046"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "living",
+    "majlis"
+   ],
+   "seats": 4,
+   "seat_height": 0.42,
+   "clearance": {
+    "front": 0.9,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "luxury",
+   "price_sar": 14100,
+   "price_est": true,
+   "spec_en": "Sofa 290 cm: the space-frame sofa with a black frame and grey boucle, (size to follow).",
+   "spec_ar": "كنبة 290 سم: نفس الكنبة بفريم أسود وبوكليه رمادي، (size to follow)."
+  },
+  {
+   "code": "ARM-SPF-FUT-080",
+   "type": "armchair",
+   "section": "furniture",
+   "form_family": "FUT",
+   "name_en": "Space-frame base lounge chair",
+   "name_ar": "فوتيه على قاعدة شبكة فراغية",
+   "source": {
+    "kind": "procedural",
+    "builder": "fut_b63.chair_spaceframe",
+    "params": {}
+   },
+   "slots": {
+    "fabric": [
+     "MAT-LEA-WHT-029",
+     "MAT-BCL-GRY-001",
+     "MAT-FAB-FOG-066",
+     "MAT-LEA-BLK-029",
+     "MAT-FAB-GRY-084"
+    ],
+    "metal": [
+     "MAT-MET-CHR-001",
+     "MAT-MET-BLK-046",
+     "MAT-MET-SST-001"
+    ]
+   },
+   "default_materials": {
+    "fabric": "MAT-LEA-WHT-029",
+    "metal": "MAT-MET-CHR-001"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "living",
+    "master_bedroom",
+    "home_office"
+   ],
+   "seats": 1,
+   "seat_height": 0.4,
+   "clearance": {
+    "front": 0.6,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "premium",
+   "price_sar": 5200,
+   "price_est": true,
+   "spec_en": "Lounge chair: a white leather seat and back on a polished space-frame cube base, (size to follow).",
+   "spec_ar": "فوتيه: قعدة وضهر جلد أبيض على قاعدة مكعب شبكة فراغية مصقولة، (size to follow)."
+  },
+  {
+   "code": "ARM-SPF-FUT-088",
+   "type": "armchair",
+   "section": "furniture",
+   "form_family": "FUT",
+   "name_en": "Wide space-frame chair, black",
+   "name_ar": "فوتيه شبكة فراغية عريض، أسود",
+   "source": {
+    "kind": "procedural",
+    "builder": "fut_b63.chair_spaceframe",
+    "params": {
+     "W": 0.88,
+     "D": 0.86
+    }
+   },
+   "slots": {
+    "fabric": [
+     "MAT-LEA-BLK-029",
+     "MAT-LEA-WHT-029",
+     "MAT-BCL-GRY-001",
+     "MAT-FAB-FOG-066",
+     "MAT-FAB-GRY-084"
+    ],
+    "metal": [
+     "MAT-MET-BLK-046",
+     "MAT-MET-CHR-001",
+     "MAT-MET-SST-001"
+    ]
+   },
+   "default_materials": {
+    "fabric": "MAT-LEA-BLK-029",
+    "metal": "MAT-MET-BLK-046"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "living",
+    "home_office"
+   ],
+   "seats": 1,
+   "seat_height": 0.4,
+   "clearance": {
+    "front": 0.6,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "premium",
+   "price_sar": 5700,
+   "price_est": true,
+   "spec_en": "Lounge chair 88 cm: the space-frame chair with a black frame and black leather, (size to follow).",
+   "spec_ar": "فوتيه 88 سم: نفس الفوتيه بفريم أسود وجلد أسود، (size to follow)."
+  },
+  {
+   "code": "CTB-TNS-FUT-100",
+   "type": "coffee_table",
+   "section": "furniture",
+   "form_family": "FUT",
+   "name_en": "Tensegrity floating glass coffee table",
+   "name_ar": "ترابيزة قهوة زجاج طايرة بشد الكابلات",
+   "source": {
+    "kind": "procedural",
+    "builder": "fut_b63.coffee_tensegrity",
+    "params": {}
+   },
+   "slots": {
+    "glass": [
+     "MAT-GLS-CLR-001"
+    ],
+    "metal": [
+     "MAT-MET-CHR-001",
+     "MAT-MET-BLK-046",
+     "MAT-MET-SST-001"
+    ]
+   },
+   "default_materials": {
+    "glass": "MAT-GLS-CLR-001",
+    "metal": "MAT-MET-CHR-001"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "living",
+    "home_office"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.5,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "premium",
+   "price_sar": 3800,
+   "price_est": true,
+   "spec_en": "Coffee table: a clear glass top on a tensegrity base, two polished T-frames hooked by thin steel cables so the top seems to float, (size to follow).",
+   "spec_ar": "ترابيزة قهوة: سطح زجاج شفاف على قاعدة شد، إطارين T مصقولين متشبكين بكابلات صلب رفيعة فالسطح كأنه طاير، (size to follow)."
+  },
+  {
+   "code": "CTB-TNS-FUT-120",
+   "type": "coffee_table",
+   "section": "furniture",
+   "form_family": "FUT",
+   "name_en": "Large tensegrity coffee table, black",
+   "name_ar": "ترابيزة قهوة شد كبيرة، أسود",
+   "source": {
+    "kind": "procedural",
+    "builder": "fut_b63.coffee_tensegrity",
+    "params": {
+     "W": 1.2,
+     "D": 0.7
+    }
+   },
+   "slots": {
+    "glass": [
+     "MAT-GLS-CLR-001"
+    ],
+    "metal": [
+     "MAT-MET-BLK-046",
+     "MAT-MET-CHR-001",
+     "MAT-MET-SST-001"
+    ]
+   },
+   "default_materials": {
+    "glass": "MAT-GLS-CLR-001",
+    "metal": "MAT-MET-BLK-046"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "living",
+    "majlis"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.5,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "premium",
+   "price_sar": 4400,
+   "price_est": true,
+   "spec_en": "Coffee table 120 cm: the tensegrity table with a black frame, (size to follow).",
+   "spec_ar": "ترابيزة قهوة 120 سم: نفس الترابيزة بفريم أسود، (size to follow)."
+  },
+  {
+   "code": "STB-SPF-FUT-045",
+   "type": "side_table",
+   "section": "furniture",
+   "form_family": "FUT",
+   "name_en": "Space-frame cube side table",
+   "name_ar": "ترابيزة جنب مكعب شبكة فراغية",
+   "source": {
+    "kind": "procedural",
+    "builder": "fut_b63.side_spaceframe_cube",
+    "params": {}
+   },
+   "slots": {
+    "shell": [
+     "MAT-PNT-GWH-001",
+     "MAT-PNT-GBK-001",
+     "MAT-SLD-WHT-001"
+    ],
+    "metal": [
+     "MAT-MET-CHR-001",
+     "MAT-MET-BLK-046",
+     "MAT-MET-SST-001"
+    ]
+   },
+   "default_materials": {
+    "shell": "MAT-PNT-GWH-001",
+    "metal": "MAT-MET-CHR-001"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "living",
+    "master_bedroom",
+    "home_office"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.2,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "mid",
+   "price_sar": 1250,
+   "price_est": true,
+   "spec_en": "Side table: a gloss top on a polished space-frame cube of struts with ball nodes, (size to follow).",
+   "spec_ar": "ترابيزة جنب: سطح لامع على مكعب شبكة فراغية مصقولة من أسياخ وعُقد كروية، (size to follow)."
+  },
+  {
+   "code": "STB-SPF-FUT-038",
+   "type": "side_table",
+   "section": "furniture",
+   "form_family": "FUT",
+   "name_en": "Small space-frame side table, black",
+   "name_ar": "ترابيزة جنب شبكة فراغية صغيرة، أسود",
+   "source": {
+    "kind": "procedural",
+    "builder": "fut_b63.side_spaceframe_cube",
+    "params": {
+     "W": 0.38,
+     "H": 0.48
+    }
+   },
+   "slots": {
+    "shell": [
+     "MAT-PNT-GBK-001",
+     "MAT-PNT-GWH-001",
+     "MAT-SLD-WHT-001"
+    ],
+    "metal": [
+     "MAT-MET-BLK-046",
+     "MAT-MET-CHR-001",
+     "MAT-MET-SST-001"
+    ]
+   },
+   "default_materials": {
+    "shell": "MAT-PNT-GBK-001",
+    "metal": "MAT-MET-BLK-046"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "living",
+    "master_bedroom",
+    "children_bedroom"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.2,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "mid",
+   "price_sar": 1100,
+   "price_est": true,
+   "spec_en": "Side table 38 cm: the space-frame cube in black, (size to follow).",
+   "spec_ar": "ترابيزة جنب 38 سم: نفس المكعب أسود، (size to follow)."
+  },
+  {
+   "code": "CNS-TNS-FUT-130",
+   "type": "console",
+   "section": "furniture",
+   "form_family": "FUT",
+   "name_en": "Cable braced A-leg console",
+   "name_ar": "كونسول رجول A بكابلات شد",
+   "source": {
+    "kind": "procedural",
+    "builder": "fut_b63.console_tension",
+    "params": {}
+   },
+   "slots": {
+    "shell": [
+     "MAT-PNT-GWH-001",
+     "MAT-PNT-GBK-001",
+     "MAT-SLD-WHT-001"
+    ],
+    "metal": [
+     "MAT-MET-CHR-001",
+     "MAT-MET-BLK-046",
+     "MAT-MET-SST-001"
+    ]
+   },
+   "default_materials": {
+    "shell": "MAT-PNT-GWH-001",
+    "metal": "MAT-MET-CHR-001"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "entrance",
+    "living",
+    "dining"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.3,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "premium",
+   "price_sar": 3400,
+   "price_est": true,
+   "spec_en": "Console: a gloss top on two slim polished A-legs braced by crossed steel tension cables along the back, (size to follow).",
+   "spec_ar": "كونسول: سطح لامع على رجلين A رفيعين مصقولين مربوطين بكابلات شد صلب متقاطعة من ورا، (size to follow)."
+  },
+  {
+   "code": "CNS-TNS-FUT-160",
+   "type": "console",
+   "section": "furniture",
+   "form_family": "FUT",
+   "name_en": "Long cable braced console, black",
+   "name_ar": "كونسول كابلات طويل، أسود",
+   "source": {
+    "kind": "procedural",
+    "builder": "fut_b63.console_tension",
+    "params": {
+     "W": 1.6
+    }
+   },
+   "slots": {
+    "shell": [
+     "MAT-PNT-GBK-001",
+     "MAT-PNT-GWH-001",
+     "MAT-SLD-WHT-001"
+    ],
+    "metal": [
+     "MAT-MET-BLK-046",
+     "MAT-MET-CHR-001",
+     "MAT-MET-SST-001"
+    ]
+   },
+   "default_materials": {
+    "shell": "MAT-PNT-GBK-001",
+    "metal": "MAT-MET-BLK-046"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "entrance",
+    "living"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.3,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "premium",
+   "price_sar": 3900,
+   "price_est": true,
+   "spec_en": "Console 160 cm: the cable braced console in black, (size to follow).",
+   "spec_ar": "كونسول 160 سم: نفس الكونسول أسود، (size to follow)."
+  },
+  {
+   "code": "BKC-SPF-FUT-100",
+   "type": "bookcase",
+   "section": "furniture",
+   "form_family": "FUT",
+   "name_en": "Space-frame tower bookcase",
+   "name_ar": "مكتبة برج شبكة فراغية",
+   "source": {
+    "kind": "procedural",
+    "builder": "fut_b63.bookcase_spaceframe",
+    "params": {}
+   },
+   "slots": {
+    "shell": [
+     "MAT-PNT-GWH-001",
+     "MAT-PNT-GBK-001",
+     "MAT-SLD-WHT-001"
+    ],
+    "metal": [
+     "MAT-MET-CHR-001",
+     "MAT-MET-BLK-046",
+     "MAT-MET-SST-001"
+    ]
+   },
+   "default_materials": {
+    "shell": "MAT-PNT-GWH-001",
+    "metal": "MAT-MET-CHR-001"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "living",
+    "home_office",
+    "children_bedroom"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.5,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "premium",
+   "price_sar": 4600,
+   "price_est": true,
+   "spec_en": "Bookcase: gloss shelves held in a polished space-frame tower of slim struts with diagonal bracing and ball nodes, (size to follow).",
+   "spec_ar": "مكتبة: رفوف لامعة جوه برج شبكة فراغية مصقولة من أسياخ رفيعة بتقوية مايلة وعُقد كروية، (size to follow)."
+  },
+  {
+   "code": "BKC-SPF-FUT-140",
+   "type": "bookcase",
+   "section": "furniture",
+   "form_family": "FUT",
+   "name_en": "Wide space-frame bookcase, black",
+   "name_ar": "مكتبة شبكة فراغية عريضة، أسود",
+   "source": {
+    "kind": "procedural",
+    "builder": "fut_b63.bookcase_spaceframe",
+    "params": {
+     "W": 1.4
+    }
+   },
+   "slots": {
+    "shell": [
+     "MAT-PNT-GBK-001",
+     "MAT-PNT-GWH-001",
+     "MAT-SLD-WHT-001"
+    ],
+    "metal": [
+     "MAT-MET-BLK-046",
+     "MAT-MET-CHR-001",
+     "MAT-MET-SST-001"
+    ]
+   },
+   "default_materials": {
+    "shell": "MAT-PNT-GBK-001",
+    "metal": "MAT-MET-BLK-046"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "home_office",
+    "living"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.5,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "premium",
+   "price_sar": 5600,
+   "price_est": true,
+   "spec_en": "Bookcase 140 cm: the space-frame tower, wider, in black, (size to follow).",
+   "spec_ar": "مكتبة 140 سم: نفس البرج أعرض أسود، (size to follow)."
+  },
+  {
+   "code": "TVU-SPF-FUT-200",
+   "type": "tv_unit",
+   "section": "furniture",
+   "form_family": "FUT",
+   "name_en": "Space-frame base media unit",
+   "name_ar": "وحدة تلفزيون على قاعدة شبكة فراغية",
+   "source": {
+    "kind": "procedural",
+    "builder": "fut_b63.tv_unit_spaceframe",
+    "params": {}
+   },
+   "slots": {
+    "shell": [
+     "MAT-PNT-GWH-001",
+     "MAT-PNT-GBK-001",
+     "MAT-SLD-WHT-001"
+    ],
+    "door": [
+     "MAT-PNT-GWH-001",
+     "MAT-PNT-GBK-001",
+     "MAT-SLD-WHT-001"
+    ],
+    "metal": [
+     "MAT-MET-CHR-001",
+     "MAT-MET-BLK-046",
+     "MAT-MET-SST-001"
+    ]
+   },
+   "default_materials": {
+    "shell": "MAT-PNT-GWH-001",
+    "door": "MAT-PNT-GWH-001",
+    "metal": "MAT-MET-CHR-001"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "living",
+    "master_bedroom"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.6,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "premium",
+   "price_sar": 5900,
+   "price_est": true,
+   "spec_en": "Media unit: a gloss closed box with push-open fronts sitting on a low polished space-frame base, (size to follow).",
+   "spec_ar": "وحدة تلفزيون: صندوق لامع مقفول بوشوش بالضغط على قاعدة شبكة فراغية مصقولة واطية، (size to follow)."
+  },
+  {
+   "code": "TVU-SPF-FUT-240",
+   "type": "tv_unit",
+   "section": "furniture",
+   "form_family": "FUT",
+   "name_en": "Long space-frame media unit, black",
+   "name_ar": "وحدة تلفزيون شبكة فراغية طويلة، أسود",
+   "source": {
+    "kind": "procedural",
+    "builder": "fut_b63.tv_unit_spaceframe",
+    "params": {
+     "W": 2.4
+    }
+   },
+   "slots": {
+    "shell": [
+     "MAT-PNT-GBK-001",
+     "MAT-PNT-GWH-001",
+     "MAT-SLD-WHT-001"
+    ],
+    "door": [
+     "MAT-PNT-GBK-001",
+     "MAT-PNT-GWH-001",
+     "MAT-SLD-WHT-001"
+    ],
+    "metal": [
+     "MAT-MET-BLK-046",
+     "MAT-MET-CHR-001",
+     "MAT-MET-SST-001"
+    ]
+   },
+   "default_materials": {
+    "shell": "MAT-PNT-GBK-001",
+    "door": "MAT-PNT-GBK-001",
+    "metal": "MAT-MET-BLK-046"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "living",
+    "majlis"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.6,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "premium",
+   "price_sar": 6900,
+   "price_est": true,
+   "spec_en": "Media unit 240 cm: the space-frame unit in black, (size to follow).",
+   "spec_ar": "وحدة تلفزيون 240 سم: نفس الوحدة أسود، (size to follow)."
+  },
+  {
+   "code": "DTB-SPF-FUT-190",
+   "type": "dining_table",
+   "section": "furniture",
+   "form_family": "FUT",
+   "name_en": "Space-frame truss dining table",
+   "name_ar": "ترابيزة سفرة بقاعدة جمالون فراغي",
+   "source": {
+    "kind": "procedural",
+    "builder": "fut_b63.dining_spaceframe",
+    "params": {}
+   },
+   "slots": {
+    "top": [
+     "MAT-PNT-GWH-001",
+     "MAT-PNT-GBK-001",
+     "MAT-SLD-WHT-001"
+    ],
+    "base": [
+     "MAT-MET-CHR-001",
+     "MAT-MET-BLK-046",
+     "MAT-MET-SST-001"
+    ]
+   },
+   "default_materials": {
+    "top": "MAT-PNT-GWH-001",
+    "base": "MAT-MET-CHR-001"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "dining"
+   ],
+   "seats": 6,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.9,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "luxury",
+   "price_sar": 9600,
+   "price_est": true,
+   "spec_en": "Dining table: a gloss top on a polished space-frame truss base of two inverted pyramids joined by a spine, (size to follow).",
+   "spec_ar": "ترابيزة سفرة: سطح لامع على قاعدة جمالون فراغي مصقول من هرمين مقلوبين متوصلين بعمود فقري، (size to follow)."
+  },
+  {
+   "code": "DTB-SPF-FUT-230",
+   "type": "dining_table",
+   "section": "furniture",
+   "form_family": "FUT",
+   "name_en": "Long space-frame dining table, black",
+   "name_ar": "ترابيزة سفرة جمالون طويلة، أسود",
+   "source": {
+    "kind": "procedural",
+    "builder": "fut_b63.dining_spaceframe",
+    "params": {
+     "W": 2.3,
+     "D": 1.0
+    }
+   },
+   "slots": {
+    "top": [
+     "MAT-PNT-GBK-001",
+     "MAT-PNT-GWH-001",
+     "MAT-SLD-WHT-001"
+    ],
+    "base": [
+     "MAT-MET-BLK-046",
+     "MAT-MET-CHR-001",
+     "MAT-MET-SST-001"
+    ]
+   },
+   "default_materials": {
+    "top": "MAT-PNT-GBK-001",
+    "base": "MAT-MET-BLK-046"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "dining"
+   ],
+   "seats": 8,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.9,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "luxury",
+   "price_sar": 11400,
+   "price_est": true,
+   "spec_en": "Dining table 230 cm: the truss table in black, (size to follow).",
+   "spec_ar": "ترابيزة سفرة 230 سم: نفس الترابيزة أسود، (size to follow)."
+  },
+  {
+   "code": "DCH-SPF-FUT-048",
+   "type": "dining_chair",
+   "section": "furniture",
+   "form_family": "FUT",
+   "name_en": "Space-frame dining chair",
+   "name_ar": "كرسي سفرة شبكة فراغية",
+   "source": {
+    "kind": "procedural",
+    "builder": "fut_b63.dining_chair_spaceframe",
+    "params": {}
+   },
+   "slots": {
+    "fabric": [
+     "MAT-LEA-WHT-029",
+     "MAT-BCL-GRY-001",
+     "MAT-FAB-FOG-066",
+     "MAT-LEA-BLK-029",
+     "MAT-FAB-GRY-084"
+    ],
+    "metal": [
+     "MAT-MET-CHR-001",
+     "MAT-MET-BLK-046",
+     "MAT-MET-SST-001"
+    ]
+   },
+   "default_materials": {
+    "fabric": "MAT-LEA-WHT-029",
+    "metal": "MAT-MET-CHR-001"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "dining",
+    "home_office"
+   ],
+   "seats": 1,
+   "seat_height": 0.46,
+   "clearance": {
+    "front": 0.3,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "mid",
+   "price_sar": 1450,
+   "price_est": true,
+   "spec_en": "Dining chair: a white leather seat and back pad on a polished space-frame of slim struts with ball nodes, (size to follow).",
+   "spec_ar": "كرسي سفرة: قعدة ومخدة ضهر جلد أبيض على شبكة فراغية مصقولة من أسياخ رفيعة وعُقد كروية، (size to follow)."
+  },
+  {
+   "code": "DCH-SPF-FUT-049",
+   "type": "dining_chair",
+   "section": "furniture",
+   "form_family": "FUT",
+   "name_en": "Space-frame dining chair, black",
+   "name_ar": "كرسي سفرة شبكة فراغية، أسود",
+   "source": {
+    "kind": "procedural",
+    "builder": "fut_b63.dining_chair_spaceframe",
+    "params": {}
+   },
+   "slots": {
+    "fabric": [
+     "MAT-LEA-BLK-029",
+     "MAT-LEA-WHT-029",
+     "MAT-BCL-GRY-001",
+     "MAT-FAB-FOG-066",
+     "MAT-FAB-GRY-084"
+    ],
+    "metal": [
+     "MAT-MET-BLK-046",
+     "MAT-MET-CHR-001",
+     "MAT-MET-SST-001"
+    ]
+   },
+   "default_materials": {
+    "fabric": "MAT-LEA-BLK-029",
+    "metal": "MAT-MET-BLK-046"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "dining"
+   ],
+   "seats": 1,
+   "seat_height": 0.46,
+   "clearance": {
+    "front": 0.3,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "mid",
+   "price_sar": 1450,
+   "price_est": true,
+   "spec_en": "Dining chair: the space-frame chair in black with black leather, (size to follow).",
+   "spec_ar": "كرسي سفرة: نفس الكرسي أسود بجلد أسود، (size to follow)."
+  },
+  {
+   "code": "CTB-TNM-FUT-070",
+   "type": "coffee_table",
+   "section": "furniture",
+   "form_family": "FUT",
+   "name_en": "Cable drum majlis tea table",
+   "name_ar": "ترابيزة شاي مجلس درام كابلات",
+   "source": {
+    "kind": "procedural",
+    "builder": "fut_b63.majlis_tea_tension",
+    "params": {}
+   },
+   "slots": {
+    "shell": [
+     "MAT-PNT-GWH-001",
+     "MAT-PNT-GBK-001",
+     "MAT-SLD-WHT-001"
+    ],
+    "metal": [
+     "MAT-MET-CHR-001",
+     "MAT-MET-BLK-046",
+     "MAT-MET-SST-001"
+    ]
+   },
+   "default_materials": {
+    "shell": "MAT-PNT-GWH-001",
+    "metal": "MAT-MET-CHR-001"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "majlis",
+    "living"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.4,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "mid",
+   "price_sar": 2100,
+   "price_est": true,
+   "spec_en": "Majlis tea table: a round gloss tray top on a tension base, a polished ring foot and upper ring joined by a twisted circle of fine steel cables round one central post, (size to follow).",
+   "spec_ar": "ترابيزة شاي مجلس: سطح صينية مدورة لامعة على قاعدة شد، حلقة أرضية وحلقة فوق مصقولين متوصلين بدايرة كابلات صلب رفيعة ملفوفة حوالين عمود في النص، (size to follow)."
+  },
+  {
+   "code": "CTB-TNM-FUT-090",
+   "type": "coffee_table",
+   "section": "furniture",
+   "form_family": "FUT",
+   "name_en": "Large cable drum tea table, black",
+   "name_ar": "ترابيزة شاي درام كابلات كبيرة، أسود",
+   "source": {
+    "kind": "procedural",
+    "builder": "fut_b63.majlis_tea_tension",
+    "params": {
+     "Dm": 0.9
+    }
+   },
+   "slots": {
+    "shell": [
+     "MAT-PNT-GBK-001",
+     "MAT-PNT-GWH-001",
+     "MAT-SLD-WHT-001"
+    ],
+    "metal": [
+     "MAT-MET-BLK-046",
+     "MAT-MET-CHR-001",
+     "MAT-MET-SST-001"
+    ]
+   },
+   "default_materials": {
+    "shell": "MAT-PNT-GBK-001",
+    "metal": "MAT-MET-BLK-046"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "majlis"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.4,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "premium",
+   "price_sar": 2600,
+   "price_est": true,
+   "spec_en": "Majlis tea table 90 cm: the cable drum in black, (size to follow).",
+   "spec_ar": "ترابيزة شاي مجلس 90 سم: نفس الدرام أسود، (size to follow)."
+  },
+  {
+   "code": "BED-SPF-FUT-180",
+   "type": "bed",
+   "section": "furniture",
+   "form_family": "FUT",
+   "name_en": "Space-frame bed, king",
+   "name_ar": "سرير شبكة فراغية، كينج",
+   "source": {
+    "kind": "procedural",
+    "builder": "fut_b63.bed_spaceframe",
+    "params": {}
+   },
+   "slots": {
+    "shell": [
+     "MAT-PNT-GWH-001",
+     "MAT-PNT-GBK-001",
+     "MAT-SLD-WHT-001"
+    ],
+    "metal": [
+     "MAT-MET-CHR-001",
+     "MAT-MET-BLK-046",
+     "MAT-MET-SST-001"
+    ],
+    "fabric": [
+     "MAT-FAB-WHT-066",
+     "MAT-BCL-GRY-001",
+     "MAT-FAB-FOG-066"
+    ],
+    "bedding": [
+     "MAT-FAB-WHT-066",
+     "MAT-FAB-FOG-066",
+     "MAT-FAB-STN-066"
+    ],
+    "cushion": [
+     "MAT-FAB-FOG-066",
+     "MAT-BCL-GRY-001",
+     "MAT-LEA-WHT-029"
+    ]
+   },
+   "default_materials": {
+    "shell": "MAT-PNT-GWH-001",
+    "metal": "MAT-MET-CHR-001",
+    "fabric": "MAT-FAB-WHT-066",
+    "bedding": "MAT-FAB-WHT-066",
+    "cushion": "MAT-FAB-FOG-066"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "master_bedroom"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.6,
+    "back": 0.0,
+    "left": 0.6,
+    "right": 0.6
+   },
+   "price_tier": "luxury",
+   "price_sar": 14400,
+   "price_est": true,
+   "spec_en": "Bed: a gloss deck platform on a polished space-frame base with an upholstered headboard panel in a triangulated strut frame, (size to follow).",
+   "spec_ar": "سرير: منصة لامعة على قاعدة شبكة فراغية مصقولة بضهر منجد جوه فريم أسياخ مثلثات، (size to follow)."
+  },
+  {
+   "code": "BED-SPF-FUT-160",
+   "type": "bed",
+   "section": "furniture",
+   "form_family": "FUT",
+   "name_en": "Space-frame bed, queen, black",
+   "name_ar": "سرير شبكة فراغية كوين، أسود",
+   "source": {
+    "kind": "procedural",
+    "builder": "fut_b63.bed_spaceframe",
+    "params": {
+     "mw": 1.6
+    }
+   },
+   "slots": {
+    "shell": [
+     "MAT-PNT-GBK-001",
+     "MAT-PNT-GWH-001",
+     "MAT-SLD-WHT-001"
+    ],
+    "metal": [
+     "MAT-MET-BLK-046",
+     "MAT-MET-CHR-001",
+     "MAT-MET-SST-001"
+    ],
+    "fabric": [
+     "MAT-BCL-GRY-001",
+     "MAT-FAB-WHT-066"
+    ],
+    "bedding": [
+     "MAT-FAB-WHT-066",
+     "MAT-FAB-FOG-066",
+     "MAT-FAB-STN-066"
+    ],
+    "cushion": [
+     "MAT-FAB-FOG-066",
+     "MAT-BCL-GRY-001",
+     "MAT-LEA-WHT-029"
+    ]
+   },
+   "default_materials": {
+    "shell": "MAT-PNT-GBK-001",
+    "metal": "MAT-MET-BLK-046",
+    "fabric": "MAT-BCL-GRY-001",
+    "bedding": "MAT-FAB-WHT-066",
+    "cushion": "MAT-FAB-FOG-066"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "master_bedroom"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.6,
+    "back": 0.0,
+    "left": 0.6,
+    "right": 0.6
+   },
+   "price_tier": "luxury",
+   "price_sar": 12900,
+   "price_est": true,
+   "spec_en": "Bed 160: the space-frame bed in black with a grey headboard pad, (size to follow).",
+   "spec_ar": "سرير 160: نفس السرير أسود بضهر رمادي، (size to follow)."
+  },
+  {
+   "code": "NST-SPF-FUT-046",
+   "type": "nightstand",
+   "section": "furniture",
+   "form_family": "FUT",
+   "name_en": "Space-frame bedside table",
+   "name_ar": "كومودينو شبكة فراغية",
+   "source": {
+    "kind": "procedural",
+    "builder": "fut_b63.nightstand_spaceframe",
+    "params": {}
+   },
+   "slots": {
+    "shell": [
+     "MAT-PNT-GWH-001",
+     "MAT-PNT-GBK-001",
+     "MAT-SLD-WHT-001"
+    ],
+    "door": [
+     "MAT-PNT-GBK-001",
+     "MAT-PNT-GWH-001",
+     "MAT-SLD-WHT-001"
+    ],
+    "metal": [
+     "MAT-MET-CHR-001",
+     "MAT-MET-BLK-046",
+     "MAT-MET-SST-001"
+    ]
+   },
+   "default_materials": {
+    "shell": "MAT-PNT-GWH-001",
+    "door": "MAT-PNT-GBK-001",
+    "metal": "MAT-MET-CHR-001"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "master_bedroom",
+    "children_bedroom"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.2,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "mid",
+   "price_sar": 1450,
+   "price_est": true,
+   "spec_en": "Bedside table: a gloss drawer box and low shelf held in a polished space-frame cube, (size to follow).",
+   "spec_ar": "كومودينو: صندوق درج لامع ورف واطي جوه مكعب شبكة فراغية مصقولة، (size to follow)."
+  },
+  {
+   "code": "NST-SPF-FUT-040",
+   "type": "nightstand",
+   "section": "furniture",
+   "form_family": "FUT",
+   "name_en": "Small space-frame bedside table, black",
+   "name_ar": "كومودينو شبكة فراغية صغير، أسود",
+   "source": {
+    "kind": "procedural",
+    "builder": "fut_b63.nightstand_spaceframe",
+    "params": {
+     "W": 0.4,
+     "D": 0.36,
+     "H": 0.48
+    }
+   },
+   "slots": {
+    "shell": [
+     "MAT-PNT-GBK-001",
+     "MAT-PNT-GWH-001",
+     "MAT-SLD-WHT-001"
+    ],
+    "door": [
+     "MAT-PNT-GWH-001",
+     "MAT-PNT-GBK-001",
+     "MAT-SLD-WHT-001"
+    ],
+    "metal": [
+     "MAT-MET-BLK-046",
+     "MAT-MET-CHR-001",
+     "MAT-MET-SST-001"
+    ]
+   },
+   "default_materials": {
+    "shell": "MAT-PNT-GBK-001",
+    "door": "MAT-PNT-GWH-001",
+    "metal": "MAT-MET-BLK-046"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "master_bedroom"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.2,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "mid",
+   "price_sar": 1300,
+   "price_est": true,
+   "spec_en": "Bedside table 40 cm: the space-frame nightstand in black, (size to follow).",
+   "spec_ar": "كومودينو 40 سم: نفس الكومودينو أسود، (size to follow)."
+  },
+  {
+   "code": "PND-SPR-FUT-080",
+   "type": "pendant",
+   "section": "lighting",
+   "form_family": "FUT",
+   "name_en": "Space-frame ring LED pendant",
+   "name_ar": "نجفة حلقة شبكة فراغية LED",
+   "source": {
+    "kind": "procedural",
+    "builder": "fut_b63.pendant_spaceframe_ring",
+    "params": {}
+   },
+   "slots": {
+    "glass": [
+     "MAT-GLS-OPL-001"
+    ],
+    "metal": [
+     "MAT-MET-CHR-001",
+     "MAT-MET-BLK-046",
+     "MAT-MET-SST-001"
+    ]
+   },
+   "default_materials": {
+    "glass": "MAT-GLS-OPL-001",
+    "metal": "MAT-MET-CHR-001"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "dining",
+    "living",
+    "majlis"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.0,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "premium",
+   "price_sar": 4200,
+   "price_est": true,
+   "spec_en": "Pendant: a polished space-frame ring of triangulated struts with opal LED tubes along the lower chord, hung on three cables, (size to follow).",
+   "spec_ar": "نجفة: حلقة شبكة فراغية مصقولة من أسياخ مثلثات بأنابيب LED أوبال على الضلع السفلي، متعلقة بـ3 كابلات، (size to follow)."
+  },
+  {
+   "code": "PND-SPR-FUT-120",
+   "type": "pendant",
+   "section": "lighting",
+   "form_family": "FUT",
+   "name_en": "Large space-frame ring pendant, black",
+   "name_ar": "نجفة حلقة شبكة فراغية كبيرة، أسود",
+   "source": {
+    "kind": "procedural",
+    "builder": "fut_b63.pendant_spaceframe_ring",
+    "params": {
+     "Dm": 1.2
+    }
+   },
+   "slots": {
+    "glass": [
+     "MAT-GLS-OPL-001"
+    ],
+    "metal": [
+     "MAT-MET-BLK-046",
+     "MAT-MET-CHR-001",
+     "MAT-MET-SST-001"
+    ]
+   },
+   "default_materials": {
+    "glass": "MAT-GLS-OPL-001",
+    "metal": "MAT-MET-BLK-046"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "majlis",
+    "dining"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.0,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "premium",
+   "price_sar": 5600,
+   "price_est": true,
+   "spec_en": "Pendant 120 cm: the space-frame ring in black, for a majlis or dining, (size to follow).",
+   "spec_ar": "نجفة 120 سم: نفس الحلقة أسود، لمجلس أو سفرة، (size to follow)."
+  },
+  {
+   "code": "FLP-TNS-FUT-155",
+   "type": "floor_lamp",
+   "section": "lighting",
+   "form_family": "FUT",
+   "name_en": "Cable stayed LED floor lamp",
+   "name_ar": "لمبة أرضية بكابلات شد",
+   "source": {
+    "kind": "procedural",
+    "builder": "fut_b63.floor_lamp_tension",
+    "params": {}
+   },
+   "slots": {
+    "glass": [
+     "MAT-GLS-OPL-001"
+    ],
+    "metal": [
+     "MAT-MET-CHR-001",
+     "MAT-MET-BLK-046",
+     "MAT-MET-SST-001"
+    ]
+   },
+   "default_materials": {
+    "glass": "MAT-GLS-OPL-001",
+    "metal": "MAT-MET-CHR-001"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "living",
+    "master_bedroom",
+    "home_office"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.1,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "mid",
+   "price_sar": 1900,
+   "price_est": true,
+   "spec_en": "Floor lamp: a slim polished mast held on a disc foot by three fine steel tension cables to a collar, an opal LED wand along the upper half, (size to follow).",
+   "spec_ar": "لمبة أرضية: صاري رفيع مصقول مثبت على قاعدة قرص بـ3 كابلات شد صلب رفيعة لطوق، بعصاية LED أوبال في النص العلوي، (size to follow)."
+  },
+  {
+   "code": "FLP-TNS-FUT-125",
+   "type": "floor_lamp",
+   "section": "lighting",
+   "form_family": "FUT",
+   "name_en": "Short cable stayed floor lamp, black",
+   "name_ar": "لمبة كابلات شد قصيرة، أسود",
+   "source": {
+    "kind": "procedural",
+    "builder": "fut_b63.floor_lamp_tension",
+    "params": {
+     "H": 1.25
+    }
+   },
+   "slots": {
+    "glass": [
+     "MAT-GLS-OPL-001"
+    ],
+    "metal": [
+     "MAT-MET-BLK-046",
+     "MAT-MET-CHR-001",
+     "MAT-MET-SST-001"
+    ]
+   },
+   "default_materials": {
+    "glass": "MAT-GLS-OPL-001",
+    "metal": "MAT-MET-BLK-046"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "master_bedroom",
+    "children_bedroom",
+    "living"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.1,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "mid",
+   "price_sar": 1600,
+   "price_est": true,
+   "spec_en": "Floor lamp 125 cm: the cable stayed lamp in black, (size to follow).",
+   "spec_ar": "لمبة أرضية 125 سم: نفس اللمبة أسود، (size to follow)."
+  },
+  {
+   "code": "TLP-SPF-FUT-040",
+   "type": "table_lamp",
+   "section": "lighting",
+   "form_family": "FUT",
+   "name_en": "Opal cube in space-frame table lamp",
+   "name_ar": "أباجورة مكعب أوبال في شبكة فراغية",
+   "source": {
+    "kind": "procedural",
+    "builder": "fut_b63.table_lamp_spaceframe",
+    "params": {}
+   },
+   "slots": {
+    "glass": [
+     "MAT-GLS-OPL-001"
+    ],
+    "metal": [
+     "MAT-MET-CHR-001",
+     "MAT-MET-BLK-046",
+     "MAT-MET-SST-001"
+    ]
+   },
+   "default_materials": {
+    "glass": "MAT-GLS-OPL-001",
+    "metal": "MAT-MET-CHR-001"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "master_bedroom",
+    "living",
+    "home_office"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.1,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "mid",
+   "price_sar": 820,
+   "price_est": true,
+   "spec_en": "Table lamp: an opal glass cube glowing inside a polished space-frame cube of struts and ball nodes, (size to follow).",
+   "spec_ar": "أباجورة: مكعب زجاج أوبال منور جوه مكعب شبكة فراغية مصقولة من أسياخ وعُقد كروية، (size to follow)."
+  },
+  {
+   "code": "TLP-SPF-FUT-030",
+   "type": "table_lamp",
+   "section": "lighting",
+   "form_family": "FUT",
+   "name_en": "Small space-frame table lamp, black",
+   "name_ar": "أباجورة شبكة فراغية صغيرة، أسود",
+   "source": {
+    "kind": "procedural",
+    "builder": "fut_b63.table_lamp_spaceframe",
+    "params": {
+     "H": 0.3
+    }
+   },
+   "slots": {
+    "glass": [
+     "MAT-GLS-OPL-001"
+    ],
+    "metal": [
+     "MAT-MET-BLK-046",
+     "MAT-MET-CHR-001",
+     "MAT-MET-SST-001"
+    ]
+   },
+   "default_materials": {
+    "glass": "MAT-GLS-OPL-001",
+    "metal": "MAT-MET-BLK-046"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "master_bedroom",
+    "children_bedroom"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.1,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "budget",
+   "price_sar": 680,
+   "price_est": true,
+   "spec_en": "Table lamp 30 cm: the space-frame lamp in black, (size to follow).",
+   "spec_ar": "أباجورة 30 سم: نفس الأباجورة أسود، (size to follow)."
+  },
+  {
+   "code": "WSC-SPF-FUT-030",
+   "type": "wall_light",
+   "section": "lighting",
+   "form_family": "FUT",
+   "name_en": "Triangulated strut wall light",
+   "name_ar": "أبليك أسياخ مثلثات",
+   "source": {
+    "kind": "procedural",
+    "builder": "fut_b63.wall_light_spaceframe",
+    "params": {}
+   },
+   "slots": {
+    "glass": [
+     "MAT-GLS-OPL-001"
+    ],
+    "metal": [
+     "MAT-MET-CHR-001",
+     "MAT-MET-BLK-046",
+     "MAT-MET-SST-001"
+    ]
+   },
+   "default_materials": {
+    "glass": "MAT-GLS-OPL-001",
+    "metal": "MAT-MET-CHR-001"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "master_bedroom",
+    "entrance",
+    "living",
+    "bathroom"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.1,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "budget",
+   "price_sar": 690,
+   "price_est": true,
+   "spec_en": "Wall light: a small polished triangulated space-frame bracket holding an opal glass rod, (size to follow).",
+   "spec_ar": "أبليك: كابولي شبكة فراغية صغير مصقول من مثلثات شايل عصاية زجاج أوبال، (size to follow)."
+  },
+  {
+   "code": "WSC-SPF-FUT-050",
+   "type": "wall_light",
+   "section": "lighting",
+   "form_family": "FUT",
+   "name_en": "Wide strut wall light, black",
+   "name_ar": "أبليك أسياخ عريض، أسود",
+   "source": {
+    "kind": "procedural",
+    "builder": "fut_b63.wall_light_spaceframe",
+    "params": {
+     "W": 0.5
+    }
+   },
+   "slots": {
+    "glass": [
+     "MAT-GLS-OPL-001"
+    ],
+    "metal": [
+     "MAT-MET-BLK-046",
+     "MAT-MET-CHR-001",
+     "MAT-MET-SST-001"
+    ]
+   },
+   "default_materials": {
+    "glass": "MAT-GLS-OPL-001",
+    "metal": "MAT-MET-BLK-046"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "bathroom",
+    "master_bedroom",
+    "living"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.1,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "mid",
+   "price_sar": 860,
+   "price_est": true,
+   "spec_en": "Wall light 50 cm: the strut wall light, wider, in black, (size to follow).",
+   "spec_ar": "أبليك 50 سم: نفس الأبليك أعرض أسود، (size to follow)."
+  },
+  {
+   "code": "SCU-TNS-FUT-040",
+   "type": "sculpture",
+   "section": "decor",
+   "form_family": "FUT",
+   "name_en": "Tensegrity prism sculpture",
+   "name_ar": "تمثال منشور شد",
+   "source": {
+    "kind": "procedural",
+    "builder": "fut_b63.sculpture_tensegrity",
+    "params": {}
+   },
+   "slots": {
+    "metal": [
+     "MAT-MET-CHR-001",
+     "MAT-MET-BLK-046",
+     "MAT-MET-SST-001"
+    ],
+    "shell": [
+     "MAT-PNT-GWH-001",
+     "MAT-PNT-GBK-001",
+     "MAT-SLD-WHT-001"
+    ]
+   },
+   "default_materials": {
+    "metal": "MAT-MET-CHR-001",
+    "shell": "MAT-PNT-GWH-001"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "living",
+    "home_office",
+    "entrance"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.0,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "mid",
+   "price_sar": 950,
+   "price_est": true,
+   "spec_en": "Sculpture: a tensegrity prism, three polished struts that never touch held in the air by fine steel cables over a triangular gloss base, (size to follow).",
+   "spec_ar": "تمثال: منشور شد، 3 أسياخ مصقولة مابتلمسش بعض متعلقة في الهوا بكابلات صلب رفيعة فوق قاعدة مثلثة لامعة، (size to follow)."
+  },
+  {
+   "code": "SCU-TNS-FUT-060",
+   "type": "sculpture",
+   "section": "decor",
+   "form_family": "FUT",
+   "name_en": "Large tensegrity sculpture, black",
+   "name_ar": "تمثال شد كبير، أسود",
+   "source": {
+    "kind": "procedural",
+    "builder": "fut_b63.sculpture_tensegrity",
+    "params": {
+     "H": 0.6
+    }
+   },
+   "slots": {
+    "metal": [
+     "MAT-MET-BLK-046",
+     "MAT-MET-CHR-001",
+     "MAT-MET-SST-001"
+    ],
+    "shell": [
+     "MAT-PNT-GBK-001",
+     "MAT-PNT-GWH-001",
+     "MAT-SLD-WHT-001"
+    ]
+   },
+   "default_materials": {
+    "metal": "MAT-MET-BLK-046",
+    "shell": "MAT-PNT-GBK-001"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "living",
+    "majlis",
+    "entrance"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.0,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "mid",
+   "price_sar": 1300,
+   "price_est": true,
+   "spec_en": "Sculpture 60 cm: the tensegrity prism in black, (size to follow).",
+   "spec_ar": "تمثال 60 سم: نفس المنشور أسود، (size to follow)."
+  },
+  {
+   "code": "RUG-LTC-FUT-200",
+   "type": "rug",
+   "section": "textiles",
+   "form_family": "FUT",
+   "name_en": "Triangulated lattice rug",
+   "name_ar": "سجادة شبكة مثلثات",
+   "source": {
+    "kind": "procedural",
+    "builder": "fut_b63.rug_lattice",
+    "params": {}
+   },
+   "slots": {
+    "fabric": [
+     "MAT-FAB-WHT-066",
+     "MAT-FAB-FOG-066",
+     "MAT-FAB-WHT-066"
+    ],
+    "accent": [
+     "MAT-FAB-CHR-066",
+     "MAT-FAB-CHR-066",
+     "MAT-FAB-FOG-066"
+    ]
+   },
+   "default_materials": {
+    "fabric": "MAT-FAB-WHT-066",
+    "accent": "MAT-FAB-CHR-066"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "living",
+    "home_office",
+    "master_bedroom"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.0,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "mid",
+   "price_sar": 2100,
+   "price_est": true,
+   "spec_en": "Rug 200 x 140 cm: a rounded field with a triangulated lattice of fine lines in a second tone, (size to follow).",
+   "spec_ar": "سجادة 200 × 140 سم: أرضية مدورة الأركان بشبكة مثلثات من خطوط رفيعة بلون تاني، (size to follow)."
+  },
+  {
+   "code": "RUG-LTC-FUT-280",
+   "type": "rug",
+   "section": "textiles",
+   "form_family": "FUT",
+   "name_en": "Large lattice rug, charcoal",
+   "name_ar": "سجادة شبكة كبيرة، فحمي",
+   "source": {
+    "kind": "procedural",
+    "builder": "fut_b63.rug_lattice",
+    "params": {
+     "W": 2.8,
+     "D": 2.0
+    }
+   },
+   "slots": {
+    "fabric": [
+     "MAT-FAB-CHR-066",
+     "MAT-FAB-FOG-066",
+     "MAT-FAB-WHT-066"
+    ],
+    "accent": [
+     "MAT-FAB-WHT-066",
+     "MAT-FAB-CHR-066",
+     "MAT-FAB-FOG-066"
+    ]
+   },
+   "default_materials": {
+    "fabric": "MAT-FAB-CHR-066",
+    "accent": "MAT-FAB-WHT-066"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "living",
+    "majlis"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.0,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "premium",
+   "price_sar": 3600,
+   "price_est": true,
+   "spec_en": "Rug 280 x 200 cm: the lattice rug on a charcoal field, (size to follow).",
+   "spec_ar": "سجادة 280 × 200 سم: نفس السجادة على أرضية فحمي، (size to follow)."
+  },
+  {
+   "code": "RUG-LTC-FUT-160",
+   "type": "rug",
+   "section": "textiles",
+   "form_family": "FUT",
+   "name_en": "Small lattice rug, grey",
+   "name_ar": "سجادة شبكة صغيرة، رمادي",
+   "source": {
+    "kind": "procedural",
+    "builder": "fut_b63.rug_lattice",
+    "params": {
+     "W": 2.3,
+     "D": 1.6
+    }
+   },
+   "slots": {
+    "fabric": [
+     "MAT-FAB-FOG-066",
+     "MAT-FAB-FOG-066",
+     "MAT-FAB-WHT-066"
+    ],
+    "accent": [
+     "MAT-FAB-WHT-066",
+     "MAT-FAB-CHR-066",
+     "MAT-FAB-FOG-066"
+    ]
+   },
+   "default_materials": {
+    "fabric": "MAT-FAB-FOG-066",
+    "accent": "MAT-FAB-WHT-066"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "master_bedroom",
+    "home_office",
+    "children_bedroom"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.0,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "mid",
+   "price_sar": 2400,
+   "price_est": true,
+   "spec_en": "Rug 160 x 230 cm: the lattice rug in grey on white, for a bedside or office, (size to follow).",
+   "spec_ar": "سجادة 160 × 230 سم: نفس السجادة رمادي على أبيض، لجنب السرير أو المكتب، (size to follow)."
+  },
+  {
+   "code": "SOF-SPF-FUT-180",
+   "type": "sofa",
+   "section": "furniture",
+   "form_family": "FUT",
+   "name_en": "Compact space-frame loveseat",
+   "name_ar": "كنبة شبكة فراغية صغيرة",
+   "source": {
+    "kind": "procedural",
+    "builder": "fut_b63.sofa_spaceframe",
+    "params": {
+     "W": 1.8
+    }
+   },
+   "slots": {
+    "fabric": [
+     "MAT-LEA-WHT-029",
+     "MAT-BCL-GRY-001",
+     "MAT-FAB-FOG-066",
+     "MAT-LEA-BLK-029",
+     "MAT-FAB-GRY-084"
+    ],
+    "metal": [
+     "MAT-MET-CHR-001",
+     "MAT-MET-BLK-046",
+     "MAT-MET-SST-001"
+    ]
+   },
+   "default_materials": {
+    "fabric": "MAT-LEA-WHT-029",
+    "metal": "MAT-MET-CHR-001"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "living",
+    "master_bedroom",
+    "home_office"
+   ],
+   "seats": 2,
+   "seat_height": 0.42,
+   "clearance": {
+    "front": 0.9,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "luxury",
+   "price_sar": 9200,
+   "price_est": true,
+   "spec_en": "Sofa 180 cm, two seats: the space-frame sofa in white leather, (size to follow).",
+   "spec_ar": "كنبة 180 سم لاتنين: نفس الكنبة جلد أبيض، (size to follow)."
+  },
+  {
+   "code": "PND-SPR-FUT-060",
+   "type": "pendant",
+   "section": "lighting",
+   "form_family": "FUT",
+   "name_en": "Small space-frame ring pendant",
+   "name_ar": "نجفة حلقة شبكة فراغية صغيرة",
+   "source": {
+    "kind": "procedural",
+    "builder": "fut_b63.pendant_spaceframe_ring",
+    "params": {
+     "Dm": 0.6
+    }
+   },
+   "slots": {
+    "glass": [
+     "MAT-GLS-OPL-001"
+    ],
+    "metal": [
+     "MAT-MET-CHR-001",
+     "MAT-MET-BLK-046",
+     "MAT-MET-SST-001"
+    ]
+   },
+   "default_materials": {
+    "glass": "MAT-GLS-OPL-001",
+    "metal": "MAT-MET-CHR-001"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "master_bedroom",
+    "home_office",
+    "children_bedroom"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.0,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "premium",
+   "price_sar": 3300,
+   "price_est": true,
+   "spec_en": "Pendant 60 cm: the space-frame ring, smaller, for a bedroom or office, (size to follow).",
+   "spec_ar": "نجفة 60 سم: نفس الحلقة أصغر، لأوضة نوم أو مكتب، (size to follow)."
+  },
+  {
+   "code": "DCH-SPF-FUT-050",
+   "type": "dining_chair",
+   "section": "furniture",
+   "form_family": "FUT",
+   "name_en": "Space-frame dining chair, grey",
+   "name_ar": "كرسي سفرة شبكة فراغية، رمادي",
+   "source": {
+    "kind": "procedural",
+    "builder": "fut_b63.dining_chair_spaceframe",
+    "params": {}
+   },
+   "slots": {
+    "fabric": [
+     "MAT-BCL-GRY-001",
+     "MAT-LEA-WHT-029",
+     "MAT-FAB-FOG-066",
+     "MAT-LEA-BLK-029",
+     "MAT-FAB-GRY-084"
+    ],
+    "metal": [
+     "MAT-MET-CHR-001",
+     "MAT-MET-BLK-046",
+     "MAT-MET-SST-001"
+    ]
+   },
+   "default_materials": {
+    "fabric": "MAT-BCL-GRY-001",
+    "metal": "MAT-MET-CHR-001"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "dining",
+    "home_office"
+   ],
+   "seats": 1,
+   "seat_height": 0.46,
+   "clearance": {
+    "front": 0.3,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "mid",
+   "price_sar": 1450,
+   "price_est": true,
+   "spec_en": "Dining chair: the space-frame chair in chrome with grey boucle, (size to follow).",
+   "spec_ar": "كرسي سفرة: نفس الكرسي كروم ببوكليه رمادي، (size to follow)."
+  }
+ ]
+}

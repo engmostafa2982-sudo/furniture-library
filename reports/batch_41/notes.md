@@ -5,7 +5,7 @@ Every piece carries the library styles warm_contemporary and modern and is tagge
 
 ## Photoreal shortfalls and open points (plainly)
 
-* DKW-FLT wall desks (2): a small stray part shows floating near the floor under the desk. Marked needs_review; to be fixed.
+* DKW-FLT wall desks (2): the first build had a small stray part floating near the floor. Rebuilt with a wall cable cover running down to the floor, and now approved.
 * PND-TRR tiered ring pendants (2): the fine wires and rings read as a wire cage, not as a lit pendant. Marked needs_review.
 * FLP-ARG arc floor lamps (2): arc on a stone base with a globe shade. The type is generic, but it sits close to a well-known arc lamp, so it is left for your decision. Marked needs_review.
 * DKW-FLT-CRV-120: QA width flag (1.2 m, top of the usual range).

@@ -1,0 +1,55 @@
+{
+ "code": "DSK-RND-CRV-120",
+ "dims_m": [
+  1.2,
+  0.6,
+  0.754
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "top",
+  "metal",
+  "body"
+ ],
+ "full_tris": 2268,
+ "web_tris": 2268,
+ "web_bytes": 829888,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "DSK-RND-CRV-120_MatteBlackPVD001_Color_2k.jpg",
+  "DSK-RND-CRV-120_MatteBlackPVD001_NormalGL_2k.jpg",
+  "DSK-RND-CRV-120_MatteBlackPVD001_Roughness_2k.jpg",
+  "DSK-RND-CRV-120_PaintWhite001_Color_2k.jpg",
+  "DSK-RND-CRV-120_PaintWhite001_NormalGL_2k.jpg",
+  "DSK-RND-CRV-120_PaintWhite001_Roughness_2k.jpg",
+  "DSK-RND-CRV-120_Wood068Oak_Color_2k.jpg",
+  "DSK-RND-CRV-120_Wood068Oak_NormalGL_2k.jpg",
+  "DSK-RND-CRV-120_Wood068Oak_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/contemp_b42.py, desk_rounded_cable)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/DSK/DSK-RND-CRV-120/DSK-RND-CRV-120.blend",
+  "glb": "library/furniture/DSK/DSK-RND-CRV-120/DSK-RND-CRV-120.glb",
+  "web_glb": "library/furniture/DSK/DSK-RND-CRV-120/DSK-RND-CRV-120_web.glb",
+  "plan_svg": "library/furniture/DSK/DSK-RND-CRV-120/DSK-RND-CRV-120_plan.svg",
+  "ifc": "library/furniture/DSK/DSK-RND-CRV-120/DSK-RND-CRV-120.ifc",
+  "thumb": "library/furniture/DSK/DSK-RND-CRV-120/DSK-RND-CRV-120_thumb.png",
+  "textures": "library/furniture/DSK/DSK-RND-CRV-120/textures/"
+ },
+ "build_log": [
+  "   0.4s geometry ok dims=[1.2, 0.6, 0.754] faces=1434 slots=['top', 'metal', 'body']",
+  "   0.4s seat height None",
+  "   2.9s blend + full glb ok, textures=9",
+  "   5.7s plan svg ok",
+  "   6.2s ifc ok",
+  " 368.9s thumbnail ok",
+  " 371.4s web glb 0.83 MB, tex 1024px q82, tris 2268, draco=False"
+ ]
+}

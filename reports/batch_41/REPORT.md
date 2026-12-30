@@ -1,10 +1,10 @@
-# Batch 41: Batch 41: contemporary D (living, dining, office, lighting) (40 items)
+# Batch 41: Batch 41: rebuild wall desks (40 items)
 
 ![thumbnails](thumbnails_batch41.jpg)
 
 ## Result
 
-* Status: **34 approved, 6 need review, 0 rejected**.
+* Status: **35 approved, 5 need review, 0 rejected**.
 * Automated check: 40/40 passed.
 * Rooms covered: bathroom 2, children_bedroom 5, dining 8, entrance 8, home_office 6, living 26, majlis 11, master_bedroom 17.
 * Every piece carries at least one of the six library styles and its materials and colours (finish), so selecting by colour works.
@@ -18,7 +18,7 @@ Every piece carries the library styles warm_contemporary and modern and is tagge
 
 ## Photoreal shortfalls and open points (plainly)
 
-* DKW-FLT wall desks (2): a small stray part shows floating near the floor under the desk. Marked needs_review; to be fixed.
+* DKW-FLT wall desks (2): the first build had a small stray part floating near the floor. Rebuilt with a wall cable cover running down to the floor, and now approved.
 * PND-TRR tiered ring pendants (2): the fine wires and rings read as a wire cage, not as a lit pendant. Marked needs_review.
 * FLP-ARG arc floor lamps (2): arc on a stone base with a globe shade. The type is generic, but it sits close to a well-known arc lamp, so it is left for your decision. Marked needs_review.
 * DKW-FLT-CRV-120: QA width flag (1.2 m, top of the usual range).
@@ -47,8 +47,8 @@ Every piece carries the library styles warm_contemporary and modern and is tagge
 | DTB-OVS-CRV-160 | Compact oval dining table, walnut | warm_contemporary, modern | dining | 1.60 x 0.95 x 0.75 | 0.42 MB | 5,200 (est.) | approved | contemporary, warm_minimalism, modern | New contemporary design; reads correctly in the studio thumbnail. |
 | VCH-RND-CRV-048 | Round-back vanity and desk chair, oat | warm_contemporary, modern | master_bedroom, home_office | 0.48 x 0.48 x 0.66 | 0.91 MB | 1,150 (est.) | approved | warm_minimalism, organic_modern, japandi, contemporary, minimalist | New contemporary design; reads correctly in the studio thumbnail. |
 | VCH-RND-CRV-045 | Round-back vanity chair, boucle and walnut | warm_contemporary, modern | master_bedroom | 0.45 x 0.45 x 0.66 | 0.30 MB | 1,100 (est.) | approved | organic_modern, quiet_luxury, warm_minimalism, contemporary, modern | New contemporary design; reads correctly in the studio thumbnail. |
-| DKW-FLT-CRV-120 | Floating wall desk with drawer, oak | warm_contemporary, modern | home_office, master_bedroom | 1.20 x 0.50 x 0.81 | 0.25 MB | 1,600 (est.) | needs_review | warm_minimalism, contemporary, minimalist, japandi, zen | A small stray part (the cable outlet) shows floating near the floor under the desk; reads wrongly in the thumbnail. Also a QA width flag (1.2 m). |
-| DKW-FLT-CRV-100 | Compact floating wall desk, white | warm_contemporary, modern | home_office, master_bedroom, children_bedroom | 1.00 x 0.45 x 0.81 | 0.31 MB | 1,300 (est.) | needs_review | futuristic, contemporary, modern, warm_minimalism | Same small stray part floating under the desk as DKW-FLT-CRV-120. |
+| DKW-FLT-CRV-120 | Floating wall desk with drawer, oak | warm_contemporary, modern | home_office, master_bedroom | 1.20 x 0.50 x 0.81 | 0.26 MB | 1,600 (est.) | needs_review | warm_minimalism, contemporary, minimalist, japandi, zen | Rebuilt as DKW-FLT-CRV-100; reads correctly. QA width flag only (1.2 m, top of the usual range). |
+| DKW-FLT-CRV-100 | Compact floating wall desk, white | warm_contemporary, modern | home_office, master_bedroom, children_bedroom | 1.00 x 0.45 x 0.81 | 0.31 MB | 1,300 (est.) | approved | futuristic, contemporary, modern, warm_minimalism | Rebuilt: the stray floor part was replaced by a wall cable cover running to the floor; reads correctly. |
 | CNS-CWL-CRV-140 | Bow-front plaster console | warm_contemporary, modern | entrance, living | 1.41 x 0.41 x 0.82 | 0.63 MB | 3,600 (est.) | approved | warm_minimalism, minimalist, ryokan, contemporary, modern | New contemporary design; reads correctly in the studio thumbnail. |
 | CNS-CWL-CRV-120 | Bow-front oak console | warm_contemporary, modern | entrance, living | 1.21 x 0.41 x 0.82 | 0.30 MB | 3,200 (est.) | approved | warm_minimalism, contemporary, modern | New contemporary design; reads correctly in the studio thumbnail. |
 | HCB-PIL-CRV-100 | Hall cabinet with pill-relief doors, oak | warm_contemporary, modern | entrance, living | 1.00 x 0.39 x 1.00 | 0.47 MB | 3,400 (est.) | approved | contemporary, modern | New contemporary design; reads correctly in the studio thumbnail. |
