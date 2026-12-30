@@ -1,0 +1,48 @@
+{
+ "code": "CTB-SPL-CRV-100",
+ "dims_m": [
+  1.0,
+  0.997,
+  0.38
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "base",
+  "top"
+ ],
+ "full_tris": 3584,
+ "web_tris": 3584,
+ "web_bytes": 356604,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "CTB-SPL-CRV-100_Wood068Oak_Color_2k.jpg",
+  "CTB-SPL-CRV-100_Wood068Oak_NormalGL_2k.jpg",
+  "CTB-SPL-CRV-100_Wood068Oak_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/contemp_b41.py, coffee_round_split_level)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/CTB/CTB-SPL-CRV-100/CTB-SPL-CRV-100.blend",
+  "glb": "library/furniture/CTB/CTB-SPL-CRV-100/CTB-SPL-CRV-100.glb",
+  "web_glb": "library/furniture/CTB/CTB-SPL-CRV-100/CTB-SPL-CRV-100_web.glb",
+  "plan_svg": "library/furniture/CTB/CTB-SPL-CRV-100/CTB-SPL-CRV-100_plan.svg",
+  "ifc": "library/furniture/CTB/CTB-SPL-CRV-100/CTB-SPL-CRV-100.ifc",
+  "thumb": "library/furniture/CTB/CTB-SPL-CRV-100/CTB-SPL-CRV-100_thumb.png",
+  "textures": "library/furniture/CTB/CTB-SPL-CRV-100/textures/"
+ },
+ "build_log": [
+  "   0.1s geometry ok dims=[1.0, 0.997, 0.38] faces=1862 slots=['base', 'top']",
+  "   0.2s seat height None",
+  "   2.0s blend + full glb ok, textures=3",
+  "   4.2s plan svg ok",
+  "   4.5s ifc ok",
+  " 363.9s thumbnail ok",
+  " 366.2s web glb 0.36 MB, tex 1024px q82, tris 3584, draco=False"
+ ]
+}

@@ -1,0 +1,51 @@
+{
+ "code": "VCH-RND-CRV-048",
+ "dims_m": [
+  0.48,
+  0.4848,
+  0.661
+ ],
+ "seat_height_m": 0.46,
+ "slots": [
+  "wood",
+  "fabric"
+ ],
+ "full_tris": 2200,
+ "web_tris": 2200,
+ "web_bytes": 909608,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "VCH-RND-CRV-048_Fabric066Oat_Color_2k.jpg",
+  "VCH-RND-CRV-048_Fabric066Oat_NormalGL_2k.jpg",
+  "VCH-RND-CRV-048_Fabric066Oat_Roughness_2k.jpg",
+  "VCH-RND-CRV-048_Wood068Oak_Color_2k.jpg",
+  "VCH-RND-CRV-048_Wood068Oak_NormalGL_2k.jpg",
+  "VCH-RND-CRV-048_Wood068Oak_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/contemp_b41.py, bar_chair_round_back)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/VCH/VCH-RND-CRV-048/VCH-RND-CRV-048.blend",
+  "glb": "library/furniture/VCH/VCH-RND-CRV-048/VCH-RND-CRV-048.glb",
+  "web_glb": "library/furniture/VCH/VCH-RND-CRV-048/VCH-RND-CRV-048_web.glb",
+  "plan_svg": "library/furniture/VCH/VCH-RND-CRV-048/VCH-RND-CRV-048_plan.svg",
+  "ifc": "library/furniture/VCH/VCH-RND-CRV-048/VCH-RND-CRV-048.ifc",
+  "thumb": "library/furniture/VCH/VCH-RND-CRV-048/VCH-RND-CRV-048_thumb.png",
+  "textures": "library/furniture/VCH/VCH-RND-CRV-048/textures/"
+ },
+ "build_log": [
+  "   0.2s geometry ok dims=[0.48, 0.4848, 0.661] faces=1294 slots=['wood', 'fabric']",
+  "   0.2s seat height 0.46",
+  "   4.1s blend + full glb ok, textures=6",
+  "   6.5s plan svg ok",
+  "   7.1s ifc ok",
+  " 407.8s thumbnail ok",
+  " 413.1s web glb 0.91 MB, tex 1024px q82, tris 2200, draco=False"
+ ]
+}

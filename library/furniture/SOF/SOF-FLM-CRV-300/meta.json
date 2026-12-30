@@ -1,0 +1,55 @@
+{
+ "code": "SOF-FLM-CRV-300",
+ "dims_m": [
+  3.016,
+  0.866,
+  0.62
+ ],
+ "seat_height_m": 0.36,
+ "slots": [
+  "wood",
+  "fabric",
+  "cushion"
+ ],
+ "full_tris": 26156,
+ "web_tris": 24000,
+ "web_bytes": 994288,
+ "web_tex_px": 512,
+ "web_draco": false,
+ "textures": [
+  "SOF-FLM-CRV-300_Boucle001_Color_2k.jpg",
+  "SOF-FLM-CRV-300_Boucle001_NormalGL_2k.jpg",
+  "SOF-FLM-CRV-300_Boucle001_Roughness_2k.jpg",
+  "SOF-FLM-CRV-300_Fabric066Sand_Color_2k.jpg",
+  "SOF-FLM-CRV-300_Fabric066Sand_NormalGL_2k.jpg",
+  "SOF-FLM-CRV-300_Fabric066Sand_Roughness_2k.jpg",
+  "SOF-FLM-CRV-300_Wood068Oak_Color_2k.jpg",
+  "SOF-FLM-CRV-300_Wood068Oak_NormalGL_2k.jpg",
+  "SOF-FLM-CRV-300_Wood068Oak_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/contemp_b41.py, sofa_floor_majlis)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/SOF/SOF-FLM-CRV-300/SOF-FLM-CRV-300.blend",
+  "glb": "library/furniture/SOF/SOF-FLM-CRV-300/SOF-FLM-CRV-300.glb",
+  "web_glb": "library/furniture/SOF/SOF-FLM-CRV-300/SOF-FLM-CRV-300_web.glb",
+  "plan_svg": "library/furniture/SOF/SOF-FLM-CRV-300/SOF-FLM-CRV-300_plan.svg",
+  "ifc": "library/furniture/SOF/SOF-FLM-CRV-300/SOF-FLM-CRV-300.ifc",
+  "thumb": "library/furniture/SOF/SOF-FLM-CRV-300/SOF-FLM-CRV-300_thumb.png",
+  "textures": "library/furniture/SOF/SOF-FLM-CRV-300/textures/"
+ },
+ "build_log": [
+  "   0.4s geometry ok dims=[3.016, 0.866, 0.62] faces=13480 slots=['wood', 'fabric', 'cushion']",
+  "   0.4s seat height 0.36",
+  "   2.0s blend + full glb ok, textures=9",
+  "  25.2s plan svg ok",
+  "  26.3s ifc ok",
+  " 478.0s thumbnail ok",
+  " 495.0s web glb 0.99 MB, tex 512px q75, tris 24000, draco=False"
+ ]
+}

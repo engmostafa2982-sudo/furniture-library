@@ -1,0 +1,56 @@
+{
+ "code": "TLP-CNS-CRV-040",
+ "dims_m": [
+  0.44,
+  0.44,
+  0.42
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "base",
+  "metal",
+  "shade"
+ ],
+ "full_tris": 1148,
+ "web_tris": 1148,
+ "web_bytes": 264144,
+ "web_tex_px": 512,
+ "web_draco": false,
+ "textures": [
+  "TLP-CNS-CRV-040_Fabric066Oat_Color_2k.jpg",
+  "TLP-CNS-CRV-040_Fabric066Oat_NormalGL_2k.jpg",
+  "TLP-CNS-CRV-040_Fabric066Oat_Roughness_2k.jpg",
+  "TLP-CNS-CRV-040_Metal007Aged_Color_2k.jpg",
+  "TLP-CNS-CRV-040_Metal007Aged_Metalness_2k.jpg",
+  "TLP-CNS-CRV-040_Metal007Aged_NormalGL_2k.jpg",
+  "TLP-CNS-CRV-040_Metal007Aged_Roughness_2k.jpg",
+  "TLP-CNS-CRV-040_PaintTerracotta001_Color_2k.jpg",
+  "TLP-CNS-CRV-040_PaintTerracotta001_NormalGL_2k.jpg",
+  "TLP-CNS-CRV-040_PaintTerracotta001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/contemp_b41.py, table_lamp_cone_shade)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/lighting/TLP/TLP-CNS-CRV-040/TLP-CNS-CRV-040.blend",
+  "glb": "library/lighting/TLP/TLP-CNS-CRV-040/TLP-CNS-CRV-040.glb",
+  "web_glb": "library/lighting/TLP/TLP-CNS-CRV-040/TLP-CNS-CRV-040_web.glb",
+  "plan_svg": "library/lighting/TLP/TLP-CNS-CRV-040/TLP-CNS-CRV-040_plan.svg",
+  "ifc": "library/lighting/TLP/TLP-CNS-CRV-040/TLP-CNS-CRV-040.ifc",
+  "thumb": "library/lighting/TLP/TLP-CNS-CRV-040/TLP-CNS-CRV-040_thumb.png",
+  "textures": "library/lighting/TLP/TLP-CNS-CRV-040/textures/"
+ },
+ "build_log": [
+  "   0.2s geometry ok dims=[0.44, 0.44, 0.42] faces=626 slots=['base', 'metal', 'shade']",
+  "   0.2s seat height None",
+  "   4.5s blend + full glb ok, textures=10",
+  "   6.1s plan svg ok",
+  "   6.7s ifc ok",
+  " 414.2s thumbnail ok",
+  " 431.5s web glb 0.26 MB, tex 512px q75, tris 1148, draco=False"
+ ]
+}

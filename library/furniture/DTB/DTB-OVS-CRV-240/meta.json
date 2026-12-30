@@ -1,0 +1,51 @@
+{
+ "code": "DTB-OVS-CRV-240",
+ "dims_m": [
+  2.4,
+  1.15,
+  0.75
+ ],
+ "seat_height_m": 0.75,
+ "slots": [
+  "top",
+  "base"
+ ],
+ "full_tris": 2824,
+ "web_tris": 2824,
+ "web_bytes": 643320,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "DTB-OVS-CRV-240_Plaster001_Color_2k.jpg",
+  "DTB-OVS-CRV-240_Plaster001_NormalGL_2k.jpg",
+  "DTB-OVS-CRV-240_Plaster001_Roughness_2k.jpg",
+  "DTB-OVS-CRV-240_Travertine009Honed_Color_2k.jpg",
+  "DTB-OVS-CRV-240_Travertine009Honed_NormalGL_2k.jpg",
+  "DTB-OVS-CRV-240_Travertine009Honed_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/contemp_b41.py, dining_oval_slab_base)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/DTB/DTB-OVS-CRV-240/DTB-OVS-CRV-240.blend",
+  "glb": "library/furniture/DTB/DTB-OVS-CRV-240/DTB-OVS-CRV-240.glb",
+  "web_glb": "library/furniture/DTB/DTB-OVS-CRV-240/DTB-OVS-CRV-240_web.glb",
+  "plan_svg": "library/furniture/DTB/DTB-OVS-CRV-240/DTB-OVS-CRV-240_plan.svg",
+  "ifc": "library/furniture/DTB/DTB-OVS-CRV-240/DTB-OVS-CRV-240.ifc",
+  "thumb": "library/furniture/DTB/DTB-OVS-CRV-240/DTB-OVS-CRV-240_thumb.png",
+  "textures": "library/furniture/DTB/DTB-OVS-CRV-240/textures/"
+ },
+ "build_log": [
+  "   0.2s geometry ok dims=[2.4, 1.15, 0.75] faces=1762 slots=['top', 'base']",
+  "   0.2s seat height 0.75",
+  "   3.5s blend + full glb ok, textures=6",
+  "   6.5s plan svg ok",
+  "   7.0s ifc ok",
+  " 394.4s thumbnail ok",
+  " 399.5s web glb 0.64 MB, tex 1024px q82, tris 2824, draco=False"
+ ]
+}

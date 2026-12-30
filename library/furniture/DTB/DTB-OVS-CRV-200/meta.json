@@ -1,0 +1,48 @@
+{
+ "code": "DTB-OVS-CRV-200",
+ "dims_m": [
+  2.0,
+  1.05,
+  0.75
+ ],
+ "seat_height_m": 0.75,
+ "slots": [
+  "top",
+  "base"
+ ],
+ "full_tris": 2824,
+ "web_tris": 2824,
+ "web_bytes": 336040,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "DTB-OVS-CRV-200_Wood068Oak_Color_2k.jpg",
+  "DTB-OVS-CRV-200_Wood068Oak_NormalGL_2k.jpg",
+  "DTB-OVS-CRV-200_Wood068Oak_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/contemp_b41.py, dining_oval_slab_base)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/DTB/DTB-OVS-CRV-200/DTB-OVS-CRV-200.blend",
+  "glb": "library/furniture/DTB/DTB-OVS-CRV-200/DTB-OVS-CRV-200.glb",
+  "web_glb": "library/furniture/DTB/DTB-OVS-CRV-200/DTB-OVS-CRV-200_web.glb",
+  "plan_svg": "library/furniture/DTB/DTB-OVS-CRV-200/DTB-OVS-CRV-200_plan.svg",
+  "ifc": "library/furniture/DTB/DTB-OVS-CRV-200/DTB-OVS-CRV-200.ifc",
+  "thumb": "library/furniture/DTB/DTB-OVS-CRV-200/DTB-OVS-CRV-200_thumb.png",
+  "textures": "library/furniture/DTB/DTB-OVS-CRV-200/textures/"
+ },
+ "build_log": [
+  "   0.1s geometry ok dims=[2.0, 1.05, 0.75] faces=1762 slots=['top', 'base']",
+  "   0.2s seat height 0.75",
+  "   2.5s blend + full glb ok, textures=3",
+  "   5.3s plan svg ok",
+  "   5.8s ifc ok",
+  " 387.7s thumbnail ok",
+  " 391.4s web glb 0.34 MB, tex 1024px q82, tris 2824, draco=False"
+ ]
+}

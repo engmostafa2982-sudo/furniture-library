@@ -1,0 +1,55 @@
+{
+ "code": "BED-KRN-CRV-120",
+ "dims_m": [
+  1.28,
+  2.128,
+  0.85
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "wood",
+  "bedding",
+  "cushion"
+ ],
+ "full_tris": 93716,
+ "web_tris": 24000,
+ "web_bytes": 979228,
+ "web_tex_px": 512,
+ "web_draco": false,
+ "textures": [
+  "BED-KRN-CRV-120_Fabric066Oat_Color_2k.jpg",
+  "BED-KRN-CRV-120_Fabric066Oat_NormalGL_2k.jpg",
+  "BED-KRN-CRV-120_Fabric066Oat_Roughness_2k.jpg",
+  "BED-KRN-CRV-120_Fabric066White_Color_2k.jpg",
+  "BED-KRN-CRV-120_Fabric066White_NormalGL_2k.jpg",
+  "BED-KRN-CRV-120_Fabric066White_Roughness_2k.jpg",
+  "BED-KRN-CRV-120_PaintWhite001_Color_2k.jpg",
+  "BED-KRN-CRV-120_PaintWhite001_NormalGL_2k.jpg",
+  "BED-KRN-CRV-120_PaintWhite001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/contemp_b41.py, kids_bed_rounded)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/BED/BED-KRN-CRV-120/BED-KRN-CRV-120.blend",
+  "glb": "library/furniture/BED/BED-KRN-CRV-120/BED-KRN-CRV-120.glb",
+  "web_glb": "library/furniture/BED/BED-KRN-CRV-120/BED-KRN-CRV-120_web.glb",
+  "plan_svg": "library/furniture/BED/BED-KRN-CRV-120/BED-KRN-CRV-120_plan.svg",
+  "ifc": "library/furniture/BED/BED-KRN-CRV-120/BED-KRN-CRV-120.ifc",
+  "thumb": "library/furniture/BED/BED-KRN-CRV-120/BED-KRN-CRV-120_thumb.png",
+  "textures": "library/furniture/BED/BED-KRN-CRV-120/textures/"
+ },
+ "build_log": [
+  "   1.1s geometry ok dims=[1.28, 2.128, 0.85] faces=48908 slots=['wood', 'bedding', 'cushion']",
+  "   1.1s seat height None",
+  "   4.7s blend + full glb ok, textures=9",
+  "  38.6s plan svg ok",
+  "  39.9s ifc ok",
+  " 490.2s thumbnail ok",
+  " 499.6s web glb 0.98 MB, tex 512px q75, tris 24000, draco=False"
+ ]
+}

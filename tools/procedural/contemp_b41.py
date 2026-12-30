@@ -114,13 +114,14 @@ def dining_oval_slab_base(W=2.00, D=1.05, H=0.75):
 
 def desk_floating_shelf(W=1.20, D=0.50, H=0.75):
     """Wall desk: a rounded-corner shelf desk hung on the wall with a slim drawer under the
-    front, and a rounded upstand at the back; z = 0 at the floor (fixings at 75 cm)."""
+    front, a rounded upstand at the back and a slim wall cable cover running down to the floor;
+    z = 0 at the floor (fixings at 75 cm)."""
     P = {"wood": []}
     P["wood"].append(_ext("top", _rrect(W, D, 0.06), H - 0.03, H, 0.004))
     P["wood"].append(_ext("drawer", _rrect(W * 0.5, D * 0.7, 0.04, 0, -0.03), H - 0.10, H - 0.031, 0.003))
     P["wood"].append(pc.box("upstand", (W - 0.12, 0.02, 0.06), (0, D / 2 - 0.01, H + 0.03), 0.006))
     P["wood"].append(pc.box("cleat", (W - 0.20, 0.02, 0.10), (0, D / 2 - 0.011, H - 0.08), 0.003))
-    P["wood"].append(pc.box("floorpin", (0.02, 0.02, 0.02), (0, D / 2 - 0.011, 0.01), 0.0))
+    P["wood"].append(pc.box("trunk", (0.06, 0.02, H - 0.10), (W * 0.30, D / 2 - 0.011, (H - 0.10) / 2), 0.003))  # wall cable cover from desk to floor
     return P
 
 

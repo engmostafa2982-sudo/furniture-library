@@ -1,0 +1,51 @@
+{
+ "code": "POF-OVL-CRV-110",
+ "dims_m": [
+  1.1,
+  0.7,
+  0.42
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "wood",
+  "fabric"
+ ],
+ "full_tris": 4088,
+ "web_tris": 4088,
+ "web_bytes": 368172,
+ "web_tex_px": 512,
+ "web_draco": false,
+ "textures": [
+  "POF-OVL-CRV-110_Boucle001Oat_Color_2k.jpg",
+  "POF-OVL-CRV-110_Boucle001Oat_NormalGL_2k.jpg",
+  "POF-OVL-CRV-110_Boucle001Oat_Roughness_2k.jpg",
+  "POF-OVL-CRV-110_Wood068Oak_Color_2k.jpg",
+  "POF-OVL-CRV-110_Wood068Oak_NormalGL_2k.jpg",
+  "POF-OVL-CRV-110_Wood068Oak_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/contemp_b41.py, ottoman_oval_tufted)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/POF/POF-OVL-CRV-110/POF-OVL-CRV-110.blend",
+  "glb": "library/furniture/POF/POF-OVL-CRV-110/POF-OVL-CRV-110.glb",
+  "web_glb": "library/furniture/POF/POF-OVL-CRV-110/POF-OVL-CRV-110_web.glb",
+  "plan_svg": "library/furniture/POF/POF-OVL-CRV-110/POF-OVL-CRV-110_plan.svg",
+  "ifc": "library/furniture/POF/POF-OVL-CRV-110/POF-OVL-CRV-110.ifc",
+  "thumb": "library/furniture/POF/POF-OVL-CRV-110/POF-OVL-CRV-110_thumb.png",
+  "textures": "library/furniture/POF/POF-OVL-CRV-110/textures/"
+ },
+ "build_log": [
+  "   0.3s geometry ok dims=[1.1, 0.7, 0.42] faces=2552 slots=['wood', 'fabric']",
+  "   0.3s seat height None",
+  "   1.8s blend + full glb ok, textures=6",
+  "   7.4s plan svg ok",
+  "   8.2s ifc ok",
+  " 452.3s thumbnail ok",
+  " 456.7s web glb 0.37 MB, tex 512px q75, tris 4088, draco=False"
+ ]
+}

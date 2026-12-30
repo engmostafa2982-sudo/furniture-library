@@ -1,0 +1,47 @@
+{
+ "code": "POF-PBL-CRV-065",
+ "dims_m": [
+  0.65,
+  0.52,
+  0.34
+ ],
+ "seat_height_m": 0.34,
+ "slots": [
+  "fabric"
+ ],
+ "full_tris": 2044,
+ "web_tris": 2044,
+ "web_bytes": 226320,
+ "web_tex_px": 512,
+ "web_draco": false,
+ "textures": [
+  "POF-PBL-CRV-065_Boucle001Oat_Color_2k.jpg",
+  "POF-PBL-CRV-065_Boucle001Oat_NormalGL_2k.jpg",
+  "POF-PBL-CRV-065_Boucle001Oat_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/contemp_b41.py, pouf_kids_pebble)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/POF/POF-PBL-CRV-065/POF-PBL-CRV-065.blend",
+  "glb": "library/furniture/POF/POF-PBL-CRV-065/POF-PBL-CRV-065.glb",
+  "web_glb": "library/furniture/POF/POF-PBL-CRV-065/POF-PBL-CRV-065_web.glb",
+  "plan_svg": "library/furniture/POF/POF-PBL-CRV-065/POF-PBL-CRV-065_plan.svg",
+  "ifc": "library/furniture/POF/POF-PBL-CRV-065/POF-PBL-CRV-065.ifc",
+  "thumb": "library/furniture/POF/POF-PBL-CRV-065/POF-PBL-CRV-065_thumb.png",
+  "textures": "library/furniture/POF/POF-PBL-CRV-065/textures/"
+ },
+ "build_log": [
+  "   0.3s geometry ok dims=[0.65, 0.52, 0.34] faces=1276 slots=['fabric']",
+  "   0.3s seat height 0.34",
+  "   1.4s blend + full glb ok, textures=3",
+  "   4.4s plan svg ok",
+  "   5.0s ifc ok",
+  " 322.6s thumbnail ok",
+  " 323.0s web glb 0.23 MB, tex 512px q75, tris 2044, draco=False"
+ ]
+}

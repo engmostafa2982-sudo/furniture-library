@@ -1,0 +1,55 @@
+{
+ "code": "FLP-ARG-CRV-170",
+ "dims_m": [
+  1.25,
+  0.34,
+  1.623
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "base",
+  "metal",
+  "glass"
+ ],
+ "full_tris": 3352,
+ "web_tris": 3352,
+ "web_bytes": 652032,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "FLP-ARG-CRV-170_GlassOpal001_Color_2k.jpg",
+  "FLP-ARG-CRV-170_GlassOpal001_NormalGL_2k.jpg",
+  "FLP-ARG-CRV-170_GlassOpal001_Roughness_2k.jpg",
+  "FLP-ARG-CRV-170_Marble016_Color_2k.jpg",
+  "FLP-ARG-CRV-170_Marble016_NormalGL_2k.jpg",
+  "FLP-ARG-CRV-170_Marble016_Roughness_2k.jpg",
+  "FLP-ARG-CRV-170_MatteBlackPVD001_Color_2k.jpg",
+  "FLP-ARG-CRV-170_MatteBlackPVD001_NormalGL_2k.jpg",
+  "FLP-ARG-CRV-170_MatteBlackPVD001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/contemp_b41.py, floor_lamp_arc_globe)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/lighting/FLP/FLP-ARG-CRV-170/FLP-ARG-CRV-170.blend",
+  "glb": "library/lighting/FLP/FLP-ARG-CRV-170/FLP-ARG-CRV-170.glb",
+  "web_glb": "library/lighting/FLP/FLP-ARG-CRV-170/FLP-ARG-CRV-170_web.glb",
+  "plan_svg": "library/lighting/FLP/FLP-ARG-CRV-170/FLP-ARG-CRV-170_plan.svg",
+  "ifc": "library/lighting/FLP/FLP-ARG-CRV-170/FLP-ARG-CRV-170.ifc",
+  "thumb": "library/lighting/FLP/FLP-ARG-CRV-170/FLP-ARG-CRV-170_thumb.png",
+  "textures": "library/lighting/FLP/FLP-ARG-CRV-170/textures/"
+ },
+ "build_log": [
+  "   0.4s geometry ok dims=[1.25, 0.34, 1.623] faces=1652 slots=['base', 'metal', 'glass']",
+  "   0.4s seat height None",
+  "   3.1s blend + full glb ok, textures=9",
+  "   9.5s plan svg ok",
+  "  10.3s ifc ok",
+  " 297.4s thumbnail ok",
+  " 300.3s web glb 0.65 MB, tex 1024px q82, tris 3352, draco=False"
+ ]
+}

@@ -1,0 +1,48 @@
+{
+ "code": "CNS-CWL-CRV-120",
+ "dims_m": [
+  1.21,
+  0.41,
+  0.82
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "top",
+  "body"
+ ],
+ "full_tris": 1904,
+ "web_tris": 1904,
+ "web_bytes": 296944,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "CNS-CWL-CRV-120_Wood068Oak_Color_2k.jpg",
+  "CNS-CWL-CRV-120_Wood068Oak_NormalGL_2k.jpg",
+  "CNS-CWL-CRV-120_Wood068Oak_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/contemp_b41.py, console_curved_wall)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/CNS/CNS-CWL-CRV-120/CNS-CWL-CRV-120.blend",
+  "glb": "library/furniture/CNS/CNS-CWL-CRV-120/CNS-CWL-CRV-120.glb",
+  "web_glb": "library/furniture/CNS/CNS-CWL-CRV-120/CNS-CWL-CRV-120_web.glb",
+  "plan_svg": "library/furniture/CNS/CNS-CWL-CRV-120/CNS-CWL-CRV-120_plan.svg",
+  "ifc": "library/furniture/CNS/CNS-CWL-CRV-120/CNS-CWL-CRV-120.ifc",
+  "thumb": "library/furniture/CNS/CNS-CWL-CRV-120/CNS-CWL-CRV-120_thumb.png",
+  "textures": "library/furniture/CNS/CNS-CWL-CRV-120/textures/"
+ },
+ "build_log": [
+  "   0.4s geometry ok dims=[1.21, 0.41, 0.82] faces=1076 slots=['top', 'body']",
+  "   0.4s seat height None",
+  "   3.1s blend + full glb ok, textures=3",
+  "   6.2s plan svg ok",
+  "   7.0s ifc ok",
+  " 467.1s thumbnail ok",
+  " 470.7s web glb 0.30 MB, tex 1024px q82, tris 1904, draco=False"
+ ]
+}
