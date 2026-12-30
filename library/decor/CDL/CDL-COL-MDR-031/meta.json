@@ -1,0 +1,51 @@
+{
+ "code": "CDL-COL-MDR-031",
+ "dims_m": [
+  0.31,
+  0.125,
+  0.308
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "metal",
+  "wax"
+ ],
+ "full_tris": 4008,
+ "web_tris": 4008,
+ "web_bytes": 470800,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "CDL-COL-MDR-031_CandleWax001_Color_2k.jpg",
+  "CDL-COL-MDR-031_CandleWax001_NormalGL_2k.jpg",
+  "CDL-COL-MDR-031_CandleWax001_Roughness_2k.jpg",
+  "CDL-COL-MDR-031_MatteBlackPVD001_Color_2k.jpg",
+  "CDL-COL-MDR-031_MatteBlackPVD001_NormalGL_2k.jpg",
+  "CDL-COL-MDR-031_MatteBlackPVD001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/modern_b30.py, candle_columns)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/decor/CDL/CDL-COL-MDR-031/CDL-COL-MDR-031.blend",
+  "glb": "library/decor/CDL/CDL-COL-MDR-031/CDL-COL-MDR-031.glb",
+  "web_glb": "library/decor/CDL/CDL-COL-MDR-031/CDL-COL-MDR-031_web.glb",
+  "plan_svg": "library/decor/CDL/CDL-COL-MDR-031/CDL-COL-MDR-031_plan.svg",
+  "ifc": "library/decor/CDL/CDL-COL-MDR-031/CDL-COL-MDR-031.ifc",
+  "thumb": "library/decor/CDL/CDL-COL-MDR-031/CDL-COL-MDR-031_thumb.png",
+  "textures": "library/decor/CDL/CDL-COL-MDR-031/textures/"
+ },
+ "build_log": [
+  "   0.2s geometry ok dims=[0.31, 0.125, 0.308] faces=1692 slots=['metal', 'wax']",
+  "   0.2s seat height None",
+  "   0.6s blend + full glb ok, textures=6",
+  "   6.3s plan svg ok",
+  "   6.8s ifc ok",
+  " 448.6s thumbnail ok",
+  " 448.8s web glb 0.47 MB, tex 1024px q82, tris 4008, draco=False"
+ ]
+}

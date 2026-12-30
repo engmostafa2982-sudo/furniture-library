@@ -1,0 +1,51 @@
+{
+ "code": "TRY-RIM-MDR-050",
+ "dims_m": [
+  0.5,
+  0.32,
+  0.045
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "metal",
+  "base"
+ ],
+ "full_tris": 568,
+ "web_tris": 568,
+ "web_bytes": 452220,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "TRY-RIM-MDR-050_Marble021_Color_2k.jpg",
+  "TRY-RIM-MDR-050_Marble021_NormalGL_2k.jpg",
+  "TRY-RIM-MDR-050_Marble021_Roughness_2k.jpg",
+  "TRY-RIM-MDR-050_MatteBlackPVD001_Color_2k.jpg",
+  "TRY-RIM-MDR-050_MatteBlackPVD001_NormalGL_2k.jpg",
+  "TRY-RIM-MDR-050_MatteBlackPVD001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/modern_b30.py, tray_rect_rim)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/decor/TRY/TRY-RIM-MDR-050/TRY-RIM-MDR-050.blend",
+  "glb": "library/decor/TRY/TRY-RIM-MDR-050/TRY-RIM-MDR-050.glb",
+  "web_glb": "library/decor/TRY/TRY-RIM-MDR-050/TRY-RIM-MDR-050_web.glb",
+  "plan_svg": "library/decor/TRY/TRY-RIM-MDR-050/TRY-RIM-MDR-050_plan.svg",
+  "ifc": "library/decor/TRY/TRY-RIM-MDR-050/TRY-RIM-MDR-050.ifc",
+  "thumb": "library/decor/TRY/TRY-RIM-MDR-050/TRY-RIM-MDR-050_thumb.png",
+  "textures": "library/decor/TRY/TRY-RIM-MDR-050/textures/"
+ },
+ "build_log": [
+  "   0.1s geometry ok dims=[0.5, 0.32, 0.045] faces=424 slots=['metal', 'base']",
+  "   0.1s seat height None",
+  "   1.9s blend + full glb ok, textures=6",
+  "   2.2s plan svg ok",
+  "   2.7s ifc ok",
+  " 302.5s thumbnail ok",
+  " 305.2s web glb 0.45 MB, tex 1024px q82, tris 568, draco=False"
+ ]
+}

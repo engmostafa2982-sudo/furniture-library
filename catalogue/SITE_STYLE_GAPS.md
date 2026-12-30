@@ -6,19 +6,19 @@ A room counts as ready in a style when every essential slot has at least one cor
 
 | Family | Style | Core | Works | Living | Bedroom | Dining | Bath | Missing core slots |
 |---|---|---|---|---|---|---|---|---|
-| Modern | Modern (`modern`) | 390 | 24 | ✓ | ✓ | ✓ | ✓ |  |
-| Modern | Contemporary (`contemporary`) | 63 | 134 | −4 | −3 | −2 | −1 | rug, curtain, ceiling_light, wall_art, basin |
-| Modern | Monochrome (`monochrome`) | 16 | 28 | −3 | −3 | ✓ | −1 | curtain, nightstand, wardrobe, desk, wall_art, cushion, door, basin |
-| Modern | Futuristic (`futuristic`) | 27 | 99 | −6 | −5 | −4 | −1 | rug, curtain, bed, nightstand, wardrobe, dining_table, dining_chair, desk, storage, wall_art, decor, cushion, basin |
-| Modern | Minimalist (`minimalist`) | 90 | 190 | −2 | −2 | −1 | −2 | coffee_table, rug, mirror, basin |
-| Modern | Warm minimalism (`warm_minimalism`) | 299 | 55 | ✓ | ✓ | ✓ | ✓ |  |
+| Modern | Modern (`modern`) | 430 | 24 | ✓ | ✓ | ✓ | ✓ |  |
+| Modern | Contemporary (`contemporary`) | 63 | 135 | −4 | −3 | −2 | −1 | rug, curtain, ceiling_light, wall_art, basin |
+| Modern | Monochrome (`monochrome`) | 16 | 34 | −3 | −3 | ✓ | −1 | curtain, nightstand, wardrobe, desk, wall_art, cushion, door, basin |
+| Modern | Futuristic (`futuristic`) | 28 | 110 | −6 | −5 | −4 | −1 | rug, curtain, bed, nightstand, wardrobe, dining_table, dining_chair, desk, storage, wall_art, decor, cushion, basin |
+| Modern | Minimalist (`minimalist`) | 90 | 203 | −2 | −2 | −1 | −2 | coffee_table, rug, mirror, basin |
+| Modern | Warm minimalism (`warm_minimalism`) | 299 | 56 | ✓ | ✓ | ✓ | ✓ |  |
 | Modern | Organic modern (`organic_modern`) | 53 | 198 | −3 | −3 | −2 | ✓ | curtain, ceiling_light, wardrobe, dining_table, desk, wall_art, door |
-| Modern | Modern luxury (`modern_luxury`) | 107 | 108 | −2 | −1 | −1 | ✓ | rug, desk, wall_art |
-| Modern | Quiet luxury (`quiet_luxury`) | 35 | 93 | −5 | −5 | −3 | −1 | rug, curtain, ceiling_light, wardrobe, dining_table, desk, mirror, wall_art, cushion, door |
-| Modern | Hotel luxe (`hotel_luxe`) | 52 | 167 | −6 | −5 | −4 | −3 | rug, curtain, lamp, wardrobe, dining_table, dining_chair, desk, storage, mirror, wall_art, cushion, basin |
-| Modern | Mid-century modern (`mid_century`) | 47 | 104 | −6 | −4 | −1 | −1 | side_table, rug, curtain, wardrobe, mirror, wall_art, decor, cushion, door |
-| Modern | Bauhaus (`bauhaus`) | 39 | 183 | −9 | −6 | −2 | −2 | armchair, coffee_table, side_table, rug, curtain, ceiling_light, bed, nightstand, mirror, wall_art, decor, cushion, basin |
-| Modern | Brutalist (`brutalist`) | 26 | 68 | −6 | −6 | −3 | −1 | armchair, rug, curtain, ceiling_light, nightstand, wardrobe, dining_chair, desk, mirror, wall_art, cushion, door |
+| Modern | Modern luxury (`modern_luxury`) | 112 | 114 | −2 | −1 | −1 | ✓ | rug, desk, wall_art |
+| Modern | Quiet luxury (`quiet_luxury`) | 35 | 101 | −5 | −5 | −3 | −1 | rug, curtain, ceiling_light, wardrobe, dining_table, desk, mirror, wall_art, cushion, door |
+| Modern | Hotel luxe (`hotel_luxe`) | 53 | 181 | −6 | −5 | −4 | −3 | rug, curtain, lamp, wardrobe, dining_table, dining_chair, desk, storage, mirror, wall_art, cushion, basin |
+| Modern | Mid-century modern (`mid_century`) | 56 | 105 | −6 | −3 | −1 | −1 | side_table, rug, curtain, mirror, wall_art, decor, cushion, door |
+| Modern | Bauhaus (`bauhaus`) | 44 | 196 | −8 | −6 | −2 | −2 | armchair, coffee_table, side_table, rug, curtain, ceiling_light, bed, nightstand, mirror, wall_art, cushion, basin |
+| Modern | Brutalist (`brutalist`) | 27 | 75 | −6 | −6 | −3 | −1 | armchair, rug, curtain, ceiling_light, nightstand, wardrobe, dining_chair, desk, mirror, wall_art, cushion, door |
 | Classic | Classic (`classic`) | 89 | 106 | −3 | −1 | −1 | ✓ | coffee_table, curtain, dining_chair, cushion |
 | Classic | Neoclassic (`neoclassic`) | 279 | 5 | ✓ | ✓ | ✓ | ✓ |  |
 | Classic | Transitional (`transitional`) | 21 | 161 | −8 | −5 | −4 | −3 | coffee_table, side_table, curtain, ceiling_light, lamp, wardrobe, dining_table, dining_chair, desk, storage, mirror, wall_art, cushion, basin |
@@ -31,19 +31,19 @@ A room counts as ready in a style when every essential slot has at least one cor
 | Classic | Georgian (`georgian`) | 9 | 60 | −8 | −8 | −3 | −3 | coffee_table, rug, curtain, ceiling_light, lamp, bed, nightstand, wardrobe, dining_table, mirror, wall_art, decor, cushion, door, basin |
 | Classic | Regency (`regency`) | 12 | 105 | −7 | −7 | −3 | −2 | rug, curtain, ceiling_light, lamp, bed, nightstand, wardrobe, dining_table, wall_art, decor, cushion, door, basin |
 | Classic | Colonial (`colonial`) | 10 | 11 | −7 | −8 | −3 | −3 | rug, curtain, ceiling_light, lamp, bed, nightstand, wardrobe, dining_table, mirror, wall_art, decor, cushion, door, basin |
-| Classic | Art Deco (`art_deco`) | 24 | 161 | −4 | −2 | −2 | −1 | side_table, curtain, bed, dining_table, dining_chair, desk, decor, cushion, basin |
-| Classic | Art Nouveau (`art_nouveau`) | 5 | 77 | −9 | −6 | −4 | −1 | armchair, coffee_table, side_table, rug, curtain, ceiling_light, bed, nightstand, wardrobe, dining_table, dining_chair, desk, wall_art, decor, cushion, door, basin |
-| Classic | Postmodern (`postmodern`) | 3 | 16 | −10 | −8 | −4 | −3 | armchair, coffee_table, rug, curtain, ceiling_light, lamp, bed, nightstand, wardrobe, dining_table, desk, storage, mirror, wall_art, decor, cushion, door, basin |
-| Classic | De Stijl (`de_stijl`) | 3 | 38 | −9 | −8 | −4 | −3 | armchair, coffee_table, rug, curtain, ceiling_light, lamp, bed, nightstand, wardrobe, dining_table, dining_chair, desk, mirror, wall_art, decor, cushion, door, basin |
+| Classic | Art Deco (`art_deco`) | 24 | 166 | −4 | −2 | −2 | −1 | side_table, curtain, bed, dining_table, dining_chair, desk, decor, cushion, basin |
+| Classic | Art Nouveau (`art_nouveau`) | 5 | 79 | −9 | −6 | −4 | −1 | armchair, coffee_table, side_table, rug, curtain, ceiling_light, bed, nightstand, wardrobe, dining_table, dining_chair, desk, wall_art, decor, cushion, door, basin |
+| Classic | Postmodern (`postmodern`) | 3 | 19 | −10 | −8 | −4 | −3 | armchair, coffee_table, rug, curtain, ceiling_light, lamp, bed, nightstand, wardrobe, dining_table, desk, storage, mirror, wall_art, decor, cushion, door, basin |
+| Classic | De Stijl (`de_stijl`) | 3 | 46 | −9 | −8 | −4 | −3 | armchair, coffee_table, rug, curtain, ceiling_light, lamp, bed, nightstand, wardrobe, dining_table, dining_chair, desk, mirror, wall_art, decor, cushion, door, basin |
 | Arabic and regional | Najdi modern (`najdi_modern`) | 17 | 23 | −7 | −6 | −4 | −1 | armchair, rug, curtain, ceiling_light, bed, nightstand, wardrobe, dining_table, dining_chair, desk, wall_art, decor, cushion, basin |
 | Arabic and regional | Hijazi modern (`hijazi_modern`) | 11 | 84 | −8 | −7 | −4 | −2 | armchair, coffee_table, rug, curtain, ceiling_light, bed, nightstand, wardrobe, dining_table, dining_chair, desk, mirror, wall_art, decor, cushion, basin |
 | Arabic and regional | Asiri (`asiri`) | 12 | 10 | −6 | −6 | −4 | −2 | armchair, rug, curtain, ceiling_light, lamp, bed, wardrobe, dining_table, dining_chair, desk, cushion, door, basin |
 | Arabic and regional | AlUla heritage (`alula`) | 13 | 9 | −5 | −6 | −2 | −2 | armchair, rug, curtain, bed, nightstand, wardrobe, dining_chair, desk, mirror, wall_art, cushion, door, basin |
 | Arabic and regional | Bedouin Sadu (`bedouin_sadu`) | 16 | 26 | −8 | −8 | −5 | −3 | armchair, rug, curtain, ceiling_light, lamp, bed, nightstand, wardrobe, dining_table, dining_chair, desk, storage, mirror, wall_art, decor, door, basin |
-| Arabic and regional | Gulf modern (`gulf_modern`) | 39 | 168 | −2 | −4 | −3 | −1 | rug, curtain, nightstand, wardrobe, dining_table, dining_chair, desk, basin |
+| Arabic and regional | Gulf modern (`gulf_modern`) | 39 | 174 | −2 | −4 | −3 | −1 | rug, curtain, nightstand, wardrobe, dining_table, dining_chair, desk, basin |
 | Arabic and regional | Emirati contemporary (`emirati`) | 11 | 30 | −6 | −5 | −3 | −1 | armchair, rug, curtain, bed, nightstand, wardrobe, dining_table, dining_chair, desk, wall_art, decor, cushion, door, basin |
-| Arabic and regional | Arab contemporary (`arab_contemporary`) | 192 | 107 | ✓ | ✓ | −1 | ✓ | dining_chair |
-| Arabic and regional | Omani (`omani`) | 12 | 153 | −7 | −4 | −3 | −1 | armchair, coffee_table, side_table, rug, curtain, bed, nightstand, dining_table, dining_chair, desk, wall_art, cushion, basin |
+| Arabic and regional | Arab contemporary (`arab_contemporary`) | 192 | 116 | ✓ | ✓ | −1 | ✓ | dining_chair |
+| Arabic and regional | Omani (`omani`) | 12 | 155 | −7 | −4 | −3 | −1 | armchair, coffee_table, side_table, rug, curtain, bed, nightstand, dining_table, dining_chair, desk, wall_art, cushion, basin |
 | Arabic and regional | Islamic modern (`islamic_modern`) | 8 | 70 | −7 | −6 | −4 | −2 | armchair, side_table, rug, curtain, bed, nightstand, wardrobe, dining_table, dining_chair, desk, storage, mirror, decor, cushion, basin |
 | Arabic and regional | Andalusian (`andalusian`) | 5 | 71 | −8 | −7 | −4 | −2 | armchair, rug, curtain, ceiling_light, lamp, bed, nightstand, wardrobe, dining_table, dining_chair, desk, wall_art, decor, cushion, door, basin |
 | Arabic and regional | Moroccan (`moroccan`) | 11 | 51 | −5 | −5 | −3 | −1 | armchair, rug, curtain, bed, nightstand, wardrobe, dining_table, dining_chair, desk, wall_art, cushion, door, basin |
@@ -83,20 +83,20 @@ A room counts as ready in a style when every essential slot has at least one cor
 | Coastal and resort | Tropical (`tropical`) | 2 | 38 | −11 | −8 | −5 | −3 | armchair, coffee_table, side_table, rug, curtain, ceiling_light, lamp, bed, nightstand, wardrobe, dining_table, dining_chair, desk, storage, mirror, wall_art, decor, cushion, basin |
 | Coastal and resort | Balinese (`balinese`) | 6 | 43 | −10 | −7 | −5 | −2 | armchair, coffee_table, side_table, rug, curtain, ceiling_light, bed, nightstand, wardrobe, dining_table, dining_chair, desk, storage, mirror, wall_art, decor, cushion, door, basin |
 | Coastal and resort | Maldivian resort (`maldivian_resort`) | 7 | 50 | −9 | −7 | −4 | −3 | armchair, coffee_table, side_table, rug, curtain, lamp, bed, nightstand, wardrobe, dining_table, dining_chair, desk, storage, mirror, decor, cushion, basin |
-| Bold | Glam (`glam`) | 41 | 90 | −7 | −3 | −5 | −2 | side_table, rug, ceiling_light, lamp, dining_table, dining_chair, desk, storage, wall_art, decor, door, basin |
-| Bold | Hollywood Regency (`hollywood_regency`) | 9 | 61 | −9 | −7 | −4 | −3 | coffee_table, side_table, rug, curtain, ceiling_light, lamp, nightstand, wardrobe, dining_table, dining_chair, desk, mirror, wall_art, decor, cushion, door, basin |
+| Bold | Glam (`glam`) | 41 | 91 | −7 | −3 | −5 | −2 | side_table, rug, ceiling_light, lamp, dining_table, dining_chair, desk, storage, wall_art, decor, door, basin |
+| Bold | Hollywood Regency (`hollywood_regency`) | 9 | 62 | −9 | −7 | −4 | −3 | coffee_table, side_table, rug, curtain, ceiling_light, lamp, nightstand, wardrobe, dining_table, dining_chair, desk, mirror, wall_art, decor, cushion, door, basin |
 | Bold | Maximalist (`maximalist`) | 25 | 23 | −7 | −5 | −4 | −3 | coffee_table, side_table, ceiling_light, lamp, nightstand, wardrobe, dining_table, dining_chair, desk, storage, mirror, wall_art, decor, door, basin |
 | Bold | Retro fifties (`retro_50s`) | 2 | 0 | −11 | −8 | −5 | −3 | armchair, coffee_table, side_table, rug, curtain, ceiling_light, lamp, bed, nightstand, wardrobe, dining_table, dining_chair, desk, storage, mirror, wall_art, decor, cushion, door, basin |
 | Bold | Retro seventies (`retro_70s`) | 4 | 20 | −9 | −7 | −4 | −2 | coffee_table, side_table, rug, curtain, ceiling_light, bed, nightstand, wardrobe, dining_table, desk, storage, mirror, wall_art, decor, cushion, door, basin |
 | Bold | Memphis (`memphis`) | 1 | 0 | −11 | −8 | −5 | −3 | armchair, coffee_table, side_table, rug, curtain, ceiling_light, lamp, bed, nightstand, wardrobe, dining_table, dining_chair, desk, storage, mirror, wall_art, decor, cushion, door, basin |
 | Bold | Pop art (`pop_art`) | 1 | 0 | −11 | −8 | −5 | −3 | armchair, coffee_table, side_table, rug, curtain, ceiling_light, lamp, bed, nightstand, wardrobe, dining_table, dining_chair, desk, storage, mirror, wall_art, decor, cushion, door, basin |
-| Bold | Dark academia (`dark_academia`) | 29 | 85 | −5 | −6 | −1 | −2 | coffee_table, rug, curtain, bed, nightstand, wardrobe, mirror, wall_art, cushion, door, basin |
-| Bold | Gothic (`gothic`) | 3 | 58 | −11 | −7 | −4 | −3 | armchair, coffee_table, side_table, rug, curtain, ceiling_light, lamp, nightstand, wardrobe, dining_table, desk, storage, mirror, wall_art, decor, cushion, door, basin |
-| Bold | Moody modern (`moody_modern`) | 57 | 122 | −7 | −2 | −1 | −1 | armchair, coffee_table, side_table, rug, curtain, decor, cushion, basin |
-| Bold | Industrial (`industrial`) | 58 | 104 | −5 | −4 | −1 | −2 | coffee_table, rug, curtain, nightstand, mirror, wall_art, cushion, basin |
+| Bold | Dark academia (`dark_academia`) | 32 | 93 | −5 | −6 | −1 | −2 | coffee_table, rug, curtain, bed, nightstand, wardrobe, mirror, wall_art, cushion, door, basin |
+| Bold | Gothic (`gothic`) | 3 | 59 | −11 | −7 | −4 | −3 | armchair, coffee_table, side_table, rug, curtain, ceiling_light, lamp, nightstand, wardrobe, dining_table, desk, storage, mirror, wall_art, decor, cushion, door, basin |
+| Bold | Moody modern (`moody_modern`) | 57 | 127 | −7 | −2 | −1 | −1 | armchair, coffee_table, side_table, rug, curtain, decor, cushion, basin |
+| Bold | Industrial (`industrial`) | 62 | 116 | −5 | −4 | −1 | −2 | coffee_table, rug, curtain, nightstand, mirror, wall_art, cushion, basin |
 | Bold | Eclectic (`eclectic`) | 3 | 24 | −9 | −6 | −4 | −2 | armchair, coffee_table, side_table, curtain, ceiling_light, bed, nightstand, wardrobe, dining_table, dining_chair, desk, storage, mirror, wall_art, decor, cushion, door, basin |
-| Bold | Loft (`loft`) | 74 | 140 | −4 | −2 | −1 | −1 | coffee_table, rug, curtain, cushion, basin |
-| Bold | Urban modern (`urban_modern`) | 45 | 118 | −6 | −2 | −3 | −1 | armchair, coffee_table, side_table, rug, ceiling_light, dining_chair, decor, basin |
+| Bold | Loft (`loft`) | 77 | 155 | −4 | −2 | −1 | −1 | coffee_table, rug, curtain, cushion, basin |
+| Bold | Urban modern (`urban_modern`) | 45 | 122 | −6 | −2 | −3 | −1 | armchair, coffee_table, side_table, rug, ceiling_light, dining_chair, decor, basin |
 | World | Chinoiserie (`chinoiserie`) | 3 | 2 | −10 | −8 | −5 | −2 | armchair, coffee_table, rug, curtain, ceiling_light, lamp, bed, nightstand, wardrobe, dining_table, dining_chair, desk, storage, mirror, wall_art, decor, cushion, door |
 | World | Korean hanok (`korean_hanok`) | 16 | 134 | −7 | −6 | −3 | −2 | armchair, coffee_table, side_table, rug, curtain, ceiling_light, nightstand, wardrobe, dining_table, desk, mirror, cushion, door, basin |
 | World | Thai contemporary (`thai_contemporary`) | 14 | 14 | −8 | −7 | −2 | −2 | coffee_table, side_table, rug, curtain, ceiling_light, bed, nightstand, wardrobe, mirror, wall_art, decor, cushion, door, basin |

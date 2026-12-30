@@ -1,0 +1,51 @@
+{
+ "code": "HBD-CHN-MDR-190",
+ "dims_m": [
+  1.9,
+  0.08,
+  1.2
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "fabric",
+  "wood"
+ ],
+ "full_tris": 3748,
+ "web_tris": 3748,
+ "web_bytes": 924240,
+ "web_tex_px": 1024,
+ "web_draco": true,
+ "textures": [
+  "HBD-CHN-MDR-190_Fabric066Charcoal_Color_2k.jpg",
+  "HBD-CHN-MDR-190_Fabric066Charcoal_NormalGL_2k.jpg",
+  "HBD-CHN-MDR-190_Fabric066Charcoal_Roughness_2k.jpg",
+  "HBD-CHN-MDR-190_Wood066_Color_2k.jpg",
+  "HBD-CHN-MDR-190_Wood066_NormalGL_2k.jpg",
+  "HBD-CHN-MDR-190_Wood066_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/modern_b30.py, headboard_channel)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/HBD/HBD-CHN-MDR-190/HBD-CHN-MDR-190.blend",
+  "glb": "library/furniture/HBD/HBD-CHN-MDR-190/HBD-CHN-MDR-190.glb",
+  "web_glb": "library/furniture/HBD/HBD-CHN-MDR-190/HBD-CHN-MDR-190_web.glb",
+  "plan_svg": "library/furniture/HBD/HBD-CHN-MDR-190/HBD-CHN-MDR-190_plan.svg",
+  "ifc": "library/furniture/HBD/HBD-CHN-MDR-190/HBD-CHN-MDR-190.ifc",
+  "thumb": "library/furniture/HBD/HBD-CHN-MDR-190/HBD-CHN-MDR-190_thumb.png",
+  "textures": "library/furniture/HBD/HBD-CHN-MDR-190/textures/"
+ },
+ "build_log": [
+  "   0.4s geometry ok dims=[1.9, 0.08, 1.2] faces=1906 slots=['fabric', 'wood']",
+  "   0.4s seat height None",
+  "   4.7s blend + full glb ok, textures=6",
+  "  10.1s plan svg ok",
+  "  10.7s ifc ok",
+  " 366.9s thumbnail ok",
+  " 376.0s web glb 0.92 MB, tex 1024px q80, tris 3748, draco=True"
+ ]
+}

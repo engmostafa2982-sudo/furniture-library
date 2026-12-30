@@ -1,0 +1,52 @@
+{
+ "code": "DRS-TLL-MDR-080",
+ "dims_m": [
+  0.8,
+  0.46,
+  1.2509
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "legs",
+  "body",
+  "drawer"
+ ],
+ "full_tris": 1572,
+ "web_tris": 1572,
+ "web_bytes": 538536,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "DRS-TLL-MDR-080_PaintCharcoal001_Color_2k.jpg",
+  "DRS-TLL-MDR-080_PaintCharcoal001_NormalGL_2k.jpg",
+  "DRS-TLL-MDR-080_PaintCharcoal001_Roughness_2k.jpg",
+  "DRS-TLL-MDR-080_Wood066_Color_2k.jpg",
+  "DRS-TLL-MDR-080_Wood066_NormalGL_2k.jpg",
+  "DRS-TLL-MDR-080_Wood066_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/modern_b30.py, dresser_tall_chest)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/DRS/DRS-TLL-MDR-080/DRS-TLL-MDR-080.blend",
+  "glb": "library/furniture/DRS/DRS-TLL-MDR-080/DRS-TLL-MDR-080.glb",
+  "web_glb": "library/furniture/DRS/DRS-TLL-MDR-080/DRS-TLL-MDR-080_web.glb",
+  "plan_svg": "library/furniture/DRS/DRS-TLL-MDR-080/DRS-TLL-MDR-080_plan.svg",
+  "ifc": "library/furniture/DRS/DRS-TLL-MDR-080/DRS-TLL-MDR-080.ifc",
+  "thumb": "library/furniture/DRS/DRS-TLL-MDR-080/DRS-TLL-MDR-080_thumb.png",
+  "textures": "library/furniture/DRS/DRS-TLL-MDR-080/textures/"
+ },
+ "build_log": [
+  "   0.4s geometry ok dims=[0.8, 0.46, 1.2509] faces=697 slots=['legs', 'body', 'drawer']",
+  "   0.4s seat height None",
+  "   3.7s blend + full glb ok, textures=6",
+  "   6.0s plan svg ok",
+  "   6.5s ifc ok",
+  " 371.0s thumbnail ok",
+  " 374.9s web glb 0.54 MB, tex 1024px q82, tris 1572, draco=False"
+ ]
+}

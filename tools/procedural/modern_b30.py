@@ -455,7 +455,7 @@ def bookcase_grid(W=1.20, D=0.35, H=2.00, cols=3, rows=5):
         for c in range(cols):
             x = (xs[c] + xs[c + 1]) / 2
             P["wood"].append(pc.box(f"s{z:.2f}{c}", (xs[c + 1] - xs[c] - b - 0.002, D - 2 * b - 0.002, 0.022), (x, 0, z + 0.017), 0.0015))
-    for (c, r) in ((0, 1), (2, 3), (1, 4)):
+    for (c, r) in [cr for cr in ((0, 1), (2, 3), (1, 4)) if cr[0] < cols and cr[1] < rows]:
         x = (xs[c] + xs[c + 1]) / 2
         P["metal"].append(pc.box(f"bk{c}{r}", (xs[c + 1] - xs[c] - b, 0.004, zs[r + 1] - zs[r] - 0.03), (x, D / 2 - b / 2, (zs[r] + zs[r + 1]) / 2 + 0.014), 0.0))
     return P
@@ -534,8 +534,10 @@ def dressing_floating(W=1.00, D=0.42, H=0.76):
     _cut(f, pc.box("g", (0.25, 0.03, 0.016), (0, -D / 2, H - 0.10 + 0.008), 0.0)); P["drawer"].append(f)
     for sx in (-1, 1):
         x = sx * (W / 2 - 0.06)
-        pts = [(x, -D / 2 + 0.04, H - 0.105), (x, -D / 2 + 0.04, 0.012), (x, D / 2 - 0.04, 0.012), (x, D / 2 - 0.04, H - 0.105)]
-        P["metal"].append(pc.tube(f"sled{sx}", pts, [0.011] * 4, 16))
+        b = 0.02
+        for sy in (-1, 1):
+            P["metal"].append(pc.box(f"up{sx}{sy}", (b, b, H - 0.10), (x, sy * (D / 2 - 0.04), (H - 0.10) / 2), 0.001))
+        P["metal"].append(pc.box(f"rail{sx}", (b, D - 0.08 - b - 0.001, b), (x, 0, b / 2), 0.001))
     return P
 
 

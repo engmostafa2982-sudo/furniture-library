@@ -1,0 +1,52 @@
+{
+ "code": "VNT-SLD-MDR-100",
+ "dims_m": [
+  1.0,
+  0.42,
+  0.76
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "body",
+  "drawer",
+  "metal"
+ ],
+ "full_tris": 884,
+ "web_tris": 884,
+ "web_bytes": 556548,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "VNT-SLD-MDR-100_MatteBlackPVD001_Color_2k.jpg",
+  "VNT-SLD-MDR-100_MatteBlackPVD001_NormalGL_2k.jpg",
+  "VNT-SLD-MDR-100_MatteBlackPVD001_Roughness_2k.jpg",
+  "VNT-SLD-MDR-100_PaintWhite001_Color_2k.jpg",
+  "VNT-SLD-MDR-100_PaintWhite001_NormalGL_2k.jpg",
+  "VNT-SLD-MDR-100_PaintWhite001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/modern_b30.py, dressing_floating)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/VNT/VNT-SLD-MDR-100/VNT-SLD-MDR-100.blend",
+  "glb": "library/furniture/VNT/VNT-SLD-MDR-100/VNT-SLD-MDR-100.glb",
+  "web_glb": "library/furniture/VNT/VNT-SLD-MDR-100/VNT-SLD-MDR-100_web.glb",
+  "plan_svg": "library/furniture/VNT/VNT-SLD-MDR-100/VNT-SLD-MDR-100_plan.svg",
+  "ifc": "library/furniture/VNT/VNT-SLD-MDR-100/VNT-SLD-MDR-100.ifc",
+  "thumb": "library/furniture/VNT/VNT-SLD-MDR-100/VNT-SLD-MDR-100_thumb.png",
+  "textures": "library/furniture/VNT/VNT-SLD-MDR-100/textures/"
+ },
+ "build_log": [
+  "   0.1s geometry ok dims=[1.0, 0.42, 0.76] faces=437 slots=['body', 'drawer', 'metal']",
+  "   0.1s seat height None",
+  "   0.7s blend + full glb ok, textures=6",
+  "   1.1s plan svg ok",
+  "   1.2s ifc ok",
+  " 378.3s thumbnail ok",
+  " 378.5s web glb 0.56 MB, tex 1024px q82, tris 884, draco=False"
+ ]
+}

@@ -1,0 +1,51 @@
+{
+ "code": "WSC-TUB-MDR-060",
+ "dims_m": [
+  0.6,
+  0.089,
+  0.078
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "glass",
+  "metal"
+ ],
+ "full_tris": 1720,
+ "web_tris": 1720,
+ "web_bytes": 132256,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "WSC-TUB-MDR-060_ChromePolished001_Color_2k.jpg",
+  "WSC-TUB-MDR-060_ChromePolished001_NormalGL_2k.jpg",
+  "WSC-TUB-MDR-060_ChromePolished001_Roughness_2k.jpg",
+  "WSC-TUB-MDR-060_GlassOpal001_Color_2k.jpg",
+  "WSC-TUB-MDR-060_GlassOpal001_NormalGL_2k.jpg",
+  "WSC-TUB-MDR-060_GlassOpal001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/modern_b30.py, wall_light_tube)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/lighting/WSC/WSC-TUB-MDR-060/WSC-TUB-MDR-060.blend",
+  "glb": "library/lighting/WSC/WSC-TUB-MDR-060/WSC-TUB-MDR-060.glb",
+  "web_glb": "library/lighting/WSC/WSC-TUB-MDR-060/WSC-TUB-MDR-060_web.glb",
+  "plan_svg": "library/lighting/WSC/WSC-TUB-MDR-060/WSC-TUB-MDR-060_plan.svg",
+  "ifc": "library/lighting/WSC/WSC-TUB-MDR-060/WSC-TUB-MDR-060.ifc",
+  "thumb": "library/lighting/WSC/WSC-TUB-MDR-060/WSC-TUB-MDR-060_thumb.png",
+  "textures": "library/lighting/WSC/WSC-TUB-MDR-060/textures/"
+ },
+ "build_log": [
+  "   0.2s geometry ok dims=[0.6, 0.089, 0.078] faces=712 slots=['glass', 'metal']",
+  "   0.2s seat height None",
+  "   0.8s blend + full glb ok, textures=6",
+  "   4.2s plan svg ok",
+  "   4.6s ifc ok",
+  " 369.2s thumbnail ok",
+  " 369.3s web glb 0.13 MB, tex 1024px q82, tris 1720, draco=False"
+ ]
+}

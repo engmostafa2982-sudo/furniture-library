@@ -1,0 +1,51 @@
+{
+ "code": "MIR-BKL-MDR-070",
+ "dims_m": [
+  0.7,
+  0.04,
+  1.0
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "glass",
+  "metal"
+ ],
+ "full_tris": 280,
+ "web_tris": 280,
+ "web_bytes": 277852,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "MIR-BKL-MDR-070_Mirror001_Color_2k.jpg",
+  "MIR-BKL-MDR-070_Mirror001_NormalGL_2k.jpg",
+  "MIR-BKL-MDR-070_Mirror001_Roughness_2k.jpg",
+  "MIR-BKL-MDR-070_PaintWhite001_Color_2k.jpg",
+  "MIR-BKL-MDR-070_PaintWhite001_NormalGL_2k.jpg",
+  "MIR-BKL-MDR-070_PaintWhite001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/modern_b30.py, mirror_backlit)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/decor/MIR/MIR-BKL-MDR-070/MIR-BKL-MDR-070.blend",
+  "glb": "library/decor/MIR/MIR-BKL-MDR-070/MIR-BKL-MDR-070.glb",
+  "web_glb": "library/decor/MIR/MIR-BKL-MDR-070/MIR-BKL-MDR-070_web.glb",
+  "plan_svg": "library/decor/MIR/MIR-BKL-MDR-070/MIR-BKL-MDR-070_plan.svg",
+  "ifc": "library/decor/MIR/MIR-BKL-MDR-070/MIR-BKL-MDR-070.ifc",
+  "thumb": "library/decor/MIR/MIR-BKL-MDR-070/MIR-BKL-MDR-070_thumb.png",
+  "textures": "library/decor/MIR/MIR-BKL-MDR-070/textures/"
+ },
+ "build_log": [
+  "   0.2s geometry ok dims=[0.7, 0.04, 1.0] faces=208 slots=['glass', 'metal']",
+  "   0.2s seat height None",
+  "   0.8s blend + full glb ok, textures=6",
+  "   1.2s plan svg ok",
+  "   1.7s ifc ok",
+  " 280.4s thumbnail ok",
+  " 280.4s web glb 0.28 MB, tex 1024px q82, tris 280, draco=False"
+ ]
+}

@@ -1,0 +1,52 @@
+{
+ "code": "SCU-ARC-MDR-040",
+ "dims_m": [
+  0.4,
+  0.4,
+  0.182
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "metal",
+  "base"
+ ],
+ "full_tris": 2692,
+ "web_tris": 2692,
+ "web_bytes": 580848,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "SCU-ARC-MDR-040_MatteBlackPVD001_Color_2k.jpg",
+  "SCU-ARC-MDR-040_MatteBlackPVD001_NormalGL_2k.jpg",
+  "SCU-ARC-MDR-040_MatteBlackPVD001_Roughness_2k.jpg",
+  "SCU-ARC-MDR-040_Metal007Aged_Color_2k.jpg",
+  "SCU-ARC-MDR-040_Metal007Aged_Metalness_2k.jpg",
+  "SCU-ARC-MDR-040_Metal007Aged_NormalGL_2k.jpg",
+  "SCU-ARC-MDR-040_Metal007Aged_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/modern_b30.py, sculpture_arcs)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/decor/SCU/SCU-ARC-MDR-040/SCU-ARC-MDR-040.blend",
+  "glb": "library/decor/SCU/SCU-ARC-MDR-040/SCU-ARC-MDR-040.glb",
+  "web_glb": "library/decor/SCU/SCU-ARC-MDR-040/SCU-ARC-MDR-040_web.glb",
+  "plan_svg": "library/decor/SCU/SCU-ARC-MDR-040/SCU-ARC-MDR-040_plan.svg",
+  "ifc": "library/decor/SCU/SCU-ARC-MDR-040/SCU-ARC-MDR-040.ifc",
+  "thumb": "library/decor/SCU/SCU-ARC-MDR-040/SCU-ARC-MDR-040_thumb.png",
+  "textures": "library/decor/SCU/SCU-ARC-MDR-040/textures/"
+ },
+ "build_log": [
+  "   0.3s geometry ok dims=[0.4, 0.4, 0.182] faces=1638 slots=['metal', 'base']",
+  "   0.3s seat height None",
+  "   3.3s blend + full glb ok, textures=7",
+  "   6.2s plan svg ok",
+  "   6.9s ifc ok",
+  " 341.5s thumbnail ok",
+  " 345.1s web glb 0.58 MB, tex 1024px q82, tris 2692, draco=False"
+ ]
+}

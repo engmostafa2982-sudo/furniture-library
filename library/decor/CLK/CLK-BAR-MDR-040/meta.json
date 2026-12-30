@@ -1,0 +1,51 @@
+{
+ "code": "CLK-BAR-MDR-040",
+ "dims_m": [
+  0.4,
+  0.028,
+  0.4
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "face",
+  "metal"
+ ],
+ "full_tris": 4032,
+ "web_tris": 4032,
+ "web_bytes": 688172,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "CLK-BAR-MDR-040_MatteBlackPVD001_Color_2k.jpg",
+  "CLK-BAR-MDR-040_MatteBlackPVD001_NormalGL_2k.jpg",
+  "CLK-BAR-MDR-040_MatteBlackPVD001_Roughness_2k.jpg",
+  "CLK-BAR-MDR-040_PaintWhite001_Color_2k.jpg",
+  "CLK-BAR-MDR-040_PaintWhite001_NormalGL_2k.jpg",
+  "CLK-BAR-MDR-040_PaintWhite001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/modern_b30.py, clock_bar)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/decor/CLK/CLK-BAR-MDR-040/CLK-BAR-MDR-040.blend",
+  "glb": "library/decor/CLK/CLK-BAR-MDR-040/CLK-BAR-MDR-040.glb",
+  "web_glb": "library/decor/CLK/CLK-BAR-MDR-040/CLK-BAR-MDR-040_web.glb",
+  "plan_svg": "library/decor/CLK/CLK-BAR-MDR-040/CLK-BAR-MDR-040_plan.svg",
+  "ifc": "library/decor/CLK/CLK-BAR-MDR-040/CLK-BAR-MDR-040.ifc",
+  "thumb": "library/decor/CLK/CLK-BAR-MDR-040/CLK-BAR-MDR-040_thumb.png",
+  "textures": "library/decor/CLK/CLK-BAR-MDR-040/textures/"
+ },
+ "build_log": [
+  "   0.3s geometry ok dims=[0.4, 0.028, 0.4] faces=2384 slots=['face', 'metal']",
+  "   0.3s seat height None",
+  "   1.1s blend + full glb ok, textures=6",
+  "   4.0s plan svg ok",
+  "   4.5s ifc ok",
+  " 390.4s thumbnail ok",
+  " 390.7s web glb 0.69 MB, tex 1024px q82, tris 4032, draco=False"
+ ]
+}

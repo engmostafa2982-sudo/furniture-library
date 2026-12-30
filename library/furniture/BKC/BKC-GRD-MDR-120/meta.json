@@ -1,0 +1,51 @@
+{
+ "code": "BKC-GRD-MDR-120",
+ "dims_m": [
+  1.2,
+  0.35,
+  2.008
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "metal",
+  "wood"
+ ],
+ "full_tris": 4140,
+ "web_tris": 4140,
+ "web_bytes": 720744,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "BKC-GRD-MDR-120_MatteBlackPVD001_Color_2k.jpg",
+  "BKC-GRD-MDR-120_MatteBlackPVD001_NormalGL_2k.jpg",
+  "BKC-GRD-MDR-120_MatteBlackPVD001_Roughness_2k.jpg",
+  "BKC-GRD-MDR-120_Wood066_Color_2k.jpg",
+  "BKC-GRD-MDR-120_Wood066_NormalGL_2k.jpg",
+  "BKC-GRD-MDR-120_Wood066_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/modern_b30.py, bookcase_grid)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/BKC/BKC-GRD-MDR-120/BKC-GRD-MDR-120.blend",
+  "glb": "library/furniture/BKC/BKC-GRD-MDR-120/BKC-GRD-MDR-120.glb",
+  "web_glb": "library/furniture/BKC/BKC-GRD-MDR-120/BKC-GRD-MDR-120_web.glb",
+  "plan_svg": "library/furniture/BKC/BKC-GRD-MDR-120/BKC-GRD-MDR-120_plan.svg",
+  "ifc": "library/furniture/BKC/BKC-GRD-MDR-120/BKC-GRD-MDR-120.ifc",
+  "thumb": "library/furniture/BKC/BKC-GRD-MDR-120/BKC-GRD-MDR-120_thumb.png",
+  "textures": "library/furniture/BKC/BKC-GRD-MDR-120/textures/"
+ },
+ "build_log": [
+  "   0.6s geometry ok dims=[1.2, 0.35, 2.008] faces=2070 slots=['metal', 'wood']",
+  "   0.6s seat height None",
+  "   3.0s blend + full glb ok, textures=6",
+  "   9.3s plan svg ok",
+  "   9.8s ifc ok",
+  " 337.6s thumbnail ok",
+  " 340.9s web glb 0.72 MB, tex 1024px q82, tris 4140, draco=False"
+ ]
+}

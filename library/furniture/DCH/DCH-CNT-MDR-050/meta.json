@@ -1,0 +1,51 @@
+{
+ "code": "DCH-CNT-MDR-050",
+ "dims_m": [
+  0.486,
+  0.5541,
+  0.788
+ ],
+ "seat_height_m": 0.46,
+ "slots": [
+  "metal",
+  "fabric"
+ ],
+ "full_tris": 22380,
+ "web_tris": 22380,
+ "web_bytes": 746124,
+ "web_tex_px": 1024,
+ "web_draco": true,
+ "textures": [
+  "DCH-CNT-MDR-050_ChromePolished001_Color_2k.jpg",
+  "DCH-CNT-MDR-050_ChromePolished001_NormalGL_2k.jpg",
+  "DCH-CNT-MDR-050_ChromePolished001_Roughness_2k.jpg",
+  "DCH-CNT-MDR-050_Fabric066Charcoal_Color_2k.jpg",
+  "DCH-CNT-MDR-050_Fabric066Charcoal_NormalGL_2k.jpg",
+  "DCH-CNT-MDR-050_Fabric066Charcoal_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/modern_b30.py, chair_cantilever)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/DCH/DCH-CNT-MDR-050/DCH-CNT-MDR-050.blend",
+  "glb": "library/furniture/DCH/DCH-CNT-MDR-050/DCH-CNT-MDR-050.glb",
+  "web_glb": "library/furniture/DCH/DCH-CNT-MDR-050/DCH-CNT-MDR-050_web.glb",
+  "plan_svg": "library/furniture/DCH/DCH-CNT-MDR-050/DCH-CNT-MDR-050_plan.svg",
+  "ifc": "library/furniture/DCH/DCH-CNT-MDR-050/DCH-CNT-MDR-050.ifc",
+  "thumb": "library/furniture/DCH/DCH-CNT-MDR-050/DCH-CNT-MDR-050_thumb.png",
+  "textures": "library/furniture/DCH/DCH-CNT-MDR-050/textures/"
+ },
+ "build_log": [
+  "   0.2s geometry ok dims=[0.486, 0.5541, 0.788] faces=11546 slots=['metal', 'fabric']",
+  "   0.2s seat height 0.46",
+  "   0.9s blend + full glb ok, textures=6",
+  "  21.2s plan svg ok",
+  "  21.9s ifc ok",
+  " 350.7s thumbnail ok",
+  " 357.7s web glb 0.75 MB, tex 1024px q80, tris 22380, draco=True"
+ ]
+}
