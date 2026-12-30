@@ -1,0 +1,51 @@
+{
+ "code": "POF-CYL-MDR-050",
+ "dims_m": [
+  0.508,
+  0.508,
+  0.426
+ ],
+ "seat_height_m": 0.42,
+ "slots": [
+  "fabric",
+  "leather"
+ ],
+ "full_tris": 1536,
+ "web_tris": 1536,
+ "web_bytes": 308816,
+ "web_tex_px": 512,
+ "web_draco": false,
+ "textures": [
+  "POF-CYL-MDR-050_Fabric066Charcoal_Color_2k.jpg",
+  "POF-CYL-MDR-050_Fabric066Charcoal_NormalGL_2k.jpg",
+  "POF-CYL-MDR-050_Fabric066Charcoal_Roughness_2k.jpg",
+  "POF-CYL-MDR-050_Leather029Black_Color_2k.jpg",
+  "POF-CYL-MDR-050_Leather029Black_NormalGL_2k.jpg",
+  "POF-CYL-MDR-050_Leather029Black_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/modern_b33.py, pouf_cylinder_band)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/POF/POF-CYL-MDR-050/POF-CYL-MDR-050.blend",
+  "glb": "library/furniture/POF/POF-CYL-MDR-050/POF-CYL-MDR-050.glb",
+  "web_glb": "library/furniture/POF/POF-CYL-MDR-050/POF-CYL-MDR-050_web.glb",
+  "plan_svg": "library/furniture/POF/POF-CYL-MDR-050/POF-CYL-MDR-050_plan.svg",
+  "ifc": "library/furniture/POF/POF-CYL-MDR-050/POF-CYL-MDR-050.ifc",
+  "thumb": "library/furniture/POF/POF-CYL-MDR-050/POF-CYL-MDR-050_thumb.png",
+  "textures": "library/furniture/POF/POF-CYL-MDR-050/textures/"
+ },
+ "build_log": [
+  "   0.1s geometry ok dims=[0.508, 0.508, 0.426] faces=864 slots=['fabric', 'leather']",
+  "   0.1s seat height 0.42",
+  "   3.4s blend + full glb ok, textures=6",
+  "   4.8s plan svg ok",
+  "   5.3s ifc ok",
+  " 396.1s thumbnail ok",
+  " 409.1s web glb 0.31 MB, tex 512px q75, tris 1536, draco=False"
+ ]
+}

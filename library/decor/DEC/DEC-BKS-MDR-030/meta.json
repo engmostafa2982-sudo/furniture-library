@@ -1,0 +1,47 @@
+{
+ "code": "DEC-BKS-MDR-030",
+ "dims_m": [
+  0.54,
+  0.1,
+  0.16
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "stone"
+ ],
+ "full_tris": 120,
+ "web_tris": 120,
+ "web_bytes": 289064,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "DEC-BKS-MDR-030_Marble016_Color_2k.jpg",
+  "DEC-BKS-MDR-030_Marble016_NormalGL_2k.jpg",
+  "DEC-BKS-MDR-030_Marble016_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/modern_b33.py, bookends_slab)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/decor/DEC/DEC-BKS-MDR-030/DEC-BKS-MDR-030.blend",
+  "glb": "library/decor/DEC/DEC-BKS-MDR-030/DEC-BKS-MDR-030.glb",
+  "web_glb": "library/decor/DEC/DEC-BKS-MDR-030/DEC-BKS-MDR-030_web.glb",
+  "plan_svg": "library/decor/DEC/DEC-BKS-MDR-030/DEC-BKS-MDR-030_plan.svg",
+  "ifc": "library/decor/DEC/DEC-BKS-MDR-030/DEC-BKS-MDR-030.ifc",
+  "thumb": "library/decor/DEC/DEC-BKS-MDR-030/DEC-BKS-MDR-030_thumb.png",
+  "textures": "library/decor/DEC/DEC-BKS-MDR-030/textures/"
+ },
+ "build_log": [
+  "   0.2s geometry ok dims=[0.54, 0.1, 0.16] faces=68 slots=['stone']",
+  "   0.2s seat height None",
+  "   1.6s blend + full glb ok, textures=3",
+  "   1.7s plan svg ok",
+  "   2.0s ifc ok",
+  " 275.8s thumbnail ok",
+  " 278.7s web glb 0.29 MB, tex 1024px q82, tris 120, draco=False"
+ ]
+}

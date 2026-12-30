@@ -1,0 +1,56 @@
+{
+ "code": "PND-GCY-MDR-018",
+ "dims_m": [
+  0.188,
+  0.188,
+  1.2
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "glass",
+  "metal",
+  "bulb",
+  "base"
+ ],
+ "full_tris": 2568,
+ "web_tris": 2568,
+ "web_bytes": 172008,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "PND-GCY-MDR-018_BulbWarm001_Color_2k.jpg",
+  "PND-GCY-MDR-018_BulbWarm001_NormalGL_2k.jpg",
+  "PND-GCY-MDR-018_BulbWarm001_Roughness_2k.jpg",
+  "PND-GCY-MDR-018_ChromePolished001_Color_2k.jpg",
+  "PND-GCY-MDR-018_ChromePolished001_NormalGL_2k.jpg",
+  "PND-GCY-MDR-018_ChromePolished001_Roughness_2k.jpg",
+  "PND-GCY-MDR-018_GlassClear001_Color_2k.jpg",
+  "PND-GCY-MDR-018_GlassClear001_NormalGL_2k.jpg",
+  "PND-GCY-MDR-018_GlassClear001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/modern_b33.py, pendant_glass_cylinder)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/lighting/PND/PND-GCY-MDR-018/PND-GCY-MDR-018.blend",
+  "glb": "library/lighting/PND/PND-GCY-MDR-018/PND-GCY-MDR-018.glb",
+  "web_glb": "library/lighting/PND/PND-GCY-MDR-018/PND-GCY-MDR-018_web.glb",
+  "plan_svg": "library/lighting/PND/PND-GCY-MDR-018/PND-GCY-MDR-018_plan.svg",
+  "ifc": "library/lighting/PND/PND-GCY-MDR-018/PND-GCY-MDR-018.ifc",
+  "thumb": "library/lighting/PND/PND-GCY-MDR-018/PND-GCY-MDR-018_thumb.png",
+  "textures": "library/lighting/PND/PND-GCY-MDR-018/textures/"
+ },
+ "build_log": [
+  "   0.3s geometry ok dims=[0.188, 0.188, 1.2] faces=1260 slots=['glass', 'metal', 'bulb', 'base']",
+  "   0.3s seat height None",
+  "   0.7s blend + full glb ok, textures=9",
+  "   4.0s plan svg ok",
+  "   4.5s ifc ok",
+  " 284.5s thumbnail ok",
+  " 284.7s web glb 0.17 MB, tex 1024px q82, tris 2568, draco=False"
+ ]
+}

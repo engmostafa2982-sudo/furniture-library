@@ -1,0 +1,51 @@
+{
+ "code": "PLT-CYL-MDR-040",
+ "dims_m": [
+  0.43,
+  0.43,
+  0.62
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "pot",
+  "metal"
+ ],
+ "full_tris": 2544,
+ "web_tris": 2544,
+ "web_bytes": 637000,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "PLT-CYL-MDR-040_ConcreteCast001_Color_2k.jpg",
+  "PLT-CYL-MDR-040_ConcreteCast001_NormalGL_2k.jpg",
+  "PLT-CYL-MDR-040_ConcreteCast001_Roughness_2k.jpg",
+  "PLT-CYL-MDR-040_MatteBlackPVD001_Color_2k.jpg",
+  "PLT-CYL-MDR-040_MatteBlackPVD001_NormalGL_2k.jpg",
+  "PLT-CYL-MDR-040_MatteBlackPVD001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/modern_b33.py, planter_cylinder_stand)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/decor/PLT/PLT-CYL-MDR-040/PLT-CYL-MDR-040.blend",
+  "glb": "library/decor/PLT/PLT-CYL-MDR-040/PLT-CYL-MDR-040.glb",
+  "web_glb": "library/decor/PLT/PLT-CYL-MDR-040/PLT-CYL-MDR-040_web.glb",
+  "plan_svg": "library/decor/PLT/PLT-CYL-MDR-040/PLT-CYL-MDR-040_plan.svg",
+  "ifc": "library/decor/PLT/PLT-CYL-MDR-040/PLT-CYL-MDR-040.ifc",
+  "thumb": "library/decor/PLT/PLT-CYL-MDR-040/PLT-CYL-MDR-040_thumb.png",
+  "textures": "library/decor/PLT/PLT-CYL-MDR-040/textures/"
+ },
+ "build_log": [
+  "   0.2s geometry ok dims=[0.43, 0.43, 0.62] faces=1320 slots=['pot', 'metal']",
+  "   0.2s seat height None",
+  "   1.8s blend + full glb ok, textures=6",
+  "   5.6s plan svg ok",
+  "   6.1s ifc ok",
+  " 374.2s thumbnail ok",
+  " 376.2s web glb 0.64 MB, tex 1024px q82, tris 2544, draco=False"
+ ]
+}

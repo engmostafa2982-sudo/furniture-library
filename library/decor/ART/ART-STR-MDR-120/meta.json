@@ -1,0 +1,51 @@
+{
+ "code": "ART-STR-MDR-120",
+ "dims_m": [
+  1.2,
+  0.037,
+  0.8
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "canvas",
+  "band"
+ ],
+ "full_tris": 144,
+ "web_tris": 144,
+ "web_bytes": 485256,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "ART-STR-MDR-120_PaintTerracotta001_Color_2k.jpg",
+  "ART-STR-MDR-120_PaintTerracotta001_NormalGL_2k.jpg",
+  "ART-STR-MDR-120_PaintTerracotta001_Roughness_2k.jpg",
+  "ART-STR-MDR-120_PaintWhite001_Color_2k.jpg",
+  "ART-STR-MDR-120_PaintWhite001_NormalGL_2k.jpg",
+  "ART-STR-MDR-120_PaintWhite001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/modern_b33.py, art_panel_stripes)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/decor/ART/ART-STR-MDR-120/ART-STR-MDR-120.blend",
+  "glb": "library/decor/ART/ART-STR-MDR-120/ART-STR-MDR-120.glb",
+  "web_glb": "library/decor/ART/ART-STR-MDR-120/ART-STR-MDR-120_web.glb",
+  "plan_svg": "library/decor/ART/ART-STR-MDR-120/ART-STR-MDR-120_plan.svg",
+  "ifc": "library/decor/ART/ART-STR-MDR-120/ART-STR-MDR-120.ifc",
+  "thumb": "library/decor/ART/ART-STR-MDR-120/ART-STR-MDR-120_thumb.png",
+  "textures": "library/decor/ART/ART-STR-MDR-120/textures/"
+ },
+ "build_log": [
+  "   0.1s geometry ok dims=[1.2, 0.037, 0.8] faces=72 slots=['canvas', 'band']",
+  "   0.1s seat height None",
+  "   0.7s blend + full glb ok, textures=6",
+  "   0.9s plan svg ok",
+  "   1.1s ifc ok",
+  " 382.7s thumbnail ok",
+  " 382.8s web glb 0.49 MB, tex 1024px q82, tris 144, draco=False"
+ ]
+}

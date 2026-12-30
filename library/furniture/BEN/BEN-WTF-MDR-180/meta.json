@@ -1,0 +1,51 @@
+{
+ "code": "BEN-WTF-MDR-180",
+ "dims_m": [
+  1.8,
+  0.38,
+  0.45
+ ],
+ "seat_height_m": 0.45,
+ "slots": [
+  "wood",
+  "metal"
+ ],
+ "full_tris": 168,
+ "web_tris": 168,
+ "web_bytes": 556436,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "BEN-WTF-MDR-180_MatteBlackPVD001_Color_2k.jpg",
+  "BEN-WTF-MDR-180_MatteBlackPVD001_NormalGL_2k.jpg",
+  "BEN-WTF-MDR-180_MatteBlackPVD001_Roughness_2k.jpg",
+  "BEN-WTF-MDR-180_Wood066_Color_2k.jpg",
+  "BEN-WTF-MDR-180_Wood066_NormalGL_2k.jpg",
+  "BEN-WTF-MDR-180_Wood066_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/modern_b33.py, bench_waterfall)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/BEN/BEN-WTF-MDR-180/BEN-WTF-MDR-180.blend",
+  "glb": "library/furniture/BEN/BEN-WTF-MDR-180/BEN-WTF-MDR-180.glb",
+  "web_glb": "library/furniture/BEN/BEN-WTF-MDR-180/BEN-WTF-MDR-180_web.glb",
+  "plan_svg": "library/furniture/BEN/BEN-WTF-MDR-180/BEN-WTF-MDR-180_plan.svg",
+  "ifc": "library/furniture/BEN/BEN-WTF-MDR-180/BEN-WTF-MDR-180.ifc",
+  "thumb": "library/furniture/BEN/BEN-WTF-MDR-180/BEN-WTF-MDR-180_thumb.png",
+  "textures": "library/furniture/BEN/BEN-WTF-MDR-180/textures/"
+ },
+ "build_log": [
+  "   0.3s geometry ok dims=[1.8, 0.38, 0.45] faces=90 slots=['wood', 'metal']",
+  "   0.3s seat height 0.45",
+  "   2.9s blend + full glb ok, textures=6",
+  "   3.1s plan svg ok",
+  "   3.5s ifc ok",
+  " 287.1s thumbnail ok",
+  " 289.2s web glb 0.56 MB, tex 1024px q82, tris 168, draco=False"
+ ]
+}

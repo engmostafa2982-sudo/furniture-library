@@ -1,0 +1,47 @@
+{
+ "code": "VAS-CYL-MDR-035",
+ "dims_m": [
+  0.22,
+  0.22,
+  0.35
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "ceramic"
+ ],
+ "full_tris": 768,
+ "web_tris": 768,
+ "web_bytes": 96300,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "VAS-CYL-MDR-035_Porcelain001_Color_2k.jpg",
+  "VAS-CYL-MDR-035_Porcelain001_NormalGL_2k.jpg",
+  "VAS-CYL-MDR-035_Porcelain001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/modern_b33.py, vase_cylinder_tall)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/decor/VAS/VAS-CYL-MDR-035/VAS-CYL-MDR-035.blend",
+  "glb": "library/decor/VAS/VAS-CYL-MDR-035/VAS-CYL-MDR-035.glb",
+  "web_glb": "library/decor/VAS/VAS-CYL-MDR-035/VAS-CYL-MDR-035_web.glb",
+  "plan_svg": "library/decor/VAS/VAS-CYL-MDR-035/VAS-CYL-MDR-035_plan.svg",
+  "ifc": "library/decor/VAS/VAS-CYL-MDR-035/VAS-CYL-MDR-035.ifc",
+  "thumb": "library/decor/VAS/VAS-CYL-MDR-035/VAS-CYL-MDR-035_thumb.png",
+  "textures": "library/decor/VAS/VAS-CYL-MDR-035/textures/"
+ },
+ "build_log": [
+  "   0.2s geometry ok dims=[0.22, 0.22, 0.35] faces=480 slots=['ceramic']",
+  "   0.2s seat height None",
+  "   2.0s blend + full glb ok, textures=3",
+  "   2.9s plan svg ok",
+  "   3.3s ifc ok",
+  " 212.8s thumbnail ok",
+  " 213.5s web glb 0.10 MB, tex 1024px q82, tris 768, draco=False"
+ ]
+}

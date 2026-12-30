@@ -1,0 +1,51 @@
+{
+ "code": "STB-TRI-MDR-048",
+ "dims_m": [
+  0.421,
+  0.3753,
+  0.52
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "top",
+  "metal"
+ ],
+ "full_tris": 788,
+ "web_tris": 788,
+ "web_bytes": 494632,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "STB-TRI-MDR-048_MatteBlackPVD001_Color_2k.jpg",
+  "STB-TRI-MDR-048_MatteBlackPVD001_NormalGL_2k.jpg",
+  "STB-TRI-MDR-048_MatteBlackPVD001_Roughness_2k.jpg",
+  "STB-TRI-MDR-048_Wood068Smoked_Color_2k.jpg",
+  "STB-TRI-MDR-048_Wood068Smoked_NormalGL_2k.jpg",
+  "STB-TRI-MDR-048_Wood068Smoked_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/modern_b33.py, side_triangle)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/STB/STB-TRI-MDR-048/STB-TRI-MDR-048.blend",
+  "glb": "library/furniture/STB/STB-TRI-MDR-048/STB-TRI-MDR-048.glb",
+  "web_glb": "library/furniture/STB/STB-TRI-MDR-048/STB-TRI-MDR-048_web.glb",
+  "plan_svg": "library/furniture/STB/STB-TRI-MDR-048/STB-TRI-MDR-048_plan.svg",
+  "ifc": "library/furniture/STB/STB-TRI-MDR-048/STB-TRI-MDR-048.ifc",
+  "thumb": "library/furniture/STB/STB-TRI-MDR-048/STB-TRI-MDR-048_thumb.png",
+  "textures": "library/furniture/STB/STB-TRI-MDR-048/textures/"
+ },
+ "build_log": [
+  "   0.3s geometry ok dims=[0.421, 0.3753, 0.52] faces=392 slots=['top', 'metal']",
+  "   0.3s seat height None",
+  "   3.2s blend + full glb ok, textures=6",
+  "   4.3s plan svg ok",
+  "   4.9s ifc ok",
+  " 316.7s thumbnail ok",
+  " 319.5s web glb 0.49 MB, tex 1024px q82, tris 788, draco=False"
+ ]
+}

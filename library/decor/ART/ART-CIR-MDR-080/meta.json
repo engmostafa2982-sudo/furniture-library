@@ -1,0 +1,52 @@
+{
+ "code": "ART-CIR-MDR-080",
+ "dims_m": [
+  0.8,
+  0.04,
+  1.0
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "frame",
+  "panel",
+  "relief"
+ ],
+ "full_tris": 4636,
+ "web_tris": 4636,
+ "web_bytes": 601956,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "ART-CIR-MDR-080_PaintBlack001_Color_2k.jpg",
+  "ART-CIR-MDR-080_PaintBlack001_NormalGL_2k.jpg",
+  "ART-CIR-MDR-080_PaintBlack001_Roughness_2k.jpg",
+  "ART-CIR-MDR-080_PaintWhite001_Color_2k.jpg",
+  "ART-CIR-MDR-080_PaintWhite001_NormalGL_2k.jpg",
+  "ART-CIR-MDR-080_PaintWhite001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/modern_b33.py, art_relief_circles)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/decor/ART/ART-CIR-MDR-080/ART-CIR-MDR-080.blend",
+  "glb": "library/decor/ART/ART-CIR-MDR-080/ART-CIR-MDR-080.glb",
+  "web_glb": "library/decor/ART/ART-CIR-MDR-080/ART-CIR-MDR-080_web.glb",
+  "plan_svg": "library/decor/ART/ART-CIR-MDR-080/ART-CIR-MDR-080_plan.svg",
+  "ifc": "library/decor/ART/ART-CIR-MDR-080/ART-CIR-MDR-080.ifc",
+  "thumb": "library/decor/ART/ART-CIR-MDR-080/ART-CIR-MDR-080_thumb.png",
+  "textures": "library/decor/ART/ART-CIR-MDR-080/textures/"
+ },
+ "build_log": [
+  "   0.4s geometry ok dims=[0.8, 0.04, 1.0] faces=1958 slots=['frame', 'panel', 'relief']",
+  "   0.4s seat height None",
+  "   1.3s blend + full glb ok, textures=6",
+  "   6.3s plan svg ok",
+  "   6.7s ifc ok",
+  " 414.4s thumbnail ok",
+  " 414.8s web glb 0.60 MB, tex 1024px q82, tris 4636, draco=False"
+ ]
+}

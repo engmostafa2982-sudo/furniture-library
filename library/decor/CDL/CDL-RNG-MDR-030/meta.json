@@ -1,0 +1,52 @@
+{
+ "code": "CDL-RNG-MDR-030",
+ "dims_m": [
+  0.3,
+  0.3015,
+  0.25
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "metal",
+  "wax"
+ ],
+ "full_tris": 4376,
+ "web_tris": 4376,
+ "web_bytes": 452488,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "CDL-RNG-MDR-030_CandleWax001_Color_2k.jpg",
+  "CDL-RNG-MDR-030_CandleWax001_NormalGL_2k.jpg",
+  "CDL-RNG-MDR-030_CandleWax001_Roughness_2k.jpg",
+  "CDL-RNG-MDR-030_Metal007Aged_Color_2k.jpg",
+  "CDL-RNG-MDR-030_Metal007Aged_Metalness_2k.jpg",
+  "CDL-RNG-MDR-030_Metal007Aged_NormalGL_2k.jpg",
+  "CDL-RNG-MDR-030_Metal007Aged_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/modern_b33.py, candle_holder_ring)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/decor/CDL/CDL-RNG-MDR-030/CDL-RNG-MDR-030.blend",
+  "glb": "library/decor/CDL/CDL-RNG-MDR-030/CDL-RNG-MDR-030.glb",
+  "web_glb": "library/decor/CDL/CDL-RNG-MDR-030/CDL-RNG-MDR-030_web.glb",
+  "plan_svg": "library/decor/CDL/CDL-RNG-MDR-030/CDL-RNG-MDR-030_plan.svg",
+  "ifc": "library/decor/CDL/CDL-RNG-MDR-030/CDL-RNG-MDR-030.ifc",
+  "thumb": "library/decor/CDL/CDL-RNG-MDR-030/CDL-RNG-MDR-030_thumb.png",
+  "textures": "library/decor/CDL/CDL-RNG-MDR-030/textures/"
+ },
+ "build_log": [
+  "   0.3s geometry ok dims=[0.3, 0.3015, 0.25] faces=2372 slots=['metal', 'wax']",
+  "   0.3s seat height None",
+  "   2.4s blend + full glb ok, textures=7",
+  "   8.0s plan svg ok",
+  "   8.5s ifc ok",
+  " 377.2s thumbnail ok",
+  " 380.0s web glb 0.45 MB, tex 1024px q82, tris 4376, draco=False"
+ ]
+}

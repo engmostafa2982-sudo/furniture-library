@@ -1,0 +1,52 @@
+{
+ "code": "STB-DRT-MDR-042",
+ "dims_m": [
+  0.42,
+  0.42,
+  0.52
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "top",
+  "metal"
+ ],
+ "full_tris": 3096,
+ "web_tris": 3096,
+ "web_bytes": 602328,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "STB-DRT-MDR-042_MatteBlackPVD001_Color_2k.jpg",
+  "STB-DRT-MDR-042_MatteBlackPVD001_NormalGL_2k.jpg",
+  "STB-DRT-MDR-042_MatteBlackPVD001_Roughness_2k.jpg",
+  "STB-DRT-MDR-042_Metal007Aged_Color_2k.jpg",
+  "STB-DRT-MDR-042_Metal007Aged_Metalness_2k.jpg",
+  "STB-DRT-MDR-042_Metal007Aged_NormalGL_2k.jpg",
+  "STB-DRT-MDR-042_Metal007Aged_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/modern_b33.py, side_drum_tray)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/STB/STB-DRT-MDR-042/STB-DRT-MDR-042.blend",
+  "glb": "library/furniture/STB/STB-DRT-MDR-042/STB-DRT-MDR-042.glb",
+  "web_glb": "library/furniture/STB/STB-DRT-MDR-042/STB-DRT-MDR-042_web.glb",
+  "plan_svg": "library/furniture/STB/STB-DRT-MDR-042/STB-DRT-MDR-042_plan.svg",
+  "ifc": "library/furniture/STB/STB-DRT-MDR-042/STB-DRT-MDR-042.ifc",
+  "thumb": "library/furniture/STB/STB-DRT-MDR-042/STB-DRT-MDR-042_thumb.png",
+  "textures": "library/furniture/STB/STB-DRT-MDR-042/textures/"
+ },
+ "build_log": [
+  "   0.3s geometry ok dims=[0.42, 0.42, 0.52] faces=1500 slots=['top', 'metal']",
+  "   0.3s seat height None",
+  "   2.0s blend + full glb ok, textures=7",
+  "   4.9s plan svg ok",
+  "   5.2s ifc ok",
+  " 385.1s thumbnail ok",
+  " 388.6s web glb 0.60 MB, tex 1024px q82, tris 3096, draco=False"
+ ]
+}

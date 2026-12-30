@@ -1,0 +1,2126 @@
+{
+ "batch": "37-modern-finish",
+ "items": [
+  {
+   "code": "SOF-TPR-MDR-220",
+   "type": "sofa",
+   "section": "furniture",
+   "form_family": "MOD",
+   "name_en": "Track-arm sofa on tapered walnut legs, oat",
+   "name_ar": "كنبة بمساند رفيعة على رجول جوز مسلوبة، شوفاني",
+   "source": {
+    "kind": "procedural",
+    "builder": "sofa_kit.sofa",
+    "params": {
+     "W": 2.2,
+     "D": 0.92,
+     "H": 0.8,
+     "seat_h": 0.44,
+     "arm": "track",
+     "arm_w": 0.13,
+     "arm_h": 0.6,
+     "back": "loose",
+     "seat_n": 2,
+     "base": "legs",
+     "leg": "taper",
+     "leg_h": 0.16,
+     "soft": 0.025
+    }
+   },
+   "slots": {
+    "upholstery": [
+     "MAT-FAB-OAT-066",
+     "MAT-FAB-CHR-066",
+     "MAT-FAB-FOG-066",
+     "MAT-FAB-STN-066",
+     "MAT-FAB-BCL-001"
+    ],
+    "wood": [
+     "MAT-WOD-WAL-066",
+     "MAT-WOD-SMK-068",
+     "MAT-PNT-BLK-001"
+    ]
+   },
+   "default_materials": {
+    "upholstery": "MAT-FAB-OAT-066",
+    "wood": "MAT-WOD-WAL-066"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "living"
+   ],
+   "seats": 3,
+   "seat_height": 0.44,
+   "clearance": {
+    "front": 0.9,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "premium",
+   "price_sar": 6800,
+   "price_est": true,
+   "spec_en": "Three-seat sofa: slim track arms, loose back cushions, two seat cushions, on tapered walnut legs, oat woven fabric, (size to follow).",
+   "spec_ar": "كنبة 3 مقاعد: مساند رفيعة، خداديات ضهر سايبة، خداديتين قعدة، على رجول جوز مسلوبة، قماش شوفاني، (size to follow)."
+  },
+  {
+   "code": "SOF-LVS-MDR-160",
+   "type": "sofa",
+   "section": "furniture",
+   "form_family": "MOD",
+   "name_en": "Two-seat block-arm sofa on a plinth, charcoal",
+   "name_ar": "كنبة مقعدين بمساند بلوك على قاعدة، فحمي",
+   "source": {
+    "kind": "procedural",
+    "builder": "sofa_kit.sofa",
+    "params": {
+     "W": 1.6,
+     "D": 0.9,
+     "H": 0.74,
+     "seat_h": 0.43,
+     "arm": "block",
+     "arm_w": 0.18,
+     "arm_h": 0.58,
+     "back": "tight",
+     "seat": "bench",
+     "base": "plinth",
+     "plinth_h": 0.07,
+     "plinth_inset": 0.05,
+     "soft": 0.025
+    }
+   },
+   "slots": {
+    "upholstery": [
+     "MAT-FAB-CHR-066",
+     "MAT-FAB-FOG-066",
+     "MAT-FAB-STN-066",
+     "MAT-FAB-BCL-001",
+     "MAT-FAB-GRY-084"
+    ],
+    "wood": [
+     "MAT-PNT-BLK-001",
+     "MAT-WOD-SMK-068"
+    ]
+   },
+   "default_materials": {
+    "upholstery": "MAT-FAB-CHR-066",
+    "wood": "MAT-PNT-BLK-001"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "living",
+    "home_office",
+    "master_bedroom"
+   ],
+   "seats": 2,
+   "seat_height": 0.43,
+   "clearance": {
+    "front": 0.9,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "premium",
+   "price_sar": 5200,
+   "price_est": true,
+   "spec_en": "Two-seat sofa (loveseat): block arms, tight back, bench seat, on a recessed black plinth, charcoal wool-look fabric, (size to follow).",
+   "spec_ar": "كنبة مقعدين: مساند بلوك، ضهر ثابت، قعدة واحدة، على قاعدة سودا داخلة، قماش شكل الصوف فحمي، (size to follow)."
+  },
+  {
+   "code": "SOF-CHN-MDR-200",
+   "type": "sofa",
+   "section": "furniture",
+   "form_family": "MOD",
+   "name_en": "Channel-back two-seat sofa on metal legs, boucle",
+   "name_ar": "كنبة مقعدين ضهر قنوات على رجول معدن، بوكليه",
+   "source": {
+    "kind": "procedural",
+    "builder": "sofa_kit.sofa",
+    "params": {
+     "W": 2.0,
+     "D": 0.9,
+     "H": 0.78,
+     "seat_h": 0.43,
+     "arm": "track",
+     "arm_w": 0.12,
+     "arm_h": 0.58,
+     "back": "channel",
+     "seat": "bench",
+     "base": "legs",
+     "leg": "metal",
+     "leg_h": 0.14,
+     "soft": 0.02
+    }
+   },
+   "slots": {
+    "upholstery": [
+     "MAT-FAB-BCL-001",
+     "MAT-FAB-CHR-066",
+     "MAT-FAB-FOG-066",
+     "MAT-FAB-STN-066",
+     "MAT-FAB-GRY-084"
+    ],
+    "metal": [
+     "MAT-MET-MBK-001",
+     "MAT-MET-BRS-007",
+     "MAT-MET-CHR-001"
+    ]
+   },
+   "default_materials": {
+    "upholstery": "MAT-FAB-BCL-001",
+    "metal": "MAT-MET-MBK-001"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "living",
+    "master_bedroom"
+   ],
+   "seats": 2,
+   "seat_height": 0.43,
+   "clearance": {
+    "front": 0.9,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "premium",
+   "price_sar": 6400,
+   "price_est": true,
+   "spec_en": "Two-seat sofa: tight channel-stitched back, slim track arms, bench seat, on black metal legs, ivory boucle, (size to follow).",
+   "spec_ar": "كنبة مقعدين: ضهر ثابت مخيط قنوات، مساند رفيعة، قعدة واحدة، على رجول معدن سودا، بوكليه أوف وايت، (size to follow)."
+  },
+  {
+   "code": "SOF-RND-MDR-260",
+   "type": "sofa",
+   "section": "furniture",
+   "form_family": "MOD",
+   "name_en": "Large round-arm sofa, velvet, on a plinth",
+   "name_ar": "كنبة كبيرة بمساند مدورة، قطيفة، على قاعدة",
+   "source": {
+    "kind": "procedural",
+    "builder": "sofa_kit.sofa",
+    "params": {
+     "W": 2.6,
+     "D": 1.0,
+     "H": 0.76,
+     "seat_h": 0.42,
+     "arm": "round",
+     "arm_w": 0.24,
+     "arm_h": 0.6,
+     "back": "loose",
+     "seat": "bench",
+     "base": "plinth",
+     "plinth_h": 0.06,
+     "plinth_inset": 0.05,
+     "soft": 0.03
+    }
+   },
+   "slots": {
+    "upholstery": [
+     "MAT-FAB-SLT-084",
+     "MAT-FAB-GRY-084",
+     "MAT-FAB-TAU-084",
+     "MAT-FAB-CGN-084"
+    ],
+    "wood": [
+     "MAT-PNT-BLK-001",
+     "MAT-WOD-SMK-068"
+    ]
+   },
+   "default_materials": {
+    "upholstery": "MAT-FAB-SLT-084",
+    "wood": "MAT-PNT-BLK-001"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "living"
+   ],
+   "seats": 4,
+   "seat_height": 0.42,
+   "clearance": {
+    "front": 0.9,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "luxury",
+   "price_sar": 9400,
+   "price_est": true,
+   "spec_en": "Four-seat sofa 2.6 m: fully rounded arms, loose back cushions, bench seat, on a recessed plinth, slate velvet, (size to follow).",
+   "spec_ar": "كنبة 4 مقاعد 2.6 متر: مساند مدورة بالكامل، خداديات ضهر سايبة، قعدة واحدة، على قاعدة داخلة، قطيفة سليت، (size to follow)."
+  },
+  {
+   "code": "SOF-SLP-MDR-180",
+   "type": "sofa",
+   "section": "furniture",
+   "form_family": "MOD",
+   "name_en": "Sloped-arm two-seat sofa on square legs, camel",
+   "name_ar": "كنبة مقعدين بمساند مايلة على رجول مربعة، جملي",
+   "source": {
+    "kind": "procedural",
+    "builder": "sofa_kit.sofa",
+    "params": {
+     "W": 1.8,
+     "D": 0.9,
+     "H": 0.8,
+     "seat_h": 0.44,
+     "arm": "slope",
+     "arm_w": 0.15,
+     "arm_h": 0.62,
+     "back": "tight",
+     "base": "legs",
+     "leg": "square",
+     "leg_h": 0.14,
+     "soft": 0.025
+    }
+   },
+   "slots": {
+    "upholstery": [
+     "MAT-FAB-CML-066",
+     "MAT-FAB-CHR-066",
+     "MAT-FAB-FOG-066",
+     "MAT-FAB-OAT-066"
+    ],
+    "wood": [
+     "MAT-PNT-BLK-001",
+     "MAT-WOD-WAL-066"
+    ]
+   },
+   "default_materials": {
+    "upholstery": "MAT-FAB-CML-066",
+    "wood": "MAT-PNT-BLK-001"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "living",
+    "home_office"
+   ],
+   "seats": 2,
+   "seat_height": 0.44,
+   "clearance": {
+    "front": 0.9,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "premium",
+   "price_sar": 5600,
+   "price_est": true,
+   "spec_en": "Two-seat sofa: sloped arms, tight back, two seat cushions, on square black legs, camel woven fabric, (size to follow).",
+   "spec_ar": "كنبة مقعدين: مساند مايلة، ضهر ثابت، خداديتين قعدة، على رجول مربعة سودا، قماش جملي، (size to follow)."
+  },
+  {
+   "code": "SOF-ARL-MDR-260",
+   "type": "sofa",
+   "section": "furniture",
+   "form_family": "MOD",
+   "name_en": "Armless low lounge sofa, greige",
+   "name_ar": "كنبة لاونج واطية من غير مساند، جريج",
+   "source": {
+    "kind": "procedural",
+    "builder": "sofa_kit.sofa",
+    "params": {
+     "W": 2.6,
+     "D": 1.0,
+     "H": 0.7,
+     "seat_h": 0.41,
+     "arm": "none",
+     "back": "loose",
+     "seat": "bench",
+     "base": "legs",
+     "leg": "block",
+     "leg_h": 0.06,
+     "soft": 0.03
+    }
+   },
+   "slots": {
+    "upholstery": [
+     "MAT-FAB-GRG-066",
+     "MAT-FAB-CHR-066",
+     "MAT-FAB-BCL-001",
+     "MAT-FAB-OAT-066"
+    ],
+    "wood": [
+     "MAT-PNT-BLK-001",
+     "MAT-WOD-SMK-068"
+    ]
+   },
+   "default_materials": {
+    "upholstery": "MAT-FAB-GRG-066",
+    "wood": "MAT-PNT-BLK-001"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "living"
+   ],
+   "seats": 4,
+   "seat_height": 0.41,
+   "clearance": {
+    "front": 0.9,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "luxury",
+   "price_sar": 7200,
+   "price_est": true,
+   "spec_en": "Armless four-seat sofa: low loose back cushions, long bench seat, on low black block feet, greige fabric; pairs as a modular run, (size to follow).",
+   "spec_ar": "كنبة 4 مقاعد من غير مساند: خداديات ضهر سايبة واطية، قعدة طويلة واحدة، على رجول بلوك سودا واطية، قماش جريج؛ ينفع تتركب جنب بعض، (size to follow)."
+  },
+  {
+   "code": "SOF-SHL-MDR-200",
+   "type": "sofa",
+   "section": "furniture",
+   "form_family": "MOD",
+   "name_en": "Shelter-arm two-seat sofa, cognac leather",
+   "name_ar": "كنبة مقعدين بمساند عالية، جلد كونياك",
+   "source": {
+    "kind": "procedural",
+    "builder": "sofa_kit.sofa",
+    "params": {
+     "W": 2.0,
+     "D": 0.9,
+     "H": 0.76,
+     "seat_h": 0.43,
+     "arm": "shelter",
+     "arm_w": 0.13,
+     "arm_h": 0.76,
+     "back": "tight",
+     "seat": "bench",
+     "base": "legs",
+     "leg": "metal",
+     "leg_h": 0.12,
+     "soft": 0.015
+    }
+   },
+   "slots": {
+    "upholstery": [
+     "MAT-LEA-CAR-029",
+     "MAT-LEA-TAN-029",
+     "MAT-LEA-BLK-029"
+    ],
+    "metal": [
+     "MAT-MET-MBK-001",
+     "MAT-MET-BRS-007"
+    ]
+   },
+   "default_materials": {
+    "upholstery": "MAT-LEA-CAR-029",
+    "metal": "MAT-MET-MBK-001"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "living",
+    "home_office"
+   ],
+   "seats": 2,
+   "seat_height": 0.43,
+   "clearance": {
+    "front": 0.9,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "luxury",
+   "price_sar": 9800,
+   "price_est": true,
+   "spec_en": "Two-seat sofa: shelter arms at back height, tight back, bench seat, on black metal legs, cognac leather, (size to follow).",
+   "spec_ar": "كنبة مقعدين: مساند عالية بارتفاع الضهر، ضهر ثابت، قعدة واحدة، على رجول معدن سودا، جلد كونياك، (size to follow)."
+  },
+  {
+   "code": "SOF-TRK-MDR-240",
+   "type": "sofa",
+   "section": "furniture",
+   "form_family": "MOD",
+   "name_en": "Track-arm sofa with contrast welts, olive velvet",
+   "name_ar": "كنبة بمساند رفيعة وكرانيش لون مختلف، قطيفة زيتي",
+   "source": {
+    "kind": "procedural",
+    "builder": "sofa_kit.sofa",
+    "params": {
+     "W": 2.4,
+     "D": 0.95,
+     "H": 0.8,
+     "seat_h": 0.44,
+     "arm": "track",
+     "arm_w": 0.13,
+     "arm_h": 0.6,
+     "back": "loose",
+     "base": "legs",
+     "leg": "metal",
+     "leg_h": 0.14,
+     "soft": 0.02,
+     "welt_accent": true
+    }
+   },
+   "slots": {
+    "upholstery": [
+     "MAT-FAB-OLV-084",
+     "MAT-FAB-SLT-084",
+     "MAT-FAB-GRY-084"
+    ],
+    "accent": [
+     "MAT-FAB-BLK-084",
+     "MAT-FAB-CHR-066"
+    ],
+    "metal": [
+     "MAT-MET-MBK-001",
+     "MAT-MET-BRS-007"
+    ]
+   },
+   "default_materials": {
+    "upholstery": "MAT-FAB-OLV-084",
+    "accent": "MAT-FAB-BLK-084",
+    "metal": "MAT-MET-MBK-001"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "living"
+   ],
+   "seats": 3,
+   "seat_height": 0.44,
+   "clearance": {
+    "front": 0.9,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "luxury",
+   "price_sar": 8200,
+   "price_est": true,
+   "spec_en": "Three-seat sofa: slim track arms, loose back and seat cushions with black contrast welts, on black metal legs, olive velvet, (size to follow).",
+   "spec_ar": "كنبة 3 مقاعد: مساند رفيعة، خداديات ضهر وقعدة سايبة بكرانيش سودا، على رجول معدن سودا، قطيفة زيتي، (size to follow)."
+  },
+  {
+   "code": "ARM-TPR-MDR-078",
+   "type": "armchair",
+   "section": "furniture",
+   "form_family": "MOD",
+   "name_en": "Track-arm armchair on tapered walnut legs, oat",
+   "name_ar": "فوتيه بمساند رفيعة على رجول جوز مسلوبة، شوفاني",
+   "source": {
+    "kind": "procedural",
+    "builder": "sofa_kit.sofa",
+    "params": {
+     "W": 0.78,
+     "D": 0.88,
+     "H": 0.8,
+     "seat_h": 0.44,
+     "back_n": 1,
+     "seat_n": 1,
+     "arm": "track",
+     "arm_w": 0.12,
+     "arm_h": 0.6,
+     "back": "loose",
+     "base": "legs",
+     "leg": "taper",
+     "leg_h": 0.16,
+     "soft": 0.025
+    }
+   },
+   "slots": {
+    "upholstery": [
+     "MAT-FAB-OAT-066",
+     "MAT-FAB-CHR-066",
+     "MAT-FAB-FOG-066",
+     "MAT-FAB-STN-066",
+     "MAT-FAB-BCL-001"
+    ],
+    "wood": [
+     "MAT-WOD-WAL-066",
+     "MAT-WOD-SMK-068"
+    ]
+   },
+   "default_materials": {
+    "upholstery": "MAT-FAB-OAT-066",
+    "wood": "MAT-WOD-WAL-066"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "living",
+    "master_bedroom",
+    "home_office"
+   ],
+   "seats": 1,
+   "seat_height": 0.44,
+   "clearance": {
+    "front": 0.6,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "premium",
+   "price_sar": 3100,
+   "price_est": true,
+   "spec_en": "Track-arm armchair on tapered walnut legs: a one-seat member of the same family as the matching sofa recipe in this batch, (size to follow).",
+   "spec_ar": "فوتيه بمساند رفيعة على رجول جوز مسلوبة: كرسي واحد من نفس عيلة الكنبة المقابلة في الدفعة دي، (size to follow)."
+  },
+  {
+   "code": "ARM-CHN-MDR-080",
+   "type": "armchair",
+   "section": "furniture",
+   "form_family": "MOD",
+   "name_en": "Channel-back armchair on metal legs, boucle",
+   "name_ar": "فوتيه ضهر قنوات على رجول معدن، بوكليه",
+   "source": {
+    "kind": "procedural",
+    "builder": "sofa_kit.sofa",
+    "params": {
+     "W": 0.8,
+     "D": 0.88,
+     "H": 0.8,
+     "seat_h": 0.44,
+     "back_n": 1,
+     "seat_n": 1,
+     "arm": "track",
+     "arm_w": 0.11,
+     "arm_h": 0.58,
+     "back": "channel",
+     "seat": "bench",
+     "base": "legs",
+     "leg": "metal",
+     "leg_h": 0.14,
+     "soft": 0.02
+    }
+   },
+   "slots": {
+    "upholstery": [
+     "MAT-FAB-BCL-001",
+     "MAT-FAB-CHR-066",
+     "MAT-FAB-FOG-066",
+     "MAT-FAB-STN-066",
+     "MAT-FAB-GRY-084"
+    ],
+    "metal": [
+     "MAT-MET-MBK-001",
+     "MAT-MET-BRS-007"
+    ]
+   },
+   "default_materials": {
+    "upholstery": "MAT-FAB-BCL-001",
+    "metal": "MAT-MET-MBK-001"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "living",
+    "master_bedroom",
+    "home_office"
+   ],
+   "seats": 1,
+   "seat_height": 0.44,
+   "clearance": {
+    "front": 0.6,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "premium",
+   "price_sar": 3600,
+   "price_est": true,
+   "spec_en": "Channel-back armchair on metal legs: a one-seat member of the same family as the matching sofa recipe in this batch, (size to follow).",
+   "spec_ar": "فوتيه ضهر قنوات على رجول معدن: كرسي واحد من نفس عيلة الكنبة المقابلة في الدفعة دي، (size to follow)."
+  },
+  {
+   "code": "ARM-SLP-MDR-080",
+   "type": "armchair",
+   "section": "furniture",
+   "form_family": "MOD",
+   "name_en": "Sloped-arm armchair on square legs, camel",
+   "name_ar": "فوتيه بمساند مايلة على رجول مربعة، جملي",
+   "source": {
+    "kind": "procedural",
+    "builder": "sofa_kit.sofa",
+    "params": {
+     "W": 0.8,
+     "D": 0.88,
+     "H": 0.8,
+     "seat_h": 0.44,
+     "back_n": 1,
+     "seat_n": 1,
+     "arm": "slope",
+     "arm_w": 0.14,
+     "arm_h": 0.62,
+     "back": "tight",
+     "base": "legs",
+     "leg": "square",
+     "leg_h": 0.14,
+     "soft": 0.025
+    }
+   },
+   "slots": {
+    "upholstery": [
+     "MAT-FAB-CML-066",
+     "MAT-FAB-CHR-066",
+     "MAT-FAB-OAT-066"
+    ],
+    "wood": [
+     "MAT-PNT-BLK-001",
+     "MAT-WOD-WAL-066"
+    ]
+   },
+   "default_materials": {
+    "upholstery": "MAT-FAB-CML-066",
+    "wood": "MAT-PNT-BLK-001"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "living",
+    "master_bedroom",
+    "home_office"
+   ],
+   "seats": 1,
+   "seat_height": 0.44,
+   "clearance": {
+    "front": 0.6,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "premium",
+   "price_sar": 3200,
+   "price_est": true,
+   "spec_en": "Sloped-arm armchair on square legs: a one-seat member of the same family as the matching sofa recipe in this batch, (size to follow).",
+   "spec_ar": "فوتيه بمساند مايلة على رجول مربعة: كرسي واحد من نفس عيلة الكنبة المقابلة في الدفعة دي، (size to follow)."
+  },
+  {
+   "code": "ARM-SHL-MDR-080",
+   "type": "armchair",
+   "section": "furniture",
+   "form_family": "MOD",
+   "name_en": "Shelter-arm armchair, cognac leather",
+   "name_ar": "فوتيه بمساند عالية، جلد كونياك",
+   "source": {
+    "kind": "procedural",
+    "builder": "sofa_kit.sofa",
+    "params": {
+     "W": 0.8,
+     "D": 0.88,
+     "H": 0.76,
+     "seat_h": 0.44,
+     "back_n": 1,
+     "seat_n": 1,
+     "arm": "shelter",
+     "arm_w": 0.12,
+     "arm_h": 0.76,
+     "back": "tight",
+     "seat": "bench",
+     "base": "legs",
+     "leg": "metal",
+     "leg_h": 0.12,
+     "soft": 0.015
+    }
+   },
+   "slots": {
+    "upholstery": [
+     "MAT-LEA-CAR-029",
+     "MAT-LEA-TAN-029",
+     "MAT-LEA-BLK-029"
+    ],
+    "metal": [
+     "MAT-MET-MBK-001",
+     "MAT-MET-BRS-007"
+    ]
+   },
+   "default_materials": {
+    "upholstery": "MAT-LEA-CAR-029",
+    "metal": "MAT-MET-MBK-001"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "living",
+    "master_bedroom",
+    "home_office"
+   ],
+   "seats": 1,
+   "seat_height": 0.44,
+   "clearance": {
+    "front": 0.6,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "premium",
+   "price_sar": 5200,
+   "price_est": true,
+   "spec_en": "Shelter-arm armchair: a one-seat member of the same family as the matching sofa recipe in this batch, (size to follow).",
+   "spec_ar": "فوتيه بمساند عالية: كرسي واحد من نفس عيلة الكنبة المقابلة في الدفعة دي، (size to follow)."
+  },
+  {
+   "code": "DTB-FLD-MDR-130",
+   "type": "dining_table",
+   "section": "furniture",
+   "form_family": "MOD",
+   "name_en": "Round dining table on a fluted drum base, white and walnut",
+   "name_ar": "ترابيزة سفرة مدورة على قاعدة درام مضلعة، أبيض وجوز",
+   "source": {
+    "kind": "procedural",
+    "builder": "modern_b37.table_fluted_drum",
+    "params": {}
+   },
+   "slots": {
+    "top": [
+     "MAT-WOD-WAL-066",
+     "MAT-STN-WHT-021",
+     "MAT-STN-TRV-009",
+     "MAT-PNT-BLK-001"
+    ],
+    "base": [
+     "MAT-PNT-WHT-001",
+     "MAT-PNT-BLK-001",
+     "MAT-CON-GRY-001"
+    ]
+   },
+   "default_materials": {
+    "top": "MAT-WOD-WAL-066",
+    "base": "MAT-PNT-WHT-001"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "dining"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.8,
+    "back": 0.8,
+    "left": 0.8,
+    "right": 0.8
+   },
+   "price_tier": "premium",
+   "price_sar": 6400,
+   "price_est": true,
+   "spec_en": "Round dining table 130 cm for six: a 4 cm walnut top on a single fluted white drum base with a recessed foot, (size to follow).",
+   "spec_ar": "ترابيزة سفرة مدورة 130 سم لـ6: سطح جوز 4 سم على قاعدة درام واحدة مضلعة بيضا بقدم داخلة، (size to follow)."
+  },
+  {
+   "code": "DTB-FLD-MDR-110",
+   "type": "dining_table",
+   "section": "furniture",
+   "form_family": "MOD",
+   "name_en": "Small round fluted dining table, black",
+   "name_ar": "ترابيزة سفرة مدورة مضلعة صغيرة، أسود",
+   "source": {
+    "kind": "procedural",
+    "builder": "modern_b37.table_fluted_drum",
+    "params": {
+     "Dm": 1.1,
+     "base_d": 0.48
+    }
+   },
+   "slots": {
+    "top": [
+     "MAT-STN-BLK-016",
+     "MAT-WOD-WAL-066"
+    ],
+    "base": [
+     "MAT-PNT-BLK-001",
+     "MAT-PNT-WHT-001"
+    ]
+   },
+   "default_materials": {
+    "top": "MAT-STN-BLK-016",
+    "base": "MAT-PNT-BLK-001"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "dining"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.8,
+    "back": 0.8,
+    "left": 0.8,
+    "right": 0.8
+   },
+   "price_tier": "premium",
+   "price_sar": 5200,
+   "price_est": true,
+   "spec_en": "Round dining table 110 cm for four: black marble-look top on a black fluted drum base, (size to follow).",
+   "spec_ar": "ترابيزة سفرة مدورة 110 سم لـ4: سطح شكل الرخام الأسود على قاعدة درام مضلعة سودا، (size to follow)."
+  },
+  {
+   "code": "DTB-SLB-MDR-200",
+   "type": "dining_table",
+   "section": "furniture",
+   "form_family": "MOD",
+   "name_en": "Slab-leg dining table, smoked oak",
+   "name_ar": "ترابيزة سفرة برجول لوح، بلوط مدخن",
+   "source": {
+    "kind": "procedural",
+    "builder": "modern_b37.table_slab_legs",
+    "params": {}
+   },
+   "slots": {
+    "top": [
+     "MAT-WOD-SMK-068",
+     "MAT-WOD-WAL-066",
+     "MAT-WOD-OAK-068",
+     "MAT-PNT-BLK-001"
+    ],
+    "base": [
+     "MAT-WOD-SMK-068",
+     "MAT-WOD-WAL-066",
+     "MAT-PNT-BLK-001",
+     "MAT-CON-GRY-001"
+    ]
+   },
+   "default_materials": {
+    "top": "MAT-WOD-SMK-068",
+    "base": "MAT-WOD-SMK-068"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "dining"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.8,
+    "back": 0.8,
+    "left": 0.6,
+    "right": 0.6
+   },
+   "price_tier": "premium",
+   "price_sar": 6900,
+   "price_est": true,
+   "spec_en": "Dining table 200 x 95 cm for eight: a smoked-oak top on two thick solid slab legs set in from the ends, joined by a slim rail, (size to follow).",
+   "spec_ar": "ترابيزة سفرة 200 × 95 سم لـ8: سطح بلوط مدخن على رجلين لوح تخان مصمتين داخلين عن الأطراف، مربوطين بعارضة رفيعة، (size to follow)."
+  },
+  {
+   "code": "DTB-SLB-MDR-240",
+   "type": "dining_table",
+   "section": "furniture",
+   "form_family": "MOD",
+   "name_en": "Long slab-leg dining table, travertine-look",
+   "name_ar": "ترابيزة سفرة طويلة برجول لوح، شكل ترافرتين",
+   "source": {
+    "kind": "procedural",
+    "builder": "modern_b37.table_slab_legs",
+    "params": {
+     "W": 2.4,
+     "D": 1.0
+    }
+   },
+   "slots": {
+    "top": [
+     "MAT-STN-TRV-009",
+     "MAT-STN-WHT-021",
+     "MAT-STN-BLK-016"
+    ],
+    "base": [
+     "MAT-STN-TRV-009",
+     "MAT-STN-WHT-021",
+     "MAT-STN-BLK-016"
+    ]
+   },
+   "default_materials": {
+    "top": "MAT-STN-TRV-009",
+    "base": "MAT-STN-TRV-009"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "dining"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.8,
+    "back": 0.8,
+    "left": 0.6,
+    "right": 0.6
+   },
+   "price_tier": "luxury",
+   "price_sar": 11500,
+   "price_est": true,
+   "spec_en": "Dining table 240 x 100 cm for ten: travertine-look sintered-stone top and slab legs, steel rail, (size to follow).",
+   "spec_ar": "ترابيزة سفرة 240 × 100 سم لـ10: سطح ورجول لوح حجر ملبد شكل الترافرتين، عارضة حديد، (size to follow)."
+  },
+  {
+   "code": "CTB-DRM-MDR-090",
+   "type": "coffee_table",
+   "section": "furniture",
+   "form_family": "MOD",
+   "name_en": "Stone drum coffee table, travertine-look",
+   "name_ar": "ترابيزة قهوة درام حجر، شكل ترافرتين",
+   "source": {
+    "kind": "procedural",
+    "builder": "modern_b37.coffee_drum_stone",
+    "params": {}
+   },
+   "slots": {
+    "stone": [
+     "MAT-STN-TRV-009",
+     "MAT-STN-WHT-021",
+     "MAT-STN-BLK-016",
+     "MAT-CON-GRY-001"
+    ],
+    "base": [
+     "MAT-PNT-BLK-001",
+     "MAT-MET-MBK-001"
+    ]
+   },
+   "default_materials": {
+    "stone": "MAT-STN-TRV-009",
+    "base": "MAT-PNT-BLK-001"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "living"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.45,
+    "back": 0.45,
+    "left": 0.45,
+    "right": 0.45
+   },
+   "price_tier": "premium",
+   "price_sar": 4300,
+   "price_est": true,
+   "spec_en": "Round coffee table: a solid low 90 cm drum in travertine-look sintered stone with a shadow-gap foot, (size to follow).",
+   "spec_ar": "ترابيزة قهوة مدورة: درام واطي مصمت 90 سم حجر ملبد شكل الترافرتين بقدم بفاصل ضل، (size to follow)."
+  },
+  {
+   "code": "CTB-DRM-MDR-070",
+   "type": "coffee_table",
+   "section": "furniture",
+   "form_family": "MOD",
+   "name_en": "Small concrete drum coffee table",
+   "name_ar": "ترابيزة قهوة درام خرسانة صغيرة",
+   "source": {
+    "kind": "procedural",
+    "builder": "modern_b37.coffee_drum_stone",
+    "params": {
+     "Dm": 0.7,
+     "H": 0.34
+    }
+   },
+   "slots": {
+    "stone": [
+     "MAT-CON-GRY-001",
+     "MAT-STN-TRV-009"
+    ],
+    "base": [
+     "MAT-PNT-BLK-001"
+    ]
+   },
+   "default_materials": {
+    "stone": "MAT-CON-GRY-001",
+    "base": "MAT-PNT-BLK-001"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "living",
+    "master_bedroom"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.45,
+    "back": 0.45,
+    "left": 0.45,
+    "right": 0.45
+   },
+   "price_tier": "premium",
+   "price_sar": 2600,
+   "price_est": true,
+   "spec_en": "Round coffee table: a 70 cm low drum in concrete-look fibre cement with a shadow-gap foot, (size to follow).",
+   "spec_ar": "ترابيزة قهوة مدورة: درام واطي 70 سم فايبر سمنت شكل الخرسانة بقدم بفاصل ضل، (size to follow)."
+  },
+  {
+   "code": "STB-GLC-MDR-042",
+   "type": "side_table",
+   "section": "furniture",
+   "form_family": "MOD",
+   "name_en": "Glass cube side table with marble tray",
+   "name_ar": "ترابيزة جنب مكعب زجاج بصينية رخام",
+   "source": {
+    "kind": "procedural",
+    "builder": "modern_b37.side_glass_cube",
+    "params": {}
+   },
+   "slots": {
+    "glass": [
+     "MAT-GLS-CLR-001",
+     "MAT-GLS-BRZ-001"
+    ],
+    "stone": [
+     "MAT-STN-BLK-016",
+     "MAT-STN-WHT-021",
+     "MAT-STN-TRV-009"
+    ]
+   },
+   "default_materials": {
+    "glass": "MAT-GLS-CLR-001",
+    "stone": "MAT-STN-BLK-016"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "living",
+    "master_bedroom"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.0,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "mid",
+   "price_sar": 1350,
+   "price_est": true,
+   "spec_en": "Side table: a cube of 12 mm clear glass panels bonded at the edges, open at the back, with a black marble tray inside, (size to follow).",
+   "spec_ar": "ترابيزة جنب: مكعب ألواح زجاج شفاف 12 مم ملزوقة من الأحرف، مفتوح من ورا، وجواه صينية رخام أسود، (size to follow)."
+  },
+  {
+   "code": "CAB-LAT-MDR-090",
+   "type": "storage_cabinet",
+   "section": "furniture",
+   "form_family": "MOD",
+   "name_en": "Lateral filing cabinet, white steel",
+   "name_ar": "دولاب ملفات عرضي، حديد أبيض",
+   "source": {
+    "kind": "procedural",
+    "builder": "modern_b37.lateral_file_cabinet",
+    "params": {}
+   },
+   "slots": {
+    "body": [
+     "MAT-PNT-WHT-001",
+     "MAT-PNT-BLK-001",
+     "MAT-PNT-CHR-001"
+    ],
+    "metal": [
+     "MAT-MET-MBK-001",
+     "MAT-MET-SST-001"
+    ]
+   },
+   "default_materials": {
+    "body": "MAT-PNT-WHT-001",
+    "metal": "MAT-MET-MBK-001"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "home_office"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.8,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "mid",
+   "price_sar": 2400,
+   "price_est": true,
+   "spec_en": "Lateral filing cabinet: low powder-coated steel case with two wide drawers for hanging files, recessed pulls and a lock; doubles as a desk-side credenza, (size to follow).",
+   "spec_ar": "دولاب ملفات عرضي: علبة حديد الكتروستاتيك واطية بدرجين عراض للملفات المعلقة، مقابض داخلة وقفل؛ ينفع كريدنزا جنب المكتب، (size to follow)."
+  },
+  {
+   "code": "CAB-LAT-MDR-120",
+   "type": "storage_cabinet",
+   "section": "furniture",
+   "form_family": "MOD",
+   "name_en": "Wide lateral filing cabinet, black",
+   "name_ar": "دولاب ملفات عرضي عريض، أسود",
+   "source": {
+    "kind": "procedural",
+    "builder": "modern_b37.lateral_file_cabinet",
+    "params": {
+     "W": 1.2,
+     "H": 1.0,
+     "n": 3
+    }
+   },
+   "slots": {
+    "body": [
+     "MAT-PNT-BLK-001",
+     "MAT-PNT-CHR-001"
+    ],
+    "metal": [
+     "MAT-MET-SST-001",
+     "MAT-MET-BRS-007"
+    ]
+   },
+   "default_materials": {
+    "body": "MAT-PNT-BLK-001",
+    "metal": "MAT-MET-SST-001"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "home_office"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.8,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "premium",
+   "price_sar": 3100,
+   "price_est": true,
+   "spec_en": "Lateral filing cabinet 120 cm: black steel case with three wide drawers and a lock, (size to follow).",
+   "spec_ar": "دولاب ملفات عرضي 120 سم: علبة حديد سودا بـ3 أدراج عراض وقفل، (size to follow)."
+  },
+  {
+   "code": "SHC-FLP-MDR-080",
+   "type": "shoe_cabinet",
+   "section": "furniture",
+   "form_family": "MOD",
+   "name_en": "Slim tilt-out shoe cabinet, white",
+   "name_ar": "جزامة رفيعة بضلف قلاب، أبيض",
+   "source": {
+    "kind": "procedural",
+    "builder": "modern_b37.shoe_cabinet_flip",
+    "params": {}
+   },
+   "slots": {
+    "body": [
+     "MAT-PNT-WHT-001",
+     "MAT-PNT-BLK-001",
+     "MAT-WOD-OAK-068"
+    ],
+    "base": [
+     "MAT-PNT-BLK-001",
+     "MAT-PNT-WHT-001"
+    ]
+   },
+   "default_materials": {
+    "body": "MAT-PNT-WHT-001",
+    "base": "MAT-PNT-BLK-001"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "entrance"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.6,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "mid",
+   "price_sar": 1650,
+   "price_est": true,
+   "spec_en": "Slim shoe cabinet 24 cm deep: three tilt-out flaps with shadow-gap pulls, white lacquer, recessed plinth; holds about 18 pairs, (size to follow).",
+   "spec_ar": "جزامة رفيعة عمق 24 سم: 3 ضلف قلاب بمقابض فاصل ضل، لاكيه أبيض، قاعدة داخلة؛ تشيل حوالي 18 جوز، (size to follow)."
+  },
+  {
+   "code": "SHC-FLP-MDR-120",
+   "type": "shoe_cabinet",
+   "section": "furniture",
+   "form_family": "MOD",
+   "name_en": "Wide slim shoe cabinet, walnut",
+   "name_ar": "جزامة رفيعة عريضة، جوز",
+   "source": {
+    "kind": "procedural",
+    "builder": "modern_b37.shoe_cabinet_flip",
+    "params": {
+     "W": 1.2
+    }
+   },
+   "slots": {
+    "body": [
+     "MAT-WOD-WAL-066",
+     "MAT-PNT-BLK-001"
+    ],
+    "base": [
+     "MAT-PNT-BLK-001"
+    ]
+   },
+   "default_materials": {
+    "body": "MAT-WOD-WAL-066",
+    "base": "MAT-PNT-BLK-001"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "entrance"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.6,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "mid",
+   "price_sar": 2300,
+   "price_est": true,
+   "spec_en": "Slim shoe cabinet 120 cm: three tilt-out walnut flaps, 24 cm deep, recessed black plinth, (size to follow).",
+   "spec_ar": "جزامة رفيعة 120 سم: 3 ضلف قلاب جوز، عمق 24 سم، قاعدة سودا داخلة، (size to follow)."
+  },
+  {
+   "code": "HST-BEN-MDR-100",
+   "type": "hall_stand",
+   "section": "furniture",
+   "form_family": "MOD",
+   "name_en": "Hall stand with bench and hooks, black and oak",
+   "name_ar": "ستاند مدخل ببنش وشماعات، أسود وبلوط",
+   "source": {
+    "kind": "procedural",
+    "builder": "modern_b37.hall_stand",
+    "params": {}
+   },
+   "slots": {
+    "metal": [
+     "MAT-MET-MBK-001",
+     "MAT-PNT-WHT-001"
+    ],
+    "wood": [
+     "MAT-WOD-OAK-068",
+     "MAT-WOD-WAL-066",
+     "MAT-PNT-BLK-001"
+    ]
+   },
+   "default_materials": {
+    "metal": "MAT-MET-MBK-001",
+    "wood": "MAT-WOD-OAK-068"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "entrance"
+   ],
+   "seats": 2,
+   "seat_height": 0.47,
+   "clearance": {
+    "front": 0.6,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "mid",
+   "price_sar": 1850,
+   "price_est": true,
+   "spec_en": "Hall stand: slim black steel frame combining an oak bench seat, a shoe shelf under it, an oak back board and five coat hooks on a top rail, (size to follow).",
+   "spec_ar": "ستاند مدخل: فريم حديد أسود رفيع بيجمع قعدة بنش بلوط ورف جزم تحتها ولوح ضهر بلوط و5 شماعات على عارضة فوق، (size to follow)."
+  },
+  {
+   "code": "TWR-RAD-MDR-050",
+   "type": "towel_radiator",
+   "section": "sanitary",
+   "form_family": "MOD",
+   "name_en": "Electric towel radiator, matt black",
+   "name_ar": "سخان فوط كهربا، أسود مطفي",
+   "source": {
+    "kind": "procedural",
+    "builder": "modern_b37.towel_radiator",
+    "params": {}
+   },
+   "slots": {
+    "metal": [
+     "MAT-MET-MBK-001",
+     "MAT-PNT-WHT-001",
+     "MAT-MET-CHR-001",
+     "MAT-MET-BRS-007"
+    ]
+   },
+   "default_materials": {
+    "metal": "MAT-MET-MBK-001"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "bathroom"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.0,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "mid",
+   "price_sar": 1650,
+   "price_est": true,
+   "spec_en": "Electric towel radiator 50 x 120 cm: flat horizontal bars between round side tubes, matt black, wall-mounted 10 cm off the floor, (size to follow).",
+   "spec_ar": "سخان فوط كهربا 50 × 120 سم: عوارض مسطحة أفقية بين مواسير جانبية مدورة، أسود مطفي، يتركب على الحيطة على 10 سم من الأرض، (size to follow)."
+  },
+  {
+   "code": "TWR-RAD-MDR-060",
+   "type": "towel_radiator",
+   "section": "sanitary",
+   "form_family": "MOD",
+   "name_en": "Tall electric towel radiator, chrome",
+   "name_ar": "سخان فوط كهربا طويل، كروم",
+   "source": {
+    "kind": "procedural",
+    "builder": "modern_b37.towel_radiator",
+    "params": {
+     "W": 0.6,
+     "H": 1.6,
+     "n": 14
+    }
+   },
+   "slots": {
+    "metal": [
+     "MAT-MET-CHR-001",
+     "MAT-MET-MBK-001"
+    ]
+   },
+   "default_materials": {
+    "metal": "MAT-MET-CHR-001"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "bathroom"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.0,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "mid",
+   "price_sar": 1950,
+   "price_est": true,
+   "spec_en": "Electric towel radiator 60 x 160 cm with 14 flat bars, polished chrome, (size to follow).",
+   "spec_ar": "سخان فوط كهربا 60 × 160 سم بـ14 عارضة مسطحة، كروم لامع، (size to follow)."
+  },
+  {
+   "code": "BWC-OPN-MDR-060",
+   "type": "bathroom_cabinet",
+   "section": "sanitary",
+   "form_family": "MOD",
+   "name_en": "Bathroom wall cabinet, mirror door and open shelves",
+   "name_ar": "دولاب حمام حيطة، ضلفة مراية ورفوف مفتوحة",
+   "source": {
+    "kind": "procedural",
+    "builder": "modern_b37.bath_open_wall_cabinet",
+    "params": {}
+   },
+   "slots": {
+    "body": [
+     "MAT-PNT-WHT-001",
+     "MAT-PNT-BLK-001",
+     "MAT-WOD-OAK-068"
+    ],
+    "glass": [
+     "MAT-GLS-MIR-001"
+    ]
+   },
+   "default_materials": {
+    "body": "MAT-PNT-WHT-001",
+    "glass": "MAT-GLS-MIR-001"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "bathroom"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.0,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "mid",
+   "price_sar": 1150,
+   "price_est": true,
+   "spec_en": "Bathroom wall cabinet: one mirrored door on the left half and open shelves on the right, in moisture-resistant white lacquer, (size to follow).",
+   "spec_ar": "دولاب حمام حيطة: ضلفة مراية على النص الشمال ورفوف مفتوحة على اليمين، لاكيه أبيض مقاوم للرطوبة، (size to follow)."
+  },
+  {
+   "code": "SHF-CUB-MDR-090",
+   "type": "wall_shelf",
+   "section": "furniture",
+   "form_family": "MOD",
+   "name_en": "Offset cube wall shelves, set of three, walnut",
+   "name_ar": "رفوف حيطة مكعبات مزاحة، طقم 3، جوز",
+   "source": {
+    "kind": "procedural",
+    "builder": "modern_b37.wall_cube_shelves",
+    "params": {}
+   },
+   "slots": {
+    "wood": [
+     "MAT-WOD-WAL-066",
+     "MAT-PNT-WHT-001",
+     "MAT-PNT-BLK-001",
+     "MAT-WOD-OAK-068"
+    ]
+   },
+   "default_materials": {
+    "wood": "MAT-WOD-WAL-066"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "living",
+    "master_bedroom",
+    "home_office"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.0,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "budget",
+   "price_sar": 690,
+   "price_est": true,
+   "spec_en": "Wall shelves: three open walnut boxes hung in an offset diagonal arrangement on hidden fixings, (size to follow).",
+   "spec_ar": "رفوف حيطة: 3 صناديق جوز مفتوحة متعلقة بترتيب مايل مزاح على تثبيت مخفي، (size to follow)."
+  },
+  {
+   "code": "CLG-GLB-MDR-060",
+   "type": "ceiling_light",
+   "section": "lighting",
+   "form_family": "MOD",
+   "name_en": "Three-globe ceiling light, brass",
+   "name_ar": "لمبة سقف 3 كور، نحاس",
+   "source": {
+    "kind": "procedural",
+    "builder": "modern_b37.ceiling_globe_cluster",
+    "params": {}
+   },
+   "slots": {
+    "metal": [
+     "MAT-MET-BRS-007",
+     "MAT-MET-MBK-001",
+     "MAT-MET-CHR-001"
+    ],
+    "glass": [
+     "MAT-GLS-OPL-001"
+    ]
+   },
+   "default_materials": {
+    "metal": "MAT-MET-BRS-007",
+    "glass": "MAT-GLS-OPL-001"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "master_bedroom",
+    "entrance",
+    "dining"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.0,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "mid",
+   "price_sar": 1350,
+   "price_est": true,
+   "spec_en": "Ceiling light: a slim round brass canopy plate with three short rods ending in opal glass globes at different heights, E14, (size to follow).",
+   "spec_ar": "لمبة سقف: قاعدة نحاس مدورة رفيعة بـ3 أسياخ قصيرة آخرها كور زجاج أوبال على ارتفاعات مختلفة، E14، (size to follow)."
+  },
+  {
+   "code": "PND-CNC-MDR-030",
+   "type": "pendant",
+   "section": "lighting",
+   "form_family": "MOD",
+   "name_en": "Concrete cone pendant",
+   "name_ar": "نجفة مخروط خرسانة",
+   "source": {
+    "kind": "procedural",
+    "builder": "modern_b37.pendant_cone_concrete",
+    "params": {}
+   },
+   "slots": {
+    "shade": [
+     "MAT-CON-GRY-001",
+     "MAT-PNT-CHR-001",
+     "MAT-PNT-WHT-001"
+    ],
+    "inner": [
+     "MAT-PNT-WHT-001"
+    ],
+    "base": [
+     "MAT-MET-MBK-001",
+     "MAT-PNT-WHT-001"
+    ],
+    "bulb": [
+     "MAT-LGT-BLB-001"
+    ]
+   },
+   "default_materials": {
+    "shade": "MAT-CON-GRY-001",
+    "inner": "MAT-PNT-WHT-001",
+    "base": "MAT-MET-MBK-001",
+    "bulb": "MAT-LGT-BLB-001"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "dining",
+    "home_office"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.0,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "budget",
+   "price_sar": 590,
+   "price_est": true,
+   "spec_en": "Pendant: a tall narrow cone shade of cast concrete with a white inside, on a black fabric cord, E27, (size to follow).",
+   "spec_ar": "نجفة: أباجورة مخروط طويل ضيق خرسانة مصبوبة بيضا من جوا، على سلك قماش أسود، E27، (size to follow)."
+  },
+  {
+   "code": "PND-CNC-MDR-040",
+   "type": "pendant",
+   "section": "lighting",
+   "form_family": "MOD",
+   "name_en": "Wide concrete cone pendant, charcoal",
+   "name_ar": "نجفة مخروط خرسانة عريضة، فحمي",
+   "source": {
+    "kind": "procedural",
+    "builder": "modern_b37.pendant_cone_concrete",
+    "params": {
+     "Dm": 0.4,
+     "H": 0.38
+    }
+   },
+   "slots": {
+    "shade": [
+     "MAT-PNT-CHR-001",
+     "MAT-CON-GRY-001"
+    ],
+    "inner": [
+     "MAT-PNT-WHT-001"
+    ],
+    "base": [
+     "MAT-MET-MBK-001"
+    ],
+    "bulb": [
+     "MAT-LGT-BLB-001"
+    ]
+   },
+   "default_materials": {
+    "shade": "MAT-PNT-CHR-001",
+    "inner": "MAT-PNT-WHT-001",
+    "base": "MAT-MET-MBK-001",
+    "bulb": "MAT-LGT-BLB-001"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "dining"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.0,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "mid",
+   "price_sar": 750,
+   "price_est": true,
+   "spec_en": "Pendant: a 40 cm charcoal concrete cone with a white inside, E27, (size to follow).",
+   "spec_ar": "نجفة: مخروط خرسانة فحمي 40 سم أبيض من جوا، E27، (size to follow)."
+  },
+  {
+   "code": "WLT-HMN-MDR-030",
+   "type": "wall_light",
+   "section": "lighting",
+   "form_family": "MOD",
+   "name_en": "Half-moon up-down wall light, white",
+   "name_ar": "أبليك نص قمر نور فوق وتحت، أبيض",
+   "source": {
+    "kind": "procedural",
+    "builder": "modern_b37.wall_half_moon",
+    "params": {}
+   },
+   "slots": {
+    "metal": [
+     "MAT-PNT-WHT-001",
+     "MAT-MET-MBK-001",
+     "MAT-MET-BRS-007"
+    ],
+    "glass": [
+     "MAT-GLS-OPL-001"
+    ]
+   },
+   "default_materials": {
+    "metal": "MAT-PNT-WHT-001",
+    "glass": "MAT-GLS-OPL-001"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "living",
+    "entrance",
+    "master_bedroom"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.0,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "budget",
+   "price_sar": 450,
+   "price_est": true,
+   "spec_en": "Wall light: a half-moon spun-metal shade against a flat plate washing light up and down the wall, white, LED, (size to follow).",
+   "spec_ar": "أبليك: أباجورة نص قمر معدن مشكل على قاعدة مسطحة بتنور الحيطة لفوق ولتحت، أبيض، LED، (size to follow)."
+  },
+  {
+   "code": "WLT-HMN-MDR-040",
+   "type": "wall_light",
+   "section": "lighting",
+   "form_family": "MOD",
+   "name_en": "Large half-moon wall light, black",
+   "name_ar": "أبليك نص قمر كبير، أسود",
+   "source": {
+    "kind": "procedural",
+    "builder": "modern_b37.wall_half_moon",
+    "params": {
+     "W": 0.4,
+     "H": 0.2,
+     "D": 0.12
+    }
+   },
+   "slots": {
+    "metal": [
+     "MAT-MET-MBK-001",
+     "MAT-PNT-WHT-001"
+    ],
+    "glass": [
+     "MAT-GLS-OPL-001"
+    ]
+   },
+   "default_materials": {
+    "metal": "MAT-MET-MBK-001",
+    "glass": "MAT-GLS-OPL-001"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "living",
+    "entrance"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.0,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "budget",
+   "price_sar": 560,
+   "price_est": true,
+   "spec_en": "Wall light: a 40 cm half-moon shade in matt black washing light up and down, LED, (size to follow).",
+   "spec_ar": "أبليك: أباجورة نص قمر 40 سم أسود مطفي بتنور لفوق ولتحت، LED، (size to follow)."
+  },
+  {
+   "code": "TLP-TUB-MDR-045",
+   "type": "table_lamp",
+   "section": "lighting",
+   "form_family": "MOD",
+   "name_en": "Opal tube table lamp, black cradle",
+   "name_ar": "أباجورة أنبوبة أوبال، حامل أسود",
+   "source": {
+    "kind": "procedural",
+    "builder": "modern_b37.table_lamp_tube",
+    "params": {}
+   },
+   "slots": {
+    "glass": [
+     "MAT-GLS-OPL-001"
+    ],
+    "metal": [
+     "MAT-MET-MBK-001",
+     "MAT-MET-BRS-007",
+     "MAT-MET-CHR-001"
+    ]
+   },
+   "default_materials": {
+    "glass": "MAT-GLS-OPL-001",
+    "metal": "MAT-MET-MBK-001"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "living",
+    "master_bedroom",
+    "home_office"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.0,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "budget",
+   "price_sar": 650,
+   "price_est": true,
+   "spec_en": "Table lamp: a vertical opal glass tube in a slim black metal cradle on a round base, LED, light all round, (size to follow).",
+   "spec_ar": "أباجورة: أنبوبة زجاج أوبال طولية في حامل معدن أسود رفيع على قاعدة مدورة، LED، نور من كل ناحية، (size to follow)."
+  },
+  {
+   "code": "TLP-TUB-MDR-060",
+   "type": "table_lamp",
+   "section": "lighting",
+   "form_family": "MOD",
+   "name_en": "Tall opal tube table lamp, brass",
+   "name_ar": "أباجورة أنبوبة أوبال طويلة، نحاس",
+   "source": {
+    "kind": "procedural",
+    "builder": "modern_b37.table_lamp_tube",
+    "params": {
+     "H": 0.6
+    }
+   },
+   "slots": {
+    "glass": [
+     "MAT-GLS-OPL-001"
+    ],
+    "metal": [
+     "MAT-MET-BRS-007",
+     "MAT-MET-MBK-001"
+    ]
+   },
+   "default_materials": {
+    "glass": "MAT-GLS-OPL-001",
+    "metal": "MAT-MET-BRS-007"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "living",
+    "master_bedroom"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.0,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "mid",
+   "price_sar": 750,
+   "price_est": true,
+   "spec_en": "Table lamp: a 60 cm opal tube in a brushed-brass cradle, LED, (size to follow).",
+   "spec_ar": "أباجورة: أنبوبة أوبال 60 سم في حامل نحاس مطفي، LED، (size to follow)."
+  },
+  {
+   "code": "PLT-BWL-MDR-060",
+   "type": "planter",
+   "section": "decor",
+   "form_family": "MOD",
+   "name_en": "Low bowl planter, concrete-look",
+   "name_ar": "قصرية طاسة واطية، شكل الخرسانة",
+   "source": {
+    "kind": "procedural",
+    "builder": "modern_b37.planter_low_bowl",
+    "params": {}
+   },
+   "slots": {
+    "pot": [
+     "MAT-CON-GRY-001",
+     "MAT-PNT-CHR-001",
+     "MAT-PNT-WHT-001",
+     "MAT-PNT-BLK-001"
+    ]
+   },
+   "default_materials": {
+    "pot": "MAT-CON-GRY-001"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "living",
+    "entrance"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.0,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "budget",
+   "price_sar": 690,
+   "price_est": true,
+   "spec_en": "Indoor planter: a wide low 60 cm fibrestone bowl on a recessed foot ring (shown empty), (size to follow).",
+   "spec_ar": "قصرية داخلية: طاسة عريضة واطية 60 سم فايبر ستون على حلقة قدم داخلة (معروضة فاضية)، (size to follow)."
+  },
+  {
+   "code": "STB-GLC-MDR-050",
+   "type": "side_table",
+   "section": "furniture",
+   "form_family": "MOD",
+   "name_en": "Large glass cube side table, bronze glass",
+   "name_ar": "ترابيزة جنب مكعب زجاج كبيرة، زجاج برونزي",
+   "source": {
+    "kind": "procedural",
+    "builder": "modern_b37.side_glass_cube",
+    "params": {
+     "S": 0.5,
+     "H": 0.48
+    }
+   },
+   "slots": {
+    "glass": [
+     "MAT-GLS-BRZ-001",
+     "MAT-GLS-CLR-001"
+    ],
+    "stone": [
+     "MAT-STN-TRV-009",
+     "MAT-STN-BLK-016"
+    ]
+   },
+   "default_materials": {
+    "glass": "MAT-GLS-BRZ-001",
+    "stone": "MAT-STN-TRV-009"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "living"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.0,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "mid",
+   "price_sar": 1650,
+   "price_est": true,
+   "spec_en": "Side table 50 cm: a cube of 12 mm bronze-tinted glass panels, open at the back, with a travertine-look tray inside, (size to follow).",
+   "spec_ar": "ترابيزة جنب 50 سم: مكعب ألواح زجاج برونزي 12 مم، مفتوح من ورا، وجواه صينية شكل الترافرتين، (size to follow)."
+  },
+  {
+   "code": "SHF-CUB-MDR-120",
+   "type": "wall_shelf",
+   "section": "furniture",
+   "form_family": "MOD",
+   "name_en": "Large offset cube shelves, white",
+   "name_ar": "رفوف مكعبات مزاحة كبيرة، أبيض",
+   "source": {
+    "kind": "procedural",
+    "builder": "modern_b37.wall_cube_shelves",
+    "params": {
+     "W": 1.2,
+     "H": 0.8,
+     "s": 0.34,
+     "D": 0.24
+    }
+   },
+   "slots": {
+    "wood": [
+     "MAT-PNT-WHT-001",
+     "MAT-PNT-BLK-001",
+     "MAT-WOD-OAK-068"
+    ]
+   },
+   "default_materials": {
+    "wood": "MAT-PNT-WHT-001"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "living",
+    "home_office"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.0,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "mid",
+   "price_sar": 890,
+   "price_est": true,
+   "spec_en": "Wall shelves: three larger 34 cm open boxes in white lacquer hung in an offset diagonal, (size to follow).",
+   "spec_ar": "رفوف حيطة: 3 صناديق مفتوحة أكبر 34 سم لاكيه أبيض متعلقة بترتيب مايل مزاح، (size to follow)."
+  },
+  {
+   "code": "BWC-OPN-MDR-080",
+   "type": "bathroom_cabinet",
+   "section": "sanitary",
+   "form_family": "MOD",
+   "name_en": "Wide bathroom wall cabinet, oak",
+   "name_ar": "دولاب حمام حيطة عريض، بلوط",
+   "source": {
+    "kind": "procedural",
+    "builder": "modern_b37.bath_open_wall_cabinet",
+    "params": {
+     "W": 0.8
+    }
+   },
+   "slots": {
+    "body": [
+     "MAT-WOD-OAK-068",
+     "MAT-PNT-WHT-001",
+     "MAT-PNT-BLK-001"
+    ],
+    "glass": [
+     "MAT-GLS-MIR-001"
+    ]
+   },
+   "default_materials": {
+    "body": "MAT-WOD-OAK-068",
+    "glass": "MAT-GLS-MIR-001"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "bathroom"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.0,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "mid",
+   "price_sar": 1450,
+   "price_est": true,
+   "spec_en": "Bathroom wall cabinet 80 cm: a mirrored door on the left half and open shelves on the right, in moisture-resistant oak veneer, (size to follow).",
+   "spec_ar": "دولاب حمام حيطة 80 سم: ضلفة مراية على النص الشمال ورفوف مفتوحة على اليمين، قشرة بلوط مقاومة للرطوبة، (size to follow)."
+  },
+  {
+   "code": "CLG-GLB-MDR-080",
+   "type": "ceiling_light",
+   "section": "lighting",
+   "form_family": "MOD",
+   "name_en": "Large three-globe ceiling light, black",
+   "name_ar": "لمبة سقف 3 كور كبيرة، أسود",
+   "source": {
+    "kind": "procedural",
+    "builder": "modern_b37.ceiling_globe_cluster",
+    "params": {
+     "W": 0.8,
+     "drop": 0.24
+    }
+   },
+   "slots": {
+    "metal": [
+     "MAT-MET-MBK-001",
+     "MAT-MET-BRS-007"
+    ],
+    "glass": [
+     "MAT-GLS-OPL-001"
+    ]
+   },
+   "default_materials": {
+    "metal": "MAT-MET-MBK-001",
+    "glass": "MAT-GLS-OPL-001"
+   },
+   "styles": [
+    "modern"
+   ],
+   "rooms": [
+    "living",
+    "dining"
+   ],
+   "seats": null,
+   "seat_height": null,
+   "clearance": {
+    "front": 0.0,
+    "back": 0.0,
+    "left": 0.0,
+    "right": 0.0
+   },
+   "price_tier": "mid",
+   "price_sar": 1650,
+   "price_est": true,
+   "spec_en": "Ceiling light: a black canopy plate with three rods ending in larger opal glass globes at different heights, E14, (size to follow).",
+   "spec_ar": "لمبة سقف: قاعدة سودا بـ3 أسياخ آخرها كور زجاج أوبال أكبر على ارتفاعات مختلفة، E14، (size to follow)."
+  }
+ ]
+}

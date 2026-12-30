@@ -1,0 +1,51 @@
+{
+ "code": "CTB-RNG-MDR-095",
+ "dims_m": [
+  0.95,
+  0.95,
+  0.3723
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "glass",
+  "metal"
+ ],
+ "full_tris": 4112,
+ "web_tris": 4112,
+ "web_bytes": 208284,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "CTB-RNG-MDR-095_ChromePolished001_Color_2k.jpg",
+  "CTB-RNG-MDR-095_ChromePolished001_NormalGL_2k.jpg",
+  "CTB-RNG-MDR-095_ChromePolished001_Roughness_2k.jpg",
+  "CTB-RNG-MDR-095_GlassClear001_Color_2k.jpg",
+  "CTB-RNG-MDR-095_GlassClear001_NormalGL_2k.jpg",
+  "CTB-RNG-MDR-095_GlassClear001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/modern_b33.py, coffee_ring_glass)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/CTB/CTB-RNG-MDR-095/CTB-RNG-MDR-095.blend",
+  "glb": "library/furniture/CTB/CTB-RNG-MDR-095/CTB-RNG-MDR-095.glb",
+  "web_glb": "library/furniture/CTB/CTB-RNG-MDR-095/CTB-RNG-MDR-095_web.glb",
+  "plan_svg": "library/furniture/CTB/CTB-RNG-MDR-095/CTB-RNG-MDR-095_plan.svg",
+  "ifc": "library/furniture/CTB/CTB-RNG-MDR-095/CTB-RNG-MDR-095.ifc",
+  "thumb": "library/furniture/CTB/CTB-RNG-MDR-095/CTB-RNG-MDR-095_thumb.png",
+  "textures": "library/furniture/CTB/CTB-RNG-MDR-095/textures/"
+ },
+ "build_log": [
+  "   0.1s geometry ok dims=[0.95, 0.95, 0.3723] faces=1896 slots=['glass', 'metal']",
+  "   0.1s seat height None",
+  "   0.3s blend + full glb ok, textures=6",
+  "   4.5s plan svg ok",
+  "   5.0s ifc ok",
+  " 493.5s thumbnail ok",
+  " 493.7s web glb 0.21 MB, tex 1024px q82, tris 4112, draco=False"
+ ]
+}

@@ -1,0 +1,52 @@
+{
+ "code": "PND-LIN-MDR-120",
+ "dims_m": [
+  1.2,
+  0.07,
+  0.838
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "metal",
+  "glass",
+  "base"
+ ],
+ "full_tris": 936,
+ "web_tris": 936,
+ "web_bytes": 306032,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "PND-LIN-MDR-120_GlassOpal001_Color_2k.jpg",
+  "PND-LIN-MDR-120_GlassOpal001_NormalGL_2k.jpg",
+  "PND-LIN-MDR-120_GlassOpal001_Roughness_2k.jpg",
+  "PND-LIN-MDR-120_MatteBlackPVD001_Color_2k.jpg",
+  "PND-LIN-MDR-120_MatteBlackPVD001_NormalGL_2k.jpg",
+  "PND-LIN-MDR-120_MatteBlackPVD001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/modern_b33.py, pendant_linear_bar)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/lighting/PND/PND-LIN-MDR-120/PND-LIN-MDR-120.blend",
+  "glb": "library/lighting/PND/PND-LIN-MDR-120/PND-LIN-MDR-120.glb",
+  "web_glb": "library/lighting/PND/PND-LIN-MDR-120/PND-LIN-MDR-120_web.glb",
+  "plan_svg": "library/lighting/PND/PND-LIN-MDR-120/PND-LIN-MDR-120_plan.svg",
+  "ifc": "library/lighting/PND/PND-LIN-MDR-120/PND-LIN-MDR-120.ifc",
+  "thumb": "library/lighting/PND/PND-LIN-MDR-120/PND-LIN-MDR-120_thumb.png",
+  "textures": "library/lighting/PND/PND-LIN-MDR-120/textures/"
+ },
+ "build_log": [
+  "   0.2s geometry ok dims=[1.2, 0.07, 0.838] faces=404 slots=['metal', 'glass', 'base']",
+  "   0.2s seat height None",
+  "   1.3s blend + full glb ok, textures=6",
+  "   2.8s plan svg ok",
+  "   3.4s ifc ok",
+  " 262.7s thumbnail ok",
+  " 263.1s web glb 0.31 MB, tex 1024px q82, tris 936, draco=False"
+ ]
+}

@@ -1,0 +1,52 @@
+{
+ "code": "ART-TRP-MDR-150",
+ "dims_m": [
+  1.5,
+  0.03,
+  0.4667
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "frame",
+  "panel",
+  "shape"
+ ],
+ "full_tris": 1292,
+ "web_tris": 1292,
+ "web_bytes": 510076,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "ART-TRP-MDR-150_PaintBlack001_Color_2k.jpg",
+  "ART-TRP-MDR-150_PaintBlack001_NormalGL_2k.jpg",
+  "ART-TRP-MDR-150_PaintBlack001_Roughness_2k.jpg",
+  "ART-TRP-MDR-150_PaintWhite001_Color_2k.jpg",
+  "ART-TRP-MDR-150_PaintWhite001_NormalGL_2k.jpg",
+  "ART-TRP-MDR-150_PaintWhite001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/modern_b33.py, art_triptych_shapes)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/decor/ART/ART-TRP-MDR-150/ART-TRP-MDR-150.blend",
+  "glb": "library/decor/ART/ART-TRP-MDR-150/ART-TRP-MDR-150.glb",
+  "web_glb": "library/decor/ART/ART-TRP-MDR-150/ART-TRP-MDR-150_web.glb",
+  "plan_svg": "library/decor/ART/ART-TRP-MDR-150/ART-TRP-MDR-150_plan.svg",
+  "ifc": "library/decor/ART/ART-TRP-MDR-150/ART-TRP-MDR-150.ifc",
+  "thumb": "library/decor/ART/ART-TRP-MDR-150/ART-TRP-MDR-150_thumb.png",
+  "textures": "library/decor/ART/ART-TRP-MDR-150/textures/"
+ },
+ "build_log": [
+  "   0.2s geometry ok dims=[1.5, 0.03, 0.4667] faces=957 slots=['frame', 'panel', 'shape']",
+  "   0.2s seat height None",
+  "   1.3s blend + full glb ok, textures=6",
+  "   2.7s plan svg ok",
+  "   3.1s ifc ok",
+  " 337.9s thumbnail ok",
+  " 338.4s web glb 0.51 MB, tex 1024px q82, tris 1292, draco=False"
+ ]
+}
