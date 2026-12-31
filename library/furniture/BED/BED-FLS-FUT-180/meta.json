@@ -1,0 +1,69 @@
+{
+ "code": "BED-FLS-FUT-180",
+ "dims_m": [
+  2.0,
+  2.21,
+  1.05
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "base",
+  "light",
+  "shell",
+  "fabric",
+  "bedding",
+  "cushion"
+ ],
+ "full_tris": 107872,
+ "web_tris": 100000,
+ "web_bytes": 577608,
+ "web_tex_px": 512,
+ "web_draco": true,
+ "textures": [
+  "BED-FLS-FUT-180_Fabric066Fog_Color_2k.jpg",
+  "BED-FLS-FUT-180_Fabric066Fog_NormalGL_2k.jpg",
+  "BED-FLS-FUT-180_Fabric066Fog_Roughness_2k.jpg",
+  "BED-FLS-FUT-180_Fabric066White_Color_2k.jpg",
+  "BED-FLS-FUT-180_Fabric066White_NormalGL_2k.jpg",
+  "BED-FLS-FUT-180_Fabric066White_Roughness_2k.jpg",
+  "BED-FLS-FUT-180_GlassOpal001_Color_2k.jpg",
+  "BED-FLS-FUT-180_GlassOpal001_NormalGL_2k.jpg",
+  "BED-FLS-FUT-180_GlassOpal001_Roughness_2k.jpg",
+  "BED-FLS-FUT-180_GlossWhite001_Color_2k.jpg",
+  "BED-FLS-FUT-180_GlossWhite001_NormalGL_2k.jpg",
+  "BED-FLS-FUT-180_GlossWhite001_Roughness_2k.jpg",
+  "BED-FLS-FUT-180_Leather029White_Color_2k.jpg",
+  "BED-FLS-FUT-180_Leather029White_NormalGL_2k.jpg",
+  "BED-FLS-FUT-180_Leather029White_Roughness_2k.jpg",
+  "BED-FLS-FUT-180_Metal046A_Color_2k.jpg",
+  "BED-FLS-FUT-180_Metal046A_Metalness_2k.jpg",
+  "BED-FLS-FUT-180_Metal046A_NormalGL_2k.jpg",
+  "BED-FLS-FUT-180_Metal046A_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/fut_b49.py, bed_floating_shell)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/BED/BED-FLS-FUT-180/BED-FLS-FUT-180.blend",
+  "glb": "library/furniture/BED/BED-FLS-FUT-180/BED-FLS-FUT-180.glb",
+  "web_glb": "library/furniture/BED/BED-FLS-FUT-180/BED-FLS-FUT-180_web.glb",
+  "plan_svg": "library/furniture/BED/BED-FLS-FUT-180/BED-FLS-FUT-180_plan.svg",
+  "ifc": "library/furniture/BED/BED-FLS-FUT-180/BED-FLS-FUT-180.ifc",
+  "thumb": "library/furniture/BED/BED-FLS-FUT-180/BED-FLS-FUT-180_thumb.png",
+  "textures": "library/furniture/BED/BED-FLS-FUT-180/textures/"
+ },
+ "build_log": [
+  "   1.2s geometry ok dims=[2.0, 2.21, 1.05] faces=56450 slots=['base', 'light', 'shell', 'fabric', 'bedding', 'cushion']",
+  "   1.3s seat height None",
+  "full glb textures re-encoded JPEG q92 (20.7 MB)",
+  "  19.6s blend + full glb ok, textures=19",
+  "  50.2s plan svg ok",
+  "  50.7s ifc ok",
+  " 455.0s thumbnail ok",
+  " 491.2s web glb 0.58 MB, tex 512px q75, tris 100000, draco=True"
+ ]
+}

@@ -1,0 +1,52 @@
+{
+ "code": "WSC-ECL-FUT-045",
+ "dims_m": [
+  0.45,
+  0.044,
+  0.45
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "metal",
+  "light"
+ ],
+ "full_tris": 1652,
+ "web_tris": 1652,
+ "web_bytes": 242532,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "WSC-ECL-FUT-045_GlassOpal001_Color_2k.jpg",
+  "WSC-ECL-FUT-045_GlassOpal001_NormalGL_2k.jpg",
+  "WSC-ECL-FUT-045_GlassOpal001_Roughness_2k.jpg",
+  "WSC-ECL-FUT-045_Metal046A_Color_2k.jpg",
+  "WSC-ECL-FUT-045_Metal046A_Metalness_2k.jpg",
+  "WSC-ECL-FUT-045_Metal046A_NormalGL_2k.jpg",
+  "WSC-ECL-FUT-045_Metal046A_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/fut_b49.py, wall_light_eclipse)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/lighting/WSC/WSC-ECL-FUT-045/WSC-ECL-FUT-045.blend",
+  "glb": "library/lighting/WSC/WSC-ECL-FUT-045/WSC-ECL-FUT-045.glb",
+  "web_glb": "library/lighting/WSC/WSC-ECL-FUT-045/WSC-ECL-FUT-045_web.glb",
+  "plan_svg": "library/lighting/WSC/WSC-ECL-FUT-045/WSC-ECL-FUT-045_plan.svg",
+  "ifc": "library/lighting/WSC/WSC-ECL-FUT-045/WSC-ECL-FUT-045.ifc",
+  "thumb": "library/lighting/WSC/WSC-ECL-FUT-045/WSC-ECL-FUT-045_thumb.png",
+  "textures": "library/lighting/WSC/WSC-ECL-FUT-045/textures/"
+ },
+ "build_log": [
+  "   0.2s geometry ok dims=[0.45, 0.044, 0.45] faces=614 slots=['metal', 'light']",
+  "   0.2s seat height None",
+  "   2.0s blend + full glb ok, textures=7",
+  "   3.7s plan svg ok",
+  "   4.1s ifc ok",
+  " 332.4s thumbnail ok",
+  " 335.3s web glb 0.24 MB, tex 1024px q82, tris 1652, draco=False"
+ ]
+}

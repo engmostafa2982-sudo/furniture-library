@@ -1,0 +1,51 @@
+{
+ "code": "SBD-CPG-FUT-220",
+ "dims_m": [
+  2.2,
+  0.45,
+  0.72
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "shell",
+  "base"
+ ],
+ "full_tris": 872,
+ "web_tris": 872,
+ "web_bytes": 160852,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "SBD-CPG-FUT-220_ChromePolished001_Color_2k.jpg",
+  "SBD-CPG-FUT-220_ChromePolished001_NormalGL_2k.jpg",
+  "SBD-CPG-FUT-220_ChromePolished001_Roughness_2k.jpg",
+  "SBD-CPG-FUT-220_GlossBlack001_Color_2k.jpg",
+  "SBD-CPG-FUT-220_GlossBlack001_NormalGL_2k.jpg",
+  "SBD-CPG-FUT-220_GlossBlack001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/fut_b49.py, sideboard_capsule_grooves)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/SBD/SBD-CPG-FUT-220/SBD-CPG-FUT-220.blend",
+  "glb": "library/furniture/SBD/SBD-CPG-FUT-220/SBD-CPG-FUT-220.glb",
+  "web_glb": "library/furniture/SBD/SBD-CPG-FUT-220/SBD-CPG-FUT-220_web.glb",
+  "plan_svg": "library/furniture/SBD/SBD-CPG-FUT-220/SBD-CPG-FUT-220_plan.svg",
+  "ifc": "library/furniture/SBD/SBD-CPG-FUT-220/SBD-CPG-FUT-220.ifc",
+  "thumb": "library/furniture/SBD/SBD-CPG-FUT-220/SBD-CPG-FUT-220_thumb.png",
+  "textures": "library/furniture/SBD/SBD-CPG-FUT-220/textures/"
+ },
+ "build_log": [
+  "   0.3s geometry ok dims=[2.2, 0.45, 0.72] faces=530 slots=['shell', 'base']",
+  "   0.3s seat height None",
+  "   0.9s blend + full glb ok, textures=6",
+  "   2.2s plan svg ok",
+  "   2.7s ifc ok",
+  " 344.4s thumbnail ok",
+  " 344.6s web glb 0.16 MB, tex 1024px q82, tris 872, draco=False"
+ ]
+}

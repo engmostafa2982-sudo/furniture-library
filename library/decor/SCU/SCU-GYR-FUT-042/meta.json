@@ -1,0 +1,51 @@
+{
+ "code": "SCU-GYR-FUT-042",
+ "dims_m": [
+  0.352,
+  0.284,
+  0.416
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "base",
+  "metal"
+ ],
+ "full_tris": 7356,
+ "web_tris": 7356,
+ "web_bytes": 372736,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "SCU-GYR-FUT-042_ChromePolished001_Color_2k.jpg",
+  "SCU-GYR-FUT-042_ChromePolished001_NormalGL_2k.jpg",
+  "SCU-GYR-FUT-042_ChromePolished001_Roughness_2k.jpg",
+  "SCU-GYR-FUT-042_GlossBlack001_Color_2k.jpg",
+  "SCU-GYR-FUT-042_GlossBlack001_NormalGL_2k.jpg",
+  "SCU-GYR-FUT-042_GlossBlack001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/fut_b49.py, sculpture_gyro)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/decor/SCU/SCU-GYR-FUT-042/SCU-GYR-FUT-042.blend",
+  "glb": "library/decor/SCU/SCU-GYR-FUT-042/SCU-GYR-FUT-042.glb",
+  "web_glb": "library/decor/SCU/SCU-GYR-FUT-042/SCU-GYR-FUT-042_web.glb",
+  "plan_svg": "library/decor/SCU/SCU-GYR-FUT-042/SCU-GYR-FUT-042_plan.svg",
+  "ifc": "library/decor/SCU/SCU-GYR-FUT-042/SCU-GYR-FUT-042.ifc",
+  "thumb": "library/decor/SCU/SCU-GYR-FUT-042/SCU-GYR-FUT-042_thumb.png",
+  "textures": "library/decor/SCU/SCU-GYR-FUT-042/textures/"
+ },
+ "build_log": [
+  "   0.3s geometry ok dims=[0.352, 0.284, 0.416] faces=3730 slots=['base', 'metal']",
+  "   0.3s seat height None",
+  "   1.3s blend + full glb ok, textures=6",
+  "  11.5s plan svg ok",
+  "  11.9s ifc ok",
+  " 285.4s thumbnail ok",
+  " 285.7s web glb 0.37 MB, tex 1024px q82, tris 7356, draco=False"
+ ]
+}

@@ -1,0 +1,55 @@
+{
+ "code": "SOF-SHL-FUT-200",
+ "dims_m": [
+  2.0,
+  0.954,
+  0.747
+ ],
+ "seat_height_m": 0.42,
+ "slots": [
+  "shell",
+  "base",
+  "fabric"
+ ],
+ "full_tris": 47784,
+ "web_tris": 23998,
+ "web_bytes": 873376,
+ "web_tex_px": 512,
+ "web_draco": false,
+ "textures": [
+  "SOF-SHL-FUT-200_Boucle001Charcoal_Color_2k.jpg",
+  "SOF-SHL-FUT-200_Boucle001Charcoal_NormalGL_2k.jpg",
+  "SOF-SHL-FUT-200_Boucle001Charcoal_Roughness_2k.jpg",
+  "SOF-SHL-FUT-200_ChromePolished001_Color_2k.jpg",
+  "SOF-SHL-FUT-200_ChromePolished001_NormalGL_2k.jpg",
+  "SOF-SHL-FUT-200_ChromePolished001_Roughness_2k.jpg",
+  "SOF-SHL-FUT-200_GlossBlack001_Color_2k.jpg",
+  "SOF-SHL-FUT-200_GlossBlack001_NormalGL_2k.jpg",
+  "SOF-SHL-FUT-200_GlossBlack001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/fut_b49.py, sofa_shell_curve)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/SOF/SOF-SHL-FUT-200/SOF-SHL-FUT-200.blend",
+  "glb": "library/furniture/SOF/SOF-SHL-FUT-200/SOF-SHL-FUT-200.glb",
+  "web_glb": "library/furniture/SOF/SOF-SHL-FUT-200/SOF-SHL-FUT-200_web.glb",
+  "plan_svg": "library/furniture/SOF/SOF-SHL-FUT-200/SOF-SHL-FUT-200_plan.svg",
+  "ifc": "library/furniture/SOF/SOF-SHL-FUT-200/SOF-SHL-FUT-200.ifc",
+  "thumb": "library/furniture/SOF/SOF-SHL-FUT-200/SOF-SHL-FUT-200_thumb.png",
+  "textures": "library/furniture/SOF/SOF-SHL-FUT-200/textures/"
+ },
+ "build_log": [
+  "   0.2s geometry ok dims=[2.0, 0.954, 0.747] faces=25122 slots=['shell', 'base', 'fabric']",
+  "   0.2s seat height 0.42",
+  "   0.7s blend + full glb ok, textures=9",
+  "  10.0s plan svg ok",
+  "  10.4s ifc ok",
+  " 358.7s thumbnail ok",
+  " 361.7s web glb 0.87 MB, tex 512px q75, tris 23998, draco=False"
+ ]
+}

@@ -1,0 +1,52 @@
+{
+ "code": "PND-ORB-FUT-090",
+ "dims_m": [
+  0.922,
+  0.92,
+  1.4546
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "glass",
+  "metal"
+ ],
+ "full_tris": 8016,
+ "web_tris": 8016,
+ "web_bytes": 445996,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "PND-ORB-FUT-090_GlassOpal001_Color_2k.jpg",
+  "PND-ORB-FUT-090_GlassOpal001_NormalGL_2k.jpg",
+  "PND-ORB-FUT-090_GlassOpal001_Roughness_2k.jpg",
+  "PND-ORB-FUT-090_Metal046A_Color_2k.jpg",
+  "PND-ORB-FUT-090_Metal046A_Metalness_2k.jpg",
+  "PND-ORB-FUT-090_Metal046A_NormalGL_2k.jpg",
+  "PND-ORB-FUT-090_Metal046A_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/fut_b49.py, pendant_orbit_rings)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/lighting/PND/PND-ORB-FUT-090/PND-ORB-FUT-090.blend",
+  "glb": "library/lighting/PND/PND-ORB-FUT-090/PND-ORB-FUT-090.glb",
+  "web_glb": "library/lighting/PND/PND-ORB-FUT-090/PND-ORB-FUT-090_web.glb",
+  "plan_svg": "library/lighting/PND/PND-ORB-FUT-090/PND-ORB-FUT-090_plan.svg",
+  "ifc": "library/lighting/PND/PND-ORB-FUT-090/PND-ORB-FUT-090.ifc",
+  "thumb": "library/lighting/PND/PND-ORB-FUT-090/PND-ORB-FUT-090_thumb.png",
+  "textures": "library/lighting/PND/PND-ORB-FUT-090/textures/"
+ },
+ "build_log": [
+  "   0.3s geometry ok dims=[0.922, 0.92, 1.4546] faces=3936 slots=['glass', 'metal']",
+  "   0.3s seat height None",
+  "   2.3s blend + full glb ok, textures=7",
+  "  13.3s plan svg ok",
+  "  13.9s ifc ok",
+  " 300.1s thumbnail ok",
+  " 302.8s web glb 0.45 MB, tex 1024px q82, tris 8016, draco=False"
+ ]
+}

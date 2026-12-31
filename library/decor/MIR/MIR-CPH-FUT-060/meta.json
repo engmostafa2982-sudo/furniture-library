@@ -1,0 +1,55 @@
+{
+ "code": "MIR-CPH-FUT-060",
+ "dims_m": [
+  0.6,
+  0.036,
+  1.0
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "glass",
+  "light",
+  "metal"
+ ],
+ "full_tris": 1164,
+ "web_tris": 1164,
+ "web_bytes": 127640,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "MIR-CPH-FUT-060_ChromePolished001_Color_2k.jpg",
+  "MIR-CPH-FUT-060_ChromePolished001_NormalGL_2k.jpg",
+  "MIR-CPH-FUT-060_ChromePolished001_Roughness_2k.jpg",
+  "MIR-CPH-FUT-060_GlassOpal001_Color_2k.jpg",
+  "MIR-CPH-FUT-060_GlassOpal001_NormalGL_2k.jpg",
+  "MIR-CPH-FUT-060_GlassOpal001_Roughness_2k.jpg",
+  "MIR-CPH-FUT-060_Mirror001_Color_2k.jpg",
+  "MIR-CPH-FUT-060_Mirror001_NormalGL_2k.jpg",
+  "MIR-CPH-FUT-060_Mirror001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/fut_b49.py, mirror_capsule_halo)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/decor/MIR/MIR-CPH-FUT-060/MIR-CPH-FUT-060.blend",
+  "glb": "library/decor/MIR/MIR-CPH-FUT-060/MIR-CPH-FUT-060.glb",
+  "web_glb": "library/decor/MIR/MIR-CPH-FUT-060/MIR-CPH-FUT-060_web.glb",
+  "plan_svg": "library/decor/MIR/MIR-CPH-FUT-060/MIR-CPH-FUT-060_plan.svg",
+  "ifc": "library/decor/MIR/MIR-CPH-FUT-060/MIR-CPH-FUT-060.ifc",
+  "thumb": "library/decor/MIR/MIR-CPH-FUT-060/MIR-CPH-FUT-060_thumb.png",
+  "textures": "library/decor/MIR/MIR-CPH-FUT-060/textures/"
+ },
+ "build_log": [
+  "   0.1s geometry ok dims=[0.6, 0.036, 1.0] faces=870 slots=['glass', 'light', 'metal']",
+  "   0.1s seat height None",
+  "   0.5s blend + full glb ok, textures=9",
+  "   1.8s plan svg ok",
+  "   2.3s ifc ok",
+  " 346.7s thumbnail ok",
+  " 346.9s web glb 0.13 MB, tex 1024px q82, tris 1164, draco=False"
+ ]
+}
