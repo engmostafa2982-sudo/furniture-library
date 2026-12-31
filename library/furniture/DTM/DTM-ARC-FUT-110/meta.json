@@ -1,0 +1,59 @@
+{
+ "code": "DTM-ARC-FUT-110",
+ "dims_m": [
+  1.1,
+  0.453,
+  1.602
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "shell",
+  "metal",
+  "glass",
+  "light"
+ ],
+ "full_tris": 4236,
+ "web_tris": 4236,
+ "web_bytes": 332848,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "DTM-ARC-FUT-110_ChromePolished001_Color_2k.jpg",
+  "DTM-ARC-FUT-110_ChromePolished001_NormalGL_2k.jpg",
+  "DTM-ARC-FUT-110_ChromePolished001_Roughness_2k.jpg",
+  "DTM-ARC-FUT-110_GlassOpal001_Color_2k.jpg",
+  "DTM-ARC-FUT-110_GlassOpal001_NormalGL_2k.jpg",
+  "DTM-ARC-FUT-110_GlassOpal001_Roughness_2k.jpg",
+  "DTM-ARC-FUT-110_GlossWhite001_Color_2k.jpg",
+  "DTM-ARC-FUT-110_GlossWhite001_NormalGL_2k.jpg",
+  "DTM-ARC-FUT-110_GlossWhite001_Roughness_2k.jpg",
+  "DTM-ARC-FUT-110_Mirror001_Color_2k.jpg",
+  "DTM-ARC-FUT-110_Mirror001_NormalGL_2k.jpg",
+  "DTM-ARC-FUT-110_Mirror001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/fut_b55.py, dressing_table_arch)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/DTM/DTM-ARC-FUT-110/DTM-ARC-FUT-110.blend",
+  "glb": "library/furniture/DTM/DTM-ARC-FUT-110/DTM-ARC-FUT-110.glb",
+  "web_glb": "library/furniture/DTM/DTM-ARC-FUT-110/DTM-ARC-FUT-110_web.glb",
+  "plan_svg": "library/furniture/DTM/DTM-ARC-FUT-110/DTM-ARC-FUT-110_plan.svg",
+  "ifc": "library/furniture/DTM/DTM-ARC-FUT-110/DTM-ARC-FUT-110.ifc",
+  "thumb": "library/furniture/DTM/DTM-ARC-FUT-110/DTM-ARC-FUT-110_thumb.png",
+  "textures": "library/furniture/DTM/DTM-ARC-FUT-110/textures/"
+ },
+ "build_log": [
+  "   0.3s geometry ok dims=[1.1, 0.453, 1.602] faces=2754 slots=['shell', 'metal', 'glass', 'light']",
+  "   0.3s seat height None",
+  "   1.0s blend + full glb ok, textures=12",
+  "   4.0s plan svg ok",
+  "   4.5s ifc ok",
+  " 368.8s thumbnail ok",
+  " 369.0s web glb 0.33 MB, tex 1024px q82, tris 4236, draco=False"
+ ]
+}

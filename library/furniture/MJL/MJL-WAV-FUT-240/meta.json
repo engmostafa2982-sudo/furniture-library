@@ -1,0 +1,55 @@
+{
+ "code": "MJL-WAV-FUT-240",
+ "dims_m": [
+  2.4,
+  0.8,
+  0.6797
+ ],
+ "seat_height_m": 0.26,
+ "slots": [
+  "fabric",
+  "shell",
+  "light"
+ ],
+ "full_tris": 47608,
+ "web_tris": 47608,
+ "web_bytes": 725688,
+ "web_tex_px": 1024,
+ "web_draco": true,
+ "textures": [
+  "MJL-WAV-FUT-240_GlassOpal001_Color_2k.jpg",
+  "MJL-WAV-FUT-240_GlassOpal001_NormalGL_2k.jpg",
+  "MJL-WAV-FUT-240_GlassOpal001_Roughness_2k.jpg",
+  "MJL-WAV-FUT-240_GlossWhite001_Color_2k.jpg",
+  "MJL-WAV-FUT-240_GlossWhite001_NormalGL_2k.jpg",
+  "MJL-WAV-FUT-240_GlossWhite001_Roughness_2k.jpg",
+  "MJL-WAV-FUT-240_Leather029White_Color_2k.jpg",
+  "MJL-WAV-FUT-240_Leather029White_NormalGL_2k.jpg",
+  "MJL-WAV-FUT-240_Leather029White_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/fut_b55.py, majlis_floor_wave)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/MJL/MJL-WAV-FUT-240/MJL-WAV-FUT-240.blend",
+  "glb": "library/furniture/MJL/MJL-WAV-FUT-240/MJL-WAV-FUT-240.glb",
+  "web_glb": "library/furniture/MJL/MJL-WAV-FUT-240/MJL-WAV-FUT-240_web.glb",
+  "plan_svg": "library/furniture/MJL/MJL-WAV-FUT-240/MJL-WAV-FUT-240_plan.svg",
+  "ifc": "library/furniture/MJL/MJL-WAV-FUT-240/MJL-WAV-FUT-240.ifc",
+  "thumb": "library/furniture/MJL/MJL-WAV-FUT-240/MJL-WAV-FUT-240_thumb.png",
+  "textures": "library/furniture/MJL/MJL-WAV-FUT-240/textures/"
+ },
+ "build_log": [
+  "   0.4s geometry ok dims=[2.4, 0.8, 0.6797] faces=25012 slots=['fabric', 'shell', 'light']",
+  "   0.4s seat height 0.26",
+  "   3.2s blend + full glb ok, textures=9",
+  "  34.4s plan svg ok",
+  "  35.3s ifc ok",
+  " 484.6s thumbnail ok",
+  " 492.9s web glb 0.73 MB, tex 1024px q80, tris 47608, draco=True"
+ ]
+}

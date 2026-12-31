@@ -39,11 +39,10 @@ def sofa_blob_modular(W=2.80, D=1.05, H=0.70, seat_h=0.40, seed=3):
     zb = 0.08
     pl = _blob(W, D - 0.04, seed=seed)
     P["fabric"].append(_ext("seat", pl, zb, seat_h, 0.06))
-    back = _blob(W * 0.62, 0.24, amp=0.05, seed=seed + 1)
-    back = affinity.translate(back, -W * 0.12, D / 2 - 0.14)
-    P["fabric"].append(_ext("back", back, seat_h - 0.003, H, 0.07))
-    arm = affinity.translate(_blob(0.26, D * 0.55, amp=0.05, seed=seed + 2), W / 2 - 0.22, 0.02)
-    P["fabric"].append(_ext("arm", arm, seat_h - 0.003, seat_h + 0.16, 0.07))
+    back = affinity.translate(_rrect(W * 0.62, 0.24, 0.11), -W * 0.12, D / 2 - 0.20)
+    P["fabric"].append(_ext("back", back, seat_h - 0.04, H, 0.05))
+    arm = affinity.translate(_rrect(0.26, D * 0.55, 0.12), W / 2 - 0.30, 0.02)
+    P["fabric"].append(_ext("arm", arm, seat_h - 0.04, seat_h + 0.16, 0.05))
     P["base"].append(_ext("plinth", pl.buffer(-0.14), 0.0, zb + 0.002, 0.003))
     P["light"].append(_ext("led", pl.buffer(-0.15).difference(pl.buffer(-0.19)), 0.0, 0.004, 0.0))
     return P
@@ -264,17 +263,17 @@ def nightstand_perforated_cube(W=0.45, D=0.40, H=0.48):
 def entrance_console_fin_mirror(W=1.20, D=0.36, H=1.90):
     """Entrance unit: a floating gloss console drawer on the wall with a tall pill mirror rising
     behind it and three gloss fins standing at one side as a key and coat rail; underside at z = 0."""
-    P = {"shell": [], "glass": [], "metal": []}
+    P = {"shell": [], "glass": []}
     P["shell"].append(_ext("cons", _rrect(W, D, 0.05), 0.0, 0.16, 0.01))
     mw = W * 0.45
     pill = affinity.translate(affinity.rotate(_pill(H - 0.20, mw), 90, origin=(0, 0)), -W * 0.15, 0.18 + (H - 0.20) / 2)
     P["glass"].append(pc.extrude("mirror", pill, 0.008, "XZ", D / 2 - 0.01))
     P["shell"].append(pc.extrude("mback", pill.buffer(0.01), 0.012, "XZ", D / 2 - 0.002, 0.004))
+    xr = W / 2 - 0.17
+    P["shell"].append(pc.box("rail", (0.30, 0.012, 0.30), (xr, D / 2 + 0.004, 1.40), 0.004))
     for k in range(3):
-        x = W / 2 - 0.08 - k * 0.09
-        f = _rrect(0.03, 0.22, 0.015, 0, 0.0)
-        o = pc.extrude(f"fin{k}", affinity.rotate(f, 90, origin=(0, 0)), 0.03, "XZ", 0, 0.004)
-        _move([o], (x, D / 2 - 0.11, 1.40)); P["shell"].append(o)
+        x = xr - 0.09 + k * 0.09
+        P["shell"].append(pc.box(f"fin{k}", (0.022, 0.12, 0.22), (x, D / 2 - 0.0605, 1.40), 0.006))
     return P
 
 
@@ -317,10 +316,14 @@ def floor_lamp_arch_led(W=0.60, H=1.70):
     t = 0.05
     arch = sbox(-W / 2, 0.02, W / 2, H - W / 2).union(Point(0, H - W / 2).buffer(W / 2, quad_segs=48))
     inner = sbox(-W / 2 + t, 0.0, W / 2 - t, H - W / 2).union(Point(0, H - W / 2).buffer(W / 2 - t, quad_segs=48))
-    P["shell"].append(pc.extrude("arch", _soft(arch.difference(inner), 0.008), 0.05, "XZ", 0.0, 0.008))
-    P["glass"].append(pc.extrude("led", inner.buffer(0.004).difference(inner.buffer(-0.002)).intersection(sbox(-W, 0.10, W, H)), 0.012, "XZ", 0.0))
-    for s in (-1, 1):
-        P["metal"].append(pc.box(f"ft{s}", (t + 0.02, 0.16, 0.02), (s * (W / 2 - t / 2), 0, 0.01), 0.004))
+    band = arch.difference(inner)
+    a = pc.extrude("arch", _soft(band, 0.008), 0.05, "XZ", -0.025, 0.004)
+    mid = inner.buffer(t / 2 + 0.008).difference(inner.buffer(t / 2 - 0.008)).intersection(sbox(-W, 0.10, W, H))
+    _cut(a, pc.extrude("chan", mid.buffer(0.003), 0.02, "XZ", -0.03, 0.0))
+    P["shell"].append(a)
+    P["glass"].append(pc.extrude("led", mid, 0.004, "XZ", -0.0215))
+    P["glass"].append(pc.extrude("led2", inner.buffer(0.004).difference(inner.buffer(-0.002)).intersection(sbox(-W, 0.10, W, H)), 0.012, "XZ", -0.006))
+    P["metal"].append(pc.box("plate", (W + 0.06, 0.26, 0.02), (0, 0, 0.01), 0.004))
     return P
 
 

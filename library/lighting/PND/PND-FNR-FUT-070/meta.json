@@ -1,0 +1,55 @@
+{
+ "code": "PND-FNR-FUT-070",
+ "dims_m": [
+  0.665,
+  0.665,
+  0.92
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "glass",
+  "shell",
+  "metal"
+ ],
+ "full_tris": 8432,
+ "web_tris": 8432,
+ "web_bytes": 440264,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "PND-FNR-FUT-070_ChromePolished001_Color_2k.jpg",
+  "PND-FNR-FUT-070_ChromePolished001_NormalGL_2k.jpg",
+  "PND-FNR-FUT-070_ChromePolished001_Roughness_2k.jpg",
+  "PND-FNR-FUT-070_GlassOpal001_Color_2k.jpg",
+  "PND-FNR-FUT-070_GlassOpal001_NormalGL_2k.jpg",
+  "PND-FNR-FUT-070_GlassOpal001_Roughness_2k.jpg",
+  "PND-FNR-FUT-070_GlossWhite001_Color_2k.jpg",
+  "PND-FNR-FUT-070_GlossWhite001_NormalGL_2k.jpg",
+  "PND-FNR-FUT-070_GlossWhite001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/fut_b55.py, pendant_fin_ring)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/lighting/PND/PND-FNR-FUT-070/PND-FNR-FUT-070.blend",
+  "glb": "library/lighting/PND/PND-FNR-FUT-070/PND-FNR-FUT-070.glb",
+  "web_glb": "library/lighting/PND/PND-FNR-FUT-070/PND-FNR-FUT-070_web.glb",
+  "plan_svg": "library/lighting/PND/PND-FNR-FUT-070/PND-FNR-FUT-070_plan.svg",
+  "ifc": "library/lighting/PND/PND-FNR-FUT-070/PND-FNR-FUT-070.ifc",
+  "thumb": "library/lighting/PND/PND-FNR-FUT-070/PND-FNR-FUT-070_thumb.png",
+  "textures": "library/lighting/PND/PND-FNR-FUT-070/textures/"
+ },
+ "build_log": [
+  "   0.4s geometry ok dims=[0.665, 0.665, 0.92] faces=4144 slots=['glass', 'shell', 'metal']",
+  "   0.4s seat height None",
+  "   1.0s blend + full glb ok, textures=9",
+  "  14.0s plan svg ok",
+  "  14.6s ifc ok",
+  " 371.9s thumbnail ok",
+  " 372.2s web glb 0.44 MB, tex 1024px q82, tris 8432, draco=False"
+ ]
+}

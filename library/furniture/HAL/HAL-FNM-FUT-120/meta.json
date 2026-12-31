@@ -1,0 +1,51 @@
+{
+ "code": "HAL-FNM-FUT-120",
+ "dims_m": [
+  1.2,
+  0.37,
+  1.89
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "shell",
+  "glass"
+ ],
+ "full_tris": 2796,
+ "web_tris": 2796,
+ "web_bytes": 194464,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "HAL-FNM-FUT-120_GlossWhite001_Color_2k.jpg",
+  "HAL-FNM-FUT-120_GlossWhite001_NormalGL_2k.jpg",
+  "HAL-FNM-FUT-120_GlossWhite001_Roughness_2k.jpg",
+  "HAL-FNM-FUT-120_Mirror001_Color_2k.jpg",
+  "HAL-FNM-FUT-120_Mirror001_NormalGL_2k.jpg",
+  "HAL-FNM-FUT-120_Mirror001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/fut_b55.py, entrance_console_fin_mirror)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/HAL/HAL-FNM-FUT-120/HAL-FNM-FUT-120.blend",
+  "glb": "library/furniture/HAL/HAL-FNM-FUT-120/HAL-FNM-FUT-120.glb",
+  "web_glb": "library/furniture/HAL/HAL-FNM-FUT-120/HAL-FNM-FUT-120_web.glb",
+  "plan_svg": "library/furniture/HAL/HAL-FNM-FUT-120/HAL-FNM-FUT-120_plan.svg",
+  "ifc": "library/furniture/HAL/HAL-FNM-FUT-120/HAL-FNM-FUT-120.ifc",
+  "thumb": "library/furniture/HAL/HAL-FNM-FUT-120/HAL-FNM-FUT-120_thumb.png",
+  "textures": "library/furniture/HAL/HAL-FNM-FUT-120/textures/"
+ },
+ "build_log": [
+  "   0.1s geometry ok dims=[1.2, 0.37, 1.89] faces=1738 slots=['shell', 'glass']",
+  "   0.1s seat height None",
+  "   0.4s blend + full glb ok, textures=6",
+  "   1.5s plan svg ok",
+  "   1.7s ifc ok",
+  " 295.8s thumbnail ok",
+  " 295.9s web glb 0.19 MB, tex 1024px q82, tris 2796, draco=False"
+ ]
+}

@@ -1,0 +1,56 @@
+{
+ "code": "FLP-ARL-FUT-170",
+ "dims_m": [
+  0.66,
+  0.26,
+  1.7
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "shell",
+  "glass",
+  "metal"
+ ],
+ "full_tris": 8832,
+ "web_tris": 8832,
+ "web_bytes": 534424,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "FLP-ARL-FUT-170_ChromePolished001_Color_2k.jpg",
+  "FLP-ARL-FUT-170_ChromePolished001_NormalGL_2k.jpg",
+  "FLP-ARL-FUT-170_ChromePolished001_Roughness_2k.jpg",
+  "FLP-ARL-FUT-170_GlassOpal001_Color_2k.jpg",
+  "FLP-ARL-FUT-170_GlassOpal001_NormalGL_2k.jpg",
+  "FLP-ARL-FUT-170_GlassOpal001_Roughness_2k.jpg",
+  "FLP-ARL-FUT-170_GlossWhite001_Color_2k.jpg",
+  "FLP-ARL-FUT-170_GlossWhite001_NormalGL_2k.jpg",
+  "FLP-ARL-FUT-170_GlossWhite001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/fut_b55.py, floor_lamp_arch_led)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/lighting/FLP/FLP-ARL-FUT-170/FLP-ARL-FUT-170.blend",
+  "glb": "library/lighting/FLP/FLP-ARL-FUT-170/FLP-ARL-FUT-170.glb",
+  "web_glb": "library/lighting/FLP/FLP-ARL-FUT-170/FLP-ARL-FUT-170_web.glb",
+  "plan_svg": "library/lighting/FLP/FLP-ARL-FUT-170/FLP-ARL-FUT-170_plan.svg",
+  "ifc": "library/lighting/FLP/FLP-ARL-FUT-170/FLP-ARL-FUT-170.ifc",
+  "thumb": "library/lighting/FLP/FLP-ARL-FUT-170/FLP-ARL-FUT-170_thumb.png",
+  "textures": "library/lighting/FLP/FLP-ARL-FUT-170/textures/"
+ },
+ "build_log": [
+  "cleanup: 2 degenerate faces dissolved",
+  "   0.4s geometry ok dims=[0.66, 0.26, 1.7] faces=6159 slots=['shell', 'glass', 'metal']",
+  "   0.4s seat height None",
+  "   1.0s blend + full glb ok, textures=9",
+  "   5.0s plan svg ok",
+  "   5.5s ifc ok",
+  " 565.5s thumbnail ok",
+  " 566.0s web glb 0.53 MB, tex 1024px q82, tris 8832, draco=False"
+ ]
+}

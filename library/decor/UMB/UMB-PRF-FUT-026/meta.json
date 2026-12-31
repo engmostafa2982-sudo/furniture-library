@@ -1,0 +1,52 @@
+{
+ "code": "UMB-PRF-FUT-026",
+ "dims_m": [
+  0.272,
+  0.272,
+  0.56
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "shell",
+  "metal"
+ ],
+ "full_tris": 3344,
+ "web_tris": 3344,
+ "web_bytes": 275096,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "UMB-PRF-FUT-026_ChromePolished001_Color_2k.jpg",
+  "UMB-PRF-FUT-026_ChromePolished001_NormalGL_2k.jpg",
+  "UMB-PRF-FUT-026_ChromePolished001_Roughness_2k.jpg",
+  "UMB-PRF-FUT-026_GlossWhite001_Color_2k.jpg",
+  "UMB-PRF-FUT-026_GlossWhite001_NormalGL_2k.jpg",
+  "UMB-PRF-FUT-026_GlossWhite001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/fut_b55.py, umbrella_stand_perforated)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/decor/UMB/UMB-PRF-FUT-026/UMB-PRF-FUT-026.blend",
+  "glb": "library/decor/UMB/UMB-PRF-FUT-026/UMB-PRF-FUT-026.glb",
+  "web_glb": "library/decor/UMB/UMB-PRF-FUT-026/UMB-PRF-FUT-026_web.glb",
+  "plan_svg": "library/decor/UMB/UMB-PRF-FUT-026/UMB-PRF-FUT-026_plan.svg",
+  "ifc": "library/decor/UMB/UMB-PRF-FUT-026/UMB-PRF-FUT-026.ifc",
+  "thumb": "library/decor/UMB/UMB-PRF-FUT-026/UMB-PRF-FUT-026_thumb.png",
+  "textures": "library/decor/UMB/UMB-PRF-FUT-026/textures/"
+ },
+ "build_log": [
+  "cleanup: 2 degenerate faces dissolved",
+  "   2.2s geometry ok dims=[0.272, 0.272, 0.56] faces=1264 slots=['shell', 'metal']",
+  "   2.2s seat height None",
+  "   2.5s blend + full glb ok, textures=6",
+  "   4.2s plan svg ok",
+  "   4.4s ifc ok",
+  " 405.8s thumbnail ok",
+  " 406.2s web glb 0.28 MB, tex 1024px q82, tris 3344, draco=False"
+ ]
+}

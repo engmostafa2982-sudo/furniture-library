@@ -1,0 +1,48 @@
+{
+ "code": "DTB-BLB-FUT-200",
+ "dims_m": [
+  2.0,
+  1.05,
+  0.75
+ ],
+ "seat_height_m": 0.75,
+ "slots": [
+  "top",
+  "base"
+ ],
+ "full_tris": 5372,
+ "web_tris": 5372,
+ "web_bytes": 230448,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "DTB-BLB-FUT-200_GlossWhite001_Color_2k.jpg",
+  "DTB-BLB-FUT-200_GlossWhite001_NormalGL_2k.jpg",
+  "DTB-BLB-FUT-200_GlossWhite001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/fut_b55.py, dining_blob_top)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/DTB/DTB-BLB-FUT-200/DTB-BLB-FUT-200.blend",
+  "glb": "library/furniture/DTB/DTB-BLB-FUT-200/DTB-BLB-FUT-200.glb",
+  "web_glb": "library/furniture/DTB/DTB-BLB-FUT-200/DTB-BLB-FUT-200_web.glb",
+  "plan_svg": "library/furniture/DTB/DTB-BLB-FUT-200/DTB-BLB-FUT-200_plan.svg",
+  "ifc": "library/furniture/DTB/DTB-BLB-FUT-200/DTB-BLB-FUT-200.ifc",
+  "thumb": "library/furniture/DTB/DTB-BLB-FUT-200/DTB-BLB-FUT-200_thumb.png",
+  "textures": "library/furniture/DTB/DTB-BLB-FUT-200/textures/"
+ },
+ "build_log": [
+  "   0.5s geometry ok dims=[2.0, 1.05, 0.75] faces=2908 slots=['top', 'base']",
+  "   0.6s seat height 0.75",
+  "   1.5s blend + full glb ok, textures=3",
+  "   9.5s plan svg ok",
+  "  10.2s ifc ok",
+  " 444.4s thumbnail ok",
+  " 444.7s web glb 0.23 MB, tex 1024px q82, tris 5372, draco=False"
+ ]
+}

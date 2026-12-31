@@ -1,0 +1,56 @@
+{
+ "code": "TLP-PFD-FUT-038",
+ "dims_m": [
+  0.3,
+  0.3,
+  0.38
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "shell",
+  "glass",
+  "metal"
+ ],
+ "full_tris": 11760,
+ "web_tris": 11760,
+ "web_bytes": 564864,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "TLP-PFD-FUT-038_ChromePolished001_Color_2k.jpg",
+  "TLP-PFD-FUT-038_ChromePolished001_NormalGL_2k.jpg",
+  "TLP-PFD-FUT-038_ChromePolished001_Roughness_2k.jpg",
+  "TLP-PFD-FUT-038_GlassOpal001_Color_2k.jpg",
+  "TLP-PFD-FUT-038_GlassOpal001_NormalGL_2k.jpg",
+  "TLP-PFD-FUT-038_GlassOpal001_Roughness_2k.jpg",
+  "TLP-PFD-FUT-038_GlossWhite001_Color_2k.jpg",
+  "TLP-PFD-FUT-038_GlossWhite001_NormalGL_2k.jpg",
+  "TLP-PFD-FUT-038_GlossWhite001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/fut_b55.py, table_lamp_perforated_dome)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/lighting/TLP/TLP-PFD-FUT-038/TLP-PFD-FUT-038.blend",
+  "glb": "library/lighting/TLP/TLP-PFD-FUT-038/TLP-PFD-FUT-038.glb",
+  "web_glb": "library/lighting/TLP/TLP-PFD-FUT-038/TLP-PFD-FUT-038_web.glb",
+  "plan_svg": "library/lighting/TLP/TLP-PFD-FUT-038/TLP-PFD-FUT-038_plan.svg",
+  "ifc": "library/lighting/TLP/TLP-PFD-FUT-038/TLP-PFD-FUT-038.ifc",
+  "thumb": "library/lighting/TLP/TLP-PFD-FUT-038/TLP-PFD-FUT-038_thumb.png",
+  "textures": "library/lighting/TLP/TLP-PFD-FUT-038/textures/"
+ },
+ "build_log": [
+  "cleanup: 5 degenerate faces dissolved",
+  "  15.1s geometry ok dims=[0.3, 0.3, 0.38] faces=4644 slots=['shell', 'glass', 'metal']",
+  "  15.1s seat height None",
+  "  15.6s blend + full glb ok, textures=9",
+  "  26.4s plan svg ok",
+  "  26.8s ifc ok",
+  " 427.0s thumbnail ok",
+  " 427.2s web glb 0.56 MB, tex 1024px q82, tris 11760, draco=False"
+ ]
+}

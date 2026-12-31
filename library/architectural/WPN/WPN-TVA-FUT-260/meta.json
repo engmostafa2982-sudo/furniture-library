@@ -1,0 +1,51 @@
+{
+ "code": "WPN-TVA-FUT-260",
+ "dims_m": [
+  2.6,
+  0.4,
+  2.45
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "shell",
+  "light"
+ ],
+ "full_tris": 1602,
+ "web_tris": 1602,
+ "web_bytes": 140712,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "WPN-TVA-FUT-260_GlassOpal001_Color_2k.jpg",
+  "WPN-TVA-FUT-260_GlassOpal001_NormalGL_2k.jpg",
+  "WPN-TVA-FUT-260_GlassOpal001_Roughness_2k.jpg",
+  "WPN-TVA-FUT-260_GlossWhite001_Color_2k.jpg",
+  "WPN-TVA-FUT-260_GlossWhite001_NormalGL_2k.jpg",
+  "WPN-TVA-FUT-260_GlossWhite001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/fut_b55.py, tv_wall_arch_panel)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/architectural/WPN/WPN-TVA-FUT-260/WPN-TVA-FUT-260.blend",
+  "glb": "library/architectural/WPN/WPN-TVA-FUT-260/WPN-TVA-FUT-260.glb",
+  "web_glb": "library/architectural/WPN/WPN-TVA-FUT-260/WPN-TVA-FUT-260_web.glb",
+  "plan_svg": "library/architectural/WPN/WPN-TVA-FUT-260/WPN-TVA-FUT-260_plan.svg",
+  "ifc": "library/architectural/WPN/WPN-TVA-FUT-260/WPN-TVA-FUT-260.ifc",
+  "thumb": "library/architectural/WPN/WPN-TVA-FUT-260/WPN-TVA-FUT-260_thumb.png",
+  "textures": "library/architectural/WPN/WPN-TVA-FUT-260/textures/"
+ },
+ "build_log": [
+  "   0.4s geometry ok dims=[2.6, 0.4, 2.45] faces=1043 slots=['shell', 'light']",
+  "   0.4s seat height None",
+  "   1.1s blend + full glb ok, textures=6",
+  "   2.7s plan svg ok",
+  "   3.1s ifc ok",
+  " 443.9s thumbnail ok",
+  " 444.0s web glb 0.14 MB, tex 1024px q82, tris 1602, draco=False"
+ ]
+}

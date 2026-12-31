@@ -1,0 +1,51 @@
+{
+ "code": "ARM-FIN-FUT-074",
+ "dims_m": [
+  0.74,
+  0.8266,
+  0.7688
+ ],
+ "seat_height_m": 0.38,
+ "slots": [
+  "shell",
+  "fabric"
+ ],
+ "full_tris": 25488,
+ "web_tris": 25488,
+ "web_bytes": 705972,
+ "web_tex_px": 1024,
+ "web_draco": true,
+ "textures": [
+  "ARM-FIN-FUT-074_GlossWhite001_Color_2k.jpg",
+  "ARM-FIN-FUT-074_GlossWhite001_NormalGL_2k.jpg",
+  "ARM-FIN-FUT-074_GlossWhite001_Roughness_2k.jpg",
+  "ARM-FIN-FUT-074_Leather029White_Color_2k.jpg",
+  "ARM-FIN-FUT-074_Leather029White_NormalGL_2k.jpg",
+  "ARM-FIN-FUT-074_Leather029White_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/fut_b55.py, chair_fin_lounge)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/ARM/ARM-FIN-FUT-074/ARM-FIN-FUT-074.blend",
+  "glb": "library/furniture/ARM/ARM-FIN-FUT-074/ARM-FIN-FUT-074.glb",
+  "web_glb": "library/furniture/ARM/ARM-FIN-FUT-074/ARM-FIN-FUT-074_web.glb",
+  "plan_svg": "library/furniture/ARM/ARM-FIN-FUT-074/ARM-FIN-FUT-074_plan.svg",
+  "ifc": "library/furniture/ARM/ARM-FIN-FUT-074/ARM-FIN-FUT-074.ifc",
+  "thumb": "library/furniture/ARM/ARM-FIN-FUT-074/ARM-FIN-FUT-074_thumb.png",
+  "textures": "library/furniture/ARM/ARM-FIN-FUT-074/textures/"
+ },
+ "build_log": [
+  "   0.3s geometry ok dims=[0.74, 0.8266, 0.7688] faces=14337 slots=['shell', 'fabric']",
+  "   0.3s seat height 0.38",
+  "   1.5s blend + full glb ok, textures=6",
+  "  21.5s plan svg ok",
+  "  22.6s ifc ok",
+  " 638.6s thumbnail ok",
+  " 645.2s web glb 0.71 MB, tex 1024px q80, tris 25488, draco=True"
+ ]
+}

@@ -1,0 +1,47 @@
+{
+ "code": "VAS-BLP-FUT-036",
+ "dims_m": [
+  0.36,
+  0.2084,
+  0.36
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "ceramic"
+ ],
+ "full_tris": 5888,
+ "web_tris": 5888,
+ "web_bytes": 241680,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "VAS-BLP-FUT-036_Porcelain001_Color_2k.jpg",
+  "VAS-BLP-FUT-036_Porcelain001_NormalGL_2k.jpg",
+  "VAS-BLP-FUT-036_Porcelain001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/fut_b55.py, vase_blob_pair)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/decor/VAS/VAS-BLP-FUT-036/VAS-BLP-FUT-036.blend",
+  "glb": "library/decor/VAS/VAS-BLP-FUT-036/VAS-BLP-FUT-036.glb",
+  "web_glb": "library/decor/VAS/VAS-BLP-FUT-036/VAS-BLP-FUT-036_web.glb",
+  "plan_svg": "library/decor/VAS/VAS-BLP-FUT-036/VAS-BLP-FUT-036_plan.svg",
+  "ifc": "library/decor/VAS/VAS-BLP-FUT-036/VAS-BLP-FUT-036.ifc",
+  "thumb": "library/decor/VAS/VAS-BLP-FUT-036/VAS-BLP-FUT-036_thumb.png",
+  "textures": "library/decor/VAS/VAS-BLP-FUT-036/textures/"
+ },
+ "build_log": [
+  "   0.1s geometry ok dims=[0.36, 0.2084, 0.36] faces=3072 slots=['ceramic']",
+  "   0.1s seat height None",
+  "   0.9s blend + full glb ok, textures=3",
+  "   8.1s plan svg ok",
+  "   9.0s ifc ok",
+  " 472.7s thumbnail ok",
+  " 475.4s web glb 0.24 MB, tex 1024px q82, tris 5888, draco=False"
+ ]
+}

@@ -1,0 +1,56 @@
+{
+ "code": "SOF-BLB-FUT-220",
+ "dims_m": [
+  2.2,
+  0.94,
+  0.7
+ ],
+ "seat_height_m": 0.4,
+ "slots": [
+  "fabric",
+  "base",
+  "light"
+ ],
+ "full_tris": 3120,
+ "web_tris": 3120,
+ "web_bytes": 328056,
+ "web_tex_px": 512,
+ "web_draco": false,
+ "textures": [
+  "SOF-BLB-FUT-220_Boucle001Grey_Color_2k.jpg",
+  "SOF-BLB-FUT-220_Boucle001Grey_NormalGL_2k.jpg",
+  "SOF-BLB-FUT-220_Boucle001Grey_Roughness_2k.jpg",
+  "SOF-BLB-FUT-220_GlassOpal001_Color_2k.jpg",
+  "SOF-BLB-FUT-220_GlassOpal001_NormalGL_2k.jpg",
+  "SOF-BLB-FUT-220_GlassOpal001_Roughness_2k.jpg",
+  "SOF-BLB-FUT-220_Metal046A_Color_2k.jpg",
+  "SOF-BLB-FUT-220_Metal046A_Metalness_2k.jpg",
+  "SOF-BLB-FUT-220_Metal046A_NormalGL_2k.jpg",
+  "SOF-BLB-FUT-220_Metal046A_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/fut_b55.py, sofa_blob_modular)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/SOF/SOF-BLB-FUT-220/SOF-BLB-FUT-220.blend",
+  "glb": "library/furniture/SOF/SOF-BLB-FUT-220/SOF-BLB-FUT-220.glb",
+  "web_glb": "library/furniture/SOF/SOF-BLB-FUT-220/SOF-BLB-FUT-220_web.glb",
+  "plan_svg": "library/furniture/SOF/SOF-BLB-FUT-220/SOF-BLB-FUT-220_plan.svg",
+  "ifc": "library/furniture/SOF/SOF-BLB-FUT-220/SOF-BLB-FUT-220.ifc",
+  "thumb": "library/furniture/SOF/SOF-BLB-FUT-220/SOF-BLB-FUT-220_thumb.png",
+  "textures": "library/furniture/SOF/SOF-BLB-FUT-220/textures/"
+ },
+ "build_log": [
+  "   0.7s geometry ok dims=[2.2, 0.94, 0.7] faces=2040 slots=['fabric', 'base', 'light']",
+  "   0.7s seat height 0.4",
+  "   4.1s blend + full glb ok, textures=10",
+  "  12.3s plan svg ok",
+  "  14.1s ifc ok",
+  " 622.0s thumbnail ok",
+  " 626.1s web glb 0.33 MB, tex 512px q75, tris 3120, draco=False"
+ ]
+}
