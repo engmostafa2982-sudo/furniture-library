@@ -1,0 +1,56 @@
+{
+ "code": "CAB-CPG-FUT-100",
+ "dims_m": [
+  1.0,
+  0.456,
+  1.4
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "shell",
+  "glass",
+  "door",
+  "light"
+ ],
+ "full_tris": 1920,
+ "web_tris": 1920,
+ "web_bytes": 162968,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "CAB-CPG-FUT-100_GlassClear001_Color_2k.jpg",
+  "CAB-CPG-FUT-100_GlassClear001_NormalGL_2k.jpg",
+  "CAB-CPG-FUT-100_GlassClear001_Roughness_2k.jpg",
+  "CAB-CPG-FUT-100_GlassOpal001_Color_2k.jpg",
+  "CAB-CPG-FUT-100_GlassOpal001_NormalGL_2k.jpg",
+  "CAB-CPG-FUT-100_GlassOpal001_Roughness_2k.jpg",
+  "CAB-CPG-FUT-100_GlossWhite001_Color_2k.jpg",
+  "CAB-CPG-FUT-100_GlossWhite001_NormalGL_2k.jpg",
+  "CAB-CPG-FUT-100_GlossWhite001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/fut_b57.py, bar_cabinet_capsule_glass)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/CAB/CAB-CPG-FUT-100/CAB-CPG-FUT-100.blend",
+  "glb": "library/furniture/CAB/CAB-CPG-FUT-100/CAB-CPG-FUT-100.glb",
+  "web_glb": "library/furniture/CAB/CAB-CPG-FUT-100/CAB-CPG-FUT-100_web.glb",
+  "plan_svg": "library/furniture/CAB/CAB-CPG-FUT-100/CAB-CPG-FUT-100_plan.svg",
+  "ifc": "library/furniture/CAB/CAB-CPG-FUT-100/CAB-CPG-FUT-100.ifc",
+  "thumb": "library/furniture/CAB/CAB-CPG-FUT-100/CAB-CPG-FUT-100_thumb.png",
+  "textures": "library/furniture/CAB/CAB-CPG-FUT-100/textures/"
+ },
+ "build_log": [
+  "   0.3s geometry ok dims=[1.0, 0.456, 1.4] faces=1224 slots=['shell', 'glass', 'door', 'light']",
+  "   0.3s seat height None",
+  "   1.0s blend + full glb ok, textures=9",
+  "   3.7s plan svg ok",
+  "   4.1s ifc ok",
+  " 521.8s thumbnail ok",
+  " 522.1s web glb 0.16 MB, tex 1024px q82, tris 1920, draco=False"
+ ]
+}

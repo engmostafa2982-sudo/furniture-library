@@ -1,0 +1,51 @@
+{
+ "code": "DCH-WSH-FUT-050",
+ "dims_m": [
+  0.4826,
+  0.5209,
+  0.795
+ ],
+ "seat_height_m": 0.46,
+ "slots": [
+  "metal",
+  "fabric"
+ ],
+ "full_tris": 2664,
+ "web_tris": 2664,
+ "web_bytes": 754796,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "DCH-WSH-FUT-050_ChromePolished001_Color_2k.jpg",
+  "DCH-WSH-FUT-050_ChromePolished001_NormalGL_2k.jpg",
+  "DCH-WSH-FUT-050_ChromePolished001_Roughness_2k.jpg",
+  "DCH-WSH-FUT-050_Leather029White_Color_2k.jpg",
+  "DCH-WSH-FUT-050_Leather029White_NormalGL_2k.jpg",
+  "DCH-WSH-FUT-050_Leather029White_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/fut_b57.py, dining_chair_wire_shell)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/DCH/DCH-WSH-FUT-050/DCH-WSH-FUT-050.blend",
+  "glb": "library/furniture/DCH/DCH-WSH-FUT-050/DCH-WSH-FUT-050.glb",
+  "web_glb": "library/furniture/DCH/DCH-WSH-FUT-050/DCH-WSH-FUT-050_web.glb",
+  "plan_svg": "library/furniture/DCH/DCH-WSH-FUT-050/DCH-WSH-FUT-050_plan.svg",
+  "ifc": "library/furniture/DCH/DCH-WSH-FUT-050/DCH-WSH-FUT-050.ifc",
+  "thumb": "library/furniture/DCH/DCH-WSH-FUT-050/DCH-WSH-FUT-050_thumb.png",
+  "textures": "library/furniture/DCH/DCH-WSH-FUT-050/textures/"
+ },
+ "build_log": [
+  "   0.3s geometry ok dims=[0.4826, 0.5209, 0.795] faces=1282 slots=['metal', 'fabric']",
+  "   0.3s seat height 0.46",
+  "   3.3s blend + full glb ok, textures=6",
+  "  10.3s plan svg ok",
+  "  10.9s ifc ok",
+  " 344.1s thumbnail ok",
+  " 347.1s web glb 0.75 MB, tex 1024px q82, tris 2664, draco=False"
+ ]
+}

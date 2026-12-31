@@ -1,0 +1,61 @@
+{
+ "code": "WRD-VDN-FUT-200",
+ "dims_m": [
+  2.0,
+  0.605,
+  2.3
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "shell",
+  "door",
+  "glass",
+  "light",
+  "base"
+ ],
+ "full_tris": 904,
+ "web_tris": 904,
+ "web_bytes": 286760,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "WRD-VDN-FUT-200_GlassClear001_Color_2k.jpg",
+  "WRD-VDN-FUT-200_GlassClear001_NormalGL_2k.jpg",
+  "WRD-VDN-FUT-200_GlassClear001_Roughness_2k.jpg",
+  "WRD-VDN-FUT-200_GlassOpal001_Color_2k.jpg",
+  "WRD-VDN-FUT-200_GlassOpal001_NormalGL_2k.jpg",
+  "WRD-VDN-FUT-200_GlassOpal001_Roughness_2k.jpg",
+  "WRD-VDN-FUT-200_GlossWhite001_Color_2k.jpg",
+  "WRD-VDN-FUT-200_GlossWhite001_NormalGL_2k.jpg",
+  "WRD-VDN-FUT-200_GlossWhite001_Roughness_2k.jpg",
+  "WRD-VDN-FUT-200_Metal046A_Color_2k.jpg",
+  "WRD-VDN-FUT-200_Metal046A_Metalness_2k.jpg",
+  "WRD-VDN-FUT-200_Metal046A_NormalGL_2k.jpg",
+  "WRD-VDN-FUT-200_Metal046A_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/fut_b57.py, wardrobe_void_niche)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/WRD/WRD-VDN-FUT-200/WRD-VDN-FUT-200.blend",
+  "glb": "library/furniture/WRD/WRD-VDN-FUT-200/WRD-VDN-FUT-200.glb",
+  "web_glb": "library/furniture/WRD/WRD-VDN-FUT-200/WRD-VDN-FUT-200_web.glb",
+  "plan_svg": "library/furniture/WRD/WRD-VDN-FUT-200/WRD-VDN-FUT-200_plan.svg",
+  "ifc": "library/furniture/WRD/WRD-VDN-FUT-200/WRD-VDN-FUT-200.ifc",
+  "thumb": "library/furniture/WRD/WRD-VDN-FUT-200/WRD-VDN-FUT-200_thumb.png",
+  "textures": "library/furniture/WRD/WRD-VDN-FUT-200/textures/"
+ },
+ "build_log": [
+  "   0.5s geometry ok dims=[2.0, 0.605, 2.3] faces=595 slots=['shell', 'door', 'glass', 'light', 'base']",
+  "   0.5s seat height None",
+  "   3.1s blend + full glb ok, textures=13",
+  "   4.7s plan svg ok",
+  "   5.3s ifc ok",
+  " 552.3s thumbnail ok",
+  " 554.3s web glb 0.29 MB, tex 1024px q82, tris 904, draco=False"
+ ]
+}
