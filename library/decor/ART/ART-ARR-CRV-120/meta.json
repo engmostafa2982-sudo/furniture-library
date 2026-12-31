@@ -1,0 +1,51 @@
+{
+ "code": "ART-ARR-CRV-120",
+ "dims_m": [
+  1.2,
+  0.04,
+  1.0
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "frame",
+  "plaster"
+ ],
+ "full_tris": 2172,
+ "web_tris": 2172,
+ "web_bytes": 514696,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "ART-ARR-CRV-120_PaintBlack001_Color_2k.jpg",
+  "ART-ARR-CRV-120_PaintBlack001_NormalGL_2k.jpg",
+  "ART-ARR-CRV-120_PaintBlack001_Roughness_2k.jpg",
+  "ART-ARR-CRV-120_PaintTerracotta001_Color_2k.jpg",
+  "ART-ARR-CRV-120_PaintTerracotta001_NormalGL_2k.jpg",
+  "ART-ARR-CRV-120_PaintTerracotta001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/contemp_b44.py, art_arches_relief)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/decor/ART/ART-ARR-CRV-120/ART-ARR-CRV-120.blend",
+  "glb": "library/decor/ART/ART-ARR-CRV-120/ART-ARR-CRV-120.glb",
+  "web_glb": "library/decor/ART/ART-ARR-CRV-120/ART-ARR-CRV-120_web.glb",
+  "plan_svg": "library/decor/ART/ART-ARR-CRV-120/ART-ARR-CRV-120_plan.svg",
+  "ifc": "library/decor/ART/ART-ARR-CRV-120/ART-ARR-CRV-120.ifc",
+  "thumb": "library/decor/ART/ART-ARR-CRV-120/ART-ARR-CRV-120_thumb.png",
+  "textures": "library/decor/ART/ART-ARR-CRV-120/textures/"
+ },
+ "build_log": [
+  "   0.2s geometry ok dims=[1.2, 0.04, 1.0] faces=1354 slots=['frame', 'plaster']",
+  "   0.2s seat height None",
+  "   1.1s blend + full glb ok, textures=6",
+  "   2.7s plan svg ok",
+  "   3.2s ifc ok",
+  " 406.3s thumbnail ok",
+  " 406.4s web glb 0.51 MB, tex 1024px q82, tris 2172, draco=False"
+ ]
+}

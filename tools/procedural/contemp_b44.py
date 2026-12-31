@@ -85,12 +85,12 @@ def kids_bookcase_arch(W=0.80, D=0.30, H=1.10):
     P = {"body": [], "shelf": []}
     shp = _arch(W, H, 0.0)
     b = pc.extrude("case", shp, D, "XZ", 0.0, 0.004)
-    _cut(b, pc.extrude("hollow", _arch(W - 0.04, H - 0.04, 0.02), D, "XZ", 0.02))
+    _cut(b, pc.extrude("hollow", _arch(W - 0.04, H - 0.04, 0.02), D, "XZ", -0.02))  # open to the front (-Y), back panel on +Y
     P["body"].append(b)
     for k in range(3):
         z = 0.02 + 0.30 * (k + 1)
         if z > H - W / 2: break
-        P["shelf"].append(pc.box(f"sh{k}", (W - 0.0405, D - 0.021, 0.018), (0, 0.0095, z), 0.0))
+        P["shelf"].append(pc.box(f"sh{k}", (W - 0.0405, D - 0.021, 0.018), (0, -0.0105, z), 0.0))
         P["shelf"].append(pc.box(f"lip{k}", (W - 0.0405, 0.012, 0.05), (0, -D / 2 + 0.0055, z + 0.034), 0.002))
     return P
 
@@ -283,7 +283,6 @@ def clock_wall_oak(Dm=0.40):
     R = Dm / 2
     f = pc.cyl("face", R, 0.025, (0, 0, 0), 96, 0.006); _rot([f], "x", 90); _move([f], (0, 0.025, R)); P["wood"].append(f)
     P["metal"].append(pc.box("hh", (0.012, 0.003, R * 0.55), (0, -0.0015, R + R * 0.25), 0.0))
-    m = pc.box("mh", (0.008, 0.003, R * 0.80), (0, -0.0045, R), 0.0); _rot([m], "y", 60, about=(0, 0, R)) if False else None
     P["metal"].append(pc.box("mh", (R * 0.80, 0.003, 0.008), (R * 0.37, -0.0045, R), 0.0))
     P["metal"].append(pc.cyl("cap", 0.012, 0.008, (0, 0, 0), 24, 0.001)); _rot([P["metal"][-1]], "x", 90); _move([P["metal"][-1]], (0, -0.006, R))
     return P

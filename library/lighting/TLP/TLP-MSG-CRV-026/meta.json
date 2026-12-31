@@ -1,0 +1,51 @@
+{
+ "code": "TLP-MSG-CRV-026",
+ "dims_m": [
+  0.24,
+  0.24,
+  0.26
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "metal",
+  "glass"
+ ],
+ "full_tris": 1912,
+ "web_tris": 1912,
+ "web_bytes": 335456,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "TLP-MSG-CRV-026_GlassOpal001_Color_2k.jpg",
+  "TLP-MSG-CRV-026_GlassOpal001_NormalGL_2k.jpg",
+  "TLP-MSG-CRV-026_GlassOpal001_Roughness_2k.jpg",
+  "TLP-MSG-CRV-026_MatteBlackPVD001_Color_2k.jpg",
+  "TLP-MSG-CRV-026_MatteBlackPVD001_NormalGL_2k.jpg",
+  "TLP-MSG-CRV-026_MatteBlackPVD001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/contemp_b44.py, table_lamp_mushroom_glass)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/lighting/TLP/TLP-MSG-CRV-026/TLP-MSG-CRV-026.blend",
+  "glb": "library/lighting/TLP/TLP-MSG-CRV-026/TLP-MSG-CRV-026.glb",
+  "web_glb": "library/lighting/TLP/TLP-MSG-CRV-026/TLP-MSG-CRV-026_web.glb",
+  "plan_svg": "library/lighting/TLP/TLP-MSG-CRV-026/TLP-MSG-CRV-026_plan.svg",
+  "ifc": "library/lighting/TLP/TLP-MSG-CRV-026/TLP-MSG-CRV-026.ifc",
+  "thumb": "library/lighting/TLP/TLP-MSG-CRV-026/TLP-MSG-CRV-026_thumb.png",
+  "textures": "library/lighting/TLP/TLP-MSG-CRV-026/textures/"
+ },
+ "build_log": [
+  "   0.2s geometry ok dims=[0.24, 0.24, 0.26] faces=964 slots=['metal', 'glass']",
+  "   0.2s seat height None",
+  "   0.9s blend + full glb ok, textures=6",
+  "   4.3s plan svg ok",
+  "   5.0s ifc ok",
+  " 567.2s thumbnail ok",
+  " 567.4s web glb 0.34 MB, tex 1024px q82, tris 1912, draco=False"
+ ]
+}

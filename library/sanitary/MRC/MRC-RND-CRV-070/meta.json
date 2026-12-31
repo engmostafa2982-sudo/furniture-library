@@ -1,0 +1,51 @@
+{
+ "code": "MRC-RND-CRV-070",
+ "dims_m": [
+  0.7,
+  0.1459,
+  0.75
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "body",
+  "glass"
+ ],
+ "full_tris": 644,
+ "web_tris": 644,
+ "web_bytes": 241456,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "MRC-RND-CRV-070_Mirror001_Color_2k.jpg",
+  "MRC-RND-CRV-070_Mirror001_NormalGL_2k.jpg",
+  "MRC-RND-CRV-070_Mirror001_Roughness_2k.jpg",
+  "MRC-RND-CRV-070_Wood068Oak_Color_2k.jpg",
+  "MRC-RND-CRV-070_Wood068Oak_NormalGL_2k.jpg",
+  "MRC-RND-CRV-070_Wood068Oak_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/contemp_b44.py, mirror_cabinet_rounded)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/sanitary/MRC/MRC-RND-CRV-070/MRC-RND-CRV-070.blend",
+  "glb": "library/sanitary/MRC/MRC-RND-CRV-070/MRC-RND-CRV-070.glb",
+  "web_glb": "library/sanitary/MRC/MRC-RND-CRV-070/MRC-RND-CRV-070_web.glb",
+  "plan_svg": "library/sanitary/MRC/MRC-RND-CRV-070/MRC-RND-CRV-070_plan.svg",
+  "ifc": "library/sanitary/MRC/MRC-RND-CRV-070/MRC-RND-CRV-070.ifc",
+  "thumb": "library/sanitary/MRC/MRC-RND-CRV-070/MRC-RND-CRV-070_thumb.png",
+  "textures": "library/sanitary/MRC/MRC-RND-CRV-070/textures/"
+ },
+ "build_log": [
+  "   0.3s geometry ok dims=[0.7, 0.1459, 0.75] faces=370 slots=['body', 'glass']",
+  "   0.3s seat height None",
+  "   3.1s blend + full glb ok, textures=6",
+  "   4.6s plan svg ok",
+  "   5.5s ifc ok",
+  " 501.0s thumbnail ok",
+  " 502.3s web glb 0.24 MB, tex 1024px q82, tris 644, draco=False"
+ ]
+}

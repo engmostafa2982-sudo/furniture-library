@@ -1,0 +1,52 @@
+{
+ "code": "BEN-UPS-MON-130",
+ "dims_m": [
+  1.308,
+  0.428,
+  0.468
+ ],
+ "seat_height_m": 0.46,
+ "slots": [
+  "metal",
+  "fabric"
+ ],
+ "full_tris": 17428,
+ "web_tris": 17428,
+ "web_bytes": 791436,
+ "web_tex_px": 1024,
+ "web_draco": true,
+ "textures": [
+  "BEN-UPS-MON-130_Fabric066Fog_Color_2k.jpg",
+  "BEN-UPS-MON-130_Fabric066Fog_NormalGL_2k.jpg",
+  "BEN-UPS-MON-130_Fabric066Fog_Roughness_2k.jpg",
+  "BEN-UPS-MON-130_Metal046A_Color_2k.jpg",
+  "BEN-UPS-MON-130_Metal046A_Metalness_2k.jpg",
+  "BEN-UPS-MON-130_Metal046A_NormalGL_2k.jpg",
+  "BEN-UPS-MON-130_Metal046A_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/modern_b33.py, bench_upholstered_steel)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/BEN/BEN-UPS-MON-130/BEN-UPS-MON-130.blend",
+  "glb": "library/furniture/BEN/BEN-UPS-MON-130/BEN-UPS-MON-130.glb",
+  "web_glb": "library/furniture/BEN/BEN-UPS-MON-130/BEN-UPS-MON-130_web.glb",
+  "plan_svg": "library/furniture/BEN/BEN-UPS-MON-130/BEN-UPS-MON-130_plan.svg",
+  "ifc": "library/furniture/BEN/BEN-UPS-MON-130/BEN-UPS-MON-130.ifc",
+  "thumb": "library/furniture/BEN/BEN-UPS-MON-130/BEN-UPS-MON-130_thumb.png",
+  "textures": "library/furniture/BEN/BEN-UPS-MON-130/textures/"
+ },
+ "build_log": [
+  "   0.2s geometry ok dims=[1.308, 0.428, 0.468] faces=9054 slots=['metal', 'fabric']",
+  "   0.2s seat height 0.46",
+  "   2.0s blend + full glb ok, textures=7",
+  "  15.7s plan svg ok",
+  "  16.2s ifc ok",
+  " 699.5s thumbnail ok",
+  " 720.4s web glb 0.79 MB, tex 1024px q80, tris 17428, draco=True"
+ ]
+}

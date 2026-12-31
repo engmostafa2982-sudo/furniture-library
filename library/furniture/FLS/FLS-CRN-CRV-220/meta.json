@@ -1,0 +1,51 @@
+{
+ "code": "FLS-CRN-CRV-220",
+ "dims_m": [
+  2.212,
+  1.622,
+  0.713
+ ],
+ "seat_height_m": 0.2,
+ "slots": [
+  "fabric",
+  "cushion"
+ ],
+ "full_tris": 63728,
+ "web_tris": 24000,
+ "web_bytes": 955500,
+ "web_tex_px": 512,
+ "web_draco": false,
+ "textures": [
+  "FLS-CRN-CRV-220_Fabric066Oat_Color_2k.jpg",
+  "FLS-CRN-CRV-220_Fabric066Oat_NormalGL_2k.jpg",
+  "FLS-CRN-CRV-220_Fabric066Oat_Roughness_2k.jpg",
+  "FLS-CRN-CRV-220_Fabric066Sand_Color_2k.jpg",
+  "FLS-CRN-CRV-220_Fabric066Sand_NormalGL_2k.jpg",
+  "FLS-CRN-CRV-220_Fabric066Sand_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/contemp_b44.py, majlis_corner_seat)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/FLS/FLS-CRN-CRV-220/FLS-CRN-CRV-220.blend",
+  "glb": "library/furniture/FLS/FLS-CRN-CRV-220/FLS-CRN-CRV-220.glb",
+  "web_glb": "library/furniture/FLS/FLS-CRN-CRV-220/FLS-CRN-CRV-220_web.glb",
+  "plan_svg": "library/furniture/FLS/FLS-CRN-CRV-220/FLS-CRN-CRV-220_plan.svg",
+  "ifc": "library/furniture/FLS/FLS-CRN-CRV-220/FLS-CRN-CRV-220.ifc",
+  "thumb": "library/furniture/FLS/FLS-CRN-CRV-220/FLS-CRN-CRV-220_thumb.png",
+  "textures": "library/furniture/FLS/FLS-CRN-CRV-220/textures/"
+ },
+ "build_log": [
+  "   1.6s geometry ok dims=[2.212, 1.622, 0.713] faces=33160 slots=['fabric', 'cushion']",
+  "   1.6s seat height 0.2",
+  "   5.8s blend + full glb ok, textures=6",
+  "  33.7s plan svg ok",
+  "  34.7s ifc ok",
+  " 438.9s thumbnail ok",
+  " 453.1s web glb 0.96 MB, tex 512px q75, tris 24000, draco=False"
+ ]
+}

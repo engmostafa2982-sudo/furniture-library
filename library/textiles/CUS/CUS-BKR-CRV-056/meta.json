@@ -1,0 +1,51 @@
+{
+ "code": "CUS-BKR-CRV-056",
+ "dims_m": [
+  2.242,
+  0.172,
+  0.49
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "fabric",
+  "piping"
+ ],
+ "full_tris": 67568,
+ "web_tris": 67568,
+ "web_bytes": 392312,
+ "web_tex_px": 512,
+ "web_draco": true,
+ "textures": [
+  "CUS-BKR-CRV-056_Boucle001Sage_Color_2k.jpg",
+  "CUS-BKR-CRV-056_Boucle001Sage_NormalGL_2k.jpg",
+  "CUS-BKR-CRV-056_Boucle001Sage_Roughness_2k.jpg",
+  "CUS-BKR-CRV-056_Boucle001_Color_2k.jpg",
+  "CUS-BKR-CRV-056_Boucle001_NormalGL_2k.jpg",
+  "CUS-BKR-CRV-056_Boucle001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/contemp_b44.py, majlis_backrest_row)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/textiles/CUS/CUS-BKR-CRV-056/CUS-BKR-CRV-056.blend",
+  "glb": "library/textiles/CUS/CUS-BKR-CRV-056/CUS-BKR-CRV-056.glb",
+  "web_glb": "library/textiles/CUS/CUS-BKR-CRV-056/CUS-BKR-CRV-056_web.glb",
+  "plan_svg": "library/textiles/CUS/CUS-BKR-CRV-056/CUS-BKR-CRV-056_plan.svg",
+  "ifc": "library/textiles/CUS/CUS-BKR-CRV-056/CUS-BKR-CRV-056.ifc",
+  "thumb": "library/textiles/CUS/CUS-BKR-CRV-056/CUS-BKR-CRV-056_thumb.png",
+  "textures": "library/textiles/CUS/CUS-BKR-CRV-056/textures/"
+ },
+ "build_log": [
+  "   1.7s geometry ok dims=[2.242, 0.172, 0.49] faces=35080 slots=['fabric', 'piping']",
+  "   1.8s seat height None",
+  "   3.1s blend + full glb ok, textures=6",
+  "  43.1s plan svg ok",
+  "  44.1s ifc ok",
+  " 416.1s thumbnail ok",
+  " 421.9s web glb 0.39 MB, tex 512px q75, tris 67568, draco=True"
+ ]
+}

@@ -1,0 +1,52 @@
+{
+ "code": "PND-LNS-CRV-140",
+ "dims_m": [
+  1.4,
+  0.12,
+  0.98
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "metal",
+  "glass"
+ ],
+ "full_tris": 2376,
+ "web_tris": 2376,
+ "web_bytes": 319012,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "PND-LNS-CRV-140_GlassOpal001_Color_2k.jpg",
+  "PND-LNS-CRV-140_GlassOpal001_NormalGL_2k.jpg",
+  "PND-LNS-CRV-140_GlassOpal001_Roughness_2k.jpg",
+  "PND-LNS-CRV-140_Metal007Aged_Color_2k.jpg",
+  "PND-LNS-CRV-140_Metal007Aged_Metalness_2k.jpg",
+  "PND-LNS-CRV-140_Metal007Aged_NormalGL_2k.jpg",
+  "PND-LNS-CRV-140_Metal007Aged_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/contemp_b44.py, pendant_linear_soft)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/lighting/PND/PND-LNS-CRV-140/PND-LNS-CRV-140.blend",
+  "glb": "library/lighting/PND/PND-LNS-CRV-140/PND-LNS-CRV-140.glb",
+  "web_glb": "library/lighting/PND/PND-LNS-CRV-140/PND-LNS-CRV-140_web.glb",
+  "plan_svg": "library/lighting/PND/PND-LNS-CRV-140/PND-LNS-CRV-140_plan.svg",
+  "ifc": "library/lighting/PND/PND-LNS-CRV-140/PND-LNS-CRV-140.ifc",
+  "thumb": "library/lighting/PND/PND-LNS-CRV-140/PND-LNS-CRV-140_thumb.png",
+  "textures": "library/lighting/PND/PND-LNS-CRV-140/textures/"
+ },
+ "build_log": [
+  "   0.1s geometry ok dims=[1.4, 0.12, 0.98] faces=1316 slots=['metal', 'glass']",
+  "   0.1s seat height None",
+  "   1.3s blend + full glb ok, textures=7",
+  "   4.6s plan svg ok",
+  "   5.0s ifc ok",
+  " 337.9s thumbnail ok",
+  " 342.0s web glb 0.32 MB, tex 1024px q82, tris 2376, draco=False"
+ ]
+}
