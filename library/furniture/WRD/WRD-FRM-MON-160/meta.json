@@ -1,0 +1,53 @@
+{
+ "code": "WRD-FRM-MON-160",
+ "dims_m": [
+  1.6,
+  0.63,
+  2.4
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "body",
+  "door",
+  "handle"
+ ],
+ "full_tris": 680,
+ "web_tris": 680,
+ "web_bytes": 260312,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "WRD-FRM-MON-160_GlossBlack001_Color_2k.jpg",
+  "WRD-FRM-MON-160_GlossBlack001_NormalGL_2k.jpg",
+  "WRD-FRM-MON-160_GlossBlack001_Roughness_2k.jpg",
+  "WRD-FRM-MON-160_Metal046A_Color_2k.jpg",
+  "WRD-FRM-MON-160_Metal046A_Metalness_2k.jpg",
+  "WRD-FRM-MON-160_Metal046A_NormalGL_2k.jpg",
+  "WRD-FRM-MON-160_Metal046A_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/modern_b32.py, wardrobe_frame_door)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/WRD/WRD-FRM-MON-160/WRD-FRM-MON-160.blend",
+  "glb": "library/furniture/WRD/WRD-FRM-MON-160/WRD-FRM-MON-160.glb",
+  "web_glb": "library/furniture/WRD/WRD-FRM-MON-160/WRD-FRM-MON-160_web.glb",
+  "plan_svg": "library/furniture/WRD/WRD-FRM-MON-160/WRD-FRM-MON-160_plan.svg",
+  "ifc": "library/furniture/WRD/WRD-FRM-MON-160/WRD-FRM-MON-160.ifc",
+  "thumb": "library/furniture/WRD/WRD-FRM-MON-160/WRD-FRM-MON-160_thumb.png",
+  "textures": "library/furniture/WRD/WRD-FRM-MON-160/textures/"
+ },
+ "build_log": [
+  "   0.3s geometry ok dims=[1.6, 0.63, 2.4] faces=336 slots=['body', 'door', 'handle']",
+  "   0.3s seat height None",
+  "   2.7s blend + full glb ok, textures=7",
+  "   3.7s plan svg ok",
+  "   4.3s ifc ok",
+  " 352.5s thumbnail ok",
+  " 354.8s web glb 0.26 MB, tex 1024px q82, tris 680, draco=False"
+ ]
+}

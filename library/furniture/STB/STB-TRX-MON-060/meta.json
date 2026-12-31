@@ -1,0 +1,49 @@
+{
+ "code": "STB-TRX-MON-060",
+ "dims_m": [
+  0.6,
+  0.6,
+  0.5251
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "metal",
+  "frame"
+ ],
+ "full_tris": 1672,
+ "web_tris": 1672,
+ "web_bytes": 251088,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "STB-TRX-MON-060_Metal046A_Color_2k.jpg",
+  "STB-TRX-MON-060_Metal046A_Metalness_2k.jpg",
+  "STB-TRX-MON-060_Metal046A_NormalGL_2k.jpg",
+  "STB-TRX-MON-060_Metal046A_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/modern_b30.py, tray_table_x)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/STB/STB-TRX-MON-060/STB-TRX-MON-060.blend",
+  "glb": "library/furniture/STB/STB-TRX-MON-060/STB-TRX-MON-060.glb",
+  "web_glb": "library/furniture/STB/STB-TRX-MON-060/STB-TRX-MON-060_web.glb",
+  "plan_svg": "library/furniture/STB/STB-TRX-MON-060/STB-TRX-MON-060_plan.svg",
+  "ifc": "library/furniture/STB/STB-TRX-MON-060/STB-TRX-MON-060.ifc",
+  "thumb": "library/furniture/STB/STB-TRX-MON-060/STB-TRX-MON-060_thumb.png",
+  "textures": "library/furniture/STB/STB-TRX-MON-060/textures/"
+ },
+ "build_log": [
+  "   0.3s geometry ok dims=[0.6, 0.6, 0.5251] faces=964 slots=['metal', 'frame']",
+  "   0.3s seat height None",
+  "   3.4s blend + full glb ok, textures=4",
+  "   5.7s plan svg ok",
+  "   6.2s ifc ok",
+  " 348.5s thumbnail ok",
+  " 350.9s web glb 0.25 MB, tex 1024px q82, tris 1672, draco=False"
+ ]
+}

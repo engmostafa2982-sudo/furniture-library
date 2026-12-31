@@ -1,0 +1,53 @@
+{
+ "code": "SBD-TMB-MON-180",
+ "dims_m": [
+  1.8,
+  0.46,
+  0.76
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "legs",
+  "body",
+  "door"
+ ],
+ "full_tris": 4284,
+ "web_tris": 4284,
+ "web_bytes": 580244,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "SBD-TMB-MON-180_Metal046A_Color_2k.jpg",
+  "SBD-TMB-MON-180_Metal046A_Metalness_2k.jpg",
+  "SBD-TMB-MON-180_Metal046A_NormalGL_2k.jpg",
+  "SBD-TMB-MON-180_Metal046A_Roughness_2k.jpg",
+  "SBD-TMB-MON-180_PaintCharcoal001_Color_2k.jpg",
+  "SBD-TMB-MON-180_PaintCharcoal001_NormalGL_2k.jpg",
+  "SBD-TMB-MON-180_PaintCharcoal001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/modern_b32.py, sideboard_tambour)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/SBD/SBD-TMB-MON-180/SBD-TMB-MON-180.blend",
+  "glb": "library/furniture/SBD/SBD-TMB-MON-180/SBD-TMB-MON-180.glb",
+  "web_glb": "library/furniture/SBD/SBD-TMB-MON-180/SBD-TMB-MON-180_web.glb",
+  "plan_svg": "library/furniture/SBD/SBD-TMB-MON-180/SBD-TMB-MON-180_plan.svg",
+  "ifc": "library/furniture/SBD/SBD-TMB-MON-180/SBD-TMB-MON-180.ifc",
+  "thumb": "library/furniture/SBD/SBD-TMB-MON-180/SBD-TMB-MON-180_thumb.png",
+  "textures": "library/furniture/SBD/SBD-TMB-MON-180/textures/"
+ },
+ "build_log": [
+  "   0.8s geometry ok dims=[1.8, 0.46, 0.76] faces=1350 slots=['legs', 'body', 'door']",
+  "   0.8s seat height None",
+  "   4.3s blend + full glb ok, textures=7",
+  "   9.6s plan svg ok",
+  "  10.2s ifc ok",
+  " 250.4s thumbnail ok",
+  " 252.5s web glb 0.58 MB, tex 1024px q82, tris 4284, draco=False"
+ ]
+}

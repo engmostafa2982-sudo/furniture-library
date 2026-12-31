@@ -1,0 +1,51 @@
+{
+ "code": "BLD-RMN-MON-120",
+ "dims_m": [
+  1.22,
+  0.11,
+  1.6
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "metal",
+  "fabric"
+ ],
+ "full_tris": 616,
+ "web_tris": 616,
+ "web_bytes": 709940,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "BLD-RMN-MON-120_Fabric066Charcoal_Color_2k.jpg",
+  "BLD-RMN-MON-120_Fabric066Charcoal_NormalGL_2k.jpg",
+  "BLD-RMN-MON-120_Fabric066Charcoal_Roughness_2k.jpg",
+  "BLD-RMN-MON-120_GlossBlack001_Color_2k.jpg",
+  "BLD-RMN-MON-120_GlossBlack001_NormalGL_2k.jpg",
+  "BLD-RMN-MON-120_GlossBlack001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/modern_b34.py, blind_roman)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/textiles/BLD/BLD-RMN-MON-120/BLD-RMN-MON-120.blend",
+  "glb": "library/textiles/BLD/BLD-RMN-MON-120/BLD-RMN-MON-120.glb",
+  "web_glb": "library/textiles/BLD/BLD-RMN-MON-120/BLD-RMN-MON-120_web.glb",
+  "plan_svg": "library/textiles/BLD/BLD-RMN-MON-120/BLD-RMN-MON-120_plan.svg",
+  "ifc": "library/textiles/BLD/BLD-RMN-MON-120/BLD-RMN-MON-120.ifc",
+  "thumb": "library/textiles/BLD/BLD-RMN-MON-120/BLD-RMN-MON-120_thumb.png",
+  "textures": "library/textiles/BLD/BLD-RMN-MON-120/textures/"
+ },
+ "build_log": [
+  "   0.1s geometry ok dims=[1.22, 0.11, 1.6] faces=196 slots=['metal', 'fabric']",
+  "   0.1s seat height None",
+  "   1.8s blend + full glb ok, textures=6",
+  "   2.6s plan svg ok",
+  "   3.1s ifc ok",
+  " 360.5s thumbnail ok",
+  " 362.6s web glb 0.71 MB, tex 1024px q82, tris 616, draco=False"
+ ]
+}

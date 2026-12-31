@@ -1,0 +1,60 @@
+{
+ "code": "FLP-DRM-MON-160",
+ "dims_m": [
+  0.42,
+  0.42,
+  1.6
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "base",
+  "metal",
+  "shade",
+  "bulb"
+ ],
+ "full_tris": 1960,
+ "web_tris": 1960,
+ "web_bytes": 323444,
+ "web_tex_px": 512,
+ "web_draco": false,
+ "textures": [
+  "FLP-DRM-MON-160_BulbWarm001_Color_2k.jpg",
+  "FLP-DRM-MON-160_BulbWarm001_NormalGL_2k.jpg",
+  "FLP-DRM-MON-160_BulbWarm001_Roughness_2k.jpg",
+  "FLP-DRM-MON-160_Fabric066Fog_Color_2k.jpg",
+  "FLP-DRM-MON-160_Fabric066Fog_NormalGL_2k.jpg",
+  "FLP-DRM-MON-160_Fabric066Fog_Roughness_2k.jpg",
+  "FLP-DRM-MON-160_Marble016_Color_2k.jpg",
+  "FLP-DRM-MON-160_Marble016_NormalGL_2k.jpg",
+  "FLP-DRM-MON-160_Marble016_Roughness_2k.jpg",
+  "FLP-DRM-MON-160_Metal046A_Color_2k.jpg",
+  "FLP-DRM-MON-160_Metal046A_Metalness_2k.jpg",
+  "FLP-DRM-MON-160_Metal046A_NormalGL_2k.jpg",
+  "FLP-DRM-MON-160_Metal046A_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/modern_b35.py, floor_lamp_tall_drum)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/lighting/FLP/FLP-DRM-MON-160/FLP-DRM-MON-160.blend",
+  "glb": "library/lighting/FLP/FLP-DRM-MON-160/FLP-DRM-MON-160.glb",
+  "web_glb": "library/lighting/FLP/FLP-DRM-MON-160/FLP-DRM-MON-160_web.glb",
+  "plan_svg": "library/lighting/FLP/FLP-DRM-MON-160/FLP-DRM-MON-160_plan.svg",
+  "ifc": "library/lighting/FLP/FLP-DRM-MON-160/FLP-DRM-MON-160.ifc",
+  "thumb": "library/lighting/FLP/FLP-DRM-MON-160/FLP-DRM-MON-160_thumb.png",
+  "textures": "library/lighting/FLP/FLP-DRM-MON-160/textures/"
+ },
+ "build_log": [
+  "   0.2s geometry ok dims=[0.42, 0.42, 1.6] faces=924 slots=['base', 'metal', 'shade', 'bulb']",
+  "   0.2s seat height None",
+  "   5.2s blend + full glb ok, textures=13",
+  "   7.7s plan svg ok",
+  "   8.4s ifc ok",
+  " 326.6s thumbnail ok",
+  " 344.6s web glb 0.32 MB, tex 512px q75, tris 1960, draco=False"
+ ]
+}

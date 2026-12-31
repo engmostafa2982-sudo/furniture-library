@@ -1,0 +1,52 @@
+{
+ "code": "SOF-LOW-MON-260",
+ "dims_m": [
+  2.6,
+  1.01,
+  0.68
+ ],
+ "seat_height_m": 0.4,
+ "slots": [
+  "wood",
+  "upholstery"
+ ],
+ "full_tris": 65272,
+ "web_tris": 65272,
+ "web_bytes": 905804,
+ "web_tex_px": 1024,
+ "web_draco": true,
+ "textures": [
+  "SOF-LOW-MON-260_Fabric066Charcoal_Color_2k.jpg",
+  "SOF-LOW-MON-260_Fabric066Charcoal_NormalGL_2k.jpg",
+  "SOF-LOW-MON-260_Fabric066Charcoal_Roughness_2k.jpg",
+  "SOF-LOW-MON-260_Metal046A_Color_2k.jpg",
+  "SOF-LOW-MON-260_Metal046A_Metalness_2k.jpg",
+  "SOF-LOW-MON-260_Metal046A_NormalGL_2k.jpg",
+  "SOF-LOW-MON-260_Metal046A_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/sofa_kit.py, sofa)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/SOF/SOF-LOW-MON-260/SOF-LOW-MON-260.blend",
+  "glb": "library/furniture/SOF/SOF-LOW-MON-260/SOF-LOW-MON-260.glb",
+  "web_glb": "library/furniture/SOF/SOF-LOW-MON-260/SOF-LOW-MON-260_web.glb",
+  "plan_svg": "library/furniture/SOF/SOF-LOW-MON-260/SOF-LOW-MON-260_plan.svg",
+  "ifc": "library/furniture/SOF/SOF-LOW-MON-260/SOF-LOW-MON-260.ifc",
+  "thumb": "library/furniture/SOF/SOF-LOW-MON-260/SOF-LOW-MON-260_thumb.png",
+  "textures": "library/furniture/SOF/SOF-LOW-MON-260/textures/"
+ },
+ "build_log": [
+  "   0.5s geometry ok dims=[2.6, 1.01, 0.68] faces=33936 slots=['wood', 'upholstery']",
+  "   0.5s seat height 0.4",
+  "   1.9s blend + full glb ok, textures=7",
+  "  34.4s plan svg ok",
+  "  35.5s ifc ok",
+  " 380.6s thumbnail ok",
+  " 387.3s web glb 0.91 MB, tex 1024px q80, tris 65272, draco=True"
+ ]
+}

@@ -1,0 +1,51 @@
+{
+ "code": "SOF-TPR-MON-220",
+ "dims_m": [
+  2.2,
+  0.926,
+  0.8025
+ ],
+ "seat_height_m": 0.44,
+ "slots": [
+  "upholstery",
+  "wood"
+ ],
+ "full_tris": 114624,
+ "web_tris": 24000,
+ "web_bytes": 925160,
+ "web_tex_px": 512,
+ "web_draco": false,
+ "textures": [
+  "SOF-TPR-MON-220_Fabric066Fog_Color_2k.jpg",
+  "SOF-TPR-MON-220_Fabric066Fog_NormalGL_2k.jpg",
+  "SOF-TPR-MON-220_Fabric066Fog_Roughness_2k.jpg",
+  "SOF-TPR-MON-220_PaintWhite001_Color_2k.jpg",
+  "SOF-TPR-MON-220_PaintWhite001_NormalGL_2k.jpg",
+  "SOF-TPR-MON-220_PaintWhite001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/sofa_kit.py, sofa)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/SOF/SOF-TPR-MON-220/SOF-TPR-MON-220.blend",
+  "glb": "library/furniture/SOF/SOF-TPR-MON-220/SOF-TPR-MON-220.glb",
+  "web_glb": "library/furniture/SOF/SOF-TPR-MON-220/SOF-TPR-MON-220_web.glb",
+  "plan_svg": "library/furniture/SOF/SOF-TPR-MON-220/SOF-TPR-MON-220_plan.svg",
+  "ifc": "library/furniture/SOF/SOF-TPR-MON-220/SOF-TPR-MON-220.ifc",
+  "thumb": "library/furniture/SOF/SOF-TPR-MON-220/SOF-TPR-MON-220_thumb.png",
+  "textures": "library/furniture/SOF/SOF-TPR-MON-220/textures/"
+ },
+ "build_log": [
+  "   3.2s geometry ok dims=[2.2, 0.926, 0.8025] faces=59728 slots=['upholstery', 'wood']",
+  "   3.3s seat height 0.44",
+  "   6.2s blend + full glb ok, textures=6",
+  "  34.3s plan svg ok",
+  "  34.9s ifc ok",
+  " 230.0s thumbnail ok",
+  " 233.4s web glb 0.93 MB, tex 512px q75, tris 24000, draco=False"
+ ]
+}
