@@ -1,0 +1,51 @@
+{
+ "code": "POF-DSC-FUT-070",
+ "dims_m": [
+  0.7,
+  0.7,
+  0.4
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "metal",
+  "fabric"
+ ],
+ "full_tris": 1916,
+ "web_tris": 1916,
+ "web_bytes": 723900,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "POF-DSC-FUT-070_ChromePolished001_Color_2k.jpg",
+  "POF-DSC-FUT-070_ChromePolished001_NormalGL_2k.jpg",
+  "POF-DSC-FUT-070_ChromePolished001_Roughness_2k.jpg",
+  "POF-DSC-FUT-070_Leather029White_Color_2k.jpg",
+  "POF-DSC-FUT-070_Leather029White_NormalGL_2k.jpg",
+  "POF-DSC-FUT-070_Leather029White_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/fut_b51.py, ottoman_disc_float)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/POF/POF-DSC-FUT-070/POF-DSC-FUT-070.blend",
+  "glb": "library/furniture/POF/POF-DSC-FUT-070/POF-DSC-FUT-070.glb",
+  "web_glb": "library/furniture/POF/POF-DSC-FUT-070/POF-DSC-FUT-070_web.glb",
+  "plan_svg": "library/furniture/POF/POF-DSC-FUT-070/POF-DSC-FUT-070_plan.svg",
+  "ifc": "library/furniture/POF/POF-DSC-FUT-070/POF-DSC-FUT-070.ifc",
+  "thumb": "library/furniture/POF/POF-DSC-FUT-070/POF-DSC-FUT-070_thumb.png",
+  "textures": "library/furniture/POF/POF-DSC-FUT-070/textures/"
+ },
+ "build_log": [
+  "   0.4s geometry ok dims=[0.7, 0.7, 0.4] faces=1212 slots=['metal', 'fabric']",
+  "   0.4s seat height None",
+  "   5.5s blend + full glb ok, textures=6",
+  "  10.4s plan svg ok",
+  "  11.5s ifc ok",
+  " 462.2s thumbnail ok",
+  " 464.8s web glb 0.72 MB, tex 1024px q82, tris 1916, draco=False"
+ ]
+}

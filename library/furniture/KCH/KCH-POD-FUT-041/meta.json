@@ -1,0 +1,52 @@
+{
+ "code": "KCH-POD-FUT-041",
+ "dims_m": [
+  0.38,
+  0.38,
+  0.62
+ ],
+ "seat_height_m": 0.34,
+ "slots": [
+  "shell",
+  "metal"
+ ],
+ "full_tris": 1852,
+ "web_tris": 1852,
+ "web_bytes": 438996,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "KCH-POD-FUT-041_ChromePolished001_Color_2k.jpg",
+  "KCH-POD-FUT-041_ChromePolished001_NormalGL_2k.jpg",
+  "KCH-POD-FUT-041_ChromePolished001_Roughness_2k.jpg",
+  "KCH-POD-FUT-041_SlateResin001_Color_2k.jpg",
+  "KCH-POD-FUT-041_SlateResin001_NormalGL_2k.jpg",
+  "KCH-POD-FUT-041_SlateResin001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/fut_b51.py, kids_chair_pod)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/KCH/KCH-POD-FUT-041/KCH-POD-FUT-041.blend",
+  "glb": "library/furniture/KCH/KCH-POD-FUT-041/KCH-POD-FUT-041.glb",
+  "web_glb": "library/furniture/KCH/KCH-POD-FUT-041/KCH-POD-FUT-041_web.glb",
+  "plan_svg": "library/furniture/KCH/KCH-POD-FUT-041/KCH-POD-FUT-041_plan.svg",
+  "ifc": "library/furniture/KCH/KCH-POD-FUT-041/KCH-POD-FUT-041.ifc",
+  "thumb": "library/furniture/KCH/KCH-POD-FUT-041/KCH-POD-FUT-041_thumb.png",
+  "textures": "library/furniture/KCH/KCH-POD-FUT-041/textures/"
+ },
+ "build_log": [
+  "cleanup: 2 degenerate faces dissolved",
+  "   0.2s geometry ok dims=[0.38, 0.38, 0.62] faces=1136 slots=['shell', 'metal']",
+  "   0.2s seat height 0.34",
+  "   0.7s blend + full glb ok, textures=6",
+  "   1.9s plan svg ok",
+  "   2.2s ifc ok",
+  " 296.2s thumbnail ok",
+  " 296.4s web glb 0.44 MB, tex 1024px q82, tris 1852, draco=False"
+ ]
+}

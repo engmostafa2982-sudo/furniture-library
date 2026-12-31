@@ -1,0 +1,51 @@
+{
+ "code": "WCW-CPS-FUT-054",
+ "dims_m": [
+  0.37,
+  0.54,
+  0.375
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "ceramic",
+  "seat"
+ ],
+ "full_tris": 2456,
+ "web_tris": 2456,
+ "web_bytes": 234292,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "WCW-CPS-FUT-054_GlossWhite001_Color_2k.jpg",
+  "WCW-CPS-FUT-054_GlossWhite001_NormalGL_2k.jpg",
+  "WCW-CPS-FUT-054_GlossWhite001_Roughness_2k.jpg",
+  "WCW-CPS-FUT-054_Porcelain001_Color_2k.jpg",
+  "WCW-CPS-FUT-054_Porcelain001_NormalGL_2k.jpg",
+  "WCW-CPS-FUT-054_Porcelain001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/fut_b51.py, wc_wall_capsule)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/sanitary/WCW/WCW-CPS-FUT-054/WCW-CPS-FUT-054.blend",
+  "glb": "library/sanitary/WCW/WCW-CPS-FUT-054/WCW-CPS-FUT-054.glb",
+  "web_glb": "library/sanitary/WCW/WCW-CPS-FUT-054/WCW-CPS-FUT-054_web.glb",
+  "plan_svg": "library/sanitary/WCW/WCW-CPS-FUT-054/WCW-CPS-FUT-054_plan.svg",
+  "ifc": "library/sanitary/WCW/WCW-CPS-FUT-054/WCW-CPS-FUT-054.ifc",
+  "thumb": "library/sanitary/WCW/WCW-CPS-FUT-054/WCW-CPS-FUT-054_thumb.png",
+  "textures": "library/sanitary/WCW/WCW-CPS-FUT-054/textures/"
+ },
+ "build_log": [
+  "   0.5s geometry ok dims=[0.37, 0.54, 0.375] faces=1301 slots=['ceramic', 'seat']",
+  "   0.5s seat height None",
+  "   2.5s blend + full glb ok, textures=6",
+  "   5.0s plan svg ok",
+  "   5.5s ifc ok",
+  " 344.4s thumbnail ok",
+  " 345.2s web glb 0.23 MB, tex 1024px q82, tris 2456, draco=False"
+ ]
+}

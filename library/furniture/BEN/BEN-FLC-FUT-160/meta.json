@@ -1,0 +1,55 @@
+{
+ "code": "BEN-FLC-FUT-160",
+ "dims_m": [
+  1.6,
+  0.42,
+  0.45
+ ],
+ "seat_height_m": 0.45,
+ "slots": [
+  "base",
+  "shell",
+  "fabric"
+ ],
+ "full_tris": 2340,
+ "web_tris": 2340,
+ "web_bytes": 278072,
+ "web_tex_px": 512,
+ "web_draco": false,
+ "textures": [
+  "BEN-FLC-FUT-160_Boucle001Grey_Color_2k.jpg",
+  "BEN-FLC-FUT-160_Boucle001Grey_NormalGL_2k.jpg",
+  "BEN-FLC-FUT-160_Boucle001Grey_Roughness_2k.jpg",
+  "BEN-FLC-FUT-160_ChromePolished001_Color_2k.jpg",
+  "BEN-FLC-FUT-160_ChromePolished001_NormalGL_2k.jpg",
+  "BEN-FLC-FUT-160_ChromePolished001_Roughness_2k.jpg",
+  "BEN-FLC-FUT-160_GlossBlack001_Color_2k.jpg",
+  "BEN-FLC-FUT-160_GlossBlack001_NormalGL_2k.jpg",
+  "BEN-FLC-FUT-160_GlossBlack001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/fut_b51.py, bench_float_capsule)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/BEN/BEN-FLC-FUT-160/BEN-FLC-FUT-160.blend",
+  "glb": "library/furniture/BEN/BEN-FLC-FUT-160/BEN-FLC-FUT-160.glb",
+  "web_glb": "library/furniture/BEN/BEN-FLC-FUT-160/BEN-FLC-FUT-160_web.glb",
+  "plan_svg": "library/furniture/BEN/BEN-FLC-FUT-160/BEN-FLC-FUT-160_plan.svg",
+  "ifc": "library/furniture/BEN/BEN-FLC-FUT-160/BEN-FLC-FUT-160.ifc",
+  "thumb": "library/furniture/BEN/BEN-FLC-FUT-160/BEN-FLC-FUT-160_thumb.png",
+  "textures": "library/furniture/BEN/BEN-FLC-FUT-160/textures/"
+ },
+ "build_log": [
+  "   0.3s geometry ok dims=[1.6, 0.42, 0.45] faces=1458 slots=['base', 'shell', 'fabric']",
+  "   0.3s seat height 0.45",
+  "   1.5s blend + full glb ok, textures=9",
+  "   4.4s plan svg ok",
+  "   5.0s ifc ok",
+  " 357.2s thumbnail ok",
+  " 359.7s web glb 0.28 MB, tex 512px q75, tris 2340, draco=False"
+ ]
+}

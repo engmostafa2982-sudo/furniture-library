@@ -1,0 +1,51 @@
+{
+ "code": "BEN-CPD-FUT-120",
+ "dims_m": [
+  1.2,
+  0.38,
+  0.459
+ ],
+ "seat_height_m": 0.46,
+ "slots": [
+  "shell",
+  "metal"
+ ],
+ "full_tris": 3276,
+ "web_tris": 3276,
+ "web_bytes": 241216,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "BEN-CPD-FUT-120_ChromePolished001_Color_2k.jpg",
+  "BEN-CPD-FUT-120_ChromePolished001_NormalGL_2k.jpg",
+  "BEN-CPD-FUT-120_ChromePolished001_Roughness_2k.jpg",
+  "BEN-CPD-FUT-120_GlossBlack001_Color_2k.jpg",
+  "BEN-CPD-FUT-120_GlossBlack001_NormalGL_2k.jpg",
+  "BEN-CPD-FUT-120_GlossBlack001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/fut_b51.py, bench_capsule_dining)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/BEN/BEN-CPD-FUT-120/BEN-CPD-FUT-120.blend",
+  "glb": "library/furniture/BEN/BEN-CPD-FUT-120/BEN-CPD-FUT-120.glb",
+  "web_glb": "library/furniture/BEN/BEN-CPD-FUT-120/BEN-CPD-FUT-120_web.glb",
+  "plan_svg": "library/furniture/BEN/BEN-CPD-FUT-120/BEN-CPD-FUT-120_plan.svg",
+  "ifc": "library/furniture/BEN/BEN-CPD-FUT-120/BEN-CPD-FUT-120.ifc",
+  "thumb": "library/furniture/BEN/BEN-CPD-FUT-120/BEN-CPD-FUT-120_thumb.png",
+  "textures": "library/furniture/BEN/BEN-CPD-FUT-120/textures/"
+ },
+ "build_log": [
+  "   0.2s geometry ok dims=[1.2, 0.38, 0.459] faces=1734 slots=['shell', 'metal']",
+  "   0.2s seat height 0.46",
+  "   0.7s blend + full glb ok, textures=6",
+  "   5.2s plan svg ok",
+  "   5.7s ifc ok",
+  " 315.4s thumbnail ok",
+  " 315.7s web glb 0.24 MB, tex 1024px q82, tris 3276, draco=False"
+ ]
+}

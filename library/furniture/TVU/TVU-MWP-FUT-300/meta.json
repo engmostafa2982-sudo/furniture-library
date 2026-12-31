@@ -1,0 +1,55 @@
+{
+ "code": "TVU-MWP-FUT-300",
+ "dims_m": [
+  3.0,
+  0.4,
+  1.8
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "panel",
+  "shell",
+  "light"
+ ],
+ "full_tris": 852,
+ "web_tris": 852,
+ "web_bytes": 164784,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "TVU-MWP-FUT-300_GlassOpal001_Color_2k.jpg",
+  "TVU-MWP-FUT-300_GlassOpal001_NormalGL_2k.jpg",
+  "TVU-MWP-FUT-300_GlassOpal001_Roughness_2k.jpg",
+  "TVU-MWP-FUT-300_GlossBlack001_Color_2k.jpg",
+  "TVU-MWP-FUT-300_GlossBlack001_NormalGL_2k.jpg",
+  "TVU-MWP-FUT-300_GlossBlack001_Roughness_2k.jpg",
+  "TVU-MWP-FUT-300_GlossWhite001_Color_2k.jpg",
+  "TVU-MWP-FUT-300_GlossWhite001_NormalGL_2k.jpg",
+  "TVU-MWP-FUT-300_GlossWhite001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/fut_b51.py, media_wall_panel)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/TVU/TVU-MWP-FUT-300/TVU-MWP-FUT-300.blend",
+  "glb": "library/furniture/TVU/TVU-MWP-FUT-300/TVU-MWP-FUT-300.glb",
+  "web_glb": "library/furniture/TVU/TVU-MWP-FUT-300/TVU-MWP-FUT-300_web.glb",
+  "plan_svg": "library/furniture/TVU/TVU-MWP-FUT-300/TVU-MWP-FUT-300_plan.svg",
+  "ifc": "library/furniture/TVU/TVU-MWP-FUT-300/TVU-MWP-FUT-300.ifc",
+  "thumb": "library/furniture/TVU/TVU-MWP-FUT-300/TVU-MWP-FUT-300_thumb.png",
+  "textures": "library/furniture/TVU/TVU-MWP-FUT-300/textures/"
+ },
+ "build_log": [
+  "   0.3s geometry ok dims=[3.0, 0.4, 1.8] faces=524 slots=['panel', 'shell', 'light']",
+  "   0.3s seat height None",
+  "   1.3s blend + full glb ok, textures=9",
+  "   2.4s plan svg ok",
+  "   2.9s ifc ok",
+  " 356.8s thumbnail ok",
+  " 357.0s web glb 0.16 MB, tex 1024px q82, tris 852, draco=False"
+ ]
+}

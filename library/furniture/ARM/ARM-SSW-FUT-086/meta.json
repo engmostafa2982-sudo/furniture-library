@@ -1,0 +1,55 @@
+{
+ "code": "ARM-SSW-FUT-086",
+ "dims_m": [
+  0.86,
+  0.7513,
+  0.74
+ ],
+ "seat_height_m": 0.4,
+ "slots": [
+  "shell",
+  "fabric",
+  "metal"
+ ],
+ "full_tris": 10756,
+ "web_tris": 10756,
+ "web_bytes": 668032,
+ "web_tex_px": 512,
+ "web_draco": false,
+ "textures": [
+  "ARM-SSW-FUT-086_Boucle001Grey_Color_2k.jpg",
+  "ARM-SSW-FUT-086_Boucle001Grey_NormalGL_2k.jpg",
+  "ARM-SSW-FUT-086_Boucle001Grey_Roughness_2k.jpg",
+  "ARM-SSW-FUT-086_ChromePolished001_Color_2k.jpg",
+  "ARM-SSW-FUT-086_ChromePolished001_NormalGL_2k.jpg",
+  "ARM-SSW-FUT-086_ChromePolished001_Roughness_2k.jpg",
+  "ARM-SSW-FUT-086_GlossBlack001_Color_2k.jpg",
+  "ARM-SSW-FUT-086_GlossBlack001_NormalGL_2k.jpg",
+  "ARM-SSW-FUT-086_GlossBlack001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/fut_b51.py, armchair_shell_swivel)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/ARM/ARM-SSW-FUT-086/ARM-SSW-FUT-086.blend",
+  "glb": "library/furniture/ARM/ARM-SSW-FUT-086/ARM-SSW-FUT-086.glb",
+  "web_glb": "library/furniture/ARM/ARM-SSW-FUT-086/ARM-SSW-FUT-086_web.glb",
+  "plan_svg": "library/furniture/ARM/ARM-SSW-FUT-086/ARM-SSW-FUT-086_plan.svg",
+  "ifc": "library/furniture/ARM/ARM-SSW-FUT-086/ARM-SSW-FUT-086.ifc",
+  "thumb": "library/furniture/ARM/ARM-SSW-FUT-086/ARM-SSW-FUT-086_thumb.png",
+  "textures": "library/furniture/ARM/ARM-SSW-FUT-086/textures/"
+ },
+ "build_log": [
+  "   0.1s geometry ok dims=[0.86, 0.7513, 0.74] faces=6696 slots=['shell', 'fabric', 'metal']",
+  "   0.1s seat height 0.4",
+  "   0.6s blend + full glb ok, textures=9",
+  "  10.1s plan svg ok",
+  "  10.7s ifc ok",
+  " 730.9s thumbnail ok",
+  " 734.6s web glb 0.67 MB, tex 512px q75, tris 10756, draco=False"
+ ]
+}

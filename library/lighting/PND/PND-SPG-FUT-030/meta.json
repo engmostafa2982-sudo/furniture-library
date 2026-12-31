@@ -1,0 +1,52 @@
+{
+ "code": "PND-SPG-FUT-030",
+ "dims_m": [
+  0.312,
+  0.312,
+  1.2
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "glass",
+  "metal"
+ ],
+ "full_tris": 10964,
+ "web_tris": 10964,
+ "web_bytes": 508500,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "PND-SPG-FUT-030_GlassOpal001_Color_2k.jpg",
+  "PND-SPG-FUT-030_GlassOpal001_NormalGL_2k.jpg",
+  "PND-SPG-FUT-030_GlassOpal001_Roughness_2k.jpg",
+  "PND-SPG-FUT-030_Metal046A_Color_2k.jpg",
+  "PND-SPG-FUT-030_Metal046A_Metalness_2k.jpg",
+  "PND-SPG-FUT-030_Metal046A_NormalGL_2k.jpg",
+  "PND-SPG-FUT-030_Metal046A_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/fut_b51.py, pendant_split_globe)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/lighting/PND/PND-SPG-FUT-030/PND-SPG-FUT-030.blend",
+  "glb": "library/lighting/PND/PND-SPG-FUT-030/PND-SPG-FUT-030.glb",
+  "web_glb": "library/lighting/PND/PND-SPG-FUT-030/PND-SPG-FUT-030_web.glb",
+  "plan_svg": "library/lighting/PND/PND-SPG-FUT-030/PND-SPG-FUT-030_plan.svg",
+  "ifc": "library/lighting/PND/PND-SPG-FUT-030/PND-SPG-FUT-030.ifc",
+  "thumb": "library/lighting/PND/PND-SPG-FUT-030/PND-SPG-FUT-030_thumb.png",
+  "textures": "library/lighting/PND/PND-SPG-FUT-030/textures/"
+ },
+ "build_log": [
+  "   0.4s geometry ok dims=[0.312, 0.312, 1.2] faces=5598 slots=['glass', 'metal']",
+  "   0.4s seat height None",
+  "   2.3s blend + full glb ok, textures=7",
+  "  15.3s plan svg ok",
+  "  15.7s ifc ok",
+  " 303.9s thumbnail ok",
+  " 306.7s web glb 0.51 MB, tex 1024px q82, tris 10964, draco=False"
+ ]
+}

@@ -1,0 +1,51 @@
+{
+ "code": "KDS-POD-FUT-090",
+ "dims_m": [
+  0.9,
+  0.55,
+  0.58
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "shell",
+  "metal"
+ ],
+ "full_tris": 1776,
+ "web_tris": 1776,
+ "web_bytes": 190688,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "KDS-POD-FUT-090_ChromePolished001_Color_2k.jpg",
+  "KDS-POD-FUT-090_ChromePolished001_NormalGL_2k.jpg",
+  "KDS-POD-FUT-090_ChromePolished001_Roughness_2k.jpg",
+  "KDS-POD-FUT-090_GlossWhite001_Color_2k.jpg",
+  "KDS-POD-FUT-090_GlossWhite001_NormalGL_2k.jpg",
+  "KDS-POD-FUT-090_GlossWhite001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/fut_b51.py, kids_desk_pod)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/KDS/KDS-POD-FUT-090/KDS-POD-FUT-090.blend",
+  "glb": "library/furniture/KDS/KDS-POD-FUT-090/KDS-POD-FUT-090.glb",
+  "web_glb": "library/furniture/KDS/KDS-POD-FUT-090/KDS-POD-FUT-090_web.glb",
+  "plan_svg": "library/furniture/KDS/KDS-POD-FUT-090/KDS-POD-FUT-090_plan.svg",
+  "ifc": "library/furniture/KDS/KDS-POD-FUT-090/KDS-POD-FUT-090.ifc",
+  "thumb": "library/furniture/KDS/KDS-POD-FUT-090/KDS-POD-FUT-090_thumb.png",
+  "textures": "library/furniture/KDS/KDS-POD-FUT-090/textures/"
+ },
+ "build_log": [
+  "   0.2s geometry ok dims=[0.9, 0.55, 0.58] faces=916 slots=['shell', 'metal']",
+  "   0.2s seat height None",
+  "   0.9s blend + full glb ok, textures=6",
+  "   3.6s plan svg ok",
+  "   4.3s ifc ok",
+  " 350.2s thumbnail ok",
+  " 350.5s web glb 0.19 MB, tex 1024px q82, tris 1776, draco=False"
+ ]
+}

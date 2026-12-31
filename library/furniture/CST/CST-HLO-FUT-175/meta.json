@@ -1,0 +1,51 @@
+{
+ "code": "CST-HLO-FUT-175",
+ "dims_m": [
+  0.37,
+  0.37,
+  1.77
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "base",
+  "metal"
+ ],
+ "full_tris": 5132,
+ "web_tris": 5132,
+ "web_bytes": 300432,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "CST-HLO-FUT-175_ChromePolished001_Color_2k.jpg",
+  "CST-HLO-FUT-175_ChromePolished001_NormalGL_2k.jpg",
+  "CST-HLO-FUT-175_ChromePolished001_Roughness_2k.jpg",
+  "CST-HLO-FUT-175_GlossBlack001_Color_2k.jpg",
+  "CST-HLO-FUT-175_GlossBlack001_NormalGL_2k.jpg",
+  "CST-HLO-FUT-175_GlossBlack001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/fut_b51.py, coat_stand_halo)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/CST/CST-HLO-FUT-175/CST-HLO-FUT-175.blend",
+  "glb": "library/furniture/CST/CST-HLO-FUT-175/CST-HLO-FUT-175.glb",
+  "web_glb": "library/furniture/CST/CST-HLO-FUT-175/CST-HLO-FUT-175_web.glb",
+  "plan_svg": "library/furniture/CST/CST-HLO-FUT-175/CST-HLO-FUT-175_plan.svg",
+  "ifc": "library/furniture/CST/CST-HLO-FUT-175/CST-HLO-FUT-175.ifc",
+  "thumb": "library/furniture/CST/CST-HLO-FUT-175/CST-HLO-FUT-175_thumb.png",
+  "textures": "library/furniture/CST/CST-HLO-FUT-175/textures/"
+ },
+ "build_log": [
+  "   0.5s geometry ok dims=[0.37, 0.37, 1.77] faces=2626 slots=['base', 'metal']",
+  "   0.5s seat height None",
+  "   1.6s blend + full glb ok, textures=6",
+  "  10.3s plan svg ok",
+  "  10.9s ifc ok",
+  " 263.1s thumbnail ok",
+  " 263.3s web glb 0.30 MB, tex 1024px q82, tris 5132, draco=False"
+ ]
+}

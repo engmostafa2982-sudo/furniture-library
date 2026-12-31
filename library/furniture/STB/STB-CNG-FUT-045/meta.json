@@ -1,0 +1,51 @@
+{
+ "code": "STB-CNG-FUT-045",
+ "dims_m": [
+  0.45,
+  0.45,
+  0.52
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "metal",
+  "glass"
+ ],
+ "full_tris": 1532,
+ "web_tris": 1532,
+ "web_bytes": 121184,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "STB-CNG-FUT-045_ChromePolished001_Color_2k.jpg",
+  "STB-CNG-FUT-045_ChromePolished001_NormalGL_2k.jpg",
+  "STB-CNG-FUT-045_ChromePolished001_Roughness_2k.jpg",
+  "STB-CNG-FUT-045_GlassClear001_Color_2k.jpg",
+  "STB-CNG-FUT-045_GlassClear001_NormalGL_2k.jpg",
+  "STB-CNG-FUT-045_GlassClear001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/fut_b51.py, side_cone_glass)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/STB/STB-CNG-FUT-045/STB-CNG-FUT-045.blend",
+  "glb": "library/furniture/STB/STB-CNG-FUT-045/STB-CNG-FUT-045.glb",
+  "web_glb": "library/furniture/STB/STB-CNG-FUT-045/STB-CNG-FUT-045_web.glb",
+  "plan_svg": "library/furniture/STB/STB-CNG-FUT-045/STB-CNG-FUT-045_plan.svg",
+  "ifc": "library/furniture/STB/STB-CNG-FUT-045/STB-CNG-FUT-045.ifc",
+  "thumb": "library/furniture/STB/STB-CNG-FUT-045/STB-CNG-FUT-045_thumb.png",
+  "textures": "library/furniture/STB/STB-CNG-FUT-045/textures/"
+ },
+ "build_log": [
+  "   0.4s geometry ok dims=[0.45, 0.45, 0.52] faces=738 slots=['metal', 'glass']",
+  "   0.4s seat height None",
+  "   0.8s blend + full glb ok, textures=6",
+  "   1.9s plan svg ok",
+  "   2.1s ifc ok",
+  " 433.9s thumbnail ok",
+  " 434.1s web glb 0.12 MB, tex 1024px q82, tris 1532, draco=False"
+ ]
+}

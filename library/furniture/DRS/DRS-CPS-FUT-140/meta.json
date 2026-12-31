@@ -1,0 +1,51 @@
+{
+ "code": "DRS-CPS-FUT-140",
+ "dims_m": [
+  1.4,
+  0.5,
+  0.8
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "shell",
+  "base"
+ ],
+ "full_tris": 888,
+ "web_tris": 888,
+ "web_bytes": 160428,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "DRS-CPS-FUT-140_ChromePolished001_Color_2k.jpg",
+  "DRS-CPS-FUT-140_ChromePolished001_NormalGL_2k.jpg",
+  "DRS-CPS-FUT-140_ChromePolished001_Roughness_2k.jpg",
+  "DRS-CPS-FUT-140_GlossWhite001_Color_2k.jpg",
+  "DRS-CPS-FUT-140_GlossWhite001_NormalGL_2k.jpg",
+  "DRS-CPS-FUT-140_GlossWhite001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/fut_b51.py, dresser_capsule)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/DRS/DRS-CPS-FUT-140/DRS-CPS-FUT-140.blend",
+  "glb": "library/furniture/DRS/DRS-CPS-FUT-140/DRS-CPS-FUT-140.glb",
+  "web_glb": "library/furniture/DRS/DRS-CPS-FUT-140/DRS-CPS-FUT-140_web.glb",
+  "plan_svg": "library/furniture/DRS/DRS-CPS-FUT-140/DRS-CPS-FUT-140_plan.svg",
+  "ifc": "library/furniture/DRS/DRS-CPS-FUT-140/DRS-CPS-FUT-140.ifc",
+  "thumb": "library/furniture/DRS/DRS-CPS-FUT-140/DRS-CPS-FUT-140_thumb.png",
+  "textures": "library/furniture/DRS/DRS-CPS-FUT-140/textures/"
+ },
+ "build_log": [
+  "   0.2s geometry ok dims=[1.4, 0.5, 0.8] faces=528 slots=['shell', 'base']",
+  "   0.2s seat height None",
+  "   0.6s blend + full glb ok, textures=6",
+  "   1.7s plan svg ok",
+  "   2.2s ifc ok",
+  " 395.8s thumbnail ok",
+  " 396.1s web glb 0.16 MB, tex 1024px q82, tris 888, draco=False"
+ ]
+}
