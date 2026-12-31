@@ -1,0 +1,51 @@
+{
+ "code": "DCH-PUF-FUT-053",
+ "dims_m": [
+  0.52,
+  0.5684,
+  0.816
+ ],
+ "seat_height_m": 0.46,
+ "slots": [
+  "shell",
+  "fabric"
+ ],
+ "full_tris": 46996,
+ "web_tris": 24000,
+ "web_bytes": 838892,
+ "web_tex_px": 512,
+ "web_draco": false,
+ "textures": [
+  "DCH-PUF-FUT-053_Boucle001Grey_Color_2k.jpg",
+  "DCH-PUF-FUT-053_Boucle001Grey_NormalGL_2k.jpg",
+  "DCH-PUF-FUT-053_Boucle001Grey_Roughness_2k.jpg",
+  "DCH-PUF-FUT-053_GlossBlack001_Color_2k.jpg",
+  "DCH-PUF-FUT-053_GlossBlack001_NormalGL_2k.jpg",
+  "DCH-PUF-FUT-053_GlossBlack001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/fut_b59.py, dining_chair_puffy)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/DCH/DCH-PUF-FUT-053/DCH-PUF-FUT-053.blend",
+  "glb": "library/furniture/DCH/DCH-PUF-FUT-053/DCH-PUF-FUT-053.glb",
+  "web_glb": "library/furniture/DCH/DCH-PUF-FUT-053/DCH-PUF-FUT-053_web.glb",
+  "plan_svg": "library/furniture/DCH/DCH-PUF-FUT-053/DCH-PUF-FUT-053_plan.svg",
+  "ifc": "library/furniture/DCH/DCH-PUF-FUT-053/DCH-PUF-FUT-053.ifc",
+  "thumb": "library/furniture/DCH/DCH-PUF-FUT-053/DCH-PUF-FUT-053_thumb.png",
+  "textures": "library/furniture/DCH/DCH-PUF-FUT-053/textures/"
+ },
+ "build_log": [
+  "   1.2s geometry ok dims=[0.52, 0.5684, 0.816] faces=24646 slots=['shell', 'fabric']",
+  "   1.2s seat height 0.46",
+  "   1.9s blend + full glb ok, textures=6",
+  "  37.8s plan svg ok",
+  "  38.8s ifc ok",
+  " 401.7s thumbnail ok",
+  " 405.1s web glb 0.84 MB, tex 512px q75, tris 24000, draco=False"
+ ]
+}

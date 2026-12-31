@@ -1,0 +1,61 @@
+{
+ "code": "BED-PUF-FUT-160",
+ "dims_m": [
+  1.8,
+  2.28,
+  1.12
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "base",
+  "fabric",
+  "bedding",
+  "cushion"
+ ],
+ "full_tris": 182396,
+ "web_tris": 100000,
+ "web_bytes": 658284,
+ "web_tex_px": 512,
+ "web_draco": true,
+ "textures": [
+  "BED-PUF-FUT-160_Boucle001Grey_Color_2k.jpg",
+  "BED-PUF-FUT-160_Boucle001Grey_NormalGL_2k.jpg",
+  "BED-PUF-FUT-160_Boucle001Grey_Roughness_2k.jpg",
+  "BED-PUF-FUT-160_Fabric066Fog_Color_2k.jpg",
+  "BED-PUF-FUT-160_Fabric066Fog_NormalGL_2k.jpg",
+  "BED-PUF-FUT-160_Fabric066Fog_Roughness_2k.jpg",
+  "BED-PUF-FUT-160_Fabric066White_Color_2k.jpg",
+  "BED-PUF-FUT-160_Fabric066White_NormalGL_2k.jpg",
+  "BED-PUF-FUT-160_Fabric066White_Roughness_2k.jpg",
+  "BED-PUF-FUT-160_Metal046A_Color_2k.jpg",
+  "BED-PUF-FUT-160_Metal046A_Metalness_2k.jpg",
+  "BED-PUF-FUT-160_Metal046A_NormalGL_2k.jpg",
+  "BED-PUF-FUT-160_Metal046A_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/fut_b59.py, bed_puffy)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/BED/BED-PUF-FUT-160/BED-PUF-FUT-160.blend",
+  "glb": "library/furniture/BED/BED-PUF-FUT-160/BED-PUF-FUT-160.glb",
+  "web_glb": "library/furniture/BED/BED-PUF-FUT-160/BED-PUF-FUT-160_web.glb",
+  "plan_svg": "library/furniture/BED/BED-PUF-FUT-160/BED-PUF-FUT-160_plan.svg",
+  "ifc": "library/furniture/BED/BED-PUF-FUT-160/BED-PUF-FUT-160.ifc",
+  "thumb": "library/furniture/BED/BED-PUF-FUT-160/BED-PUF-FUT-160_thumb.png",
+  "textures": "library/furniture/BED/BED-PUF-FUT-160/textures/"
+ },
+ "build_log": [
+  "   2.5s geometry ok dims=[1.8, 2.28, 1.12] faces=95120 slots=['base', 'fabric', 'bedding', 'cushion']",
+  "   2.6s seat height None",
+  "full glb textures re-encoded JPEG q92 (17.8 MB)",
+  "  18.8s blend + full glb ok, textures=13",
+  "  52.1s plan svg ok",
+  "  53.2s ifc ok",
+  " 458.5s thumbnail ok",
+  " 491.1s web glb 0.66 MB, tex 512px q75, tris 100000, draco=True"
+ ]
+}

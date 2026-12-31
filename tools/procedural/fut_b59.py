@@ -23,6 +23,36 @@ def _puff(name, w, d, h, loc, r=None, crown=0.02):
     return o
 
 
+def _superell(name, a, b, c, loc, e=0.45, nu=96, nv=48):
+    """A smooth superellipsoid (half-axes a, b, c; e < 1 squares it off) for pillowy gloss or opal
+    pieces where a bevelled box would show its facets."""
+    import bmesh
+    def sp(w, m): return math.copysign(abs(w) ** m, w)
+    verts = [(0, 0, -c)]
+    for j in range(1, nv):
+        v = -math.pi / 2 + math.pi * j / nv
+        for i in range(nu):
+            u = 2 * math.pi * i / nu
+            cv = sp(math.cos(v), e)
+            verts.append((a * cv * sp(math.cos(u), e), b * cv * sp(math.sin(u), e), c * sp(math.sin(v), e)))
+    verts.append((0, 0, c))
+    faces = []
+    for i in range(nu):
+        faces.append((0, 1 + (i + 1) % nu, 1 + i))
+    for j in range(nv - 2):
+        r0 = 1 + j * nu; r1 = r0 + nu
+        for i in range(nu):
+            faces.append((r0 + i, r0 + (i + 1) % nu, r1 + (i + 1) % nu, r1 + i))
+    top = len(verts) - 1; r0 = 1 + (nv - 2) * nu
+    for i in range(nu):
+        faces.append((r0 + i, r0 + (i + 1) % nu, top))
+    me = bpy.data.meshes.new(name); me.from_pydata([(x + loc[0], y + loc[1], z + loc[2]) for x, y, z in verts], [], faces); me.update()
+    o = bpy.data.objects.new(name, me); bpy.context.collection.objects.link(o)
+    bm = bmesh.new(); bm.from_mesh(me); bmesh.ops.recalc_face_normals(bm, faces=bm.faces); bm.to_mesh(me); bm.free()
+    for p in me.polygons: p.use_smooth = True
+    return o
+
+
 def _fold(pts, t, width, plane="YZ", off=0.0, bevel=0.004):
     """A folded plane: a polyline profile thickened to t and extruded by width."""
     return pc.extrude("fold", _band(pts, t), width, plane, off, bevel)
@@ -55,11 +85,21 @@ def armchair_puffy(W=0.90, D=0.88, H=0.74, seat_h=0.40):
 
 
 def pouf_puffy_ring(Dm=0.60, H=0.40):
-    """Pouf: a pillowy torus ring of upholstery around a gloss centre disc that sits flush at the top."""
+    """Pouf: a pillowy upholstered ring with a deeply rounded section around a gloss centre disc
+    that sits just below the top."""
+    import bmesh
+    from shapely.geometry.polygon import orient
     P = {"fabric": [], "shell": []}
-    R = Dm / 2; r = H / 2
-    o = _ring("ring", R - r, r, r, 96, 32); P["fabric"].append(o)
-    P["shell"].append(pc.cyl("disc", R - 2 * r + 0.02, H * 0.92, (0, 0, 0.0), 64, 0.01))
+    R = Dm / 2; ri = R * 0.38; rc = min(0.09, (R - ri) / 2 - 0.005)
+    sec = orient(sbox(ri, 0.0, R, H).buffer(-rc).buffer(rc, quad_segs=10), 1)
+    pts = list(sec.exterior.coords)[:-1]
+    k0 = min(range(len(pts)), key=lambda i: (pts[i][1], pts[i][0]))
+    pts = pts[k0:] + pts[:k0]; pts.append(pts[0])
+    o = pc.lathe("ring", pts, 96)
+    bm = bmesh.new(); bm.from_mesh(o.data); bmesh.ops.remove_doubles(bm, verts=bm.verts, dist=1e-6)
+    bmesh.ops.recalc_face_normals(bm, faces=bm.faces); bm.to_mesh(o.data); o.data.update(); bm.free()
+    P["fabric"].append(o)
+    P["shell"].append(pc.cyl("disc", ri + 0.01, H - 0.03, (0, 0, 0.0), 64, 0.006))
     return P
 
 
@@ -254,7 +294,7 @@ def table_lamp_puffy(H=0.36):
     """Table lamp: a pillowy inflated opal cube glowing on a polished disc base."""
     P = {"glass": [], "metal": []}
     w = H - 0.03
-    P["glass"].append(_puff("cube", w, w, w, (0, 0, 0.03 + w / 2), w * 0.38))
+    P["glass"].append(_superell("cube", w / 2, w / 2, w / 2, (0, 0, 0.026 + w / 2), 0.40))
     P["metal"].append(pc.lathe("base", [(0, 0), (0.09, 0), (0.092, 0.006), (0.088, 0.031), (0, 0.031)], 64))
     return P
 
@@ -297,7 +337,7 @@ def vase_puffy(H=0.30):
     """Vase: a pillowy inflated gloss vessel like a soft cushion standing on end, with a small mouth."""
     P = {"ceramic": []}
     w = H * 0.70
-    o = _puff("v", w, w * 0.55, H, (0, 0, H / 2), w * 0.26)
+    o = _superell("v", w / 2, w * 0.275, H / 2, (0, 0, H / 2), 0.45)
     _cut(o, pc.cyl("mouth", 0.018, 0.10, (0, 0, H - 0.08), 24, 0.0)); P["ceramic"].append(o)
     return _ground(P)
 

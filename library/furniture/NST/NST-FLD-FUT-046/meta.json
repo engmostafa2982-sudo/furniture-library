@@ -1,0 +1,47 @@
+{
+ "code": "NST-FLD-FUT-046",
+ "dims_m": [
+  0.476,
+  0.38,
+  0.516
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "shell"
+ ],
+ "full_tris": 908,
+ "web_tris": 908,
+ "web_bytes": 102240,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "NST-FLD-FUT-046_GlossWhite001_Color_2k.jpg",
+  "NST-FLD-FUT-046_GlossWhite001_NormalGL_2k.jpg",
+  "NST-FLD-FUT-046_GlossWhite001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/fut_b59.py, nightstand_folded)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/NST/NST-FLD-FUT-046/NST-FLD-FUT-046.blend",
+  "glb": "library/furniture/NST/NST-FLD-FUT-046/NST-FLD-FUT-046.glb",
+  "web_glb": "library/furniture/NST/NST-FLD-FUT-046/NST-FLD-FUT-046_web.glb",
+  "plan_svg": "library/furniture/NST/NST-FLD-FUT-046/NST-FLD-FUT-046_plan.svg",
+  "ifc": "library/furniture/NST/NST-FLD-FUT-046/NST-FLD-FUT-046.ifc",
+  "thumb": "library/furniture/NST/NST-FLD-FUT-046/NST-FLD-FUT-046_thumb.png",
+  "textures": "library/furniture/NST/NST-FLD-FUT-046/textures/"
+ },
+ "build_log": [
+  "   0.2s geometry ok dims=[0.476, 0.38, 0.516] faces=566 slots=['shell']",
+  "   0.2s seat height None",
+  "   0.8s blend + full glb ok, textures=3",
+  "   1.7s plan svg ok",
+  "   2.5s ifc ok",
+  " 471.4s thumbnail ok",
+  " 471.5s web glb 0.10 MB, tex 1024px q82, tris 908, draco=False"
+ ]
+}

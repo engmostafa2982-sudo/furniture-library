@@ -1,0 +1,51 @@
+{
+ "code": "MIR-PUF-FUT-090",
+ "dims_m": [
+  0.7,
+  0.07,
+  0.94
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "fabric",
+  "glass"
+ ],
+ "full_tris": 91196,
+ "web_tris": 91196,
+ "web_bytes": 681980,
+ "web_tex_px": 1024,
+ "web_draco": true,
+ "textures": [
+  "MIR-PUF-FUT-090_Fabric066White_Color_2k.jpg",
+  "MIR-PUF-FUT-090_Fabric066White_NormalGL_2k.jpg",
+  "MIR-PUF-FUT-090_Fabric066White_Roughness_2k.jpg",
+  "MIR-PUF-FUT-090_Mirror001_Color_2k.jpg",
+  "MIR-PUF-FUT-090_Mirror001_NormalGL_2k.jpg",
+  "MIR-PUF-FUT-090_Mirror001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/fut_b59.py, mirror_puffy_frame)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/decor/MIR/MIR-PUF-FUT-090/MIR-PUF-FUT-090.blend",
+  "glb": "library/decor/MIR/MIR-PUF-FUT-090/MIR-PUF-FUT-090.glb",
+  "web_glb": "library/decor/MIR/MIR-PUF-FUT-090/MIR-PUF-FUT-090_web.glb",
+  "plan_svg": "library/decor/MIR/MIR-PUF-FUT-090/MIR-PUF-FUT-090_plan.svg",
+  "ifc": "library/decor/MIR/MIR-PUF-FUT-090/MIR-PUF-FUT-090.ifc",
+  "thumb": "library/decor/MIR/MIR-PUF-FUT-090/MIR-PUF-FUT-090_thumb.png",
+  "textures": "library/decor/MIR/MIR-PUF-FUT-090/textures/"
+ },
+ "build_log": [
+  "   1.8s geometry ok dims=[0.7, 0.07, 0.94] faces=47584 slots=['fabric', 'glass']",
+  "   1.8s seat height None",
+  "   4.9s blend + full glb ok, textures=6",
+  "  33.9s plan svg ok",
+  "  34.6s ifc ok",
+  " 431.5s thumbnail ok",
+  " 435.8s web glb 0.68 MB, tex 1024px q80, tris 91196, draco=True"
+ ]
+}

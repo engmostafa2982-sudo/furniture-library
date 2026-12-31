@@ -1,0 +1,60 @@
+{
+ "code": "TVU-PUF-FUT-240",
+ "dims_m": [
+  2.4,
+  0.44,
+  0.47
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "shell",
+  "fabric",
+  "base",
+  "light"
+ ],
+ "full_tris": 69180,
+ "web_tris": 24000,
+ "web_bytes": 881136,
+ "web_tex_px": 512,
+ "web_draco": false,
+ "textures": [
+  "TVU-PUF-FUT-240_Boucle001Grey_Color_2k.jpg",
+  "TVU-PUF-FUT-240_Boucle001Grey_NormalGL_2k.jpg",
+  "TVU-PUF-FUT-240_Boucle001Grey_Roughness_2k.jpg",
+  "TVU-PUF-FUT-240_GlassOpal001_Color_2k.jpg",
+  "TVU-PUF-FUT-240_GlassOpal001_NormalGL_2k.jpg",
+  "TVU-PUF-FUT-240_GlassOpal001_Roughness_2k.jpg",
+  "TVU-PUF-FUT-240_GlossBlack001_Color_2k.jpg",
+  "TVU-PUF-FUT-240_GlossBlack001_NormalGL_2k.jpg",
+  "TVU-PUF-FUT-240_GlossBlack001_Roughness_2k.jpg",
+  "TVU-PUF-FUT-240_Metal046A_Color_2k.jpg",
+  "TVU-PUF-FUT-240_Metal046A_Metalness_2k.jpg",
+  "TVU-PUF-FUT-240_Metal046A_NormalGL_2k.jpg",
+  "TVU-PUF-FUT-240_Metal046A_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/fut_b59.py, tv_unit_puffy_front)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/TVU/TVU-PUF-FUT-240/TVU-PUF-FUT-240.blend",
+  "glb": "library/furniture/TVU/TVU-PUF-FUT-240/TVU-PUF-FUT-240.glb",
+  "web_glb": "library/furniture/TVU/TVU-PUF-FUT-240/TVU-PUF-FUT-240_web.glb",
+  "plan_svg": "library/furniture/TVU/TVU-PUF-FUT-240/TVU-PUF-FUT-240_plan.svg",
+  "ifc": "library/furniture/TVU/TVU-PUF-FUT-240/TVU-PUF-FUT-240.ifc",
+  "thumb": "library/furniture/TVU/TVU-PUF-FUT-240/TVU-PUF-FUT-240_thumb.png",
+  "textures": "library/furniture/TVU/TVU-PUF-FUT-240/textures/"
+ },
+ "build_log": [
+  "   1.0s geometry ok dims=[2.4, 0.44, 0.47] faces=36220 slots=['shell', 'fabric', 'base', 'light']",
+  "   1.0s seat height None",
+  "   4.4s blend + full glb ok, textures=13",
+  "  30.4s plan svg ok",
+  "  31.2s ifc ok",
+  " 400.5s thumbnail ok",
+  " 410.5s web glb 0.88 MB, tex 512px q75, tris 24000, draco=False"
+ ]
+}

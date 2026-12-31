@@ -1,0 +1,47 @@
+{
+ "code": "KSF-PUF-FUT-080",
+ "dims_m": [
+  0.8,
+  0.55,
+  0.54
+ ],
+ "seat_height_m": 0.26,
+ "slots": [
+  "fabric"
+ ],
+ "full_tris": 90992,
+ "web_tris": 24000,
+ "web_bytes": 804640,
+ "web_tex_px": 512,
+ "web_draco": false,
+ "textures": [
+  "KSF-PUF-FUT-080_Boucle001Grey_Color_2k.jpg",
+  "KSF-PUF-FUT-080_Boucle001Grey_NormalGL_2k.jpg",
+  "KSF-PUF-FUT-080_Boucle001Grey_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/fut_b59.py, kids_sofa_puffy)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/KSF/KSF-PUF-FUT-080/KSF-PUF-FUT-080.blend",
+  "glb": "library/furniture/KSF/KSF-PUF-FUT-080/KSF-PUF-FUT-080.glb",
+  "web_glb": "library/furniture/KSF/KSF-PUF-FUT-080/KSF-PUF-FUT-080_web.glb",
+  "plan_svg": "library/furniture/KSF/KSF-PUF-FUT-080/KSF-PUF-FUT-080_plan.svg",
+  "ifc": "library/furniture/KSF/KSF-PUF-FUT-080/KSF-PUF-FUT-080.ifc",
+  "thumb": "library/furniture/KSF/KSF-PUF-FUT-080/KSF-PUF-FUT-080_thumb.png",
+  "textures": "library/furniture/KSF/KSF-PUF-FUT-080/textures/"
+ },
+ "build_log": [
+  "   0.9s geometry ok dims=[0.8, 0.55, 0.54] faces=47432 slots=['fabric']",
+  "   0.9s seat height 0.26",
+  "   1.3s blend + full glb ok, textures=3",
+  "  35.2s plan svg ok",
+  "  36.0s ifc ok",
+  " 499.6s thumbnail ok",
+  " 502.3s web glb 0.80 MB, tex 512px q75, tris 24000, draco=False"
+ ]
+}

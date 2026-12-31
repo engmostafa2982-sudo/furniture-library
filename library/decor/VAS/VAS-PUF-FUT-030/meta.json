@@ -1,0 +1,47 @@
+{
+ "code": "VAS-PUF-FUT-030",
+ "dims_m": [
+  0.21,
+  0.1155,
+  0.2999
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "ceramic"
+ ],
+ "full_tris": 9306,
+ "web_tris": 9306,
+ "web_bytes": 321832,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "VAS-PUF-FUT-030_Porcelain001_Color_2k.jpg",
+  "VAS-PUF-FUT-030_Porcelain001_NormalGL_2k.jpg",
+  "VAS-PUF-FUT-030_Porcelain001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/fut_b59.py, vase_puffy)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/decor/VAS/VAS-PUF-FUT-030/VAS-PUF-FUT-030.blend",
+  "glb": "library/decor/VAS/VAS-PUF-FUT-030/VAS-PUF-FUT-030.glb",
+  "web_glb": "library/decor/VAS/VAS-PUF-FUT-030/VAS-PUF-FUT-030_web.glb",
+  "plan_svg": "library/decor/VAS/VAS-PUF-FUT-030/VAS-PUF-FUT-030_plan.svg",
+  "ifc": "library/decor/VAS/VAS-PUF-FUT-030/VAS-PUF-FUT-030.ifc",
+  "thumb": "library/decor/VAS/VAS-PUF-FUT-030/VAS-PUF-FUT-030_thumb.png",
+  "textures": "library/decor/VAS/VAS-PUF-FUT-030/textures/"
+ },
+ "build_log": [
+  "   0.5s geometry ok dims=[0.21, 0.1155, 0.2999] faces=4633 slots=['ceramic']",
+  "   0.5s seat height None",
+  "   2.1s blend + full glb ok, textures=3",
+  "  15.9s plan svg ok",
+  "  17.1s ifc ok",
+  " 958.1s thumbnail ok",
+  " 961.0s web glb 0.32 MB, tex 1024px q82, tris 9306, draco=False"
+ ]
+}

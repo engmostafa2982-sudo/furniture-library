@@ -1,0 +1,60 @@
+{
+ "code": "TVU-PUF-FUT-190",
+ "dims_m": [
+  1.9,
+  0.44,
+  0.47
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "shell",
+  "fabric",
+  "base",
+  "light"
+ ],
+ "full_tris": 69180,
+ "web_tris": 69180,
+ "web_bytes": 863096,
+ "web_tex_px": 1024,
+ "web_draco": true,
+ "textures": [
+  "TVU-PUF-FUT-190_Fabric066White_Color_2k.jpg",
+  "TVU-PUF-FUT-190_Fabric066White_NormalGL_2k.jpg",
+  "TVU-PUF-FUT-190_Fabric066White_Roughness_2k.jpg",
+  "TVU-PUF-FUT-190_GlassOpal001_Color_2k.jpg",
+  "TVU-PUF-FUT-190_GlassOpal001_NormalGL_2k.jpg",
+  "TVU-PUF-FUT-190_GlassOpal001_Roughness_2k.jpg",
+  "TVU-PUF-FUT-190_GlossWhite001_Color_2k.jpg",
+  "TVU-PUF-FUT-190_GlossWhite001_NormalGL_2k.jpg",
+  "TVU-PUF-FUT-190_GlossWhite001_Roughness_2k.jpg",
+  "TVU-PUF-FUT-190_Metal046A_Color_2k.jpg",
+  "TVU-PUF-FUT-190_Metal046A_Metalness_2k.jpg",
+  "TVU-PUF-FUT-190_Metal046A_NormalGL_2k.jpg",
+  "TVU-PUF-FUT-190_Metal046A_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/fut_b59.py, tv_unit_puffy_front)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/TVU/TVU-PUF-FUT-190/TVU-PUF-FUT-190.blend",
+  "glb": "library/furniture/TVU/TVU-PUF-FUT-190/TVU-PUF-FUT-190.glb",
+  "web_glb": "library/furniture/TVU/TVU-PUF-FUT-190/TVU-PUF-FUT-190_web.glb",
+  "plan_svg": "library/furniture/TVU/TVU-PUF-FUT-190/TVU-PUF-FUT-190_plan.svg",
+  "ifc": "library/furniture/TVU/TVU-PUF-FUT-190/TVU-PUF-FUT-190.ifc",
+  "thumb": "library/furniture/TVU/TVU-PUF-FUT-190/TVU-PUF-FUT-190_thumb.png",
+  "textures": "library/furniture/TVU/TVU-PUF-FUT-190/textures/"
+ },
+ "build_log": [
+  "   0.8s geometry ok dims=[1.9, 0.44, 0.47] faces=36220 slots=['shell', 'fabric', 'base', 'light']",
+  "   0.8s seat height None",
+  "   5.2s blend + full glb ok, textures=13",
+  "  39.3s plan svg ok",
+  "  40.7s ifc ok",
+  " 449.2s thumbnail ok",
+  " 463.5s web glb 0.86 MB, tex 1024px q80, tris 69180, draco=True"
+ ]
+}

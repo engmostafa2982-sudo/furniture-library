@@ -1,0 +1,51 @@
+{
+ "code": "MJL-PUF-FUT-200",
+ "dims_m": [
+  2.0,
+  0.8055,
+  0.6601
+ ],
+ "seat_height_m": 0.28,
+ "slots": [
+  "fabric",
+  "accent"
+ ],
+ "full_tris": 136488,
+ "web_tris": 24000,
+ "web_bytes": 917084,
+ "web_tex_px": 512,
+ "web_draco": false,
+ "textures": [
+  "MJL-PUF-FUT-200_Boucle001Grey_Color_2k.jpg",
+  "MJL-PUF-FUT-200_Boucle001Grey_NormalGL_2k.jpg",
+  "MJL-PUF-FUT-200_Boucle001Grey_Roughness_2k.jpg",
+  "MJL-PUF-FUT-200_Fabric066White_Color_2k.jpg",
+  "MJL-PUF-FUT-200_Fabric066White_NormalGL_2k.jpg",
+  "MJL-PUF-FUT-200_Fabric066White_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/fut_b59.py, majlis_puffy_floor)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/MJL/MJL-PUF-FUT-200/MJL-PUF-FUT-200.blend",
+  "glb": "library/furniture/MJL/MJL-PUF-FUT-200/MJL-PUF-FUT-200.glb",
+  "web_glb": "library/furniture/MJL/MJL-PUF-FUT-200/MJL-PUF-FUT-200_web.glb",
+  "plan_svg": "library/furniture/MJL/MJL-PUF-FUT-200/MJL-PUF-FUT-200_plan.svg",
+  "ifc": "library/furniture/MJL/MJL-PUF-FUT-200/MJL-PUF-FUT-200.ifc",
+  "thumb": "library/furniture/MJL/MJL-PUF-FUT-200/MJL-PUF-FUT-200_thumb.png",
+  "textures": "library/furniture/MJL/MJL-PUF-FUT-200/textures/"
+ },
+ "build_log": [
+  "   1.9s geometry ok dims=[2.0, 0.8055, 0.6601] faces=71148 slots=['fabric', 'accent']",
+  "   2.0s seat height 0.28",
+  "   4.7s blend + full glb ok, textures=6",
+  "  38.8s plan svg ok",
+  "  39.6s ifc ok",
+  " 482.3s thumbnail ok",
+  " 494.5s web glb 0.92 MB, tex 512px q75, tris 24000, draco=False"
+ ]
+}

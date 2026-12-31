@@ -24,7 +24,7 @@
   {
    "check": "dims_match_catalogue",
    "pass": true,
-   "detail": "[0.5999 0.6    0.4   ] vs [0.5999 0.6    0.4   ]"
+   "detail": "[0.6 0.6 0.4] vs [0.6 0.6 0.4]"
   },
   {
    "check": "origin_footprint_centre_on_floor",
@@ -44,7 +44,7 @@
   {
    "check": "normals_consistent",
    "pass": true,
-   "detail": "1.30% of sampled faces point into the solid (40/3072)"
+   "detail": "0.00% of sampled faces point into the solid (0/4000)"
   },
   {
    "check": "no_duplicate_faces",
@@ -93,33 +93,33 @@
   },
   {
    "check": "glb_import_matches_blend",
-   "pass": false,
-   "detail": "slots=['POF-PRG-FUT-060__fabric'] bbox=[-0.2999 -0.3     0.    ]..[0.2999 0.3    0.4   ]"
+   "pass": true,
+   "detail": "slots=['POF-PRG-FUT-060__fabric', 'POF-PRG-FUT-060__shell'] bbox=[-0.3 -0.3  0. ]..[0.3 0.3 0.4]"
   },
   {
    "check": "gltf_round_trip",
    "pass": true,
-   "detail": "tris 6144->6144, slots equal=True"
+   "detail": "tris 9212->9212, slots equal=True"
   },
   {
    "check": "web_glb_under_1MB",
    "pass": true,
-   "detail": "0.697 MB"
+   "detail": "0.838 MB"
   },
   {
    "check": "web_same_name_slots",
-   "pass": false,
-   "detail": "['POF-PRG-FUT-060'] ['POF-PRG-FUT-060__fabric']"
+   "pass": true,
+   "detail": "['POF-PRG-FUT-060'] ['POF-PRG-FUT-060__fabric', 'POF-PRG-FUT-060__shell']"
   },
   {
    "check": "web_same_silhouette_origin",
    "pass": true,
-   "detail": "bbox diff max 0.0 mm, tris 6144"
+   "detail": "bbox diff max 0.0 mm, tris 9212"
   },
   {
    "check": "plan_svg_true_scale",
    "pass": true,
-   "detail": "639.9x640.0 mm incl. 20 mm margin"
+   "detail": "640.0x640.0 mm incl. 20 mm margin"
   },
   {
    "check": "ifc_valid",
@@ -137,12 +137,10 @@
    "detail": "Owned (made for this library); textures CC0 1.0 (ambientCG)"
   }
  ],
- "warnings": [
-  "1.30% sampled faces look inward-facing (thin shells / interpenetrating parts)"
- ],
+ "warnings": [],
  "review_flags": [],
- "pass": false,
- "web_bytes": 697460,
- "tris_full": 6144,
- "tris_web": 6144
+ "pass": true,
+ "web_bytes": 837656,
+ "tris_full": 9212,
+ "tris_web": 9212
 }

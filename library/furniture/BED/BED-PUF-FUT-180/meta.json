@@ -1,0 +1,58 @@
+{
+ "code": "BED-PUF-FUT-180",
+ "dims_m": [
+  2.0,
+  2.28,
+  1.12
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "base",
+  "fabric",
+  "bedding",
+  "cushion"
+ ],
+ "full_tris": 182396,
+ "web_tris": 24000,
+ "web_bytes": 973420,
+ "web_tex_px": 512,
+ "web_draco": false,
+ "textures": [
+  "BED-PUF-FUT-180_Fabric066Fog_Color_2k.jpg",
+  "BED-PUF-FUT-180_Fabric066Fog_NormalGL_2k.jpg",
+  "BED-PUF-FUT-180_Fabric066Fog_Roughness_2k.jpg",
+  "BED-PUF-FUT-180_Fabric066White_Color_2k.jpg",
+  "BED-PUF-FUT-180_Fabric066White_NormalGL_2k.jpg",
+  "BED-PUF-FUT-180_Fabric066White_Roughness_2k.jpg",
+  "BED-PUF-FUT-180_Metal046A_Color_2k.jpg",
+  "BED-PUF-FUT-180_Metal046A_Metalness_2k.jpg",
+  "BED-PUF-FUT-180_Metal046A_NormalGL_2k.jpg",
+  "BED-PUF-FUT-180_Metal046A_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/fut_b59.py, bed_puffy)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/BED/BED-PUF-FUT-180/BED-PUF-FUT-180.blend",
+  "glb": "library/furniture/BED/BED-PUF-FUT-180/BED-PUF-FUT-180.glb",
+  "web_glb": "library/furniture/BED/BED-PUF-FUT-180/BED-PUF-FUT-180_web.glb",
+  "plan_svg": "library/furniture/BED/BED-PUF-FUT-180/BED-PUF-FUT-180_plan.svg",
+  "ifc": "library/furniture/BED/BED-PUF-FUT-180/BED-PUF-FUT-180.ifc",
+  "thumb": "library/furniture/BED/BED-PUF-FUT-180/BED-PUF-FUT-180_thumb.png",
+  "textures": "library/furniture/BED/BED-PUF-FUT-180/textures/"
+ },
+ "build_log": [
+  "   2.3s geometry ok dims=[2.0, 2.28, 1.12] faces=95120 slots=['base', 'fabric', 'bedding', 'cushion']",
+  "   2.3s seat height None",
+  "full glb textures re-encoded JPEG q92 (16.9 MB)",
+  "  19.8s blend + full glb ok, textures=10",
+  "  50.7s plan svg ok",
+  "  51.2s ifc ok",
+  " 468.1s thumbnail ok",
+  " 496.1s web glb 0.97 MB, tex 512px q75, tris 24000, draco=False"
+ ]
+}
