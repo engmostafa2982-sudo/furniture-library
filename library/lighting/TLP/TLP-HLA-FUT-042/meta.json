@@ -1,0 +1,51 @@
+{
+ "code": "TLP-HLA-FUT-042",
+ "dims_m": [
+  0.4134,
+  0.184,
+  0.4316
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "glass",
+  "metal"
+ ],
+ "full_tris": 3828,
+ "web_tris": 3828,
+ "web_bytes": 197244,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "TLP-HLA-FUT-042_ChromePolished001_Color_2k.jpg",
+  "TLP-HLA-FUT-042_ChromePolished001_NormalGL_2k.jpg",
+  "TLP-HLA-FUT-042_ChromePolished001_Roughness_2k.jpg",
+  "TLP-HLA-FUT-042_GlassOpal001_Color_2k.jpg",
+  "TLP-HLA-FUT-042_GlassOpal001_NormalGL_2k.jpg",
+  "TLP-HLA-FUT-042_GlassOpal001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/fut_b50.py, table_lamp_halo_arc)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/lighting/TLP/TLP-HLA-FUT-042/TLP-HLA-FUT-042.blend",
+  "glb": "library/lighting/TLP/TLP-HLA-FUT-042/TLP-HLA-FUT-042.glb",
+  "web_glb": "library/lighting/TLP/TLP-HLA-FUT-042/TLP-HLA-FUT-042_web.glb",
+  "plan_svg": "library/lighting/TLP/TLP-HLA-FUT-042/TLP-HLA-FUT-042_plan.svg",
+  "ifc": "library/lighting/TLP/TLP-HLA-FUT-042/TLP-HLA-FUT-042.ifc",
+  "thumb": "library/lighting/TLP/TLP-HLA-FUT-042/TLP-HLA-FUT-042_thumb.png",
+  "textures": "library/lighting/TLP/TLP-HLA-FUT-042/textures/"
+ },
+ "build_log": [
+  "   0.2s geometry ok dims=[0.4134, 0.184, 0.4316] faces=1952 slots=['glass', 'metal']",
+  "   0.2s seat height None",
+  "   0.8s blend + full glb ok, textures=6",
+  "   4.2s plan svg ok",
+  "   4.7s ifc ok",
+  " 336.4s thumbnail ok",
+  " 336.6s web glb 0.20 MB, tex 1024px q82, tris 3828, draco=False"
+ ]
+}

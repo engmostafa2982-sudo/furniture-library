@@ -1,0 +1,56 @@
+{
+ "code": "CTB-MLD-FUT-090",
+ "dims_m": [
+  0.9,
+  0.9,
+  0.32
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "shell",
+  "base",
+  "light"
+ ],
+ "full_tris": 1240,
+ "web_tris": 1240,
+ "web_bytes": 296536,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "CTB-MLD-FUT-090_GlassOpal001_Color_2k.jpg",
+  "CTB-MLD-FUT-090_GlassOpal001_NormalGL_2k.jpg",
+  "CTB-MLD-FUT-090_GlassOpal001_Roughness_2k.jpg",
+  "CTB-MLD-FUT-090_GlossBlack001_Color_2k.jpg",
+  "CTB-MLD-FUT-090_GlossBlack001_NormalGL_2k.jpg",
+  "CTB-MLD-FUT-090_GlossBlack001_Roughness_2k.jpg",
+  "CTB-MLD-FUT-090_Metal046A_Color_2k.jpg",
+  "CTB-MLD-FUT-090_Metal046A_Metalness_2k.jpg",
+  "CTB-MLD-FUT-090_Metal046A_NormalGL_2k.jpg",
+  "CTB-MLD-FUT-090_Metal046A_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/fut_b50.py, coffee_monolith_led)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/CTB/CTB-MLD-FUT-090/CTB-MLD-FUT-090.blend",
+  "glb": "library/furniture/CTB/CTB-MLD-FUT-090/CTB-MLD-FUT-090.glb",
+  "web_glb": "library/furniture/CTB/CTB-MLD-FUT-090/CTB-MLD-FUT-090_web.glb",
+  "plan_svg": "library/furniture/CTB/CTB-MLD-FUT-090/CTB-MLD-FUT-090_plan.svg",
+  "ifc": "library/furniture/CTB/CTB-MLD-FUT-090/CTB-MLD-FUT-090.ifc",
+  "thumb": "library/furniture/CTB/CTB-MLD-FUT-090/CTB-MLD-FUT-090_thumb.png",
+  "textures": "library/furniture/CTB/CTB-MLD-FUT-090/textures/"
+ },
+ "build_log": [
+  "   0.2s geometry ok dims=[0.9, 0.9, 0.32] faces=824 slots=['shell', 'base', 'light']",
+  "   0.2s seat height None",
+  "   2.4s blend + full glb ok, textures=10",
+  "   4.0s plan svg ok",
+  "   4.6s ifc ok",
+  " 357.7s thumbnail ok",
+  " 359.8s web glb 0.30 MB, tex 1024px q82, tris 1240, draco=False"
+ ]
+}

@@ -1,0 +1,51 @@
+{
+ "code": "CLG-HLO-FUT-080",
+ "dims_m": [
+  0.832,
+  0.832,
+  0.0795
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "metal",
+  "glass"
+ ],
+ "full_tris": 9724,
+ "web_tris": 9724,
+ "web_bytes": 385428,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "CLG-HLO-FUT-080_ChromePolished001_Color_2k.jpg",
+  "CLG-HLO-FUT-080_ChromePolished001_NormalGL_2k.jpg",
+  "CLG-HLO-FUT-080_ChromePolished001_Roughness_2k.jpg",
+  "CLG-HLO-FUT-080_GlassOpal001_Color_2k.jpg",
+  "CLG-HLO-FUT-080_GlassOpal001_NormalGL_2k.jpg",
+  "CLG-HLO-FUT-080_GlassOpal001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/fut_b50.py, ceiling_halo_ring)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/lighting/CLG/CLG-HLO-FUT-080/CLG-HLO-FUT-080.blend",
+  "glb": "library/lighting/CLG/CLG-HLO-FUT-080/CLG-HLO-FUT-080.glb",
+  "web_glb": "library/lighting/CLG/CLG-HLO-FUT-080/CLG-HLO-FUT-080_web.glb",
+  "plan_svg": "library/lighting/CLG/CLG-HLO-FUT-080/CLG-HLO-FUT-080_plan.svg",
+  "ifc": "library/lighting/CLG/CLG-HLO-FUT-080/CLG-HLO-FUT-080.ifc",
+  "thumb": "library/lighting/CLG/CLG-HLO-FUT-080/CLG-HLO-FUT-080_thumb.png",
+  "textures": "library/lighting/CLG/CLG-HLO-FUT-080/textures/"
+ },
+ "build_log": [
+  "   0.4s geometry ok dims=[0.832, 0.832, 0.0795] faces=4788 slots=['metal', 'glass']",
+  "   0.4s seat height None",
+  "   0.9s blend + full glb ok, textures=6",
+  "  13.5s plan svg ok",
+  "  14.0s ifc ok",
+  " 272.2s thumbnail ok",
+  " 272.4s web glb 0.39 MB, tex 1024px q82, tris 9724, draco=False"
+ ]
+}

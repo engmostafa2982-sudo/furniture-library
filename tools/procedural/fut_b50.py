@@ -213,8 +213,9 @@ def pendant_disc_float(Dm=0.60, drop=1.0):
     top = 0.03 + drop
     for k in range(3):
         a = 2 * math.pi * k / 3 + math.pi / 2
-        P["metal"].append(_cable(f"c{k}", (R - 0.04) * math.cos(a), (R - 0.04) * math.sin(a), 0.03, top - 0.02, 0.0012))
-    P["metal"].append(pc.cyl("canopy", R - 0.02, 0.02, (0, 0, top - 0.02), 96, 0.003))
+        ca, sa = math.cos(a), math.sin(a)
+        P["metal"].append(pc.tube(f"c{k}", [((R - 0.04) * ca, (R - 0.04) * sa, 0.031), (0.045 * ca, 0.045 * sa, top - 0.021)], [0.0015, 0.0015], 8))
+    P["metal"].append(pc.cyl("canopy", 0.065, 0.02, (0, 0, top - 0.02), 64, 0.003))  # small ceiling canopy; cables converge to it
     return P
 
 
@@ -224,7 +225,7 @@ def floor_lamp_blade(H=1.60):
     P["metal"].append(pc.lathe("base", [(0, 0), (0.15, 0), (0.155, 0.007), (0.15, 0.022), (0, 0.022)], 64))
     bl = _rrect(0.09, H - 0.02, 0.04, 0, 0.022 + (H - 0.02) / 2 - 0.001)
     P["shell"].append(pc.extrude("blade", bl, 0.022, "YZ", 0.0, 0.004))
-    P["glass"].append(pc.extrude("led", _rrect(0.008, H - 0.20, 0.004, -0.045, 0.12 + (H - 0.20) / 2), 0.008, "YZ", 0.0, 0.0))
+    P["glass"].append(pc.extrude("led", _rrect(0.012, H - 0.20, 0.003, -0.046, 0.12 + (H - 0.20) / 2), 0.008, "YZ", 0.0, 0.0))
     return P
 
 

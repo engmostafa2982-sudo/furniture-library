@@ -1,0 +1,56 @@
+{
+ "code": "ART-LBX-FUT-120",
+ "dims_m": [
+  1.2,
+  0.041,
+  0.9
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "panel",
+  "light",
+  "metal"
+ ],
+ "full_tris": 6056,
+ "web_tris": 6056,
+ "web_bytes": 406148,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "ART-LBX-FUT-120_ChromePolished001_Color_2k.jpg",
+  "ART-LBX-FUT-120_ChromePolished001_NormalGL_2k.jpg",
+  "ART-LBX-FUT-120_ChromePolished001_Roughness_2k.jpg",
+  "ART-LBX-FUT-120_GlassOpal001_Color_2k.jpg",
+  "ART-LBX-FUT-120_GlassOpal001_NormalGL_2k.jpg",
+  "ART-LBX-FUT-120_GlassOpal001_Roughness_2k.jpg",
+  "ART-LBX-FUT-120_GlossBlack001_Color_2k.jpg",
+  "ART-LBX-FUT-120_GlossBlack001_NormalGL_2k.jpg",
+  "ART-LBX-FUT-120_GlossBlack001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/fut_b50.py, art_lightbox_orbit)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/decor/ART/ART-LBX-FUT-120/ART-LBX-FUT-120.blend",
+  "glb": "library/decor/ART/ART-LBX-FUT-120/ART-LBX-FUT-120.glb",
+  "web_glb": "library/decor/ART/ART-LBX-FUT-120/ART-LBX-FUT-120_web.glb",
+  "plan_svg": "library/decor/ART/ART-LBX-FUT-120/ART-LBX-FUT-120_plan.svg",
+  "ifc": "library/decor/ART/ART-LBX-FUT-120/ART-LBX-FUT-120.ifc",
+  "thumb": "library/decor/ART/ART-LBX-FUT-120/ART-LBX-FUT-120_thumb.png",
+  "textures": "library/decor/ART/ART-LBX-FUT-120/textures/"
+ },
+ "build_log": [
+  "cleanup: 2 degenerate faces dissolved",
+  "   0.3s geometry ok dims=[1.2, 0.041, 0.9] faces=4219 slots=['panel', 'light', 'metal']",
+  "   0.3s seat height None",
+  "   1.0s blend + full glb ok, textures=9",
+  "   5.3s plan svg ok",
+  "   5.8s ifc ok",
+  " 465.2s thumbnail ok",
+  " 465.5s web glb 0.41 MB, tex 1024px q82, tris 6056, draco=False"
+ ]
+}

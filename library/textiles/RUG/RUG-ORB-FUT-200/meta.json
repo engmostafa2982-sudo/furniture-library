@@ -1,0 +1,51 @@
+{
+ "code": "RUG-ORB-FUT-200",
+ "dims_m": [
+  2.0,
+  3.0,
+  0.014
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "accent",
+  "fabric"
+ ],
+ "full_tris": 24396,
+ "web_tris": 24396,
+ "web_bytes": 329796,
+ "web_tex_px": 512,
+ "web_draco": true,
+ "textures": [
+  "RUG-ORB-FUT-200_Fabric066Fog_Color_2k.jpg",
+  "RUG-ORB-FUT-200_Fabric066Fog_NormalGL_2k.jpg",
+  "RUG-ORB-FUT-200_Fabric066Fog_Roughness_2k.jpg",
+  "RUG-ORB-FUT-200_Fabric066White_Color_2k.jpg",
+  "RUG-ORB-FUT-200_Fabric066White_NormalGL_2k.jpg",
+  "RUG-ORB-FUT-200_Fabric066White_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/fut_b50.py, rug_orbit_lines)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/textiles/RUG/RUG-ORB-FUT-200/RUG-ORB-FUT-200.blend",
+  "glb": "library/textiles/RUG/RUG-ORB-FUT-200/RUG-ORB-FUT-200.glb",
+  "web_glb": "library/textiles/RUG/RUG-ORB-FUT-200/RUG-ORB-FUT-200_web.glb",
+  "plan_svg": "library/textiles/RUG/RUG-ORB-FUT-200/RUG-ORB-FUT-200_plan.svg",
+  "ifc": "library/textiles/RUG/RUG-ORB-FUT-200/RUG-ORB-FUT-200.ifc",
+  "thumb": "library/textiles/RUG/RUG-ORB-FUT-200/RUG-ORB-FUT-200_thumb.png",
+  "textures": "library/textiles/RUG/RUG-ORB-FUT-200/textures/"
+ },
+ "build_log": [
+  "   0.6s geometry ok dims=[2.0, 3.0, 0.014] faces=15236 slots=['accent', 'fabric']",
+  "   0.6s seat height None",
+  "   5.8s blend + full glb ok, textures=6",
+  "  51.0s plan svg ok",
+  "  52.4s ifc ok",
+  " 349.0s thumbnail ok",
+  " 362.4s web glb 0.33 MB, tex 512px q75, tris 24396, draco=True"
+ ]
+}

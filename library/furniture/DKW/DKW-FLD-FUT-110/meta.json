@@ -1,0 +1,51 @@
+{
+ "code": "DKW-FLD-FUT-110",
+ "dims_m": [
+  1.1,
+  0.5,
+  0.103
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "shell",
+  "light"
+ ],
+ "full_tris": 440,
+ "web_tris": 440,
+ "web_bytes": 87828,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "DKW-FLD-FUT-110_GlassOpal001_Color_2k.jpg",
+  "DKW-FLD-FUT-110_GlassOpal001_NormalGL_2k.jpg",
+  "DKW-FLD-FUT-110_GlassOpal001_Roughness_2k.jpg",
+  "DKW-FLD-FUT-110_GlossBlack001_Color_2k.jpg",
+  "DKW-FLD-FUT-110_GlossBlack001_NormalGL_2k.jpg",
+  "DKW-FLD-FUT-110_GlossBlack001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/fut_b50.py, desk_wall_floating_led)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/DKW/DKW-FLD-FUT-110/DKW-FLD-FUT-110.blend",
+  "glb": "library/furniture/DKW/DKW-FLD-FUT-110/DKW-FLD-FUT-110.glb",
+  "web_glb": "library/furniture/DKW/DKW-FLD-FUT-110/DKW-FLD-FUT-110_web.glb",
+  "plan_svg": "library/furniture/DKW/DKW-FLD-FUT-110/DKW-FLD-FUT-110_plan.svg",
+  "ifc": "library/furniture/DKW/DKW-FLD-FUT-110/DKW-FLD-FUT-110.ifc",
+  "thumb": "library/furniture/DKW/DKW-FLD-FUT-110/DKW-FLD-FUT-110_thumb.png",
+  "textures": "library/furniture/DKW/DKW-FLD-FUT-110/textures/"
+ },
+ "build_log": [
+  "   0.2s geometry ok dims=[1.1, 0.5, 0.103] faces=268 slots=['shell', 'light']",
+  "   0.2s seat height None",
+  "   0.7s blend + full glb ok, textures=6",
+  "   1.2s plan svg ok",
+  "   1.6s ifc ok",
+  " 252.2s thumbnail ok",
+  " 252.4s web glb 0.09 MB, tex 1024px q82, tris 440, draco=False"
+ ]
+}
