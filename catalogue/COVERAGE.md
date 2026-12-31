@@ -1,6 +1,6 @@
 # Library coverage against the room kits
 
-Generated 2026-12-31 by `tools/coverage.py` from `catalogue/items.json` (1650 items, rejected excluded) and the required kits in `catalogue/room_kits.json`. Updated automatically by `tools/make_catalogue.py` after every batch.
+Generated 2026-12-31 by `tools/coverage.py` from `catalogue/items.json` (1662 items, rejected excluded) and the required kits in `catalogue/room_kits.json`. Updated automatically by `tools/make_catalogue.py` after every batch.
 
 How it is scored:
 * Each room has a required kit of categories. Each category has a minimum number of distinct items per style.
@@ -9,7 +9,7 @@ How it is scored:
 * A cell's coverage is the weighted share of its kit that is met.
 * Priority = room market weight x style market weight x (weighted missing items + 4 per missing core category). The market weights are estimates and can be edited in `room_kits.json`.
 
-Overall coverage **88%**. **29 of 48** style-room cells have every core category.
+Overall coverage **89%**. **30 of 48** style-room cells have every core category.
 
 ## Matrix (coverage %, and missing core categories)
 
@@ -18,7 +18,7 @@ Overall coverage **88%**. **29 of 48** style-room cells have every core category
 | modern_classic | 100% | 100% | 100% | 91% | 100% | 100% | 18% (6 core) | 86% (2 core) |
 | modern_arabic | 99% | 100% | 86% (2 core) | 86% (1 core) | 85% (1 core) | 100% | 16% (7 core) | 80% (2 core) |
 | modern | 100% | 100% | 100% | 100% | 100% | 100% | 98% | 100% |
-| warm_contemporary | 97% | 100% | 100% | 100% | 100% | 95% (1 core) | 88% | 86% (1 core) |
+| warm_contemporary | 97% | 100% | 100% | 100% | 100% | 95% (1 core) | 88% | 94% |
 | scandinavian | 87% (2 core) | 98% | 93% (2 core) | 100% | 82% (2 core) | 88% (2 core) | 100% | 95% (1 core) |
 | bohemian | 84% | 98% | 100% | 56% (4 core) | 28% (8 core) | 87% (2 core) | 70% (4 core) | 67% (3 core) |
 
@@ -164,24 +164,23 @@ Recomputed after every batch, so the plan follows what was actually built. Batch
 | scandinavian | living | Mirror (مراية) | finish | 1 | gap |
 | modern_arabic | dining | Dining chair (كرسي سفرة) | core | 2 | gap |
 | modern_arabic | dining | Serving trolley (ترولي تقديم) | complete | 1 | gap |
-| warm_contemporary | home_office | Office chair (كرسي مكتب) | core | 2 | gap |
-| warm_contemporary | home_office | Desk accessories (إكسسوارات مكتب) | complete | 3 | gap |
 | warm_contemporary | entrance | Shoe storage (جزامة) | core | 1 | gap |
 | warm_contemporary | children_bedroom | Baskets / toy boxes (سلال وصناديق لعب) | complete | 1 | gap |
 | warm_contemporary | children_bedroom | Play items (ألعاب) | complete | 1 | gap |
 | warm_contemporary | children_bedroom | Wall art (لوحات) | finish | 2 | gap |
 | warm_contemporary | children_bedroom | Cushions / throws (خداديات وشالات) | finish | 1 | gap |
 | bohemian | majlis | Arabic coffee / tea service (دلة وطقم ضيافة) | complete | 2 | gap |
+| bohemian | majlis | Display / storage (عرض وتخزين) | complete | 1 | gap |
+| bohemian | majlis | Wall panels / mouldings (تجاليد وبراويز) | finish | 1 | gap |
+| warm_contemporary | home_office | Desk accessories (إكسسوارات مكتب) | complete | 3 | gap |
 
-### Next batch 5: majlis, modern_arabic (7 items)
+### Next batch 5: majlis, modern_arabic (5 items)
 
 | Style | Room | Category | Tier | Items | Why |
 |---|---|---|---|---|---|
 | modern_arabic | majlis | Arabic coffee / tea service (دلة وطقم ضيافة) | complete | 1 | gap |
 | modern_arabic | home_office | Desk accessories (إكسسوارات مكتب) | complete | 1 | gap |
 | warm_contemporary | majlis | Incense burner (mabkhara) (مبخرة) | complete | 1 | gap |
-| bohemian | majlis | Display / storage (عرض وتخزين) | complete | 1 | gap |
-| bohemian | majlis | Wall panels / mouldings (تجاليد وبراويز) | finish | 1 | gap |
 | modern | children_bedroom | Baskets / toy boxes (سلال وصناديق لعب) | complete | 1 | gap |
 | bohemian | living | Console / sideboard (كونسول / بوفيه) | complete | 1 | gap |
 
@@ -201,13 +200,13 @@ Recomputed after every batch, so the plan follows what was actually built. Batch
 * **modern_arabic / dining**: coverage 86%, priority 9.6. Missing: Dining chair x2 (core); Serving trolley x1 (complete)
 * **bohemian / home_office**: coverage 67%, priority 8.25. Missing: Desk x2 (core); Office chair x2 (core); Ceiling light x1 (core); Desk accessories x3 (complete)
 * **scandinavian / master_bedroom**: coverage 93%, priority 7.56. Missing: Nightstand x1 (core); Wardrobe x1 (core)
-* **warm_contemporary / home_office**: coverage 86%, priority 7.2. Missing: Office chair x2 (core); Desk accessories x3 (complete)
 * **bohemian / entrance**: coverage 87%, priority 6.3. Missing: Console / foyer table x2 (core); Doors x1 (core); Wall panels / mouldings x1 (finish)
 * **scandinavian / entrance**: coverage 88%, priority 5.88. Missing: Console / foyer table x1 (core); Shoe storage x1 (core)
 * **bohemian / majlis**: coverage 84%, priority 4.5. Missing: Incense burner (mabkhara) x1 (complete); Arabic coffee / tea service x2 (complete); Display / storage x1 (complete); Wall panels / mouldings x1 (finish)
 * **warm_contemporary / entrance**: coverage 95%, priority 4.41. Missing: Shoe storage x1 (core)
 * **warm_contemporary / children_bedroom**: coverage 88%, priority 3.78. Missing: Baskets / toy boxes x1 (complete); Play items x1 (complete); Wall art x2 (finish); Cushions / throws x1 (finish)
 * **modern_classic / dining**: coverage 91%, priority 3.2. Missing: Serving trolley x1 (complete); Table setting x1 (complete)
+* **warm_contemporary / home_office**: coverage 94%, priority 2.7. Missing: Desk accessories x3 (complete)
 * **scandinavian / home_office**: coverage 95%, priority 2.1. Missing: Office chair x1 (core)
 * **modern_arabic / majlis**: coverage 99%, priority 2.0. Missing: Arabic coffee / tea service x1 (complete)
 * **warm_contemporary / majlis**: coverage 97%, priority 1.8. Missing: Incense burner (mabkhara) x1 (complete)

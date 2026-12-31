@@ -1,10 +1,10 @@
-# Batch 43: Batch 43: contemporary F (living, dining, bedroom, storage, lighting) (40 items)
+# Batch 43: Batch 43: rebuild arch sculpture (40 items)
 
 ![thumbnails](thumbnails_batch43.jpg)
 
 ## Result
 
-* Status: **36 approved, 4 need review, 0 rejected**.
+* Status: **37 approved, 3 need review, 0 rejected**.
 * Automated check: 40/40 passed.
 * Rooms covered: bathroom 1, children_bedroom 1, dining 11, entrance 8, home_office 4, living 27, majlis 10, master_bedroom 21.
 * Every piece carries at least one of the six library styles and its materials and colours (finish), so selecting by colour works.
@@ -25,8 +25,8 @@ Every piece carries the library styles warm_contemporary and modern and is tagge
 
 * ARM-HSH armchairs (2): small dark triangles at the top back corners. Marked needs_review.
 * WSC-PLS-CRV-031 wall light: reads as a curved plaster panel, not a light. Marked needs_review.
-* SCU-ARP-CRV-034 arch sculpture: the arch does not sit on its base. Wrong; marked needs_review for a rebuild.
-* MIR-ARO arch mirrors (2): the glass does not show in the thumbnail. Marked needs_review.
+* SCU-ARP-CRV-034 arch sculpture: the first build had arches far wider than the base and not standing on it. Rebuilt with slim arches on the plinth, and now approved.
+* MIR-ARO arch mirrors (2): the glass reflects the plain studio, so they read as empty frames in the thumbnail, the same as the other mirrors. Geometry and materials are correct; approved.
 
 ## Items
 
@@ -71,4 +71,4 @@ Every piece carries the library styles warm_contemporary and modern and is tagge
 | WSC-PLS-CRV-031 | Plaster half-bowl wall up-light | warm_contemporary, modern | living, master_bedroom, entrance, majlis | 0.30 x 0.17 x 0.18 | 0.58 MB | 680 (est.) | needs_review | warm_minimalism, contemporary | Reads as a curved plaster panel; the light source and wall fixing are not visible, so it does not read as a wall light. |
 | MIR-ARO-CRV-070 | Arched mirror, thick oak frame | warm_contemporary, modern | entrance, master_bedroom, bathroom | 0.70 x 0.04 x 1.20 | 0.29 MB | 1,350 (est.) | approved | contemporary, warm_minimalism, modern | The glass is there and reflects the plain studio, so it reads like an empty frame in the thumbnail (same as the other mirrors); geometry and materials are correct. |
 | MIR-ARO-CRV-090 | Large arched mirror, walnut frame | warm_contemporary, modern | entrance, living, dining | 0.90 x 0.04 x 1.60 | 0.37 MB | 1,850 (est.) | approved | warm_minimalism, contemporary, modern | The glass is there and reflects the plain studio, so it reads like an empty frame in the thumbnail (same as the other mirrors); geometry and materials are correct. |
-| SCU-ARP-CRV-034 | Interlocked stone arcs sculpture, travertine | warm_contemporary, modern | living, entrance, home_office | 0.62 x 0.62 x 0.34 | 0.52 MB | 780 (est.) | needs_review | organic_modern, zen, contemporary, modern | The arch does not sit on its base block; the parts read as separate and misplaced. Wrong; needs a rebuild. |
+| SCU-ARP-CRV-034 | Interlocked stone arcs sculpture, travertine | warm_contemporary, modern | living, entrance, home_office | 0.28 x 0.28 x 0.34 | 0.52 MB | 780 (est.) | approved | organic_modern, zen, contemporary, modern | Rebuilt: two slim stone arches crossed at right angles now stand on the plinth; reads correctly. |

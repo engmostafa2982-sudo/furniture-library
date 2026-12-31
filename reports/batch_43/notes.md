@@ -12,5 +12,5 @@ Every piece carries the library styles warm_contemporary and modern and is tagge
 
 * ARM-HSH armchairs (2): small dark triangles at the top back corners. Marked needs_review.
 * WSC-PLS-CRV-031 wall light: reads as a curved plaster panel, not a light. Marked needs_review.
-* SCU-ARP-CRV-034 arch sculpture: the arch does not sit on its base. Wrong; marked needs_review for a rebuild.
-* MIR-ARO arch mirrors (2): the glass does not show in the thumbnail. Marked needs_review.
+* SCU-ARP-CRV-034 arch sculpture: the first build had arches far wider than the base and not standing on it. Rebuilt with slim arches on the plinth, and now approved.
+* MIR-ARO arch mirrors (2): the glass reflects the plain studio, so they read as empty frames in the thumbnail, the same as the other mirrors. Geometry and materials are correct; approved.

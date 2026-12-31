@@ -24,7 +24,7 @@
   {
    "check": "dims_match_catalogue",
    "pass": true,
-   "detail": "[0.62 0.62 0.34] vs [0.62 0.62 0.34]"
+   "detail": "[0.28 0.28 0.34] vs [0.28 0.28 0.34]"
   },
   {
    "check": "origin_footprint_centre_on_floor",
@@ -94,7 +94,7 @@
   {
    "check": "glb_import_matches_blend",
    "pass": true,
-   "detail": "slots=['SCU-ARP-CRV-034__base', 'SCU-ARP-CRV-034__stone'] bbox=[-0.31 -0.31  0.  ]..[0.31 0.31 0.34]"
+   "detail": "slots=['SCU-ARP-CRV-034__base', 'SCU-ARP-CRV-034__stone'] bbox=[-0.14 -0.14  0.  ]..[0.14 0.14 0.34]"
   },
   {
    "check": "gltf_round_trip",
@@ -119,12 +119,12 @@
   {
    "check": "plan_svg_true_scale",
    "pass": true,
-   "detail": "660.0x660.0 mm incl. 20 mm margin"
+   "detail": "320.0x320.0 mm incl. 20 mm margin"
   },
   {
    "check": "ifc_valid",
    "pass": true,
-   "detail": "dims [0.62 0.62 0.34]"
+   "detail": "dims [0.28 0.28 0.34]"
   },
   {
    "check": "thumbnail",
@@ -140,7 +140,7 @@
  "warnings": [],
  "review_flags": [],
  "pass": true,
- "web_bytes": 516484,
+ "web_bytes": 516488,
  "tris_full": 3204,
  "tris_web": 3204
 }

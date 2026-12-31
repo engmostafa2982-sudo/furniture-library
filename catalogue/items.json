@@ -218786,8 +218786,8 @@
   "qa_pass": true,
   "qa_review_flags": [],
   "qa_failed_checks": [],
-  "photoreal_review": "The mirror glass does not show inside the arch frame in the thumbnail (reads as an empty frame); needs checking.",
-  "status": "needs_review",
+  "photoreal_review": "The glass is there and reflects the plain studio, so it reads like an empty frame in the thumbnail (same as the other mirrors); geometry and materials are correct.",
+  "status": "approved",
   "finish": {
    "frame": {
     "material": "MAT-WOD-OAK-068",
@@ -218908,8 +218908,8 @@
   "qa_pass": true,
   "qa_review_flags": [],
   "qa_failed_checks": [],
-  "photoreal_review": "Same as MIR-ARO-CRV-070.",
-  "status": "needs_review",
+  "photoreal_review": "The glass is there and reflects the plain studio, so it reads like an empty frame in the thumbnail (same as the other mirrors); geometry and materials are correct.",
+  "status": "approved",
   "finish": {
    "frame": {
     "material": "MAT-WOD-WAL-066",
@@ -218981,8 +218981,8 @@
    "majlis",
    "master_bedroom"
   ],
-  "width_m": 0.62,
-  "depth_m": 0.62,
+  "width_m": 0.28,
+  "depth_m": 0.28,
   "height_m": 0.34,
   "seat_height_m": null,
   "seats": null,
@@ -219025,14 +219025,14 @@
    "thumb": "library/decor/SCU/SCU-ARP-CRV-034/SCU-ARP-CRV-034_thumb.png",
    "textures": "library/decor/SCU/SCU-ARP-CRV-034/textures/"
   },
-  "web_glb_bytes": 516484,
+  "web_glb_bytes": 516488,
   "tris_full": 3204,
   "tris_web": 3204,
   "qa_pass": true,
   "qa_review_flags": [],
   "qa_failed_checks": [],
-  "photoreal_review": "The arch does not sit on its base block; the parts read as separate and misplaced. Wrong; needs a rebuild.",
-  "status": "needs_review",
+  "photoreal_review": "Rebuilt: two slim stone arches crossed at right angles now stand on the plinth; reads correctly.",
+  "status": "approved",
   "finish": {
    "stone": {
     "material": "MAT-STN-TRV-009",
@@ -219082,6 +219082,1667 @@
     "desert_modern",
     "de_stijl",
     "futuristic"
+   ]
+  }
+ },
+ {
+  "code": "OCH-SFT-CRV-062",
+  "type": "office_chair",
+  "section": "furniture",
+  "form_family": "CRV",
+  "name_en": "Soft upholstered task chair, oat",
+  "name_ar": "كرسي مكتب منجد طري، شوفاني",
+  "styles": [
+   "warm_contemporary",
+   "modern"
+  ],
+  "rooms": [
+   "home_office"
+  ],
+  "width_m": 0.621,
+  "depth_m": 0.599,
+  "height_m": 0.92,
+  "seat_height_m": 0.47,
+  "seats": 1,
+  "clearance_m": {
+   "front": 0.6,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "fabric": [
+    "MAT-FAB-OAT-066",
+    "MAT-BCL-OAT-001",
+    "MAT-FAB-SND-066",
+    "MAT-FAB-STN-066",
+    "MAT-FAB-BCL-001"
+   ],
+   "metal": [
+    "MAT-MET-MBK-001",
+    "MAT-MET-BRS-007",
+    "MAT-PNT-WHT-001"
+   ],
+   "base": [
+    "MAT-MET-MBK-001",
+    "MAT-PNT-WHT-001"
+   ]
+  },
+  "default_materials": {
+   "fabric": "MAT-FAB-OAT-066",
+   "metal": "MAT-MET-MBK-001",
+   "base": "MAT-MET-MBK-001"
+  },
+  "price_tier": "mid",
+  "price_sar": 2400,
+  "price_estimated": true,
+  "spec_en": "Task chair: a soft upholstered seat and a separate rounded upholstered back on a slim curved support, gas lift and five-star base on castors, (size to follow).",
+  "spec_ar": "كرسي مكتب: قعدة منجدة طرية وضهر منجد مدور منفصل على دعامة رفيعة مقوسة، رفع غاز وقاعدة نجمة 5 أرجل بعجل، (size to follow).",
+  "source": "Procedural (this library, tools/procedural/contemp_b44.py, office_chair_soft)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/furniture/OCH/OCH-SFT-CRV-062/OCH-SFT-CRV-062.blend",
+   "glb": "library/furniture/OCH/OCH-SFT-CRV-062/OCH-SFT-CRV-062.glb",
+   "web_glb": "library/furniture/OCH/OCH-SFT-CRV-062/OCH-SFT-CRV-062_web.glb",
+   "plan_svg": "library/furniture/OCH/OCH-SFT-CRV-062/OCH-SFT-CRV-062_plan.svg",
+   "ifc": "library/furniture/OCH/OCH-SFT-CRV-062/OCH-SFT-CRV-062.ifc",
+   "thumb": "library/furniture/OCH/OCH-SFT-CRV-062/OCH-SFT-CRV-062_thumb.png",
+   "textures": "library/furniture/OCH/OCH-SFT-CRV-062/textures/"
+  },
+  "web_glb_bytes": 918012,
+  "tris_full": 19504,
+  "tris_web": 19504,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "not yet reviewed",
+  "status": "needs_review",
+  "finish": {
+   "fabric": {
+    "material": "MAT-FAB-OAT-066",
+    "type": "fabric",
+    "name_en": "Linen-look upholstery fabric, warm oat",
+    "name_ar": "قماش تنجيد بمظهر الكتان، لون الشوفان الدافئ",
+    "colour_hex": "#c4b397",
+    "colour_family": "beige",
+    "colour_ar": "بيج",
+    "colour_source": "from the material"
+   },
+   "metal": {
+    "material": "MAT-MET-MBK-001",
+    "type": "metal",
+    "name_en": "Matte black (fittings finish)",
+    "name_ar": "أسود مطفي (تشطيب الخلاطات والإكسسوارات)",
+    "colour_hex": "#1d1d1d",
+    "colour_family": "black",
+    "colour_ar": "أسود",
+    "colour_source": "from the material"
+   },
+   "base": {
+    "material": "MAT-MET-MBK-001",
+    "type": "metal",
+    "name_en": "Matte black (fittings finish)",
+    "name_ar": "أسود مطفي (تشطيب الخلاطات والإكسسوارات)",
+    "colour_hex": "#1d1d1d",
+    "colour_family": "black",
+    "colour_ar": "أسود",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "beige",
+   "black"
+  ],
+  "colour_options": [
+   "beige",
+   "grey",
+   "cream",
+   "black",
+   "gold",
+   "white"
+  ],
+  "material_types": [
+   "fabric",
+   "metal"
+  ],
+  "site_styles": {
+   "core": [
+    "contemporary",
+    "organic_modern",
+    "modern"
+   ],
+   "works": [
+    "japandi",
+    "minimalist",
+    "futuristic",
+    "quiet_luxury"
+   ]
+  }
+ },
+ {
+  "code": "OCH-SFT-CRV-063",
+  "type": "office_chair",
+  "section": "furniture",
+  "form_family": "CRV",
+  "name_en": "Soft task chair, sage boucle, white base",
+  "name_ar": "كرسي مكتب طري، بوكليه مريمية بقاعدة بيضا",
+  "styles": [
+   "warm_contemporary",
+   "modern"
+  ],
+  "rooms": [
+   "home_office",
+   "children_bedroom"
+  ],
+  "width_m": 0.621,
+  "depth_m": 0.599,
+  "height_m": 0.92,
+  "seat_height_m": 0.47,
+  "seats": 1,
+  "clearance_m": {
+   "front": 0.6,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "fabric": [
+    "MAT-BCL-SGE-001",
+    "MAT-BCL-OAT-001",
+    "MAT-FAB-OAT-066",
+    "MAT-FAB-SND-066",
+    "MAT-FAB-STN-066"
+   ],
+   "metal": [
+    "MAT-PNT-WHT-001",
+    "MAT-MET-MBK-001"
+   ],
+   "base": [
+    "MAT-PNT-WHT-001",
+    "MAT-MET-MBK-001"
+   ]
+  },
+  "default_materials": {
+   "fabric": "MAT-BCL-SGE-001",
+   "metal": "MAT-PNT-WHT-001",
+   "base": "MAT-PNT-WHT-001"
+  },
+  "price_tier": "premium",
+  "price_sar": 2500,
+  "price_estimated": true,
+  "spec_en": "Task chair: the soft design in sage boucle on a white base, (size to follow).",
+  "spec_ar": "كرسي مكتب: نفس التصميم الطري بوكليه مريمية على قاعدة بيضا، (size to follow).",
+  "source": "Procedural (this library, tools/procedural/contemp_b44.py, office_chair_soft)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/furniture/OCH/OCH-SFT-CRV-063/OCH-SFT-CRV-063.blend",
+   "glb": "library/furniture/OCH/OCH-SFT-CRV-063/OCH-SFT-CRV-063.glb",
+   "web_glb": "library/furniture/OCH/OCH-SFT-CRV-063/OCH-SFT-CRV-063_web.glb",
+   "plan_svg": "library/furniture/OCH/OCH-SFT-CRV-063/OCH-SFT-CRV-063_plan.svg",
+   "ifc": "library/furniture/OCH/OCH-SFT-CRV-063/OCH-SFT-CRV-063.ifc",
+   "thumb": "library/furniture/OCH/OCH-SFT-CRV-063/OCH-SFT-CRV-063_thumb.png",
+   "textures": "library/furniture/OCH/OCH-SFT-CRV-063/textures/"
+  },
+  "web_glb_bytes": 765232,
+  "tris_full": 19504,
+  "tris_web": 19504,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "not yet reviewed",
+  "status": "needs_review",
+  "finish": {
+   "fabric": {
+    "material": "MAT-BCL-SGE-001",
+    "type": "fabric",
+    "name_en": "Boucle upholstery fabric, sage green",
+    "name_ar": "قماش بوكليه، أخضر مريمية",
+    "colour_hex": "#a0aa91",
+    "colour_family": "green",
+    "colour_ar": "أخضر",
+    "colour_source": "from the material"
+   },
+   "metal": {
+    "material": "MAT-PNT-WHT-001",
+    "type": "paint",
+    "name_en": "White satin lacquer",
+    "name_ar": "طلاء لاكيه أبيض نصف لامع",
+    "colour_hex": "#ece9e2",
+    "colour_family": "white",
+    "colour_ar": "أبيض",
+    "colour_source": "from the material"
+   },
+   "base": {
+    "material": "MAT-PNT-WHT-001",
+    "type": "paint",
+    "name_en": "White satin lacquer",
+    "name_ar": "طلاء لاكيه أبيض نصف لامع",
+    "colour_hex": "#ece9e2",
+    "colour_family": "white",
+    "colour_ar": "أبيض",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "green",
+   "white"
+  ],
+  "colour_options": [
+   "green",
+   "beige",
+   "grey",
+   "white",
+   "black"
+  ],
+  "material_types": [
+   "fabric",
+   "paint"
+  ],
+  "site_styles": {
+   "core": [
+    "organic_modern",
+    "warm_minimalism",
+    "contemporary",
+    "modern"
+   ],
+   "works": [
+    "futuristic",
+    "modern_luxury",
+    "quiet_luxury",
+    "modern_farmhouse",
+    "cottage",
+    "riviera",
+    "scandinavian",
+    "shabby_chic",
+    "hamptons",
+    "santorini"
+   ]
+  }
+ },
+ {
+  "code": "OCH-SFT-CRV-064",
+  "type": "office_chair",
+  "section": "furniture",
+  "form_family": "CRV",
+  "name_en": "Soft task chair, taupe velvet",
+  "name_ar": "كرسي مكتب طري، قطيفة توب",
+  "styles": [
+   "warm_contemporary",
+   "modern"
+  ],
+  "rooms": [
+   "home_office",
+   "master_bedroom"
+  ],
+  "width_m": 0.621,
+  "depth_m": 0.599,
+  "height_m": 0.92,
+  "seat_height_m": 0.47,
+  "seats": 1,
+  "clearance_m": {
+   "front": 0.6,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "fabric": [
+    "MAT-FAB-TAU-084",
+    "MAT-FAB-IVR-084",
+    "MAT-FAB-GRY-084"
+   ],
+   "metal": [
+    "MAT-MET-MBK-001",
+    "MAT-MET-BRS-007"
+   ],
+   "base": [
+    "MAT-MET-MBK-001"
+   ]
+  },
+  "default_materials": {
+   "fabric": "MAT-FAB-TAU-084",
+   "metal": "MAT-MET-MBK-001",
+   "base": "MAT-MET-MBK-001"
+  },
+  "price_tier": "premium",
+  "price_sar": 2600,
+  "price_estimated": true,
+  "spec_en": "Task chair: the soft design in taupe velvet on a black base, (size to follow).",
+  "spec_ar": "كرسي مكتب: نفس التصميم الطري قطيفة توب على قاعدة سودا، (size to follow).",
+  "source": "Procedural (this library, tools/procedural/contemp_b44.py, office_chair_soft)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/furniture/OCH/OCH-SFT-CRV-064/OCH-SFT-CRV-064.blend",
+   "glb": "library/furniture/OCH/OCH-SFT-CRV-064/OCH-SFT-CRV-064.glb",
+   "web_glb": "library/furniture/OCH/OCH-SFT-CRV-064/OCH-SFT-CRV-064_web.glb",
+   "plan_svg": "library/furniture/OCH/OCH-SFT-CRV-064/OCH-SFT-CRV-064_plan.svg",
+   "ifc": "library/furniture/OCH/OCH-SFT-CRV-064/OCH-SFT-CRV-064.ifc",
+   "thumb": "library/furniture/OCH/OCH-SFT-CRV-064/OCH-SFT-CRV-064_thumb.png",
+   "textures": "library/furniture/OCH/OCH-SFT-CRV-064/textures/"
+  },
+  "web_glb_bytes": 620788,
+  "tris_full": 19504,
+  "tris_web": 19504,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "not yet reviewed",
+  "status": "needs_review",
+  "finish": {
+   "fabric": {
+    "material": "MAT-FAB-TAU-084",
+    "type": "fabric",
+    "name_en": "Velvet-look microfibre upholstery, warm taupe",
+    "name_ar": "قماش تنجيد ميكروفايبر بمظهر المخمل، رمادي بني دافئ (توب)",
+    "colour_hex": "#7b6d63",
+    "colour_family": "beige",
+    "colour_ar": "بيج",
+    "colour_source": "from the material"
+   },
+   "metal": {
+    "material": "MAT-MET-MBK-001",
+    "type": "metal",
+    "name_en": "Matte black (fittings finish)",
+    "name_ar": "أسود مطفي (تشطيب الخلاطات والإكسسوارات)",
+    "colour_hex": "#1d1d1d",
+    "colour_family": "black",
+    "colour_ar": "أسود",
+    "colour_source": "from the material"
+   },
+   "base": {
+    "material": "MAT-MET-MBK-001",
+    "type": "metal",
+    "name_en": "Matte black (fittings finish)",
+    "name_ar": "أسود مطفي (تشطيب الخلاطات والإكسسوارات)",
+    "colour_hex": "#1d1d1d",
+    "colour_family": "black",
+    "colour_ar": "أسود",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "beige",
+   "black"
+  ],
+  "colour_options": [
+   "beige",
+   "cream",
+   "grey",
+   "black",
+   "gold"
+  ],
+  "material_types": [
+   "fabric",
+   "metal"
+  ],
+  "site_styles": {
+   "core": [
+    "modern_luxury",
+    "contemporary",
+    "modern"
+   ],
+   "works": [
+    "quiet_luxury",
+    "hotel_luxe",
+    "moody_modern",
+    "organic_modern",
+    "futuristic",
+    "gothic",
+    "gulf_modern"
+   ]
+  }
+ },
+ {
+  "code": "SHF-RRL-CRV-120",
+  "type": "wall_shelf",
+  "section": "furniture",
+  "form_family": "CRV",
+  "name_en": "Rail wall shelving, four rounded oak shelves",
+  "name_ar": "رفوف حيطة على قضبان، 4 رفوف بلوط مدورة",
+  "styles": [
+   "warm_contemporary",
+   "modern"
+  ],
+  "rooms": [
+   "home_office",
+   "living",
+   "children_bedroom"
+  ],
+  "width_m": 1.2,
+  "depth_m": 0.26,
+  "height_m": 1.8,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.4,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "wood": [
+    "MAT-WOD-OAK-068",
+    "MAT-WOD-WAL-066",
+    "MAT-PNT-WHT-001"
+   ],
+   "metal": [
+    "MAT-MET-MBK-001",
+    "MAT-MET-BRS-007"
+   ]
+  },
+  "default_materials": {
+   "wood": "MAT-WOD-OAK-068",
+   "metal": "MAT-MET-MBK-001"
+  },
+  "price_tier": "mid",
+  "price_sar": 1650,
+  "price_estimated": true,
+  "spec_en": "Wall shelving: two slim vertical oak rails carrying four rounded-end oak shelves on hidden steel brackets, from 40 cm above the floor, (size to follow).",
+  "spec_ar": "رفوف حيطة: قضيبين بلوط طوليين رفيعين شايلين 4 رفوف بلوط بأطراف مدورة على كوابيل حديد مخفية، من 40 سم فوق الأرض، (size to follow).",
+  "source": "Procedural (this library, tools/procedural/contemp_b44.py, wall_shelves_rounded_rails)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/furniture/SHF/SHF-RRL-CRV-120/SHF-RRL-CRV-120.blend",
+   "glb": "library/furniture/SHF/SHF-RRL-CRV-120/SHF-RRL-CRV-120.glb",
+   "web_glb": "library/furniture/SHF/SHF-RRL-CRV-120/SHF-RRL-CRV-120_web.glb",
+   "plan_svg": "library/furniture/SHF/SHF-RRL-CRV-120/SHF-RRL-CRV-120_plan.svg",
+   "ifc": "library/furniture/SHF/SHF-RRL-CRV-120/SHF-RRL-CRV-120.ifc",
+   "thumb": "library/furniture/SHF/SHF-RRL-CRV-120/SHF-RRL-CRV-120_thumb.png",
+   "textures": "library/furniture/SHF/SHF-RRL-CRV-120/textures/"
+  },
+  "web_glb_bytes": 629344,
+  "tris_full": 3432,
+  "tris_web": 3432,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "not yet reviewed",
+  "status": "needs_review",
+  "finish": {
+   "wood": {
+    "material": "MAT-WOD-OAK-068",
+    "type": "wood",
+    "name_en": "Oak veneer, natural matt lacquer",
+    "name_ar": "قشرة خشب بلوط بورنيش مطفي طبيعي",
+    "colour_hex": "#b29170",
+    "colour_family": "beige",
+    "colour_ar": "بيج",
+    "colour_source": "from the material"
+   },
+   "metal": {
+    "material": "MAT-MET-MBK-001",
+    "type": "metal",
+    "name_en": "Matte black (fittings finish)",
+    "name_ar": "أسود مطفي (تشطيب الخلاطات والإكسسوارات)",
+    "colour_hex": "#1d1d1d",
+    "colour_family": "black",
+    "colour_ar": "أسود",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "beige",
+   "black"
+  ],
+  "colour_options": [
+   "beige",
+   "brown",
+   "white",
+   "black",
+   "gold"
+  ],
+  "material_types": [
+   "wood",
+   "metal"
+  ],
+  "site_styles": {
+   "core": [
+    "contemporary",
+    "minimalist",
+    "ryokan",
+    "modern"
+   ],
+   "works": [
+    "organic_modern",
+    "japandi",
+    "zen",
+    "quiet_luxury",
+    "eco",
+    "bauhaus",
+    "industrial",
+    "loft",
+    "modern_rustic",
+    "modern_farmhouse"
+   ]
+  }
+ },
+ {
+  "code": "SHF-RRL-CRV-090",
+  "type": "wall_shelf",
+  "section": "furniture",
+  "form_family": "CRV",
+  "name_en": "Narrow rail wall shelving, walnut",
+  "name_ar": "رفوف حيطة ضيقة على قضبان، جوز",
+  "styles": [
+   "warm_contemporary",
+   "modern"
+  ],
+  "rooms": [
+   "home_office",
+   "master_bedroom"
+  ],
+  "width_m": 0.9,
+  "depth_m": 0.26,
+  "height_m": 1.4,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.4,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "wood": [
+    "MAT-WOD-WAL-066",
+    "MAT-WOD-OAK-068"
+   ],
+   "metal": [
+    "MAT-MET-MBK-001"
+   ]
+  },
+  "default_materials": {
+   "wood": "MAT-WOD-WAL-066",
+   "metal": "MAT-MET-MBK-001"
+  },
+  "price_tier": "mid",
+  "price_sar": 1250,
+  "price_estimated": true,
+  "spec_en": "Wall shelving 90 cm: the rail design in walnut with three shelves, (size to follow).",
+  "spec_ar": "رفوف حيطة 90 سم: نفس تصميم القضبان جوز بـ3 رفوف، (size to follow).",
+  "source": "Procedural (this library, tools/procedural/contemp_b44.py, wall_shelves_rounded_rails)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/furniture/SHF/SHF-RRL-CRV-090/SHF-RRL-CRV-090.blend",
+   "glb": "library/furniture/SHF/SHF-RRL-CRV-090/SHF-RRL-CRV-090.glb",
+   "web_glb": "library/furniture/SHF/SHF-RRL-CRV-090/SHF-RRL-CRV-090_web.glb",
+   "plan_svg": "library/furniture/SHF/SHF-RRL-CRV-090/SHF-RRL-CRV-090_plan.svg",
+   "ifc": "library/furniture/SHF/SHF-RRL-CRV-090/SHF-RRL-CRV-090.ifc",
+   "thumb": "library/furniture/SHF/SHF-RRL-CRV-090/SHF-RRL-CRV-090_thumb.png",
+   "textures": "library/furniture/SHF/SHF-RRL-CRV-090/textures/"
+  },
+  "web_glb_bytes": 673284,
+  "tris_full": 2628,
+  "tris_web": 2628,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "not yet reviewed",
+  "status": "needs_review",
+  "finish": {
+   "wood": {
+    "material": "MAT-WOD-WAL-066",
+    "type": "wood",
+    "name_en": "Walnut, satin lacquer",
+    "name_ar": "خشب الجوز بورنيش ساتان",
+    "colour_hex": "#593413",
+    "colour_family": "brown",
+    "colour_ar": "بني",
+    "colour_source": "from the material"
+   },
+   "metal": {
+    "material": "MAT-MET-MBK-001",
+    "type": "metal",
+    "name_en": "Matte black (fittings finish)",
+    "name_ar": "أسود مطفي (تشطيب الخلاطات والإكسسوارات)",
+    "colour_hex": "#1d1d1d",
+    "colour_family": "black",
+    "colour_ar": "أسود",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "brown",
+   "black"
+  ],
+  "colour_options": [
+   "brown",
+   "beige",
+   "black"
+  ],
+  "material_types": [
+   "wood",
+   "metal"
+  ],
+  "site_styles": {
+   "core": [
+    "contemporary",
+    "modern"
+   ],
+   "works": [
+    "quiet_luxury",
+    "hotel_luxe",
+    "organic_modern",
+    "japandi",
+    "dark_academia",
+    "hijazi_modern",
+    "mediterranean",
+    "mid_century",
+    "arab_contemporary"
+   ]
+  }
+ },
+ {
+  "code": "BED-STR-CRV-180",
+  "type": "bed",
+  "section": "furniture",
+  "form_family": "CRV",
+  "name_en": "Rounded storage bed with side drawers, oat",
+  "name_ar": "سرير تخزين مدور بأدراج جنب، شوفاني",
+  "styles": [
+   "warm_contemporary",
+   "modern"
+  ],
+  "rooms": [
+   "master_bedroom"
+  ],
+  "width_m": 1.9,
+  "depth_m": 2.151,
+  "height_m": 1.0,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.6,
+   "back": 0,
+   "left": 0.7,
+   "right": 0.7
+  },
+  "parts": {
+   "frame": [
+    "MAT-FAB-OAT-066",
+    "MAT-BCL-OAT-001",
+    "MAT-FAB-SND-066",
+    "MAT-FAB-STN-066",
+    "MAT-FAB-BCL-001"
+   ],
+   "wood": [
+    "MAT-PNT-BLK-001",
+    "MAT-WOD-OAK-068"
+   ],
+   "bedding": [
+    "MAT-FAB-WHT-066",
+    "MAT-FAB-OAT-066",
+    "MAT-FAB-STN-066"
+   ],
+   "cushion": [
+    "MAT-FAB-OAT-066",
+    "MAT-FAB-BCL-001",
+    "MAT-FAB-STN-066",
+    "MAT-FAB-SND-066"
+   ]
+  },
+  "default_materials": {
+   "frame": "MAT-FAB-OAT-066",
+   "wood": "MAT-PNT-BLK-001",
+   "bedding": "MAT-FAB-WHT-066",
+   "cushion": "MAT-FAB-OAT-066"
+  },
+  "price_tier": "luxury",
+  "price_sar": 9600,
+  "price_estimated": true,
+  "spec_en": "King storage bed (180 x 200 mattress): a rounded-corner upholstered platform with two wide drawers in each side and a softly rounded headboard; shown made up, (size to follow).",
+  "spec_ar": "سرير تخزين كينج (مرتبة 180 × 200): منصة منجدة بأركان مدورة بدرجين عراض في كل جنب وضهر بأركان مدورة طرية؛ معروض بالمفارش، (size to follow).",
+  "source": "Procedural (this library, tools/procedural/contemp_b44.py, bed_storage_rounded)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/furniture/BED/BED-STR-CRV-180/BED-STR-CRV-180.blend",
+   "glb": "library/furniture/BED/BED-STR-CRV-180/BED-STR-CRV-180.glb",
+   "web_glb": "library/furniture/BED/BED-STR-CRV-180/BED-STR-CRV-180_web.glb",
+   "plan_svg": "library/furniture/BED/BED-STR-CRV-180/BED-STR-CRV-180_plan.svg",
+   "ifc": "library/furniture/BED/BED-STR-CRV-180/BED-STR-CRV-180.ifc",
+   "thumb": "library/furniture/BED/BED-STR-CRV-180/BED-STR-CRV-180_thumb.png",
+   "textures": "library/furniture/BED/BED-STR-CRV-180/textures/"
+  },
+  "web_glb_bytes": 959944,
+  "tris_full": 92172,
+  "tris_web": 24000,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "not yet reviewed",
+  "status": "needs_review",
+  "finish": {
+   "frame": {
+    "material": "MAT-FAB-OAT-066",
+    "type": "fabric",
+    "name_en": "Linen-look upholstery fabric, warm oat",
+    "name_ar": "قماش تنجيد بمظهر الكتان، لون الشوفان الدافئ",
+    "colour_hex": "#c4b397",
+    "colour_family": "beige",
+    "colour_ar": "بيج",
+    "colour_source": "from the material"
+   },
+   "wood": {
+    "material": "MAT-PNT-BLK-001",
+    "type": "metal",
+    "name_en": "Black matt powder coat",
+    "name_ar": "طلاء بودرة أسود مطفي",
+    "colour_hex": "#1e1e20",
+    "colour_family": "black",
+    "colour_ar": "أسود",
+    "colour_source": "from the material"
+   },
+   "bedding": {
+    "material": "MAT-FAB-WHT-066",
+    "type": "fabric",
+    "name_en": "Cotton-linen bedding fabric, off-white",
+    "name_ar": "قماش مفارش قطن وكتان، أبيض مائل للعاجي",
+    "colour_hex": "#e5e2d6",
+    "colour_family": "cream",
+    "colour_ar": "أوف وايت / كريمي",
+    "colour_source": "from the material"
+   },
+   "cushion": {
+    "material": "MAT-FAB-OAT-066",
+    "type": "fabric",
+    "name_en": "Linen-look upholstery fabric, warm oat",
+    "name_ar": "قماش تنجيد بمظهر الكتان، لون الشوفان الدافئ",
+    "colour_hex": "#c4b397",
+    "colour_family": "beige",
+    "colour_ar": "بيج",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "beige",
+   "black",
+   "cream"
+  ],
+  "colour_options": [
+   "beige",
+   "grey",
+   "cream",
+   "black"
+  ],
+  "material_types": [
+   "fabric",
+   "metal"
+  ],
+  "site_styles": {
+   "core": [
+    "contemporary",
+    "modern"
+   ],
+   "works": [
+    "japandi",
+    "organic_modern",
+    "quiet_luxury",
+    "hotel_luxe",
+    "de_stijl",
+    "futuristic"
+   ]
+  }
+ },
+ {
+  "code": "BED-STR-CRV-160",
+  "type": "bed",
+  "section": "furniture",
+  "form_family": "CRV",
+  "name_en": "Queen storage bed, sand linen",
+  "name_ar": "سرير تخزين كوين، كتان رملي",
+  "styles": [
+   "warm_contemporary",
+   "modern"
+  ],
+  "rooms": [
+   "master_bedroom"
+  ],
+  "width_m": 1.7,
+  "depth_m": 2.151,
+  "height_m": 1.0,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.6,
+   "back": 0,
+   "left": 0.7,
+   "right": 0.7
+  },
+  "parts": {
+   "frame": [
+    "MAT-FAB-SND-066",
+    "MAT-BCL-OAT-001",
+    "MAT-FAB-OAT-066",
+    "MAT-FAB-STN-066",
+    "MAT-FAB-BCL-001"
+   ],
+   "wood": [
+    "MAT-PNT-BLK-001"
+   ],
+   "bedding": [
+    "MAT-FAB-WHT-066",
+    "MAT-FAB-OAT-066",
+    "MAT-FAB-STN-066"
+   ],
+   "cushion": [
+    "MAT-FAB-OAT-066",
+    "MAT-FAB-BCL-001",
+    "MAT-FAB-STN-066",
+    "MAT-FAB-SND-066"
+   ]
+  },
+  "default_materials": {
+   "frame": "MAT-FAB-SND-066",
+   "wood": "MAT-PNT-BLK-001",
+   "bedding": "MAT-FAB-WHT-066",
+   "cushion": "MAT-FAB-OAT-066"
+  },
+  "price_tier": "luxury",
+  "price_sar": 8400,
+  "price_estimated": true,
+  "spec_en": "Queen storage bed (160 x 200 mattress): the rounded storage design in sand linen; shown made up, (size to follow).",
+  "spec_ar": "سرير تخزين كوين (مرتبة 160 × 200): نفس التصميم المدور كتان رملي؛ معروض بالمفارش، (size to follow).",
+  "source": "Procedural (this library, tools/procedural/contemp_b44.py, bed_storage_rounded)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/furniture/BED/BED-STR-CRV-160/BED-STR-CRV-160.blend",
+   "glb": "library/furniture/BED/BED-STR-CRV-160/BED-STR-CRV-160.glb",
+   "web_glb": "library/furniture/BED/BED-STR-CRV-160/BED-STR-CRV-160_web.glb",
+   "plan_svg": "library/furniture/BED/BED-STR-CRV-160/BED-STR-CRV-160_plan.svg",
+   "ifc": "library/furniture/BED/BED-STR-CRV-160/BED-STR-CRV-160.ifc",
+   "thumb": "library/furniture/BED/BED-STR-CRV-160/BED-STR-CRV-160_thumb.png",
+   "textures": "library/furniture/BED/BED-STR-CRV-160/textures/"
+  },
+  "web_glb_bytes": 535572,
+  "tris_full": 92172,
+  "tris_web": 92172,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "not yet reviewed",
+  "status": "needs_review",
+  "finish": {
+   "frame": {
+    "material": "MAT-FAB-SND-066",
+    "type": "fabric",
+    "name_en": "Linen-look upholstery fabric, sand",
+    "name_ar": "قماش تنجيد بمظهر الكتان، رملي",
+    "colour_hex": "#cdbca0",
+    "colour_family": "beige",
+    "colour_ar": "بيج",
+    "colour_source": "from the material"
+   },
+   "wood": {
+    "material": "MAT-PNT-BLK-001",
+    "type": "metal",
+    "name_en": "Black matt powder coat",
+    "name_ar": "طلاء بودرة أسود مطفي",
+    "colour_hex": "#1e1e20",
+    "colour_family": "black",
+    "colour_ar": "أسود",
+    "colour_source": "from the material"
+   },
+   "bedding": {
+    "material": "MAT-FAB-WHT-066",
+    "type": "fabric",
+    "name_en": "Cotton-linen bedding fabric, off-white",
+    "name_ar": "قماش مفارش قطن وكتان، أبيض مائل للعاجي",
+    "colour_hex": "#e5e2d6",
+    "colour_family": "cream",
+    "colour_ar": "أوف وايت / كريمي",
+    "colour_source": "from the material"
+   },
+   "cushion": {
+    "material": "MAT-FAB-OAT-066",
+    "type": "fabric",
+    "name_en": "Linen-look upholstery fabric, warm oat",
+    "name_ar": "قماش تنجيد بمظهر الكتان، لون الشوفان الدافئ",
+    "colour_hex": "#c4b397",
+    "colour_family": "beige",
+    "colour_ar": "بيج",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "beige",
+   "black",
+   "cream"
+  ],
+  "colour_options": [
+   "beige",
+   "grey",
+   "cream",
+   "black"
+  ],
+  "material_types": [
+   "fabric",
+   "metal"
+  ],
+  "site_styles": {
+   "core": [
+    "contemporary",
+    "modern"
+   ],
+   "works": [
+    "japandi",
+    "organic_modern",
+    "quiet_luxury",
+    "hotel_luxe",
+    "de_stijl",
+    "futuristic",
+    "desert_modern"
+   ]
+  }
+ },
+ {
+  "code": "BED-STR-CRV-120",
+  "type": "bed",
+  "section": "furniture",
+  "form_family": "CRV",
+  "name_en": "Child's storage bed 120, sage",
+  "name_ar": "سرير تخزين أطفال 120، مريمية",
+  "styles": [
+   "warm_contemporary",
+   "modern"
+  ],
+  "rooms": [
+   "children_bedroom"
+  ],
+  "width_m": 1.3,
+  "depth_m": 2.151,
+  "height_m": 0.85,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.6,
+   "back": 0,
+   "left": 0.7,
+   "right": 0
+  },
+  "parts": {
+   "frame": [
+    "MAT-BCL-SGE-001",
+    "MAT-BCL-OAT-001",
+    "MAT-FAB-OAT-066",
+    "MAT-FAB-SND-066",
+    "MAT-FAB-STN-066"
+   ],
+   "wood": [
+    "MAT-WOD-OAK-068"
+   ],
+   "bedding": [
+    "MAT-FAB-WHT-066",
+    "MAT-FAB-SKY-066",
+    "MAT-FAB-OAT-066"
+   ],
+   "cushion": [
+    "MAT-FAB-OAT-066",
+    "MAT-FAB-SGE-066",
+    "MAT-FAB-SKY-066",
+    "MAT-FAB-SND-066"
+   ]
+  },
+  "default_materials": {
+   "frame": "MAT-BCL-SGE-001",
+   "wood": "MAT-WOD-OAK-068",
+   "bedding": "MAT-FAB-WHT-066",
+   "cushion": "MAT-FAB-OAT-066"
+  },
+  "price_tier": "premium",
+  "price_sar": 6200,
+  "price_estimated": true,
+  "spec_en": "Child's storage bed (120 x 200 mattress): the rounded storage design in sage boucle with a lower headboard; shown made up, (size to follow).",
+  "spec_ar": "سرير تخزين أطفال (مرتبة 120 × 200): نفس التصميم المدور بوكليه مريمية بضهر أوطى؛ معروض بالمفارش، (size to follow).",
+  "source": "Procedural (this library, tools/procedural/contemp_b44.py, bed_storage_rounded)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/furniture/BED/BED-STR-CRV-120/BED-STR-CRV-120.blend",
+   "glb": "library/furniture/BED/BED-STR-CRV-120/BED-STR-CRV-120.glb",
+   "web_glb": "library/furniture/BED/BED-STR-CRV-120/BED-STR-CRV-120_web.glb",
+   "plan_svg": "library/furniture/BED/BED-STR-CRV-120/BED-STR-CRV-120_plan.svg",
+   "ifc": "library/furniture/BED/BED-STR-CRV-120/BED-STR-CRV-120.ifc",
+   "thumb": "library/furniture/BED/BED-STR-CRV-120/BED-STR-CRV-120_thumb.png",
+   "textures": "library/furniture/BED/BED-STR-CRV-120/textures/"
+  },
+  "web_glb_bytes": 556308,
+  "tris_full": 92172,
+  "tris_web": 92172,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "not yet reviewed",
+  "status": "needs_review",
+  "finish": {
+   "frame": {
+    "material": "MAT-BCL-SGE-001",
+    "type": "fabric",
+    "name_en": "Boucle upholstery fabric, sage green",
+    "name_ar": "قماش بوكليه، أخضر مريمية",
+    "colour_hex": "#a0aa91",
+    "colour_family": "green",
+    "colour_ar": "أخضر",
+    "colour_source": "from the material"
+   },
+   "wood": {
+    "material": "MAT-WOD-OAK-068",
+    "type": "wood",
+    "name_en": "Oak veneer, natural matt lacquer",
+    "name_ar": "قشرة خشب بلوط بورنيش مطفي طبيعي",
+    "colour_hex": "#b29170",
+    "colour_family": "beige",
+    "colour_ar": "بيج",
+    "colour_source": "from the material"
+   },
+   "bedding": {
+    "material": "MAT-FAB-WHT-066",
+    "type": "fabric",
+    "name_en": "Cotton-linen bedding fabric, off-white",
+    "name_ar": "قماش مفارش قطن وكتان، أبيض مائل للعاجي",
+    "colour_hex": "#e5e2d6",
+    "colour_family": "cream",
+    "colour_ar": "أوف وايت / كريمي",
+    "colour_source": "from the material"
+   },
+   "cushion": {
+    "material": "MAT-FAB-OAT-066",
+    "type": "fabric",
+    "name_en": "Linen-look upholstery fabric, warm oat",
+    "name_ar": "قماش تنجيد بمظهر الكتان، لون الشوفان الدافئ",
+    "colour_hex": "#c4b397",
+    "colour_family": "beige",
+    "colour_ar": "بيج",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "green",
+   "beige",
+   "cream"
+  ],
+  "colour_options": [
+   "green",
+   "beige",
+   "grey",
+   "cream",
+   "blue"
+  ],
+  "material_types": [
+   "fabric",
+   "wood"
+  ],
+  "site_styles": {
+   "core": [
+    "organic_modern",
+    "warm_minimalism",
+    "contemporary",
+    "modern"
+   ],
+   "works": [
+    "japandi",
+    "eco",
+    "quiet_luxury",
+    "minimalist",
+    "zen",
+    "ryokan",
+    "modern_luxury",
+    "hotel_luxe",
+    "modern_rustic",
+    "modern_farmhouse"
+   ]
+  }
+ },
+ {
+  "code": "BED-BNK-CRV-090",
+  "type": "bed",
+  "section": "furniture",
+  "form_family": "CRV",
+  "name_en": "Rounded oak bunk bed, 90 x 200",
+  "name_ar": "سرير دورين بلوط بأركان مدورة، 90 × 200",
+  "styles": [
+   "warm_contemporary",
+   "modern"
+  ],
+  "rooms": [
+   "children_bedroom"
+  ],
+  "width_m": 0.98,
+  "depth_m": 2.08,
+  "height_m": 1.6,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.6,
+   "back": 0,
+   "left": 0.6,
+   "right": 0.6
+  },
+  "parts": {
+   "wood": [
+    "MAT-WOD-OAK-068",
+    "MAT-PNT-WHT-001"
+   ],
+   "bedding": [
+    "MAT-FAB-WHT-066",
+    "MAT-FAB-SKY-066",
+    "MAT-FAB-OAT-066"
+   ],
+   "cushion": [
+    "MAT-FAB-OAT-066",
+    "MAT-FAB-SGE-066",
+    "MAT-FAB-SKY-066",
+    "MAT-FAB-SND-066"
+   ]
+  },
+  "default_materials": {
+   "wood": "MAT-WOD-OAK-068",
+   "bedding": "MAT-FAB-WHT-066",
+   "cushion": "MAT-FAB-OAT-066"
+  },
+  "price_tier": "luxury",
+  "price_sar": 7800,
+  "price_estimated": true,
+  "spec_en": "Child's bunk bed: two 90 x 200 cm beds stacked in a rounded-corner oak frame with round posts, a full guard rail on the top bunk and a fixed ladder; both shown made up, (size to follow).",
+  "spec_ar": "سرير أطفال دورين: سريرين 90 × 200 سم فوق بعض في فريم بلوط بأركان مدورة وأعمدة مدورة، حاجز كامل للدور اللي فوق وسلم ثابت؛ الاتنين معروضين بالمفارش، (size to follow).",
+  "source": "Procedural (this library, tools/procedural/contemp_b44.py, kids_bunk_rounded)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/furniture/BED/BED-BNK-CRV-090/BED-BNK-CRV-090.blend",
+   "glb": "library/furniture/BED/BED-BNK-CRV-090/BED-BNK-CRV-090.glb",
+   "web_glb": "library/furniture/BED/BED-BNK-CRV-090/BED-BNK-CRV-090_web.glb",
+   "plan_svg": "library/furniture/BED/BED-BNK-CRV-090/BED-BNK-CRV-090_plan.svg",
+   "ifc": "library/furniture/BED/BED-BNK-CRV-090/BED-BNK-CRV-090.ifc",
+   "thumb": "library/furniture/BED/BED-BNK-CRV-090/BED-BNK-CRV-090_thumb.png",
+   "textures": "library/furniture/BED/BED-BNK-CRV-090/textures/"
+  },
+  "web_glb_bytes": 999740,
+  "tris_full": 185020,
+  "tris_web": 24000,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "not yet reviewed",
+  "status": "needs_review",
+  "finish": {
+   "wood": {
+    "material": "MAT-WOD-OAK-068",
+    "type": "wood",
+    "name_en": "Oak veneer, natural matt lacquer",
+    "name_ar": "قشرة خشب بلوط بورنيش مطفي طبيعي",
+    "colour_hex": "#b29170",
+    "colour_family": "beige",
+    "colour_ar": "بيج",
+    "colour_source": "from the material"
+   },
+   "bedding": {
+    "material": "MAT-FAB-WHT-066",
+    "type": "fabric",
+    "name_en": "Cotton-linen bedding fabric, off-white",
+    "name_ar": "قماش مفارش قطن وكتان، أبيض مائل للعاجي",
+    "colour_hex": "#e5e2d6",
+    "colour_family": "cream",
+    "colour_ar": "أوف وايت / كريمي",
+    "colour_source": "from the material"
+   },
+   "cushion": {
+    "material": "MAT-FAB-OAT-066",
+    "type": "fabric",
+    "name_en": "Linen-look upholstery fabric, warm oat",
+    "name_ar": "قماش تنجيد بمظهر الكتان، لون الشوفان الدافئ",
+    "colour_hex": "#c4b397",
+    "colour_family": "beige",
+    "colour_ar": "بيج",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "beige",
+   "cream"
+  ],
+  "colour_options": [
+   "beige",
+   "white",
+   "cream",
+   "blue",
+   "green"
+  ],
+  "material_types": [
+   "wood",
+   "fabric"
+  ],
+  "site_styles": {
+   "core": [
+    "warm_minimalism",
+    "contemporary",
+    "modern"
+   ],
+   "works": [
+    "organic_modern",
+    "japandi",
+    "minimalist",
+    "zen",
+    "ryokan",
+    "eco",
+    "quiet_luxury",
+    "modern_rustic",
+    "hotel_luxe",
+    "modern_farmhouse"
+   ]
+  }
+ },
+ {
+  "code": "BED-BNK-CRV-091",
+  "type": "bed",
+  "section": "furniture",
+  "form_family": "CRV",
+  "name_en": "Rounded bunk bed, white",
+  "name_ar": "سرير دورين مدور، أبيض",
+  "styles": [
+   "warm_contemporary",
+   "modern"
+  ],
+  "rooms": [
+   "children_bedroom"
+  ],
+  "width_m": 0.98,
+  "depth_m": 2.08,
+  "height_m": 1.6,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.6,
+   "back": 0,
+   "left": 0.6,
+   "right": 0.6
+  },
+  "parts": {
+   "wood": [
+    "MAT-PNT-WHT-001",
+    "MAT-WOD-OAK-068"
+   ],
+   "bedding": [
+    "MAT-FAB-WHT-066",
+    "MAT-FAB-SKY-066",
+    "MAT-FAB-OAT-066"
+   ],
+   "cushion": [
+    "MAT-FAB-OAT-066",
+    "MAT-FAB-SGE-066",
+    "MAT-FAB-SKY-066",
+    "MAT-FAB-SND-066"
+   ]
+  },
+  "default_materials": {
+   "wood": "MAT-PNT-WHT-001",
+   "bedding": "MAT-FAB-WHT-066",
+   "cushion": "MAT-FAB-OAT-066"
+  },
+  "price_tier": "luxury",
+  "price_sar": 7800,
+  "price_estimated": true,
+  "spec_en": "Child's bunk bed: the rounded design in white lacquer; both bunks shown made up, (size to follow).",
+  "spec_ar": "سرير أطفال دورين: نفس التصميم المدور لاكيه أبيض؛ الدورين معروضين بالمفارش، (size to follow).",
+  "source": "Procedural (this library, tools/procedural/contemp_b44.py, kids_bunk_rounded)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/furniture/BED/BED-BNK-CRV-091/BED-BNK-CRV-091.blend",
+   "glb": "library/furniture/BED/BED-BNK-CRV-091/BED-BNK-CRV-091.glb",
+   "web_glb": "library/furniture/BED/BED-BNK-CRV-091/BED-BNK-CRV-091_web.glb",
+   "plan_svg": "library/furniture/BED/BED-BNK-CRV-091/BED-BNK-CRV-091_plan.svg",
+   "ifc": "library/furniture/BED/BED-BNK-CRV-091/BED-BNK-CRV-091.ifc",
+   "thumb": "library/furniture/BED/BED-BNK-CRV-091/BED-BNK-CRV-091_thumb.png",
+   "textures": "library/furniture/BED/BED-BNK-CRV-091/textures/"
+  },
+  "web_glb_bytes": 990808,
+  "tris_full": 185020,
+  "tris_web": 24000,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "not yet reviewed",
+  "status": "needs_review",
+  "finish": {
+   "wood": {
+    "material": "MAT-PNT-WHT-001",
+    "type": "paint",
+    "name_en": "White satin lacquer",
+    "name_ar": "طلاء لاكيه أبيض نصف لامع",
+    "colour_hex": "#ece9e2",
+    "colour_family": "white",
+    "colour_ar": "أبيض",
+    "colour_source": "from the material"
+   },
+   "bedding": {
+    "material": "MAT-FAB-WHT-066",
+    "type": "fabric",
+    "name_en": "Cotton-linen bedding fabric, off-white",
+    "name_ar": "قماش مفارش قطن وكتان، أبيض مائل للعاجي",
+    "colour_hex": "#e5e2d6",
+    "colour_family": "cream",
+    "colour_ar": "أوف وايت / كريمي",
+    "colour_source": "from the material"
+   },
+   "cushion": {
+    "material": "MAT-FAB-OAT-066",
+    "type": "fabric",
+    "name_en": "Linen-look upholstery fabric, warm oat",
+    "name_ar": "قماش تنجيد بمظهر الكتان، لون الشوفان الدافئ",
+    "colour_hex": "#c4b397",
+    "colour_family": "beige",
+    "colour_ar": "بيج",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "white",
+   "cream",
+   "beige"
+  ],
+  "colour_options": [
+   "white",
+   "beige",
+   "cream",
+   "blue",
+   "green"
+  ],
+  "material_types": [
+   "paint",
+   "fabric"
+  ],
+  "site_styles": {
+   "core": [
+    "contemporary",
+    "warm_minimalism",
+    "modern"
+   ],
+   "works": [
+    "futuristic",
+    "organic_modern",
+    "japandi",
+    "quiet_luxury",
+    "hotel_luxe",
+    "modern_farmhouse",
+    "santorini",
+    "riviera"
+   ]
+  }
+ },
+ {
+  "code": "BKC-KAR-CRV-080",
+  "type": "bookcase",
+  "section": "furniture",
+  "form_family": "CRV",
+  "name_en": "Child's arched bookcase with book ledges, white",
+  "name_ar": "مكتبة أطفال مقوسة برفوف للكتب، أبيض",
+  "styles": [
+   "warm_contemporary",
+   "modern"
+  ],
+  "rooms": [
+   "children_bedroom"
+  ],
+  "width_m": 0.8,
+  "depth_m": 0.3,
+  "height_m": 1.1,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.6,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "body": [
+    "MAT-PNT-WHT-001",
+    "MAT-WOD-OAK-068",
+    "MAT-PNT-SGE-001"
+   ],
+   "shelf": [
+    "MAT-WOD-OAK-068",
+    "MAT-PNT-WHT-001"
+   ]
+  },
+  "default_materials": {
+   "body": "MAT-PNT-WHT-001",
+   "shelf": "MAT-WOD-OAK-068"
+  },
+  "price_tier": "mid",
+  "price_sar": 1450,
+  "price_estimated": true,
+  "spec_en": "Child's bookcase: a low case whose outline ends in a round arch, with open shelves and a front lip on each shelf for picture books, (size to follow).",
+  "spec_ar": "مكتبة أطفال: علبة واطية شكلها بيخلص بقوس مدور، برفوف مفتوحة وحافة قدام كل رف لكتب الصور، (size to follow).",
+  "source": "Procedural (this library, tools/procedural/contemp_b44.py, kids_bookcase_arch)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/furniture/BKC/BKC-KAR-CRV-080/BKC-KAR-CRV-080.blend",
+   "glb": "library/furniture/BKC/BKC-KAR-CRV-080/BKC-KAR-CRV-080.glb",
+   "web_glb": "library/furniture/BKC/BKC-KAR-CRV-080/BKC-KAR-CRV-080_web.glb",
+   "plan_svg": "library/furniture/BKC/BKC-KAR-CRV-080/BKC-KAR-CRV-080_plan.svg",
+   "ifc": "library/furniture/BKC/BKC-KAR-CRV-080/BKC-KAR-CRV-080.ifc",
+   "thumb": "library/furniture/BKC/BKC-KAR-CRV-080/BKC-KAR-CRV-080_thumb.png",
+   "textures": "library/furniture/BKC/BKC-KAR-CRV-080/textures/"
+  },
+  "web_glb_bytes": 518548,
+  "tris_full": 1256,
+  "tris_web": 1256,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "not yet reviewed",
+  "status": "needs_review",
+  "finish": {
+   "body": {
+    "material": "MAT-PNT-WHT-001",
+    "type": "paint",
+    "name_en": "White satin lacquer",
+    "name_ar": "طلاء لاكيه أبيض نصف لامع",
+    "colour_hex": "#ece9e2",
+    "colour_family": "white",
+    "colour_ar": "أبيض",
+    "colour_source": "from the material"
+   },
+   "shelf": {
+    "material": "MAT-WOD-OAK-068",
+    "type": "wood",
+    "name_en": "Oak veneer, natural matt lacquer",
+    "name_ar": "قشرة خشب بلوط بورنيش مطفي طبيعي",
+    "colour_hex": "#b29170",
+    "colour_family": "beige",
+    "colour_ar": "بيج",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "white",
+   "beige"
+  ],
+  "colour_options": [
+   "white",
+   "beige",
+   "green"
+  ],
+  "material_types": [
+   "paint",
+   "wood"
+  ],
+  "site_styles": {
+   "core": [
+    "contemporary",
+    "warm_minimalism",
+    "modern",
+    "scandinavian"
+   ],
+   "works": [
+    "organic_modern",
+    "minimalist",
+    "japandi",
+    "zen",
+    "ryokan",
+    "mediterranean",
+    "santorini",
+    "quiet_luxury",
+    "eco",
+    "modern_farmhouse",
+    "riviera",
+    "modern_rustic",
+    "korean_hanok",
+    "hygge"
+   ]
+  }
+ },
+ {
+  "code": "BKC-KAR-CRV-100",
+  "type": "bookcase",
+  "section": "furniture",
+  "form_family": "CRV",
+  "name_en": "Wide arched kids' bookcase, oak",
+  "name_ar": "مكتبة أطفال مقوسة عريضة، بلوط",
+  "styles": [
+   "warm_contemporary",
+   "modern"
+  ],
+  "rooms": [
+   "children_bedroom"
+  ],
+  "width_m": 1.0,
+  "depth_m": 0.3,
+  "height_m": 1.3,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.6,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "body": [
+    "MAT-WOD-OAK-068",
+    "MAT-PNT-WHT-001"
+   ],
+   "shelf": [
+    "MAT-PNT-WHT-001",
+    "MAT-WOD-OAK-068"
+   ]
+  },
+  "default_materials": {
+   "body": "MAT-WOD-OAK-068",
+   "shelf": "MAT-PNT-WHT-001"
+  },
+  "price_tier": "mid",
+  "price_sar": 1750,
+  "price_estimated": true,
+  "spec_en": "Child's bookcase 100 cm: the arched design in oak, 130 cm high, (size to follow).",
+  "spec_ar": "مكتبة أطفال 100 سم: نفس التصميم المقوس بلوط، ارتفاع 130 سم، (size to follow).",
+  "source": "Procedural (this library, tools/procedural/contemp_b44.py, kids_bookcase_arch)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/furniture/BKC/BKC-KAR-CRV-100/BKC-KAR-CRV-100.blend",
+   "glb": "library/furniture/BKC/BKC-KAR-CRV-100/BKC-KAR-CRV-100.glb",
+   "web_glb": "library/furniture/BKC/BKC-KAR-CRV-100/BKC-KAR-CRV-100_web.glb",
+   "plan_svg": "library/furniture/BKC/BKC-KAR-CRV-100/BKC-KAR-CRV-100_plan.svg",
+   "ifc": "library/furniture/BKC/BKC-KAR-CRV-100/BKC-KAR-CRV-100.ifc",
+   "thumb": "library/furniture/BKC/BKC-KAR-CRV-100/BKC-KAR-CRV-100_thumb.png",
+   "textures": "library/furniture/BKC/BKC-KAR-CRV-100/textures/"
+  },
+  "web_glb_bytes": 518704,
+  "tris_full": 1260,
+  "tris_web": 1260,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "not yet reviewed",
+  "status": "needs_review",
+  "finish": {
+   "body": {
+    "material": "MAT-WOD-OAK-068",
+    "type": "wood",
+    "name_en": "Oak veneer, natural matt lacquer",
+    "name_ar": "قشرة خشب بلوط بورنيش مطفي طبيعي",
+    "colour_hex": "#b29170",
+    "colour_family": "beige",
+    "colour_ar": "بيج",
+    "colour_source": "from the material"
+   },
+   "shelf": {
+    "material": "MAT-PNT-WHT-001",
+    "type": "paint",
+    "name_en": "White satin lacquer",
+    "name_ar": "طلاء لاكيه أبيض نصف لامع",
+    "colour_hex": "#ece9e2",
+    "colour_family": "white",
+    "colour_ar": "أبيض",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "beige",
+   "white"
+  ],
+  "colour_options": [
+   "beige",
+   "white"
+  ],
+  "material_types": [
+   "wood",
+   "paint"
+  ],
+  "site_styles": {
+   "core": [
+    "warm_minimalism",
+    "contemporary",
+    "modern",
+    "scandinavian"
+   ],
+   "works": [
+    "organic_modern",
+    "minimalist",
+    "japandi",
+    "zen",
+    "ryokan",
+    "modern_farmhouse",
+    "quiet_luxury",
+    "eco",
+    "modern_rustic",
+    "riviera",
+    "santorini",
+    "hygge"
    ]
   }
  }

@@ -1,0 +1,60 @@
+{
+ "code": "BED-STR-CRV-120",
+ "dims_m": [
+  1.3,
+  2.151,
+  0.85
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "frame",
+  "wood",
+  "bedding",
+  "cushion"
+ ],
+ "full_tris": 92172,
+ "web_tris": 92172,
+ "web_bytes": 556308,
+ "web_tex_px": 512,
+ "web_draco": true,
+ "textures": [
+  "BED-STR-CRV-120_Boucle001Sage_Color_2k.jpg",
+  "BED-STR-CRV-120_Boucle001Sage_NormalGL_2k.jpg",
+  "BED-STR-CRV-120_Boucle001Sage_Roughness_2k.jpg",
+  "BED-STR-CRV-120_Fabric066Oat_Color_2k.jpg",
+  "BED-STR-CRV-120_Fabric066Oat_NormalGL_2k.jpg",
+  "BED-STR-CRV-120_Fabric066Oat_Roughness_2k.jpg",
+  "BED-STR-CRV-120_Fabric066White_Color_2k.jpg",
+  "BED-STR-CRV-120_Fabric066White_NormalGL_2k.jpg",
+  "BED-STR-CRV-120_Fabric066White_Roughness_2k.jpg",
+  "BED-STR-CRV-120_Wood068Oak_Color_2k.jpg",
+  "BED-STR-CRV-120_Wood068Oak_NormalGL_2k.jpg",
+  "BED-STR-CRV-120_Wood068Oak_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/contemp_b44.py, bed_storage_rounded)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/BED/BED-STR-CRV-120/BED-STR-CRV-120.blend",
+  "glb": "library/furniture/BED/BED-STR-CRV-120/BED-STR-CRV-120.glb",
+  "web_glb": "library/furniture/BED/BED-STR-CRV-120/BED-STR-CRV-120_web.glb",
+  "plan_svg": "library/furniture/BED/BED-STR-CRV-120/BED-STR-CRV-120_plan.svg",
+  "ifc": "library/furniture/BED/BED-STR-CRV-120/BED-STR-CRV-120.ifc",
+  "thumb": "library/furniture/BED/BED-STR-CRV-120/BED-STR-CRV-120_thumb.png",
+  "textures": "library/furniture/BED/BED-STR-CRV-120/textures/"
+ },
+ "build_log": [
+  "   0.8s geometry ok dims=[1.3, 2.151, 0.85] faces=48143 slots=['frame', 'wood', 'bedding', 'cushion']",
+  "   0.8s seat height None",
+  "full glb textures re-encoded JPEG q92 (16.0 MB)",
+  "  11.1s blend + full glb ok, textures=12",
+  "  33.5s plan svg ok",
+  "  34.2s ifc ok",
+  " 479.6s thumbnail ok",
+  " 500.1s web glb 0.56 MB, tex 512px q75, tris 92172, draco=True"
+ ]
+}
