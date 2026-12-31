@@ -1,0 +1,47 @@
+{
+ "code": "STL-BCP-FUT-040",
+ "dims_m": [
+  0.4,
+  0.28,
+  0.45
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "shell"
+ ],
+ "full_tris": 3524,
+ "web_tris": 3524,
+ "web_bytes": 223632,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "STL-BCP-FUT-040_GlossWhite001_Color_2k.jpg",
+  "STL-BCP-FUT-040_GlossWhite001_NormalGL_2k.jpg",
+  "STL-BCP-FUT-040_GlossWhite001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/fut_b56.py, bath_stool_capsule)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/STL/STL-BCP-FUT-040/STL-BCP-FUT-040.blend",
+  "glb": "library/furniture/STL/STL-BCP-FUT-040/STL-BCP-FUT-040.glb",
+  "web_glb": "library/furniture/STL/STL-BCP-FUT-040/STL-BCP-FUT-040_web.glb",
+  "plan_svg": "library/furniture/STL/STL-BCP-FUT-040/STL-BCP-FUT-040_plan.svg",
+  "ifc": "library/furniture/STL/STL-BCP-FUT-040/STL-BCP-FUT-040.ifc",
+  "thumb": "library/furniture/STL/STL-BCP-FUT-040/STL-BCP-FUT-040_thumb.png",
+  "textures": "library/furniture/STL/STL-BCP-FUT-040/textures/"
+ },
+ "build_log": [
+  "   0.4s geometry ok dims=[0.4, 0.28, 0.45] faces=2044 slots=['shell']",
+  "   0.4s seat height None",
+  "   1.0s blend + full glb ok, textures=3",
+  "   4.2s plan svg ok",
+  "   4.6s ifc ok",
+  " 400.8s thumbnail ok",
+  " 401.0s web glb 0.22 MB, tex 1024px q82, tris 3524, draco=False"
+ ]
+}

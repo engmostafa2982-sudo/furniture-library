@@ -1,0 +1,56 @@
+{
+ "code": "ARM-HOD-FUT-090",
+ "dims_m": [
+  0.9,
+  0.82,
+  1.2
+ ],
+ "seat_height_m": 0.42,
+ "slots": [
+  "shell",
+  "fabric",
+  "metal"
+ ],
+ "full_tris": 16492,
+ "web_tris": 16492,
+ "web_bytes": 660292,
+ "web_tex_px": 512,
+ "web_draco": false,
+ "textures": [
+  "ARM-HOD-FUT-090_Boucle001Grey_Color_2k.jpg",
+  "ARM-HOD-FUT-090_Boucle001Grey_NormalGL_2k.jpg",
+  "ARM-HOD-FUT-090_Boucle001Grey_Roughness_2k.jpg",
+  "ARM-HOD-FUT-090_GlossBlack001_Color_2k.jpg",
+  "ARM-HOD-FUT-090_GlossBlack001_NormalGL_2k.jpg",
+  "ARM-HOD-FUT-090_GlossBlack001_Roughness_2k.jpg",
+  "ARM-HOD-FUT-090_Metal046A_Color_2k.jpg",
+  "ARM-HOD-FUT-090_Metal046A_Metalness_2k.jpg",
+  "ARM-HOD-FUT-090_Metal046A_NormalGL_2k.jpg",
+  "ARM-HOD-FUT-090_Metal046A_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/fut_b57.py, cocoon_chair_swivel)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/ARM/ARM-HOD-FUT-090/ARM-HOD-FUT-090.blend",
+  "glb": "library/furniture/ARM/ARM-HOD-FUT-090/ARM-HOD-FUT-090.glb",
+  "web_glb": "library/furniture/ARM/ARM-HOD-FUT-090/ARM-HOD-FUT-090_web.glb",
+  "plan_svg": "library/furniture/ARM/ARM-HOD-FUT-090/ARM-HOD-FUT-090_plan.svg",
+  "ifc": "library/furniture/ARM/ARM-HOD-FUT-090/ARM-HOD-FUT-090.ifc",
+  "thumb": "library/furniture/ARM/ARM-HOD-FUT-090/ARM-HOD-FUT-090_thumb.png",
+  "textures": "library/furniture/ARM/ARM-HOD-FUT-090/textures/"
+ },
+ "build_log": [
+  "   0.2s geometry ok dims=[0.9, 0.82, 1.2] faces=8448 slots=['shell', 'fabric', 'metal']",
+  "   0.2s seat height 0.42",
+  "   1.1s blend + full glb ok, textures=10",
+  "   7.1s plan svg ok",
+  "   7.6s ifc ok",
+  "1086.2s thumbnail ok",
+  "1103.4s web glb 0.66 MB, tex 512px q75, tris 16492, draco=False"
+ ]
+}

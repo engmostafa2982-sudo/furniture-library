@@ -1,0 +1,60 @@
+{
+ "code": "MJC-CPS-FUT-240",
+ "dims_m": [
+  2.3998,
+  2.3998,
+  0.68
+ ],
+ "seat_height_m": 0.36,
+ "slots": [
+  "shell",
+  "fabric",
+  "base",
+  "light"
+ ],
+ "full_tris": 2160,
+ "web_tris": 2160,
+ "web_bytes": 922568,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "MJC-CPS-FUT-240_GlassOpal001_Color_2k.jpg",
+  "MJC-CPS-FUT-240_GlassOpal001_NormalGL_2k.jpg",
+  "MJC-CPS-FUT-240_GlassOpal001_Roughness_2k.jpg",
+  "MJC-CPS-FUT-240_GlossWhite001_Color_2k.jpg",
+  "MJC-CPS-FUT-240_GlossWhite001_NormalGL_2k.jpg",
+  "MJC-CPS-FUT-240_GlossWhite001_Roughness_2k.jpg",
+  "MJC-CPS-FUT-240_Leather029White_Color_2k.jpg",
+  "MJC-CPS-FUT-240_Leather029White_NormalGL_2k.jpg",
+  "MJC-CPS-FUT-240_Leather029White_Roughness_2k.jpg",
+  "MJC-CPS-FUT-240_Metal046A_Color_2k.jpg",
+  "MJC-CPS-FUT-240_Metal046A_Metalness_2k.jpg",
+  "MJC-CPS-FUT-240_Metal046A_NormalGL_2k.jpg",
+  "MJC-CPS-FUT-240_Metal046A_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/fut_b56.py, majlis_corner_capsule)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/MJC/MJC-CPS-FUT-240/MJC-CPS-FUT-240.blend",
+  "glb": "library/furniture/MJC/MJC-CPS-FUT-240/MJC-CPS-FUT-240.glb",
+  "web_glb": "library/furniture/MJC/MJC-CPS-FUT-240/MJC-CPS-FUT-240_web.glb",
+  "plan_svg": "library/furniture/MJC/MJC-CPS-FUT-240/MJC-CPS-FUT-240_plan.svg",
+  "ifc": "library/furniture/MJC/MJC-CPS-FUT-240/MJC-CPS-FUT-240.ifc",
+  "thumb": "library/furniture/MJC/MJC-CPS-FUT-240/MJC-CPS-FUT-240_thumb.png",
+  "textures": "library/furniture/MJC/MJC-CPS-FUT-240/textures/"
+ },
+ "build_log": [
+  "   0.1s geometry ok dims=[2.3998, 2.3998, 0.68] faces=1374 slots=['shell', 'fabric', 'base', 'light']",
+  "   0.1s seat height 0.36",
+  "   5.3s blend + full glb ok, textures=13",
+  "   9.2s plan svg ok",
+  "   9.9s ifc ok",
+  " 390.0s thumbnail ok",
+  " 396.4s web glb 0.92 MB, tex 1024px q82, tris 2160, draco=False"
+ ]
+}

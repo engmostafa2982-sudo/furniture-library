@@ -1,0 +1,51 @@
+{
+ "code": "SCU-STO-FUT-030",
+ "dims_m": [
+  0.3095,
+  0.3103,
+  0.327
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "shell",
+  "metal"
+ ],
+ "full_tris": 4412,
+ "web_tris": 4412,
+ "web_bytes": 264540,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "SCU-STO-FUT-030_ChromePolished001_Color_2k.jpg",
+  "SCU-STO-FUT-030_ChromePolished001_NormalGL_2k.jpg",
+  "SCU-STO-FUT-030_ChromePolished001_Roughness_2k.jpg",
+  "SCU-STO-FUT-030_GlossWhite001_Color_2k.jpg",
+  "SCU-STO-FUT-030_GlossWhite001_NormalGL_2k.jpg",
+  "SCU-STO-FUT-030_GlossWhite001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/fut_b56.py, sculpture_stepped_orb)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/decor/SCU/SCU-STO-FUT-030/SCU-STO-FUT-030.blend",
+  "glb": "library/decor/SCU/SCU-STO-FUT-030/SCU-STO-FUT-030.glb",
+  "web_glb": "library/decor/SCU/SCU-STO-FUT-030/SCU-STO-FUT-030_web.glb",
+  "plan_svg": "library/decor/SCU/SCU-STO-FUT-030/SCU-STO-FUT-030_plan.svg",
+  "ifc": "library/decor/SCU/SCU-STO-FUT-030/SCU-STO-FUT-030.ifc",
+  "thumb": "library/decor/SCU/SCU-STO-FUT-030/SCU-STO-FUT-030_thumb.png",
+  "textures": "library/decor/SCU/SCU-STO-FUT-030/textures/"
+ },
+ "build_log": [
+  "   0.2s geometry ok dims=[0.3095, 0.3103, 0.327] faces=2482 slots=['shell', 'metal']",
+  "   0.2s seat height None",
+  "   1.2s blend + full glb ok, textures=6",
+  "   8.5s plan svg ok",
+  "   9.0s ifc ok",
+  " 470.5s thumbnail ok",
+  " 470.9s web glb 0.26 MB, tex 1024px q82, tris 4412, draco=False"
+ ]
+}

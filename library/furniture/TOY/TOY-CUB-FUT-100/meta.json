@@ -1,0 +1,60 @@
+{
+ "code": "TOY-CUB-FUT-100",
+ "dims_m": [
+  1.0,
+  0.36,
+  0.7
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "shell",
+  "fabric",
+  "accent",
+  "base"
+ ],
+ "full_tris": 3936,
+ "web_tris": 3936,
+ "web_bytes": 484092,
+ "web_tex_px": 512,
+ "web_draco": false,
+ "textures": [
+  "TOY-CUB-FUT-100_Fabric066Charcoal_Color_2k.jpg",
+  "TOY-CUB-FUT-100_Fabric066Charcoal_NormalGL_2k.jpg",
+  "TOY-CUB-FUT-100_Fabric066Charcoal_Roughness_2k.jpg",
+  "TOY-CUB-FUT-100_Fabric066White_Color_2k.jpg",
+  "TOY-CUB-FUT-100_Fabric066White_NormalGL_2k.jpg",
+  "TOY-CUB-FUT-100_Fabric066White_Roughness_2k.jpg",
+  "TOY-CUB-FUT-100_GlossWhite001_Color_2k.jpg",
+  "TOY-CUB-FUT-100_GlossWhite001_NormalGL_2k.jpg",
+  "TOY-CUB-FUT-100_GlossWhite001_Roughness_2k.jpg",
+  "TOY-CUB-FUT-100_Metal046A_Color_2k.jpg",
+  "TOY-CUB-FUT-100_Metal046A_Metalness_2k.jpg",
+  "TOY-CUB-FUT-100_Metal046A_NormalGL_2k.jpg",
+  "TOY-CUB-FUT-100_Metal046A_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/fut_b56.py, kids_toy_storage_cubes)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/TOY/TOY-CUB-FUT-100/TOY-CUB-FUT-100.blend",
+  "glb": "library/furniture/TOY/TOY-CUB-FUT-100/TOY-CUB-FUT-100.glb",
+  "web_glb": "library/furniture/TOY/TOY-CUB-FUT-100/TOY-CUB-FUT-100_web.glb",
+  "plan_svg": "library/furniture/TOY/TOY-CUB-FUT-100/TOY-CUB-FUT-100_plan.svg",
+  "ifc": "library/furniture/TOY/TOY-CUB-FUT-100/TOY-CUB-FUT-100.ifc",
+  "thumb": "library/furniture/TOY/TOY-CUB-FUT-100/TOY-CUB-FUT-100_thumb.png",
+  "textures": "library/furniture/TOY/TOY-CUB-FUT-100/textures/"
+ },
+ "build_log": [
+  "   1.2s geometry ok dims=[1.0, 0.36, 0.7] faces=2260 slots=['shell', 'fabric', 'accent', 'base']",
+  "   1.2s seat height None",
+  "   8.9s blend + full glb ok, textures=13",
+  "  14.0s plan svg ok",
+  "  15.0s ifc ok",
+  " 473.9s thumbnail ok",
+  " 489.0s web glb 0.48 MB, tex 512px q75, tris 3936, draco=False"
+ ]
+}

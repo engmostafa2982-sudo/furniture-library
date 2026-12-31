@@ -1,0 +1,57 @@
+{
+ "code": "SOF-CRS-FUT-300",
+ "dims_m": [
+  2.9917,
+  1.5,
+  0.74
+ ],
+ "seat_height_m": 0.41,
+ "slots": [
+  "shell",
+  "fabric",
+  "base"
+ ],
+ "full_tris": 21232,
+ "web_tris": 21232,
+ "web_bytes": 888356,
+ "web_tex_px": 1024,
+ "web_draco": true,
+ "textures": [
+  "SOF-CRS-FUT-300_GlossWhite001_Color_2k.jpg",
+  "SOF-CRS-FUT-300_GlossWhite001_NormalGL_2k.jpg",
+  "SOF-CRS-FUT-300_GlossWhite001_Roughness_2k.jpg",
+  "SOF-CRS-FUT-300_Leather029White_Color_2k.jpg",
+  "SOF-CRS-FUT-300_Leather029White_NormalGL_2k.jpg",
+  "SOF-CRS-FUT-300_Leather029White_Roughness_2k.jpg",
+  "SOF-CRS-FUT-300_Metal046A_Color_2k.jpg",
+  "SOF-CRS-FUT-300_Metal046A_Metalness_2k.jpg",
+  "SOF-CRS-FUT-300_Metal046A_NormalGL_2k.jpg",
+  "SOF-CRS-FUT-300_Metal046A_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/fut_b57.py, sofa_crescent)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/SOF/SOF-CRS-FUT-300/SOF-CRS-FUT-300.blend",
+  "glb": "library/furniture/SOF/SOF-CRS-FUT-300/SOF-CRS-FUT-300.glb",
+  "web_glb": "library/furniture/SOF/SOF-CRS-FUT-300/SOF-CRS-FUT-300_web.glb",
+  "plan_svg": "library/furniture/SOF/SOF-CRS-FUT-300/SOF-CRS-FUT-300_plan.svg",
+  "ifc": "library/furniture/SOF/SOF-CRS-FUT-300/SOF-CRS-FUT-300.ifc",
+  "thumb": "library/furniture/SOF/SOF-CRS-FUT-300/SOF-CRS-FUT-300_thumb.png",
+  "textures": "library/furniture/SOF/SOF-CRS-FUT-300/textures/"
+ },
+ "build_log": [
+  "cleanup: 2 degenerate faces dissolved",
+  "   0.2s geometry ok dims=[2.9917, 1.5, 0.74] faces=13258 slots=['shell', 'fabric', 'base']",
+  "   0.2s seat height 0.41",
+  "   1.5s blend + full glb ok, textures=10",
+  "  19.7s plan svg ok",
+  "  20.6s ifc ok",
+  "1055.5s thumbnail ok",
+  "1085.2s web glb 0.89 MB, tex 1024px q80, tris 21232, draco=True"
+ ]
+}

@@ -1,0 +1,51 @@
+{
+ "code": "MJA-PBL-FUT-060",
+ "dims_m": [
+  0.28,
+  0.6,
+  0.4
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "fabric",
+  "shell"
+ ],
+ "full_tris": 1192,
+ "web_tris": 1192,
+ "web_bytes": 692272,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "MJA-PBL-FUT-060_GlossBlack001_Color_2k.jpg",
+  "MJA-PBL-FUT-060_GlossBlack001_NormalGL_2k.jpg",
+  "MJA-PBL-FUT-060_GlossBlack001_Roughness_2k.jpg",
+  "MJA-PBL-FUT-060_Leather029White_Color_2k.jpg",
+  "MJA-PBL-FUT-060_Leather029White_NormalGL_2k.jpg",
+  "MJA-PBL-FUT-060_Leather029White_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/fut_b56.py, majlis_armrest_pod)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/MJA/MJA-PBL-FUT-060/MJA-PBL-FUT-060.blend",
+  "glb": "library/furniture/MJA/MJA-PBL-FUT-060/MJA-PBL-FUT-060.glb",
+  "web_glb": "library/furniture/MJA/MJA-PBL-FUT-060/MJA-PBL-FUT-060_web.glb",
+  "plan_svg": "library/furniture/MJA/MJA-PBL-FUT-060/MJA-PBL-FUT-060_plan.svg",
+  "ifc": "library/furniture/MJA/MJA-PBL-FUT-060/MJA-PBL-FUT-060.ifc",
+  "thumb": "library/furniture/MJA/MJA-PBL-FUT-060/MJA-PBL-FUT-060_thumb.png",
+  "textures": "library/furniture/MJA/MJA-PBL-FUT-060/textures/"
+ },
+ "build_log": [
+  "   0.3s geometry ok dims=[0.28, 0.6, 0.4] faces=742 slots=['fabric', 'shell']",
+  "   0.3s seat height None",
+  "   2.6s blend + full glb ok, textures=6",
+  "   3.6s plan svg ok",
+  "   4.0s ifc ok",
+  " 895.4s thumbnail ok",
+  " 899.0s web glb 0.69 MB, tex 1024px q82, tris 1192, draco=False"
+ ]
+}

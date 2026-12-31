@@ -55,7 +55,20 @@ def box(name, size, loc, bevel=0.002, segs=2):
     if bevel:
         m = o.modifiers.new("bev", "BEVEL"); m.width = bevel; m.segments = segs; m.limit_method = "NONE"
         apply_mods(o)
+        tri_nonplanar(o)
     return smooth(o)
+
+
+def tri_nonplanar(o, tol=1e-7):
+    """Split the non-planar quads a bevel leaves at box corners into triangles: same shape, but each
+    face is flat, so its normal is exact (QA ray tests otherwise read them as inward-facing)."""
+    import bmesh
+    bm = bmesh.new(); bm.from_mesh(o.data)
+    bad = [f for f in bm.faces if len(f.verts) > 3 and max(abs(f.normal.dot(v.co - f.calc_center_median())) for v in f.verts) > tol]
+    if bad:
+        bmesh.ops.triangulate(bm, faces=bad); bm.to_mesh(o.data); o.data.update()
+    bm.free()
+    return o
 
 
 def cyl(name, r, h, loc, verts=48, bevel=0.0015):

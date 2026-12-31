@@ -1,0 +1,57 @@
+{
+ "code": "BEN-CPB-FUT-200",
+ "dims_m": [
+  2.0,
+  0.5,
+  0.832
+ ],
+ "seat_height_m": 0.46,
+ "slots": [
+  "shell",
+  "fabric",
+  "metal",
+  "base"
+ ],
+ "full_tris": 17656,
+ "web_tris": 17656,
+ "web_bytes": 729608,
+ "web_tex_px": 512,
+ "web_draco": false,
+ "textures": [
+  "BEN-CPB-FUT-200_Boucle001Grey_Color_2k.jpg",
+  "BEN-CPB-FUT-200_Boucle001Grey_NormalGL_2k.jpg",
+  "BEN-CPB-FUT-200_Boucle001Grey_Roughness_2k.jpg",
+  "BEN-CPB-FUT-200_GlossBlack001_Color_2k.jpg",
+  "BEN-CPB-FUT-200_GlossBlack001_NormalGL_2k.jpg",
+  "BEN-CPB-FUT-200_GlossBlack001_Roughness_2k.jpg",
+  "BEN-CPB-FUT-200_Metal046A_Color_2k.jpg",
+  "BEN-CPB-FUT-200_Metal046A_Metalness_2k.jpg",
+  "BEN-CPB-FUT-200_Metal046A_NormalGL_2k.jpg",
+  "BEN-CPB-FUT-200_Metal046A_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/fut_b56.py, dining_bench_capsule_back)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/BEN/BEN-CPB-FUT-200/BEN-CPB-FUT-200.blend",
+  "glb": "library/furniture/BEN/BEN-CPB-FUT-200/BEN-CPB-FUT-200.glb",
+  "web_glb": "library/furniture/BEN/BEN-CPB-FUT-200/BEN-CPB-FUT-200_web.glb",
+  "plan_svg": "library/furniture/BEN/BEN-CPB-FUT-200/BEN-CPB-FUT-200_plan.svg",
+  "ifc": "library/furniture/BEN/BEN-CPB-FUT-200/BEN-CPB-FUT-200.ifc",
+  "thumb": "library/furniture/BEN/BEN-CPB-FUT-200/BEN-CPB-FUT-200_thumb.png",
+  "textures": "library/furniture/BEN/BEN-CPB-FUT-200/textures/"
+ },
+ "build_log": [
+  "   0.1s geometry ok dims=[2.0, 0.5, 0.832] faces=9424 slots=['shell', 'fabric', 'metal', 'base']",
+  "   0.1s seat height 0.46",
+  "   2.6s blend + full glb ok, textures=10",
+  "  19.8s plan svg ok",
+  "  20.7s ifc ok",
+  " 388.2s thumbnail ok",
+  " 401.5s web glb 0.73 MB, tex 512px q75, tris 17656, draco=False"
+ ]
+}

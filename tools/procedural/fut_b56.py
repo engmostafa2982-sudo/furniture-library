@@ -37,17 +37,24 @@ def kids_bunk_capsule(mw=0.90, ml=1.90, H=1.70):
         z = 0.30 + k * (H - 0.50) / 4
         P["metal"].append(pc.tube(f"r{k}", [(-0.18, -L / 2 - 0.05, z), (0.18, -L / 2 - 0.05, z)], [0.016] * 2, 12))
     for s in (-1, 1):
-        P["metal"].append(pc.tube(f"rail{s}", [(s * 0.20, -L / 2 + 0.002, 0.0 + 0.016), (s * 0.20, -L / 2 - 0.05, 0.016), (s * 0.20, -L / 2 - 0.05, H - 0.10), (s * 0.20, -L / 2 + 0.002, H - 0.10)], [0.016] * 4, 12))
+        x = s * 0.20; y0 = -L / 2 + 0.002; y1 = -L / 2 - 0.05; z0 = 0.016; z1 = H - 0.10; rb = 0.03
+        pts = [(x, y0, z0), (x, y1 + rb, z0)]
+        pts += [(x, y1 + rb - rb * math.sin(a), z0 + rb - rb * math.cos(a)) for a in np.linspace(math.pi / 8, 3 * math.pi / 8, 3)]
+        pts += [(x, y1, z0 + rb), (x, y1, z1 - rb)]
+        pts += [(x, y1 + rb - rb * math.cos(a), z1 - rb + rb * math.sin(a)) for a in np.linspace(math.pi / 8, 3 * math.pi / 8, 3)]
+        pts += [(x, y1 + rb, z1), (x, y0, z1)]
+        P["metal"].append(pc.tube(f"rail{s}", pts, [0.016] * len(pts), 12))
     return P
 
 
 def kids_chair_ear(W=0.42, D=0.42, H=0.60, seat_h=0.32):
-    """Children's chair: a soft gloss shell seat with two rounded ear-shaped back lobes and an
+    """Children's chair: a soft gloss shell seat with two soft pointed cat-ear back lobes and an
     upholstered seat pad, on a recessed round base."""
     P = {"shell": [], "fabric": [], "base": []}
     zs = seat_h - 0.04
     P["shell"].append(_ext("seat", _rrect(W, D - 0.04, 0.14, 0, -0.02), 0.10, zs, 0.02))
-    back = unary_union([Point(s * W * 0.24, H - 0.10).buffer(W * 0.17, quad_segs=32) for s in (-1, 1)] + [_rrect(W - 0.02, H - zs - 0.10, 0.10, 0, zs + (H - zs - 0.10) / 2)])
+    ears = [Polygon([(s * W * 0.40, H - 0.14), (s * W * 0.06, H - 0.14), (s * W * 0.30, H)]).buffer(0.025, quad_segs=16) for s in (-1, 1)]
+    back = unary_union(ears + [_rrect(W - 0.02, H - zs - 0.10, 0.10, 0, zs + (H - zs - 0.10) / 2)])
     b = pc.extrude("back", _soft(back, 0.01), 0.05, "XZ", D / 2 - 0.05, 0.012); P["shell"].append(b)
     P["fabric"].append(_ext("pad", _rrect(W - 0.06, D - 0.12, 0.10, 0, -0.04), zs - 0.001, seat_h, 0.02))
     P["base"].append(pc.cyl("base", 0.12, 0.102, (0, -0.02, 0), 48, 0.006))
@@ -177,8 +184,8 @@ def majlis_armrest_pod(W=0.28, D=0.60, H=0.40):
     """Majlis armrest: a firm upholstered pebble bolster for floor seating with a gloss capsule tray
     set into its top."""
     P = {"fabric": [], "shell": []}
-    pl = _blob(W, D, amp=0.04, seed=31)
-    P["fabric"].append(_ext("pod", pl, 0.0, H - 0.02, 0.08))
+    pl = _rrect(W, D, 0.12)
+    P["fabric"].append(_ext("pod", pl, 0.0, H - 0.02, 0.05))
     P["shell"].append(_ext("tray", affinity.rotate(_pill(D * 0.55, W * 0.55), 90, origin=(0, 0)), H - 0.04, H, 0.008))
     return P
 

@@ -1,0 +1,47 @@
+{
+ "code": "SHF-ORB-FUT-090",
+ "dims_m": [
+  0.9,
+  0.2,
+  0.9
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "shell"
+ ],
+ "full_tris": 4312,
+ "web_tris": 4312,
+ "web_bytes": 255504,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "SHF-ORB-FUT-090_GlossWhite001_Color_2k.jpg",
+  "SHF-ORB-FUT-090_GlossWhite001_NormalGL_2k.jpg",
+  "SHF-ORB-FUT-090_GlossWhite001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/fut_b56.py, shelf_wall_orbit)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/SHF/SHF-ORB-FUT-090/SHF-ORB-FUT-090.blend",
+  "glb": "library/furniture/SHF/SHF-ORB-FUT-090/SHF-ORB-FUT-090.glb",
+  "web_glb": "library/furniture/SHF/SHF-ORB-FUT-090/SHF-ORB-FUT-090_web.glb",
+  "plan_svg": "library/furniture/SHF/SHF-ORB-FUT-090/SHF-ORB-FUT-090_plan.svg",
+  "ifc": "library/furniture/SHF/SHF-ORB-FUT-090/SHF-ORB-FUT-090.ifc",
+  "thumb": "library/furniture/SHF/SHF-ORB-FUT-090/SHF-ORB-FUT-090_thumb.png",
+  "textures": "library/furniture/SHF/SHF-ORB-FUT-090/textures/"
+ },
+ "build_log": [
+  "   0.3s geometry ok dims=[0.9, 0.2, 0.9] faces=2668 slots=['shell']",
+  "   0.3s seat height None",
+  "   1.1s blend + full glb ok, textures=3",
+  "   5.7s plan svg ok",
+  "   6.6s ifc ok",
+  " 445.8s thumbnail ok",
+  " 446.0s web glb 0.26 MB, tex 1024px q82, tris 4312, draco=False"
+ ]
+}

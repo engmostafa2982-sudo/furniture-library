@@ -1,0 +1,52 @@
+{
+ "code": "DRU-PDR-FUT-042",
+ "dims_m": [
+  0.42,
+  0.55,
+  0.58
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "shell",
+  "metal"
+ ],
+ "full_tris": 1036,
+ "web_tris": 1036,
+ "web_bytes": 267484,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "DRU-PDR-FUT-042_GlossWhite001_Color_2k.jpg",
+  "DRU-PDR-FUT-042_GlossWhite001_NormalGL_2k.jpg",
+  "DRU-PDR-FUT-042_GlossWhite001_Roughness_2k.jpg",
+  "DRU-PDR-FUT-042_Metal046A_Color_2k.jpg",
+  "DRU-PDR-FUT-042_Metal046A_Metalness_2k.jpg",
+  "DRU-PDR-FUT-042_Metal046A_NormalGL_2k.jpg",
+  "DRU-PDR-FUT-042_Metal046A_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/fut_b56.py, filing_pod_rolling)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/DRU/DRU-PDR-FUT-042/DRU-PDR-FUT-042.blend",
+  "glb": "library/furniture/DRU/DRU-PDR-FUT-042/DRU-PDR-FUT-042.glb",
+  "web_glb": "library/furniture/DRU/DRU-PDR-FUT-042/DRU-PDR-FUT-042_web.glb",
+  "plan_svg": "library/furniture/DRU/DRU-PDR-FUT-042/DRU-PDR-FUT-042_plan.svg",
+  "ifc": "library/furniture/DRU/DRU-PDR-FUT-042/DRU-PDR-FUT-042.ifc",
+  "thumb": "library/furniture/DRU/DRU-PDR-FUT-042/DRU-PDR-FUT-042_thumb.png",
+  "textures": "library/furniture/DRU/DRU-PDR-FUT-042/textures/"
+ },
+ "build_log": [
+  "   0.8s geometry ok dims=[0.42, 0.55, 0.58] faces=598 slots=['shell', 'metal']",
+  "   0.8s seat height None",
+  "   7.6s blend + full glb ok, textures=7",
+  "  11.0s plan svg ok",
+  "  12.0s ifc ok",
+  " 897.0s thumbnail ok",
+  " 899.6s web glb 0.27 MB, tex 1024px q82, tris 1036, draco=False"
+ ]
+}

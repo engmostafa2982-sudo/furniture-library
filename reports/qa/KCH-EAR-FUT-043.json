@@ -24,7 +24,7 @@
   {
    "check": "dims_match_catalogue",
    "pass": true,
-   "detail": "[0.42   0.395  0.5714] vs [0.42   0.395  0.5714]"
+   "detail": "[0.42  0.395 0.625] vs [0.42  0.395 0.625]"
   },
   {
    "check": "origin_footprint_centre_on_floor",
@@ -34,7 +34,7 @@
   {
    "check": "z_up_positive",
    "pass": true,
-   "detail": "z range 0.000..0.571"
+   "detail": "z range 0.000..0.625"
   },
   {
    "check": "front_faces_minus_y",
@@ -44,7 +44,7 @@
   {
    "check": "normals_consistent",
    "pass": true,
-   "detail": "0.00% of sampled faces point into the solid (0/2620)"
+   "detail": "0.00% of sampled faces point into the solid (0/1850)"
   },
   {
    "check": "no_duplicate_faces",
@@ -94,17 +94,17 @@
   {
    "check": "glb_import_matches_blend",
    "pass": true,
-   "detail": "slots=['KCH-EAR-FUT-043__base', 'KCH-EAR-FUT-043__fabric', 'KCH-EAR-FUT-043__shell'] bbox=[-0.21   -0.1975  0.    ]..[0.21   0.1975 0.5714]"
+   "detail": "slots=['KCH-EAR-FUT-043__base', 'KCH-EAR-FUT-043__fabric', 'KCH-EAR-FUT-043__shell'] bbox=[-0.21   -0.1975  0.    ]..[0.21   0.1975 0.625 ]"
   },
   {
    "check": "gltf_round_trip",
    "pass": true,
-   "detail": "tris 4384->4384, slots equal=True"
+   "detail": "tris 3152->3152, slots equal=True"
   },
   {
    "check": "web_glb_under_1MB",
    "pass": true,
-   "detail": "0.835 MB"
+   "detail": "0.779 MB"
   },
   {
    "check": "web_same_name_slots",
@@ -114,7 +114,7 @@
   {
    "check": "web_same_silhouette_origin",
    "pass": true,
-   "detail": "bbox diff max 0.0 mm, tris 4384"
+   "detail": "bbox diff max 0.0 mm, tris 3152"
   },
   {
    "check": "plan_svg_true_scale",
@@ -124,7 +124,7 @@
   {
    "check": "ifc_valid",
    "pass": true,
-   "detail": "dims [0.42  0.395 0.571]"
+   "detail": "dims [0.42  0.395 0.625]"
   },
   {
    "check": "thumbnail",
@@ -140,7 +140,7 @@
  "warnings": [],
  "review_flags": [],
  "pass": true,
- "web_bytes": 834652,
- "tris_full": 4384,
- "tris_web": 4384
+ "web_bytes": 778616,
+ "tris_full": 3152,
+ "tris_web": 3152
 }

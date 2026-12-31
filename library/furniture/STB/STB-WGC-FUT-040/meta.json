@@ -1,0 +1,52 @@
+{
+ "code": "STB-WGC-FUT-040",
+ "dims_m": [
+  0.4,
+  0.4,
+  0.5
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "metal",
+  "shell"
+ ],
+ "full_tris": 1864,
+ "web_tris": 1864,
+ "web_bytes": 342448,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "STB-WGC-FUT-040_GlossBlack001_Color_2k.jpg",
+  "STB-WGC-FUT-040_GlossBlack001_NormalGL_2k.jpg",
+  "STB-WGC-FUT-040_GlossBlack001_Roughness_2k.jpg",
+  "STB-WGC-FUT-040_Metal046A_Color_2k.jpg",
+  "STB-WGC-FUT-040_Metal046A_Metalness_2k.jpg",
+  "STB-WGC-FUT-040_Metal046A_NormalGL_2k.jpg",
+  "STB-WGC-FUT-040_Metal046A_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/fut_b57.py, side_wire_grid_cube)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/STB/STB-WGC-FUT-040/STB-WGC-FUT-040.blend",
+  "glb": "library/furniture/STB/STB-WGC-FUT-040/STB-WGC-FUT-040.glb",
+  "web_glb": "library/furniture/STB/STB-WGC-FUT-040/STB-WGC-FUT-040_web.glb",
+  "plan_svg": "library/furniture/STB/STB-WGC-FUT-040/STB-WGC-FUT-040_plan.svg",
+  "ifc": "library/furniture/STB/STB-WGC-FUT-040/STB-WGC-FUT-040.ifc",
+  "thumb": "library/furniture/STB/STB-WGC-FUT-040/STB-WGC-FUT-040_thumb.png",
+  "textures": "library/furniture/STB/STB-WGC-FUT-040/textures/"
+ },
+ "build_log": [
+  "   0.7s geometry ok dims=[0.4, 0.4, 0.5] faces=928 slots=['metal', 'shell']",
+  "   0.7s seat height None",
+  "   5.3s blend + full glb ok, textures=7",
+  "  12.2s plan svg ok",
+  "  13.8s ifc ok",
+  " 784.0s thumbnail ok",
+  " 790.0s web glb 0.34 MB, tex 1024px q82, tris 1864, draco=False"
+ ]
+}

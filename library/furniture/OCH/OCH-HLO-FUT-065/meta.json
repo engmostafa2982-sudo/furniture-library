@@ -1,0 +1,56 @@
+{
+ "code": "OCH-HLO-FUT-065",
+ "dims_m": [
+  0.6266,
+  0.6771,
+  1.092
+ ],
+ "seat_height_m": 0.46,
+ "slots": [
+  "fabric",
+  "shell",
+  "metal"
+ ],
+ "full_tris": 7568,
+ "web_tris": 7568,
+ "web_bytes": 537404,
+ "web_tex_px": 512,
+ "web_draco": false,
+ "textures": [
+  "OCH-HLO-FUT-065_Boucle001Grey_Color_2k.jpg",
+  "OCH-HLO-FUT-065_Boucle001Grey_NormalGL_2k.jpg",
+  "OCH-HLO-FUT-065_Boucle001Grey_Roughness_2k.jpg",
+  "OCH-HLO-FUT-065_GlossBlack001_Color_2k.jpg",
+  "OCH-HLO-FUT-065_GlossBlack001_NormalGL_2k.jpg",
+  "OCH-HLO-FUT-065_GlossBlack001_Roughness_2k.jpg",
+  "OCH-HLO-FUT-065_Metal046A_Color_2k.jpg",
+  "OCH-HLO-FUT-065_Metal046A_Metalness_2k.jpg",
+  "OCH-HLO-FUT-065_Metal046A_NormalGL_2k.jpg",
+  "OCH-HLO-FUT-065_Metal046A_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/fut_b56.py, office_chair_halo)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/OCH/OCH-HLO-FUT-065/OCH-HLO-FUT-065.blend",
+  "glb": "library/furniture/OCH/OCH-HLO-FUT-065/OCH-HLO-FUT-065.glb",
+  "web_glb": "library/furniture/OCH/OCH-HLO-FUT-065/OCH-HLO-FUT-065_web.glb",
+  "plan_svg": "library/furniture/OCH/OCH-HLO-FUT-065/OCH-HLO-FUT-065_plan.svg",
+  "ifc": "library/furniture/OCH/OCH-HLO-FUT-065/OCH-HLO-FUT-065.ifc",
+  "thumb": "library/furniture/OCH/OCH-HLO-FUT-065/OCH-HLO-FUT-065_thumb.png",
+  "textures": "library/furniture/OCH/OCH-HLO-FUT-065/textures/"
+ },
+ "build_log": [
+  "   0.4s geometry ok dims=[0.6266, 0.6771, 1.092] faces=4552 slots=['fabric', 'shell', 'metal']",
+  "   0.4s seat height 0.46",
+  "   2.1s blend + full glb ok, textures=10",
+  "  11.2s plan svg ok",
+  "  11.7s ifc ok",
+  " 374.3s thumbnail ok",
+  " 383.2s web glb 0.54 MB, tex 512px q75, tris 7568, draco=False"
+ ]
+}
