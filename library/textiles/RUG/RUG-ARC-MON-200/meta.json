@@ -1,0 +1,51 @@
+{
+ "code": "RUG-ARC-MON-200",
+ "dims_m": [
+  2.0,
+  3.0,
+  0.014
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "accent",
+  "fabric"
+ ],
+ "full_tris": 9596,
+ "web_tris": 9596,
+ "web_bytes": 706048,
+ "web_tex_px": 512,
+ "web_draco": false,
+ "textures": [
+  "RUG-ARC-MON-200_Fabric066Charcoal_Color_2k.jpg",
+  "RUG-ARC-MON-200_Fabric066Charcoal_NormalGL_2k.jpg",
+  "RUG-ARC-MON-200_Fabric066Charcoal_Roughness_2k.jpg",
+  "RUG-ARC-MON-200_Fabric066Fog_Color_2k.jpg",
+  "RUG-ARC-MON-200_Fabric066Fog_NormalGL_2k.jpg",
+  "RUG-ARC-MON-200_Fabric066Fog_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/modern_b34.py, rug_arcs)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/textiles/RUG/RUG-ARC-MON-200/RUG-ARC-MON-200.blend",
+  "glb": "library/textiles/RUG/RUG-ARC-MON-200/RUG-ARC-MON-200.glb",
+  "web_glb": "library/textiles/RUG/RUG-ARC-MON-200/RUG-ARC-MON-200_web.glb",
+  "plan_svg": "library/textiles/RUG/RUG-ARC-MON-200/RUG-ARC-MON-200_plan.svg",
+  "ifc": "library/textiles/RUG/RUG-ARC-MON-200/RUG-ARC-MON-200.ifc",
+  "thumb": "library/textiles/RUG/RUG-ARC-MON-200/RUG-ARC-MON-200_thumb.png",
+  "textures": "library/textiles/RUG/RUG-ARC-MON-200/textures/"
+ },
+ "build_log": [
+  "   0.2s geometry ok dims=[2.0, 3.0, 0.014] faces=5979 slots=['accent', 'fabric']",
+  "   0.2s seat height None",
+  "   2.7s blend + full glb ok, textures=6",
+  "  23.8s plan svg ok",
+  "  24.7s ifc ok",
+  " 287.4s thumbnail ok",
+  " 299.0s web glb 0.71 MB, tex 512px q75, tris 9596, draco=False"
+ ]
+}

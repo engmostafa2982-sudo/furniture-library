@@ -1,0 +1,52 @@
+{
+ "code": "DCH-UPS-MON-048",
+ "dims_m": [
+  0.488,
+  0.5823,
+  0.8581
+ ],
+ "seat_height_m": 0.47,
+ "slots": [
+  "fabric",
+  "metal"
+ ],
+ "full_tris": 17608,
+ "web_tris": 17608,
+ "web_bytes": 834264,
+ "web_tex_px": 1024,
+ "web_draco": true,
+ "textures": [
+  "DCH-UPS-MON-048_Fabric066Charcoal_Color_2k.jpg",
+  "DCH-UPS-MON-048_Fabric066Charcoal_NormalGL_2k.jpg",
+  "DCH-UPS-MON-048_Fabric066Charcoal_Roughness_2k.jpg",
+  "DCH-UPS-MON-048_Metal046A_Color_2k.jpg",
+  "DCH-UPS-MON-048_Metal046A_Metalness_2k.jpg",
+  "DCH-UPS-MON-048_Metal046A_NormalGL_2k.jpg",
+  "DCH-UPS-MON-048_Metal046A_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/modern_b35.py, chair_upholstered_slim)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/DCH/DCH-UPS-MON-048/DCH-UPS-MON-048.blend",
+  "glb": "library/furniture/DCH/DCH-UPS-MON-048/DCH-UPS-MON-048.glb",
+  "web_glb": "library/furniture/DCH/DCH-UPS-MON-048/DCH-UPS-MON-048_web.glb",
+  "plan_svg": "library/furniture/DCH/DCH-UPS-MON-048/DCH-UPS-MON-048_plan.svg",
+  "ifc": "library/furniture/DCH/DCH-UPS-MON-048/DCH-UPS-MON-048.ifc",
+  "thumb": "library/furniture/DCH/DCH-UPS-MON-048/DCH-UPS-MON-048_thumb.png",
+  "textures": "library/furniture/DCH/DCH-UPS-MON-048/textures/"
+ },
+ "build_log": [
+  "   0.7s geometry ok dims=[0.488, 0.5823, 0.8581] faces=9130 slots=['fabric', 'metal']",
+  "   0.7s seat height 0.47",
+  "   4.8s blend + full glb ok, textures=7",
+  "  28.4s plan svg ok",
+  "  29.1s ifc ok",
+  " 355.8s thumbnail ok",
+  " 366.6s web glb 0.83 MB, tex 1024px q80, tris 17608, draco=True"
+ ]
+}

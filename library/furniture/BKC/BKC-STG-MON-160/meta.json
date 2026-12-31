@@ -1,0 +1,51 @@
+{
+ "code": "BKC-STG-MON-160",
+ "dims_m": [
+  1.6,
+  0.32,
+  1.8
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "wood",
+  "divider"
+ ],
+ "full_tris": 2376,
+ "web_tris": 2376,
+ "web_bytes": 345800,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "BKC-STG-MON-160_GlossBlack001_Color_2k.jpg",
+  "BKC-STG-MON-160_GlossBlack001_NormalGL_2k.jpg",
+  "BKC-STG-MON-160_GlossBlack001_Roughness_2k.jpg",
+  "BKC-STG-MON-160_PaintCharcoal001_Color_2k.jpg",
+  "BKC-STG-MON-160_PaintCharcoal001_NormalGL_2k.jpg",
+  "BKC-STG-MON-160_PaintCharcoal001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/modern_b30.py, bookcase_stagger)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/BKC/BKC-STG-MON-160/BKC-STG-MON-160.blend",
+  "glb": "library/furniture/BKC/BKC-STG-MON-160/BKC-STG-MON-160.glb",
+  "web_glb": "library/furniture/BKC/BKC-STG-MON-160/BKC-STG-MON-160_web.glb",
+  "plan_svg": "library/furniture/BKC/BKC-STG-MON-160/BKC-STG-MON-160_plan.svg",
+  "ifc": "library/furniture/BKC/BKC-STG-MON-160/BKC-STG-MON-160.ifc",
+  "thumb": "library/furniture/BKC/BKC-STG-MON-160/BKC-STG-MON-160_thumb.png",
+  "textures": "library/furniture/BKC/BKC-STG-MON-160/textures/"
+ },
+ "build_log": [
+  "   0.5s geometry ok dims=[1.6, 0.32, 1.8] faces=1188 slots=['wood', 'divider']",
+  "   0.5s seat height None",
+  "   1.4s blend + full glb ok, textures=6",
+  "   5.3s plan svg ok",
+  "   5.8s ifc ok",
+  " 299.7s thumbnail ok",
+  " 299.9s web glb 0.35 MB, tex 1024px q82, tris 2376, draco=False"
+ ]
+}

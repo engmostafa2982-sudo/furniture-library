@@ -1,0 +1,52 @@
+{
+ "code": "BEN-SLT-MON-100",
+ "dims_m": [
+  1.0,
+  0.36,
+  0.48
+ ],
+ "seat_height_m": 0.48,
+ "slots": [
+  "wood",
+  "metal"
+ ],
+ "full_tris": 928,
+ "web_tris": 928,
+ "web_bytes": 469020,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "BEN-SLT-MON-100_Metal046A_Color_2k.jpg",
+  "BEN-SLT-MON-100_Metal046A_Metalness_2k.jpg",
+  "BEN-SLT-MON-100_Metal046A_NormalGL_2k.jpg",
+  "BEN-SLT-MON-100_Metal046A_Roughness_2k.jpg",
+  "BEN-SLT-MON-100_PaintWhite001_Color_2k.jpg",
+  "BEN-SLT-MON-100_PaintWhite001_NormalGL_2k.jpg",
+  "BEN-SLT-MON-100_PaintWhite001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/modern_b35.py, shoe_bench_slatted)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/BEN/BEN-SLT-MON-100/BEN-SLT-MON-100.blend",
+  "glb": "library/furniture/BEN/BEN-SLT-MON-100/BEN-SLT-MON-100.glb",
+  "web_glb": "library/furniture/BEN/BEN-SLT-MON-100/BEN-SLT-MON-100_web.glb",
+  "plan_svg": "library/furniture/BEN/BEN-SLT-MON-100/BEN-SLT-MON-100_plan.svg",
+  "ifc": "library/furniture/BEN/BEN-SLT-MON-100/BEN-SLT-MON-100.ifc",
+  "thumb": "library/furniture/BEN/BEN-SLT-MON-100/BEN-SLT-MON-100_thumb.png",
+  "textures": "library/furniture/BEN/BEN-SLT-MON-100/textures/"
+ },
+ "build_log": [
+  "   0.3s geometry ok dims=[1.0, 0.36, 0.48] faces=480 slots=['wood', 'metal']",
+  "   0.3s seat height 0.48",
+  "   2.8s blend + full glb ok, textures=7",
+  "   4.7s plan svg ok",
+  "   5.2s ifc ok",
+  " 363.2s thumbnail ok",
+  " 365.6s web glb 0.47 MB, tex 1024px q82, tris 928, draco=False"
+ ]
+}

@@ -1,0 +1,57 @@
+{
+ "code": "BED-PLN-MON-180",
+ "dims_m": [
+  1.908,
+  2.208,
+  1.012
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "base",
+  "fabric",
+  "bedding",
+  "cushion"
+ ],
+ "full_tris": 123604,
+ "web_tris": 24000,
+ "web_bytes": 974800,
+ "web_tex_px": 512,
+ "web_draco": false,
+ "textures": [
+  "BED-PLN-MON-180_Fabric066Charcoal_Color_2k.jpg",
+  "BED-PLN-MON-180_Fabric066Charcoal_NormalGL_2k.jpg",
+  "BED-PLN-MON-180_Fabric066Charcoal_Roughness_2k.jpg",
+  "BED-PLN-MON-180_Fabric066White_Color_2k.jpg",
+  "BED-PLN-MON-180_Fabric066White_NormalGL_2k.jpg",
+  "BED-PLN-MON-180_Fabric066White_Roughness_2k.jpg",
+  "BED-PLN-MON-180_Metal046A_Color_2k.jpg",
+  "BED-PLN-MON-180_Metal046A_Metalness_2k.jpg",
+  "BED-PLN-MON-180_Metal046A_NormalGL_2k.jpg",
+  "BED-PLN-MON-180_Metal046A_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/modern_b36.py, bed_plinth_recessed)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/BED/BED-PLN-MON-180/BED-PLN-MON-180.blend",
+  "glb": "library/furniture/BED/BED-PLN-MON-180/BED-PLN-MON-180.glb",
+  "web_glb": "library/furniture/BED/BED-PLN-MON-180/BED-PLN-MON-180_web.glb",
+  "plan_svg": "library/furniture/BED/BED-PLN-MON-180/BED-PLN-MON-180_plan.svg",
+  "ifc": "library/furniture/BED/BED-PLN-MON-180/BED-PLN-MON-180.ifc",
+  "thumb": "library/furniture/BED/BED-PLN-MON-180/BED-PLN-MON-180_thumb.png",
+  "textures": "library/furniture/BED/BED-PLN-MON-180/textures/"
+ },
+ "build_log": [
+  "   1.5s geometry ok dims=[1.908, 2.208, 1.012] faces=64386 slots=['base', 'fabric', 'bedding', 'cushion']",
+  "   1.5s seat height None",
+  "   7.1s blend + full glb ok, textures=10",
+  "  49.4s plan svg ok",
+  "  50.7s ifc ok",
+  " 431.6s thumbnail ok",
+  " 454.3s web glb 0.97 MB, tex 512px q75, tris 24000, draco=False"
+ ]
+}
