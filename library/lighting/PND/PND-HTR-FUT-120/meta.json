@@ -1,0 +1,52 @@
+{
+ "code": "PND-HTR-FUT-120",
+ "dims_m": [
+  1.222,
+  1.1495,
+  1.404
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "glass",
+  "metal"
+ ],
+ "full_tris": 11940,
+ "web_tris": 11940,
+ "web_bytes": 577780,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "PND-HTR-FUT-120_GlassOpal001_Color_2k.jpg",
+  "PND-HTR-FUT-120_GlassOpal001_NormalGL_2k.jpg",
+  "PND-HTR-FUT-120_GlassOpal001_Roughness_2k.jpg",
+  "PND-HTR-FUT-120_Metal046A_Color_2k.jpg",
+  "PND-HTR-FUT-120_Metal046A_Metalness_2k.jpg",
+  "PND-HTR-FUT-120_Metal046A_NormalGL_2k.jpg",
+  "PND-HTR-FUT-120_Metal046A_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/fut_b53.py, chandelier_halo_tiers)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/lighting/PND/PND-HTR-FUT-120/PND-HTR-FUT-120.blend",
+  "glb": "library/lighting/PND/PND-HTR-FUT-120/PND-HTR-FUT-120.glb",
+  "web_glb": "library/lighting/PND/PND-HTR-FUT-120/PND-HTR-FUT-120_web.glb",
+  "plan_svg": "library/lighting/PND/PND-HTR-FUT-120/PND-HTR-FUT-120_plan.svg",
+  "ifc": "library/lighting/PND/PND-HTR-FUT-120/PND-HTR-FUT-120.ifc",
+  "thumb": "library/lighting/PND/PND-HTR-FUT-120/PND-HTR-FUT-120_thumb.png",
+  "textures": "library/lighting/PND/PND-HTR-FUT-120/textures/"
+ },
+ "build_log": [
+  "   0.3s geometry ok dims=[1.222, 1.1495, 1.404] faces=5940 slots=['glass', 'metal']",
+  "   0.3s seat height None",
+  "   1.5s blend + full glb ok, textures=7",
+  "  13.0s plan svg ok",
+  "  13.6s ifc ok",
+  " 458.9s thumbnail ok",
+  " 460.4s web glb 0.58 MB, tex 1024px q82, tris 11940, draco=False"
+ ]
+}

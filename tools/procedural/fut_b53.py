@@ -4,6 +4,7 @@ import bpy, math
 import numpy as np
 from shapely.geometry import Polygon, Point, LineString, box as sbox
 from shapely.ops import unary_union
+from shapely.geometry.polygon import orient
 from shapely import affinity
 import proc_common as pc
 from warm_living import _ext, _soft, _pill
@@ -128,7 +129,7 @@ def dining_cantilever_pedestal(W=1.80, D=0.95, H=0.75):
     P["top"].append(_ext("top", _rrect(W, D, 0.30), H - t, H, 0.012))
     prof = Polygon([(-0.40, 0.0), (0.40, 0.0), (0.40, 0.03)] + [(0.40 - 0.28 * math.sin(math.pi / 2 * u) , 0.03 + (H - t - 0.03) * u) for u in np.linspace(0.05, 1, 16)] +
                    [(-0.30 - 0.10 * u, 0.03 + (H - t - 0.03) * (1 - u)) for u in np.linspace(0, 0.95, 16)] + [(-0.40, 0.03)]).buffer(0)
-    P["base"].append(pc.extrude("ped", _soft(prof, 0.01), D * 0.45, "XZ", 0.0, 0.01))
+    P["base"].append(pc.extrude("ped", orient(_soft(prof, 0.01), -1), D * 0.45, "XZ", -D * 0.225, 0.004))
     _move(P["base"], (-W * 0.12, 0, 0))
     return P
 
@@ -238,19 +239,23 @@ def desk_ring_legs(W=1.40, D=0.70, H=0.75):
 
 # ================================================================== LIGHTING
 def chandelier_halo_tiers(Dm=0.80, drop=0.8):
-    """Chandelier: three opal LED rings tilted at different angles around one centre, hung from a
-    single canopy on fine cables."""
+    """Chandelier: three opal LED rings tilted at different angles around one centre, each hung by
+    a fine wire from a small hub on a single cable to the canopy."""
     P = {"glass": [], "metal": []}
     zc = Dm / 2 + 0.02
+    tops = []
     for k, (r, ax, deg) in enumerate([(Dm / 2, "x", 20), (Dm / 2 * 0.84, "y", -25), (Dm / 2 * 0.68, "x", -35)]):
         o = _ring(f"r{k}", r, 0.011, 0.0, 128, 14); _rot([o], ax, deg); _move([o], (0, 0, zc)); P["glass"].append(o)
-    top = zc + Dm / 2 + drop
-    P["metal"].append(pc.sphere("hub", 0.025, (0, 0, zc + Dm / 2 * 0.98 + 0.03), 24))
-    P["metal"].append(_cable("c", 0, 0, zc + Dm / 2 * 0.98 + 0.05, top - 0.02, 0.0015))
-    for k in range(3):
-        a = 2 * math.pi * k / 3
-        P["metal"].append(pc.tube(f"w{k}", [(0, 0, zc + Dm / 2 * 0.98 + 0.03), (Dm / 2 * 0.25 * math.cos(a), Dm / 2 * 0.25 * math.sin(a), zc + Dm / 2 * 0.92)], [0.0012] * 2, 6))
-    P["metal"].append(pc.cyl("canopy", 0.08, 0.02, (0, 0, top - 0.02), 48, 0.003))
+        ws = [o.matrix_world @ v.co for v in o.data.vertices]
+        t = max(ws, key=lambda w: w.z)
+        tops.append((t.x, t.y, t.z - 0.006))
+    hz = max(t[2] for t in tops) + 0.12
+    top = hz + drop
+    P["metal"].append(pc.sphere("hub", 0.022, (0, 0, hz), 24))
+    P["metal"].append(_cable("c", 0, 0, hz + 0.02, top - 0.02, 0.0015))
+    for k, t in enumerate(tops):
+        P["metal"].append(pc.tube(f"w{k}", [(0, 0, hz), t], [0.0012] * 2, 6))
+    P["metal"].append(pc.cyl("canopy", 0.065, 0.02, (0, 0, top - 0.02), 48, 0.003))
     return _ground(P)
 
 

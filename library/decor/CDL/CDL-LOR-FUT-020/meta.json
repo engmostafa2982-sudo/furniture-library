@@ -1,0 +1,51 @@
+{
+ "code": "CDL-LOR-FUT-020",
+ "dims_m": [
+  0.36,
+  0.22,
+  0.18
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "metal",
+  "glass"
+ ],
+ "full_tris": 5952,
+ "web_tris": 5952,
+ "web_bytes": 270632,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "CDL-LOR-FUT-020_ChromePolished001_Color_2k.jpg",
+  "CDL-LOR-FUT-020_ChromePolished001_NormalGL_2k.jpg",
+  "CDL-LOR-FUT-020_ChromePolished001_Roughness_2k.jpg",
+  "CDL-LOR-FUT-020_GlassOpal001_Color_2k.jpg",
+  "CDL-LOR-FUT-020_GlassOpal001_NormalGL_2k.jpg",
+  "CDL-LOR-FUT-020_GlassOpal001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/fut_b53.py, candle_led_orbs)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/decor/CDL/CDL-LOR-FUT-020/CDL-LOR-FUT-020.blend",
+  "glb": "library/decor/CDL/CDL-LOR-FUT-020/CDL-LOR-FUT-020.glb",
+  "web_glb": "library/decor/CDL/CDL-LOR-FUT-020/CDL-LOR-FUT-020_web.glb",
+  "plan_svg": "library/decor/CDL/CDL-LOR-FUT-020/CDL-LOR-FUT-020_plan.svg",
+  "ifc": "library/decor/CDL/CDL-LOR-FUT-020/CDL-LOR-FUT-020.ifc",
+  "thumb": "library/decor/CDL/CDL-LOR-FUT-020/CDL-LOR-FUT-020_thumb.png",
+  "textures": "library/decor/CDL/CDL-LOR-FUT-020/textures/"
+ },
+ "build_log": [
+  "   0.3s geometry ok dims=[0.36, 0.22, 0.18] faces=3072 slots=['metal', 'glass']",
+  "   0.3s seat height None",
+  "   0.8s blend + full glb ok, textures=6",
+  "  10.1s plan svg ok",
+  "  10.6s ifc ok",
+  " 399.8s thumbnail ok",
+  " 399.9s web glb 0.27 MB, tex 1024px q82, tris 5952, draco=False"
+ ]
+}

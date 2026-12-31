@@ -1,0 +1,51 @@
+{
+ "code": "TRL-CPS-FUT-070",
+ "dims_m": [
+  0.71,
+  0.402,
+  0.816
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "metal",
+  "shell"
+ ],
+ "full_tris": 5496,
+ "web_tris": 5496,
+ "web_bytes": 326972,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "TRL-CPS-FUT-070_ChromePolished001_Color_2k.jpg",
+  "TRL-CPS-FUT-070_ChromePolished001_NormalGL_2k.jpg",
+  "TRL-CPS-FUT-070_ChromePolished001_Roughness_2k.jpg",
+  "TRL-CPS-FUT-070_GlossWhite001_Color_2k.jpg",
+  "TRL-CPS-FUT-070_GlossWhite001_NormalGL_2k.jpg",
+  "TRL-CPS-FUT-070_GlossWhite001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/fut_b53.py, trolley_capsule)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/TRL/TRL-CPS-FUT-070/TRL-CPS-FUT-070.blend",
+  "glb": "library/furniture/TRL/TRL-CPS-FUT-070/TRL-CPS-FUT-070.glb",
+  "web_glb": "library/furniture/TRL/TRL-CPS-FUT-070/TRL-CPS-FUT-070_web.glb",
+  "plan_svg": "library/furniture/TRL/TRL-CPS-FUT-070/TRL-CPS-FUT-070_plan.svg",
+  "ifc": "library/furniture/TRL/TRL-CPS-FUT-070/TRL-CPS-FUT-070.ifc",
+  "thumb": "library/furniture/TRL/TRL-CPS-FUT-070/TRL-CPS-FUT-070_thumb.png",
+  "textures": "library/furniture/TRL/TRL-CPS-FUT-070/textures/"
+ },
+ "build_log": [
+  "   0.3s geometry ok dims=[0.71, 0.402, 0.816] faces=3020 slots=['metal', 'shell']",
+  "   0.3s seat height None",
+  "   1.2s blend + full glb ok, textures=6",
+  "   6.2s plan svg ok",
+  "   6.5s ifc ok",
+  " 378.5s thumbnail ok",
+  " 378.9s web glb 0.33 MB, tex 1024px q82, tris 5496, draco=False"
+ ]
+}

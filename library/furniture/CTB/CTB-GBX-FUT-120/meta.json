@@ -1,0 +1,56 @@
+{
+ "code": "CTB-GBX-FUT-120",
+ "dims_m": [
+  1.2,
+  0.65,
+  0.36
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "glass",
+  "metal",
+  "light"
+ ],
+ "full_tris": 1064,
+ "web_tris": 1064,
+ "web_bytes": 234176,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "CTB-GBX-FUT-120_GlassClear001_Color_2k.jpg",
+  "CTB-GBX-FUT-120_GlassClear001_NormalGL_2k.jpg",
+  "CTB-GBX-FUT-120_GlassClear001_Roughness_2k.jpg",
+  "CTB-GBX-FUT-120_GlassOpal001_Color_2k.jpg",
+  "CTB-GBX-FUT-120_GlassOpal001_NormalGL_2k.jpg",
+  "CTB-GBX-FUT-120_GlassOpal001_Roughness_2k.jpg",
+  "CTB-GBX-FUT-120_Metal046A_Color_2k.jpg",
+  "CTB-GBX-FUT-120_Metal046A_Metalness_2k.jpg",
+  "CTB-GBX-FUT-120_Metal046A_NormalGL_2k.jpg",
+  "CTB-GBX-FUT-120_Metal046A_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/fut_b53.py, coffee_glass_box)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/CTB/CTB-GBX-FUT-120/CTB-GBX-FUT-120.blend",
+  "glb": "library/furniture/CTB/CTB-GBX-FUT-120/CTB-GBX-FUT-120.glb",
+  "web_glb": "library/furniture/CTB/CTB-GBX-FUT-120/CTB-GBX-FUT-120_web.glb",
+  "plan_svg": "library/furniture/CTB/CTB-GBX-FUT-120/CTB-GBX-FUT-120_plan.svg",
+  "ifc": "library/furniture/CTB/CTB-GBX-FUT-120/CTB-GBX-FUT-120.ifc",
+  "thumb": "library/furniture/CTB/CTB-GBX-FUT-120/CTB-GBX-FUT-120_thumb.png",
+  "textures": "library/furniture/CTB/CTB-GBX-FUT-120/textures/"
+ },
+ "build_log": [
+  "   0.3s geometry ok dims=[1.2, 0.65, 0.36] faces=636 slots=['glass', 'metal', 'light']",
+  "   0.3s seat height None",
+  "   2.6s blend + full glb ok, textures=10",
+  "   3.8s plan svg ok",
+  "   4.2s ifc ok",
+  " 846.5s thumbnail ok",
+  " 849.5s web glb 0.23 MB, tex 1024px q82, tris 1064, draco=False"
+ ]
+}

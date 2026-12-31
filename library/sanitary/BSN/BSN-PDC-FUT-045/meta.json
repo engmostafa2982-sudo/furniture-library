@@ -1,0 +1,47 @@
+{
+ "code": "BSN-PDC-FUT-045",
+ "dims_m": [
+  0.45,
+  0.45,
+  0.88
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "ceramic"
+ ],
+ "full_tris": 1536,
+ "web_tris": 1536,
+ "web_bytes": 128200,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "BSN-PDC-FUT-045_Porcelain001_Color_2k.jpg",
+  "BSN-PDC-FUT-045_Porcelain001_NormalGL_2k.jpg",
+  "BSN-PDC-FUT-045_Porcelain001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/fut_b53.py, basin_pedestal_cone)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/sanitary/BSN/BSN-PDC-FUT-045/BSN-PDC-FUT-045.blend",
+  "glb": "library/sanitary/BSN/BSN-PDC-FUT-045/BSN-PDC-FUT-045.glb",
+  "web_glb": "library/sanitary/BSN/BSN-PDC-FUT-045/BSN-PDC-FUT-045_web.glb",
+  "plan_svg": "library/sanitary/BSN/BSN-PDC-FUT-045/BSN-PDC-FUT-045_plan.svg",
+  "ifc": "library/sanitary/BSN/BSN-PDC-FUT-045/BSN-PDC-FUT-045.ifc",
+  "thumb": "library/sanitary/BSN/BSN-PDC-FUT-045/BSN-PDC-FUT-045_thumb.png",
+  "textures": "library/sanitary/BSN/BSN-PDC-FUT-045/textures/"
+ },
+ "build_log": [
+  "   0.2s geometry ok dims=[0.45, 0.45, 0.88] faces=864 slots=['ceramic']",
+  "   0.2s seat height None",
+  "   1.7s blend + full glb ok, textures=3",
+  "   3.9s plan svg ok",
+  "   4.6s ifc ok",
+  " 399.8s thumbnail ok",
+  " 401.8s web glb 0.13 MB, tex 1024px q82, tris 1536, draco=False"
+ ]
+}

@@ -1,0 +1,51 @@
+{
+ "code": "CNS-HRG-FUT-120",
+ "dims_m": [
+  1.1995,
+  0.4,
+  0.82
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "shell",
+  "metal"
+ ],
+ "full_tris": 2836,
+ "web_tris": 2836,
+ "web_bytes": 241720,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "CNS-HRG-FUT-120_ChromePolished001_Color_2k.jpg",
+  "CNS-HRG-FUT-120_ChromePolished001_NormalGL_2k.jpg",
+  "CNS-HRG-FUT-120_ChromePolished001_Roughness_2k.jpg",
+  "CNS-HRG-FUT-120_GlossWhite001_Color_2k.jpg",
+  "CNS-HRG-FUT-120_GlossWhite001_NormalGL_2k.jpg",
+  "CNS-HRG-FUT-120_GlossWhite001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/fut_b53.py, console_half_ring)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/CNS/CNS-HRG-FUT-120/CNS-HRG-FUT-120.blend",
+  "glb": "library/furniture/CNS/CNS-HRG-FUT-120/CNS-HRG-FUT-120.glb",
+  "web_glb": "library/furniture/CNS/CNS-HRG-FUT-120/CNS-HRG-FUT-120_web.glb",
+  "plan_svg": "library/furniture/CNS/CNS-HRG-FUT-120/CNS-HRG-FUT-120_plan.svg",
+  "ifc": "library/furniture/CNS/CNS-HRG-FUT-120/CNS-HRG-FUT-120.ifc",
+  "thumb": "library/furniture/CNS/CNS-HRG-FUT-120/CNS-HRG-FUT-120_thumb.png",
+  "textures": "library/furniture/CNS/CNS-HRG-FUT-120/textures/"
+ },
+ "build_log": [
+  "   0.2s geometry ok dims=[1.1995, 0.4, 0.82] faces=1612 slots=['shell', 'metal']",
+  "   0.2s seat height None",
+  "   0.9s blend + full glb ok, textures=6",
+  "   4.4s plan svg ok",
+  "   4.9s ifc ok",
+  " 327.4s thumbnail ok",
+  " 327.7s web glb 0.24 MB, tex 1024px q82, tris 2836, draco=False"
+ ]
+}

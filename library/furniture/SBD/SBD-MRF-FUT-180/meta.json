@@ -1,0 +1,56 @@
+{
+ "code": "SBD-MRF-FUT-180",
+ "dims_m": [
+  1.8,
+  0.456,
+  0.74
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "shell",
+  "metal",
+  "base"
+ ],
+ "full_tris": 1148,
+ "web_tris": 1148,
+ "web_bytes": 342780,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "SBD-MRF-FUT-180_ChromePolished001_Color_2k.jpg",
+  "SBD-MRF-FUT-180_ChromePolished001_NormalGL_2k.jpg",
+  "SBD-MRF-FUT-180_ChromePolished001_Roughness_2k.jpg",
+  "SBD-MRF-FUT-180_GlossWhite001_Color_2k.jpg",
+  "SBD-MRF-FUT-180_GlossWhite001_NormalGL_2k.jpg",
+  "SBD-MRF-FUT-180_GlossWhite001_Roughness_2k.jpg",
+  "SBD-MRF-FUT-180_Metal046A_Color_2k.jpg",
+  "SBD-MRF-FUT-180_Metal046A_Metalness_2k.jpg",
+  "SBD-MRF-FUT-180_Metal046A_NormalGL_2k.jpg",
+  "SBD-MRF-FUT-180_Metal046A_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/fut_b53.py, sideboard_mirror_front)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/SBD/SBD-MRF-FUT-180/SBD-MRF-FUT-180.blend",
+  "glb": "library/furniture/SBD/SBD-MRF-FUT-180/SBD-MRF-FUT-180.glb",
+  "web_glb": "library/furniture/SBD/SBD-MRF-FUT-180/SBD-MRF-FUT-180_web.glb",
+  "plan_svg": "library/furniture/SBD/SBD-MRF-FUT-180/SBD-MRF-FUT-180_plan.svg",
+  "ifc": "library/furniture/SBD/SBD-MRF-FUT-180/SBD-MRF-FUT-180.ifc",
+  "thumb": "library/furniture/SBD/SBD-MRF-FUT-180/SBD-MRF-FUT-180_thumb.png",
+  "textures": "library/furniture/SBD/SBD-MRF-FUT-180/textures/"
+ },
+ "build_log": [
+  "   0.2s geometry ok dims=[1.8, 0.456, 0.74] faces=674 slots=['shell', 'metal', 'base']",
+  "   0.2s seat height None",
+  "   2.3s blend + full glb ok, textures=10",
+  "   3.4s plan svg ok",
+  "   4.0s ifc ok",
+  " 458.2s thumbnail ok",
+  " 460.8s web glb 0.34 MB, tex 1024px q82, tris 1148, draco=False"
+ ]
+}

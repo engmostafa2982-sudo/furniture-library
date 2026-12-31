@@ -1,0 +1,52 @@
+{
+ "code": "DEC-MBK-FUT-026",
+ "dims_m": [
+  0.12,
+  0.12,
+  0.26
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "shell",
+  "metal"
+ ],
+ "full_tris": 3253,
+ "web_tris": 3253,
+ "web_bytes": 238844,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "DEC-MBK-FUT-026_ChromePolished001_Color_2k.jpg",
+  "DEC-MBK-FUT-026_ChromePolished001_NormalGL_2k.jpg",
+  "DEC-MBK-FUT-026_ChromePolished001_Roughness_2k.jpg",
+  "DEC-MBK-FUT-026_Porcelain001_Color_2k.jpg",
+  "DEC-MBK-FUT-026_Porcelain001_NormalGL_2k.jpg",
+  "DEC-MBK-FUT-026_Porcelain001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/fut_b53.py, mabkhara_capsule)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/decor/DEC/DEC-MBK-FUT-026/DEC-MBK-FUT-026.blend",
+  "glb": "library/decor/DEC/DEC-MBK-FUT-026/DEC-MBK-FUT-026.glb",
+  "web_glb": "library/decor/DEC/DEC-MBK-FUT-026/DEC-MBK-FUT-026_web.glb",
+  "plan_svg": "library/decor/DEC/DEC-MBK-FUT-026/DEC-MBK-FUT-026_plan.svg",
+  "ifc": "library/decor/DEC/DEC-MBK-FUT-026/DEC-MBK-FUT-026.ifc",
+  "thumb": "library/decor/DEC/DEC-MBK-FUT-026/DEC-MBK-FUT-026_thumb.png",
+  "textures": "library/decor/DEC/DEC-MBK-FUT-026/textures/"
+ },
+ "build_log": [
+  "cleanup: 7 degenerate faces dissolved",
+  "   1.5s geometry ok dims=[0.12, 0.12, 0.26] faces=1584 slots=['shell', 'metal']",
+  "   1.5s seat height None",
+  "   3.6s blend + full glb ok, textures=6",
+  "   8.2s plan svg ok",
+  "   8.9s ifc ok",
+  " 375.5s thumbnail ok",
+  " 377.4s web glb 0.24 MB, tex 1024px q82, tris 3253, draco=False"
+ ]
+}

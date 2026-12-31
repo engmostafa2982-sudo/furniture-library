@@ -1,0 +1,55 @@
+{
+ "code": "MRC-CPL-FUT-080",
+ "dims_m": [
+  0.82,
+  0.1359,
+  0.72
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "shell",
+  "glass",
+  "light"
+ ],
+ "full_tris": 1032,
+ "web_tris": 1032,
+ "web_bytes": 121852,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "MRC-CPL-FUT-080_GlassOpal001_Color_2k.jpg",
+  "MRC-CPL-FUT-080_GlassOpal001_NormalGL_2k.jpg",
+  "MRC-CPL-FUT-080_GlassOpal001_Roughness_2k.jpg",
+  "MRC-CPL-FUT-080_GlossWhite001_Color_2k.jpg",
+  "MRC-CPL-FUT-080_GlossWhite001_NormalGL_2k.jpg",
+  "MRC-CPL-FUT-080_GlossWhite001_Roughness_2k.jpg",
+  "MRC-CPL-FUT-080_Mirror001_Color_2k.jpg",
+  "MRC-CPL-FUT-080_Mirror001_NormalGL_2k.jpg",
+  "MRC-CPL-FUT-080_Mirror001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/fut_b53.py, mirror_cabinet_capsule_led)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/sanitary/MRC/MRC-CPL-FUT-080/MRC-CPL-FUT-080.blend",
+  "glb": "library/sanitary/MRC/MRC-CPL-FUT-080/MRC-CPL-FUT-080.glb",
+  "web_glb": "library/sanitary/MRC/MRC-CPL-FUT-080/MRC-CPL-FUT-080_web.glb",
+  "plan_svg": "library/sanitary/MRC/MRC-CPL-FUT-080/MRC-CPL-FUT-080_plan.svg",
+  "ifc": "library/sanitary/MRC/MRC-CPL-FUT-080/MRC-CPL-FUT-080.ifc",
+  "thumb": "library/sanitary/MRC/MRC-CPL-FUT-080/MRC-CPL-FUT-080_thumb.png",
+  "textures": "library/sanitary/MRC/MRC-CPL-FUT-080/textures/"
+ },
+ "build_log": [
+  "   0.2s geometry ok dims=[0.82, 0.1359, 0.72] faces=720 slots=['shell', 'glass', 'light']",
+  "   0.2s seat height None",
+  "   0.8s blend + full glb ok, textures=9",
+  "   1.9s plan svg ok",
+  "   2.3s ifc ok",
+  " 454.3s thumbnail ok",
+  " 454.6s web glb 0.12 MB, tex 1024px q82, tris 1032, draco=False"
+ ]
+}

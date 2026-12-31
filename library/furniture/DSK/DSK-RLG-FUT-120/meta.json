@@ -1,0 +1,51 @@
+{
+ "code": "DSK-RLG-FUT-120",
+ "dims_m": [
+  1.2,
+  0.6,
+  0.751
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "shell",
+  "metal"
+ ],
+ "full_tris": 3324,
+ "web_tris": 3324,
+ "web_bytes": 235260,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "DSK-RLG-FUT-120_ChromePolished001_Color_2k.jpg",
+  "DSK-RLG-FUT-120_ChromePolished001_NormalGL_2k.jpg",
+  "DSK-RLG-FUT-120_ChromePolished001_Roughness_2k.jpg",
+  "DSK-RLG-FUT-120_GlossBlack001_Color_2k.jpg",
+  "DSK-RLG-FUT-120_GlossBlack001_NormalGL_2k.jpg",
+  "DSK-RLG-FUT-120_GlossBlack001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/fut_b53.py, desk_ring_legs)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/DSK/DSK-RLG-FUT-120/DSK-RLG-FUT-120.blend",
+  "glb": "library/furniture/DSK/DSK-RLG-FUT-120/DSK-RLG-FUT-120.glb",
+  "web_glb": "library/furniture/DSK/DSK-RLG-FUT-120/DSK-RLG-FUT-120_web.glb",
+  "plan_svg": "library/furniture/DSK/DSK-RLG-FUT-120/DSK-RLG-FUT-120_plan.svg",
+  "ifc": "library/furniture/DSK/DSK-RLG-FUT-120/DSK-RLG-FUT-120.ifc",
+  "thumb": "library/furniture/DSK/DSK-RLG-FUT-120/DSK-RLG-FUT-120_thumb.png",
+  "textures": "library/furniture/DSK/DSK-RLG-FUT-120/textures/"
+ },
+ "build_log": [
+  "   0.4s geometry ok dims=[1.2, 0.6, 0.751] faces=1712 slots=['shell', 'metal']",
+  "   0.4s seat height None",
+  "   1.6s blend + full glb ok, textures=6",
+  "   7.0s plan svg ok",
+  "   7.2s ifc ok",
+  " 406.8s thumbnail ok",
+  " 407.1s web glb 0.24 MB, tex 1024px q82, tris 3324, draco=False"
+ ]
+}
