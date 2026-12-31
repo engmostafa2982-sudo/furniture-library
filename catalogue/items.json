@@ -289079,5 +289079,5855 @@
     "hotel_luxe"
    ]
   }
+ },
+ {
+  "code": "SOF-AER-FUT-240",
+  "type": "sofa",
+  "section": "furniture",
+  "form_family": "FUT",
+  "name_en": "Aero wing arm sofa",
+  "name_ar": "كنبة بمساند جناح انسيابية",
+  "styles": [
+   "modern"
+  ],
+  "rooms": [
+   "living",
+   "home_office"
+  ],
+  "width_m": 2.4,
+  "depth_m": 0.92,
+  "height_m": 0.732,
+  "seat_height_m": 0.41,
+  "seats": 3,
+  "clearance_m": {
+   "front": 0.9,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "shell": [
+    "MAT-PNT-GWH-001",
+    "MAT-PNT-GBK-001",
+    "MAT-SLD-WHT-001"
+   ],
+   "fabric": [
+    "MAT-LEA-WHT-029",
+    "MAT-BCL-GRY-001",
+    "MAT-FAB-FOG-066",
+    "MAT-LEA-BLK-029",
+    "MAT-FAB-GRY-084"
+   ],
+   "base": [
+    "MAT-MET-BLK-046",
+    "MAT-MET-CHR-001"
+   ]
+  },
+  "default_materials": {
+   "shell": "MAT-PNT-GWH-001",
+   "fabric": "MAT-LEA-WHT-029",
+   "base": "MAT-MET-BLK-046"
+  },
+  "price_tier": "luxury",
+  "price_sar": 11900,
+  "price_estimated": true,
+  "spec_en": "Sofa: a streamlined gloss body whose arms sweep back as tapering wings beside a deep white leather seat and back, on a recessed plinth, (size to follow).",
+  "spec_ar": "كنبة: جسم لامع انسيابي مساندها بتميل لورا زي أجنحة رفيعة جنب قعدة وضهر جلد أبيض عميقين، على قاعدة داخلة، (size to follow).",
+  "source": "Procedural (this library, tools/procedural/fut_b58.py, sofa_aero_wing)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/furniture/SOF/SOF-AER-FUT-240/SOF-AER-FUT-240.blend",
+   "glb": "library/furniture/SOF/SOF-AER-FUT-240/SOF-AER-FUT-240.glb",
+   "web_glb": "library/furniture/SOF/SOF-AER-FUT-240/SOF-AER-FUT-240_web.glb",
+   "plan_svg": "library/furniture/SOF/SOF-AER-FUT-240/SOF-AER-FUT-240_plan.svg",
+   "ifc": "library/furniture/SOF/SOF-AER-FUT-240/SOF-AER-FUT-240.ifc",
+   "thumb": "library/furniture/SOF/SOF-AER-FUT-240/SOF-AER-FUT-240_thumb.png",
+   "textures": "library/furniture/SOF/SOF-AER-FUT-240/textures/"
+  },
+  "web_glb_bytes": 840884,
+  "tris_full": 17064,
+  "tris_web": 17064,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Visual review: clean futuristic aero/pixel form, reads as intended.",
+  "status": "approved",
+  "finish": {
+   "shell": {
+    "material": "MAT-PNT-GWH-001",
+    "type": "paint",
+    "name_en": "White high-gloss lacquer",
+    "name_ar": "طلاء لاكيه أبيض لامع جدًا",
+    "colour_hex": "#f0efeb",
+    "colour_family": "white",
+    "colour_ar": "أبيض",
+    "colour_source": "from the material"
+   },
+   "fabric": {
+    "material": "MAT-LEA-WHT-029",
+    "type": "leather",
+    "name_en": "Full-grain leather, white",
+    "name_ar": "جلد طبيعي فل جرين، أبيض",
+    "colour_hex": "#e7e3da",
+    "colour_family": "white",
+    "colour_ar": "أبيض",
+    "colour_source": "from the material"
+   },
+   "base": {
+    "material": "MAT-MET-BLK-046",
+    "type": "metal",
+    "name_en": "Black powder-coated steel",
+    "name_ar": "حديد مطلي بالبودرة أسود",
+    "colour_hex": "#5c5c5e",
+    "colour_family": "black",
+    "colour_ar": "أسود",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "white",
+   "black"
+  ],
+  "colour_options": [
+   "white",
+   "black",
+   "grey",
+   "silver"
+  ],
+  "material_types": [
+   "paint",
+   "leather",
+   "metal"
+  ],
+  "site_styles": {
+   "core": [
+    "monochrome",
+    "loft",
+    "futuristic",
+    "industrial",
+    "modern"
+   ],
+   "works": [
+    "urban_modern",
+    "moody_modern",
+    "modern_luxury",
+    "hotel_luxe"
+   ]
+  }
+ },
+ {
+  "code": "SOF-AER-FUT-300",
+  "type": "sofa",
+  "section": "furniture",
+  "form_family": "FUT",
+  "name_en": "Long aero wing sofa, black and grey",
+  "name_ar": "كنبة جناح انسيابية طويلة، أسود ورمادي",
+  "styles": [
+   "modern"
+  ],
+  "rooms": [
+   "living",
+   "majlis"
+  ],
+  "width_m": 3.0,
+  "depth_m": 0.92,
+  "height_m": 0.732,
+  "seat_height_m": 0.41,
+  "seats": 4,
+  "clearance_m": {
+   "front": 0.9,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "shell": [
+    "MAT-PNT-GBK-001",
+    "MAT-PNT-GWH-001",
+    "MAT-SLD-WHT-001"
+   ],
+   "fabric": [
+    "MAT-BCL-GRY-001",
+    "MAT-LEA-WHT-029",
+    "MAT-FAB-FOG-066",
+    "MAT-LEA-BLK-029",
+    "MAT-FAB-GRY-084"
+   ],
+   "base": [
+    "MAT-MET-BLK-046",
+    "MAT-MET-CHR-001"
+   ]
+  },
+  "default_materials": {
+   "shell": "MAT-PNT-GBK-001",
+   "fabric": "MAT-BCL-GRY-001",
+   "base": "MAT-MET-BLK-046"
+  },
+  "price_tier": "luxury",
+  "price_sar": 14600,
+  "price_estimated": true,
+  "spec_en": "Sofa 300 cm: the aero wing sofa in black gloss with grey boucle, (size to follow).",
+  "spec_ar": "كنبة 300 سم: نفس الكنبة أسود لامع ببوكليه رمادي، (size to follow).",
+  "source": "Procedural (this library, tools/procedural/fut_b58.py, sofa_aero_wing)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/furniture/SOF/SOF-AER-FUT-300/SOF-AER-FUT-300.blend",
+   "glb": "library/furniture/SOF/SOF-AER-FUT-300/SOF-AER-FUT-300.glb",
+   "web_glb": "library/furniture/SOF/SOF-AER-FUT-300/SOF-AER-FUT-300_web.glb",
+   "plan_svg": "library/furniture/SOF/SOF-AER-FUT-300/SOF-AER-FUT-300_plan.svg",
+   "ifc": "library/furniture/SOF/SOF-AER-FUT-300/SOF-AER-FUT-300.ifc",
+   "thumb": "library/furniture/SOF/SOF-AER-FUT-300/SOF-AER-FUT-300_thumb.png",
+   "textures": "library/furniture/SOF/SOF-AER-FUT-300/textures/"
+  },
+  "web_glb_bytes": 693480,
+  "tris_full": 17064,
+  "tris_web": 17064,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Visual review: clean futuristic aero/pixel form, reads as intended.",
+  "status": "approved",
+  "finish": {
+   "shell": {
+    "material": "MAT-PNT-GBK-001",
+    "type": "paint",
+    "name_en": "Black high-gloss lacquer (piano finish)",
+    "name_ar": "طلاء لاكيه أسود لامع جدًا (تشطيب بيانو)",
+    "colour_hex": "#101010",
+    "colour_family": "black",
+    "colour_ar": "أسود",
+    "colour_source": "from the material"
+   },
+   "fabric": {
+    "material": "MAT-BCL-GRY-001",
+    "type": "fabric",
+    "name_en": "Boucle upholstery fabric, grey",
+    "name_ar": "قماش بوكليه، رمادي",
+    "colour_hex": "#9f9c96",
+    "colour_family": "grey",
+    "colour_ar": "رمادي",
+    "colour_source": "from the material"
+   },
+   "base": {
+    "material": "MAT-MET-BLK-046",
+    "type": "metal",
+    "name_en": "Black powder-coated steel",
+    "name_ar": "حديد مطلي بالبودرة أسود",
+    "colour_hex": "#5c5c5e",
+    "colour_family": "black",
+    "colour_ar": "أسود",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "black",
+   "grey"
+  ],
+  "colour_options": [
+   "black",
+   "white",
+   "grey",
+   "silver"
+  ],
+  "material_types": [
+   "paint",
+   "fabric",
+   "metal"
+  ],
+  "site_styles": {
+   "core": [
+    "monochrome",
+    "modern",
+    "futuristic",
+    "gothic"
+   ],
+   "works": [
+    "moody_modern",
+    "industrial",
+    "urban_modern",
+    "loft",
+    "modern_luxury",
+    "art_deco"
+   ]
+  }
+ },
+ {
+  "code": "ARM-PXL-FUT-080",
+  "type": "armchair",
+  "section": "furniture",
+  "form_family": "FUT",
+  "name_en": "Pixel step block armchair",
+  "name_ar": "فوتيه بلوك بدرجات بكسل",
+  "styles": [
+   "modern"
+  ],
+  "rooms": [
+   "living",
+   "home_office",
+   "children_bedroom",
+   "majlis",
+   "master_bedroom"
+  ],
+  "width_m": 0.8,
+  "depth_m": 0.8,
+  "height_m": 0.74,
+  "seat_height_m": 0.4,
+  "seats": 1,
+  "clearance_m": {
+   "front": 0.7,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "shell": [
+    "MAT-PNT-GWH-001",
+    "MAT-PNT-GBK-001",
+    "MAT-SLD-WHT-001"
+   ],
+   "fabric": [
+    "MAT-LEA-WHT-029",
+    "MAT-BCL-GRY-001",
+    "MAT-FAB-FOG-066",
+    "MAT-LEA-BLK-029",
+    "MAT-FAB-GRY-084"
+   ]
+  },
+  "default_materials": {
+   "shell": "MAT-PNT-GWH-001",
+   "fabric": "MAT-LEA-WHT-029"
+  },
+  "price_tier": "premium",
+  "price_sar": 4900,
+  "price_estimated": true,
+  "spec_en": "Lounge chair: a block armchair whose arm and back edges are stepped in square pixel notches, gloss-white sides, white leather seat and back, (size to follow).",
+  "spec_ar": "فوتيه: فوتيه بلوك حروف مساندة وضهره متدرجة درجات مربعة زي البكسل، جوانب بيضا لامعة، قعدة وضهر جلد أبيض، (size to follow).",
+  "source": "Procedural (this library, tools/procedural/fut_b58.py, chair_pixel_block)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/furniture/ARM/ARM-PXL-FUT-080/ARM-PXL-FUT-080.blend",
+   "glb": "library/furniture/ARM/ARM-PXL-FUT-080/ARM-PXL-FUT-080.glb",
+   "web_glb": "library/furniture/ARM/ARM-PXL-FUT-080/ARM-PXL-FUT-080_web.glb",
+   "plan_svg": "library/furniture/ARM/ARM-PXL-FUT-080/ARM-PXL-FUT-080_plan.svg",
+   "ifc": "library/furniture/ARM/ARM-PXL-FUT-080/ARM-PXL-FUT-080.ifc",
+   "thumb": "library/furniture/ARM/ARM-PXL-FUT-080/ARM-PXL-FUT-080_thumb.png",
+   "textures": "library/furniture/ARM/ARM-PXL-FUT-080/textures/"
+  },
+  "web_glb_bytes": 662652,
+  "tris_full": 508,
+  "tris_web": 508,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Visual review: clean futuristic aero/pixel form, reads as intended.",
+  "status": "approved",
+  "finish": {
+   "shell": {
+    "material": "MAT-PNT-GWH-001",
+    "type": "paint",
+    "name_en": "White high-gloss lacquer",
+    "name_ar": "طلاء لاكيه أبيض لامع جدًا",
+    "colour_hex": "#f0efeb",
+    "colour_family": "white",
+    "colour_ar": "أبيض",
+    "colour_source": "from the material"
+   },
+   "fabric": {
+    "material": "MAT-LEA-WHT-029",
+    "type": "leather",
+    "name_en": "Full-grain leather, white",
+    "name_ar": "جلد طبيعي فل جرين، أبيض",
+    "colour_hex": "#e7e3da",
+    "colour_family": "white",
+    "colour_ar": "أبيض",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "white"
+  ],
+  "colour_options": [
+   "white",
+   "black",
+   "grey"
+  ],
+  "material_types": [
+   "paint",
+   "leather"
+  ],
+  "site_styles": {
+   "core": [
+    "futuristic",
+    "monochrome",
+    "modern"
+   ],
+   "works": [
+    "loft",
+    "industrial",
+    "modern_luxury",
+    "brutalist"
+   ]
+  }
+ },
+ {
+  "code": "ARM-PXL-FUT-090",
+  "type": "armchair",
+  "section": "furniture",
+  "form_family": "FUT",
+  "name_en": "Wide pixel step armchair, black",
+  "name_ar": "فوتيه بكسل عريض، أسود",
+  "styles": [
+   "modern"
+  ],
+  "rooms": [
+   "living",
+   "home_office",
+   "majlis",
+   "master_bedroom"
+  ],
+  "width_m": 0.9,
+  "depth_m": 0.8,
+  "height_m": 0.74,
+  "seat_height_m": 0.4,
+  "seats": 1,
+  "clearance_m": {
+   "front": 0.7,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "shell": [
+    "MAT-PNT-GBK-001",
+    "MAT-PNT-GWH-001",
+    "MAT-SLD-WHT-001"
+   ],
+   "fabric": [
+    "MAT-BCL-GRY-001",
+    "MAT-LEA-WHT-029",
+    "MAT-FAB-FOG-066",
+    "MAT-LEA-BLK-029",
+    "MAT-FAB-GRY-084"
+   ]
+  },
+  "default_materials": {
+   "shell": "MAT-PNT-GBK-001",
+   "fabric": "MAT-BCL-GRY-001"
+  },
+  "price_tier": "premium",
+  "price_sar": 5400,
+  "price_estimated": true,
+  "spec_en": "Lounge chair 90 cm: the pixel block chair in black gloss with grey boucle, (size to follow).",
+  "spec_ar": "فوتيه 90 سم: نفس الفوتيه أسود لامع ببوكليه رمادي، (size to follow).",
+  "source": "Procedural (this library, tools/procedural/fut_b58.py, chair_pixel_block)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/furniture/ARM/ARM-PXL-FUT-090/ARM-PXL-FUT-090.blend",
+   "glb": "library/furniture/ARM/ARM-PXL-FUT-090/ARM-PXL-FUT-090.glb",
+   "web_glb": "library/furniture/ARM/ARM-PXL-FUT-090/ARM-PXL-FUT-090_web.glb",
+   "plan_svg": "library/furniture/ARM/ARM-PXL-FUT-090/ARM-PXL-FUT-090_plan.svg",
+   "ifc": "library/furniture/ARM/ARM-PXL-FUT-090/ARM-PXL-FUT-090.ifc",
+   "thumb": "library/furniture/ARM/ARM-PXL-FUT-090/ARM-PXL-FUT-090_thumb.png",
+   "textures": "library/furniture/ARM/ARM-PXL-FUT-090/textures/"
+  },
+  "web_glb_bytes": 177428,
+  "tris_full": 508,
+  "tris_web": 508,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Visual review: clean futuristic aero/pixel form, reads as intended.",
+  "status": "approved",
+  "finish": {
+   "shell": {
+    "material": "MAT-PNT-GBK-001",
+    "type": "paint",
+    "name_en": "Black high-gloss lacquer (piano finish)",
+    "name_ar": "طلاء لاكيه أسود لامع جدًا (تشطيب بيانو)",
+    "colour_hex": "#101010",
+    "colour_family": "black",
+    "colour_ar": "أسود",
+    "colour_source": "from the material"
+   },
+   "fabric": {
+    "material": "MAT-BCL-GRY-001",
+    "type": "fabric",
+    "name_en": "Boucle upholstery fabric, grey",
+    "name_ar": "قماش بوكليه، رمادي",
+    "colour_hex": "#9f9c96",
+    "colour_family": "grey",
+    "colour_ar": "رمادي",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "black",
+   "grey"
+  ],
+  "colour_options": [
+   "black",
+   "white",
+   "grey"
+  ],
+  "material_types": [
+   "paint",
+   "fabric"
+  ],
+  "site_styles": {
+   "core": [
+    "monochrome",
+    "modern",
+    "futuristic"
+   ],
+   "works": [
+    "modern_luxury",
+    "gothic",
+    "brutalist",
+    "art_deco"
+   ]
+  }
+ },
+ {
+  "code": "CTB-PXS-FUT-110",
+  "type": "coffee_table",
+  "section": "furniture",
+  "form_family": "FUT",
+  "name_en": "Pixel corner coffee table",
+  "name_ar": "ترابيزة قهوة بأركان بكسل",
+  "styles": [
+   "modern"
+  ],
+  "rooms": [
+   "living",
+   "home_office",
+   "majlis"
+  ],
+  "width_m": 1.1,
+  "depth_m": 0.7,
+  "height_m": 0.36,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.6,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "shell": [
+    "MAT-PNT-GWH-001",
+    "MAT-PNT-GBK-001",
+    "MAT-SLD-WHT-001"
+   ],
+   "base": [
+    "MAT-PNT-GBK-001",
+    "MAT-PNT-GWH-001",
+    "MAT-SLD-WHT-001"
+   ]
+  },
+  "default_materials": {
+   "shell": "MAT-PNT-GWH-001",
+   "base": "MAT-PNT-GBK-001"
+  },
+  "price_tier": "premium",
+  "price_sar": 3200,
+  "price_estimated": true,
+  "spec_en": "Coffee table: a gloss slab top with stepped pixel corners on a smaller stepped block base, (size to follow).",
+  "spec_ar": "ترابيزة قهوة: سطح لامع بأركان متدرجة زي البكسل على قاعدة بلوك أصغر متدرجة، (size to follow).",
+  "source": "Procedural (this library, tools/procedural/fut_b58.py, coffee_pixel_stack)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/furniture/CTB/CTB-PXS-FUT-110/CTB-PXS-FUT-110.blend",
+   "glb": "library/furniture/CTB/CTB-PXS-FUT-110/CTB-PXS-FUT-110.glb",
+   "web_glb": "library/furniture/CTB/CTB-PXS-FUT-110/CTB-PXS-FUT-110_web.glb",
+   "plan_svg": "library/furniture/CTB/CTB-PXS-FUT-110/CTB-PXS-FUT-110_plan.svg",
+   "ifc": "library/furniture/CTB/CTB-PXS-FUT-110/CTB-PXS-FUT-110.ifc",
+   "thumb": "library/furniture/CTB/CTB-PXS-FUT-110/CTB-PXS-FUT-110_thumb.png",
+   "textures": "library/furniture/CTB/CTB-PXS-FUT-110/textures/"
+  },
+  "web_glb_bytes": 137716,
+  "tris_full": 312,
+  "tris_web": 312,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Visual review: clean futuristic aero/pixel form, reads as intended.",
+  "status": "approved",
+  "finish": {
+   "shell": {
+    "material": "MAT-PNT-GWH-001",
+    "type": "paint",
+    "name_en": "White high-gloss lacquer",
+    "name_ar": "طلاء لاكيه أبيض لامع جدًا",
+    "colour_hex": "#f0efeb",
+    "colour_family": "white",
+    "colour_ar": "أبيض",
+    "colour_source": "from the material"
+   },
+   "base": {
+    "material": "MAT-PNT-GBK-001",
+    "type": "paint",
+    "name_en": "Black high-gloss lacquer (piano finish)",
+    "name_ar": "طلاء لاكيه أسود لامع جدًا (تشطيب بيانو)",
+    "colour_hex": "#101010",
+    "colour_family": "black",
+    "colour_ar": "أسود",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "white",
+   "black"
+  ],
+  "colour_options": [
+   "white",
+   "black"
+  ],
+  "material_types": [
+   "paint"
+  ],
+  "site_styles": {
+   "core": [
+    "monochrome",
+    "futuristic",
+    "modern"
+   ],
+   "works": [
+    "brutalist",
+    "art_deco"
+   ]
+  }
+ },
+ {
+  "code": "CTB-PXS-FUT-080",
+  "type": "coffee_table",
+  "section": "furniture",
+  "form_family": "FUT",
+  "name_en": "Small pixel corner coffee table, black",
+  "name_ar": "ترابيزة قهوة بكسل صغيرة، أسود",
+  "styles": [
+   "modern"
+  ],
+  "rooms": [
+   "living",
+   "master_bedroom",
+   "children_bedroom",
+   "majlis"
+  ],
+  "width_m": 0.8,
+  "depth_m": 0.8,
+  "height_m": 0.36,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.6,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "shell": [
+    "MAT-PNT-GBK-001",
+    "MAT-PNT-GWH-001",
+    "MAT-SLD-WHT-001"
+   ],
+   "base": [
+    "MAT-PNT-GWH-001",
+    "MAT-PNT-GBK-001",
+    "MAT-SLD-WHT-001"
+   ]
+  },
+  "default_materials": {
+   "shell": "MAT-PNT-GBK-001",
+   "base": "MAT-PNT-GWH-001"
+  },
+  "price_tier": "premium",
+  "price_sar": 2600,
+  "price_estimated": true,
+  "spec_en": "Coffee table 80 cm: the pixel corner table in black on white, (size to follow).",
+  "spec_ar": "ترابيزة قهوة 80 سم: نفس الترابيزة أسود على أبيض، (size to follow).",
+  "source": "Procedural (this library, tools/procedural/fut_b58.py, coffee_pixel_stack)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/furniture/CTB/CTB-PXS-FUT-080/CTB-PXS-FUT-080.blend",
+   "glb": "library/furniture/CTB/CTB-PXS-FUT-080/CTB-PXS-FUT-080.glb",
+   "web_glb": "library/furniture/CTB/CTB-PXS-FUT-080/CTB-PXS-FUT-080_web.glb",
+   "plan_svg": "library/furniture/CTB/CTB-PXS-FUT-080/CTB-PXS-FUT-080_plan.svg",
+   "ifc": "library/furniture/CTB/CTB-PXS-FUT-080/CTB-PXS-FUT-080.ifc",
+   "thumb": "library/furniture/CTB/CTB-PXS-FUT-080/CTB-PXS-FUT-080_thumb.png",
+   "textures": "library/furniture/CTB/CTB-PXS-FUT-080/textures/"
+  },
+  "web_glb_bytes": 137716,
+  "tris_full": 312,
+  "tris_web": 312,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Visual review: clean futuristic aero/pixel form, reads as intended.",
+  "status": "approved",
+  "finish": {
+   "shell": {
+    "material": "MAT-PNT-GBK-001",
+    "type": "paint",
+    "name_en": "Black high-gloss lacquer (piano finish)",
+    "name_ar": "طلاء لاكيه أسود لامع جدًا (تشطيب بيانو)",
+    "colour_hex": "#101010",
+    "colour_family": "black",
+    "colour_ar": "أسود",
+    "colour_source": "from the material"
+   },
+   "base": {
+    "material": "MAT-PNT-GWH-001",
+    "type": "paint",
+    "name_en": "White high-gloss lacquer",
+    "name_ar": "طلاء لاكيه أبيض لامع جدًا",
+    "colour_hex": "#f0efeb",
+    "colour_family": "white",
+    "colour_ar": "أبيض",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "black",
+   "white"
+  ],
+  "colour_options": [
+   "black",
+   "white"
+  ],
+  "material_types": [
+   "paint"
+  ],
+  "site_styles": {
+   "core": [
+    "monochrome",
+    "futuristic",
+    "modern"
+   ],
+   "works": [
+    "gothic",
+    "art_deco"
+   ]
+  }
+ },
+ {
+  "code": "STB-AED-FUT-050",
+  "type": "side_table",
+  "section": "furniture",
+  "form_family": "FUT",
+  "name_en": "Teardrop aero side table",
+  "name_ar": "ترابيزة جنب قطرة انسيابية",
+  "styles": [
+   "modern"
+  ],
+  "rooms": [
+   "living",
+   "master_bedroom",
+   "majlis",
+   "home_office"
+  ],
+  "width_m": 0.5,
+  "depth_m": 0.32,
+  "height_m": 0.5,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.2,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "shell": [
+    "MAT-PNT-GWH-001",
+    "MAT-PNT-GBK-001",
+    "MAT-SLD-WHT-001"
+   ],
+   "base": [
+    "MAT-PNT-GBK-001",
+    "MAT-PNT-GWH-001",
+    "MAT-SLD-WHT-001"
+   ]
+  },
+  "default_materials": {
+   "shell": "MAT-PNT-GWH-001",
+   "base": "MAT-PNT-GBK-001"
+  },
+  "price_tier": "mid",
+  "price_sar": 1300,
+  "price_estimated": true,
+  "spec_en": "Side table: a teardrop-plan gloss top on a teardrop column that leans back toward the tail, (size to follow).",
+  "spec_ar": "ترابيزة جنب: سطح لامع على شكل قطرة على عمود قطرة بيميل ناحية الديل، (size to follow).",
+  "source": "Procedural (this library, tools/procedural/fut_b58.py, side_aero_drop)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/furniture/STB/STB-AED-FUT-050/STB-AED-FUT-050.blend",
+   "glb": "library/furniture/STB/STB-AED-FUT-050/STB-AED-FUT-050.glb",
+   "web_glb": "library/furniture/STB/STB-AED-FUT-050/STB-AED-FUT-050_web.glb",
+   "plan_svg": "library/furniture/STB/STB-AED-FUT-050/STB-AED-FUT-050_plan.svg",
+   "ifc": "library/furniture/STB/STB-AED-FUT-050/STB-AED-FUT-050.ifc",
+   "thumb": "library/furniture/STB/STB-AED-FUT-050/STB-AED-FUT-050_thumb.png",
+   "textures": "library/furniture/STB/STB-AED-FUT-050/textures/"
+  },
+  "web_glb_bytes": 186032,
+  "tris_full": 1524,
+  "tris_web": 1524,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Visual review: clean futuristic aero/pixel form, reads as intended.",
+  "status": "approved",
+  "finish": {
+   "shell": {
+    "material": "MAT-PNT-GWH-001",
+    "type": "paint",
+    "name_en": "White high-gloss lacquer",
+    "name_ar": "طلاء لاكيه أبيض لامع جدًا",
+    "colour_hex": "#f0efeb",
+    "colour_family": "white",
+    "colour_ar": "أبيض",
+    "colour_source": "from the material"
+   },
+   "base": {
+    "material": "MAT-PNT-GBK-001",
+    "type": "paint",
+    "name_en": "Black high-gloss lacquer (piano finish)",
+    "name_ar": "طلاء لاكيه أسود لامع جدًا (تشطيب بيانو)",
+    "colour_hex": "#101010",
+    "colour_family": "black",
+    "colour_ar": "أسود",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "white",
+   "black"
+  ],
+  "colour_options": [
+   "white",
+   "black"
+  ],
+  "material_types": [
+   "paint"
+  ],
+  "site_styles": {
+   "core": [
+    "monochrome",
+    "futuristic",
+    "modern"
+   ],
+   "works": [
+    "postmodern",
+    "art_deco"
+   ]
+  }
+ },
+ {
+  "code": "STB-AED-FUT-060",
+  "type": "side_table",
+  "section": "furniture",
+  "form_family": "FUT",
+  "name_en": "Long teardrop side table, black",
+  "name_ar": "ترابيزة جنب قطرة طويلة، أسود",
+  "styles": [
+   "modern"
+  ],
+  "rooms": [
+   "living",
+   "home_office",
+   "majlis"
+  ],
+  "width_m": 0.6,
+  "depth_m": 0.36,
+  "height_m": 0.5,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.2,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "shell": [
+    "MAT-PNT-GBK-001",
+    "MAT-PNT-GWH-001",
+    "MAT-SLD-WHT-001"
+   ],
+   "base": [
+    "MAT-PNT-GWH-001",
+    "MAT-PNT-GBK-001",
+    "MAT-SLD-WHT-001"
+   ]
+  },
+  "default_materials": {
+   "shell": "MAT-PNT-GBK-001",
+   "base": "MAT-PNT-GWH-001"
+  },
+  "price_tier": "mid",
+  "price_sar": 1450,
+  "price_estimated": true,
+  "spec_en": "Side table 60 cm: the teardrop table in black gloss on white, (size to follow).",
+  "spec_ar": "ترابيزة جنب 60 سم: نفس الترابيزة أسود لامع على أبيض، (size to follow).",
+  "source": "Procedural (this library, tools/procedural/fut_b58.py, side_aero_drop)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/furniture/STB/STB-AED-FUT-060/STB-AED-FUT-060.blend",
+   "glb": "library/furniture/STB/STB-AED-FUT-060/STB-AED-FUT-060.glb",
+   "web_glb": "library/furniture/STB/STB-AED-FUT-060/STB-AED-FUT-060_web.glb",
+   "plan_svg": "library/furniture/STB/STB-AED-FUT-060/STB-AED-FUT-060_plan.svg",
+   "ifc": "library/furniture/STB/STB-AED-FUT-060/STB-AED-FUT-060.ifc",
+   "thumb": "library/furniture/STB/STB-AED-FUT-060/STB-AED-FUT-060_thumb.png",
+   "textures": "library/furniture/STB/STB-AED-FUT-060/textures/"
+  },
+  "web_glb_bytes": 186064,
+  "tris_full": 1524,
+  "tris_web": 1524,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Visual review: clean futuristic aero/pixel form, reads as intended.",
+  "status": "approved",
+  "finish": {
+   "shell": {
+    "material": "MAT-PNT-GBK-001",
+    "type": "paint",
+    "name_en": "Black high-gloss lacquer (piano finish)",
+    "name_ar": "طلاء لاكيه أسود لامع جدًا (تشطيب بيانو)",
+    "colour_hex": "#101010",
+    "colour_family": "black",
+    "colour_ar": "أسود",
+    "colour_source": "from the material"
+   },
+   "base": {
+    "material": "MAT-PNT-GWH-001",
+    "type": "paint",
+    "name_en": "White high-gloss lacquer",
+    "name_ar": "طلاء لاكيه أبيض لامع جدًا",
+    "colour_hex": "#f0efeb",
+    "colour_family": "white",
+    "colour_ar": "أبيض",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "black",
+   "white"
+  ],
+  "colour_options": [
+   "black",
+   "white"
+  ],
+  "material_types": [
+   "paint"
+  ],
+  "site_styles": {
+   "core": [
+    "monochrome",
+    "futuristic",
+    "modern"
+   ],
+   "works": [
+    "gothic",
+    "art_deco"
+   ]
+  }
+ },
+ {
+  "code": "SHF-PXW-FUT-120",
+  "type": "wall_shelf",
+  "section": "furniture",
+  "form_family": "FUT",
+  "name_en": "Pixel skyline wall shelving",
+  "name_ar": "رفوف حيطة بكسل",
+  "styles": [
+   "modern"
+  ],
+  "rooms": [
+   "living",
+   "home_office",
+   "children_bedroom"
+  ],
+  "width_m": 1.198,
+  "depth_m": 0.28,
+  "height_m": 1.6,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.5,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "shell": [
+    "MAT-PNT-GWH-001",
+    "MAT-PNT-GBK-001",
+    "MAT-SLD-WHT-001"
+   ]
+  },
+  "default_materials": {
+   "shell": "MAT-PNT-GWH-001"
+  },
+  "price_tier": "premium",
+  "price_sar": 3400,
+  "price_estimated": true,
+  "spec_en": "Wall shelving: an open gloss frame of square pixel cells whose top line steps up and down, with shelves on the step lines; fix to the wall, (size to follow).",
+  "spec_ar": "رفوف حيطة: فريم لامع مفتوح من خانات مربعة زي البكسل خطه اللي فوق بيطلع وينزل، برفوف على خطوط الدرجات؛ يتثبت في الحيطة، (size to follow).",
+  "source": "Procedural (this library, tools/procedural/fut_b58.py, shelving_pixel_wall)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/furniture/SHF/SHF-PXW-FUT-120/SHF-PXW-FUT-120.blend",
+   "glb": "library/furniture/SHF/SHF-PXW-FUT-120/SHF-PXW-FUT-120.glb",
+   "web_glb": "library/furniture/SHF/SHF-PXW-FUT-120/SHF-PXW-FUT-120_web.glb",
+   "plan_svg": "library/furniture/SHF/SHF-PXW-FUT-120/SHF-PXW-FUT-120_plan.svg",
+   "ifc": "library/furniture/SHF/SHF-PXW-FUT-120/SHF-PXW-FUT-120.ifc",
+   "thumb": "library/furniture/SHF/SHF-PXW-FUT-120/SHF-PXW-FUT-120_thumb.png",
+   "textures": "library/furniture/SHF/SHF-PXW-FUT-120/textures/"
+  },
+  "web_glb_bytes": 104188,
+  "tris_full": 588,
+  "tris_web": 588,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Visual review: clean futuristic aero/pixel form, reads as intended.",
+  "status": "approved",
+  "finish": {
+   "shell": {
+    "material": "MAT-PNT-GWH-001",
+    "type": "paint",
+    "name_en": "White high-gloss lacquer",
+    "name_ar": "طلاء لاكيه أبيض لامع جدًا",
+    "colour_hex": "#f0efeb",
+    "colour_family": "white",
+    "colour_ar": "أبيض",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "white"
+  ],
+  "colour_options": [
+   "white",
+   "black"
+  ],
+  "material_types": [
+   "paint"
+  ],
+  "site_styles": {
+   "core": [
+    "futuristic",
+    "monochrome",
+    "modern"
+   ],
+   "works": []
+  }
+ },
+ {
+  "code": "SHF-PXW-FUT-160",
+  "type": "wall_shelf",
+  "section": "furniture",
+  "form_family": "FUT",
+  "name_en": "Wide pixel skyline shelving, black",
+  "name_ar": "رفوف بكسل عريضة، أسود",
+  "styles": [
+   "modern"
+  ],
+  "rooms": [
+   "living",
+   "home_office"
+  ],
+  "width_m": 1.598,
+  "depth_m": 0.28,
+  "height_m": 1.6,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.5,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "shell": [
+    "MAT-PNT-GBK-001",
+    "MAT-PNT-GWH-001",
+    "MAT-SLD-WHT-001"
+   ]
+  },
+  "default_materials": {
+   "shell": "MAT-PNT-GBK-001"
+  },
+  "price_tier": "premium",
+  "price_sar": 4400,
+  "price_estimated": true,
+  "spec_en": "Wall shelving 160 cm: the pixel shelving in black gloss, (size to follow).",
+  "spec_ar": "رفوف حيطة 160 سم: نفس الرفوف أسود لامع، (size to follow).",
+  "source": "Procedural (this library, tools/procedural/fut_b58.py, shelving_pixel_wall)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/furniture/SHF/SHF-PXW-FUT-160/SHF-PXW-FUT-160.blend",
+   "glb": "library/furniture/SHF/SHF-PXW-FUT-160/SHF-PXW-FUT-160.glb",
+   "web_glb": "library/furniture/SHF/SHF-PXW-FUT-160/SHF-PXW-FUT-160_web.glb",
+   "plan_svg": "library/furniture/SHF/SHF-PXW-FUT-160/SHF-PXW-FUT-160_plan.svg",
+   "ifc": "library/furniture/SHF/SHF-PXW-FUT-160/SHF-PXW-FUT-160.ifc",
+   "thumb": "library/furniture/SHF/SHF-PXW-FUT-160/SHF-PXW-FUT-160_thumb.png",
+   "textures": "library/furniture/SHF/SHF-PXW-FUT-160/textures/"
+  },
+  "web_glb_bytes": 121360,
+  "tris_full": 800,
+  "tris_web": 800,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Visual review: clean futuristic aero/pixel form, reads as intended.",
+  "status": "approved",
+  "finish": {
+   "shell": {
+    "material": "MAT-PNT-GBK-001",
+    "type": "paint",
+    "name_en": "Black high-gloss lacquer (piano finish)",
+    "name_ar": "طلاء لاكيه أسود لامع جدًا (تشطيب بيانو)",
+    "colour_hex": "#101010",
+    "colour_family": "black",
+    "colour_ar": "أسود",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "black"
+  ],
+  "colour_options": [
+   "black",
+   "white"
+  ],
+  "material_types": [
+   "paint"
+  ],
+  "site_styles": {
+   "core": [
+    "monochrome",
+    "modern",
+    "futuristic"
+   ],
+   "works": [
+    "gothic",
+    "art_deco"
+   ]
+  }
+ },
+ {
+  "code": "TVU-AER-FUT-200",
+  "type": "tv_unit",
+  "section": "furniture",
+  "form_family": "FUT",
+  "name_en": "Streamlined media unit with LED plinth",
+  "name_ar": "وحدة تلفزيون انسيابية بقاعدة LED",
+  "styles": [
+   "modern"
+  ],
+  "rooms": [
+   "living",
+   "master_bedroom"
+  ],
+  "width_m": 2.0,
+  "depth_m": 0.42,
+  "height_m": 0.42,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.6,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "shell": [
+    "MAT-PNT-GWH-001",
+    "MAT-PNT-GBK-001",
+    "MAT-SLD-WHT-001"
+   ],
+   "base": [
+    "MAT-MET-BLK-046",
+    "MAT-MET-CHR-001"
+   ],
+   "light": [
+    "MAT-GLS-OPL-001"
+   ]
+  },
+  "default_materials": {
+   "shell": "MAT-PNT-GWH-001",
+   "base": "MAT-MET-BLK-046",
+   "light": "MAT-GLS-OPL-001"
+  },
+  "price_tier": "premium",
+  "price_sar": 5600,
+  "price_estimated": true,
+  "spec_en": "Media unit: a long streamlined gloss body rounded at both ends, with grooved drawer fronts and a recessed LED-lit plinth, (size to follow).",
+  "spec_ar": "وحدة تلفزيون: جسم لامع انسيابي طويل مدور من الطرفين، بأدراج محززة وقاعدة داخلة منورة LED، (size to follow).",
+  "source": "Procedural (this library, tools/procedural/fut_b58.py, tv_unit_aero)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/furniture/TVU/TVU-AER-FUT-200/TVU-AER-FUT-200.blend",
+   "glb": "library/furniture/TVU/TVU-AER-FUT-200/TVU-AER-FUT-200.glb",
+   "web_glb": "library/furniture/TVU/TVU-AER-FUT-200/TVU-AER-FUT-200_web.glb",
+   "plan_svg": "library/furniture/TVU/TVU-AER-FUT-200/TVU-AER-FUT-200_plan.svg",
+   "ifc": "library/furniture/TVU/TVU-AER-FUT-200/TVU-AER-FUT-200.ifc",
+   "thumb": "library/furniture/TVU/TVU-AER-FUT-200/TVU-AER-FUT-200_thumb.png",
+   "textures": "library/furniture/TVU/TVU-AER-FUT-200/textures/"
+  },
+  "web_glb_bytes": 495572,
+  "tris_full": 5512,
+  "tris_web": 5512,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Visual review: clean futuristic aero/pixel form, reads as intended.",
+  "status": "approved",
+  "finish": {
+   "shell": {
+    "material": "MAT-PNT-GWH-001",
+    "type": "paint",
+    "name_en": "White high-gloss lacquer",
+    "name_ar": "طلاء لاكيه أبيض لامع جدًا",
+    "colour_hex": "#f0efeb",
+    "colour_family": "white",
+    "colour_ar": "أبيض",
+    "colour_source": "from the material"
+   },
+   "base": {
+    "material": "MAT-MET-BLK-046",
+    "type": "metal",
+    "name_en": "Black powder-coated steel",
+    "name_ar": "حديد مطلي بالبودرة أسود",
+    "colour_hex": "#5c5c5e",
+    "colour_family": "black",
+    "colour_ar": "أسود",
+    "colour_source": "from the material"
+   },
+   "light": {
+    "material": "MAT-GLS-OPL-001",
+    "type": "glass",
+    "name_en": "Opal (frosted white) glass",
+    "name_ar": "زجاج أوبال أبيض مصنفر",
+    "colour_hex": "#ebeae5",
+    "colour_family": "white",
+    "colour_ar": "أبيض",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "white",
+   "black"
+  ],
+  "colour_options": [
+   "white",
+   "black",
+   "silver"
+  ],
+  "material_types": [
+   "paint",
+   "metal",
+   "glass"
+  ],
+  "site_styles": {
+   "core": [
+    "futuristic",
+    "monochrome",
+    "modern"
+   ],
+   "works": [
+    "loft",
+    "urban_modern",
+    "industrial",
+    "moody_modern"
+   ]
+  }
+ },
+ {
+  "code": "TVU-AER-FUT-240",
+  "type": "tv_unit",
+  "section": "furniture",
+  "form_family": "FUT",
+  "name_en": "Long streamlined media unit, black",
+  "name_ar": "وحدة تلفزيون انسيابية طويلة، أسود",
+  "styles": [
+   "modern"
+  ],
+  "rooms": [
+   "living",
+   "majlis"
+  ],
+  "width_m": 2.4,
+  "depth_m": 0.42,
+  "height_m": 0.42,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.6,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "shell": [
+    "MAT-PNT-GBK-001",
+    "MAT-PNT-GWH-001",
+    "MAT-SLD-WHT-001"
+   ],
+   "base": [
+    "MAT-MET-BLK-046",
+    "MAT-MET-CHR-001"
+   ],
+   "light": [
+    "MAT-GLS-OPL-001"
+   ]
+  },
+  "default_materials": {
+   "shell": "MAT-PNT-GBK-001",
+   "base": "MAT-MET-BLK-046",
+   "light": "MAT-GLS-OPL-001"
+  },
+  "price_tier": "premium",
+  "price_sar": 6500,
+  "price_estimated": true,
+  "spec_en": "Media unit 240 cm: the streamlined unit in black gloss, (size to follow).",
+  "spec_ar": "وحدة تلفزيون 240 سم: نفس الوحدة أسود لامع، (size to follow).",
+  "source": "Procedural (this library, tools/procedural/fut_b58.py, tv_unit_aero)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/furniture/TVU/TVU-AER-FUT-240/TVU-AER-FUT-240.blend",
+   "glb": "library/furniture/TVU/TVU-AER-FUT-240/TVU-AER-FUT-240.glb",
+   "web_glb": "library/furniture/TVU/TVU-AER-FUT-240/TVU-AER-FUT-240_web.glb",
+   "plan_svg": "library/furniture/TVU/TVU-AER-FUT-240/TVU-AER-FUT-240_plan.svg",
+   "ifc": "library/furniture/TVU/TVU-AER-FUT-240/TVU-AER-FUT-240.ifc",
+   "thumb": "library/furniture/TVU/TVU-AER-FUT-240/TVU-AER-FUT-240_thumb.png",
+   "textures": "library/furniture/TVU/TVU-AER-FUT-240/textures/"
+  },
+  "web_glb_bytes": 468552,
+  "tris_full": 4912,
+  "tris_web": 4912,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Visual review: clean futuristic aero/pixel form, reads as intended.",
+  "status": "approved",
+  "finish": {
+   "shell": {
+    "material": "MAT-PNT-GBK-001",
+    "type": "paint",
+    "name_en": "Black high-gloss lacquer (piano finish)",
+    "name_ar": "طلاء لاكيه أسود لامع جدًا (تشطيب بيانو)",
+    "colour_hex": "#101010",
+    "colour_family": "black",
+    "colour_ar": "أسود",
+    "colour_source": "from the material"
+   },
+   "base": {
+    "material": "MAT-MET-BLK-046",
+    "type": "metal",
+    "name_en": "Black powder-coated steel",
+    "name_ar": "حديد مطلي بالبودرة أسود",
+    "colour_hex": "#5c5c5e",
+    "colour_family": "black",
+    "colour_ar": "أسود",
+    "colour_source": "from the material"
+   },
+   "light": {
+    "material": "MAT-GLS-OPL-001",
+    "type": "glass",
+    "name_en": "Opal (frosted white) glass",
+    "name_ar": "زجاج أوبال أبيض مصنفر",
+    "colour_hex": "#ebeae5",
+    "colour_family": "white",
+    "colour_ar": "أبيض",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "black",
+   "white"
+  ],
+  "colour_options": [
+   "black",
+   "white",
+   "silver"
+  ],
+  "material_types": [
+   "paint",
+   "metal",
+   "glass"
+  ],
+  "site_styles": {
+   "core": [
+    "monochrome",
+    "modern",
+    "futuristic",
+    "art_deco",
+    "gothic"
+   ],
+   "works": [
+    "moody_modern",
+    "loft",
+    "urban_modern",
+    "industrial"
+   ]
+  }
+ },
+ {
+  "code": "POF-PXC-FUT-050",
+  "type": "pouf",
+  "section": "furniture",
+  "form_family": "FUT",
+  "name_en": "Pixel step cube ottoman",
+  "name_ar": "بوف مكعب بدرجة بكسل",
+  "styles": [
+   "modern"
+  ],
+  "rooms": [
+   "living",
+   "master_bedroom",
+   "children_bedroom",
+   "entrance"
+  ],
+  "width_m": 0.5,
+  "depth_m": 0.5,
+  "height_m": 0.42,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.2,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "fabric": [
+    "MAT-LEA-WHT-029",
+    "MAT-BCL-GRY-001",
+    "MAT-FAB-FOG-066",
+    "MAT-LEA-BLK-029",
+    "MAT-FAB-GRY-084"
+   ],
+   "base": [
+    "MAT-MET-BLK-046",
+    "MAT-MET-CHR-001"
+   ]
+  },
+  "default_materials": {
+   "fabric": "MAT-LEA-WHT-029",
+   "base": "MAT-MET-BLK-046"
+  },
+  "price_tier": "mid",
+  "price_sar": 1200,
+  "price_estimated": true,
+  "spec_en": "Ottoman: an upholstered cube with a stepped pixel top edge on a recessed gloss base, (size to follow).",
+  "spec_ar": "بوف: مكعب منجد بحرف فوق متدرج زي البكسل على قاعدة لامعة داخلة، (size to follow).",
+  "source": "Procedural (this library, tools/procedural/fut_b58.py, ottoman_pixel_cube)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/furniture/POF/POF-PXC-FUT-050/POF-PXC-FUT-050.blend",
+   "glb": "library/furniture/POF/POF-PXC-FUT-050/POF-PXC-FUT-050.glb",
+   "web_glb": "library/furniture/POF/POF-PXC-FUT-050/POF-PXC-FUT-050_web.glb",
+   "plan_svg": "library/furniture/POF/POF-PXC-FUT-050/POF-PXC-FUT-050_plan.svg",
+   "ifc": "library/furniture/POF/POF-PXC-FUT-050/POF-PXC-FUT-050.ifc",
+   "thumb": "library/furniture/POF/POF-PXC-FUT-050/POF-PXC-FUT-050_thumb.png",
+   "textures": "library/furniture/POF/POF-PXC-FUT-050/textures/"
+  },
+  "web_glb_bytes": 757100,
+  "tris_full": 84,
+  "tris_web": 84,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Visual review: clean futuristic aero/pixel form, reads as intended.",
+  "status": "approved",
+  "finish": {
+   "fabric": {
+    "material": "MAT-LEA-WHT-029",
+    "type": "leather",
+    "name_en": "Full-grain leather, white",
+    "name_ar": "جلد طبيعي فل جرين، أبيض",
+    "colour_hex": "#e7e3da",
+    "colour_family": "white",
+    "colour_ar": "أبيض",
+    "colour_source": "from the material"
+   },
+   "base": {
+    "material": "MAT-MET-BLK-046",
+    "type": "metal",
+    "name_en": "Black powder-coated steel",
+    "name_ar": "حديد مطلي بالبودرة أسود",
+    "colour_hex": "#5c5c5e",
+    "colour_family": "black",
+    "colour_ar": "أسود",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "white",
+   "black"
+  ],
+  "colour_options": [
+   "white",
+   "grey",
+   "black",
+   "silver"
+  ],
+  "material_types": [
+   "leather",
+   "metal"
+  ],
+  "site_styles": {
+   "core": [
+    "loft",
+    "industrial",
+    "modern",
+    "monochrome",
+    "futuristic"
+   ],
+   "works": [
+    "urban_modern",
+    "moody_modern",
+    "modern_luxury",
+    "ottoman",
+    "hotel_luxe"
+   ]
+  }
+ },
+ {
+  "code": "POF-PXC-FUT-040",
+  "type": "pouf",
+  "section": "furniture",
+  "form_family": "FUT",
+  "name_en": "Small pixel cube ottoman, grey",
+  "name_ar": "بوف مكعب بكسل صغير، رمادي",
+  "styles": [
+   "modern"
+  ],
+  "rooms": [
+   "children_bedroom",
+   "living",
+   "entrance",
+   "master_bedroom"
+  ],
+  "width_m": 0.4,
+  "depth_m": 0.4,
+  "height_m": 0.38,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.2,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "fabric": [
+    "MAT-BCL-GRY-001",
+    "MAT-LEA-WHT-029",
+    "MAT-FAB-FOG-066",
+    "MAT-LEA-BLK-029",
+    "MAT-FAB-GRY-084"
+   ],
+   "base": [
+    "MAT-MET-BLK-046",
+    "MAT-MET-CHR-001"
+   ]
+  },
+  "default_materials": {
+   "fabric": "MAT-BCL-GRY-001",
+   "base": "MAT-MET-BLK-046"
+  },
+  "price_tier": "mid",
+  "price_sar": 980,
+  "price_estimated": true,
+  "spec_en": "Ottoman 40 cm: the pixel cube in grey boucle, (size to follow).",
+  "spec_ar": "بوف 40 سم: نفس المكعب بوكليه رمادي، (size to follow).",
+  "source": "Procedural (this library, tools/procedural/fut_b58.py, ottoman_pixel_cube)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/furniture/POF/POF-PXC-FUT-040/POF-PXC-FUT-040.blend",
+   "glb": "library/furniture/POF/POF-PXC-FUT-040/POF-PXC-FUT-040.glb",
+   "web_glb": "library/furniture/POF/POF-PXC-FUT-040/POF-PXC-FUT-040_web.glb",
+   "plan_svg": "library/furniture/POF/POF-PXC-FUT-040/POF-PXC-FUT-040_plan.svg",
+   "ifc": "library/furniture/POF/POF-PXC-FUT-040/POF-PXC-FUT-040.ifc",
+   "thumb": "library/furniture/POF/POF-PXC-FUT-040/POF-PXC-FUT-040_thumb.png",
+   "textures": "library/furniture/POF/POF-PXC-FUT-040/textures/"
+  },
+  "web_glb_bytes": 179908,
+  "tris_full": 84,
+  "tris_web": 84,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Visual review: clean futuristic aero/pixel form, reads as intended.",
+  "status": "approved",
+  "finish": {
+   "fabric": {
+    "material": "MAT-BCL-GRY-001",
+    "type": "fabric",
+    "name_en": "Boucle upholstery fabric, grey",
+    "name_ar": "قماش بوكليه، رمادي",
+    "colour_hex": "#9f9c96",
+    "colour_family": "grey",
+    "colour_ar": "رمادي",
+    "colour_source": "from the material"
+   },
+   "base": {
+    "material": "MAT-MET-BLK-046",
+    "type": "metal",
+    "name_en": "Black powder-coated steel",
+    "name_ar": "حديد مطلي بالبودرة أسود",
+    "colour_hex": "#5c5c5e",
+    "colour_family": "black",
+    "colour_ar": "أسود",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "grey",
+   "black"
+  ],
+  "colour_options": [
+   "grey",
+   "white",
+   "black",
+   "silver"
+  ],
+  "material_types": [
+   "fabric",
+   "metal"
+  ],
+  "site_styles": {
+   "core": [
+    "modern",
+    "monochrome",
+    "futuristic"
+   ],
+   "works": [
+    "industrial",
+    "urban_modern",
+    "loft",
+    "moody_modern",
+    "modern_luxury"
+   ]
+  }
+ },
+ {
+  "code": "DTB-AEB-FUT-200",
+  "type": "dining_table",
+  "section": "furniture",
+  "form_family": "FUT",
+  "name_en": "Aero blade leg dining table",
+  "name_ar": "ترابيزة سفرة رجول شفرة انسيابية",
+  "styles": [
+   "modern"
+  ],
+  "rooms": [
+   "dining"
+  ],
+  "width_m": 2.0,
+  "depth_m": 0.95,
+  "height_m": 0.75,
+  "seat_height_m": 0.75,
+  "seats": 6,
+  "clearance_m": {
+   "front": 0.9,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "top": [
+    "MAT-PNT-GWH-001",
+    "MAT-PNT-GBK-001",
+    "MAT-SLD-WHT-001"
+   ],
+   "base": [
+    "MAT-PNT-GWH-001",
+    "MAT-PNT-GBK-001",
+    "MAT-SLD-WHT-001"
+   ]
+  },
+  "default_materials": {
+   "top": "MAT-PNT-GWH-001",
+   "base": "MAT-PNT-GWH-001"
+  },
+  "price_tier": "luxury",
+  "price_sar": 9400,
+  "price_estimated": true,
+  "spec_en": "Dining table: a soft-edged gloss top on two streamlined blade legs that taper like a wing toward the floor, (size to follow).",
+  "spec_ar": "ترابيزة سفرة: سطح لامع بحروف ناعمة على رجلين شفرة انسيابية بيضيقوا زي الجناح ناحية الأرض، (size to follow).",
+  "source": "Procedural (this library, tools/procedural/fut_b58.py, dining_aero_blade)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/furniture/DTB/DTB-AEB-FUT-200/DTB-AEB-FUT-200.blend",
+   "glb": "library/furniture/DTB/DTB-AEB-FUT-200/DTB-AEB-FUT-200.glb",
+   "web_glb": "library/furniture/DTB/DTB-AEB-FUT-200/DTB-AEB-FUT-200_web.glb",
+   "plan_svg": "library/furniture/DTB/DTB-AEB-FUT-200/DTB-AEB-FUT-200_plan.svg",
+   "ifc": "library/furniture/DTB/DTB-AEB-FUT-200/DTB-AEB-FUT-200.ifc",
+   "thumb": "library/furniture/DTB/DTB-AEB-FUT-200/DTB-AEB-FUT-200_thumb.png",
+   "textures": "library/furniture/DTB/DTB-AEB-FUT-200/textures/"
+  },
+  "web_glb_bytes": 105384,
+  "tris_full": 980,
+  "tris_web": 980,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Visual review: clean futuristic aero/pixel form, reads as intended.",
+  "status": "approved",
+  "finish": {
+   "top": {
+    "material": "MAT-PNT-GWH-001",
+    "type": "paint",
+    "name_en": "White high-gloss lacquer",
+    "name_ar": "طلاء لاكيه أبيض لامع جدًا",
+    "colour_hex": "#f0efeb",
+    "colour_family": "white",
+    "colour_ar": "أبيض",
+    "colour_source": "from the material"
+   },
+   "base": {
+    "material": "MAT-PNT-GWH-001",
+    "type": "paint",
+    "name_en": "White high-gloss lacquer",
+    "name_ar": "طلاء لاكيه أبيض لامع جدًا",
+    "colour_hex": "#f0efeb",
+    "colour_family": "white",
+    "colour_ar": "أبيض",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "white"
+  ],
+  "colour_options": [
+   "white",
+   "black"
+  ],
+  "material_types": [
+   "paint"
+  ],
+  "site_styles": {
+   "core": [
+    "futuristic",
+    "monochrome",
+    "modern"
+   ],
+   "works": []
+  }
+ },
+ {
+  "code": "DTB-AEB-FUT-240",
+  "type": "dining_table",
+  "section": "furniture",
+  "form_family": "FUT",
+  "name_en": "Long aero blade dining table, black",
+  "name_ar": "ترابيزة سفرة شفرة انسيابية طويلة، أسود",
+  "styles": [
+   "modern"
+  ],
+  "rooms": [
+   "dining"
+  ],
+  "width_m": 2.4,
+  "depth_m": 1.0,
+  "height_m": 0.75,
+  "seat_height_m": 0.75,
+  "seats": 8,
+  "clearance_m": {
+   "front": 0.9,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "top": [
+    "MAT-PNT-GBK-001",
+    "MAT-PNT-GWH-001",
+    "MAT-SLD-WHT-001"
+   ],
+   "base": [
+    "MAT-PNT-GBK-001",
+    "MAT-PNT-GWH-001",
+    "MAT-SLD-WHT-001"
+   ]
+  },
+  "default_materials": {
+   "top": "MAT-PNT-GBK-001",
+   "base": "MAT-PNT-GBK-001"
+  },
+  "price_tier": "luxury",
+  "price_sar": 11400,
+  "price_estimated": true,
+  "spec_en": "Dining table 240 cm: the aero blade table in black gloss, (size to follow).",
+  "spec_ar": "ترابيزة سفرة 240 سم: نفس الترابيزة أسود لامع، (size to follow).",
+  "source": "Procedural (this library, tools/procedural/fut_b58.py, dining_aero_blade)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/furniture/DTB/DTB-AEB-FUT-240/DTB-AEB-FUT-240.blend",
+   "glb": "library/furniture/DTB/DTB-AEB-FUT-240/DTB-AEB-FUT-240.glb",
+   "web_glb": "library/furniture/DTB/DTB-AEB-FUT-240/DTB-AEB-FUT-240_web.glb",
+   "plan_svg": "library/furniture/DTB/DTB-AEB-FUT-240/DTB-AEB-FUT-240_plan.svg",
+   "ifc": "library/furniture/DTB/DTB-AEB-FUT-240/DTB-AEB-FUT-240.ifc",
+   "thumb": "library/furniture/DTB/DTB-AEB-FUT-240/DTB-AEB-FUT-240_thumb.png",
+   "textures": "library/furniture/DTB/DTB-AEB-FUT-240/textures/"
+  },
+  "web_glb_bytes": 106280,
+  "tris_full": 980,
+  "tris_web": 980,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Visual review: clean futuristic aero/pixel form, reads as intended.",
+  "status": "approved",
+  "finish": {
+   "top": {
+    "material": "MAT-PNT-GBK-001",
+    "type": "paint",
+    "name_en": "Black high-gloss lacquer (piano finish)",
+    "name_ar": "طلاء لاكيه أسود لامع جدًا (تشطيب بيانو)",
+    "colour_hex": "#101010",
+    "colour_family": "black",
+    "colour_ar": "أسود",
+    "colour_source": "from the material"
+   },
+   "base": {
+    "material": "MAT-PNT-GBK-001",
+    "type": "paint",
+    "name_en": "Black high-gloss lacquer (piano finish)",
+    "name_ar": "طلاء لاكيه أسود لامع جدًا (تشطيب بيانو)",
+    "colour_hex": "#101010",
+    "colour_family": "black",
+    "colour_ar": "أسود",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "black"
+  ],
+  "colour_options": [
+   "black",
+   "white"
+  ],
+  "material_types": [
+   "paint"
+  ],
+  "site_styles": {
+   "core": [
+    "monochrome",
+    "modern",
+    "futuristic"
+   ],
+   "works": [
+    "art_deco",
+    "gothic"
+   ]
+  }
+ },
+ {
+  "code": "DCH-AER-FUT-048",
+  "type": "dining_chair",
+  "section": "furniture",
+  "form_family": "FUT",
+  "name_en": "Aero fin dining chair",
+  "name_ar": "كرسي سفرة بزعانف انسيابية",
+  "styles": [
+   "modern"
+  ],
+  "rooms": [
+   "dining",
+   "home_office"
+  ],
+  "width_m": 0.48,
+  "depth_m": 0.557,
+  "height_m": 0.815,
+  "seat_height_m": 0.46,
+  "seats": 1,
+  "clearance_m": {
+   "front": 0.3,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "shell": [
+    "MAT-PNT-GWH-001",
+    "MAT-PNT-GBK-001",
+    "MAT-SLD-WHT-001"
+   ],
+   "fabric": [
+    "MAT-LEA-WHT-029",
+    "MAT-BCL-GRY-001",
+    "MAT-FAB-FOG-066",
+    "MAT-LEA-BLK-029",
+    "MAT-FAB-GRY-084"
+   ],
+   "metal": [
+    "MAT-MET-CHR-001",
+    "MAT-MET-BLK-046"
+   ]
+  },
+  "default_materials": {
+   "shell": "MAT-PNT-GWH-001",
+   "fabric": "MAT-LEA-WHT-029",
+   "metal": "MAT-MET-CHR-001"
+  },
+  "price_tier": "mid",
+  "price_sar": 1550,
+  "price_estimated": true,
+  "spec_en": "Dining chair: a streamlined gloss seat and back with side fins that sweep back, a white leather pad, on a polished sled, (size to follow).",
+  "spec_ar": "كرسي سفرة: قعدة وضهر لامعين انسيابيين بزعانف جانبية بتميل لورا، بمخدة جلد أبيض، على زحافة مصقولة، (size to follow).",
+  "source": "Procedural (this library, tools/procedural/fut_b58.py, dining_chair_aero)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/furniture/DCH/DCH-AER-FUT-048/DCH-AER-FUT-048.blend",
+   "glb": "library/furniture/DCH/DCH-AER-FUT-048/DCH-AER-FUT-048.glb",
+   "web_glb": "library/furniture/DCH/DCH-AER-FUT-048/DCH-AER-FUT-048_web.glb",
+   "plan_svg": "library/furniture/DCH/DCH-AER-FUT-048/DCH-AER-FUT-048_plan.svg",
+   "ifc": "library/furniture/DCH/DCH-AER-FUT-048/DCH-AER-FUT-048.ifc",
+   "thumb": "library/furniture/DCH/DCH-AER-FUT-048/DCH-AER-FUT-048_thumb.png",
+   "textures": "library/furniture/DCH/DCH-AER-FUT-048/textures/"
+  },
+  "web_glb_bytes": 793924,
+  "tris_full": 1972,
+  "tris_web": 1972,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Visual review: clean futuristic aero/pixel form, reads as intended.",
+  "status": "approved",
+  "finish": {
+   "shell": {
+    "material": "MAT-PNT-GWH-001",
+    "type": "paint",
+    "name_en": "White high-gloss lacquer",
+    "name_ar": "طلاء لاكيه أبيض لامع جدًا",
+    "colour_hex": "#f0efeb",
+    "colour_family": "white",
+    "colour_ar": "أبيض",
+    "colour_source": "from the material"
+   },
+   "fabric": {
+    "material": "MAT-LEA-WHT-029",
+    "type": "leather",
+    "name_en": "Full-grain leather, white",
+    "name_ar": "جلد طبيعي فل جرين، أبيض",
+    "colour_hex": "#e7e3da",
+    "colour_family": "white",
+    "colour_ar": "أبيض",
+    "colour_source": "from the material"
+   },
+   "metal": {
+    "material": "MAT-MET-CHR-001",
+    "type": "metal",
+    "name_en": "Polished chrome",
+    "name_ar": "كروم لامع",
+    "colour_hex": "#e2e3e7",
+    "colour_family": "silver",
+    "colour_ar": "فضي / كروم",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "white",
+   "silver"
+  ],
+  "colour_options": [
+   "white",
+   "black",
+   "grey",
+   "silver"
+  ],
+  "material_types": [
+   "paint",
+   "leather",
+   "metal"
+  ],
+  "site_styles": {
+   "core": [
+    "futuristic",
+    "monochrome",
+    "modern"
+   ],
+   "works": [
+    "bauhaus",
+    "loft",
+    "industrial",
+    "modern_luxury"
+   ]
+  }
+ },
+ {
+  "code": "DCH-AER-FUT-049",
+  "type": "dining_chair",
+  "section": "furniture",
+  "form_family": "FUT",
+  "name_en": "Aero fin dining chair, black",
+  "name_ar": "كرسي سفرة زعانف انسيابية، أسود",
+  "styles": [
+   "modern"
+  ],
+  "rooms": [
+   "dining"
+  ],
+  "width_m": 0.48,
+  "depth_m": 0.557,
+  "height_m": 0.815,
+  "seat_height_m": 0.46,
+  "seats": 1,
+  "clearance_m": {
+   "front": 0.3,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "shell": [
+    "MAT-PNT-GBK-001",
+    "MAT-PNT-GWH-001",
+    "MAT-SLD-WHT-001"
+   ],
+   "fabric": [
+    "MAT-BCL-GRY-001",
+    "MAT-LEA-WHT-029",
+    "MAT-FAB-FOG-066",
+    "MAT-LEA-BLK-029",
+    "MAT-FAB-GRY-084"
+   ],
+   "metal": [
+    "MAT-MET-BLK-046",
+    "MAT-MET-CHR-001"
+   ]
+  },
+  "default_materials": {
+   "shell": "MAT-PNT-GBK-001",
+   "fabric": "MAT-BCL-GRY-001",
+   "metal": "MAT-MET-BLK-046"
+  },
+  "price_tier": "mid",
+  "price_sar": 1550,
+  "price_estimated": true,
+  "spec_en": "Dining chair: the aero fin chair in black gloss with grey boucle, (size to follow).",
+  "spec_ar": "كرسي سفرة: نفس الكرسي أسود لامع ببوكليه رمادي، (size to follow).",
+  "source": "Procedural (this library, tools/procedural/fut_b58.py, dining_chair_aero)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/furniture/DCH/DCH-AER-FUT-049/DCH-AER-FUT-049.blend",
+   "glb": "library/furniture/DCH/DCH-AER-FUT-049/DCH-AER-FUT-049.glb",
+   "web_glb": "library/furniture/DCH/DCH-AER-FUT-049/DCH-AER-FUT-049_web.glb",
+   "plan_svg": "library/furniture/DCH/DCH-AER-FUT-049/DCH-AER-FUT-049_plan.svg",
+   "ifc": "library/furniture/DCH/DCH-AER-FUT-049/DCH-AER-FUT-049.ifc",
+   "thumb": "library/furniture/DCH/DCH-AER-FUT-049/DCH-AER-FUT-049_thumb.png",
+   "textures": "library/furniture/DCH/DCH-AER-FUT-049/textures/"
+  },
+  "web_glb_bytes": 289812,
+  "tris_full": 1972,
+  "tris_web": 1972,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Visual review: clean futuristic aero/pixel form, reads as intended.",
+  "status": "approved",
+  "finish": {
+   "shell": {
+    "material": "MAT-PNT-GBK-001",
+    "type": "paint",
+    "name_en": "Black high-gloss lacquer (piano finish)",
+    "name_ar": "طلاء لاكيه أسود لامع جدًا (تشطيب بيانو)",
+    "colour_hex": "#101010",
+    "colour_family": "black",
+    "colour_ar": "أسود",
+    "colour_source": "from the material"
+   },
+   "fabric": {
+    "material": "MAT-BCL-GRY-001",
+    "type": "fabric",
+    "name_en": "Boucle upholstery fabric, grey",
+    "name_ar": "قماش بوكليه، رمادي",
+    "colour_hex": "#9f9c96",
+    "colour_family": "grey",
+    "colour_ar": "رمادي",
+    "colour_source": "from the material"
+   },
+   "metal": {
+    "material": "MAT-MET-BLK-046",
+    "type": "metal",
+    "name_en": "Black powder-coated steel",
+    "name_ar": "حديد مطلي بالبودرة أسود",
+    "colour_hex": "#5c5c5e",
+    "colour_family": "black",
+    "colour_ar": "أسود",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "black",
+   "grey"
+  ],
+  "colour_options": [
+   "black",
+   "white",
+   "grey",
+   "silver"
+  ],
+  "material_types": [
+   "paint",
+   "fabric",
+   "metal"
+  ],
+  "site_styles": {
+   "core": [
+    "monochrome",
+    "modern",
+    "futuristic",
+    "gothic"
+   ],
+   "works": [
+    "moody_modern",
+    "industrial",
+    "urban_modern",
+    "loft",
+    "modern_luxury",
+    "art_deco"
+   ]
+  }
+ },
+ {
+  "code": "STL-PXL-FUT-075",
+  "type": "stool",
+  "section": "furniture",
+  "form_family": "FUT",
+  "name_en": "Pixel step counter stool",
+  "name_ar": "كرسي بار بدرجات بكسل",
+  "styles": [
+   "modern"
+  ],
+  "rooms": [
+   "dining",
+   "home_office"
+  ],
+  "width_m": 0.4,
+  "depth_m": 0.4,
+  "height_m": 0.87,
+  "seat_height_m": 0.75,
+  "seats": 1,
+  "clearance_m": {
+   "front": 0.3,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "shell": [
+    "MAT-PNT-GWH-001",
+    "MAT-PNT-GBK-001",
+    "MAT-SLD-WHT-001"
+   ],
+   "metal": [
+    "MAT-MET-CHR-001",
+    "MAT-MET-BLK-046"
+   ],
+   "fabric": [
+    "MAT-LEA-WHT-029",
+    "MAT-BCL-GRY-001",
+    "MAT-FAB-FOG-066",
+    "MAT-LEA-BLK-029",
+    "MAT-FAB-GRY-084"
+   ]
+  },
+  "default_materials": {
+   "shell": "MAT-PNT-GWH-001",
+   "metal": "MAT-MET-CHR-001",
+   "fabric": "MAT-LEA-WHT-029"
+  },
+  "price_tier": "mid",
+  "price_sar": 1450,
+  "price_estimated": true,
+  "spec_en": "Counter stool: a stepped pixel-edged gloss seat block with a low back step and a white pad, on a polished column, foot ring and disc foot; seat 75 cm, (size to follow).",
+  "spec_ar": "كرسي بار: بلوك قعدة لامع بحروف متدرجة زي البكسل بضهر واطي ومخدة بيضا، على عمود مصقول وحلقة رجل وقاعدة قرص؛ القعدة 75 سم، (size to follow).",
+  "source": "Procedural (this library, tools/procedural/fut_b58.py, bar_stool_pixel)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/furniture/STL/STL-PXL-FUT-075/STL-PXL-FUT-075.blend",
+   "glb": "library/furniture/STL/STL-PXL-FUT-075/STL-PXL-FUT-075.glb",
+   "web_glb": "library/furniture/STL/STL-PXL-FUT-075/STL-PXL-FUT-075_web.glb",
+   "plan_svg": "library/furniture/STL/STL-PXL-FUT-075/STL-PXL-FUT-075_plan.svg",
+   "ifc": "library/furniture/STL/STL-PXL-FUT-075/STL-PXL-FUT-075.ifc",
+   "thumb": "library/furniture/STL/STL-PXL-FUT-075/STL-PXL-FUT-075_thumb.png",
+   "textures": "library/furniture/STL/STL-PXL-FUT-075/textures/"
+  },
+  "web_glb_bytes": 789992,
+  "tris_full": 2480,
+  "tris_web": 2480,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Visual review: clean futuristic aero/pixel form, reads as intended.",
+  "status": "approved",
+  "finish": {
+   "shell": {
+    "material": "MAT-PNT-GWH-001",
+    "type": "paint",
+    "name_en": "White high-gloss lacquer",
+    "name_ar": "طلاء لاكيه أبيض لامع جدًا",
+    "colour_hex": "#f0efeb",
+    "colour_family": "white",
+    "colour_ar": "أبيض",
+    "colour_source": "from the material"
+   },
+   "metal": {
+    "material": "MAT-MET-CHR-001",
+    "type": "metal",
+    "name_en": "Polished chrome",
+    "name_ar": "كروم لامع",
+    "colour_hex": "#e2e3e7",
+    "colour_family": "silver",
+    "colour_ar": "فضي / كروم",
+    "colour_source": "from the material"
+   },
+   "fabric": {
+    "material": "MAT-LEA-WHT-029",
+    "type": "leather",
+    "name_en": "Full-grain leather, white",
+    "name_ar": "جلد طبيعي فل جرين، أبيض",
+    "colour_hex": "#e7e3da",
+    "colour_family": "white",
+    "colour_ar": "أبيض",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "white",
+   "silver"
+  ],
+  "colour_options": [
+   "white",
+   "black",
+   "silver",
+   "grey"
+  ],
+  "material_types": [
+   "paint",
+   "metal",
+   "leather"
+  ],
+  "site_styles": {
+   "core": [
+    "futuristic",
+    "monochrome",
+    "modern"
+   ],
+   "works": [
+    "bauhaus",
+    "brutalist",
+    "modern_luxury",
+    "loft"
+   ]
+  }
+ },
+ {
+  "code": "STL-PXL-FUT-065",
+  "type": "stool",
+  "section": "furniture",
+  "form_family": "FUT",
+  "name_en": "Low pixel step counter stool, black",
+  "name_ar": "كرسي بار بكسل واطي، أسود",
+  "styles": [
+   "modern"
+  ],
+  "rooms": [
+   "dining",
+   "home_office"
+  ],
+  "width_m": 0.4,
+  "depth_m": 0.4,
+  "height_m": 0.77,
+  "seat_height_m": 0.65,
+  "seats": 1,
+  "clearance_m": {
+   "front": 0.3,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "shell": [
+    "MAT-PNT-GBK-001",
+    "MAT-PNT-GWH-001",
+    "MAT-SLD-WHT-001"
+   ],
+   "metal": [
+    "MAT-MET-BLK-046",
+    "MAT-MET-CHR-001"
+   ],
+   "fabric": [
+    "MAT-BCL-GRY-001",
+    "MAT-LEA-WHT-029",
+    "MAT-FAB-FOG-066",
+    "MAT-LEA-BLK-029",
+    "MAT-FAB-GRY-084"
+   ]
+  },
+  "default_materials": {
+   "shell": "MAT-PNT-GBK-001",
+   "metal": "MAT-MET-BLK-046",
+   "fabric": "MAT-BCL-GRY-001"
+  },
+  "price_tier": "mid",
+  "price_sar": 1400,
+  "price_estimated": true,
+  "spec_en": "Counter stool 65 cm: the pixel stool in black gloss, (size to follow).",
+  "spec_ar": "كرسي بار 65 سم: نفس الكرسي أسود لامع، (size to follow).",
+  "source": "Procedural (this library, tools/procedural/fut_b58.py, bar_stool_pixel)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/furniture/STL/STL-PXL-FUT-065/STL-PXL-FUT-065.blend",
+   "glb": "library/furniture/STL/STL-PXL-FUT-065/STL-PXL-FUT-065.glb",
+   "web_glb": "library/furniture/STL/STL-PXL-FUT-065/STL-PXL-FUT-065_web.glb",
+   "plan_svg": "library/furniture/STL/STL-PXL-FUT-065/STL-PXL-FUT-065_plan.svg",
+   "ifc": "library/furniture/STL/STL-PXL-FUT-065/STL-PXL-FUT-065.ifc",
+   "thumb": "library/furniture/STL/STL-PXL-FUT-065/STL-PXL-FUT-065_thumb.png",
+   "textures": "library/furniture/STL/STL-PXL-FUT-065/textures/"
+  },
+  "web_glb_bytes": 285888,
+  "tris_full": 2480,
+  "tris_web": 2480,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Visual review: clean futuristic aero/pixel form, reads as intended.",
+  "status": "approved",
+  "finish": {
+   "shell": {
+    "material": "MAT-PNT-GBK-001",
+    "type": "paint",
+    "name_en": "Black high-gloss lacquer (piano finish)",
+    "name_ar": "طلاء لاكيه أسود لامع جدًا (تشطيب بيانو)",
+    "colour_hex": "#101010",
+    "colour_family": "black",
+    "colour_ar": "أسود",
+    "colour_source": "from the material"
+   },
+   "metal": {
+    "material": "MAT-MET-BLK-046",
+    "type": "metal",
+    "name_en": "Black powder-coated steel",
+    "name_ar": "حديد مطلي بالبودرة أسود",
+    "colour_hex": "#5c5c5e",
+    "colour_family": "black",
+    "colour_ar": "أسود",
+    "colour_source": "from the material"
+   },
+   "fabric": {
+    "material": "MAT-BCL-GRY-001",
+    "type": "fabric",
+    "name_en": "Boucle upholstery fabric, grey",
+    "name_ar": "قماش بوكليه، رمادي",
+    "colour_hex": "#9f9c96",
+    "colour_family": "grey",
+    "colour_ar": "رمادي",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "black",
+   "grey"
+  ],
+  "colour_options": [
+   "black",
+   "white",
+   "silver",
+   "grey"
+  ],
+  "material_types": [
+   "paint",
+   "metal",
+   "fabric"
+  ],
+  "site_styles": {
+   "core": [
+    "monochrome",
+    "modern",
+    "futuristic",
+    "gothic"
+   ],
+   "works": [
+    "moody_modern",
+    "industrial",
+    "urban_modern",
+    "loft",
+    "modern_luxury",
+    "art_deco"
+   ]
+  }
+ },
+ {
+  "code": "BED-AEW-FUT-180",
+  "type": "bed",
+  "section": "furniture",
+  "form_family": "FUT",
+  "name_en": "Aero wing headboard bed, king",
+  "name_ar": "سرير بضهر أجنحة انسيابي، كينج",
+  "styles": [
+   "modern"
+  ],
+  "rooms": [
+   "master_bedroom"
+  ],
+  "width_m": 2.92,
+  "depth_m": 2.18,
+  "height_m": 1.05,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.6,
+   "back": 0.0,
+   "left": 0.6,
+   "right": 0.6
+  },
+  "parts": {
+   "shell": [
+    "MAT-PNT-GWH-001",
+    "MAT-PNT-GBK-001",
+    "MAT-SLD-WHT-001"
+   ],
+   "base": [
+    "MAT-MET-BLK-046",
+    "MAT-MET-CHR-001"
+   ],
+   "light": [
+    "MAT-GLS-OPL-001"
+   ],
+   "bedding": [
+    "MAT-FAB-WHT-066",
+    "MAT-FAB-FOG-066",
+    "MAT-FAB-STN-066"
+   ],
+   "cushion": [
+    "MAT-FAB-FOG-066",
+    "MAT-BCL-GRY-001",
+    "MAT-LEA-WHT-029"
+   ]
+  },
+  "default_materials": {
+   "shell": "MAT-PNT-GWH-001",
+   "base": "MAT-MET-BLK-046",
+   "light": "MAT-GLS-OPL-001",
+   "bedding": "MAT-FAB-WHT-066",
+   "cushion": "MAT-FAB-FOG-066"
+  },
+  "price_tier": "luxury",
+  "price_sar": 15900,
+  "price_estimated": true,
+  "spec_en": "Bed: a streamlined gloss surround with a headboard that sweeps out on both sides as tapering wings ending in floating bedside shelves, LED glow underneath, (size to follow).",
+  "spec_ar": "سرير: سور لامع انسيابي بضهر بيطلع على الجنبين زي أجنحة بتضيق وآخرها رفوف طايرة جنب السرير، بإضاءة LED تحت، (size to follow).",
+  "source": "Procedural (this library, tools/procedural/fut_b58.py, bed_aero_wings)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/furniture/BED/BED-AEW-FUT-180/BED-AEW-FUT-180.blend",
+   "glb": "library/furniture/BED/BED-AEW-FUT-180/BED-AEW-FUT-180.glb",
+   "web_glb": "library/furniture/BED/BED-AEW-FUT-180/BED-AEW-FUT-180_web.glb",
+   "plan_svg": "library/furniture/BED/BED-AEW-FUT-180/BED-AEW-FUT-180_plan.svg",
+   "ifc": "library/furniture/BED/BED-AEW-FUT-180/BED-AEW-FUT-180.ifc",
+   "thumb": "library/furniture/BED/BED-AEW-FUT-180/BED-AEW-FUT-180_thumb.png",
+   "textures": "library/furniture/BED/BED-AEW-FUT-180/textures/"
+  },
+  "web_glb_bytes": 442400,
+  "tris_full": 93852,
+  "tris_web": 93852,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "First build failed: an empty 'fabric' slot was declared. Also the bedside shelves sat 5 cm in front of the swept headboard wings and floated; they now tie into the wings. Rebuilt.",
+  "status": "approved",
+  "finish": {
+   "shell": {
+    "material": "MAT-PNT-GWH-001",
+    "type": "paint",
+    "name_en": "White high-gloss lacquer",
+    "name_ar": "طلاء لاكيه أبيض لامع جدًا",
+    "colour_hex": "#f0efeb",
+    "colour_family": "white",
+    "colour_ar": "أبيض",
+    "colour_source": "from the material"
+   },
+   "base": {
+    "material": "MAT-MET-BLK-046",
+    "type": "metal",
+    "name_en": "Black powder-coated steel",
+    "name_ar": "حديد مطلي بالبودرة أسود",
+    "colour_hex": "#5c5c5e",
+    "colour_family": "black",
+    "colour_ar": "أسود",
+    "colour_source": "from the material"
+   },
+   "light": {
+    "material": "MAT-GLS-OPL-001",
+    "type": "glass",
+    "name_en": "Opal (frosted white) glass",
+    "name_ar": "زجاج أوبال أبيض مصنفر",
+    "colour_hex": "#ebeae5",
+    "colour_family": "white",
+    "colour_ar": "أبيض",
+    "colour_source": "from the material"
+   },
+   "bedding": {
+    "material": "MAT-FAB-WHT-066",
+    "type": "fabric",
+    "name_en": "Cotton-linen bedding fabric, off-white",
+    "name_ar": "قماش مفارش قطن وكتان، أبيض مائل للعاجي",
+    "colour_hex": "#e5e2d6",
+    "colour_family": "cream",
+    "colour_ar": "أوف وايت / كريمي",
+    "colour_source": "from the material"
+   },
+   "cushion": {
+    "material": "MAT-FAB-FOG-066",
+    "type": "fabric",
+    "name_en": "Linen-look fabric, light fog grey",
+    "name_ar": "قماش بمظهر الكتان، رمادي فاتح ضبابي",
+    "colour_hex": "#bdbeb9",
+    "colour_family": "grey",
+    "colour_ar": "رمادي",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "white",
+   "black",
+   "cream",
+   "grey"
+  ],
+  "colour_options": [
+   "white",
+   "black",
+   "silver",
+   "cream",
+   "grey"
+  ],
+  "material_types": [
+   "paint",
+   "metal",
+   "glass",
+   "fabric"
+  ],
+  "site_styles": {
+   "core": [
+    "futuristic",
+    "monochrome",
+    "modern"
+   ],
+   "works": [
+    "urban_modern",
+    "industrial",
+    "loft",
+    "moody_modern",
+    "hotel_luxe"
+   ]
+  }
+ },
+ {
+  "code": "BED-AEW-FUT-160",
+  "type": "bed",
+  "section": "furniture",
+  "form_family": "FUT",
+  "name_en": "Aero wing bed, queen, black",
+  "name_ar": "سرير أجنحة انسيابي كوين، أسود",
+  "styles": [
+   "modern"
+  ],
+  "rooms": [
+   "master_bedroom"
+  ],
+  "width_m": 2.72,
+  "depth_m": 2.18,
+  "height_m": 1.05,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.6,
+   "back": 0.0,
+   "left": 0.6,
+   "right": 0.6
+  },
+  "parts": {
+   "shell": [
+    "MAT-PNT-GBK-001",
+    "MAT-PNT-GWH-001",
+    "MAT-SLD-WHT-001"
+   ],
+   "base": [
+    "MAT-MET-BLK-046",
+    "MAT-MET-CHR-001"
+   ],
+   "light": [
+    "MAT-GLS-OPL-001"
+   ],
+   "bedding": [
+    "MAT-FAB-WHT-066",
+    "MAT-FAB-FOG-066",
+    "MAT-FAB-STN-066"
+   ],
+   "cushion": [
+    "MAT-FAB-FOG-066",
+    "MAT-BCL-GRY-001",
+    "MAT-LEA-WHT-029"
+   ]
+  },
+  "default_materials": {
+   "shell": "MAT-PNT-GBK-001",
+   "base": "MAT-MET-BLK-046",
+   "light": "MAT-GLS-OPL-001",
+   "bedding": "MAT-FAB-WHT-066",
+   "cushion": "MAT-FAB-FOG-066"
+  },
+  "price_tier": "luxury",
+  "price_sar": 14400,
+  "price_estimated": true,
+  "spec_en": "Bed 160: the aero wing bed in black gloss, (size to follow).",
+  "spec_ar": "سرير 160: نفس السرير أسود لامع، (size to follow).",
+  "source": "Procedural (this library, tools/procedural/fut_b58.py, bed_aero_wings)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/furniture/BED/BED-AEW-FUT-160/BED-AEW-FUT-160.blend",
+   "glb": "library/furniture/BED/BED-AEW-FUT-160/BED-AEW-FUT-160.glb",
+   "web_glb": "library/furniture/BED/BED-AEW-FUT-160/BED-AEW-FUT-160_web.glb",
+   "plan_svg": "library/furniture/BED/BED-AEW-FUT-160/BED-AEW-FUT-160_plan.svg",
+   "ifc": "library/furniture/BED/BED-AEW-FUT-160/BED-AEW-FUT-160.ifc",
+   "thumb": "library/furniture/BED/BED-AEW-FUT-160/BED-AEW-FUT-160_thumb.png",
+   "textures": "library/furniture/BED/BED-AEW-FUT-160/textures/"
+  },
+  "web_glb_bytes": 444648,
+  "tris_full": 93852,
+  "tris_web": 93852,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "First build failed: an empty 'fabric' slot was declared. Also the bedside shelves sat 5 cm in front of the swept headboard wings and floated; they now tie into the wings. Rebuilt.",
+  "status": "approved",
+  "finish": {
+   "shell": {
+    "material": "MAT-PNT-GBK-001",
+    "type": "paint",
+    "name_en": "Black high-gloss lacquer (piano finish)",
+    "name_ar": "طلاء لاكيه أسود لامع جدًا (تشطيب بيانو)",
+    "colour_hex": "#101010",
+    "colour_family": "black",
+    "colour_ar": "أسود",
+    "colour_source": "from the material"
+   },
+   "base": {
+    "material": "MAT-MET-BLK-046",
+    "type": "metal",
+    "name_en": "Black powder-coated steel",
+    "name_ar": "حديد مطلي بالبودرة أسود",
+    "colour_hex": "#5c5c5e",
+    "colour_family": "black",
+    "colour_ar": "أسود",
+    "colour_source": "from the material"
+   },
+   "light": {
+    "material": "MAT-GLS-OPL-001",
+    "type": "glass",
+    "name_en": "Opal (frosted white) glass",
+    "name_ar": "زجاج أوبال أبيض مصنفر",
+    "colour_hex": "#ebeae5",
+    "colour_family": "white",
+    "colour_ar": "أبيض",
+    "colour_source": "from the material"
+   },
+   "bedding": {
+    "material": "MAT-FAB-WHT-066",
+    "type": "fabric",
+    "name_en": "Cotton-linen bedding fabric, off-white",
+    "name_ar": "قماش مفارش قطن وكتان، أبيض مائل للعاجي",
+    "colour_hex": "#e5e2d6",
+    "colour_family": "cream",
+    "colour_ar": "أوف وايت / كريمي",
+    "colour_source": "from the material"
+   },
+   "cushion": {
+    "material": "MAT-FAB-FOG-066",
+    "type": "fabric",
+    "name_en": "Linen-look fabric, light fog grey",
+    "name_ar": "قماش بمظهر الكتان، رمادي فاتح ضبابي",
+    "colour_hex": "#bdbeb9",
+    "colour_family": "grey",
+    "colour_ar": "رمادي",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "black",
+   "white",
+   "cream",
+   "grey"
+  ],
+  "colour_options": [
+   "black",
+   "white",
+   "silver",
+   "cream",
+   "grey"
+  ],
+  "material_types": [
+   "paint",
+   "metal",
+   "glass",
+   "fabric"
+  ],
+  "site_styles": {
+   "core": [
+    "monochrome",
+    "modern",
+    "futuristic",
+    "art_deco",
+    "gothic"
+   ],
+   "works": [
+    "moody_modern",
+    "urban_modern",
+    "industrial",
+    "loft",
+    "hotel_luxe"
+   ]
+  }
+ },
+ {
+  "code": "DRS-PXF-FUT-120",
+  "type": "dresser",
+  "section": "furniture",
+  "form_family": "FUT",
+  "name_en": "Pixel offset drawer dresser",
+  "name_ar": "شيفونيرة أدراج بكسل متزحزحة",
+  "styles": [
+   "modern"
+  ],
+  "rooms": [
+   "master_bedroom",
+   "living"
+  ],
+  "width_m": 1.2,
+  "depth_m": 0.507,
+  "height_m": 0.84,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.6,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "shell": [
+    "MAT-PNT-GWH-001",
+    "MAT-PNT-GBK-001",
+    "MAT-SLD-WHT-001"
+   ],
+   "door": [
+    "MAT-PNT-GWH-001",
+    "MAT-PNT-GBK-001",
+    "MAT-SLD-WHT-001"
+   ],
+   "base": [
+    "MAT-MET-BLK-046",
+    "MAT-MET-CHR-001"
+   ]
+  },
+  "default_materials": {
+   "shell": "MAT-PNT-GWH-001",
+   "door": "MAT-PNT-GWH-001",
+   "base": "MAT-MET-BLK-046"
+  },
+  "price_tier": "premium",
+  "price_sar": 5200,
+  "price_estimated": true,
+  "spec_en": "Dresser: a gloss chest whose drawer fronts are offset in stepped pixel blocks of different widths, push-open, on a recessed plinth, (size to follow).",
+  "spec_ar": "شيفونيرة: دولاب لامع وشوش أدراجه متزحزحة بلوكات بكسل بعروض مختلفة، بالضغط، على قاعدة داخلة، (size to follow).",
+  "source": "Procedural (this library, tools/procedural/fut_b58.py, dresser_pixel_front)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/furniture/DRS/DRS-PXF-FUT-120/DRS-PXF-FUT-120.blend",
+   "glb": "library/furniture/DRS/DRS-PXF-FUT-120/DRS-PXF-FUT-120.glb",
+   "web_glb": "library/furniture/DRS/DRS-PXF-FUT-120/DRS-PXF-FUT-120_web.glb",
+   "plan_svg": "library/furniture/DRS/DRS-PXF-FUT-120/DRS-PXF-FUT-120_plan.svg",
+   "ifc": "library/furniture/DRS/DRS-PXF-FUT-120/DRS-PXF-FUT-120.ifc",
+   "thumb": "library/furniture/DRS/DRS-PXF-FUT-120/DRS-PXF-FUT-120_thumb.png",
+   "textures": "library/furniture/DRS/DRS-PXF-FUT-120/textures/"
+  },
+  "web_glb_bytes": 266948,
+  "tris_full": 864,
+  "tris_web": 864,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Visual review: clean futuristic aero/pixel form, reads as intended.",
+  "status": "approved",
+  "finish": {
+   "shell": {
+    "material": "MAT-PNT-GWH-001",
+    "type": "paint",
+    "name_en": "White high-gloss lacquer",
+    "name_ar": "طلاء لاكيه أبيض لامع جدًا",
+    "colour_hex": "#f0efeb",
+    "colour_family": "white",
+    "colour_ar": "أبيض",
+    "colour_source": "from the material"
+   },
+   "door": {
+    "material": "MAT-PNT-GWH-001",
+    "type": "paint",
+    "name_en": "White high-gloss lacquer",
+    "name_ar": "طلاء لاكيه أبيض لامع جدًا",
+    "colour_hex": "#f0efeb",
+    "colour_family": "white",
+    "colour_ar": "أبيض",
+    "colour_source": "from the material"
+   },
+   "base": {
+    "material": "MAT-MET-BLK-046",
+    "type": "metal",
+    "name_en": "Black powder-coated steel",
+    "name_ar": "حديد مطلي بالبودرة أسود",
+    "colour_hex": "#5c5c5e",
+    "colour_family": "black",
+    "colour_ar": "أسود",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "white",
+   "black"
+  ],
+  "colour_options": [
+   "white",
+   "black",
+   "silver"
+  ],
+  "material_types": [
+   "paint",
+   "metal"
+  ],
+  "site_styles": {
+   "core": [
+    "futuristic",
+    "monochrome",
+    "modern"
+   ],
+   "works": [
+    "loft",
+    "urban_modern",
+    "industrial",
+    "moody_modern"
+   ]
+  }
+ },
+ {
+  "code": "DRS-PXF-FUT-160",
+  "type": "dresser",
+  "section": "furniture",
+  "form_family": "FUT",
+  "name_en": "Wide pixel drawer dresser, black and white",
+  "name_ar": "شيفونيرة بكسل عريضة، أسود وأبيض",
+  "styles": [
+   "modern"
+  ],
+  "rooms": [
+   "master_bedroom"
+  ],
+  "width_m": 1.6,
+  "depth_m": 0.507,
+  "height_m": 0.84,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.6,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "shell": [
+    "MAT-PNT-GBK-001",
+    "MAT-PNT-GWH-001",
+    "MAT-SLD-WHT-001"
+   ],
+   "door": [
+    "MAT-PNT-GWH-001",
+    "MAT-PNT-GBK-001",
+    "MAT-SLD-WHT-001"
+   ],
+   "base": [
+    "MAT-MET-BLK-046",
+    "MAT-MET-CHR-001"
+   ]
+  },
+  "default_materials": {
+   "shell": "MAT-PNT-GBK-001",
+   "door": "MAT-PNT-GWH-001",
+   "base": "MAT-MET-BLK-046"
+  },
+  "price_tier": "premium",
+  "price_sar": 6400,
+  "price_estimated": true,
+  "spec_en": "Dresser 160 cm: the pixel drawer chest with black carcass and white fronts, (size to follow).",
+  "spec_ar": "شيفونيرة 160 سم: نفس الدولاب بجسم أسود ووشوش بيضا، (size to follow).",
+  "source": "Procedural (this library, tools/procedural/fut_b58.py, dresser_pixel_front)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/furniture/DRS/DRS-PXF-FUT-160/DRS-PXF-FUT-160.blend",
+   "glb": "library/furniture/DRS/DRS-PXF-FUT-160/DRS-PXF-FUT-160.glb",
+   "web_glb": "library/furniture/DRS/DRS-PXF-FUT-160/DRS-PXF-FUT-160_web.glb",
+   "plan_svg": "library/furniture/DRS/DRS-PXF-FUT-160/DRS-PXF-FUT-160_plan.svg",
+   "ifc": "library/furniture/DRS/DRS-PXF-FUT-160/DRS-PXF-FUT-160.ifc",
+   "thumb": "library/furniture/DRS/DRS-PXF-FUT-160/DRS-PXF-FUT-160_thumb.png",
+   "textures": "library/furniture/DRS/DRS-PXF-FUT-160/textures/"
+  },
+  "web_glb_bytes": 322548,
+  "tris_full": 864,
+  "tris_web": 864,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Visual review: clean futuristic aero/pixel form, reads as intended.",
+  "status": "approved",
+  "finish": {
+   "shell": {
+    "material": "MAT-PNT-GBK-001",
+    "type": "paint",
+    "name_en": "Black high-gloss lacquer (piano finish)",
+    "name_ar": "طلاء لاكيه أسود لامع جدًا (تشطيب بيانو)",
+    "colour_hex": "#101010",
+    "colour_family": "black",
+    "colour_ar": "أسود",
+    "colour_source": "from the material"
+   },
+   "door": {
+    "material": "MAT-PNT-GWH-001",
+    "type": "paint",
+    "name_en": "White high-gloss lacquer",
+    "name_ar": "طلاء لاكيه أبيض لامع جدًا",
+    "colour_hex": "#f0efeb",
+    "colour_family": "white",
+    "colour_ar": "أبيض",
+    "colour_source": "from the material"
+   },
+   "base": {
+    "material": "MAT-MET-BLK-046",
+    "type": "metal",
+    "name_en": "Black powder-coated steel",
+    "name_ar": "حديد مطلي بالبودرة أسود",
+    "colour_hex": "#5c5c5e",
+    "colour_family": "black",
+    "colour_ar": "أسود",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "black",
+   "white"
+  ],
+  "colour_options": [
+   "black",
+   "white",
+   "silver"
+  ],
+  "material_types": [
+   "paint",
+   "metal"
+  ],
+  "site_styles": {
+   "core": [
+    "monochrome",
+    "futuristic",
+    "modern",
+    "gothic"
+   ],
+   "works": [
+    "moody_modern",
+    "loft",
+    "urban_modern",
+    "industrial",
+    "art_deco"
+   ]
+  }
+ },
+ {
+  "code": "PND-AEP-FUT-080",
+  "type": "pendant",
+  "section": "lighting",
+  "form_family": "FUT",
+  "name_en": "Streamline pod linear pendant",
+  "name_ar": "نجفة طولية جراب انسيابي",
+  "styles": [
+   "modern"
+  ],
+  "rooms": [
+   "dining",
+   "home_office",
+   "majlis",
+   "entrance",
+   "master_bedroom"
+  ],
+  "width_m": 0.8,
+  "depth_m": 0.12,
+  "height_m": 0.98,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.0,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "shell": [
+    "MAT-PNT-GWH-001",
+    "MAT-PNT-GBK-001",
+    "MAT-SLD-WHT-001"
+   ],
+   "glass": [
+    "MAT-GLS-OPL-001"
+   ],
+   "metal": [
+    "MAT-MET-CHR-001",
+    "MAT-MET-BLK-046"
+   ]
+  },
+  "default_materials": {
+   "shell": "MAT-PNT-GWH-001",
+   "glass": "MAT-GLS-OPL-001",
+   "metal": "MAT-MET-CHR-001"
+  },
+  "price_tier": "premium",
+  "price_sar": 2900,
+  "price_estimated": true,
+  "spec_en": "Pendant: a long streamlined gloss pod with an opal LED strip along its underside, hung level on two cables, for a dining table, (size to follow).",
+  "spec_ar": "نجفة: جراب لامع انسيابي طويل بشريط LED أوبال تحته، متعلق مستوي بكابلين، لترابيزة سفرة، (size to follow).",
+  "source": "Procedural (this library, tools/procedural/fut_b58.py, pendant_aero_pod)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/lighting/PND/PND-AEP-FUT-080/PND-AEP-FUT-080.blend",
+   "glb": "library/lighting/PND/PND-AEP-FUT-080/PND-AEP-FUT-080.glb",
+   "web_glb": "library/lighting/PND/PND-AEP-FUT-080/PND-AEP-FUT-080_web.glb",
+   "plan_svg": "library/lighting/PND/PND-AEP-FUT-080/PND-AEP-FUT-080_plan.svg",
+   "ifc": "library/lighting/PND/PND-AEP-FUT-080/PND-AEP-FUT-080.ifc",
+   "thumb": "library/lighting/PND/PND-AEP-FUT-080/PND-AEP-FUT-080_thumb.png",
+   "textures": "library/lighting/PND/PND-AEP-FUT-080/textures/"
+  },
+  "web_glb_bytes": 168012,
+  "tris_full": 876,
+  "tris_web": 876,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Visual review: clean futuristic aero/pixel form, reads as intended.",
+  "status": "approved",
+  "finish": {
+   "shell": {
+    "material": "MAT-PNT-GWH-001",
+    "type": "paint",
+    "name_en": "White high-gloss lacquer",
+    "name_ar": "طلاء لاكيه أبيض لامع جدًا",
+    "colour_hex": "#f0efeb",
+    "colour_family": "white",
+    "colour_ar": "أبيض",
+    "colour_source": "from the material"
+   },
+   "glass": {
+    "material": "MAT-GLS-OPL-001",
+    "type": "glass",
+    "name_en": "Opal (frosted white) glass",
+    "name_ar": "زجاج أوبال أبيض مصنفر",
+    "colour_hex": "#ebeae5",
+    "colour_family": "white",
+    "colour_ar": "أبيض",
+    "colour_source": "from the material"
+   },
+   "metal": {
+    "material": "MAT-MET-CHR-001",
+    "type": "metal",
+    "name_en": "Polished chrome",
+    "name_ar": "كروم لامع",
+    "colour_hex": "#e2e3e7",
+    "colour_family": "silver",
+    "colour_ar": "فضي / كروم",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "white",
+   "silver"
+  ],
+  "colour_options": [
+   "white",
+   "black",
+   "silver"
+  ],
+  "material_types": [
+   "paint",
+   "glass",
+   "metal"
+  ],
+  "site_styles": {
+   "core": [
+    "futuristic",
+    "monochrome",
+    "modern"
+   ],
+   "works": []
+  }
+ },
+ {
+  "code": "PND-AEP-FUT-120",
+  "type": "pendant",
+  "section": "lighting",
+  "form_family": "FUT",
+  "name_en": "Long streamline pod pendant, black",
+  "name_ar": "نجفة جراب انسيابي طويلة، أسود",
+  "styles": [
+   "modern"
+  ],
+  "rooms": [
+   "dining",
+   "majlis",
+   "living",
+   "entrance",
+   "master_bedroom",
+   "home_office"
+  ],
+  "width_m": 1.2,
+  "depth_m": 0.12,
+  "height_m": 0.98,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.0,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "shell": [
+    "MAT-PNT-GBK-001",
+    "MAT-PNT-GWH-001",
+    "MAT-SLD-WHT-001"
+   ],
+   "glass": [
+    "MAT-GLS-OPL-001"
+   ],
+   "metal": [
+    "MAT-MET-BLK-046",
+    "MAT-MET-CHR-001"
+   ]
+  },
+  "default_materials": {
+   "shell": "MAT-PNT-GBK-001",
+   "glass": "MAT-GLS-OPL-001",
+   "metal": "MAT-MET-BLK-046"
+  },
+  "price_tier": "premium",
+  "price_sar": 3600,
+  "price_estimated": true,
+  "spec_en": "Pendant 120 cm: the streamline pod in black gloss, (size to follow).",
+  "spec_ar": "نجفة 120 سم: نفس الجراب أسود لامع، (size to follow).",
+  "source": "Procedural (this library, tools/procedural/fut_b58.py, pendant_aero_pod)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/lighting/PND/PND-AEP-FUT-120/PND-AEP-FUT-120.blend",
+   "glb": "library/lighting/PND/PND-AEP-FUT-120/PND-AEP-FUT-120.glb",
+   "web_glb": "library/lighting/PND/PND-AEP-FUT-120/PND-AEP-FUT-120_web.glb",
+   "plan_svg": "library/lighting/PND/PND-AEP-FUT-120/PND-AEP-FUT-120_plan.svg",
+   "ifc": "library/lighting/PND/PND-AEP-FUT-120/PND-AEP-FUT-120.ifc",
+   "thumb": "library/lighting/PND/PND-AEP-FUT-120/PND-AEP-FUT-120_thumb.png",
+   "textures": "library/lighting/PND/PND-AEP-FUT-120/textures/"
+  },
+  "web_glb_bytes": 280376,
+  "tris_full": 868,
+  "tris_web": 868,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Visual review: clean futuristic aero/pixel form, reads as intended.",
+  "status": "approved",
+  "finish": {
+   "shell": {
+    "material": "MAT-PNT-GBK-001",
+    "type": "paint",
+    "name_en": "Black high-gloss lacquer (piano finish)",
+    "name_ar": "طلاء لاكيه أسود لامع جدًا (تشطيب بيانو)",
+    "colour_hex": "#101010",
+    "colour_family": "black",
+    "colour_ar": "أسود",
+    "colour_source": "from the material"
+   },
+   "glass": {
+    "material": "MAT-GLS-OPL-001",
+    "type": "glass",
+    "name_en": "Opal (frosted white) glass",
+    "name_ar": "زجاج أوبال أبيض مصنفر",
+    "colour_hex": "#ebeae5",
+    "colour_family": "white",
+    "colour_ar": "أبيض",
+    "colour_source": "from the material"
+   },
+   "metal": {
+    "material": "MAT-MET-BLK-046",
+    "type": "metal",
+    "name_en": "Black powder-coated steel",
+    "name_ar": "حديد مطلي بالبودرة أسود",
+    "colour_hex": "#5c5c5e",
+    "colour_family": "black",
+    "colour_ar": "أسود",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "black",
+   "white"
+  ],
+  "colour_options": [
+   "black",
+   "white",
+   "silver"
+  ],
+  "material_types": [
+   "paint",
+   "glass",
+   "metal"
+  ],
+  "site_styles": {
+   "core": [
+    "monochrome",
+    "modern",
+    "futuristic",
+    "art_deco",
+    "gothic"
+   ],
+   "works": [
+    "moody_modern",
+    "loft",
+    "urban_modern",
+    "industrial",
+    "hotel_luxe"
+   ]
+  }
+ },
+ {
+  "code": "PND-PXC-FUT-030",
+  "type": "pendant",
+  "section": "lighting",
+  "form_family": "FUT",
+  "name_en": "Pixel corner opal cube pendant",
+  "name_ar": "نجفة مكعب أوبال بأركان بكسل",
+  "styles": [
+   "modern"
+  ],
+  "rooms": [
+   "master_bedroom",
+   "children_bedroom",
+   "entrance",
+   "majlis",
+   "dining",
+   "home_office"
+  ],
+  "width_m": 0.3,
+  "depth_m": 0.3,
+  "height_m": 1.2,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.0,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "glass": [
+    "MAT-GLS-OPL-001"
+   ],
+   "metal": [
+    "MAT-MET-CHR-001",
+    "MAT-MET-BLK-046"
+   ]
+  },
+  "default_materials": {
+   "glass": "MAT-GLS-OPL-001",
+   "metal": "MAT-MET-CHR-001"
+  },
+  "price_tier": "mid",
+  "price_sar": 1200,
+  "price_estimated": true,
+  "spec_en": "Pendant: an opal glass cube with stepped pixel corners, on one cable, (size to follow).",
+  "spec_ar": "نجفة: مكعب زجاج أوبال بأركان متدرجة زي البكسل، بكابل واحد، (size to follow).",
+  "source": "Procedural (this library, tools/procedural/fut_b58.py, pendant_pixel_cube)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/lighting/PND/PND-PXC-FUT-030/PND-PXC-FUT-030.blend",
+   "glb": "library/lighting/PND/PND-PXC-FUT-030/PND-PXC-FUT-030.glb",
+   "web_glb": "library/lighting/PND/PND-PXC-FUT-030/PND-PXC-FUT-030_web.glb",
+   "plan_svg": "library/lighting/PND/PND-PXC-FUT-030/PND-PXC-FUT-030_plan.svg",
+   "ifc": "library/lighting/PND/PND-PXC-FUT-030/PND-PXC-FUT-030.ifc",
+   "thumb": "library/lighting/PND/PND-PXC-FUT-030/PND-PXC-FUT-030_thumb.png",
+   "textures": "library/lighting/PND/PND-PXC-FUT-030/textures/"
+  },
+  "web_glb_bytes": 98724,
+  "tris_full": 720,
+  "tris_web": 720,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Visual review: clean futuristic aero/pixel form, reads as intended.",
+  "status": "approved",
+  "finish": {
+   "glass": {
+    "material": "MAT-GLS-OPL-001",
+    "type": "glass",
+    "name_en": "Opal (frosted white) glass",
+    "name_ar": "زجاج أوبال أبيض مصنفر",
+    "colour_hex": "#ebeae5",
+    "colour_family": "white",
+    "colour_ar": "أبيض",
+    "colour_source": "from the material"
+   },
+   "metal": {
+    "material": "MAT-MET-CHR-001",
+    "type": "metal",
+    "name_en": "Polished chrome",
+    "name_ar": "كروم لامع",
+    "colour_hex": "#e2e3e7",
+    "colour_family": "silver",
+    "colour_ar": "فضي / كروم",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "white",
+   "silver"
+  ],
+  "colour_options": [
+   "white",
+   "silver",
+   "black"
+  ],
+  "material_types": [
+   "glass",
+   "metal"
+  ],
+  "site_styles": {
+   "core": [
+    "futuristic",
+    "monochrome",
+    "modern"
+   ],
+   "works": []
+  }
+ },
+ {
+  "code": "FLP-AEB-FUT-160",
+  "type": "floor_lamp",
+  "section": "lighting",
+  "form_family": "FUT",
+  "name_en": "Aero blade LED floor lamp",
+  "name_ar": "لمبة أرضية شفرة انسيابية LED",
+  "styles": [
+   "modern"
+  ],
+  "rooms": [
+   "living",
+   "master_bedroom",
+   "home_office",
+   "majlis"
+  ],
+  "width_m": 0.36,
+  "depth_m": 0.26,
+  "height_m": 1.6,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.1,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "shell": [
+    "MAT-PNT-GWH-001",
+    "MAT-PNT-GBK-001",
+    "MAT-SLD-WHT-001"
+   ],
+   "glass": [
+    "MAT-GLS-OPL-001"
+   ],
+   "metal": [
+    "MAT-MET-CHR-001",
+    "MAT-MET-BLK-046"
+   ]
+  },
+  "default_materials": {
+   "shell": "MAT-PNT-GWH-001",
+   "glass": "MAT-GLS-OPL-001",
+   "metal": "MAT-MET-CHR-001"
+  },
+  "price_tier": "mid",
+  "price_sar": 2100,
+  "price_estimated": true,
+  "spec_en": "Floor lamp: a tall streamlined gloss blade, teardrop in section, with an opal LED strip down its trailing edge, on a teardrop base, (size to follow).",
+  "spec_ar": "لمبة أرضية: شفرة لامعة انسيابية عالية مقطعها قطرة بشريط LED أوبال على حرفها الورّاني، على قاعدة قطرة، (size to follow).",
+  "source": "Procedural (this library, tools/procedural/fut_b58.py, floor_lamp_aero_blade)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/lighting/FLP/FLP-AEB-FUT-160/FLP-AEB-FUT-160.blend",
+   "glb": "library/lighting/FLP/FLP-AEB-FUT-160/FLP-AEB-FUT-160.glb",
+   "web_glb": "library/lighting/FLP/FLP-AEB-FUT-160/FLP-AEB-FUT-160_web.glb",
+   "plan_svg": "library/lighting/FLP/FLP-AEB-FUT-160/FLP-AEB-FUT-160_plan.svg",
+   "ifc": "library/lighting/FLP/FLP-AEB-FUT-160/FLP-AEB-FUT-160.ifc",
+   "thumb": "library/lighting/FLP/FLP-AEB-FUT-160/FLP-AEB-FUT-160_thumb.png",
+   "textures": "library/lighting/FLP/FLP-AEB-FUT-160/textures/"
+  },
+  "web_glb_bytes": 173768,
+  "tris_full": 1024,
+  "tris_web": 1024,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Visual review: clean futuristic aero/pixel form, reads as intended.",
+  "status": "approved",
+  "finish": {
+   "shell": {
+    "material": "MAT-PNT-GWH-001",
+    "type": "paint",
+    "name_en": "White high-gloss lacquer",
+    "name_ar": "طلاء لاكيه أبيض لامع جدًا",
+    "colour_hex": "#f0efeb",
+    "colour_family": "white",
+    "colour_ar": "أبيض",
+    "colour_source": "from the material"
+   },
+   "glass": {
+    "material": "MAT-GLS-OPL-001",
+    "type": "glass",
+    "name_en": "Opal (frosted white) glass",
+    "name_ar": "زجاج أوبال أبيض مصنفر",
+    "colour_hex": "#ebeae5",
+    "colour_family": "white",
+    "colour_ar": "أبيض",
+    "colour_source": "from the material"
+   },
+   "metal": {
+    "material": "MAT-MET-CHR-001",
+    "type": "metal",
+    "name_en": "Polished chrome",
+    "name_ar": "كروم لامع",
+    "colour_hex": "#e2e3e7",
+    "colour_family": "silver",
+    "colour_ar": "فضي / كروم",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "white",
+   "silver"
+  ],
+  "colour_options": [
+   "white",
+   "black",
+   "silver"
+  ],
+  "material_types": [
+   "paint",
+   "glass",
+   "metal"
+  ],
+  "site_styles": {
+   "core": [
+    "futuristic",
+    "monochrome",
+    "modern"
+   ],
+   "works": []
+  }
+ },
+ {
+  "code": "FLP-AEB-FUT-180",
+  "type": "floor_lamp",
+  "section": "lighting",
+  "form_family": "FUT",
+  "name_en": "Tall aero blade floor lamp, black",
+  "name_ar": "لمبة أرضية شفرة عالية، أسود",
+  "styles": [
+   "modern"
+  ],
+  "rooms": [
+   "living",
+   "entrance",
+   "majlis",
+   "master_bedroom",
+   "home_office"
+  ],
+  "width_m": 0.36,
+  "depth_m": 0.26,
+  "height_m": 1.8,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.1,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "shell": [
+    "MAT-PNT-GBK-001",
+    "MAT-PNT-GWH-001",
+    "MAT-SLD-WHT-001"
+   ],
+   "glass": [
+    "MAT-GLS-OPL-001"
+   ],
+   "metal": [
+    "MAT-MET-BLK-046",
+    "MAT-MET-CHR-001"
+   ]
+  },
+  "default_materials": {
+   "shell": "MAT-PNT-GBK-001",
+   "glass": "MAT-GLS-OPL-001",
+   "metal": "MAT-MET-BLK-046"
+  },
+  "price_tier": "mid",
+  "price_sar": 2300,
+  "price_estimated": true,
+  "spec_en": "Floor lamp 180 cm: the aero blade in black gloss, (size to follow).",
+  "spec_ar": "لمبة أرضية 180 سم: نفس الشفرة أسود لامع، (size to follow).",
+  "source": "Procedural (this library, tools/procedural/fut_b58.py, floor_lamp_aero_blade)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/lighting/FLP/FLP-AEB-FUT-180/FLP-AEB-FUT-180.blend",
+   "glb": "library/lighting/FLP/FLP-AEB-FUT-180/FLP-AEB-FUT-180.glb",
+   "web_glb": "library/lighting/FLP/FLP-AEB-FUT-180/FLP-AEB-FUT-180_web.glb",
+   "plan_svg": "library/lighting/FLP/FLP-AEB-FUT-180/FLP-AEB-FUT-180_plan.svg",
+   "ifc": "library/lighting/FLP/FLP-AEB-FUT-180/FLP-AEB-FUT-180.ifc",
+   "thumb": "library/lighting/FLP/FLP-AEB-FUT-180/FLP-AEB-FUT-180_thumb.png",
+   "textures": "library/lighting/FLP/FLP-AEB-FUT-180/textures/"
+  },
+  "web_glb_bytes": 286264,
+  "tris_full": 1024,
+  "tris_web": 1024,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Visual review: clean futuristic aero/pixel form, reads as intended.",
+  "status": "approved",
+  "finish": {
+   "shell": {
+    "material": "MAT-PNT-GBK-001",
+    "type": "paint",
+    "name_en": "Black high-gloss lacquer (piano finish)",
+    "name_ar": "طلاء لاكيه أسود لامع جدًا (تشطيب بيانو)",
+    "colour_hex": "#101010",
+    "colour_family": "black",
+    "colour_ar": "أسود",
+    "colour_source": "from the material"
+   },
+   "glass": {
+    "material": "MAT-GLS-OPL-001",
+    "type": "glass",
+    "name_en": "Opal (frosted white) glass",
+    "name_ar": "زجاج أوبال أبيض مصنفر",
+    "colour_hex": "#ebeae5",
+    "colour_family": "white",
+    "colour_ar": "أبيض",
+    "colour_source": "from the material"
+   },
+   "metal": {
+    "material": "MAT-MET-BLK-046",
+    "type": "metal",
+    "name_en": "Black powder-coated steel",
+    "name_ar": "حديد مطلي بالبودرة أسود",
+    "colour_hex": "#5c5c5e",
+    "colour_family": "black",
+    "colour_ar": "أسود",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "black",
+   "white"
+  ],
+  "colour_options": [
+   "black",
+   "white",
+   "silver"
+  ],
+  "material_types": [
+   "paint",
+   "glass",
+   "metal"
+  ],
+  "site_styles": {
+   "core": [
+    "monochrome",
+    "modern",
+    "futuristic",
+    "art_deco",
+    "gothic"
+   ],
+   "works": [
+    "moody_modern",
+    "loft",
+    "urban_modern",
+    "industrial"
+   ]
+  }
+ },
+ {
+  "code": "TLP-PXT-FUT-044",
+  "type": "table_lamp",
+  "section": "lighting",
+  "form_family": "FUT",
+  "name_en": "Pixel tower opal table lamp",
+  "name_ar": "أباجورة برج بكسل أوبال",
+  "styles": [
+   "modern"
+  ],
+  "rooms": [
+   "master_bedroom",
+   "living",
+   "children_bedroom",
+   "majlis",
+   "entrance",
+   "home_office"
+  ],
+  "width_m": 0.2,
+  "depth_m": 0.2,
+  "height_m": 0.438,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.1,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "glass": [
+    "MAT-GLS-OPL-001"
+   ],
+   "metal": [
+    "MAT-MET-CHR-001",
+    "MAT-MET-BLK-046"
+   ]
+  },
+  "default_materials": {
+   "glass": "MAT-GLS-OPL-001",
+   "metal": "MAT-MET-CHR-001"
+  },
+  "price_tier": "mid",
+  "price_sar": 790,
+  "price_estimated": true,
+  "spec_en": "Table lamp: a tower of stacked opal glass blocks stepping in and out like pixels, on a polished square base, (size to follow).",
+  "spec_ar": "أباجورة: برج من بلوكات زجاج أوبال فوق بعض بتدخل وتطلع زي البكسل، على قاعدة مربعة مصقولة، (size to follow).",
+  "source": "Procedural (this library, tools/procedural/fut_b58.py, table_lamp_pixel_tower)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/lighting/TLP/TLP-PXT-FUT-044/TLP-PXT-FUT-044.blend",
+   "glb": "library/lighting/TLP/TLP-PXT-FUT-044/TLP-PXT-FUT-044.glb",
+   "web_glb": "library/lighting/TLP/TLP-PXT-FUT-044/TLP-PXT-FUT-044_web.glb",
+   "plan_svg": "library/lighting/TLP/TLP-PXT-FUT-044/TLP-PXT-FUT-044_plan.svg",
+   "ifc": "library/lighting/TLP/TLP-PXT-FUT-044/TLP-PXT-FUT-044.ifc",
+   "thumb": "library/lighting/TLP/TLP-PXT-FUT-044/TLP-PXT-FUT-044_thumb.png",
+   "textures": "library/lighting/TLP/TLP-PXT-FUT-044/textures/"
+  },
+  "web_glb_bytes": 87124,
+  "tris_full": 224,
+  "tris_web": 224,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Visual review: clean futuristic aero/pixel form, reads as intended.",
+  "status": "approved",
+  "finish": {
+   "glass": {
+    "material": "MAT-GLS-OPL-001",
+    "type": "glass",
+    "name_en": "Opal (frosted white) glass",
+    "name_ar": "زجاج أوبال أبيض مصنفر",
+    "colour_hex": "#ebeae5",
+    "colour_family": "white",
+    "colour_ar": "أبيض",
+    "colour_source": "from the material"
+   },
+   "metal": {
+    "material": "MAT-MET-CHR-001",
+    "type": "metal",
+    "name_en": "Polished chrome",
+    "name_ar": "كروم لامع",
+    "colour_hex": "#e2e3e7",
+    "colour_family": "silver",
+    "colour_ar": "فضي / كروم",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "white",
+   "silver"
+  ],
+  "colour_options": [
+   "white",
+   "silver",
+   "black"
+  ],
+  "material_types": [
+   "glass",
+   "metal"
+  ],
+  "site_styles": {
+   "core": [
+    "futuristic",
+    "monochrome",
+    "modern"
+   ],
+   "works": []
+  }
+ },
+ {
+  "code": "WSC-AER-FUT-036",
+  "type": "wall_light",
+  "section": "lighting",
+  "form_family": "FUT",
+  "name_en": "Streamline pod wall light, up and down",
+  "name_ar": "أبليك جراب انسيابي فوق وتحت",
+  "styles": [
+   "modern"
+  ],
+  "rooms": [
+   "bathroom",
+   "master_bedroom",
+   "entrance",
+   "living",
+   "majlis",
+   "dining",
+   "home_office"
+  ],
+  "width_m": 0.36,
+  "depth_m": 0.07,
+  "height_m": 0.088,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.1,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "shell": [
+    "MAT-PNT-GWH-001",
+    "MAT-PNT-GBK-001",
+    "MAT-SLD-WHT-001"
+   ],
+   "glass": [
+    "MAT-GLS-OPL-001"
+   ]
+  },
+  "default_materials": {
+   "shell": "MAT-PNT-GWH-001",
+   "glass": "MAT-GLS-OPL-001"
+  },
+  "price_tier": "mid",
+  "price_sar": 820,
+  "price_estimated": true,
+  "spec_en": "Wall light: a horizontal streamlined gloss pod with up and down opal LED faces, (size to follow).",
+  "spec_ar": "أبليك: جراب لامع انسيابي أفقي بوشوش LED أوبال فوق وتحت، (size to follow).",
+  "source": "Procedural (this library, tools/procedural/fut_b58.py, wall_light_aero)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/lighting/WSC/WSC-AER-FUT-036/WSC-AER-FUT-036.blend",
+   "glb": "library/lighting/WSC/WSC-AER-FUT-036/WSC-AER-FUT-036.glb",
+   "web_glb": "library/lighting/WSC/WSC-AER-FUT-036/WSC-AER-FUT-036_web.glb",
+   "plan_svg": "library/lighting/WSC/WSC-AER-FUT-036/WSC-AER-FUT-036_plan.svg",
+   "ifc": "library/lighting/WSC/WSC-AER-FUT-036/WSC-AER-FUT-036.ifc",
+   "thumb": "library/lighting/WSC/WSC-AER-FUT-036/WSC-AER-FUT-036_thumb.png",
+   "textures": "library/lighting/WSC/WSC-AER-FUT-036/textures/"
+  },
+  "web_glb_bytes": 111044,
+  "tris_full": 964,
+  "tris_web": 964,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Horizontal aero wall light, shown at mounting height zero (wall-light convention). Approved.",
+  "status": "approved",
+  "finish": {
+   "shell": {
+    "material": "MAT-PNT-GWH-001",
+    "type": "paint",
+    "name_en": "White high-gloss lacquer",
+    "name_ar": "طلاء لاكيه أبيض لامع جدًا",
+    "colour_hex": "#f0efeb",
+    "colour_family": "white",
+    "colour_ar": "أبيض",
+    "colour_source": "from the material"
+   },
+   "glass": {
+    "material": "MAT-GLS-OPL-001",
+    "type": "glass",
+    "name_en": "Opal (frosted white) glass",
+    "name_ar": "زجاج أوبال أبيض مصنفر",
+    "colour_hex": "#ebeae5",
+    "colour_family": "white",
+    "colour_ar": "أبيض",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "white"
+  ],
+  "colour_options": [
+   "white",
+   "black"
+  ],
+  "material_types": [
+   "paint",
+   "glass"
+  ],
+  "site_styles": {
+   "core": [
+    "futuristic",
+    "monochrome",
+    "modern"
+   ],
+   "works": []
+  }
+ },
+ {
+  "code": "WSC-AER-FUT-060",
+  "type": "wall_light",
+  "section": "lighting",
+  "form_family": "FUT",
+  "name_en": "Long streamline pod wall light, black",
+  "name_ar": "أبليك جراب انسيابي طويل، أسود",
+  "styles": [
+   "modern"
+  ],
+  "rooms": [
+   "bathroom",
+   "living",
+   "dining",
+   "majlis",
+   "entrance",
+   "master_bedroom",
+   "home_office"
+  ],
+  "width_m": 0.6,
+  "depth_m": 0.07,
+  "height_m": 0.088,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.1,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "shell": [
+    "MAT-PNT-GBK-001",
+    "MAT-PNT-GWH-001",
+    "MAT-SLD-WHT-001"
+   ],
+   "glass": [
+    "MAT-GLS-OPL-001"
+   ]
+  },
+  "default_materials": {
+   "shell": "MAT-PNT-GBK-001",
+   "glass": "MAT-GLS-OPL-001"
+  },
+  "price_tier": "mid",
+  "price_sar": 990,
+  "price_estimated": true,
+  "spec_en": "Wall light 60 cm: the streamline pod in black gloss, (size to follow).",
+  "spec_ar": "أبليك 60 سم: نفس الجراب أسود لامع، (size to follow).",
+  "source": "Procedural (this library, tools/procedural/fut_b58.py, wall_light_aero)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/lighting/WSC/WSC-AER-FUT-060/WSC-AER-FUT-060.blend",
+   "glb": "library/lighting/WSC/WSC-AER-FUT-060/WSC-AER-FUT-060.glb",
+   "web_glb": "library/lighting/WSC/WSC-AER-FUT-060/WSC-AER-FUT-060_web.glb",
+   "plan_svg": "library/lighting/WSC/WSC-AER-FUT-060/WSC-AER-FUT-060_plan.svg",
+   "ifc": "library/lighting/WSC/WSC-AER-FUT-060/WSC-AER-FUT-060.ifc",
+   "thumb": "library/lighting/WSC/WSC-AER-FUT-060/WSC-AER-FUT-060_thumb.png",
+   "textures": "library/lighting/WSC/WSC-AER-FUT-060/textures/"
+  },
+  "web_glb_bytes": 111824,
+  "tris_full": 964,
+  "tris_web": 964,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Horizontal aero wall light, shown at mounting height zero (wall-light convention). Approved.",
+  "status": "approved",
+  "finish": {
+   "shell": {
+    "material": "MAT-PNT-GBK-001",
+    "type": "paint",
+    "name_en": "Black high-gloss lacquer (piano finish)",
+    "name_ar": "طلاء لاكيه أسود لامع جدًا (تشطيب بيانو)",
+    "colour_hex": "#101010",
+    "colour_family": "black",
+    "colour_ar": "أسود",
+    "colour_source": "from the material"
+   },
+   "glass": {
+    "material": "MAT-GLS-OPL-001",
+    "type": "glass",
+    "name_en": "Opal (frosted white) glass",
+    "name_ar": "زجاج أوبال أبيض مصنفر",
+    "colour_hex": "#ebeae5",
+    "colour_family": "white",
+    "colour_ar": "أبيض",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "black",
+   "white"
+  ],
+  "colour_options": [
+   "black",
+   "white"
+  ],
+  "material_types": [
+   "paint",
+   "glass"
+  ],
+  "site_styles": {
+   "core": [
+    "monochrome",
+    "art_deco",
+    "futuristic",
+    "modern"
+   ],
+   "works": [
+    "gothic"
+   ]
+  }
+ },
+ {
+  "code": "TUB-AER-FUT-175",
+  "type": "bath",
+  "section": "sanitary",
+  "form_family": "FUT",
+  "name_en": "Streamline freestanding bathtub",
+  "name_ar": "بانيو مستقل انسيابي",
+  "styles": [
+   "modern"
+  ],
+  "rooms": [
+   "bathroom"
+  ],
+  "width_m": 1.75,
+  "depth_m": 0.8,
+  "height_m": 0.6,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.8,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "ceramic": [
+    "MAT-CER-WHT-001",
+    "MAT-PNT-GBK-001",
+    "MAT-SLD-WHT-001"
+   ],
+   "base": [
+    "MAT-MET-BLK-046",
+    "MAT-MET-CHR-001"
+   ]
+  },
+  "default_materials": {
+   "ceramic": "MAT-CER-WHT-001",
+   "base": "MAT-MET-BLK-046"
+  },
+  "price_tier": "luxury",
+  "price_sar": 12900,
+  "price_estimated": true,
+  "spec_en": "Freestanding bathtub: a streamlined gloss shell, round at the backrest end and tapering at the tap end, on a recessed plinth, (size to follow).",
+  "spec_ar": "بانيو مستقل: قشرة لامعة انسيابية مدورة عند ناحية الضهر وبتضيق ناحية الحنفية، على قاعدة داخلة، (size to follow).",
+  "source": "Procedural (this library, tools/procedural/fut_b58.py, bathtub_aero)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/sanitary/TUB/TUB-AER-FUT-175/TUB-AER-FUT-175.blend",
+   "glb": "library/sanitary/TUB/TUB-AER-FUT-175/TUB-AER-FUT-175.glb",
+   "web_glb": "library/sanitary/TUB/TUB-AER-FUT-175/TUB-AER-FUT-175_web.glb",
+   "plan_svg": "library/sanitary/TUB/TUB-AER-FUT-175/TUB-AER-FUT-175_plan.svg",
+   "ifc": "library/sanitary/TUB/TUB-AER-FUT-175/TUB-AER-FUT-175.ifc",
+   "thumb": "library/sanitary/TUB/TUB-AER-FUT-175/TUB-AER-FUT-175_thumb.png",
+   "textures": "library/sanitary/TUB/TUB-AER-FUT-175/textures/"
+  },
+  "web_glb_bytes": 305184,
+  "tris_full": 1544,
+  "tris_web": 1544,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Passed first time; rebuilt with the same 40 mm inner bevel as TUB-AER-FUT-165 so both sizes share one geometry.",
+  "status": "approved",
+  "finish": {
+   "ceramic": {
+    "material": "MAT-CER-WHT-001",
+    "type": "ceramic",
+    "name_en": "Glazed ceramic, gloss white",
+    "name_ar": "سيراميك مزجج أبيض لامع",
+    "colour_hex": "#f9f9f9",
+    "colour_family": "white",
+    "colour_ar": "أبيض",
+    "colour_source": "from the material"
+   },
+   "base": {
+    "material": "MAT-MET-BLK-046",
+    "type": "metal",
+    "name_en": "Black powder-coated steel",
+    "name_ar": "حديد مطلي بالبودرة أسود",
+    "colour_hex": "#5c5c5e",
+    "colour_family": "black",
+    "colour_ar": "أسود",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "white",
+   "black"
+  ],
+  "colour_options": [
+   "white",
+   "black",
+   "silver"
+  ],
+  "material_types": [
+   "ceramic",
+   "metal"
+  ],
+  "site_styles": {
+   "core": [
+    "modern",
+    "monochrome",
+    "futuristic"
+   ],
+   "works": [
+    "loft",
+    "urban_modern",
+    "industrial",
+    "moody_modern"
+   ]
+  }
+ },
+ {
+  "code": "TUB-AER-FUT-165",
+  "type": "bath",
+  "section": "sanitary",
+  "form_family": "FUT",
+  "name_en": "Compact streamline bathtub, black",
+  "name_ar": "بانيو انسيابي صغير، أسود",
+  "styles": [
+   "modern"
+  ],
+  "rooms": [
+   "bathroom"
+  ],
+  "width_m": 1.65,
+  "depth_m": 0.76,
+  "height_m": 0.6,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.8,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "ceramic": [
+    "MAT-PNT-GBK-001",
+    "MAT-CER-WHT-001"
+   ],
+   "base": [
+    "MAT-MET-BLK-046",
+    "MAT-MET-CHR-001"
+   ]
+  },
+  "default_materials": {
+   "ceramic": "MAT-PNT-GBK-001",
+   "base": "MAT-MET-BLK-046"
+  },
+  "price_tier": "luxury",
+  "price_sar": 11800,
+  "price_estimated": true,
+  "spec_en": "Freestanding bathtub 165 cm: the streamline tub in black gloss, (size to follow).",
+  "spec_ar": "بانيو مستقل 165 سم: نفس البانيو أسود لامع، (size to follow).",
+  "source": "Procedural (this library, tools/procedural/fut_b58.py, bathtub_aero)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/sanitary/TUB/TUB-AER-FUT-165/TUB-AER-FUT-165.blend",
+   "glb": "library/sanitary/TUB/TUB-AER-FUT-165/TUB-AER-FUT-165.glb",
+   "web_glb": "library/sanitary/TUB/TUB-AER-FUT-165/TUB-AER-FUT-165_web.glb",
+   "plan_svg": "library/sanitary/TUB/TUB-AER-FUT-165/TUB-AER-FUT-165_plan.svg",
+   "ifc": "library/sanitary/TUB/TUB-AER-FUT-165/TUB-AER-FUT-165.ifc",
+   "thumb": "library/sanitary/TUB/TUB-AER-FUT-165/TUB-AER-FUT-165_thumb.png",
+   "textures": "library/sanitary/TUB/TUB-AER-FUT-165/textures/"
+  },
+  "web_glb_bytes": 302288,
+  "tris_full": 1544,
+  "tris_web": 1544,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "First build failed: the boolean that hollows the tub returned an empty mesh at 1.65 x 0.76 m, so only the plinth exported. The inner cutter bevel was cut from 80 mm to 40 mm, which works at both sizes. Rebuilt.",
+  "status": "approved",
+  "finish": {
+   "ceramic": {
+    "material": "MAT-PNT-GBK-001",
+    "type": "paint",
+    "name_en": "Black high-gloss lacquer (piano finish)",
+    "name_ar": "طلاء لاكيه أسود لامع جدًا (تشطيب بيانو)",
+    "colour_hex": "#101010",
+    "colour_family": "black",
+    "colour_ar": "أسود",
+    "colour_source": "from the material"
+   },
+   "base": {
+    "material": "MAT-MET-BLK-046",
+    "type": "metal",
+    "name_en": "Black powder-coated steel",
+    "name_ar": "حديد مطلي بالبودرة أسود",
+    "colour_hex": "#5c5c5e",
+    "colour_family": "black",
+    "colour_ar": "أسود",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "black"
+  ],
+  "colour_options": [
+   "black",
+   "white",
+   "silver"
+  ],
+  "material_types": [
+   "paint",
+   "metal"
+  ],
+  "site_styles": {
+   "core": [
+    "monochrome",
+    "modern",
+    "gothic",
+    "futuristic"
+   ],
+   "works": [
+    "moody_modern",
+    "industrial",
+    "loft",
+    "urban_modern",
+    "art_deco"
+   ]
+  }
+ },
+ {
+  "code": "VAS-PXL-FUT-034",
+  "type": "vase",
+  "section": "decor",
+  "form_family": "FUT",
+  "name_en": "Pixel step vase",
+  "name_ar": "فازة درجات بكسل",
+  "styles": [
+   "modern"
+  ],
+  "rooms": [
+   "living",
+   "entrance",
+   "home_office",
+   "majlis",
+   "dining",
+   "master_bedroom"
+  ],
+  "width_m": 0.16,
+  "depth_m": 0.16,
+  "height_m": 0.34,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.1,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "ceramic": [
+    "MAT-CER-WHT-001",
+    "MAT-PNT-GBK-001"
+   ]
+  },
+  "default_materials": {
+   "ceramic": "MAT-CER-WHT-001"
+  },
+  "price_tier": "budget",
+  "price_sar": 520,
+  "price_estimated": true,
+  "spec_en": "Vase: a tall gloss ceramic vessel stepped in and out in square pixel tiers, (size to follow).",
+  "spec_ar": "فازة: آنية سيراميك لامعة عالية متدرجة دخول وخروج زي البكسل، (size to follow).",
+  "source": "Procedural (this library, tools/procedural/fut_b58.py, vase_pixel)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/decor/VAS/VAS-PXL-FUT-034/VAS-PXL-FUT-034.blend",
+   "glb": "library/decor/VAS/VAS-PXL-FUT-034/VAS-PXL-FUT-034.glb",
+   "web_glb": "library/decor/VAS/VAS-PXL-FUT-034/VAS-PXL-FUT-034_web.glb",
+   "plan_svg": "library/decor/VAS/VAS-PXL-FUT-034/VAS-PXL-FUT-034_plan.svg",
+   "ifc": "library/decor/VAS/VAS-PXL-FUT-034/VAS-PXL-FUT-034.ifc",
+   "thumb": "library/decor/VAS/VAS-PXL-FUT-034/VAS-PXL-FUT-034_thumb.png",
+   "textures": "library/decor/VAS/VAS-PXL-FUT-034/textures/"
+  },
+  "web_glb_bytes": 83220,
+  "tris_full": 268,
+  "tris_web": 268,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Visual review: clean futuristic aero/pixel form, reads as intended.",
+  "status": "approved",
+  "finish": {
+   "ceramic": {
+    "material": "MAT-CER-WHT-001",
+    "type": "ceramic",
+    "name_en": "Glazed ceramic, gloss white",
+    "name_ar": "سيراميك مزجج أبيض لامع",
+    "colour_hex": "#f9f9f9",
+    "colour_family": "white",
+    "colour_ar": "أبيض",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "white"
+  ],
+  "colour_options": [
+   "white",
+   "black"
+  ],
+  "material_types": [
+   "ceramic"
+  ],
+  "site_styles": {
+   "core": [
+    "futuristic",
+    "monochrome",
+    "modern"
+   ],
+   "works": []
+  }
+ },
+ {
+  "code": "SCU-AEW-FUT-060",
+  "type": "sculpture",
+  "section": "decor",
+  "form_family": "FUT",
+  "name_en": "Aero wing sculpture on pin",
+  "name_ar": "تمثال جناح انسيابي على سن",
+  "styles": [
+   "modern"
+  ],
+  "rooms": [
+   "living",
+   "home_office",
+   "entrance",
+   "majlis",
+   "master_bedroom"
+  ],
+  "width_m": 0.572,
+  "depth_m": 0.12,
+  "height_m": 0.429,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.0,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "shell": [
+    "MAT-PNT-GWH-001",
+    "MAT-PNT-GBK-001",
+    "MAT-SLD-WHT-001"
+   ],
+   "metal": [
+    "MAT-MET-CHR-001",
+    "MAT-MET-BLK-046"
+   ]
+  },
+  "default_materials": {
+   "shell": "MAT-PNT-GWH-001",
+   "metal": "MAT-MET-CHR-001"
+  },
+  "price_tier": "mid",
+  "price_sar": 890,
+  "price_estimated": true,
+  "spec_en": "Sculpture: a streamlined gloss wing form rising from a slim polished pin on a gloss base, (size to follow).",
+  "spec_ar": "تمثال: شكل جناح لامع انسيابي طالع من سن رفيع مصقول على قاعدة لامعة، (size to follow).",
+  "source": "Procedural (this library, tools/procedural/fut_b58.py, sculpture_aero_wing)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/decor/SCU/SCU-AEW-FUT-060/SCU-AEW-FUT-060.blend",
+   "glb": "library/decor/SCU/SCU-AEW-FUT-060/SCU-AEW-FUT-060.glb",
+   "web_glb": "library/decor/SCU/SCU-AEW-FUT-060/SCU-AEW-FUT-060_web.glb",
+   "plan_svg": "library/decor/SCU/SCU-AEW-FUT-060/SCU-AEW-FUT-060_plan.svg",
+   "ifc": "library/decor/SCU/SCU-AEW-FUT-060/SCU-AEW-FUT-060.ifc",
+   "thumb": "library/decor/SCU/SCU-AEW-FUT-060/SCU-AEW-FUT-060_thumb.png",
+   "textures": "library/decor/SCU/SCU-AEW-FUT-060/textures/"
+  },
+  "web_glb_bytes": 168816,
+  "tris_full": 1060,
+  "tris_web": 1060,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Visual review: clean futuristic aero/pixel form, reads as intended.",
+  "status": "approved",
+  "finish": {
+   "shell": {
+    "material": "MAT-PNT-GWH-001",
+    "type": "paint",
+    "name_en": "White high-gloss lacquer",
+    "name_ar": "طلاء لاكيه أبيض لامع جدًا",
+    "colour_hex": "#f0efeb",
+    "colour_family": "white",
+    "colour_ar": "أبيض",
+    "colour_source": "from the material"
+   },
+   "metal": {
+    "material": "MAT-MET-CHR-001",
+    "type": "metal",
+    "name_en": "Polished chrome",
+    "name_ar": "كروم لامع",
+    "colour_hex": "#e2e3e7",
+    "colour_family": "silver",
+    "colour_ar": "فضي / كروم",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "white",
+   "silver"
+  ],
+  "colour_options": [
+   "white",
+   "black",
+   "silver"
+  ],
+  "material_types": [
+   "paint",
+   "metal"
+  ],
+  "site_styles": {
+   "core": [
+    "futuristic",
+    "monochrome",
+    "modern"
+   ],
+   "works": [
+    "bauhaus"
+   ]
+  }
+ },
+ {
+  "code": "RUG-PXF-FUT-200",
+  "type": "rug",
+  "section": "textiles",
+  "form_family": "FUT",
+  "name_en": "Pixel fade rug",
+  "name_ar": "سجادة بكسل متدرجة",
+  "styles": [
+   "modern"
+  ],
+  "rooms": [
+   "living",
+   "children_bedroom",
+   "home_office",
+   "majlis",
+   "dining",
+   "entrance",
+   "master_bedroom"
+  ],
+  "width_m": 2.0,
+  "depth_m": 1.4,
+  "height_m": 0.014,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.0,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "fabric": [
+    "MAT-FAB-WHT-066",
+    "MAT-FAB-FOG-066",
+    "MAT-FAB-WHT-066"
+   ],
+   "accent": [
+    "MAT-FAB-CHR-066",
+    "MAT-FAB-CHR-066",
+    "MAT-FAB-FOG-066"
+   ]
+  },
+  "default_materials": {
+   "fabric": "MAT-FAB-WHT-066",
+   "accent": "MAT-FAB-CHR-066"
+  },
+  "price_tier": "mid",
+  "price_sar": 2100,
+  "price_estimated": true,
+  "spec_en": "Rug 200 x 140 cm: a field with stepped pixel corners and a scatter of square pixels fading across it in a second tone, (size to follow).",
+  "spec_ar": "سجادة 200 × 140 سم: أرضية بأركان بكسل ومربعات بكسل متناثرة بتتدرج على عرضها بلون تاني، (size to follow).",
+  "source": "Procedural (this library, tools/procedural/fut_b58.py, rug_pixel_field)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/textiles/RUG/RUG-PXF-FUT-200/RUG-PXF-FUT-200.blend",
+   "glb": "library/textiles/RUG/RUG-PXF-FUT-200/RUG-PXF-FUT-200.glb",
+   "web_glb": "library/textiles/RUG/RUG-PXF-FUT-200/RUG-PXF-FUT-200_web.glb",
+   "plan_svg": "library/textiles/RUG/RUG-PXF-FUT-200/RUG-PXF-FUT-200_plan.svg",
+   "ifc": "library/textiles/RUG/RUG-PXF-FUT-200/RUG-PXF-FUT-200.ifc",
+   "thumb": "library/textiles/RUG/RUG-PXF-FUT-200/RUG-PXF-FUT-200_thumb.png",
+   "textures": "library/textiles/RUG/RUG-PXF-FUT-200/textures/"
+  },
+  "web_glb_bytes": 438480,
+  "tris_full": 2701,
+  "tris_web": 2701,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "First build failed no_degenerate_faces: pixel squares clipped by the stepped rug edge left sliver faces. The pixel field is now kept 30 mm inside the edge and simplified; rebuilt.",
+  "status": "approved",
+  "finish": {
+   "fabric": {
+    "material": "MAT-FAB-WHT-066",
+    "type": "fabric",
+    "name_en": "Cotton-linen bedding fabric, off-white",
+    "name_ar": "قماش مفارش قطن وكتان، أبيض مائل للعاجي",
+    "colour_hex": "#e5e2d6",
+    "colour_family": "cream",
+    "colour_ar": "أوف وايت / كريمي",
+    "colour_source": "from the material"
+   },
+   "accent": {
+    "material": "MAT-FAB-CHR-066",
+    "type": "fabric",
+    "name_en": "Wool-look upholstery fabric, charcoal",
+    "name_ar": "قماش تنجيد بمظهر الصوف، لون فحمي",
+    "colour_hex": "#494845",
+    "colour_family": "black",
+    "colour_ar": "أسود",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "cream",
+   "black"
+  ],
+  "colour_options": [
+   "cream",
+   "grey",
+   "black"
+  ],
+  "material_types": [
+   "fabric"
+  ],
+  "site_styles": {
+   "core": [
+    "modern",
+    "futuristic"
+   ],
+   "works": [
+    "urban_modern"
+   ]
+  }
+ },
+ {
+  "code": "RUG-PXF-FUT-280",
+  "type": "rug",
+  "section": "textiles",
+  "form_family": "FUT",
+  "name_en": "Large pixel fade rug, charcoal",
+  "name_ar": "سجادة بكسل كبيرة، فحمي",
+  "styles": [
+   "modern"
+  ],
+  "rooms": [
+   "living",
+   "home_office",
+   "majlis",
+   "dining",
+   "master_bedroom"
+  ],
+  "width_m": 2.8,
+  "depth_m": 2.0,
+  "height_m": 0.014,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.0,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "fabric": [
+    "MAT-FAB-CHR-066",
+    "MAT-FAB-FOG-066",
+    "MAT-FAB-WHT-066"
+   ],
+   "accent": [
+    "MAT-FAB-WHT-066",
+    "MAT-FAB-CHR-066",
+    "MAT-FAB-FOG-066"
+   ]
+  },
+  "default_materials": {
+   "fabric": "MAT-FAB-CHR-066",
+   "accent": "MAT-FAB-WHT-066"
+  },
+  "price_tier": "premium",
+  "price_sar": 3600,
+  "price_estimated": true,
+  "spec_en": "Rug 280 x 200 cm: the pixel fade rug on a charcoal field with white pixels, (size to follow).",
+  "spec_ar": "سجادة 280 × 200 سم: نفس السجادة على أرضية فحمي ومربعات بيضا، (size to follow).",
+  "source": "Procedural (this library, tools/procedural/fut_b58.py, rug_pixel_field)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/textiles/RUG/RUG-PXF-FUT-280/RUG-PXF-FUT-280.blend",
+   "glb": "library/textiles/RUG/RUG-PXF-FUT-280/RUG-PXF-FUT-280.glb",
+   "web_glb": "library/textiles/RUG/RUG-PXF-FUT-280/RUG-PXF-FUT-280_web.glb",
+   "plan_svg": "library/textiles/RUG/RUG-PXF-FUT-280/RUG-PXF-FUT-280_plan.svg",
+   "ifc": "library/textiles/RUG/RUG-PXF-FUT-280/RUG-PXF-FUT-280.ifc",
+   "thumb": "library/textiles/RUG/RUG-PXF-FUT-280/RUG-PXF-FUT-280_thumb.png",
+   "textures": "library/textiles/RUG/RUG-PXF-FUT-280/textures/"
+  },
+  "web_glb_bytes": 535020,
+  "tris_full": 3990,
+  "tris_web": 3990,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "First build failed no_degenerate_faces: pixel squares clipped by the stepped rug edge left sliver faces. The pixel field is now kept 30 mm inside the edge and simplified; rebuilt.",
+  "status": "approved",
+  "finish": {
+   "fabric": {
+    "material": "MAT-FAB-CHR-066",
+    "type": "fabric",
+    "name_en": "Wool-look upholstery fabric, charcoal",
+    "name_ar": "قماش تنجيد بمظهر الصوف، لون فحمي",
+    "colour_hex": "#494845",
+    "colour_family": "black",
+    "colour_ar": "أسود",
+    "colour_source": "from the material"
+   },
+   "accent": {
+    "material": "MAT-FAB-WHT-066",
+    "type": "fabric",
+    "name_en": "Cotton-linen bedding fabric, off-white",
+    "name_ar": "قماش مفارش قطن وكتان، أبيض مائل للعاجي",
+    "colour_hex": "#e5e2d6",
+    "colour_family": "cream",
+    "colour_ar": "أوف وايت / كريمي",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "black",
+   "cream"
+  ],
+  "colour_options": [
+   "black",
+   "grey",
+   "cream"
+  ],
+  "material_types": [
+   "fabric"
+  ],
+  "site_styles": {
+   "core": [
+    "modern",
+    "futuristic"
+   ],
+   "works": [
+    "urban_modern"
+   ]
+  }
+ },
+ {
+  "code": "RUG-AES-FUT-240",
+  "type": "rug",
+  "section": "textiles",
+  "form_family": "FUT",
+  "name_en": "Streamline bands rug",
+  "name_ar": "سجادة شرايط انسيابية",
+  "styles": [
+   "modern"
+  ],
+  "rooms": [
+   "living",
+   "master_bedroom",
+   "majlis",
+   "dining",
+   "entrance",
+   "home_office"
+  ],
+  "width_m": 2.4,
+  "depth_m": 1.6,
+  "height_m": 0.014,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.0,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "fabric": [
+    "MAT-FAB-WHT-066",
+    "MAT-FAB-FOG-066",
+    "MAT-FAB-WHT-066"
+   ],
+   "accent": [
+    "MAT-FAB-CHR-066",
+    "MAT-FAB-CHR-066",
+    "MAT-FAB-FOG-066"
+   ],
+   "accent2": [
+    "MAT-FAB-CHR-066",
+    "MAT-FAB-CHR-066",
+    "MAT-FAB-WHT-066"
+   ]
+  },
+  "default_materials": {
+   "fabric": "MAT-FAB-WHT-066",
+   "accent": "MAT-FAB-CHR-066",
+   "accent2": "MAT-FAB-CHR-066"
+  },
+  "price_tier": "mid",
+  "price_sar": 2400,
+  "price_estimated": true,
+  "spec_en": "Rug 240 x 160 cm: a rounded field crossed by three streamline bands tapering from one end to the other in second tones, (size to follow).",
+  "spec_ar": "سجادة 240 × 160 سم: أرضية مدورة الأركان عليها 3 شرايط انسيابية بتضيق من طرف للتاني بألوان تانية، (size to follow).",
+  "source": "Procedural (this library, tools/procedural/fut_b58.py, rug_aero_stream)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/textiles/RUG/RUG-AES-FUT-240/RUG-AES-FUT-240.blend",
+   "glb": "library/textiles/RUG/RUG-AES-FUT-240/RUG-AES-FUT-240.glb",
+   "web_glb": "library/textiles/RUG/RUG-AES-FUT-240/RUG-AES-FUT-240_web.glb",
+   "plan_svg": "library/textiles/RUG/RUG-AES-FUT-240/RUG-AES-FUT-240_plan.svg",
+   "ifc": "library/textiles/RUG/RUG-AES-FUT-240/RUG-AES-FUT-240.ifc",
+   "thumb": "library/textiles/RUG/RUG-AES-FUT-240/RUG-AES-FUT-240_thumb.png",
+   "textures": "library/textiles/RUG/RUG-AES-FUT-240/textures/"
+  },
+  "web_glb_bytes": 402648,
+  "tris_full": 3484,
+  "tris_web": 3484,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Visual review: clean futuristic aero/pixel form, reads as intended.",
+  "status": "approved",
+  "finish": {
+   "fabric": {
+    "material": "MAT-FAB-WHT-066",
+    "type": "fabric",
+    "name_en": "Cotton-linen bedding fabric, off-white",
+    "name_ar": "قماش مفارش قطن وكتان، أبيض مائل للعاجي",
+    "colour_hex": "#e5e2d6",
+    "colour_family": "cream",
+    "colour_ar": "أوف وايت / كريمي",
+    "colour_source": "from the material"
+   },
+   "accent": {
+    "material": "MAT-FAB-CHR-066",
+    "type": "fabric",
+    "name_en": "Wool-look upholstery fabric, charcoal",
+    "name_ar": "قماش تنجيد بمظهر الصوف، لون فحمي",
+    "colour_hex": "#494845",
+    "colour_family": "black",
+    "colour_ar": "أسود",
+    "colour_source": "from the material"
+   },
+   "accent2": {
+    "material": "MAT-FAB-CHR-066",
+    "type": "fabric",
+    "name_en": "Wool-look upholstery fabric, charcoal",
+    "name_ar": "قماش تنجيد بمظهر الصوف، لون فحمي",
+    "colour_hex": "#494845",
+    "colour_family": "black",
+    "colour_ar": "أسود",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "cream",
+   "black"
+  ],
+  "colour_options": [
+   "cream",
+   "grey",
+   "black"
+  ],
+  "material_types": [
+   "fabric"
+  ],
+  "site_styles": {
+   "core": [
+    "modern",
+    "futuristic"
+   ],
+   "works": [
+    "urban_modern"
+   ]
+  }
+ },
+ {
+  "code": "VAS-PXL-FUT-048",
+  "type": "vase",
+  "section": "decor",
+  "form_family": "FUT",
+  "name_en": "Tall pixel step vase, black",
+  "name_ar": "فازة بكسل عالية، أسود",
+  "styles": [
+   "modern"
+  ],
+  "rooms": [
+   "living",
+   "entrance",
+   "majlis",
+   "dining",
+   "master_bedroom",
+   "home_office"
+  ],
+  "width_m": 0.2,
+  "depth_m": 0.2,
+  "height_m": 0.479,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.1,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "ceramic": [
+    "MAT-PNT-GBK-001",
+    "MAT-CER-WHT-001"
+   ]
+  },
+  "default_materials": {
+   "ceramic": "MAT-PNT-GBK-001"
+  },
+  "price_tier": "budget",
+  "price_sar": 690,
+  "price_estimated": true,
+  "spec_en": "Vase 48 cm: the pixel step vase in black gloss ceramic, (size to follow).",
+  "spec_ar": "فازة 48 سم: نفس الفازة سيراميك أسود لامع، (size to follow).",
+  "source": "Procedural (this library, tools/procedural/fut_b58.py, vase_pixel)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/decor/VAS/VAS-PXL-FUT-048/VAS-PXL-FUT-048.blend",
+   "glb": "library/decor/VAS/VAS-PXL-FUT-048/VAS-PXL-FUT-048.glb",
+   "web_glb": "library/decor/VAS/VAS-PXL-FUT-048/VAS-PXL-FUT-048_web.glb",
+   "plan_svg": "library/decor/VAS/VAS-PXL-FUT-048/VAS-PXL-FUT-048_plan.svg",
+   "ifc": "library/decor/VAS/VAS-PXL-FUT-048/VAS-PXL-FUT-048.ifc",
+   "thumb": "library/decor/VAS/VAS-PXL-FUT-048/VAS-PXL-FUT-048_thumb.png",
+   "textures": "library/decor/VAS/VAS-PXL-FUT-048/textures/"
+  },
+  "web_glb_bytes": 87524,
+  "tris_full": 352,
+  "tris_web": 352,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Visual review: clean futuristic aero/pixel form, reads as intended.",
+  "status": "approved",
+  "finish": {
+   "ceramic": {
+    "material": "MAT-PNT-GBK-001",
+    "type": "paint",
+    "name_en": "Black high-gloss lacquer (piano finish)",
+    "name_ar": "طلاء لاكيه أسود لامع جدًا (تشطيب بيانو)",
+    "colour_hex": "#101010",
+    "colour_family": "black",
+    "colour_ar": "أسود",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "black"
+  ],
+  "colour_options": [
+   "black",
+   "white"
+  ],
+  "material_types": [
+   "paint"
+  ],
+  "site_styles": {
+   "core": [
+    "monochrome",
+    "modern",
+    "futuristic"
+   ],
+   "works": [
+    "gothic",
+    "art_deco"
+   ]
+  }
+ },
+ {
+  "code": "SOF-PUF-FUT-230",
+  "type": "sofa",
+  "section": "furniture",
+  "form_family": "FUT",
+  "name_en": "Puffy inflated-look sofa, white boucle",
+  "name_ar": "كنبة منفوخة، بوكليه أبيض",
+  "styles": [
+   "modern"
+  ],
+  "rooms": [
+   "living",
+   "master_bedroom"
+  ],
+  "width_m": 2.3,
+  "depth_m": 0.98,
+  "height_m": 0.74,
+  "seat_height_m": 0.42,
+  "seats": 3,
+  "clearance_m": {
+   "front": 0.9,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "fabric": [
+    "MAT-FAB-WHT-066",
+    "MAT-BCL-GRY-001",
+    "MAT-FAB-FOG-066",
+    "MAT-LEA-WHT-029"
+   ],
+   "base": [
+    "MAT-MET-BLK-046",
+    "MAT-MET-CHR-001"
+   ]
+  },
+  "default_materials": {
+   "fabric": "MAT-FAB-WHT-066",
+   "base": "MAT-MET-BLK-046"
+  },
+  "price_tier": "luxury",
+  "price_sar": 11400,
+  "price_estimated": true,
+  "spec_en": "Sofa: pillowy upholstered blocks that look inflated, a thick puffy seat, puffy back and two puffy rolled arms, on a recessed gloss plinth, (size to follow).",
+  "spec_ar": "كنبة: بلوكات منجدة طرية شكلها منفوخ، قعدة تخينة منفوخة وضهر منفوخ ومسندين منفوخين ملفوفين، على قاعدة لامعة داخلة، (size to follow).",
+  "source": "Procedural (this library, tools/procedural/fut_b59.py, sofa_puffy)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/furniture/SOF/SOF-PUF-FUT-230/SOF-PUF-FUT-230.blend",
+   "glb": "library/furniture/SOF/SOF-PUF-FUT-230/SOF-PUF-FUT-230.glb",
+   "web_glb": "library/furniture/SOF/SOF-PUF-FUT-230/SOF-PUF-FUT-230_web.glb",
+   "plan_svg": "library/furniture/SOF/SOF-PUF-FUT-230/SOF-PUF-FUT-230_plan.svg",
+   "ifc": "library/furniture/SOF/SOF-PUF-FUT-230/SOF-PUF-FUT-230.ifc",
+   "thumb": "library/furniture/SOF/SOF-PUF-FUT-230/SOF-PUF-FUT-230_thumb.png",
+   "textures": "library/furniture/SOF/SOF-PUF-FUT-230/textures/"
+  },
+  "web_glb_bytes": 831832,
+  "tris_full": 91404,
+  "tris_web": 91404,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "not yet reviewed",
+  "status": "needs_review",
+  "finish": {
+   "fabric": {
+    "material": "MAT-FAB-WHT-066",
+    "type": "fabric",
+    "name_en": "Cotton-linen bedding fabric, off-white",
+    "name_ar": "قماش مفارش قطن وكتان، أبيض مائل للعاجي",
+    "colour_hex": "#e5e2d6",
+    "colour_family": "cream",
+    "colour_ar": "أوف وايت / كريمي",
+    "colour_source": "from the material"
+   },
+   "base": {
+    "material": "MAT-MET-BLK-046",
+    "type": "metal",
+    "name_en": "Black powder-coated steel",
+    "name_ar": "حديد مطلي بالبودرة أسود",
+    "colour_hex": "#5c5c5e",
+    "colour_family": "black",
+    "colour_ar": "أسود",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "cream",
+   "black"
+  ],
+  "colour_options": [
+   "cream",
+   "grey",
+   "white",
+   "black",
+   "silver"
+  ],
+  "material_types": [
+   "fabric",
+   "metal"
+  ],
+  "site_styles": {
+   "core": [
+    "modern",
+    "futuristic"
+   ],
+   "works": [
+    "industrial",
+    "loft",
+    "urban_modern",
+    "moody_modern"
+   ]
+  }
+ },
+ {
+  "code": "SOF-PUF-FUT-290",
+  "type": "sofa",
+  "section": "furniture",
+  "form_family": "FUT",
+  "name_en": "Long puffy sofa, grey boucle",
+  "name_ar": "كنبة منفوخة طويلة، بوكليه رمادي",
+  "styles": [
+   "modern"
+  ],
+  "rooms": [
+   "living",
+   "majlis"
+  ],
+  "width_m": 2.9,
+  "depth_m": 0.98,
+  "height_m": 0.74,
+  "seat_height_m": 0.42,
+  "seats": 4,
+  "clearance_m": {
+   "front": 0.9,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "fabric": [
+    "MAT-BCL-GRY-001",
+    "MAT-FAB-WHT-066",
+    "MAT-FAB-FOG-066"
+   ],
+   "base": [
+    "MAT-MET-BLK-046",
+    "MAT-MET-CHR-001"
+   ]
+  },
+  "default_materials": {
+   "fabric": "MAT-BCL-GRY-001",
+   "base": "MAT-MET-BLK-046"
+  },
+  "price_tier": "luxury",
+  "price_sar": 13900,
+  "price_estimated": true,
+  "spec_en": "Sofa 290 cm: the puffy sofa in grey boucle, (size to follow).",
+  "spec_ar": "كنبة 290 سم: نفس الكنبة المنفوخة بوكليه رمادي، (size to follow).",
+  "source": "Procedural (this library, tools/procedural/fut_b59.py, sofa_puffy)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/furniture/SOF/SOF-PUF-FUT-290/SOF-PUF-FUT-290.blend",
+   "glb": "library/furniture/SOF/SOF-PUF-FUT-290/SOF-PUF-FUT-290.glb",
+   "web_glb": "library/furniture/SOF/SOF-PUF-FUT-290/SOF-PUF-FUT-290_web.glb",
+   "plan_svg": "library/furniture/SOF/SOF-PUF-FUT-290/SOF-PUF-FUT-290_plan.svg",
+   "ifc": "library/furniture/SOF/SOF-PUF-FUT-290/SOF-PUF-FUT-290.ifc",
+   "thumb": "library/furniture/SOF/SOF-PUF-FUT-290/SOF-PUF-FUT-290_thumb.png",
+   "textures": "library/furniture/SOF/SOF-PUF-FUT-290/textures/"
+  },
+  "web_glb_bytes": 852340,
+  "tris_full": 91404,
+  "tris_web": 24000,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "not yet reviewed",
+  "status": "needs_review",
+  "finish": {
+   "fabric": {
+    "material": "MAT-BCL-GRY-001",
+    "type": "fabric",
+    "name_en": "Boucle upholstery fabric, grey",
+    "name_ar": "قماش بوكليه، رمادي",
+    "colour_hex": "#9f9c96",
+    "colour_family": "grey",
+    "colour_ar": "رمادي",
+    "colour_source": "from the material"
+   },
+   "base": {
+    "material": "MAT-MET-BLK-046",
+    "type": "metal",
+    "name_en": "Black powder-coated steel",
+    "name_ar": "حديد مطلي بالبودرة أسود",
+    "colour_hex": "#5c5c5e",
+    "colour_family": "black",
+    "colour_ar": "أسود",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "grey",
+   "black"
+  ],
+  "colour_options": [
+   "grey",
+   "cream",
+   "black",
+   "silver"
+  ],
+  "material_types": [
+   "fabric",
+   "metal"
+  ],
+  "site_styles": {
+   "core": [
+    "modern",
+    "monochrome",
+    "futuristic"
+   ],
+   "works": [
+    "industrial",
+    "urban_modern",
+    "loft",
+    "moody_modern",
+    "modern_luxury"
+   ]
+  }
+ },
+ {
+  "code": "ARM-PUF-FUT-090",
+  "type": "armchair",
+  "section": "furniture",
+  "form_family": "FUT",
+  "name_en": "Puffy inflated-look armchair",
+  "name_ar": "فوتيه منفوخ",
+  "styles": [
+   "modern"
+  ],
+  "rooms": [
+   "living",
+   "master_bedroom",
+   "children_bedroom",
+   "majlis",
+   "home_office"
+  ],
+  "width_m": 0.9,
+  "depth_m": 0.88,
+  "height_m": 0.76,
+  "seat_height_m": 0.4,
+  "seats": 1,
+  "clearance_m": {
+   "front": 0.6,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "fabric": [
+    "MAT-FAB-WHT-066",
+    "MAT-BCL-GRY-001",
+    "MAT-FAB-FOG-066",
+    "MAT-LEA-WHT-029"
+   ],
+   "base": [
+    "MAT-MET-BLK-046",
+    "MAT-MET-CHR-001"
+   ]
+  },
+  "default_materials": {
+   "fabric": "MAT-FAB-WHT-066",
+   "base": "MAT-MET-BLK-046"
+  },
+  "price_tier": "premium",
+  "price_sar": 5200,
+  "price_estimated": true,
+  "spec_en": "Armchair: the pillowy inflated block chair, puffy seat, back and arms, on a recessed gloss plinth, (size to follow).",
+  "spec_ar": "فوتيه: فوتيه بلوكات طرية شكلها منفوخ، قعدة وضهر ومساند منفوخة، على قاعدة لامعة داخلة، (size to follow).",
+  "source": "Procedural (this library, tools/procedural/fut_b59.py, armchair_puffy)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/furniture/ARM/ARM-PUF-FUT-090/ARM-PUF-FUT-090.blend",
+   "glb": "library/furniture/ARM/ARM-PUF-FUT-090/ARM-PUF-FUT-090.glb",
+   "web_glb": "library/furniture/ARM/ARM-PUF-FUT-090/ARM-PUF-FUT-090_web.glb",
+   "plan_svg": "library/furniture/ARM/ARM-PUF-FUT-090/ARM-PUF-FUT-090_plan.svg",
+   "ifc": "library/furniture/ARM/ARM-PUF-FUT-090/ARM-PUF-FUT-090.ifc",
+   "thumb": "library/furniture/ARM/ARM-PUF-FUT-090/ARM-PUF-FUT-090_thumb.png",
+   "textures": "library/furniture/ARM/ARM-PUF-FUT-090/textures/"
+  },
+  "web_glb_bytes": 847384,
+  "tris_full": 91404,
+  "tris_web": 91404,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "not yet reviewed",
+  "status": "needs_review",
+  "finish": {
+   "fabric": {
+    "material": "MAT-FAB-WHT-066",
+    "type": "fabric",
+    "name_en": "Cotton-linen bedding fabric, off-white",
+    "name_ar": "قماش مفارش قطن وكتان، أبيض مائل للعاجي",
+    "colour_hex": "#e5e2d6",
+    "colour_family": "cream",
+    "colour_ar": "أوف وايت / كريمي",
+    "colour_source": "from the material"
+   },
+   "base": {
+    "material": "MAT-MET-BLK-046",
+    "type": "metal",
+    "name_en": "Black powder-coated steel",
+    "name_ar": "حديد مطلي بالبودرة أسود",
+    "colour_hex": "#5c5c5e",
+    "colour_family": "black",
+    "colour_ar": "أسود",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "cream",
+   "black"
+  ],
+  "colour_options": [
+   "cream",
+   "grey",
+   "white",
+   "black",
+   "silver"
+  ],
+  "material_types": [
+   "fabric",
+   "metal"
+  ],
+  "site_styles": {
+   "core": [
+    "modern",
+    "futuristic"
+   ],
+   "works": [
+    "industrial",
+    "loft",
+    "urban_modern",
+    "brutalist",
+    "moody_modern"
+   ]
+  }
+ },
+ {
+  "code": "ARM-PUF-FUT-100",
+  "type": "armchair",
+  "section": "furniture",
+  "form_family": "FUT",
+  "name_en": "Wide puffy armchair, charcoal leather",
+  "name_ar": "فوتيه منفوخ عريض، جلد فحمي",
+  "styles": [
+   "modern"
+  ],
+  "rooms": [
+   "living",
+   "home_office",
+   "majlis",
+   "master_bedroom"
+  ],
+  "width_m": 1.0,
+  "depth_m": 0.88,
+  "height_m": 0.76,
+  "seat_height_m": 0.4,
+  "seats": 1,
+  "clearance_m": {
+   "front": 0.6,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "fabric": [
+    "MAT-LEA-BLK-029",
+    "MAT-BCL-GRY-001",
+    "MAT-FAB-WHT-066"
+   ],
+   "base": [
+    "MAT-MET-BLK-046",
+    "MAT-MET-CHR-001"
+   ]
+  },
+  "default_materials": {
+   "fabric": "MAT-LEA-BLK-029",
+   "base": "MAT-MET-BLK-046"
+  },
+  "price_tier": "premium",
+  "price_sar": 5900,
+  "price_estimated": true,
+  "spec_en": "Armchair 100 cm: the puffy chair in black leather, (size to follow).",
+  "spec_ar": "فوتيه 100 سم: نفس الفوتيه المنفوخ جلد أسود، (size to follow).",
+  "source": "Procedural (this library, tools/procedural/fut_b59.py, armchair_puffy)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/furniture/ARM/ARM-PUF-FUT-100/ARM-PUF-FUT-100.blend",
+   "glb": "library/furniture/ARM/ARM-PUF-FUT-100/ARM-PUF-FUT-100.glb",
+   "web_glb": "library/furniture/ARM/ARM-PUF-FUT-100/ARM-PUF-FUT-100_web.glb",
+   "plan_svg": "library/furniture/ARM/ARM-PUF-FUT-100/ARM-PUF-FUT-100_plan.svg",
+   "ifc": "library/furniture/ARM/ARM-PUF-FUT-100/ARM-PUF-FUT-100.ifc",
+   "thumb": "library/furniture/ARM/ARM-PUF-FUT-100/ARM-PUF-FUT-100_thumb.png",
+   "textures": "library/furniture/ARM/ARM-PUF-FUT-100/textures/"
+  },
+  "web_glb_bytes": 922224,
+  "tris_full": 91404,
+  "tris_web": 91404,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "not yet reviewed",
+  "status": "needs_review",
+  "finish": {
+   "fabric": {
+    "material": "MAT-LEA-BLK-029",
+    "type": "leather",
+    "name_en": "Full-grain leather, black",
+    "name_ar": "جلد طبيعي كامل الحبيبات، أسود",
+    "colour_hex": "#272422",
+    "colour_family": "black",
+    "colour_ar": "أسود",
+    "colour_source": "from the material"
+   },
+   "base": {
+    "material": "MAT-MET-BLK-046",
+    "type": "metal",
+    "name_en": "Black powder-coated steel",
+    "name_ar": "حديد مطلي بالبودرة أسود",
+    "colour_hex": "#5c5c5e",
+    "colour_family": "black",
+    "colour_ar": "أسود",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "black"
+  ],
+  "colour_options": [
+   "black",
+   "grey",
+   "cream",
+   "silver"
+  ],
+  "material_types": [
+   "leather",
+   "metal"
+  ],
+  "site_styles": {
+   "core": [
+    "moody_modern",
+    "industrial",
+    "loft",
+    "monochrome",
+    "modern",
+    "dark_academia",
+    "futuristic"
+   ],
+   "works": [
+    "urban_modern",
+    "bauhaus",
+    "modern_luxury",
+    "hotel_luxe",
+    "gothic"
+   ]
+  }
+ },
+ {
+  "code": "POF-PRG-FUT-060",
+  "type": "pouf",
+  "section": "furniture",
+  "form_family": "FUT",
+  "name_en": "Puffy ring pouf with gloss centre",
+  "name_ar": "بوف حلقة منفوخة بنص لامع",
+  "styles": [
+   "modern"
+  ],
+  "rooms": [
+   "living",
+   "master_bedroom",
+   "children_bedroom",
+   "majlis"
+  ],
+  "width_m": 0.6,
+  "depth_m": 0.6,
+  "height_m": 0.4,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.2,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "fabric": [
+    "MAT-FAB-WHT-066",
+    "MAT-BCL-GRY-001",
+    "MAT-FAB-FOG-066"
+   ],
+   "shell": [
+    "MAT-PNT-GWH-001",
+    "MAT-PNT-GBK-001",
+    "MAT-SLD-WHT-001"
+   ]
+  },
+  "default_materials": {
+   "fabric": "MAT-FAB-WHT-066",
+   "shell": "MAT-PNT-GWH-001"
+  },
+  "price_tier": "mid",
+  "price_sar": 1300,
+  "price_estimated": true,
+  "spec_en": "Pouf: a pillowy torus ring of upholstery around a gloss centre disc set flush at the top, (size to follow).",
+  "spec_ar": "بوف: حلقة منجدة منفوخة حوالين قرص لامع في النص مستوي مع السطح، (size to follow).",
+  "source": "Procedural (this library, tools/procedural/fut_b59.py, pouf_puffy_ring)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/furniture/POF/POF-PRG-FUT-060/POF-PRG-FUT-060.blend",
+   "glb": "library/furniture/POF/POF-PRG-FUT-060/POF-PRG-FUT-060.glb",
+   "web_glb": "library/furniture/POF/POF-PRG-FUT-060/POF-PRG-FUT-060_web.glb",
+   "plan_svg": "library/furniture/POF/POF-PRG-FUT-060/POF-PRG-FUT-060_plan.svg",
+   "ifc": "library/furniture/POF/POF-PRG-FUT-060/POF-PRG-FUT-060.ifc",
+   "thumb": "library/furniture/POF/POF-PRG-FUT-060/POF-PRG-FUT-060_thumb.png",
+   "textures": "library/furniture/POF/POF-PRG-FUT-060/textures/"
+  },
+  "web_glb_bytes": 697460,
+  "tris_full": 6144,
+  "tris_web": 6144,
+  "qa_pass": false,
+  "qa_review_flags": [],
+  "qa_failed_checks": [
+   "glb_import_matches_blend",
+   "web_same_name_slots"
+  ],
+  "photoreal_review": "not yet reviewed",
+  "status": "rejected",
+  "finish": {
+   "fabric": {
+    "material": "MAT-FAB-WHT-066",
+    "type": "fabric",
+    "name_en": "Cotton-linen bedding fabric, off-white",
+    "name_ar": "قماش مفارش قطن وكتان، أبيض مائل للعاجي",
+    "colour_hex": "#e5e2d6",
+    "colour_family": "cream",
+    "colour_ar": "أوف وايت / كريمي",
+    "colour_source": "from the material"
+   },
+   "shell": {
+    "material": "MAT-PNT-GWH-001",
+    "type": "paint",
+    "name_en": "White high-gloss lacquer",
+    "name_ar": "طلاء لاكيه أبيض لامع جدًا",
+    "colour_hex": "#f0efeb",
+    "colour_family": "white",
+    "colour_ar": "أبيض",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "cream",
+   "white"
+  ],
+  "colour_options": [
+   "cream",
+   "grey",
+   "white",
+   "black"
+  ],
+  "material_types": [
+   "fabric",
+   "paint"
+  ],
+  "site_styles": {
+   "core": [
+    "futuristic",
+    "modern"
+   ],
+   "works": [
+    "monochrome"
+   ]
+  }
+ },
+ {
+  "code": "POF-PRG-FUT-075",
+  "type": "pouf",
+  "section": "furniture",
+  "form_family": "FUT",
+  "name_en": "Large puffy ring pouf, grey and black",
+  "name_ar": "بوف حلقة منفوخة كبير، رمادي وأسود",
+  "styles": [
+   "modern"
+  ],
+  "rooms": [
+   "living",
+   "majlis"
+  ],
+  "width_m": 0.75,
+  "depth_m": 0.75,
+  "height_m": 0.42,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.2,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "fabric": [
+    "MAT-BCL-GRY-001",
+    "MAT-FAB-WHT-066"
+   ],
+   "shell": [
+    "MAT-PNT-GBK-001",
+    "MAT-PNT-GWH-001",
+    "MAT-SLD-WHT-001"
+   ]
+  },
+  "default_materials": {
+   "fabric": "MAT-BCL-GRY-001",
+   "shell": "MAT-PNT-GBK-001"
+  },
+  "price_tier": "mid",
+  "price_sar": 1600,
+  "price_estimated": true,
+  "spec_en": "Pouf 75 cm: the ring pouf in grey boucle with a black gloss centre, (size to follow).",
+  "spec_ar": "بوف 75 سم: نفس البوف بوكليه رمادي بنص أسود لامع، (size to follow).",
+  "source": "Procedural (this library, tools/procedural/fut_b59.py, pouf_puffy_ring)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/furniture/POF/POF-PRG-FUT-075/POF-PRG-FUT-075.blend",
+   "glb": "library/furniture/POF/POF-PRG-FUT-075/POF-PRG-FUT-075.glb",
+   "web_glb": "library/furniture/POF/POF-PRG-FUT-075/POF-PRG-FUT-075_web.glb",
+   "plan_svg": "library/furniture/POF/POF-PRG-FUT-075/POF-PRG-FUT-075_plan.svg",
+   "ifc": "library/furniture/POF/POF-PRG-FUT-075/POF-PRG-FUT-075.ifc",
+   "thumb": "library/furniture/POF/POF-PRG-FUT-075/POF-PRG-FUT-075_thumb.png",
+   "textures": "library/furniture/POF/POF-PRG-FUT-075/textures/"
+  },
+  "web_glb_bytes": 311488,
+  "tris_full": 6144,
+  "tris_web": 6144,
+  "qa_pass": false,
+  "qa_review_flags": [],
+  "qa_failed_checks": [
+   "glb_import_matches_blend",
+   "web_same_name_slots"
+  ],
+  "photoreal_review": "not yet reviewed",
+  "status": "rejected",
+  "finish": {
+   "fabric": {
+    "material": "MAT-BCL-GRY-001",
+    "type": "fabric",
+    "name_en": "Boucle upholstery fabric, grey",
+    "name_ar": "قماش بوكليه، رمادي",
+    "colour_hex": "#9f9c96",
+    "colour_family": "grey",
+    "colour_ar": "رمادي",
+    "colour_source": "from the material"
+   },
+   "shell": {
+    "material": "MAT-PNT-GBK-001",
+    "type": "paint",
+    "name_en": "Black high-gloss lacquer (piano finish)",
+    "name_ar": "طلاء لاكيه أسود لامع جدًا (تشطيب بيانو)",
+    "colour_hex": "#101010",
+    "colour_family": "black",
+    "colour_ar": "أسود",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "grey",
+   "black"
+  ],
+  "colour_options": [
+   "grey",
+   "cream",
+   "black",
+   "white"
+  ],
+  "material_types": [
+   "fabric",
+   "paint"
+  ],
+  "site_styles": {
+   "core": [
+    "monochrome",
+    "modern",
+    "futuristic"
+   ],
+   "works": [
+    "modern_luxury",
+    "gothic",
+    "art_deco"
+   ]
+  }
+ },
+ {
+  "code": "CTB-FLZ-FUT-110",
+  "type": "coffee_table",
+  "section": "furniture",
+  "form_family": "FUT",
+  "name_en": "Folded Z plane coffee table",
+  "name_ar": "ترابيزة قهوة لوح متني Z",
+  "styles": [
+   "modern"
+  ],
+  "rooms": [
+   "living",
+   "home_office",
+   "majlis"
+  ],
+  "width_m": 1.132,
+  "depth_m": 0.6,
+  "height_m": 0.376,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.5,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "shell": [
+    "MAT-PNT-GWH-001",
+    "MAT-PNT-GBK-001",
+    "MAT-SLD-WHT-001"
+   ]
+  },
+  "default_materials": {
+   "shell": "MAT-PNT-GWH-001"
+  },
+  "price_tier": "premium",
+  "price_sar": 2900,
+  "price_estimated": true,
+  "spec_en": "Coffee table: one gloss plane folded into a Z, top, slanted web and floor plate, with soft folds, (size to follow).",
+  "spec_ar": "ترابيزة قهوة: لوح لامع واحد متني على شكل Z، سطح وجنب مايل وقاعدة أرضية، بتنيات ناعمة، (size to follow).",
+  "source": "Procedural (this library, tools/procedural/fut_b59.py, coffee_folded_plane)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/furniture/CTB/CTB-FLZ-FUT-110/CTB-FLZ-FUT-110.blend",
+   "glb": "library/furniture/CTB/CTB-FLZ-FUT-110/CTB-FLZ-FUT-110.glb",
+   "web_glb": "library/furniture/CTB/CTB-FLZ-FUT-110/CTB-FLZ-FUT-110_web.glb",
+   "plan_svg": "library/furniture/CTB/CTB-FLZ-FUT-110/CTB-FLZ-FUT-110_plan.svg",
+   "ifc": "library/furniture/CTB/CTB-FLZ-FUT-110/CTB-FLZ-FUT-110.ifc",
+   "thumb": "library/furniture/CTB/CTB-FLZ-FUT-110/CTB-FLZ-FUT-110_thumb.png",
+   "textures": "library/furniture/CTB/CTB-FLZ-FUT-110/textures/"
+  },
+  "web_glb_bytes": 97760,
+  "tris_full": 828,
+  "tris_web": 828,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "not yet reviewed",
+  "status": "needs_review",
+  "finish": {
+   "shell": {
+    "material": "MAT-PNT-GWH-001",
+    "type": "paint",
+    "name_en": "White high-gloss lacquer",
+    "name_ar": "طلاء لاكيه أبيض لامع جدًا",
+    "colour_hex": "#f0efeb",
+    "colour_family": "white",
+    "colour_ar": "أبيض",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "white"
+  ],
+  "colour_options": [
+   "white",
+   "black"
+  ],
+  "material_types": [
+   "paint"
+  ],
+  "site_styles": {
+   "core": [
+    "futuristic",
+    "monochrome",
+    "modern"
+   ],
+   "works": []
+  }
+ },
+ {
+  "code": "CTB-FLZ-FUT-090",
+  "type": "coffee_table",
+  "section": "furniture",
+  "form_family": "FUT",
+  "name_en": "Small folded Z coffee table, black",
+  "name_ar": "ترابيزة قهوة Z صغيرة، أسود",
+  "styles": [
+   "modern"
+  ],
+  "rooms": [
+   "living",
+   "master_bedroom",
+   "majlis"
+  ],
+  "width_m": 0.932,
+  "depth_m": 0.55,
+  "height_m": 0.376,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.5,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "shell": [
+    "MAT-PNT-GBK-001",
+    "MAT-PNT-GWH-001",
+    "MAT-SLD-WHT-001"
+   ]
+  },
+  "default_materials": {
+   "shell": "MAT-PNT-GBK-001"
+  },
+  "price_tier": "mid",
+  "price_sar": 2400,
+  "price_estimated": true,
+  "spec_en": "Coffee table 90 cm: the folded Z table in black gloss, (size to follow).",
+  "spec_ar": "ترابيزة قهوة 90 سم: نفس الترابيزة أسود لامع، (size to follow).",
+  "source": "Procedural (this library, tools/procedural/fut_b59.py, coffee_folded_plane)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/furniture/CTB/CTB-FLZ-FUT-090/CTB-FLZ-FUT-090.blend",
+   "glb": "library/furniture/CTB/CTB-FLZ-FUT-090/CTB-FLZ-FUT-090.glb",
+   "web_glb": "library/furniture/CTB/CTB-FLZ-FUT-090/CTB-FLZ-FUT-090_web.glb",
+   "plan_svg": "library/furniture/CTB/CTB-FLZ-FUT-090/CTB-FLZ-FUT-090_plan.svg",
+   "ifc": "library/furniture/CTB/CTB-FLZ-FUT-090/CTB-FLZ-FUT-090.ifc",
+   "thumb": "library/furniture/CTB/CTB-FLZ-FUT-090/CTB-FLZ-FUT-090_thumb.png",
+   "textures": "library/furniture/CTB/CTB-FLZ-FUT-090/textures/"
+  },
+  "web_glb_bytes": 96924,
+  "tris_full": 812,
+  "tris_web": 812,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "not yet reviewed",
+  "status": "needs_review",
+  "finish": {
+   "shell": {
+    "material": "MAT-PNT-GBK-001",
+    "type": "paint",
+    "name_en": "Black high-gloss lacquer (piano finish)",
+    "name_ar": "طلاء لاكيه أسود لامع جدًا (تشطيب بيانو)",
+    "colour_hex": "#101010",
+    "colour_family": "black",
+    "colour_ar": "أسود",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "black"
+  ],
+  "colour_options": [
+   "black",
+   "white"
+  ],
+  "material_types": [
+   "paint"
+  ],
+  "site_styles": {
+   "core": [
+    "monochrome",
+    "modern",
+    "futuristic"
+   ],
+   "works": [
+    "gothic",
+    "art_deco"
+   ]
+  }
  }
 ]

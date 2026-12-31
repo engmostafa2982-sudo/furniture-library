@@ -1,0 +1,56 @@
+{
+ "code": "DRS-PXF-FUT-160",
+ "dims_m": [
+  1.6,
+  0.507,
+  0.84
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "shell",
+  "door",
+  "base"
+ ],
+ "full_tris": 864,
+ "web_tris": 864,
+ "web_bytes": 322548,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "DRS-PXF-FUT-160_GlossBlack001_Color_2k.jpg",
+  "DRS-PXF-FUT-160_GlossBlack001_NormalGL_2k.jpg",
+  "DRS-PXF-FUT-160_GlossBlack001_Roughness_2k.jpg",
+  "DRS-PXF-FUT-160_GlossWhite001_Color_2k.jpg",
+  "DRS-PXF-FUT-160_GlossWhite001_NormalGL_2k.jpg",
+  "DRS-PXF-FUT-160_GlossWhite001_Roughness_2k.jpg",
+  "DRS-PXF-FUT-160_Metal046A_Color_2k.jpg",
+  "DRS-PXF-FUT-160_Metal046A_Metalness_2k.jpg",
+  "DRS-PXF-FUT-160_Metal046A_NormalGL_2k.jpg",
+  "DRS-PXF-FUT-160_Metal046A_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/fut_b58.py, dresser_pixel_front)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/DRS/DRS-PXF-FUT-160/DRS-PXF-FUT-160.blend",
+  "glb": "library/furniture/DRS/DRS-PXF-FUT-160/DRS-PXF-FUT-160.glb",
+  "web_glb": "library/furniture/DRS/DRS-PXF-FUT-160/DRS-PXF-FUT-160_web.glb",
+  "plan_svg": "library/furniture/DRS/DRS-PXF-FUT-160/DRS-PXF-FUT-160_plan.svg",
+  "ifc": "library/furniture/DRS/DRS-PXF-FUT-160/DRS-PXF-FUT-160.ifc",
+  "thumb": "library/furniture/DRS/DRS-PXF-FUT-160/DRS-PXF-FUT-160_thumb.png",
+  "textures": "library/furniture/DRS/DRS-PXF-FUT-160/textures/"
+ },
+ "build_log": [
+  "   0.1s geometry ok dims=[1.6, 0.507, 0.84] faces=624 slots=['shell', 'door', 'base']",
+  "   0.1s seat height None",
+  "   2.7s blend + full glb ok, textures=10",
+  "   3.6s plan svg ok",
+  "   4.0s ifc ok",
+  " 425.6s thumbnail ok",
+  " 429.7s web glb 0.32 MB, tex 1024px q82, tris 864, draco=False"
+ ]
+}

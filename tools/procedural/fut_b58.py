@@ -185,7 +185,7 @@ def bar_stool_pixel(W=0.40, H=0.75, step=0.04):
 def bed_aero_wings(mw=1.80, ml=2.00, H=1.05):
     """Bed: a streamlined gloss surround with a headboard that sweeps forward on both sides as
     tapering wings that end in floating bedside shelves."""
-    P = {"shell": [], "fabric": [], "base": [], "light": []}
+    P = {"shell": [], "base": [], "light": []}
     zp = 0.12; Wt = mw + 0.12; Lt = ml + 0.10
     P["base"].append(_ext("plinth", _rrect(mw - 0.20, ml - 0.40, 0.10), 0.0, zp + 0.002, 0.003))
     P["light"].append(_ext("led", _rrect(mw - 0.22, ml - 0.42, 0.09).difference(_rrect(mw - 0.26, ml - 0.46, 0.08)), 0.0, 0.004, 0.0))
@@ -195,7 +195,7 @@ def bed_aero_wings(mw=1.80, ml=2.00, H=1.05):
         sbox(-Wt / 2, zp, Wt / 2, H - 0.05))
     P["shell"].append(pc.extrude("head", _soft(prof.buffer(0), 0.04), 0.10, "XZ", yb, 0.02))
     for s in (-1, 1):
-        P["shell"].append(_ext(f"tab{s}", _rrect(0.46, 0.36, 0.08, s * (Wt / 2 + 0.27), yb - 0.23), zp + 0.30, zp + 0.36, 0.008))
+        P["shell"].append(_ext(f"tab{s}", _rrect(0.46, 0.36, 0.08, s * (Wt / 2 + 0.27), yb - 0.17), zp + 0.30, zp + 0.36, 0.008))
     from modern_b36 import _bedding
     return _bedding(mw, ml, zp + 0.20 - 0.04, P)
 
@@ -286,7 +286,7 @@ def bathtub_aero(W=1.75, D=0.80, H=0.60):
     P = {"ceramic": [], "base": []}
     pl = _teardrop(W, D)
     o = _ext("tub", pl, 0.05, H, 0.03)
-    _cut(o, _ext("in", pl.buffer(-0.05), 0.13, H + 0.05, 0.08))
+    _cut(o, _ext("in", pl.buffer(-0.05), 0.13, H + 0.05, 0.04))
     P["ceramic"].append(o)
     P["base"].append(_ext("plinth", pl.buffer(-0.14), 0.0, 0.052, 0.003))
     return P
@@ -326,7 +326,17 @@ def rug_pixel_field(W=2.00, D=1.40, step=0.10):
             x = -W / 2 + step * (i + 0.5); y = -D / 2 + step * (j + 0.5)
             if rng.random() < 0.55 * (i / (W / step)) ** 2:
                 px.append(sbox(x - step * 0.45, y - step * 0.45, x + step * 0.45, y + step * 0.45))
-    return _quad(_rug(o, [("accent", unary_union(px), True)]), W, D)
+    acc = unary_union(px).intersection(o.buffer(-0.03)).buffer(0).simplify(0.0005)
+    P = _quad(_rug(o, [("accent", acc, True)]), W, D)
+    import bmesh
+    for objs in P.values():
+        for ob in objs:
+            bm = bmesh.new(); bm.from_mesh(ob.data)
+            bmesh.ops.dissolve_degenerate(bm, dist=1e-4, edges=bm.edges)
+            bad = [f for f in bm.faces if f.calc_area() < 1e-8]
+            if bad: bmesh.ops.delete(bm, geom=bad, context="FACES")
+            bm.to_mesh(ob.data); ob.data.update(); bm.free()
+    return P
 
 
 def rug_aero_stream(W=2.40, D=1.60):

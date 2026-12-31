@@ -1,0 +1,51 @@
+{
+ "code": "TLP-PXT-FUT-044",
+ "dims_m": [
+  0.2,
+  0.2,
+  0.438
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "glass",
+  "metal"
+ ],
+ "full_tris": 224,
+ "web_tris": 224,
+ "web_bytes": 87124,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "TLP-PXT-FUT-044_ChromePolished001_Color_2k.jpg",
+  "TLP-PXT-FUT-044_ChromePolished001_NormalGL_2k.jpg",
+  "TLP-PXT-FUT-044_ChromePolished001_Roughness_2k.jpg",
+  "TLP-PXT-FUT-044_GlassOpal001_Color_2k.jpg",
+  "TLP-PXT-FUT-044_GlassOpal001_NormalGL_2k.jpg",
+  "TLP-PXT-FUT-044_GlassOpal001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/fut_b58.py, table_lamp_pixel_tower)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/lighting/TLP/TLP-PXT-FUT-044/TLP-PXT-FUT-044.blend",
+  "glb": "library/lighting/TLP/TLP-PXT-FUT-044/TLP-PXT-FUT-044.glb",
+  "web_glb": "library/lighting/TLP/TLP-PXT-FUT-044/TLP-PXT-FUT-044_web.glb",
+  "plan_svg": "library/lighting/TLP/TLP-PXT-FUT-044/TLP-PXT-FUT-044_plan.svg",
+  "ifc": "library/lighting/TLP/TLP-PXT-FUT-044/TLP-PXT-FUT-044.ifc",
+  "thumb": "library/lighting/TLP/TLP-PXT-FUT-044/TLP-PXT-FUT-044_thumb.png",
+  "textures": "library/lighting/TLP/TLP-PXT-FUT-044/textures/"
+ },
+ "build_log": [
+  "   0.2s geometry ok dims=[0.2, 0.2, 0.438] faces=128 slots=['glass', 'metal']",
+  "   0.2s seat height None",
+  "   0.7s blend + full glb ok, textures=6",
+  "   1.3s plan svg ok",
+  "   1.7s ifc ok",
+  " 568.2s thumbnail ok",
+  " 568.4s web glb 0.09 MB, tex 1024px q82, tris 224, draco=False"
+ ]
+}

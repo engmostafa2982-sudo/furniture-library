@@ -1,0 +1,52 @@
+{
+ "code": "CTB-PXS-FUT-080",
+ "dims_m": [
+  0.8,
+  0.8,
+  0.36
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "shell",
+  "base"
+ ],
+ "full_tris": 312,
+ "web_tris": 312,
+ "web_bytes": 137716,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "CTB-PXS-FUT-080_GlossBlack001_Color_2k.jpg",
+  "CTB-PXS-FUT-080_GlossBlack001_NormalGL_2k.jpg",
+  "CTB-PXS-FUT-080_GlossBlack001_Roughness_2k.jpg",
+  "CTB-PXS-FUT-080_GlossWhite001_Color_2k.jpg",
+  "CTB-PXS-FUT-080_GlossWhite001_NormalGL_2k.jpg",
+  "CTB-PXS-FUT-080_GlossWhite001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/fut_b58.py, coffee_pixel_stack)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/CTB/CTB-PXS-FUT-080/CTB-PXS-FUT-080.blend",
+  "glb": "library/furniture/CTB/CTB-PXS-FUT-080/CTB-PXS-FUT-080.glb",
+  "web_glb": "library/furniture/CTB/CTB-PXS-FUT-080/CTB-PXS-FUT-080_web.glb",
+  "plan_svg": "library/furniture/CTB/CTB-PXS-FUT-080/CTB-PXS-FUT-080_plan.svg",
+  "ifc": "library/furniture/CTB/CTB-PXS-FUT-080/CTB-PXS-FUT-080.ifc",
+  "thumb": "library/furniture/CTB/CTB-PXS-FUT-080/CTB-PXS-FUT-080_thumb.png",
+  "textures": "library/furniture/CTB/CTB-PXS-FUT-080/textures/"
+ },
+ "build_log": [
+  "cleanup: 8 degenerate faces dissolved",
+  "   0.1s geometry ok dims=[0.8, 0.8, 0.36] faces=176 slots=['shell', 'base']",
+  "   0.1s seat height None",
+  "   1.0s blend + full glb ok, textures=6",
+  "   2.3s plan svg ok",
+  "   2.8s ifc ok",
+  " 390.8s thumbnail ok",
+  " 391.0s web glb 0.14 MB, tex 1024px q82, tris 312, draco=False"
+ ]
+}

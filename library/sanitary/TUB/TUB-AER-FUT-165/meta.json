@@ -1,0 +1,52 @@
+{
+ "code": "TUB-AER-FUT-165",
+ "dims_m": [
+  1.65,
+  0.76,
+  0.6
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "ceramic",
+  "base"
+ ],
+ "full_tris": 1544,
+ "web_tris": 1544,
+ "web_bytes": 302288,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "TUB-AER-FUT-165_GlossBlack001_Color_2k.jpg",
+  "TUB-AER-FUT-165_GlossBlack001_NormalGL_2k.jpg",
+  "TUB-AER-FUT-165_GlossBlack001_Roughness_2k.jpg",
+  "TUB-AER-FUT-165_Metal046A_Color_2k.jpg",
+  "TUB-AER-FUT-165_Metal046A_Metalness_2k.jpg",
+  "TUB-AER-FUT-165_Metal046A_NormalGL_2k.jpg",
+  "TUB-AER-FUT-165_Metal046A_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/fut_b58.py, bathtub_aero)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/sanitary/TUB/TUB-AER-FUT-165/TUB-AER-FUT-165.blend",
+  "glb": "library/sanitary/TUB/TUB-AER-FUT-165/TUB-AER-FUT-165.glb",
+  "web_glb": "library/sanitary/TUB/TUB-AER-FUT-165/TUB-AER-FUT-165_web.glb",
+  "plan_svg": "library/sanitary/TUB/TUB-AER-FUT-165/TUB-AER-FUT-165_plan.svg",
+  "ifc": "library/sanitary/TUB/TUB-AER-FUT-165/TUB-AER-FUT-165.ifc",
+  "thumb": "library/sanitary/TUB/TUB-AER-FUT-165/TUB-AER-FUT-165_thumb.png",
+  "textures": "library/sanitary/TUB/TUB-AER-FUT-165/textures/"
+ },
+ "build_log": [
+  "   0.3s geometry ok dims=[1.65, 0.76, 0.6] faces=836 slots=['ceramic', 'base']",
+  "   0.3s seat height None",
+  "   2.3s blend + full glb ok, textures=7",
+  "   3.3s plan svg ok",
+  "   3.7s ifc ok",
+  " 828.2s thumbnail ok",
+  " 836.5s web glb 0.30 MB, tex 1024px q82, tris 1544, draco=False"
+ ]
+}

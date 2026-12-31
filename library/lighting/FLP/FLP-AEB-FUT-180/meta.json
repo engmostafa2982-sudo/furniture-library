@@ -1,0 +1,56 @@
+{
+ "code": "FLP-AEB-FUT-180",
+ "dims_m": [
+  0.36,
+  0.26,
+  1.8
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "shell",
+  "glass",
+  "metal"
+ ],
+ "full_tris": 1024,
+ "web_tris": 1024,
+ "web_bytes": 286264,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "FLP-AEB-FUT-180_GlassOpal001_Color_2k.jpg",
+  "FLP-AEB-FUT-180_GlassOpal001_NormalGL_2k.jpg",
+  "FLP-AEB-FUT-180_GlassOpal001_Roughness_2k.jpg",
+  "FLP-AEB-FUT-180_GlossBlack001_Color_2k.jpg",
+  "FLP-AEB-FUT-180_GlossBlack001_NormalGL_2k.jpg",
+  "FLP-AEB-FUT-180_GlossBlack001_Roughness_2k.jpg",
+  "FLP-AEB-FUT-180_Metal046A_Color_2k.jpg",
+  "FLP-AEB-FUT-180_Metal046A_Metalness_2k.jpg",
+  "FLP-AEB-FUT-180_Metal046A_NormalGL_2k.jpg",
+  "FLP-AEB-FUT-180_Metal046A_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/fut_b58.py, floor_lamp_aero_blade)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/lighting/FLP/FLP-AEB-FUT-180/FLP-AEB-FUT-180.blend",
+  "glb": "library/lighting/FLP/FLP-AEB-FUT-180/FLP-AEB-FUT-180.glb",
+  "web_glb": "library/lighting/FLP/FLP-AEB-FUT-180/FLP-AEB-FUT-180_web.glb",
+  "plan_svg": "library/lighting/FLP/FLP-AEB-FUT-180/FLP-AEB-FUT-180_plan.svg",
+  "ifc": "library/lighting/FLP/FLP-AEB-FUT-180/FLP-AEB-FUT-180.ifc",
+  "thumb": "library/lighting/FLP/FLP-AEB-FUT-180/FLP-AEB-FUT-180_thumb.png",
+  "textures": "library/lighting/FLP/FLP-AEB-FUT-180/textures/"
+ },
+ "build_log": [
+  "   0.2s geometry ok dims=[0.36, 0.26, 1.8] faces=634 slots=['shell', 'glass', 'metal']",
+  "   0.2s seat height None",
+  "   1.4s blend + full glb ok, textures=10",
+  "   2.7s plan svg ok",
+  "   3.1s ifc ok",
+  " 277.0s thumbnail ok",
+  " 280.9s web glb 0.29 MB, tex 1024px q82, tris 1024, draco=False"
+ ]
+}

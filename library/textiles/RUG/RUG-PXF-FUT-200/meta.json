@@ -1,0 +1,52 @@
+{
+ "code": "RUG-PXF-FUT-200",
+ "dims_m": [
+  2.0,
+  1.4,
+  0.014
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "accent",
+  "fabric"
+ ],
+ "full_tris": 2701,
+ "web_tris": 2701,
+ "web_bytes": 438480,
+ "web_tex_px": 512,
+ "web_draco": false,
+ "textures": [
+  "RUG-PXF-FUT-200_Fabric066Charcoal_Color_2k.jpg",
+  "RUG-PXF-FUT-200_Fabric066Charcoal_NormalGL_2k.jpg",
+  "RUG-PXF-FUT-200_Fabric066Charcoal_Roughness_2k.jpg",
+  "RUG-PXF-FUT-200_Fabric066White_Color_2k.jpg",
+  "RUG-PXF-FUT-200_Fabric066White_NormalGL_2k.jpg",
+  "RUG-PXF-FUT-200_Fabric066White_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/fut_b58.py, rug_pixel_field)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/textiles/RUG/RUG-PXF-FUT-200/RUG-PXF-FUT-200.blend",
+  "glb": "library/textiles/RUG/RUG-PXF-FUT-200/RUG-PXF-FUT-200.glb",
+  "web_glb": "library/textiles/RUG/RUG-PXF-FUT-200/RUG-PXF-FUT-200_web.glb",
+  "plan_svg": "library/textiles/RUG/RUG-PXF-FUT-200/RUG-PXF-FUT-200_plan.svg",
+  "ifc": "library/textiles/RUG/RUG-PXF-FUT-200/RUG-PXF-FUT-200.ifc",
+  "thumb": "library/textiles/RUG/RUG-PXF-FUT-200/RUG-PXF-FUT-200_thumb.png",
+  "textures": "library/textiles/RUG/RUG-PXF-FUT-200/textures/"
+ },
+ "build_log": [
+  "cleanup: 5 degenerate faces dissolved",
+  "   0.1s geometry ok dims=[2.0, 1.4, 0.014] faces=1635 slots=['accent', 'fabric']",
+  "   0.1s seat height None",
+  "   2.7s blend + full glb ok, textures=6",
+  "  12.9s plan svg ok",
+  "  13.4s ifc ok",
+  " 337.5s thumbnail ok",
+  " 343.3s web glb 0.44 MB, tex 512px q75, tris 2701, draco=False"
+ ]
+}

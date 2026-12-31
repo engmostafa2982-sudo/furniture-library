@@ -1,0 +1,56 @@
+{
+ "code": "STL-PXL-FUT-075",
+ "dims_m": [
+  0.4,
+  0.4,
+  0.87
+ ],
+ "seat_height_m": 0.75,
+ "slots": [
+  "shell",
+  "fabric",
+  "metal"
+ ],
+ "full_tris": 2480,
+ "web_tris": 2480,
+ "web_bytes": 789992,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "STL-PXL-FUT-075_ChromePolished001_Color_2k.jpg",
+  "STL-PXL-FUT-075_ChromePolished001_NormalGL_2k.jpg",
+  "STL-PXL-FUT-075_ChromePolished001_Roughness_2k.jpg",
+  "STL-PXL-FUT-075_GlossWhite001_Color_2k.jpg",
+  "STL-PXL-FUT-075_GlossWhite001_NormalGL_2k.jpg",
+  "STL-PXL-FUT-075_GlossWhite001_Roughness_2k.jpg",
+  "STL-PXL-FUT-075_Leather029White_Color_2k.jpg",
+  "STL-PXL-FUT-075_Leather029White_NormalGL_2k.jpg",
+  "STL-PXL-FUT-075_Leather029White_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/fut_b58.py, bar_stool_pixel)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/STL/STL-PXL-FUT-075/STL-PXL-FUT-075.blend",
+  "glb": "library/furniture/STL/STL-PXL-FUT-075/STL-PXL-FUT-075.glb",
+  "web_glb": "library/furniture/STL/STL-PXL-FUT-075/STL-PXL-FUT-075_web.glb",
+  "plan_svg": "library/furniture/STL/STL-PXL-FUT-075/STL-PXL-FUT-075_plan.svg",
+  "ifc": "library/furniture/STL/STL-PXL-FUT-075/STL-PXL-FUT-075.ifc",
+  "thumb": "library/furniture/STL/STL-PXL-FUT-075/STL-PXL-FUT-075_thumb.png",
+  "textures": "library/furniture/STL/STL-PXL-FUT-075/textures/"
+ },
+ "build_log": [
+  "cleanup: 2 degenerate faces dissolved",
+  "   0.3s geometry ok dims=[0.4, 0.4, 0.87] faces=1172 slots=['shell', 'fabric', 'metal']",
+  "   0.3s seat height 0.75",
+  "   2.6s blend + full glb ok, textures=9",
+  "   7.3s plan svg ok",
+  "   7.8s ifc ok",
+  " 344.2s thumbnail ok",
+  " 346.7s web glb 0.79 MB, tex 1024px q82, tris 2480, draco=False"
+ ]
+}

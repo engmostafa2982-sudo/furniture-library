@@ -1,0 +1,51 @@
+{
+ "code": "ARM-PXL-FUT-080",
+ "dims_m": [
+  0.8,
+  0.8,
+  0.74
+ ],
+ "seat_height_m": 0.4,
+ "slots": [
+  "shell",
+  "fabric"
+ ],
+ "full_tris": 508,
+ "web_tris": 508,
+ "web_bytes": 662652,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "ARM-PXL-FUT-080_GlossWhite001_Color_2k.jpg",
+  "ARM-PXL-FUT-080_GlossWhite001_NormalGL_2k.jpg",
+  "ARM-PXL-FUT-080_GlossWhite001_Roughness_2k.jpg",
+  "ARM-PXL-FUT-080_Leather029White_Color_2k.jpg",
+  "ARM-PXL-FUT-080_Leather029White_NormalGL_2k.jpg",
+  "ARM-PXL-FUT-080_Leather029White_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/fut_b58.py, chair_pixel_block)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/ARM/ARM-PXL-FUT-080/ARM-PXL-FUT-080.blend",
+  "glb": "library/furniture/ARM/ARM-PXL-FUT-080/ARM-PXL-FUT-080.glb",
+  "web_glb": "library/furniture/ARM/ARM-PXL-FUT-080/ARM-PXL-FUT-080_web.glb",
+  "plan_svg": "library/furniture/ARM/ARM-PXL-FUT-080/ARM-PXL-FUT-080_plan.svg",
+  "ifc": "library/furniture/ARM/ARM-PXL-FUT-080/ARM-PXL-FUT-080.ifc",
+  "thumb": "library/furniture/ARM/ARM-PXL-FUT-080/ARM-PXL-FUT-080_thumb.png",
+  "textures": "library/furniture/ARM/ARM-PXL-FUT-080/textures/"
+ },
+ "build_log": [
+  "   0.1s geometry ok dims=[0.8, 0.8, 0.74] faces=346 slots=['shell', 'fabric']",
+  "   0.1s seat height 0.4",
+  "   0.9s blend + full glb ok, textures=6",
+  "   1.1s plan svg ok",
+  "   1.3s ifc ok",
+  " 512.8s thumbnail ok",
+  " 514.7s web glb 0.66 MB, tex 1024px q82, tris 508, draco=False"
+ ]
+}

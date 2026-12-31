@@ -1,0 +1,51 @@
+{
+ "code": "WSC-AER-FUT-036",
+ "dims_m": [
+  0.36,
+  0.07,
+  0.088
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "shell",
+  "glass"
+ ],
+ "full_tris": 964,
+ "web_tris": 964,
+ "web_bytes": 111044,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "WSC-AER-FUT-036_GlassOpal001_Color_2k.jpg",
+  "WSC-AER-FUT-036_GlassOpal001_NormalGL_2k.jpg",
+  "WSC-AER-FUT-036_GlassOpal001_Roughness_2k.jpg",
+  "WSC-AER-FUT-036_GlossWhite001_Color_2k.jpg",
+  "WSC-AER-FUT-036_GlossWhite001_NormalGL_2k.jpg",
+  "WSC-AER-FUT-036_GlossWhite001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/fut_b58.py, wall_light_aero)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/lighting/WSC/WSC-AER-FUT-036/WSC-AER-FUT-036.blend",
+  "glb": "library/lighting/WSC/WSC-AER-FUT-036/WSC-AER-FUT-036.glb",
+  "web_glb": "library/lighting/WSC/WSC-AER-FUT-036/WSC-AER-FUT-036_web.glb",
+  "plan_svg": "library/lighting/WSC/WSC-AER-FUT-036/WSC-AER-FUT-036_plan.svg",
+  "ifc": "library/lighting/WSC/WSC-AER-FUT-036/WSC-AER-FUT-036.ifc",
+  "thumb": "library/lighting/WSC/WSC-AER-FUT-036/WSC-AER-FUT-036_thumb.png",
+  "textures": "library/lighting/WSC/WSC-AER-FUT-036/textures/"
+ },
+ "build_log": [
+  "   0.2s geometry ok dims=[0.36, 0.07, 0.088] faces=656 slots=['shell', 'glass']",
+  "   0.2s seat height None",
+  "   0.7s blend + full glb ok, textures=6",
+  "   1.9s plan svg ok",
+  "   2.2s ifc ok",
+  " 382.8s thumbnail ok",
+  " 383.0s web glb 0.11 MB, tex 1024px q82, tris 964, draco=False"
+ ]
+}

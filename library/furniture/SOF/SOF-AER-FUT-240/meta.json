@@ -1,0 +1,56 @@
+{
+ "code": "SOF-AER-FUT-240",
+ "dims_m": [
+  2.4,
+  0.92,
+  0.732
+ ],
+ "seat_height_m": 0.41,
+ "slots": [
+  "shell",
+  "fabric",
+  "base"
+ ],
+ "full_tris": 17064,
+ "web_tris": 17064,
+ "web_bytes": 840884,
+ "web_tex_px": 1024,
+ "web_draco": true,
+ "textures": [
+  "SOF-AER-FUT-240_GlossWhite001_Color_2k.jpg",
+  "SOF-AER-FUT-240_GlossWhite001_NormalGL_2k.jpg",
+  "SOF-AER-FUT-240_GlossWhite001_Roughness_2k.jpg",
+  "SOF-AER-FUT-240_Leather029White_Color_2k.jpg",
+  "SOF-AER-FUT-240_Leather029White_NormalGL_2k.jpg",
+  "SOF-AER-FUT-240_Leather029White_Roughness_2k.jpg",
+  "SOF-AER-FUT-240_Metal046A_Color_2k.jpg",
+  "SOF-AER-FUT-240_Metal046A_Metalness_2k.jpg",
+  "SOF-AER-FUT-240_Metal046A_NormalGL_2k.jpg",
+  "SOF-AER-FUT-240_Metal046A_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/fut_b58.py, sofa_aero_wing)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/SOF/SOF-AER-FUT-240/SOF-AER-FUT-240.blend",
+  "glb": "library/furniture/SOF/SOF-AER-FUT-240/SOF-AER-FUT-240.glb",
+  "web_glb": "library/furniture/SOF/SOF-AER-FUT-240/SOF-AER-FUT-240_web.glb",
+  "plan_svg": "library/furniture/SOF/SOF-AER-FUT-240/SOF-AER-FUT-240_plan.svg",
+  "ifc": "library/furniture/SOF/SOF-AER-FUT-240/SOF-AER-FUT-240.ifc",
+  "thumb": "library/furniture/SOF/SOF-AER-FUT-240/SOF-AER-FUT-240_thumb.png",
+  "textures": "library/furniture/SOF/SOF-AER-FUT-240/textures/"
+ },
+ "build_log": [
+  "   0.1s geometry ok dims=[2.4, 0.92, 0.732] faces=9078 slots=['shell', 'fabric', 'base']",
+  "   0.1s seat height 0.41",
+  "   1.6s blend + full glb ok, textures=10",
+  "  21.5s plan svg ok",
+  "  22.3s ifc ok",
+  " 467.2s thumbnail ok",
+  " 478.9s web glb 0.84 MB, tex 1024px q80, tris 17064, draco=True"
+ ]
+}

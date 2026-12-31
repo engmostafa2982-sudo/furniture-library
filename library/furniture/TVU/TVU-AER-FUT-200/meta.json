@@ -1,0 +1,57 @@
+{
+ "code": "TVU-AER-FUT-200",
+ "dims_m": [
+  1.9998,
+  0.42,
+  0.42
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "shell",
+  "base",
+  "light"
+ ],
+ "full_tris": 5512,
+ "web_tris": 5512,
+ "web_bytes": 495572,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "TVU-AER-FUT-200_GlassOpal001_Color_2k.jpg",
+  "TVU-AER-FUT-200_GlassOpal001_NormalGL_2k.jpg",
+  "TVU-AER-FUT-200_GlassOpal001_Roughness_2k.jpg",
+  "TVU-AER-FUT-200_GlossWhite001_Color_2k.jpg",
+  "TVU-AER-FUT-200_GlossWhite001_NormalGL_2k.jpg",
+  "TVU-AER-FUT-200_GlossWhite001_Roughness_2k.jpg",
+  "TVU-AER-FUT-200_Metal046A_Color_2k.jpg",
+  "TVU-AER-FUT-200_Metal046A_Metalness_2k.jpg",
+  "TVU-AER-FUT-200_Metal046A_NormalGL_2k.jpg",
+  "TVU-AER-FUT-200_Metal046A_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/fut_b58.py, tv_unit_aero)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/TVU/TVU-AER-FUT-200/TVU-AER-FUT-200.blend",
+  "glb": "library/furniture/TVU/TVU-AER-FUT-200/TVU-AER-FUT-200.glb",
+  "web_glb": "library/furniture/TVU/TVU-AER-FUT-200/TVU-AER-FUT-200_web.glb",
+  "plan_svg": "library/furniture/TVU/TVU-AER-FUT-200/TVU-AER-FUT-200_plan.svg",
+  "ifc": "library/furniture/TVU/TVU-AER-FUT-200/TVU-AER-FUT-200.ifc",
+  "thumb": "library/furniture/TVU/TVU-AER-FUT-200/TVU-AER-FUT-200_thumb.png",
+  "textures": "library/furniture/TVU/TVU-AER-FUT-200/textures/"
+ },
+ "build_log": [
+  "cleanup: 2 degenerate faces dissolved",
+  "   0.6s geometry ok dims=[1.9998, 0.42, 0.42] faces=3375 slots=['shell', 'base', 'light']",
+  "   0.6s seat height None",
+  "   2.6s blend + full glb ok, textures=10",
+  "   8.6s plan svg ok",
+  "   9.2s ifc ok",
+  " 361.0s thumbnail ok",
+  " 363.3s web glb 0.50 MB, tex 1024px q82, tris 5512, draco=False"
+ ]
+}
