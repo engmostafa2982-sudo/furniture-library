@@ -1,0 +1,51 @@
+{
+ "code": "SCU-MNS-FUT-046",
+ "dims_m": [
+  0.12,
+  0.12,
+  0.46
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "shell",
+  "light"
+ ],
+ "full_tris": 1260,
+ "web_tris": 1260,
+ "web_bytes": 128584,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "SCU-MNS-FUT-046_GlassOpal001_Color_2k.jpg",
+  "SCU-MNS-FUT-046_GlassOpal001_NormalGL_2k.jpg",
+  "SCU-MNS-FUT-046_GlassOpal001_Roughness_2k.jpg",
+  "SCU-MNS-FUT-046_GlossWhite001_Color_2k.jpg",
+  "SCU-MNS-FUT-046_GlossWhite001_NormalGL_2k.jpg",
+  "SCU-MNS-FUT-046_GlossWhite001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/fut_b61.py, sculpture_seam_monolith)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/decor/SCU/SCU-MNS-FUT-046/SCU-MNS-FUT-046.blend",
+  "glb": "library/decor/SCU/SCU-MNS-FUT-046/SCU-MNS-FUT-046.glb",
+  "web_glb": "library/decor/SCU/SCU-MNS-FUT-046/SCU-MNS-FUT-046_web.glb",
+  "plan_svg": "library/decor/SCU/SCU-MNS-FUT-046/SCU-MNS-FUT-046_plan.svg",
+  "ifc": "library/decor/SCU/SCU-MNS-FUT-046/SCU-MNS-FUT-046.ifc",
+  "thumb": "library/decor/SCU/SCU-MNS-FUT-046/SCU-MNS-FUT-046_thumb.png",
+  "textures": "library/decor/SCU/SCU-MNS-FUT-046/textures/"
+ },
+ "build_log": [
+  "   0.2s geometry ok dims=[0.12, 0.12, 0.46] faces=784 slots=['shell', 'light']",
+  "   0.2s seat height None",
+  "   0.8s blend + full glb ok, textures=6",
+  "   2.6s plan svg ok",
+  "   3.0s ifc ok",
+  " 368.9s thumbnail ok",
+  " 369.0s web glb 0.13 MB, tex 1024px q82, tris 1260, draco=False"
+ ]
+}

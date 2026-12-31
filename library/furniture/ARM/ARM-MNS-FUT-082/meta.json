@@ -1,0 +1,55 @@
+{
+ "code": "ARM-MNS-FUT-082",
+ "dims_m": [
+  0.82,
+  0.84,
+  0.72
+ ],
+ "seat_height_m": 0.4,
+ "slots": [
+  "shell",
+  "light",
+  "fabric"
+ ],
+ "full_tris": 18388,
+ "web_tris": 18388,
+ "web_bytes": 686028,
+ "web_tex_px": 1024,
+ "web_draco": true,
+ "textures": [
+  "ARM-MNS-FUT-082_GlassOpal001_Color_2k.jpg",
+  "ARM-MNS-FUT-082_GlassOpal001_NormalGL_2k.jpg",
+  "ARM-MNS-FUT-082_GlassOpal001_Roughness_2k.jpg",
+  "ARM-MNS-FUT-082_GlossWhite001_Color_2k.jpg",
+  "ARM-MNS-FUT-082_GlossWhite001_NormalGL_2k.jpg",
+  "ARM-MNS-FUT-082_GlossWhite001_Roughness_2k.jpg",
+  "ARM-MNS-FUT-082_Leather029White_Color_2k.jpg",
+  "ARM-MNS-FUT-082_Leather029White_NormalGL_2k.jpg",
+  "ARM-MNS-FUT-082_Leather029White_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/fut_b61.py, chair_monolith_seam)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/ARM/ARM-MNS-FUT-082/ARM-MNS-FUT-082.blend",
+  "glb": "library/furniture/ARM/ARM-MNS-FUT-082/ARM-MNS-FUT-082.glb",
+  "web_glb": "library/furniture/ARM/ARM-MNS-FUT-082/ARM-MNS-FUT-082_web.glb",
+  "plan_svg": "library/furniture/ARM/ARM-MNS-FUT-082/ARM-MNS-FUT-082_plan.svg",
+  "ifc": "library/furniture/ARM/ARM-MNS-FUT-082/ARM-MNS-FUT-082.ifc",
+  "thumb": "library/furniture/ARM/ARM-MNS-FUT-082/ARM-MNS-FUT-082_thumb.png",
+  "textures": "library/furniture/ARM/ARM-MNS-FUT-082/textures/"
+ },
+ "build_log": [
+  "   0.1s geometry ok dims=[0.82, 0.84, 0.72] faces=9956 slots=['shell', 'light', 'fabric']",
+  "   0.1s seat height 0.4",
+  "   1.0s blend + full glb ok, textures=9",
+  "   7.2s plan svg ok",
+  "   7.4s ifc ok",
+  " 709.5s thumbnail ok",
+  " 715.8s web glb 0.69 MB, tex 1024px q80, tris 18388, draco=True"
+ ]
+}

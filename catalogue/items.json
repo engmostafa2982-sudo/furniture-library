@@ -303399,5 +303399,4961 @@
     "art_deco"
    ]
   }
+ },
+ {
+  "code": "SOF-MNS-FUT-240",
+  "type": "sofa",
+  "section": "furniture",
+  "form_family": "FUT",
+  "name_en": "Monolith sofa with light seam",
+  "name_ar": "كنبة مونوليث بخط نور",
+  "styles": [
+   "modern"
+  ],
+  "rooms": [
+   "living",
+   "home_office"
+  ],
+  "width_m": 2.4,
+  "depth_m": 0.96,
+  "height_m": 0.7,
+  "seat_height_m": 0.42,
+  "seats": 3,
+  "clearance_m": {
+   "front": 0.9,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "shell": [
+    "MAT-PNT-GWH-001",
+    "MAT-PNT-GBK-001",
+    "MAT-SLD-WHT-001"
+   ],
+   "light": [
+    "MAT-GLS-OPL-001"
+   ],
+   "fabric": [
+    "MAT-LEA-WHT-029",
+    "MAT-BCL-GRY-001",
+    "MAT-FAB-FOG-066",
+    "MAT-LEA-BLK-029",
+    "MAT-FAB-GRY-084"
+   ]
+  },
+  "default_materials": {
+   "shell": "MAT-PNT-GWH-001",
+   "light": "MAT-GLS-OPL-001",
+   "fabric": "MAT-LEA-WHT-029"
+  },
+  "price_tier": "luxury",
+  "price_sar": 12400,
+  "price_estimated": true,
+  "spec_en": "Sofa: a solid gloss monolith base and frame split from the seat by a glowing LED seam, with white leather seat and back cushions set into it, (size to follow).",
+  "spec_ar": "كنبة: قاعدة وإطار مونوليث لامع مصمت مفصولين عن القعدة بخط LED منور، بمخدات قعدة وضهر جلد أبيض داخلة فيه، (size to follow).",
+  "source": "Procedural (this library, tools/procedural/fut_b61.py, sofa_monolith_seam)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/furniture/SOF/SOF-MNS-FUT-240/SOF-MNS-FUT-240.blend",
+   "glb": "library/furniture/SOF/SOF-MNS-FUT-240/SOF-MNS-FUT-240.glb",
+   "web_glb": "library/furniture/SOF/SOF-MNS-FUT-240/SOF-MNS-FUT-240_web.glb",
+   "plan_svg": "library/furniture/SOF/SOF-MNS-FUT-240/SOF-MNS-FUT-240_plan.svg",
+   "ifc": "library/furniture/SOF/SOF-MNS-FUT-240/SOF-MNS-FUT-240.ifc",
+   "thumb": "library/furniture/SOF/SOF-MNS-FUT-240/SOF-MNS-FUT-240_thumb.png",
+   "textures": "library/furniture/SOF/SOF-MNS-FUT-240/textures/"
+  },
+  "web_glb_bytes": 679160,
+  "tris_full": 18260,
+  "tris_web": 18260,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Visual review: clean futuristic minimal-monolith form, reads as intended.",
+  "status": "approved",
+  "finish": {
+   "shell": {
+    "material": "MAT-PNT-GWH-001",
+    "type": "paint",
+    "name_en": "White high-gloss lacquer",
+    "name_ar": "طلاء لاكيه أبيض لامع جدًا",
+    "colour_hex": "#f0efeb",
+    "colour_family": "white",
+    "colour_ar": "أبيض",
+    "colour_source": "from the material"
+   },
+   "light": {
+    "material": "MAT-GLS-OPL-001",
+    "type": "glass",
+    "name_en": "Opal (frosted white) glass",
+    "name_ar": "زجاج أوبال أبيض مصنفر",
+    "colour_hex": "#ebeae5",
+    "colour_family": "white",
+    "colour_ar": "أبيض",
+    "colour_source": "from the material"
+   },
+   "fabric": {
+    "material": "MAT-LEA-WHT-029",
+    "type": "leather",
+    "name_en": "Full-grain leather, white",
+    "name_ar": "جلد طبيعي فل جرين، أبيض",
+    "colour_hex": "#e7e3da",
+    "colour_family": "white",
+    "colour_ar": "أبيض",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "white"
+  ],
+  "colour_options": [
+   "white",
+   "black",
+   "grey"
+  ],
+  "material_types": [
+   "paint",
+   "glass",
+   "leather"
+  ],
+  "site_styles": {
+   "core": [
+    "futuristic",
+    "monochrome",
+    "modern"
+   ],
+   "works": [
+    "loft",
+    "industrial",
+    "modern_luxury"
+   ]
+  }
+ },
+ {
+  "code": "SOF-MNS-FUT-300",
+  "type": "sofa",
+  "section": "furniture",
+  "form_family": "FUT",
+  "name_en": "Long monolith seam sofa, black and grey",
+  "name_ar": "كنبة مونوليث طويلة، أسود ورمادي",
+  "styles": [
+   "modern"
+  ],
+  "rooms": [
+   "living",
+   "majlis"
+  ],
+  "width_m": 3.0,
+  "depth_m": 0.96,
+  "height_m": 0.7,
+  "seat_height_m": 0.42,
+  "seats": 4,
+  "clearance_m": {
+   "front": 0.9,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "shell": [
+    "MAT-PNT-GBK-001",
+    "MAT-PNT-GWH-001",
+    "MAT-SLD-WHT-001"
+   ],
+   "light": [
+    "MAT-GLS-OPL-001"
+   ],
+   "fabric": [
+    "MAT-BCL-GRY-001",
+    "MAT-LEA-WHT-029",
+    "MAT-FAB-FOG-066",
+    "MAT-LEA-BLK-029",
+    "MAT-FAB-GRY-084"
+   ]
+  },
+  "default_materials": {
+   "shell": "MAT-PNT-GBK-001",
+   "light": "MAT-GLS-OPL-001",
+   "fabric": "MAT-BCL-GRY-001"
+  },
+  "price_tier": "luxury",
+  "price_sar": 14900,
+  "price_estimated": true,
+  "spec_en": "Sofa 300 cm: the monolith sofa in black gloss with grey boucle, (size to follow).",
+  "spec_ar": "كنبة 300 سم: نفس الكنبة أسود لامع ببوكليه رمادي، (size to follow).",
+  "source": "Procedural (this library, tools/procedural/fut_b61.py, sofa_monolith_seam)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/furniture/SOF/SOF-MNS-FUT-300/SOF-MNS-FUT-300.blend",
+   "glb": "library/furniture/SOF/SOF-MNS-FUT-300/SOF-MNS-FUT-300.glb",
+   "web_glb": "library/furniture/SOF/SOF-MNS-FUT-300/SOF-MNS-FUT-300_web.glb",
+   "plan_svg": "library/furniture/SOF/SOF-MNS-FUT-300/SOF-MNS-FUT-300_plan.svg",
+   "ifc": "library/furniture/SOF/SOF-MNS-FUT-300/SOF-MNS-FUT-300.ifc",
+   "thumb": "library/furniture/SOF/SOF-MNS-FUT-300/SOF-MNS-FUT-300_thumb.png",
+   "textures": "library/furniture/SOF/SOF-MNS-FUT-300/textures/"
+  },
+  "web_glb_bytes": 725956,
+  "tris_full": 18260,
+  "tris_web": 18260,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Visual review: clean futuristic minimal-monolith form, reads as intended.",
+  "status": "approved",
+  "finish": {
+   "shell": {
+    "material": "MAT-PNT-GBK-001",
+    "type": "paint",
+    "name_en": "Black high-gloss lacquer (piano finish)",
+    "name_ar": "طلاء لاكيه أسود لامع جدًا (تشطيب بيانو)",
+    "colour_hex": "#101010",
+    "colour_family": "black",
+    "colour_ar": "أسود",
+    "colour_source": "from the material"
+   },
+   "light": {
+    "material": "MAT-GLS-OPL-001",
+    "type": "glass",
+    "name_en": "Opal (frosted white) glass",
+    "name_ar": "زجاج أوبال أبيض مصنفر",
+    "colour_hex": "#ebeae5",
+    "colour_family": "white",
+    "colour_ar": "أبيض",
+    "colour_source": "from the material"
+   },
+   "fabric": {
+    "material": "MAT-BCL-GRY-001",
+    "type": "fabric",
+    "name_en": "Boucle upholstery fabric, grey",
+    "name_ar": "قماش بوكليه، رمادي",
+    "colour_hex": "#9f9c96",
+    "colour_family": "grey",
+    "colour_ar": "رمادي",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "black",
+   "white",
+   "grey"
+  ],
+  "colour_options": [
+   "black",
+   "white",
+   "grey"
+  ],
+  "material_types": [
+   "paint",
+   "glass",
+   "fabric"
+  ],
+  "site_styles": {
+   "core": [
+    "monochrome",
+    "futuristic",
+    "art_deco",
+    "modern"
+   ],
+   "works": [
+    "modern_luxury",
+    "gothic"
+   ]
+  }
+ },
+ {
+  "code": "ARM-MNS-FUT-082",
+  "type": "armchair",
+  "section": "furniture",
+  "form_family": "FUT",
+  "name_en": "Monolith seam lounge chair",
+  "name_ar": "فوتيه مونوليث بخط نور",
+  "styles": [
+   "modern"
+  ],
+  "rooms": [
+   "living",
+   "master_bedroom",
+   "home_office",
+   "majlis"
+  ],
+  "width_m": 0.82,
+  "depth_m": 0.84,
+  "height_m": 0.72,
+  "seat_height_m": 0.4,
+  "seats": 1,
+  "clearance_m": {
+   "front": 0.6,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "shell": [
+    "MAT-PNT-GWH-001",
+    "MAT-PNT-GBK-001",
+    "MAT-SLD-WHT-001"
+   ],
+   "light": [
+    "MAT-GLS-OPL-001"
+   ],
+   "fabric": [
+    "MAT-LEA-WHT-029",
+    "MAT-BCL-GRY-001",
+    "MAT-FAB-FOG-066",
+    "MAT-LEA-BLK-029",
+    "MAT-FAB-GRY-084"
+   ]
+  },
+  "default_materials": {
+   "shell": "MAT-PNT-GWH-001",
+   "light": "MAT-GLS-OPL-001",
+   "fabric": "MAT-LEA-WHT-029"
+  },
+  "price_tier": "premium",
+  "price_sar": 5600,
+  "price_estimated": true,
+  "spec_en": "Lounge chair: a gloss monolith shell with a glowing seam round the base, a white leather seat and back set into it, (size to follow).",
+  "spec_ar": "فوتيه: جسم مونوليث لامع بخط نور حوالين القاعدة، بقعدة وضهر جلد أبيض داخلين فيه، (size to follow).",
+  "source": "Procedural (this library, tools/procedural/fut_b61.py, chair_monolith_seam)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/furniture/ARM/ARM-MNS-FUT-082/ARM-MNS-FUT-082.blend",
+   "glb": "library/furniture/ARM/ARM-MNS-FUT-082/ARM-MNS-FUT-082.glb",
+   "web_glb": "library/furniture/ARM/ARM-MNS-FUT-082/ARM-MNS-FUT-082_web.glb",
+   "plan_svg": "library/furniture/ARM/ARM-MNS-FUT-082/ARM-MNS-FUT-082_plan.svg",
+   "ifc": "library/furniture/ARM/ARM-MNS-FUT-082/ARM-MNS-FUT-082.ifc",
+   "thumb": "library/furniture/ARM/ARM-MNS-FUT-082/ARM-MNS-FUT-082_thumb.png",
+   "textures": "library/furniture/ARM/ARM-MNS-FUT-082/textures/"
+  },
+  "web_glb_bytes": 686028,
+  "tris_full": 18388,
+  "tris_web": 18388,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Visual review: clean futuristic minimal-monolith form, reads as intended.",
+  "status": "approved",
+  "finish": {
+   "shell": {
+    "material": "MAT-PNT-GWH-001",
+    "type": "paint",
+    "name_en": "White high-gloss lacquer",
+    "name_ar": "طلاء لاكيه أبيض لامع جدًا",
+    "colour_hex": "#f0efeb",
+    "colour_family": "white",
+    "colour_ar": "أبيض",
+    "colour_source": "from the material"
+   },
+   "light": {
+    "material": "MAT-GLS-OPL-001",
+    "type": "glass",
+    "name_en": "Opal (frosted white) glass",
+    "name_ar": "زجاج أوبال أبيض مصنفر",
+    "colour_hex": "#ebeae5",
+    "colour_family": "white",
+    "colour_ar": "أبيض",
+    "colour_source": "from the material"
+   },
+   "fabric": {
+    "material": "MAT-LEA-WHT-029",
+    "type": "leather",
+    "name_en": "Full-grain leather, white",
+    "name_ar": "جلد طبيعي فل جرين، أبيض",
+    "colour_hex": "#e7e3da",
+    "colour_family": "white",
+    "colour_ar": "أبيض",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "white"
+  ],
+  "colour_options": [
+   "white",
+   "black",
+   "grey"
+  ],
+  "material_types": [
+   "paint",
+   "glass",
+   "leather"
+  ],
+  "site_styles": {
+   "core": [
+    "futuristic",
+    "monochrome",
+    "modern"
+   ],
+   "works": [
+    "loft",
+    "industrial",
+    "modern_luxury"
+   ]
+  }
+ },
+ {
+  "code": "ARM-MNS-FUT-090",
+  "type": "armchair",
+  "section": "furniture",
+  "form_family": "FUT",
+  "name_en": "Wide monolith chair, black",
+  "name_ar": "فوتيه مونوليث عريض، أسود",
+  "styles": [
+   "modern"
+  ],
+  "rooms": [
+   "living",
+   "home_office",
+   "majlis",
+   "master_bedroom"
+  ],
+  "width_m": 0.9,
+  "depth_m": 0.88,
+  "height_m": 0.72,
+  "seat_height_m": 0.4,
+  "seats": 1,
+  "clearance_m": {
+   "front": 0.6,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "shell": [
+    "MAT-PNT-GBK-001",
+    "MAT-PNT-GWH-001",
+    "MAT-SLD-WHT-001"
+   ],
+   "light": [
+    "MAT-GLS-OPL-001"
+   ],
+   "fabric": [
+    "MAT-LEA-BLK-029",
+    "MAT-LEA-WHT-029",
+    "MAT-BCL-GRY-001",
+    "MAT-FAB-FOG-066",
+    "MAT-FAB-GRY-084"
+   ]
+  },
+  "default_materials": {
+   "shell": "MAT-PNT-GBK-001",
+   "light": "MAT-GLS-OPL-001",
+   "fabric": "MAT-LEA-BLK-029"
+  },
+  "price_tier": "premium",
+  "price_sar": 6100,
+  "price_estimated": true,
+  "spec_en": "Lounge chair 90 cm: the monolith chair in black gloss with black leather, (size to follow).",
+  "spec_ar": "فوتيه 90 سم: نفس الفوتيه أسود لامع بجلد أسود، (size to follow).",
+  "source": "Procedural (this library, tools/procedural/fut_b61.py, chair_monolith_seam)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/furniture/ARM/ARM-MNS-FUT-090/ARM-MNS-FUT-090.blend",
+   "glb": "library/furniture/ARM/ARM-MNS-FUT-090/ARM-MNS-FUT-090.glb",
+   "web_glb": "library/furniture/ARM/ARM-MNS-FUT-090/ARM-MNS-FUT-090_web.glb",
+   "plan_svg": "library/furniture/ARM/ARM-MNS-FUT-090/ARM-MNS-FUT-090_plan.svg",
+   "ifc": "library/furniture/ARM/ARM-MNS-FUT-090/ARM-MNS-FUT-090.ifc",
+   "thumb": "library/furniture/ARM/ARM-MNS-FUT-090/ARM-MNS-FUT-090_thumb.png",
+   "textures": "library/furniture/ARM/ARM-MNS-FUT-090/textures/"
+  },
+  "web_glb_bytes": 701260,
+  "tris_full": 18388,
+  "tris_web": 18388,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Visual review: clean futuristic minimal-monolith form, reads as intended.",
+  "status": "approved",
+  "finish": {
+   "shell": {
+    "material": "MAT-PNT-GBK-001",
+    "type": "paint",
+    "name_en": "Black high-gloss lacquer (piano finish)",
+    "name_ar": "طلاء لاكيه أسود لامع جدًا (تشطيب بيانو)",
+    "colour_hex": "#101010",
+    "colour_family": "black",
+    "colour_ar": "أسود",
+    "colour_source": "from the material"
+   },
+   "light": {
+    "material": "MAT-GLS-OPL-001",
+    "type": "glass",
+    "name_en": "Opal (frosted white) glass",
+    "name_ar": "زجاج أوبال أبيض مصنفر",
+    "colour_hex": "#ebeae5",
+    "colour_family": "white",
+    "colour_ar": "أبيض",
+    "colour_source": "from the material"
+   },
+   "fabric": {
+    "material": "MAT-LEA-BLK-029",
+    "type": "leather",
+    "name_en": "Full-grain leather, black",
+    "name_ar": "جلد طبيعي كامل الحبيبات، أسود",
+    "colour_hex": "#272422",
+    "colour_family": "black",
+    "colour_ar": "أسود",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "black",
+   "white"
+  ],
+  "colour_options": [
+   "black",
+   "white",
+   "grey"
+  ],
+  "material_types": [
+   "paint",
+   "glass",
+   "leather"
+  ],
+  "site_styles": {
+   "core": [
+    "monochrome",
+    "futuristic",
+    "dark_academia",
+    "art_deco",
+    "modern"
+   ],
+   "works": [
+    "moody_modern",
+    "modern_luxury",
+    "bauhaus",
+    "loft",
+    "gothic",
+    "industrial",
+    "hotel_luxe"
+   ]
+  }
+ },
+ {
+  "code": "CTB-MNS-FUT-120",
+  "type": "coffee_table",
+  "section": "furniture",
+  "form_family": "FUT",
+  "name_en": "Monolith coffee table with light seams",
+  "name_ar": "ترابيزة قهوة مونوليث بخطوط نور",
+  "styles": [
+   "modern"
+  ],
+  "rooms": [
+   "living",
+   "majlis"
+  ],
+  "width_m": 1.2,
+  "depth_m": 0.7,
+  "height_m": 0.34,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.6,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "shell": [
+    "MAT-PNT-GWH-001",
+    "MAT-PNT-GBK-001",
+    "MAT-SLD-WHT-001"
+   ],
+   "light": [
+    "MAT-GLS-OPL-001"
+   ]
+  },
+  "default_materials": {
+   "shell": "MAT-PNT-GWH-001",
+   "light": "MAT-GLS-OPL-001"
+  },
+  "price_tier": "premium",
+  "price_sar": 4200,
+  "price_estimated": true,
+  "spec_en": "Coffee table: a solid gloss monolith split into three slabs by two glowing LED seams, (size to follow).",
+  "spec_ar": "ترابيزة قهوة: مونوليث لامع مصمت مقسوم 3 ألواح بخطين LED منورين، (size to follow).",
+  "source": "Procedural (this library, tools/procedural/fut_b61.py, coffee_monolith_seam)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/furniture/CTB/CTB-MNS-FUT-120/CTB-MNS-FUT-120.blend",
+   "glb": "library/furniture/CTB/CTB-MNS-FUT-120/CTB-MNS-FUT-120.glb",
+   "web_glb": "library/furniture/CTB/CTB-MNS-FUT-120/CTB-MNS-FUT-120_web.glb",
+   "plan_svg": "library/furniture/CTB/CTB-MNS-FUT-120/CTB-MNS-FUT-120_plan.svg",
+   "ifc": "library/furniture/CTB/CTB-MNS-FUT-120/CTB-MNS-FUT-120.ifc",
+   "thumb": "library/furniture/CTB/CTB-MNS-FUT-120/CTB-MNS-FUT-120_thumb.png",
+   "textures": "library/furniture/CTB/CTB-MNS-FUT-120/textures/"
+  },
+  "web_glb_bytes": 144168,
+  "tris_full": 1644,
+  "tris_web": 1644,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Visual review: clean futuristic minimal-monolith form, reads as intended.",
+  "status": "approved",
+  "finish": {
+   "shell": {
+    "material": "MAT-PNT-GWH-001",
+    "type": "paint",
+    "name_en": "White high-gloss lacquer",
+    "name_ar": "طلاء لاكيه أبيض لامع جدًا",
+    "colour_hex": "#f0efeb",
+    "colour_family": "white",
+    "colour_ar": "أبيض",
+    "colour_source": "from the material"
+   },
+   "light": {
+    "material": "MAT-GLS-OPL-001",
+    "type": "glass",
+    "name_en": "Opal (frosted white) glass",
+    "name_ar": "زجاج أوبال أبيض مصنفر",
+    "colour_hex": "#ebeae5",
+    "colour_family": "white",
+    "colour_ar": "أبيض",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "white"
+  ],
+  "colour_options": [
+   "white",
+   "black"
+  ],
+  "material_types": [
+   "paint",
+   "glass"
+  ],
+  "site_styles": {
+   "core": [
+    "futuristic",
+    "monochrome",
+    "modern"
+   ],
+   "works": []
+  }
+ },
+ {
+  "code": "CTB-MNS-FUT-090",
+  "type": "coffee_table",
+  "section": "furniture",
+  "form_family": "FUT",
+  "name_en": "Square monolith coffee table, black",
+  "name_ar": "ترابيزة قهوة مونوليث مربعة، أسود",
+  "styles": [
+   "modern"
+  ],
+  "rooms": [
+   "living",
+   "master_bedroom",
+   "majlis"
+  ],
+  "width_m": 0.9,
+  "depth_m": 0.9,
+  "height_m": 0.34,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.6,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "shell": [
+    "MAT-PNT-GBK-001",
+    "MAT-PNT-GWH-001",
+    "MAT-SLD-WHT-001"
+   ],
+   "light": [
+    "MAT-GLS-OPL-001"
+   ]
+  },
+  "default_materials": {
+   "shell": "MAT-PNT-GBK-001",
+   "light": "MAT-GLS-OPL-001"
+  },
+  "price_tier": "premium",
+  "price_sar": 3900,
+  "price_estimated": true,
+  "spec_en": "Coffee table 90 x 90 cm: the seam monolith square in black gloss, (size to follow).",
+  "spec_ar": "ترابيزة قهوة 90 × 90 سم: نفس المونوليث مربع أسود لامع، (size to follow).",
+  "source": "Procedural (this library, tools/procedural/fut_b61.py, coffee_monolith_seam)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/furniture/CTB/CTB-MNS-FUT-090/CTB-MNS-FUT-090.blend",
+   "glb": "library/furniture/CTB/CTB-MNS-FUT-090/CTB-MNS-FUT-090.glb",
+   "web_glb": "library/furniture/CTB/CTB-MNS-FUT-090/CTB-MNS-FUT-090_web.glb",
+   "plan_svg": "library/furniture/CTB/CTB-MNS-FUT-090/CTB-MNS-FUT-090_plan.svg",
+   "ifc": "library/furniture/CTB/CTB-MNS-FUT-090/CTB-MNS-FUT-090.ifc",
+   "thumb": "library/furniture/CTB/CTB-MNS-FUT-090/CTB-MNS-FUT-090_thumb.png",
+   "textures": "library/furniture/CTB/CTB-MNS-FUT-090/textures/"
+  },
+  "web_glb_bytes": 143596,
+  "tris_full": 1644,
+  "tris_web": 1644,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Visual review: clean futuristic minimal-monolith form, reads as intended.",
+  "status": "approved",
+  "finish": {
+   "shell": {
+    "material": "MAT-PNT-GBK-001",
+    "type": "paint",
+    "name_en": "Black high-gloss lacquer (piano finish)",
+    "name_ar": "طلاء لاكيه أسود لامع جدًا (تشطيب بيانو)",
+    "colour_hex": "#101010",
+    "colour_family": "black",
+    "colour_ar": "أسود",
+    "colour_source": "from the material"
+   },
+   "light": {
+    "material": "MAT-GLS-OPL-001",
+    "type": "glass",
+    "name_en": "Opal (frosted white) glass",
+    "name_ar": "زجاج أوبال أبيض مصنفر",
+    "colour_hex": "#ebeae5",
+    "colour_family": "white",
+    "colour_ar": "أبيض",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "black",
+   "white"
+  ],
+  "colour_options": [
+   "black",
+   "white"
+  ],
+  "material_types": [
+   "paint",
+   "glass"
+  ],
+  "site_styles": {
+   "core": [
+    "monochrome",
+    "art_deco",
+    "futuristic",
+    "modern"
+   ],
+   "works": [
+    "gothic"
+   ]
+  }
+ },
+ {
+  "code": "STB-CON-FUT-042",
+  "type": "side_table",
+  "section": "furniture",
+  "form_family": "FUT",
+  "name_en": "Tapered cone side table with glow ring",
+  "name_ar": "ترابيزة جنب مخروط بحلقة نور",
+  "styles": [
+   "modern"
+  ],
+  "rooms": [
+   "living",
+   "master_bedroom",
+   "home_office",
+   "majlis"
+  ],
+  "width_m": 0.42,
+  "depth_m": 0.42,
+  "height_m": 0.5,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.2,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "shell": [
+    "MAT-PNT-GWH-001",
+    "MAT-PNT-GBK-001",
+    "MAT-SLD-WHT-001"
+   ],
+   "light": [
+    "MAT-GLS-OPL-001"
+   ]
+  },
+  "default_materials": {
+   "shell": "MAT-PNT-GWH-001",
+   "light": "MAT-GLS-OPL-001"
+  },
+  "price_tier": "mid",
+  "price_sar": 1300,
+  "price_estimated": true,
+  "spec_en": "Side table: a gloss cone tapering to a narrow foot under a flat round top, with a glowing ring where top and cone meet, (size to follow).",
+  "spec_ar": "ترابيزة جنب: مخروط لامع بيضيق لقاعدة رفيعة تحت سطح مدور، بحلقة نور مكان التقاء السطح بالمخروط، (size to follow).",
+  "source": "Procedural (this library, tools/procedural/fut_b61.py, side_cone_tapered)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/furniture/STB/STB-CON-FUT-042/STB-CON-FUT-042.blend",
+   "glb": "library/furniture/STB/STB-CON-FUT-042/STB-CON-FUT-042.glb",
+   "web_glb": "library/furniture/STB/STB-CON-FUT-042/STB-CON-FUT-042_web.glb",
+   "plan_svg": "library/furniture/STB/STB-CON-FUT-042/STB-CON-FUT-042_plan.svg",
+   "ifc": "library/furniture/STB/STB-CON-FUT-042/STB-CON-FUT-042.ifc",
+   "thumb": "library/furniture/STB/STB-CON-FUT-042/STB-CON-FUT-042_thumb.png",
+   "textures": "library/furniture/STB/STB-CON-FUT-042/textures/"
+  },
+  "web_glb_bytes": 128832,
+  "tris_full": 1532,
+  "tris_web": 1532,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Visual review: clean futuristic minimal-monolith form, reads as intended.",
+  "status": "approved",
+  "finish": {
+   "shell": {
+    "material": "MAT-PNT-GWH-001",
+    "type": "paint",
+    "name_en": "White high-gloss lacquer",
+    "name_ar": "طلاء لاكيه أبيض لامع جدًا",
+    "colour_hex": "#f0efeb",
+    "colour_family": "white",
+    "colour_ar": "أبيض",
+    "colour_source": "from the material"
+   },
+   "light": {
+    "material": "MAT-GLS-OPL-001",
+    "type": "glass",
+    "name_en": "Opal (frosted white) glass",
+    "name_ar": "زجاج أوبال أبيض مصنفر",
+    "colour_hex": "#ebeae5",
+    "colour_family": "white",
+    "colour_ar": "أبيض",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "white"
+  ],
+  "colour_options": [
+   "white",
+   "black"
+  ],
+  "material_types": [
+   "paint",
+   "glass"
+  ],
+  "site_styles": {
+   "core": [
+    "futuristic",
+    "monochrome",
+    "modern"
+   ],
+   "works": []
+  }
+ },
+ {
+  "code": "STB-CON-FUT-036",
+  "type": "side_table",
+  "section": "furniture",
+  "form_family": "FUT",
+  "name_en": "Small tapered cone side table, black",
+  "name_ar": "ترابيزة جنب مخروط صغيرة، أسود",
+  "styles": [
+   "modern"
+  ],
+  "rooms": [
+   "living",
+   "master_bedroom",
+   "majlis",
+   "home_office"
+  ],
+  "width_m": 0.36,
+  "depth_m": 0.36,
+  "height_m": 0.55,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.2,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "shell": [
+    "MAT-PNT-GBK-001",
+    "MAT-PNT-GWH-001",
+    "MAT-SLD-WHT-001"
+   ],
+   "light": [
+    "MAT-GLS-OPL-001"
+   ]
+  },
+  "default_materials": {
+   "shell": "MAT-PNT-GBK-001",
+   "light": "MAT-GLS-OPL-001"
+  },
+  "price_tier": "mid",
+  "price_sar": 1150,
+  "price_estimated": true,
+  "spec_en": "Side table 36 cm: the cone side table in black gloss, (size to follow).",
+  "spec_ar": "ترابيزة جنب 36 سم: نفس الترابيزة أسود لامع، (size to follow).",
+  "source": "Procedural (this library, tools/procedural/fut_b61.py, side_cone_tapered)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/furniture/STB/STB-CON-FUT-036/STB-CON-FUT-036.blend",
+   "glb": "library/furniture/STB/STB-CON-FUT-036/STB-CON-FUT-036.glb",
+   "web_glb": "library/furniture/STB/STB-CON-FUT-036/STB-CON-FUT-036_web.glb",
+   "plan_svg": "library/furniture/STB/STB-CON-FUT-036/STB-CON-FUT-036_plan.svg",
+   "ifc": "library/furniture/STB/STB-CON-FUT-036/STB-CON-FUT-036.ifc",
+   "thumb": "library/furniture/STB/STB-CON-FUT-036/STB-CON-FUT-036_thumb.png",
+   "textures": "library/furniture/STB/STB-CON-FUT-036/textures/"
+  },
+  "web_glb_bytes": 128756,
+  "tris_full": 1532,
+  "tris_web": 1532,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Visual review: clean futuristic minimal-monolith form, reads as intended.",
+  "status": "approved",
+  "finish": {
+   "shell": {
+    "material": "MAT-PNT-GBK-001",
+    "type": "paint",
+    "name_en": "Black high-gloss lacquer (piano finish)",
+    "name_ar": "طلاء لاكيه أسود لامع جدًا (تشطيب بيانو)",
+    "colour_hex": "#101010",
+    "colour_family": "black",
+    "colour_ar": "أسود",
+    "colour_source": "from the material"
+   },
+   "light": {
+    "material": "MAT-GLS-OPL-001",
+    "type": "glass",
+    "name_en": "Opal (frosted white) glass",
+    "name_ar": "زجاج أوبال أبيض مصنفر",
+    "colour_hex": "#ebeae5",
+    "colour_family": "white",
+    "colour_ar": "أبيض",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "black",
+   "white"
+  ],
+  "colour_options": [
+   "black",
+   "white"
+  ],
+  "material_types": [
+   "paint",
+   "glass"
+  ],
+  "site_styles": {
+   "core": [
+    "monochrome",
+    "art_deco",
+    "futuristic",
+    "modern"
+   ],
+   "works": [
+    "gothic"
+   ]
+  }
+ },
+ {
+  "code": "CNS-MNF-FUT-140",
+  "type": "console",
+  "section": "furniture",
+  "form_family": "FUT",
+  "name_en": "Floating monolith console",
+  "name_ar": "كونسول مونوليث طاير",
+  "styles": [
+   "modern"
+  ],
+  "rooms": [
+   "entrance",
+   "living",
+   "dining",
+   "majlis"
+  ],
+  "width_m": 1.4,
+  "depth_m": 0.38,
+  "height_m": 0.82,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.4,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "shell": [
+    "MAT-PNT-GWH-001",
+    "MAT-PNT-GBK-001",
+    "MAT-SLD-WHT-001"
+   ],
+   "light": [
+    "MAT-GLS-OPL-001"
+   ]
+  },
+  "default_materials": {
+   "shell": "MAT-PNT-GWH-001",
+   "light": "MAT-GLS-OPL-001"
+  },
+  "price_tier": "premium",
+  "price_sar": 4600,
+  "price_estimated": true,
+  "spec_en": "Console: a solid gloss monolith block on a recessed glowing plinth so it looks to float, with a glowing seam under the top, (size to follow).",
+  "spec_ar": "كونسول: بلوك مونوليث لامع على قاعدة داخلة منورة كأنه طاير، بخط نور تحت السطح، (size to follow).",
+  "source": "Procedural (this library, tools/procedural/fut_b61.py, console_monolith_float)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/furniture/CNS/CNS-MNF-FUT-140/CNS-MNF-FUT-140.blend",
+   "glb": "library/furniture/CNS/CNS-MNF-FUT-140/CNS-MNF-FUT-140.glb",
+   "web_glb": "library/furniture/CNS/CNS-MNF-FUT-140/CNS-MNF-FUT-140_web.glb",
+   "plan_svg": "library/furniture/CNS/CNS-MNF-FUT-140/CNS-MNF-FUT-140_plan.svg",
+   "ifc": "library/furniture/CNS/CNS-MNF-FUT-140/CNS-MNF-FUT-140.ifc",
+   "thumb": "library/furniture/CNS/CNS-MNF-FUT-140/CNS-MNF-FUT-140_thumb.png",
+   "textures": "library/furniture/CNS/CNS-MNF-FUT-140/textures/"
+  },
+  "web_glb_bytes": 155364,
+  "tris_full": 1856,
+  "tris_web": 1856,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Visual review: clean futuristic minimal-monolith form, reads as intended.",
+  "status": "approved",
+  "finish": {
+   "shell": {
+    "material": "MAT-PNT-GWH-001",
+    "type": "paint",
+    "name_en": "White high-gloss lacquer",
+    "name_ar": "طلاء لاكيه أبيض لامع جدًا",
+    "colour_hex": "#f0efeb",
+    "colour_family": "white",
+    "colour_ar": "أبيض",
+    "colour_source": "from the material"
+   },
+   "light": {
+    "material": "MAT-GLS-OPL-001",
+    "type": "glass",
+    "name_en": "Opal (frosted white) glass",
+    "name_ar": "زجاج أوبال أبيض مصنفر",
+    "colour_hex": "#ebeae5",
+    "colour_family": "white",
+    "colour_ar": "أبيض",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "white"
+  ],
+  "colour_options": [
+   "white",
+   "black"
+  ],
+  "material_types": [
+   "paint",
+   "glass"
+  ],
+  "site_styles": {
+   "core": [
+    "futuristic",
+    "monochrome",
+    "modern"
+   ],
+   "works": [
+    "brutalist"
+   ]
+  }
+ },
+ {
+  "code": "CNS-MNF-FUT-100",
+  "type": "console",
+  "section": "furniture",
+  "form_family": "FUT",
+  "name_en": "Short floating monolith console, black",
+  "name_ar": "كونسول مونوليث قصير، أسود",
+  "styles": [
+   "modern"
+  ],
+  "rooms": [
+   "entrance",
+   "master_bedroom",
+   "majlis"
+  ],
+  "width_m": 1.0,
+  "depth_m": 0.38,
+  "height_m": 0.82,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.4,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "shell": [
+    "MAT-PNT-GBK-001",
+    "MAT-PNT-GWH-001",
+    "MAT-SLD-WHT-001"
+   ],
+   "light": [
+    "MAT-GLS-OPL-001"
+   ]
+  },
+  "default_materials": {
+   "shell": "MAT-PNT-GBK-001",
+   "light": "MAT-GLS-OPL-001"
+  },
+  "price_tier": "premium",
+  "price_sar": 3800,
+  "price_estimated": true,
+  "spec_en": "Console 100 cm: the floating monolith in black gloss, (size to follow).",
+  "spec_ar": "كونسول 100 سم: نفس المونوليث أسود لامع، (size to follow).",
+  "source": "Procedural (this library, tools/procedural/fut_b61.py, console_monolith_float)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/furniture/CNS/CNS-MNF-FUT-100/CNS-MNF-FUT-100.blend",
+   "glb": "library/furniture/CNS/CNS-MNF-FUT-100/CNS-MNF-FUT-100.glb",
+   "web_glb": "library/furniture/CNS/CNS-MNF-FUT-100/CNS-MNF-FUT-100_web.glb",
+   "plan_svg": "library/furniture/CNS/CNS-MNF-FUT-100/CNS-MNF-FUT-100_plan.svg",
+   "ifc": "library/furniture/CNS/CNS-MNF-FUT-100/CNS-MNF-FUT-100.ifc",
+   "thumb": "library/furniture/CNS/CNS-MNF-FUT-100/CNS-MNF-FUT-100_thumb.png",
+   "textures": "library/furniture/CNS/CNS-MNF-FUT-100/textures/"
+  },
+  "web_glb_bytes": 156196,
+  "tris_full": 1856,
+  "tris_web": 1856,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Visual review: clean futuristic minimal-monolith form, reads as intended.",
+  "status": "approved",
+  "finish": {
+   "shell": {
+    "material": "MAT-PNT-GBK-001",
+    "type": "paint",
+    "name_en": "Black high-gloss lacquer (piano finish)",
+    "name_ar": "طلاء لاكيه أسود لامع جدًا (تشطيب بيانو)",
+    "colour_hex": "#101010",
+    "colour_family": "black",
+    "colour_ar": "أسود",
+    "colour_source": "from the material"
+   },
+   "light": {
+    "material": "MAT-GLS-OPL-001",
+    "type": "glass",
+    "name_en": "Opal (frosted white) glass",
+    "name_ar": "زجاج أوبال أبيض مصنفر",
+    "colour_hex": "#ebeae5",
+    "colour_family": "white",
+    "colour_ar": "أبيض",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "black",
+   "white"
+  ],
+  "colour_options": [
+   "black",
+   "white"
+  ],
+  "material_types": [
+   "paint",
+   "glass"
+  ],
+  "site_styles": {
+   "core": [
+    "monochrome",
+    "futuristic",
+    "art_deco",
+    "modern"
+   ],
+   "works": [
+    "gothic"
+   ]
+  }
+ },
+ {
+  "code": "BKC-SEM-FUT-100",
+  "type": "bookcase",
+  "section": "furniture",
+  "form_family": "FUT",
+  "name_en": "Light seam box shelf stack",
+  "name_ar": "مكتبة صناديق بخطوط نور",
+  "styles": [
+   "modern"
+  ],
+  "rooms": [
+   "living",
+   "home_office",
+   "children_bedroom"
+  ],
+  "width_m": 1.0,
+  "depth_m": 0.36,
+  "height_m": 1.8,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.5,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "shell": [
+    "MAT-PNT-GWH-001",
+    "MAT-PNT-GBK-001",
+    "MAT-SLD-WHT-001"
+   ],
+   "light": [
+    "MAT-GLS-OPL-001"
+   ]
+  },
+  "default_materials": {
+   "shell": "MAT-PNT-GWH-001",
+   "light": "MAT-GLS-OPL-001"
+  },
+  "price_tier": "premium",
+  "price_sar": 4400,
+  "price_estimated": true,
+  "spec_en": "Bookcase: a stack of five open gloss box shelves separated by glowing LED seams, (size to follow).",
+  "spec_ar": "مكتبة: 5 صناديق رفوف لامعة مفتوحة فوق بعض مفصولة بخطوط LED منورة، (size to follow).",
+  "source": "Procedural (this library, tools/procedural/fut_b61.py, bookcase_seam_stack)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/furniture/BKC/BKC-SEM-FUT-100/BKC-SEM-FUT-100.blend",
+   "glb": "library/furniture/BKC/BKC-SEM-FUT-100/BKC-SEM-FUT-100.glb",
+   "web_glb": "library/furniture/BKC/BKC-SEM-FUT-100/BKC-SEM-FUT-100_web.glb",
+   "plan_svg": "library/furniture/BKC/BKC-SEM-FUT-100/BKC-SEM-FUT-100_plan.svg",
+   "ifc": "library/furniture/BKC/BKC-SEM-FUT-100/BKC-SEM-FUT-100.ifc",
+   "thumb": "library/furniture/BKC/BKC-SEM-FUT-100/BKC-SEM-FUT-100_thumb.png",
+   "textures": "library/furniture/BKC/BKC-SEM-FUT-100/textures/"
+  },
+  "web_glb_bytes": 96660,
+  "tris_full": 668,
+  "tris_web": 668,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Visual review: clean futuristic minimal-monolith form, reads as intended.",
+  "status": "approved",
+  "finish": {
+   "shell": {
+    "material": "MAT-PNT-GWH-001",
+    "type": "paint",
+    "name_en": "White high-gloss lacquer",
+    "name_ar": "طلاء لاكيه أبيض لامع جدًا",
+    "colour_hex": "#f0efeb",
+    "colour_family": "white",
+    "colour_ar": "أبيض",
+    "colour_source": "from the material"
+   },
+   "light": {
+    "material": "MAT-GLS-OPL-001",
+    "type": "glass",
+    "name_en": "Opal (frosted white) glass",
+    "name_ar": "زجاج أوبال أبيض مصنفر",
+    "colour_hex": "#ebeae5",
+    "colour_family": "white",
+    "colour_ar": "أبيض",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "white"
+  ],
+  "colour_options": [
+   "white",
+   "black"
+  ],
+  "material_types": [
+   "paint",
+   "glass"
+  ],
+  "site_styles": {
+   "core": [
+    "futuristic",
+    "monochrome",
+    "modern"
+   ],
+   "works": []
+  }
+ },
+ {
+  "code": "BKC-SEM-FUT-070",
+  "type": "bookcase",
+  "section": "furniture",
+  "form_family": "FUT",
+  "name_en": "Narrow seam shelf stack, black",
+  "name_ar": "مكتبة صناديق ضيقة، أسود",
+  "styles": [
+   "modern"
+  ],
+  "rooms": [
+   "home_office",
+   "master_bedroom"
+  ],
+  "width_m": 0.7,
+  "depth_m": 0.36,
+  "height_m": 1.8,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.5,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "shell": [
+    "MAT-PNT-GBK-001",
+    "MAT-PNT-GWH-001",
+    "MAT-SLD-WHT-001"
+   ],
+   "light": [
+    "MAT-GLS-OPL-001"
+   ]
+  },
+  "default_materials": {
+   "shell": "MAT-PNT-GBK-001",
+   "light": "MAT-GLS-OPL-001"
+  },
+  "price_tier": "premium",
+  "price_sar": 3400,
+  "price_estimated": true,
+  "spec_en": "Bookcase 70 cm: the seam box stack, narrower, in black gloss, (size to follow).",
+  "spec_ar": "مكتبة 70 سم: نفس المكتبة أضيق أسود لامع، (size to follow).",
+  "source": "Procedural (this library, tools/procedural/fut_b61.py, bookcase_seam_stack)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/furniture/BKC/BKC-SEM-FUT-070/BKC-SEM-FUT-070.blend",
+   "glb": "library/furniture/BKC/BKC-SEM-FUT-070/BKC-SEM-FUT-070.glb",
+   "web_glb": "library/furniture/BKC/BKC-SEM-FUT-070/BKC-SEM-FUT-070_web.glb",
+   "plan_svg": "library/furniture/BKC/BKC-SEM-FUT-070/BKC-SEM-FUT-070_plan.svg",
+   "ifc": "library/furniture/BKC/BKC-SEM-FUT-070/BKC-SEM-FUT-070.ifc",
+   "thumb": "library/furniture/BKC/BKC-SEM-FUT-070/BKC-SEM-FUT-070_thumb.png",
+   "textures": "library/furniture/BKC/BKC-SEM-FUT-070/textures/"
+  },
+  "web_glb_bytes": 96908,
+  "tris_full": 668,
+  "tris_web": 668,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Visual review: clean futuristic minimal-monolith form, reads as intended.",
+  "status": "approved",
+  "finish": {
+   "shell": {
+    "material": "MAT-PNT-GBK-001",
+    "type": "paint",
+    "name_en": "Black high-gloss lacquer (piano finish)",
+    "name_ar": "طلاء لاكيه أسود لامع جدًا (تشطيب بيانو)",
+    "colour_hex": "#101010",
+    "colour_family": "black",
+    "colour_ar": "أسود",
+    "colour_source": "from the material"
+   },
+   "light": {
+    "material": "MAT-GLS-OPL-001",
+    "type": "glass",
+    "name_en": "Opal (frosted white) glass",
+    "name_ar": "زجاج أوبال أبيض مصنفر",
+    "colour_hex": "#ebeae5",
+    "colour_family": "white",
+    "colour_ar": "أبيض",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "black",
+   "white"
+  ],
+  "colour_options": [
+   "black",
+   "white"
+  ],
+  "material_types": [
+   "paint",
+   "glass"
+  ],
+  "site_styles": {
+   "core": [
+    "monochrome",
+    "art_deco",
+    "futuristic",
+    "modern"
+   ],
+   "works": [
+    "gothic"
+   ]
+  }
+ },
+ {
+  "code": "TVU-MNS-FUT-200",
+  "type": "tv_unit",
+  "section": "furniture",
+  "form_family": "FUT",
+  "name_en": "Monolith media unit with light seam",
+  "name_ar": "وحدة تلفزيون مونوليث بخط نور",
+  "styles": [
+   "modern"
+  ],
+  "rooms": [
+   "living",
+   "master_bedroom"
+  ],
+  "width_m": 2.0,
+  "depth_m": 0.42,
+  "height_m": 0.44,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.6,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "shell": [
+    "MAT-PNT-GWH-001",
+    "MAT-PNT-GBK-001",
+    "MAT-SLD-WHT-001"
+   ],
+   "door": [
+    "MAT-PNT-GWH-001",
+    "MAT-PNT-GBK-001",
+    "MAT-SLD-WHT-001"
+   ],
+   "light": [
+    "MAT-GLS-OPL-001"
+   ]
+  },
+  "default_materials": {
+   "shell": "MAT-PNT-GWH-001",
+   "door": "MAT-PNT-GWH-001",
+   "light": "MAT-GLS-OPL-001"
+  },
+  "price_tier": "premium",
+  "price_sar": 6200,
+  "price_estimated": true,
+  "spec_en": "Media unit: a solid gloss monolith low unit split by one glowing horizontal seam, push-open drawers below it, on a recessed glowing plinth, (size to follow).",
+  "spec_ar": "وحدة تلفزيون: مونوليث لامع واطي مقسوم بخط نور أفقي، بأدراج بالضغط تحته، على قاعدة داخلة منورة، (size to follow).",
+  "source": "Procedural (this library, tools/procedural/fut_b61.py, tv_unit_monolith)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/furniture/TVU/TVU-MNS-FUT-200/TVU-MNS-FUT-200.blend",
+   "glb": "library/furniture/TVU/TVU-MNS-FUT-200/TVU-MNS-FUT-200.glb",
+   "web_glb": "library/furniture/TVU/TVU-MNS-FUT-200/TVU-MNS-FUT-200_web.glb",
+   "plan_svg": "library/furniture/TVU/TVU-MNS-FUT-200/TVU-MNS-FUT-200_plan.svg",
+   "ifc": "library/furniture/TVU/TVU-MNS-FUT-200/TVU-MNS-FUT-200.ifc",
+   "thumb": "library/furniture/TVU/TVU-MNS-FUT-200/TVU-MNS-FUT-200_thumb.png",
+   "textures": "library/furniture/TVU/TVU-MNS-FUT-200/textures/"
+  },
+  "web_glb_bytes": 128976,
+  "tris_full": 1380,
+  "tris_web": 1380,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Visual review: clean futuristic minimal-monolith form, reads as intended.",
+  "status": "approved",
+  "finish": {
+   "shell": {
+    "material": "MAT-PNT-GWH-001",
+    "type": "paint",
+    "name_en": "White high-gloss lacquer",
+    "name_ar": "طلاء لاكيه أبيض لامع جدًا",
+    "colour_hex": "#f0efeb",
+    "colour_family": "white",
+    "colour_ar": "أبيض",
+    "colour_source": "from the material"
+   },
+   "door": {
+    "material": "MAT-PNT-GWH-001",
+    "type": "paint",
+    "name_en": "White high-gloss lacquer",
+    "name_ar": "طلاء لاكيه أبيض لامع جدًا",
+    "colour_hex": "#f0efeb",
+    "colour_family": "white",
+    "colour_ar": "أبيض",
+    "colour_source": "from the material"
+   },
+   "light": {
+    "material": "MAT-GLS-OPL-001",
+    "type": "glass",
+    "name_en": "Opal (frosted white) glass",
+    "name_ar": "زجاج أوبال أبيض مصنفر",
+    "colour_hex": "#ebeae5",
+    "colour_family": "white",
+    "colour_ar": "أبيض",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "white"
+  ],
+  "colour_options": [
+   "white",
+   "black"
+  ],
+  "material_types": [
+   "paint",
+   "glass"
+  ],
+  "site_styles": {
+   "core": [
+    "futuristic",
+    "monochrome",
+    "modern"
+   ],
+   "works": []
+  }
+ },
+ {
+  "code": "TVU-MNS-FUT-260",
+  "type": "tv_unit",
+  "section": "furniture",
+  "form_family": "FUT",
+  "name_en": "Long monolith media unit, black",
+  "name_ar": "وحدة تلفزيون مونوليث طويلة، أسود",
+  "styles": [
+   "modern"
+  ],
+  "rooms": [
+   "living",
+   "majlis"
+  ],
+  "width_m": 2.6,
+  "depth_m": 0.42,
+  "height_m": 0.44,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.6,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "shell": [
+    "MAT-PNT-GBK-001",
+    "MAT-PNT-GWH-001",
+    "MAT-SLD-WHT-001"
+   ],
+   "door": [
+    "MAT-PNT-GBK-001",
+    "MAT-PNT-GWH-001",
+    "MAT-SLD-WHT-001"
+   ],
+   "light": [
+    "MAT-GLS-OPL-001"
+   ]
+  },
+  "default_materials": {
+   "shell": "MAT-PNT-GBK-001",
+   "door": "MAT-PNT-GBK-001",
+   "light": "MAT-GLS-OPL-001"
+  },
+  "price_tier": "luxury",
+  "price_sar": 7600,
+  "price_estimated": true,
+  "spec_en": "Media unit 260 cm: the monolith unit in black gloss, (size to follow).",
+  "spec_ar": "وحدة تلفزيون 260 سم: نفس الوحدة أسود لامع، (size to follow).",
+  "source": "Procedural (this library, tools/procedural/fut_b61.py, tv_unit_monolith)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/furniture/TVU/TVU-MNS-FUT-260/TVU-MNS-FUT-260.blend",
+   "glb": "library/furniture/TVU/TVU-MNS-FUT-260/TVU-MNS-FUT-260.glb",
+   "web_glb": "library/furniture/TVU/TVU-MNS-FUT-260/TVU-MNS-FUT-260_web.glb",
+   "plan_svg": "library/furniture/TVU/TVU-MNS-FUT-260/TVU-MNS-FUT-260_plan.svg",
+   "ifc": "library/furniture/TVU/TVU-MNS-FUT-260/TVU-MNS-FUT-260.ifc",
+   "thumb": "library/furniture/TVU/TVU-MNS-FUT-260/TVU-MNS-FUT-260_thumb.png",
+   "textures": "library/furniture/TVU/TVU-MNS-FUT-260/textures/"
+  },
+  "web_glb_bytes": 129232,
+  "tris_full": 1380,
+  "tris_web": 1380,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Visual review: clean futuristic minimal-monolith form, reads as intended.",
+  "status": "approved",
+  "finish": {
+   "shell": {
+    "material": "MAT-PNT-GBK-001",
+    "type": "paint",
+    "name_en": "Black high-gloss lacquer (piano finish)",
+    "name_ar": "طلاء لاكيه أسود لامع جدًا (تشطيب بيانو)",
+    "colour_hex": "#101010",
+    "colour_family": "black",
+    "colour_ar": "أسود",
+    "colour_source": "from the material"
+   },
+   "door": {
+    "material": "MAT-PNT-GBK-001",
+    "type": "paint",
+    "name_en": "Black high-gloss lacquer (piano finish)",
+    "name_ar": "طلاء لاكيه أسود لامع جدًا (تشطيب بيانو)",
+    "colour_hex": "#101010",
+    "colour_family": "black",
+    "colour_ar": "أسود",
+    "colour_source": "from the material"
+   },
+   "light": {
+    "material": "MAT-GLS-OPL-001",
+    "type": "glass",
+    "name_en": "Opal (frosted white) glass",
+    "name_ar": "زجاج أوبال أبيض مصنفر",
+    "colour_hex": "#ebeae5",
+    "colour_family": "white",
+    "colour_ar": "أبيض",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "black",
+   "white"
+  ],
+  "colour_options": [
+   "black",
+   "white"
+  ],
+  "material_types": [
+   "paint",
+   "glass"
+  ],
+  "site_styles": {
+   "core": [
+    "monochrome",
+    "art_deco",
+    "futuristic",
+    "modern"
+   ],
+   "works": [
+    "gothic"
+   ]
+  }
+ },
+ {
+  "code": "MJL-MNS-FUT-200",
+  "type": "majlis_seating",
+  "section": "furniture",
+  "form_family": "FUT",
+  "name_en": "Monolith majlis seating with light seam",
+  "name_ar": "جلسة مجلس مونوليث بخط نور",
+  "styles": [
+   "modern"
+  ],
+  "rooms": [
+   "majlis"
+  ],
+  "width_m": 2.0,
+  "depth_m": 0.839,
+  "height_m": 0.623,
+  "seat_height_m": 0.3,
+  "seats": 3,
+  "clearance_m": {
+   "front": 0.8,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "shell": [
+    "MAT-PNT-GWH-001",
+    "MAT-PNT-GBK-001",
+    "MAT-SLD-WHT-001"
+   ],
+   "light": [
+    "MAT-GLS-OPL-001"
+   ],
+   "fabric": [
+    "MAT-LEA-WHT-029",
+    "MAT-BCL-GRY-001",
+    "MAT-FAB-FOG-066",
+    "MAT-LEA-BLK-029",
+    "MAT-FAB-GRY-084"
+   ]
+  },
+  "default_materials": {
+   "shell": "MAT-PNT-GWH-001",
+   "light": "MAT-GLS-OPL-001",
+   "fabric": "MAT-LEA-WHT-029"
+  },
+  "price_tier": "luxury",
+  "price_sar": 8600,
+  "price_estimated": true,
+  "spec_en": "Majlis seating: a low gloss monolith platform with a glowing seam round its base and white upholstered seat and back cushions, seat 30 cm, (size to follow).",
+  "spec_ar": "جلسة مجلس: منصة مونوليث لامعة واطية بخط نور حوالين القاعدة ومخدات قعدة وضهر منجدة بيضا، القعدة 30 سم، (size to follow).",
+  "source": "Procedural (this library, tools/procedural/fut_b61.py, majlis_monolith_seat)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/furniture/MJL/MJL-MNS-FUT-200/MJL-MNS-FUT-200.blend",
+   "glb": "library/furniture/MJL/MJL-MNS-FUT-200/MJL-MNS-FUT-200.glb",
+   "web_glb": "library/furniture/MJL/MJL-MNS-FUT-200/MJL-MNS-FUT-200_web.glb",
+   "plan_svg": "library/furniture/MJL/MJL-MNS-FUT-200/MJL-MNS-FUT-200_plan.svg",
+   "ifc": "library/furniture/MJL/MJL-MNS-FUT-200/MJL-MNS-FUT-200.ifc",
+   "thumb": "library/furniture/MJL/MJL-MNS-FUT-200/MJL-MNS-FUT-200_thumb.png",
+   "textures": "library/furniture/MJL/MJL-MNS-FUT-200/textures/"
+  },
+  "web_glb_bytes": 725936,
+  "tris_full": 47124,
+  "tris_web": 47124,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Visual review: clean futuristic minimal-monolith form, reads as intended.",
+  "status": "approved",
+  "finish": {
+   "shell": {
+    "material": "MAT-PNT-GWH-001",
+    "type": "paint",
+    "name_en": "White high-gloss lacquer",
+    "name_ar": "طلاء لاكيه أبيض لامع جدًا",
+    "colour_hex": "#f0efeb",
+    "colour_family": "white",
+    "colour_ar": "أبيض",
+    "colour_source": "from the material"
+   },
+   "light": {
+    "material": "MAT-GLS-OPL-001",
+    "type": "glass",
+    "name_en": "Opal (frosted white) glass",
+    "name_ar": "زجاج أوبال أبيض مصنفر",
+    "colour_hex": "#ebeae5",
+    "colour_family": "white",
+    "colour_ar": "أبيض",
+    "colour_source": "from the material"
+   },
+   "fabric": {
+    "material": "MAT-LEA-WHT-029",
+    "type": "leather",
+    "name_en": "Full-grain leather, white",
+    "name_ar": "جلد طبيعي فل جرين، أبيض",
+    "colour_hex": "#e7e3da",
+    "colour_family": "white",
+    "colour_ar": "أبيض",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "white"
+  ],
+  "colour_options": [
+   "white",
+   "black",
+   "grey"
+  ],
+  "material_types": [
+   "paint",
+   "glass",
+   "leather"
+  ],
+  "site_styles": {
+   "core": [
+    "futuristic",
+    "monochrome"
+   ],
+   "works": []
+  }
+ },
+ {
+  "code": "MJL-MNS-FUT-320",
+  "type": "majlis_seating",
+  "section": "furniture",
+  "form_family": "FUT",
+  "name_en": "Long monolith majlis seating, black and grey",
+  "name_ar": "جلسة مجلس مونوليث طويلة، أسود ورمادي",
+  "styles": [
+   "modern"
+  ],
+  "rooms": [
+   "majlis"
+  ],
+  "width_m": 3.2,
+  "depth_m": 0.839,
+  "height_m": 0.623,
+  "seat_height_m": 0.3,
+  "seats": 5,
+  "clearance_m": {
+   "front": 0.8,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "shell": [
+    "MAT-PNT-GBK-001",
+    "MAT-PNT-GWH-001",
+    "MAT-SLD-WHT-001"
+   ],
+   "light": [
+    "MAT-GLS-OPL-001"
+   ],
+   "fabric": [
+    "MAT-BCL-GRY-001",
+    "MAT-LEA-WHT-029",
+    "MAT-FAB-FOG-066",
+    "MAT-LEA-BLK-029",
+    "MAT-FAB-GRY-084"
+   ]
+  },
+  "default_materials": {
+   "shell": "MAT-PNT-GBK-001",
+   "light": "MAT-GLS-OPL-001",
+   "fabric": "MAT-BCL-GRY-001"
+  },
+  "price_tier": "luxury",
+  "price_sar": 12800,
+  "price_estimated": true,
+  "spec_en": "Majlis seating 320 cm: the monolith platform in black gloss with grey boucle, (size to follow).",
+  "spec_ar": "جلسة مجلس 320 سم: نفس المنصة أسود لامع ببوكليه رمادي، (size to follow).",
+  "source": "Procedural (this library, tools/procedural/fut_b61.py, majlis_monolith_seat)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/furniture/MJL/MJL-MNS-FUT-320/MJL-MNS-FUT-320.blend",
+   "glb": "library/furniture/MJL/MJL-MNS-FUT-320/MJL-MNS-FUT-320.glb",
+   "web_glb": "library/furniture/MJL/MJL-MNS-FUT-320/MJL-MNS-FUT-320_web.glb",
+   "plan_svg": "library/furniture/MJL/MJL-MNS-FUT-320/MJL-MNS-FUT-320_plan.svg",
+   "ifc": "library/furniture/MJL/MJL-MNS-FUT-320/MJL-MNS-FUT-320.ifc",
+   "thumb": "library/furniture/MJL/MJL-MNS-FUT-320/MJL-MNS-FUT-320_thumb.png",
+   "textures": "library/furniture/MJL/MJL-MNS-FUT-320/textures/"
+  },
+  "web_glb_bytes": 864072,
+  "tris_full": 77580,
+  "tris_web": 24000,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Visual review: clean futuristic minimal-monolith form, reads as intended.",
+  "status": "approved",
+  "finish": {
+   "shell": {
+    "material": "MAT-PNT-GBK-001",
+    "type": "paint",
+    "name_en": "Black high-gloss lacquer (piano finish)",
+    "name_ar": "طلاء لاكيه أسود لامع جدًا (تشطيب بيانو)",
+    "colour_hex": "#101010",
+    "colour_family": "black",
+    "colour_ar": "أسود",
+    "colour_source": "from the material"
+   },
+   "light": {
+    "material": "MAT-GLS-OPL-001",
+    "type": "glass",
+    "name_en": "Opal (frosted white) glass",
+    "name_ar": "زجاج أوبال أبيض مصنفر",
+    "colour_hex": "#ebeae5",
+    "colour_family": "white",
+    "colour_ar": "أبيض",
+    "colour_source": "from the material"
+   },
+   "fabric": {
+    "material": "MAT-BCL-GRY-001",
+    "type": "fabric",
+    "name_en": "Boucle upholstery fabric, grey",
+    "name_ar": "قماش بوكليه، رمادي",
+    "colour_hex": "#9f9c96",
+    "colour_family": "grey",
+    "colour_ar": "رمادي",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "black",
+   "white",
+   "grey"
+  ],
+  "colour_options": [
+   "black",
+   "white",
+   "grey"
+  ],
+  "material_types": [
+   "paint",
+   "glass",
+   "fabric"
+  ],
+  "site_styles": {
+   "core": [
+    "monochrome",
+    "futuristic"
+   ],
+   "works": []
+  }
+ },
+ {
+  "code": "DTB-MNS-FUT-200",
+  "type": "dining_table",
+  "section": "furniture",
+  "form_family": "FUT",
+  "name_en": "Floating top monolith dining table",
+  "name_ar": "ترابيزة سفرة مونوليث بسطح طاير",
+  "styles": [
+   "modern"
+  ],
+  "rooms": [
+   "dining"
+  ],
+  "width_m": 2.0,
+  "depth_m": 1.0,
+  "height_m": 0.75,
+  "seat_height_m": 0.75,
+  "seats": 6,
+  "clearance_m": {
+   "front": 0.9,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "top": [
+    "MAT-PNT-GWH-001",
+    "MAT-PNT-GBK-001",
+    "MAT-SLD-WHT-001"
+   ],
+   "base": [
+    "MAT-PNT-GWH-001",
+    "MAT-PNT-GBK-001",
+    "MAT-SLD-WHT-001"
+   ],
+   "light": [
+    "MAT-GLS-OPL-001"
+   ]
+  },
+  "default_materials": {
+   "top": "MAT-PNT-GWH-001",
+   "base": "MAT-PNT-GWH-001",
+   "light": "MAT-GLS-OPL-001"
+  },
+  "price_tier": "luxury",
+  "price_sar": 9800,
+  "price_estimated": true,
+  "spec_en": "Dining table: a gloss top floating on a glowing seam over a solid gloss monolith pedestal block, (size to follow).",
+  "spec_ar": "ترابيزة سفرة: سطح لامع طاير على خط نور فوق قاعدة مونوليث لامعة مصمتة، (size to follow).",
+  "source": "Procedural (this library, tools/procedural/fut_b61.py, dining_monolith_seam)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/furniture/DTB/DTB-MNS-FUT-200/DTB-MNS-FUT-200.blend",
+   "glb": "library/furniture/DTB/DTB-MNS-FUT-200/DTB-MNS-FUT-200.glb",
+   "web_glb": "library/furniture/DTB/DTB-MNS-FUT-200/DTB-MNS-FUT-200_web.glb",
+   "plan_svg": "library/furniture/DTB/DTB-MNS-FUT-200/DTB-MNS-FUT-200_plan.svg",
+   "ifc": "library/furniture/DTB/DTB-MNS-FUT-200/DTB-MNS-FUT-200.ifc",
+   "thumb": "library/furniture/DTB/DTB-MNS-FUT-200/DTB-MNS-FUT-200_thumb.png",
+   "textures": "library/furniture/DTB/DTB-MNS-FUT-200/textures/"
+  },
+  "web_glb_bytes": 115944,
+  "tris_full": 1028,
+  "tris_web": 1028,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Visual review: clean futuristic minimal-monolith form, reads as intended.",
+  "status": "approved",
+  "finish": {
+   "top": {
+    "material": "MAT-PNT-GWH-001",
+    "type": "paint",
+    "name_en": "White high-gloss lacquer",
+    "name_ar": "طلاء لاكيه أبيض لامع جدًا",
+    "colour_hex": "#f0efeb",
+    "colour_family": "white",
+    "colour_ar": "أبيض",
+    "colour_source": "from the material"
+   },
+   "base": {
+    "material": "MAT-PNT-GWH-001",
+    "type": "paint",
+    "name_en": "White high-gloss lacquer",
+    "name_ar": "طلاء لاكيه أبيض لامع جدًا",
+    "colour_hex": "#f0efeb",
+    "colour_family": "white",
+    "colour_ar": "أبيض",
+    "colour_source": "from the material"
+   },
+   "light": {
+    "material": "MAT-GLS-OPL-001",
+    "type": "glass",
+    "name_en": "Opal (frosted white) glass",
+    "name_ar": "زجاج أوبال أبيض مصنفر",
+    "colour_hex": "#ebeae5",
+    "colour_family": "white",
+    "colour_ar": "أبيض",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "white"
+  ],
+  "colour_options": [
+   "white",
+   "black"
+  ],
+  "material_types": [
+   "paint",
+   "glass"
+  ],
+  "site_styles": {
+   "core": [
+    "futuristic",
+    "monochrome",
+    "modern"
+   ],
+   "works": [
+    "brutalist"
+   ]
+  }
+ },
+ {
+  "code": "DTB-MNS-FUT-240",
+  "type": "dining_table",
+  "section": "furniture",
+  "form_family": "FUT",
+  "name_en": "Long monolith dining table, black",
+  "name_ar": "ترابيزة سفرة مونوليث طويلة، أسود",
+  "styles": [
+   "modern"
+  ],
+  "rooms": [
+   "dining"
+  ],
+  "width_m": 2.4,
+  "depth_m": 1.05,
+  "height_m": 0.75,
+  "seat_height_m": 0.75,
+  "seats": 8,
+  "clearance_m": {
+   "front": 0.9,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "top": [
+    "MAT-PNT-GBK-001",
+    "MAT-PNT-GWH-001",
+    "MAT-SLD-WHT-001"
+   ],
+   "base": [
+    "MAT-PNT-GBK-001",
+    "MAT-PNT-GWH-001",
+    "MAT-SLD-WHT-001"
+   ],
+   "light": [
+    "MAT-GLS-OPL-001"
+   ]
+  },
+  "default_materials": {
+   "top": "MAT-PNT-GBK-001",
+   "base": "MAT-PNT-GBK-001",
+   "light": "MAT-GLS-OPL-001"
+  },
+  "price_tier": "luxury",
+  "price_sar": 11900,
+  "price_estimated": true,
+  "spec_en": "Dining table 240 cm: the floating top monolith in black gloss, (size to follow).",
+  "spec_ar": "ترابيزة سفرة 240 سم: نفس الترابيزة أسود لامع، (size to follow).",
+  "source": "Procedural (this library, tools/procedural/fut_b61.py, dining_monolith_seam)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/furniture/DTB/DTB-MNS-FUT-240/DTB-MNS-FUT-240.blend",
+   "glb": "library/furniture/DTB/DTB-MNS-FUT-240/DTB-MNS-FUT-240.glb",
+   "web_glb": "library/furniture/DTB/DTB-MNS-FUT-240/DTB-MNS-FUT-240_web.glb",
+   "plan_svg": "library/furniture/DTB/DTB-MNS-FUT-240/DTB-MNS-FUT-240_plan.svg",
+   "ifc": "library/furniture/DTB/DTB-MNS-FUT-240/DTB-MNS-FUT-240.ifc",
+   "thumb": "library/furniture/DTB/DTB-MNS-FUT-240/DTB-MNS-FUT-240_thumb.png",
+   "textures": "library/furniture/DTB/DTB-MNS-FUT-240/textures/"
+  },
+  "web_glb_bytes": 116204,
+  "tris_full": 1028,
+  "tris_web": 1028,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Visual review: clean futuristic minimal-monolith form, reads as intended.",
+  "status": "approved",
+  "finish": {
+   "top": {
+    "material": "MAT-PNT-GBK-001",
+    "type": "paint",
+    "name_en": "Black high-gloss lacquer (piano finish)",
+    "name_ar": "طلاء لاكيه أسود لامع جدًا (تشطيب بيانو)",
+    "colour_hex": "#101010",
+    "colour_family": "black",
+    "colour_ar": "أسود",
+    "colour_source": "from the material"
+   },
+   "base": {
+    "material": "MAT-PNT-GBK-001",
+    "type": "paint",
+    "name_en": "Black high-gloss lacquer (piano finish)",
+    "name_ar": "طلاء لاكيه أسود لامع جدًا (تشطيب بيانو)",
+    "colour_hex": "#101010",
+    "colour_family": "black",
+    "colour_ar": "أسود",
+    "colour_source": "from the material"
+   },
+   "light": {
+    "material": "MAT-GLS-OPL-001",
+    "type": "glass",
+    "name_en": "Opal (frosted white) glass",
+    "name_ar": "زجاج أوبال أبيض مصنفر",
+    "colour_hex": "#ebeae5",
+    "colour_family": "white",
+    "colour_ar": "أبيض",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "black",
+   "white"
+  ],
+  "colour_options": [
+   "black",
+   "white"
+  ],
+  "material_types": [
+   "paint",
+   "glass"
+  ],
+  "site_styles": {
+   "core": [
+    "monochrome",
+    "futuristic",
+    "art_deco",
+    "modern"
+   ],
+   "works": [
+    "gothic"
+   ]
+  }
+ },
+ {
+  "code": "DCH-CON-FUT-048",
+  "type": "dining_chair",
+  "section": "furniture",
+  "form_family": "FUT",
+  "name_en": "Cone leg dining chair",
+  "name_ar": "كرسي سفرة برجل مخروط",
+  "styles": [
+   "modern"
+  ],
+  "rooms": [
+   "dining",
+   "home_office"
+  ],
+  "width_m": 0.48,
+  "depth_m": 0.548,
+  "height_m": 0.818,
+  "seat_height_m": 0.46,
+  "seats": 1,
+  "clearance_m": {
+   "front": 0.3,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "shell": [
+    "MAT-PNT-GWH-001",
+    "MAT-PNT-GBK-001",
+    "MAT-SLD-WHT-001"
+   ],
+   "fabric": [
+    "MAT-LEA-WHT-029",
+    "MAT-BCL-GRY-001",
+    "MAT-FAB-FOG-066",
+    "MAT-LEA-BLK-029",
+    "MAT-FAB-GRY-084"
+   ]
+  },
+  "default_materials": {
+   "shell": "MAT-PNT-GWH-001",
+   "fabric": "MAT-LEA-WHT-029"
+  },
+  "price_tier": "mid",
+  "price_sar": 1550,
+  "price_estimated": true,
+  "spec_en": "Dining chair: a white leather seat and back pad on a gloss shell carried by one central tapered cone leg, (size to follow).",
+  "spec_ar": "كرسي سفرة: قعدة وضهر جلد أبيض على جسم لامع شايله رجل مخروط واحدة في النص، (size to follow).",
+  "source": "Procedural (this library, tools/procedural/fut_b61.py, dining_chair_cone_leg)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/furniture/DCH/DCH-CON-FUT-048/DCH-CON-FUT-048.blend",
+   "glb": "library/furniture/DCH/DCH-CON-FUT-048/DCH-CON-FUT-048.glb",
+   "web_glb": "library/furniture/DCH/DCH-CON-FUT-048/DCH-CON-FUT-048_web.glb",
+   "plan_svg": "library/furniture/DCH/DCH-CON-FUT-048/DCH-CON-FUT-048_plan.svg",
+   "ifc": "library/furniture/DCH/DCH-CON-FUT-048/DCH-CON-FUT-048.ifc",
+   "thumb": "library/furniture/DCH/DCH-CON-FUT-048/DCH-CON-FUT-048_thumb.png",
+   "textures": "library/furniture/DCH/DCH-CON-FUT-048/textures/"
+  },
+  "web_glb_bytes": 738348,
+  "tris_full": 2160,
+  "tris_web": 2160,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Visual review: clean futuristic minimal-monolith form, reads as intended.",
+  "status": "approved",
+  "finish": {
+   "shell": {
+    "material": "MAT-PNT-GWH-001",
+    "type": "paint",
+    "name_en": "White high-gloss lacquer",
+    "name_ar": "طلاء لاكيه أبيض لامع جدًا",
+    "colour_hex": "#f0efeb",
+    "colour_family": "white",
+    "colour_ar": "أبيض",
+    "colour_source": "from the material"
+   },
+   "fabric": {
+    "material": "MAT-LEA-WHT-029",
+    "type": "leather",
+    "name_en": "Full-grain leather, white",
+    "name_ar": "جلد طبيعي فل جرين، أبيض",
+    "colour_hex": "#e7e3da",
+    "colour_family": "white",
+    "colour_ar": "أبيض",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "white"
+  ],
+  "colour_options": [
+   "white",
+   "black",
+   "grey"
+  ],
+  "material_types": [
+   "paint",
+   "leather"
+  ],
+  "site_styles": {
+   "core": [
+    "futuristic",
+    "monochrome",
+    "modern"
+   ],
+   "works": [
+    "loft",
+    "industrial",
+    "modern_luxury"
+   ]
+  }
+ },
+ {
+  "code": "DCH-CON-FUT-049",
+  "type": "dining_chair",
+  "section": "furniture",
+  "form_family": "FUT",
+  "name_en": "Cone leg dining chair, black",
+  "name_ar": "كرسي سفرة رجل مخروط، أسود",
+  "styles": [
+   "modern"
+  ],
+  "rooms": [
+   "dining"
+  ],
+  "width_m": 0.48,
+  "depth_m": 0.548,
+  "height_m": 0.818,
+  "seat_height_m": 0.46,
+  "seats": 1,
+  "clearance_m": {
+   "front": 0.3,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "shell": [
+    "MAT-PNT-GBK-001",
+    "MAT-PNT-GWH-001",
+    "MAT-SLD-WHT-001"
+   ],
+   "fabric": [
+    "MAT-LEA-BLK-029",
+    "MAT-LEA-WHT-029",
+    "MAT-BCL-GRY-001",
+    "MAT-FAB-FOG-066",
+    "MAT-FAB-GRY-084"
+   ]
+  },
+  "default_materials": {
+   "shell": "MAT-PNT-GBK-001",
+   "fabric": "MAT-LEA-BLK-029"
+  },
+  "price_tier": "mid",
+  "price_sar": 1550,
+  "price_estimated": true,
+  "spec_en": "Dining chair: the cone leg chair in black gloss with black leather, (size to follow).",
+  "spec_ar": "كرسي سفرة: نفس الكرسي أسود لامع بجلد أسود، (size to follow).",
+  "source": "Procedural (this library, tools/procedural/fut_b61.py, dining_chair_cone_leg)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/furniture/DCH/DCH-CON-FUT-049/DCH-CON-FUT-049.blend",
+   "glb": "library/furniture/DCH/DCH-CON-FUT-049/DCH-CON-FUT-049.glb",
+   "web_glb": "library/furniture/DCH/DCH-CON-FUT-049/DCH-CON-FUT-049_web.glb",
+   "plan_svg": "library/furniture/DCH/DCH-CON-FUT-049/DCH-CON-FUT-049_plan.svg",
+   "ifc": "library/furniture/DCH/DCH-CON-FUT-049/DCH-CON-FUT-049.ifc",
+   "thumb": "library/furniture/DCH/DCH-CON-FUT-049/DCH-CON-FUT-049_thumb.png",
+   "textures": "library/furniture/DCH/DCH-CON-FUT-049/textures/"
+  },
+  "web_glb_bytes": 754524,
+  "tris_full": 2160,
+  "tris_web": 2160,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Visual review: clean futuristic minimal-monolith form, reads as intended.",
+  "status": "approved",
+  "finish": {
+   "shell": {
+    "material": "MAT-PNT-GBK-001",
+    "type": "paint",
+    "name_en": "Black high-gloss lacquer (piano finish)",
+    "name_ar": "طلاء لاكيه أسود لامع جدًا (تشطيب بيانو)",
+    "colour_hex": "#101010",
+    "colour_family": "black",
+    "colour_ar": "أسود",
+    "colour_source": "from the material"
+   },
+   "fabric": {
+    "material": "MAT-LEA-BLK-029",
+    "type": "leather",
+    "name_en": "Full-grain leather, black",
+    "name_ar": "جلد طبيعي كامل الحبيبات، أسود",
+    "colour_hex": "#272422",
+    "colour_family": "black",
+    "colour_ar": "أسود",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "black"
+  ],
+  "colour_options": [
+   "black",
+   "white",
+   "grey"
+  ],
+  "material_types": [
+   "paint",
+   "leather"
+  ],
+  "site_styles": {
+   "core": [
+    "monochrome",
+    "dark_academia",
+    "modern",
+    "futuristic"
+   ],
+   "works": [
+    "moody_modern",
+    "modern_luxury",
+    "bauhaus",
+    "gothic",
+    "industrial",
+    "loft",
+    "hotel_luxe",
+    "art_deco"
+   ]
+  }
+ },
+ {
+  "code": "BED-MNS-FUT-180",
+  "type": "bed",
+  "section": "furniture",
+  "form_family": "FUT",
+  "name_en": "Floating monolith bed with light seam headboard",
+  "name_ar": "سرير مونوليث طاير بضهر خط نور",
+  "styles": [
+   "modern"
+  ],
+  "rooms": [
+   "master_bedroom"
+  ],
+  "width_m": 1.94,
+  "depth_m": 2.19,
+  "height_m": 1.0,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.6,
+   "back": 0.0,
+   "left": 0.6,
+   "right": 0.6
+  },
+  "parts": {
+   "shell": [
+    "MAT-PNT-GWH-001",
+    "MAT-PNT-GBK-001",
+    "MAT-SLD-WHT-001"
+   ],
+   "light": [
+    "MAT-GLS-OPL-001"
+   ],
+   "base": [
+    "MAT-MET-BLK-046",
+    "MAT-MET-CHR-001"
+   ],
+   "bedding": [
+    "MAT-FAB-WHT-066",
+    "MAT-FAB-FOG-066",
+    "MAT-FAB-STN-066"
+   ],
+   "cushion": [
+    "MAT-FAB-FOG-066",
+    "MAT-BCL-GRY-001",
+    "MAT-LEA-WHT-029"
+   ]
+  },
+  "default_materials": {
+   "shell": "MAT-PNT-GWH-001",
+   "light": "MAT-GLS-OPL-001",
+   "base": "MAT-MET-BLK-046",
+   "bedding": "MAT-FAB-WHT-066",
+   "cushion": "MAT-FAB-FOG-066"
+  },
+  "price_tier": "luxury",
+  "price_sar": 14800,
+  "price_estimated": true,
+  "spec_en": "Bed: a solid gloss monolith base floating on a glowing plinth, with a tall monolith headboard split by a glowing horizontal seam, (size to follow).",
+  "spec_ar": "سرير: قاعدة مونوليث لامعة كأنها طايرة فوق قاعدة منورة، بضهر مونوليث عالي مقسوم بخط نور أفقي، (size to follow).",
+  "source": "Procedural (this library, tools/procedural/fut_b61.py, bed_monolith_seam)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/furniture/BED/BED-MNS-FUT-180/BED-MNS-FUT-180.blend",
+   "glb": "library/furniture/BED/BED-MNS-FUT-180/BED-MNS-FUT-180.glb",
+   "web_glb": "library/furniture/BED/BED-MNS-FUT-180/BED-MNS-FUT-180_web.glb",
+   "plan_svg": "library/furniture/BED/BED-MNS-FUT-180/BED-MNS-FUT-180_plan.svg",
+   "ifc": "library/furniture/BED/BED-MNS-FUT-180/BED-MNS-FUT-180.ifc",
+   "thumb": "library/furniture/BED/BED-MNS-FUT-180/BED-MNS-FUT-180_thumb.png",
+   "textures": "library/furniture/BED/BED-MNS-FUT-180/textures/"
+  },
+  "web_glb_bytes": 988020,
+  "tris_full": 92300,
+  "tris_web": 23998,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Visual review: clean futuristic minimal-monolith form, reads as intended.",
+  "status": "approved",
+  "finish": {
+   "shell": {
+    "material": "MAT-PNT-GWH-001",
+    "type": "paint",
+    "name_en": "White high-gloss lacquer",
+    "name_ar": "طلاء لاكيه أبيض لامع جدًا",
+    "colour_hex": "#f0efeb",
+    "colour_family": "white",
+    "colour_ar": "أبيض",
+    "colour_source": "from the material"
+   },
+   "light": {
+    "material": "MAT-GLS-OPL-001",
+    "type": "glass",
+    "name_en": "Opal (frosted white) glass",
+    "name_ar": "زجاج أوبال أبيض مصنفر",
+    "colour_hex": "#ebeae5",
+    "colour_family": "white",
+    "colour_ar": "أبيض",
+    "colour_source": "from the material"
+   },
+   "base": {
+    "material": "MAT-MET-BLK-046",
+    "type": "metal",
+    "name_en": "Black powder-coated steel",
+    "name_ar": "حديد مطلي بالبودرة أسود",
+    "colour_hex": "#5c5c5e",
+    "colour_family": "black",
+    "colour_ar": "أسود",
+    "colour_source": "from the material"
+   },
+   "bedding": {
+    "material": "MAT-FAB-WHT-066",
+    "type": "fabric",
+    "name_en": "Cotton-linen bedding fabric, off-white",
+    "name_ar": "قماش مفارش قطن وكتان، أبيض مائل للعاجي",
+    "colour_hex": "#e5e2d6",
+    "colour_family": "cream",
+    "colour_ar": "أوف وايت / كريمي",
+    "colour_source": "from the material"
+   },
+   "cushion": {
+    "material": "MAT-FAB-FOG-066",
+    "type": "fabric",
+    "name_en": "Linen-look fabric, light fog grey",
+    "name_ar": "قماش بمظهر الكتان، رمادي فاتح ضبابي",
+    "colour_hex": "#bdbeb9",
+    "colour_family": "grey",
+    "colour_ar": "رمادي",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "white",
+   "black",
+   "cream",
+   "grey"
+  ],
+  "colour_options": [
+   "white",
+   "black",
+   "silver",
+   "cream",
+   "grey"
+  ],
+  "material_types": [
+   "paint",
+   "glass",
+   "metal",
+   "fabric"
+  ],
+  "site_styles": {
+   "core": [
+    "futuristic",
+    "monochrome",
+    "modern"
+   ],
+   "works": [
+    "urban_modern",
+    "industrial",
+    "loft",
+    "moody_modern",
+    "hotel_luxe"
+   ]
+  }
+ },
+ {
+  "code": "BED-MNS-FUT-160",
+  "type": "bed",
+  "section": "furniture",
+  "form_family": "FUT",
+  "name_en": "Floating monolith bed, queen, black",
+  "name_ar": "سرير مونوليث كوين، أسود",
+  "styles": [
+   "modern"
+  ],
+  "rooms": [
+   "master_bedroom"
+  ],
+  "width_m": 1.74,
+  "depth_m": 2.19,
+  "height_m": 1.0,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.6,
+   "back": 0.0,
+   "left": 0.6,
+   "right": 0.6
+  },
+  "parts": {
+   "shell": [
+    "MAT-PNT-GBK-001",
+    "MAT-PNT-GWH-001",
+    "MAT-SLD-WHT-001"
+   ],
+   "light": [
+    "MAT-GLS-OPL-001"
+   ],
+   "base": [
+    "MAT-MET-BLK-046",
+    "MAT-MET-CHR-001"
+   ],
+   "bedding": [
+    "MAT-FAB-WHT-066",
+    "MAT-FAB-FOG-066",
+    "MAT-FAB-STN-066"
+   ],
+   "cushion": [
+    "MAT-FAB-FOG-066",
+    "MAT-BCL-GRY-001",
+    "MAT-LEA-WHT-029"
+   ]
+  },
+  "default_materials": {
+   "shell": "MAT-PNT-GBK-001",
+   "light": "MAT-GLS-OPL-001",
+   "base": "MAT-MET-BLK-046",
+   "bedding": "MAT-FAB-WHT-066",
+   "cushion": "MAT-FAB-FOG-066"
+  },
+  "price_tier": "luxury",
+  "price_sar": 13400,
+  "price_estimated": true,
+  "spec_en": "Bed 160: the monolith bed in black gloss, (size to follow).",
+  "spec_ar": "سرير 160: نفس السرير أسود لامع، (size to follow).",
+  "source": "Procedural (this library, tools/procedural/fut_b61.py, bed_monolith_seam)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/furniture/BED/BED-MNS-FUT-160/BED-MNS-FUT-160.blend",
+   "glb": "library/furniture/BED/BED-MNS-FUT-160/BED-MNS-FUT-160.glb",
+   "web_glb": "library/furniture/BED/BED-MNS-FUT-160/BED-MNS-FUT-160_web.glb",
+   "plan_svg": "library/furniture/BED/BED-MNS-FUT-160/BED-MNS-FUT-160_plan.svg",
+   "ifc": "library/furniture/BED/BED-MNS-FUT-160/BED-MNS-FUT-160.ifc",
+   "thumb": "library/furniture/BED/BED-MNS-FUT-160/BED-MNS-FUT-160_thumb.png",
+   "textures": "library/furniture/BED/BED-MNS-FUT-160/textures/"
+  },
+  "web_glb_bytes": 989396,
+  "tris_full": 92300,
+  "tris_web": 23998,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Visual review: clean futuristic minimal-monolith form, reads as intended.",
+  "status": "approved",
+  "finish": {
+   "shell": {
+    "material": "MAT-PNT-GBK-001",
+    "type": "paint",
+    "name_en": "Black high-gloss lacquer (piano finish)",
+    "name_ar": "طلاء لاكيه أسود لامع جدًا (تشطيب بيانو)",
+    "colour_hex": "#101010",
+    "colour_family": "black",
+    "colour_ar": "أسود",
+    "colour_source": "from the material"
+   },
+   "light": {
+    "material": "MAT-GLS-OPL-001",
+    "type": "glass",
+    "name_en": "Opal (frosted white) glass",
+    "name_ar": "زجاج أوبال أبيض مصنفر",
+    "colour_hex": "#ebeae5",
+    "colour_family": "white",
+    "colour_ar": "أبيض",
+    "colour_source": "from the material"
+   },
+   "base": {
+    "material": "MAT-MET-BLK-046",
+    "type": "metal",
+    "name_en": "Black powder-coated steel",
+    "name_ar": "حديد مطلي بالبودرة أسود",
+    "colour_hex": "#5c5c5e",
+    "colour_family": "black",
+    "colour_ar": "أسود",
+    "colour_source": "from the material"
+   },
+   "bedding": {
+    "material": "MAT-FAB-WHT-066",
+    "type": "fabric",
+    "name_en": "Cotton-linen bedding fabric, off-white",
+    "name_ar": "قماش مفارش قطن وكتان، أبيض مائل للعاجي",
+    "colour_hex": "#e5e2d6",
+    "colour_family": "cream",
+    "colour_ar": "أوف وايت / كريمي",
+    "colour_source": "from the material"
+   },
+   "cushion": {
+    "material": "MAT-FAB-FOG-066",
+    "type": "fabric",
+    "name_en": "Linen-look fabric, light fog grey",
+    "name_ar": "قماش بمظهر الكتان، رمادي فاتح ضبابي",
+    "colour_hex": "#bdbeb9",
+    "colour_family": "grey",
+    "colour_ar": "رمادي",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "black",
+   "white",
+   "cream",
+   "grey"
+  ],
+  "colour_options": [
+   "black",
+   "white",
+   "silver",
+   "cream",
+   "grey"
+  ],
+  "material_types": [
+   "paint",
+   "glass",
+   "metal",
+   "fabric"
+  ],
+  "site_styles": {
+   "core": [
+    "monochrome",
+    "modern",
+    "futuristic",
+    "art_deco",
+    "gothic"
+   ],
+   "works": [
+    "moody_modern",
+    "urban_modern",
+    "industrial",
+    "loft",
+    "hotel_luxe"
+   ]
+  }
+ },
+ {
+  "code": "NST-MNS-FUT-048",
+  "type": "nightstand",
+  "section": "furniture",
+  "form_family": "FUT",
+  "name_en": "Monolith seam bedside table",
+  "name_ar": "كومودينو مونوليث بخط نور",
+  "styles": [
+   "modern"
+  ],
+  "rooms": [
+   "master_bedroom",
+   "children_bedroom"
+  ],
+  "width_m": 0.48,
+  "depth_m": 0.4,
+  "height_m": 0.48,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.2,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "shell": [
+    "MAT-PNT-GWH-001",
+    "MAT-PNT-GBK-001",
+    "MAT-SLD-WHT-001"
+   ],
+   "light": [
+    "MAT-GLS-OPL-001"
+   ]
+  },
+  "default_materials": {
+   "shell": "MAT-PNT-GWH-001",
+   "light": "MAT-GLS-OPL-001"
+  },
+  "price_tier": "mid",
+  "price_sar": 1450,
+  "price_estimated": true,
+  "spec_en": "Bedside table: a gloss monolith cube split by a glowing seam into a push-open drawer and a base, (size to follow).",
+  "spec_ar": "كومودينو: مكعب مونوليث لامع مقسوم بخط نور لدرج بالضغط وقاعدة، (size to follow).",
+  "source": "Procedural (this library, tools/procedural/fut_b61.py, nightstand_monolith)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/furniture/NST/NST-MNS-FUT-048/NST-MNS-FUT-048.blend",
+   "glb": "library/furniture/NST/NST-MNS-FUT-048/NST-MNS-FUT-048.glb",
+   "web_glb": "library/furniture/NST/NST-MNS-FUT-048/NST-MNS-FUT-048_web.glb",
+   "plan_svg": "library/furniture/NST/NST-MNS-FUT-048/NST-MNS-FUT-048_plan.svg",
+   "ifc": "library/furniture/NST/NST-MNS-FUT-048/NST-MNS-FUT-048.ifc",
+   "thumb": "library/furniture/NST/NST-MNS-FUT-048/NST-MNS-FUT-048_thumb.png",
+   "textures": "library/furniture/NST/NST-MNS-FUT-048/textures/"
+  },
+  "web_glb_bytes": 115508,
+  "tris_full": 1028,
+  "tris_web": 1028,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Visual review: clean futuristic minimal-monolith form, reads as intended.",
+  "status": "approved",
+  "finish": {
+   "shell": {
+    "material": "MAT-PNT-GWH-001",
+    "type": "paint",
+    "name_en": "White high-gloss lacquer",
+    "name_ar": "طلاء لاكيه أبيض لامع جدًا",
+    "colour_hex": "#f0efeb",
+    "colour_family": "white",
+    "colour_ar": "أبيض",
+    "colour_source": "from the material"
+   },
+   "light": {
+    "material": "MAT-GLS-OPL-001",
+    "type": "glass",
+    "name_en": "Opal (frosted white) glass",
+    "name_ar": "زجاج أوبال أبيض مصنفر",
+    "colour_hex": "#ebeae5",
+    "colour_family": "white",
+    "colour_ar": "أبيض",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "white"
+  ],
+  "colour_options": [
+   "white",
+   "black"
+  ],
+  "material_types": [
+   "paint",
+   "glass"
+  ],
+  "site_styles": {
+   "core": [
+    "futuristic",
+    "monochrome",
+    "modern"
+   ],
+   "works": []
+  }
+ },
+ {
+  "code": "NST-MNS-FUT-040",
+  "type": "nightstand",
+  "section": "furniture",
+  "form_family": "FUT",
+  "name_en": "Small monolith bedside table, black",
+  "name_ar": "كومودينو مونوليث صغير، أسود",
+  "styles": [
+   "modern"
+  ],
+  "rooms": [
+   "master_bedroom"
+  ],
+  "width_m": 0.4,
+  "depth_m": 0.36,
+  "height_m": 0.46,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.2,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "shell": [
+    "MAT-PNT-GBK-001",
+    "MAT-PNT-GWH-001",
+    "MAT-SLD-WHT-001"
+   ],
+   "light": [
+    "MAT-GLS-OPL-001"
+   ]
+  },
+  "default_materials": {
+   "shell": "MAT-PNT-GBK-001",
+   "light": "MAT-GLS-OPL-001"
+  },
+  "price_tier": "mid",
+  "price_sar": 1300,
+  "price_estimated": true,
+  "spec_en": "Bedside table 40 cm: the monolith nightstand in black gloss, (size to follow).",
+  "spec_ar": "كومودينو 40 سم: نفس الكومودينو أسود لامع، (size to follow).",
+  "source": "Procedural (this library, tools/procedural/fut_b61.py, nightstand_monolith)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/furniture/NST/NST-MNS-FUT-040/NST-MNS-FUT-040.blend",
+   "glb": "library/furniture/NST/NST-MNS-FUT-040/NST-MNS-FUT-040.glb",
+   "web_glb": "library/furniture/NST/NST-MNS-FUT-040/NST-MNS-FUT-040_web.glb",
+   "plan_svg": "library/furniture/NST/NST-MNS-FUT-040/NST-MNS-FUT-040_plan.svg",
+   "ifc": "library/furniture/NST/NST-MNS-FUT-040/NST-MNS-FUT-040.ifc",
+   "thumb": "library/furniture/NST/NST-MNS-FUT-040/NST-MNS-FUT-040_thumb.png",
+   "textures": "library/furniture/NST/NST-MNS-FUT-040/textures/"
+  },
+  "web_glb_bytes": 115728,
+  "tris_full": 1028,
+  "tris_web": 1028,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Visual review: clean futuristic minimal-monolith form, reads as intended.",
+  "status": "approved",
+  "finish": {
+   "shell": {
+    "material": "MAT-PNT-GBK-001",
+    "type": "paint",
+    "name_en": "Black high-gloss lacquer (piano finish)",
+    "name_ar": "طلاء لاكيه أسود لامع جدًا (تشطيب بيانو)",
+    "colour_hex": "#101010",
+    "colour_family": "black",
+    "colour_ar": "أسود",
+    "colour_source": "from the material"
+   },
+   "light": {
+    "material": "MAT-GLS-OPL-001",
+    "type": "glass",
+    "name_en": "Opal (frosted white) glass",
+    "name_ar": "زجاج أوبال أبيض مصنفر",
+    "colour_hex": "#ebeae5",
+    "colour_family": "white",
+    "colour_ar": "أبيض",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "black",
+   "white"
+  ],
+  "colour_options": [
+   "black",
+   "white"
+  ],
+  "material_types": [
+   "paint",
+   "glass"
+  ],
+  "site_styles": {
+   "core": [
+    "monochrome",
+    "art_deco",
+    "futuristic",
+    "modern"
+   ],
+   "works": [
+    "hotel_luxe",
+    "gothic"
+   ]
+  }
+ },
+ {
+  "code": "DRS-SEM-FUT-140",
+  "type": "dresser",
+  "section": "furniture",
+  "form_family": "FUT",
+  "name_en": "Light seam dresser",
+  "name_ar": "تسريحة أدراج بخطوط نور",
+  "styles": [
+   "modern"
+  ],
+  "rooms": [
+   "master_bedroom"
+  ],
+  "width_m": 1.4,
+  "depth_m": 0.48,
+  "height_m": 0.84,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.6,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "shell": [
+    "MAT-PNT-GWH-001",
+    "MAT-PNT-GBK-001",
+    "MAT-SLD-WHT-001"
+   ],
+   "light": [
+    "MAT-GLS-OPL-001"
+   ],
+   "base": [
+    "MAT-MET-BLK-046",
+    "MAT-MET-CHR-001"
+   ]
+  },
+  "default_materials": {
+   "shell": "MAT-PNT-GWH-001",
+   "light": "MAT-GLS-OPL-001",
+   "base": "MAT-MET-BLK-046"
+  },
+  "price_tier": "premium",
+  "price_sar": 6800,
+  "price_estimated": true,
+  "spec_en": "Dresser: a gloss monolith chest whose push-open drawers are separated by glowing LED seams in place of handles, on a recessed plinth, (size to follow).",
+  "spec_ar": "تسريحة: صندوق مونوليث لامع أدراجه بالضغط مفصولة بخطوط LED منورة بدل المقابض، على قاعدة داخلة، (size to follow).",
+  "source": "Procedural (this library, tools/procedural/fut_b61.py, dresser_seam_drawers)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/furniture/DRS/DRS-SEM-FUT-140/DRS-SEM-FUT-140.blend",
+   "glb": "library/furniture/DRS/DRS-SEM-FUT-140/DRS-SEM-FUT-140.glb",
+   "web_glb": "library/furniture/DRS/DRS-SEM-FUT-140/DRS-SEM-FUT-140_web.glb",
+   "plan_svg": "library/furniture/DRS/DRS-SEM-FUT-140/DRS-SEM-FUT-140_plan.svg",
+   "ifc": "library/furniture/DRS/DRS-SEM-FUT-140/DRS-SEM-FUT-140.ifc",
+   "thumb": "library/furniture/DRS/DRS-SEM-FUT-140/DRS-SEM-FUT-140_thumb.png",
+   "textures": "library/furniture/DRS/DRS-SEM-FUT-140/textures/"
+  },
+  "web_glb_bytes": 338036,
+  "tris_full": 2056,
+  "tris_web": 2056,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Visual review: clean futuristic minimal-monolith form, reads as intended.",
+  "status": "approved",
+  "finish": {
+   "shell": {
+    "material": "MAT-PNT-GWH-001",
+    "type": "paint",
+    "name_en": "White high-gloss lacquer",
+    "name_ar": "طلاء لاكيه أبيض لامع جدًا",
+    "colour_hex": "#f0efeb",
+    "colour_family": "white",
+    "colour_ar": "أبيض",
+    "colour_source": "from the material"
+   },
+   "light": {
+    "material": "MAT-GLS-OPL-001",
+    "type": "glass",
+    "name_en": "Opal (frosted white) glass",
+    "name_ar": "زجاج أوبال أبيض مصنفر",
+    "colour_hex": "#ebeae5",
+    "colour_family": "white",
+    "colour_ar": "أبيض",
+    "colour_source": "from the material"
+   },
+   "base": {
+    "material": "MAT-MET-BLK-046",
+    "type": "metal",
+    "name_en": "Black powder-coated steel",
+    "name_ar": "حديد مطلي بالبودرة أسود",
+    "colour_hex": "#5c5c5e",
+    "colour_family": "black",
+    "colour_ar": "أسود",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "white",
+   "black"
+  ],
+  "colour_options": [
+   "white",
+   "black",
+   "silver"
+  ],
+  "material_types": [
+   "paint",
+   "glass",
+   "metal"
+  ],
+  "site_styles": {
+   "core": [
+    "futuristic",
+    "monochrome",
+    "modern"
+   ],
+   "works": [
+    "loft",
+    "urban_modern",
+    "industrial",
+    "moody_modern"
+   ]
+  }
+ },
+ {
+  "code": "DRS-SEM-FUT-100",
+  "type": "dresser",
+  "section": "furniture",
+  "form_family": "FUT",
+  "name_en": "Tall light seam chest, black",
+  "name_ar": "صندوق أدراج بخطوط نور عالي، أسود",
+  "styles": [
+   "modern"
+  ],
+  "rooms": [
+   "master_bedroom",
+   "children_bedroom"
+  ],
+  "width_m": 1.0,
+  "depth_m": 0.48,
+  "height_m": 1.12,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.6,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "shell": [
+    "MAT-PNT-GBK-001",
+    "MAT-PNT-GWH-001",
+    "MAT-SLD-WHT-001"
+   ],
+   "light": [
+    "MAT-GLS-OPL-001"
+   ],
+   "base": [
+    "MAT-MET-BLK-046",
+    "MAT-MET-CHR-001"
+   ]
+  },
+  "default_materials": {
+   "shell": "MAT-PNT-GBK-001",
+   "light": "MAT-GLS-OPL-001",
+   "base": "MAT-MET-BLK-046"
+  },
+  "price_tier": "premium",
+  "price_sar": 6100,
+  "price_estimated": true,
+  "spec_en": "Chest 100 cm, four drawers: the seam dresser taller and narrower in black gloss, (size to follow).",
+  "spec_ar": "صندوق 100 سم بـ4 أدراج: نفس التسريحة أعلى وأضيق أسود لامع، (size to follow).",
+  "source": "Procedural (this library, tools/procedural/fut_b61.py, dresser_seam_drawers)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/furniture/DRS/DRS-SEM-FUT-100/DRS-SEM-FUT-100.blend",
+   "glb": "library/furniture/DRS/DRS-SEM-FUT-100/DRS-SEM-FUT-100.glb",
+   "web_glb": "library/furniture/DRS/DRS-SEM-FUT-100/DRS-SEM-FUT-100_web.glb",
+   "plan_svg": "library/furniture/DRS/DRS-SEM-FUT-100/DRS-SEM-FUT-100_plan.svg",
+   "ifc": "library/furniture/DRS/DRS-SEM-FUT-100/DRS-SEM-FUT-100.ifc",
+   "thumb": "library/furniture/DRS/DRS-SEM-FUT-100/DRS-SEM-FUT-100_thumb.png",
+   "textures": "library/furniture/DRS/DRS-SEM-FUT-100/textures/"
+  },
+  "web_glb_bytes": 368804,
+  "tris_full": 2672,
+  "tris_web": 2672,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Visual review: clean futuristic minimal-monolith form, reads as intended.",
+  "status": "approved",
+  "finish": {
+   "shell": {
+    "material": "MAT-PNT-GBK-001",
+    "type": "paint",
+    "name_en": "Black high-gloss lacquer (piano finish)",
+    "name_ar": "طلاء لاكيه أسود لامع جدًا (تشطيب بيانو)",
+    "colour_hex": "#101010",
+    "colour_family": "black",
+    "colour_ar": "أسود",
+    "colour_source": "from the material"
+   },
+   "light": {
+    "material": "MAT-GLS-OPL-001",
+    "type": "glass",
+    "name_en": "Opal (frosted white) glass",
+    "name_ar": "زجاج أوبال أبيض مصنفر",
+    "colour_hex": "#ebeae5",
+    "colour_family": "white",
+    "colour_ar": "أبيض",
+    "colour_source": "from the material"
+   },
+   "base": {
+    "material": "MAT-MET-BLK-046",
+    "type": "metal",
+    "name_en": "Black powder-coated steel",
+    "name_ar": "حديد مطلي بالبودرة أسود",
+    "colour_hex": "#5c5c5e",
+    "colour_family": "black",
+    "colour_ar": "أسود",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "black",
+   "white"
+  ],
+  "colour_options": [
+   "black",
+   "white",
+   "silver"
+  ],
+  "material_types": [
+   "paint",
+   "glass",
+   "metal"
+  ],
+  "site_styles": {
+   "core": [
+    "monochrome",
+    "modern",
+    "futuristic",
+    "art_deco",
+    "gothic"
+   ],
+   "works": [
+    "moody_modern",
+    "loft",
+    "urban_modern",
+    "industrial"
+   ]
+  }
+ },
+ {
+  "code": "WRD-SMV-FUT-180",
+  "type": "wardrobe",
+  "section": "furniture",
+  "form_family": "FUT",
+  "name_en": "Light seam handleless wardrobe",
+  "name_ar": "دولاب من غير مقابض بخطوط نور",
+  "styles": [
+   "modern"
+  ],
+  "rooms": [
+   "master_bedroom",
+   "entrance"
+  ],
+  "width_m": 1.8,
+  "depth_m": 0.62,
+  "height_m": 2.2,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.9,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "shell": [
+    "MAT-PNT-GWH-001",
+    "MAT-PNT-GBK-001",
+    "MAT-SLD-WHT-001"
+   ],
+   "door": [
+    "MAT-PNT-GWH-001",
+    "MAT-PNT-GBK-001",
+    "MAT-SLD-WHT-001"
+   ],
+   "light": [
+    "MAT-GLS-OPL-001"
+   ],
+   "base": [
+    "MAT-MET-BLK-046",
+    "MAT-MET-CHR-001"
+   ]
+  },
+  "default_materials": {
+   "shell": "MAT-PNT-GWH-001",
+   "door": "MAT-PNT-GWH-001",
+   "light": "MAT-GLS-OPL-001",
+   "base": "MAT-MET-BLK-046"
+  },
+  "price_tier": "luxury",
+  "price_sar": 13200,
+  "price_estimated": true,
+  "spec_en": "Wardrobe: tall gloss push-open doors separated by vertical glowing LED seams in place of handles, on a recessed plinth, (size to follow).",
+  "spec_ar": "دولاب: ضلف لامعة عالية بالضغط مفصولة بخطوط LED رأسية منورة بدل المقابض، على قاعدة داخلة، (size to follow).",
+  "source": "Procedural (this library, tools/procedural/fut_b61.py, wardrobe_seam_vertical)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/furniture/WRD/WRD-SMV-FUT-180/WRD-SMV-FUT-180.blend",
+   "glb": "library/furniture/WRD/WRD-SMV-FUT-180/WRD-SMV-FUT-180.glb",
+   "web_glb": "library/furniture/WRD/WRD-SMV-FUT-180/WRD-SMV-FUT-180_web.glb",
+   "plan_svg": "library/furniture/WRD/WRD-SMV-FUT-180/WRD-SMV-FUT-180_plan.svg",
+   "ifc": "library/furniture/WRD/WRD-SMV-FUT-180/WRD-SMV-FUT-180.ifc",
+   "thumb": "library/furniture/WRD/WRD-SMV-FUT-180/WRD-SMV-FUT-180_thumb.png",
+   "textures": "library/furniture/WRD/WRD-SMV-FUT-180/textures/"
+  },
+  "web_glb_bytes": 262972,
+  "tris_full": 564,
+  "tris_web": 564,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Visual review: clean futuristic minimal-monolith form, reads as intended.",
+  "status": "approved",
+  "finish": {
+   "shell": {
+    "material": "MAT-PNT-GWH-001",
+    "type": "paint",
+    "name_en": "White high-gloss lacquer",
+    "name_ar": "طلاء لاكيه أبيض لامع جدًا",
+    "colour_hex": "#f0efeb",
+    "colour_family": "white",
+    "colour_ar": "أبيض",
+    "colour_source": "from the material"
+   },
+   "door": {
+    "material": "MAT-PNT-GWH-001",
+    "type": "paint",
+    "name_en": "White high-gloss lacquer",
+    "name_ar": "طلاء لاكيه أبيض لامع جدًا",
+    "colour_hex": "#f0efeb",
+    "colour_family": "white",
+    "colour_ar": "أبيض",
+    "colour_source": "from the material"
+   },
+   "light": {
+    "material": "MAT-GLS-OPL-001",
+    "type": "glass",
+    "name_en": "Opal (frosted white) glass",
+    "name_ar": "زجاج أوبال أبيض مصنفر",
+    "colour_hex": "#ebeae5",
+    "colour_family": "white",
+    "colour_ar": "أبيض",
+    "colour_source": "from the material"
+   },
+   "base": {
+    "material": "MAT-MET-BLK-046",
+    "type": "metal",
+    "name_en": "Black powder-coated steel",
+    "name_ar": "حديد مطلي بالبودرة أسود",
+    "colour_hex": "#5c5c5e",
+    "colour_family": "black",
+    "colour_ar": "أسود",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "white",
+   "black"
+  ],
+  "colour_options": [
+   "white",
+   "black",
+   "silver"
+  ],
+  "material_types": [
+   "paint",
+   "glass",
+   "metal"
+  ],
+  "site_styles": {
+   "core": [
+    "futuristic",
+    "monochrome",
+    "modern"
+   ],
+   "works": [
+    "loft",
+    "urban_modern",
+    "industrial",
+    "moody_modern"
+   ]
+  }
+ },
+ {
+  "code": "WRD-SMV-FUT-240",
+  "type": "wardrobe",
+  "section": "furniture",
+  "form_family": "FUT",
+  "name_en": "Wide light seam wardrobe, black",
+  "name_ar": "دولاب خطوط نور عريض، أسود",
+  "styles": [
+   "modern"
+  ],
+  "rooms": [
+   "master_bedroom"
+  ],
+  "width_m": 2.4,
+  "depth_m": 0.62,
+  "height_m": 2.2,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.9,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "shell": [
+    "MAT-PNT-GBK-001",
+    "MAT-PNT-GWH-001",
+    "MAT-SLD-WHT-001"
+   ],
+   "door": [
+    "MAT-PNT-GBK-001",
+    "MAT-PNT-GWH-001",
+    "MAT-SLD-WHT-001"
+   ],
+   "light": [
+    "MAT-GLS-OPL-001"
+   ],
+   "base": [
+    "MAT-MET-BLK-046",
+    "MAT-MET-CHR-001"
+   ]
+  },
+  "default_materials": {
+   "shell": "MAT-PNT-GBK-001",
+   "door": "MAT-PNT-GBK-001",
+   "light": "MAT-GLS-OPL-001",
+   "base": "MAT-MET-BLK-046"
+  },
+  "price_tier": "luxury",
+  "price_sar": 16800,
+  "price_estimated": true,
+  "spec_en": "Wardrobe 240 cm, four doors: the seam wardrobe in black gloss, (size to follow).",
+  "spec_ar": "دولاب 240 سم بـ4 ضلف: نفس الدولاب أسود لامع، (size to follow).",
+  "source": "Procedural (this library, tools/procedural/fut_b61.py, wardrobe_seam_vertical)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/furniture/WRD/WRD-SMV-FUT-240/WRD-SMV-FUT-240.blend",
+   "glb": "library/furniture/WRD/WRD-SMV-FUT-240/WRD-SMV-FUT-240.glb",
+   "web_glb": "library/furniture/WRD/WRD-SMV-FUT-240/WRD-SMV-FUT-240_web.glb",
+   "plan_svg": "library/furniture/WRD/WRD-SMV-FUT-240/WRD-SMV-FUT-240_plan.svg",
+   "ifc": "library/furniture/WRD/WRD-SMV-FUT-240/WRD-SMV-FUT-240.ifc",
+   "thumb": "library/furniture/WRD/WRD-SMV-FUT-240/WRD-SMV-FUT-240_thumb.png",
+   "textures": "library/furniture/WRD/WRD-SMV-FUT-240/textures/"
+  },
+  "web_glb_bytes": 268716,
+  "tris_full": 684,
+  "tris_web": 684,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Visual review: clean futuristic minimal-monolith form, reads as intended.",
+  "status": "approved",
+  "finish": {
+   "shell": {
+    "material": "MAT-PNT-GBK-001",
+    "type": "paint",
+    "name_en": "Black high-gloss lacquer (piano finish)",
+    "name_ar": "طلاء لاكيه أسود لامع جدًا (تشطيب بيانو)",
+    "colour_hex": "#101010",
+    "colour_family": "black",
+    "colour_ar": "أسود",
+    "colour_source": "from the material"
+   },
+   "door": {
+    "material": "MAT-PNT-GBK-001",
+    "type": "paint",
+    "name_en": "Black high-gloss lacquer (piano finish)",
+    "name_ar": "طلاء لاكيه أسود لامع جدًا (تشطيب بيانو)",
+    "colour_hex": "#101010",
+    "colour_family": "black",
+    "colour_ar": "أسود",
+    "colour_source": "from the material"
+   },
+   "light": {
+    "material": "MAT-GLS-OPL-001",
+    "type": "glass",
+    "name_en": "Opal (frosted white) glass",
+    "name_ar": "زجاج أوبال أبيض مصنفر",
+    "colour_hex": "#ebeae5",
+    "colour_family": "white",
+    "colour_ar": "أبيض",
+    "colour_source": "from the material"
+   },
+   "base": {
+    "material": "MAT-MET-BLK-046",
+    "type": "metal",
+    "name_en": "Black powder-coated steel",
+    "name_ar": "حديد مطلي بالبودرة أسود",
+    "colour_hex": "#5c5c5e",
+    "colour_family": "black",
+    "colour_ar": "أسود",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "black",
+   "white"
+  ],
+  "colour_options": [
+   "black",
+   "white",
+   "silver"
+  ],
+  "material_types": [
+   "paint",
+   "glass",
+   "metal"
+  ],
+  "site_styles": {
+   "core": [
+    "monochrome",
+    "modern",
+    "futuristic",
+    "art_deco",
+    "gothic"
+   ],
+   "works": [
+    "moody_modern",
+    "loft",
+    "urban_modern",
+    "industrial"
+   ]
+  }
+ },
+ {
+  "code": "PND-CNG-FUT-036",
+  "type": "pendant",
+  "section": "lighting",
+  "form_family": "FUT",
+  "name_en": "Slim cone pendant with opal disc",
+  "name_ar": "نجفة مخروط رفيع بقرص أوبال",
+  "styles": [
+   "modern"
+  ],
+  "rooms": [
+   "dining",
+   "living",
+   "master_bedroom",
+   "majlis",
+   "entrance",
+   "home_office"
+  ],
+  "width_m": 0.364,
+  "depth_m": 0.364,
+  "height_m": 1.344,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.0,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "shell": [
+    "MAT-PNT-GWH-001",
+    "MAT-PNT-GBK-001",
+    "MAT-SLD-WHT-001"
+   ],
+   "glass": [
+    "MAT-GLS-OPL-001"
+   ],
+   "metal": [
+    "MAT-MET-CHR-001",
+    "MAT-MET-BLK-046"
+   ]
+  },
+  "default_materials": {
+   "shell": "MAT-PNT-GWH-001",
+   "glass": "MAT-GLS-OPL-001",
+   "metal": "MAT-MET-CHR-001"
+  },
+  "price_tier": "mid",
+  "price_sar": 1500,
+  "price_estimated": true,
+  "spec_en": "Pendant: a slim gloss cone shade with an opal disc glowing in its open base, on one cable, (size to follow).",
+  "spec_ar": "نجفة: غطا مخروط لامع رفيع بقرص أوبال منور في قاعدته المفتوحة، بكابل واحد، (size to follow).",
+  "source": "Procedural (this library, tools/procedural/fut_b61.py, pendant_cone_glow)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/lighting/PND/PND-CNG-FUT-036/PND-CNG-FUT-036.blend",
+   "glb": "library/lighting/PND/PND-CNG-FUT-036/PND-CNG-FUT-036.glb",
+   "web_glb": "library/lighting/PND/PND-CNG-FUT-036/PND-CNG-FUT-036_web.glb",
+   "plan_svg": "library/lighting/PND/PND-CNG-FUT-036/PND-CNG-FUT-036_plan.svg",
+   "ifc": "library/lighting/PND/PND-CNG-FUT-036/PND-CNG-FUT-036.ifc",
+   "thumb": "library/lighting/PND/PND-CNG-FUT-036/PND-CNG-FUT-036_thumb.png",
+   "textures": "library/lighting/PND/PND-CNG-FUT-036/textures/"
+  },
+  "web_glb_bytes": 208488,
+  "tris_full": 1940,
+  "tris_web": 1940,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Visual review: clean futuristic minimal-monolith form, reads as intended.",
+  "status": "approved",
+  "finish": {
+   "shell": {
+    "material": "MAT-PNT-GWH-001",
+    "type": "paint",
+    "name_en": "White high-gloss lacquer",
+    "name_ar": "طلاء لاكيه أبيض لامع جدًا",
+    "colour_hex": "#f0efeb",
+    "colour_family": "white",
+    "colour_ar": "أبيض",
+    "colour_source": "from the material"
+   },
+   "glass": {
+    "material": "MAT-GLS-OPL-001",
+    "type": "glass",
+    "name_en": "Opal (frosted white) glass",
+    "name_ar": "زجاج أوبال أبيض مصنفر",
+    "colour_hex": "#ebeae5",
+    "colour_family": "white",
+    "colour_ar": "أبيض",
+    "colour_source": "from the material"
+   },
+   "metal": {
+    "material": "MAT-MET-CHR-001",
+    "type": "metal",
+    "name_en": "Polished chrome",
+    "name_ar": "كروم لامع",
+    "colour_hex": "#e2e3e7",
+    "colour_family": "silver",
+    "colour_ar": "فضي / كروم",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "white",
+   "silver"
+  ],
+  "colour_options": [
+   "white",
+   "black",
+   "silver"
+  ],
+  "material_types": [
+   "paint",
+   "glass",
+   "metal"
+  ],
+  "site_styles": {
+   "core": [
+    "futuristic",
+    "monochrome",
+    "modern"
+   ],
+   "works": []
+  }
+ },
+ {
+  "code": "PND-CNG-FUT-024",
+  "type": "pendant",
+  "section": "lighting",
+  "form_family": "FUT",
+  "name_en": "Small cone pendant, black",
+  "name_ar": "نجفة مخروط صغيرة، أسود",
+  "styles": [
+   "modern"
+  ],
+  "rooms": [
+   "dining",
+   "entrance",
+   "master_bedroom",
+   "majlis",
+   "home_office"
+  ],
+  "width_m": 0.244,
+  "depth_m": 0.244,
+  "height_m": 1.236,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.0,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "shell": [
+    "MAT-PNT-GBK-001",
+    "MAT-PNT-GWH-001",
+    "MAT-SLD-WHT-001"
+   ],
+   "glass": [
+    "MAT-GLS-OPL-001"
+   ],
+   "metal": [
+    "MAT-MET-BLK-046",
+    "MAT-MET-CHR-001"
+   ]
+  },
+  "default_materials": {
+   "shell": "MAT-PNT-GBK-001",
+   "glass": "MAT-GLS-OPL-001",
+   "metal": "MAT-MET-BLK-046"
+  },
+  "price_tier": "mid",
+  "price_sar": 1100,
+  "price_estimated": true,
+  "spec_en": "Pendant 24 cm: the cone pendant in black gloss, for hanging in rows, (size to follow).",
+  "spec_ar": "نجفة 24 سم: نفس النجفة أسود لامع، للتعليق في صفوف، (size to follow).",
+  "source": "Procedural (this library, tools/procedural/fut_b61.py, pendant_cone_glow)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/lighting/PND/PND-CNG-FUT-024/PND-CNG-FUT-024.blend",
+   "glb": "library/lighting/PND/PND-CNG-FUT-024/PND-CNG-FUT-024.glb",
+   "web_glb": "library/lighting/PND/PND-CNG-FUT-024/PND-CNG-FUT-024_web.glb",
+   "plan_svg": "library/lighting/PND/PND-CNG-FUT-024/PND-CNG-FUT-024_plan.svg",
+   "ifc": "library/lighting/PND/PND-CNG-FUT-024/PND-CNG-FUT-024.ifc",
+   "thumb": "library/lighting/PND/PND-CNG-FUT-024/PND-CNG-FUT-024_thumb.png",
+   "textures": "library/lighting/PND/PND-CNG-FUT-024/textures/"
+  },
+  "web_glb_bytes": 320980,
+  "tris_full": 1940,
+  "tris_web": 1940,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Visual review: clean futuristic minimal-monolith form, reads as intended.",
+  "status": "approved",
+  "finish": {
+   "shell": {
+    "material": "MAT-PNT-GBK-001",
+    "type": "paint",
+    "name_en": "Black high-gloss lacquer (piano finish)",
+    "name_ar": "طلاء لاكيه أسود لامع جدًا (تشطيب بيانو)",
+    "colour_hex": "#101010",
+    "colour_family": "black",
+    "colour_ar": "أسود",
+    "colour_source": "from the material"
+   },
+   "glass": {
+    "material": "MAT-GLS-OPL-001",
+    "type": "glass",
+    "name_en": "Opal (frosted white) glass",
+    "name_ar": "زجاج أوبال أبيض مصنفر",
+    "colour_hex": "#ebeae5",
+    "colour_family": "white",
+    "colour_ar": "أبيض",
+    "colour_source": "from the material"
+   },
+   "metal": {
+    "material": "MAT-MET-BLK-046",
+    "type": "metal",
+    "name_en": "Black powder-coated steel",
+    "name_ar": "حديد مطلي بالبودرة أسود",
+    "colour_hex": "#5c5c5e",
+    "colour_family": "black",
+    "colour_ar": "أسود",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "black",
+   "white"
+  ],
+  "colour_options": [
+   "black",
+   "white",
+   "silver"
+  ],
+  "material_types": [
+   "paint",
+   "glass",
+   "metal"
+  ],
+  "site_styles": {
+   "core": [
+    "monochrome",
+    "modern",
+    "futuristic",
+    "art_deco",
+    "gothic"
+   ],
+   "works": [
+    "moody_modern",
+    "loft",
+    "urban_modern",
+    "industrial",
+    "hotel_luxe"
+   ]
+  }
+ },
+ {
+  "code": "FLP-MNS-FUT-150",
+  "type": "floor_lamp",
+  "section": "lighting",
+  "form_family": "FUT",
+  "name_en": "Monolith column floor lamp with light seams",
+  "name_ar": "لمبة أرضية عمود مونوليث بخطوط نور",
+  "styles": [
+   "modern"
+  ],
+  "rooms": [
+   "living",
+   "master_bedroom",
+   "entrance",
+   "majlis",
+   "home_office"
+  ],
+  "width_m": 0.2,
+  "depth_m": 0.2,
+  "height_m": 1.5,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.1,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "shell": [
+    "MAT-PNT-GWH-001",
+    "MAT-PNT-GBK-001",
+    "MAT-SLD-WHT-001"
+   ],
+   "light": [
+    "MAT-GLS-OPL-001"
+   ]
+  },
+  "default_materials": {
+   "shell": "MAT-PNT-GWH-001",
+   "light": "MAT-GLS-OPL-001"
+  },
+  "price_tier": "mid",
+  "price_sar": 2400,
+  "price_estimated": true,
+  "spec_en": "Floor lamp: a slender gloss monolith column split by three glowing horizontal light seams along its height, (size to follow).",
+  "spec_ar": "لمبة أرضية: عمود مونوليث لامع رفيع مقسوم بـ3 خطوط نور أفقية على طوله، (size to follow).",
+  "source": "Procedural (this library, tools/procedural/fut_b61.py, floor_lamp_monolith_seam)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/lighting/FLP/FLP-MNS-FUT-150/FLP-MNS-FUT-150.blend",
+   "glb": "library/lighting/FLP/FLP-MNS-FUT-150/FLP-MNS-FUT-150.glb",
+   "web_glb": "library/lighting/FLP/FLP-MNS-FUT-150/FLP-MNS-FUT-150_web.glb",
+   "plan_svg": "library/lighting/FLP/FLP-MNS-FUT-150/FLP-MNS-FUT-150_plan.svg",
+   "ifc": "library/lighting/FLP/FLP-MNS-FUT-150/FLP-MNS-FUT-150.ifc",
+   "thumb": "library/lighting/FLP/FLP-MNS-FUT-150/FLP-MNS-FUT-150_thumb.png",
+   "textures": "library/lighting/FLP/FLP-MNS-FUT-150/textures/"
+  },
+  "web_glb_bytes": 174276,
+  "tris_full": 2260,
+  "tris_web": 2260,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Visual review: clean futuristic minimal-monolith form, reads as intended.",
+  "status": "approved",
+  "finish": {
+   "shell": {
+    "material": "MAT-PNT-GWH-001",
+    "type": "paint",
+    "name_en": "White high-gloss lacquer",
+    "name_ar": "طلاء لاكيه أبيض لامع جدًا",
+    "colour_hex": "#f0efeb",
+    "colour_family": "white",
+    "colour_ar": "أبيض",
+    "colour_source": "from the material"
+   },
+   "light": {
+    "material": "MAT-GLS-OPL-001",
+    "type": "glass",
+    "name_en": "Opal (frosted white) glass",
+    "name_ar": "زجاج أوبال أبيض مصنفر",
+    "colour_hex": "#ebeae5",
+    "colour_family": "white",
+    "colour_ar": "أبيض",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "white"
+  ],
+  "colour_options": [
+   "white",
+   "black"
+  ],
+  "material_types": [
+   "paint",
+   "glass"
+  ],
+  "site_styles": {
+   "core": [
+    "futuristic",
+    "monochrome",
+    "modern"
+   ],
+   "works": [
+    "postmodern"
+   ]
+  }
+ },
+ {
+  "code": "FLP-MNS-FUT-120",
+  "type": "floor_lamp",
+  "section": "lighting",
+  "form_family": "FUT",
+  "name_en": "Short monolith column lamp, black",
+  "name_ar": "لمبة عمود مونوليث قصيرة، أسود",
+  "styles": [
+   "modern"
+  ],
+  "rooms": [
+   "master_bedroom",
+   "living",
+   "majlis",
+   "home_office"
+  ],
+  "width_m": 0.18,
+  "depth_m": 0.18,
+  "height_m": 1.2,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.1,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "shell": [
+    "MAT-PNT-GBK-001",
+    "MAT-PNT-GWH-001",
+    "MAT-SLD-WHT-001"
+   ],
+   "light": [
+    "MAT-GLS-OPL-001"
+   ]
+  },
+  "default_materials": {
+   "shell": "MAT-PNT-GBK-001",
+   "light": "MAT-GLS-OPL-001"
+  },
+  "price_tier": "mid",
+  "price_sar": 2000,
+  "price_estimated": true,
+  "spec_en": "Floor lamp 120 cm: the monolith column in black gloss, (size to follow).",
+  "spec_ar": "لمبة أرضية 120 سم: نفس العمود أسود لامع، (size to follow).",
+  "source": "Procedural (this library, tools/procedural/fut_b61.py, floor_lamp_monolith_seam)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/lighting/FLP/FLP-MNS-FUT-120/FLP-MNS-FUT-120.blend",
+   "glb": "library/lighting/FLP/FLP-MNS-FUT-120/FLP-MNS-FUT-120.glb",
+   "web_glb": "library/lighting/FLP/FLP-MNS-FUT-120/FLP-MNS-FUT-120_web.glb",
+   "plan_svg": "library/lighting/FLP/FLP-MNS-FUT-120/FLP-MNS-FUT-120_plan.svg",
+   "ifc": "library/lighting/FLP/FLP-MNS-FUT-120/FLP-MNS-FUT-120.ifc",
+   "thumb": "library/lighting/FLP/FLP-MNS-FUT-120/FLP-MNS-FUT-120_thumb.png",
+   "textures": "library/lighting/FLP/FLP-MNS-FUT-120/textures/"
+  },
+  "web_glb_bytes": 175132,
+  "tris_full": 2260,
+  "tris_web": 2260,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Visual review: clean futuristic minimal-monolith form, reads as intended.",
+  "status": "approved",
+  "finish": {
+   "shell": {
+    "material": "MAT-PNT-GBK-001",
+    "type": "paint",
+    "name_en": "Black high-gloss lacquer (piano finish)",
+    "name_ar": "طلاء لاكيه أسود لامع جدًا (تشطيب بيانو)",
+    "colour_hex": "#101010",
+    "colour_family": "black",
+    "colour_ar": "أسود",
+    "colour_source": "from the material"
+   },
+   "light": {
+    "material": "MAT-GLS-OPL-001",
+    "type": "glass",
+    "name_en": "Opal (frosted white) glass",
+    "name_ar": "زجاج أوبال أبيض مصنفر",
+    "colour_hex": "#ebeae5",
+    "colour_family": "white",
+    "colour_ar": "أبيض",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "black",
+   "white"
+  ],
+  "colour_options": [
+   "black",
+   "white"
+  ],
+  "material_types": [
+   "paint",
+   "glass"
+  ],
+  "site_styles": {
+   "core": [
+    "monochrome",
+    "art_deco",
+    "futuristic",
+    "modern"
+   ],
+   "works": [
+    "postmodern",
+    "gothic"
+   ]
+  }
+ },
+ {
+  "code": "TLP-CON-FUT-044",
+  "type": "table_lamp",
+  "section": "lighting",
+  "form_family": "FUT",
+  "name_en": "Point to point cone table lamp",
+  "name_ar": "أباجورة مخروطين سن في سن",
+  "styles": [
+   "modern"
+  ],
+  "rooms": [
+   "master_bedroom",
+   "living",
+   "home_office",
+   "majlis",
+   "entrance"
+  ],
+  "width_m": 0.24,
+  "depth_m": 0.24,
+  "height_m": 0.44,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.1,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "glass": [
+    "MAT-GLS-OPL-001"
+   ],
+   "shell": [
+    "MAT-PNT-GWH-001",
+    "MAT-PNT-GBK-001",
+    "MAT-SLD-WHT-001"
+   ]
+  },
+  "default_materials": {
+   "glass": "MAT-GLS-OPL-001",
+   "shell": "MAT-PNT-GWH-001"
+  },
+  "price_tier": "mid",
+  "price_sar": 780,
+  "price_estimated": true,
+  "spec_en": "Table lamp: an inverted opal cone glowing on a slim gloss tapered cone base, point to point, (size to follow).",
+  "spec_ar": "أباجورة: مخروط أوبال مقلوب منور على قاعدة مخروط لامعة رفيعة، سن في سن، (size to follow).",
+  "source": "Procedural (this library, tools/procedural/fut_b61.py, table_lamp_cone_tapered)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/lighting/TLP/TLP-CON-FUT-044/TLP-CON-FUT-044.blend",
+   "glb": "library/lighting/TLP/TLP-CON-FUT-044/TLP-CON-FUT-044.glb",
+   "web_glb": "library/lighting/TLP/TLP-CON-FUT-044/TLP-CON-FUT-044_web.glb",
+   "plan_svg": "library/lighting/TLP/TLP-CON-FUT-044/TLP-CON-FUT-044_plan.svg",
+   "ifc": "library/lighting/TLP/TLP-CON-FUT-044/TLP-CON-FUT-044.ifc",
+   "thumb": "library/lighting/TLP/TLP-CON-FUT-044/TLP-CON-FUT-044_thumb.png",
+   "textures": "library/lighting/TLP/TLP-CON-FUT-044/textures/"
+  },
+  "web_glb_bytes": 98340,
+  "tris_full": 768,
+  "tris_web": 768,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Visual review: clean futuristic minimal-monolith form, reads as intended.",
+  "status": "approved",
+  "finish": {
+   "glass": {
+    "material": "MAT-GLS-OPL-001",
+    "type": "glass",
+    "name_en": "Opal (frosted white) glass",
+    "name_ar": "زجاج أوبال أبيض مصنفر",
+    "colour_hex": "#ebeae5",
+    "colour_family": "white",
+    "colour_ar": "أبيض",
+    "colour_source": "from the material"
+   },
+   "shell": {
+    "material": "MAT-PNT-GWH-001",
+    "type": "paint",
+    "name_en": "White high-gloss lacquer",
+    "name_ar": "طلاء لاكيه أبيض لامع جدًا",
+    "colour_hex": "#f0efeb",
+    "colour_family": "white",
+    "colour_ar": "أبيض",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "white"
+  ],
+  "colour_options": [
+   "white",
+   "black"
+  ],
+  "material_types": [
+   "glass",
+   "paint"
+  ],
+  "site_styles": {
+   "core": [
+    "futuristic",
+    "monochrome",
+    "modern"
+   ],
+   "works": [
+    "minimalist"
+   ]
+  }
+ },
+ {
+  "code": "WSC-SMB-FUT-060",
+  "type": "wall_light",
+  "section": "lighting",
+  "form_family": "FUT",
+  "name_en": "Light seam wall bar",
+  "name_ar": "أبليك بار بخط نور",
+  "styles": [
+   "modern"
+  ],
+  "rooms": [
+   "master_bedroom",
+   "entrance",
+   "bathroom",
+   "living",
+   "majlis",
+   "dining",
+   "home_office"
+  ],
+  "width_m": 0.6,
+  "depth_m": 0.06,
+  "height_m": 0.08,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.1,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "shell": [
+    "MAT-PNT-GWH-001",
+    "MAT-PNT-GBK-001",
+    "MAT-SLD-WHT-001"
+   ],
+   "light": [
+    "MAT-GLS-OPL-001"
+   ]
+  },
+  "default_materials": {
+   "shell": "MAT-PNT-GWH-001",
+   "light": "MAT-GLS-OPL-001"
+  },
+  "price_tier": "mid",
+  "price_sar": 720,
+  "price_estimated": true,
+  "spec_en": "Wall light: a gloss bar split by a glowing horizontal seam along its length, (size to follow).",
+  "spec_ar": "أبليك: بار لامع مقسوم بخط نور أفقي على طوله، (size to follow).",
+  "source": "Procedural (this library, tools/procedural/fut_b61.py, wall_light_seam_bar)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/lighting/WSC/WSC-SMB-FUT-060/WSC-SMB-FUT-060.blend",
+   "glb": "library/lighting/WSC/WSC-SMB-FUT-060/WSC-SMB-FUT-060.glb",
+   "web_glb": "library/lighting/WSC/WSC-SMB-FUT-060/WSC-SMB-FUT-060_web.glb",
+   "plan_svg": "library/lighting/WSC/WSC-SMB-FUT-060/WSC-SMB-FUT-060_plan.svg",
+   "ifc": "library/lighting/WSC/WSC-SMB-FUT-060/WSC-SMB-FUT-060.ifc",
+   "thumb": "library/lighting/WSC/WSC-SMB-FUT-060/WSC-SMB-FUT-060_thumb.png",
+   "textures": "library/lighting/WSC/WSC-SMB-FUT-060/textures/"
+  },
+  "web_glb_bytes": 105224,
+  "tris_full": 836,
+  "tris_web": 836,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Visual review: clean futuristic minimal-monolith form, reads as intended.",
+  "status": "approved",
+  "finish": {
+   "shell": {
+    "material": "MAT-PNT-GWH-001",
+    "type": "paint",
+    "name_en": "White high-gloss lacquer",
+    "name_ar": "طلاء لاكيه أبيض لامع جدًا",
+    "colour_hex": "#f0efeb",
+    "colour_family": "white",
+    "colour_ar": "أبيض",
+    "colour_source": "from the material"
+   },
+   "light": {
+    "material": "MAT-GLS-OPL-001",
+    "type": "glass",
+    "name_en": "Opal (frosted white) glass",
+    "name_ar": "زجاج أوبال أبيض مصنفر",
+    "colour_hex": "#ebeae5",
+    "colour_family": "white",
+    "colour_ar": "أبيض",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "white"
+  ],
+  "colour_options": [
+   "white",
+   "black"
+  ],
+  "material_types": [
+   "paint",
+   "glass"
+  ],
+  "site_styles": {
+   "core": [
+    "futuristic",
+    "monochrome",
+    "modern"
+   ],
+   "works": []
+  }
+ },
+ {
+  "code": "WSC-SMB-FUT-100",
+  "type": "wall_light",
+  "section": "lighting",
+  "form_family": "FUT",
+  "name_en": "Long light seam wall bar, black",
+  "name_ar": "أبليك بار طويل بخط نور، أسود",
+  "styles": [
+   "modern"
+  ],
+  "rooms": [
+   "bathroom",
+   "master_bedroom",
+   "living",
+   "majlis",
+   "dining",
+   "entrance",
+   "home_office"
+  ],
+  "width_m": 1.0,
+  "depth_m": 0.06,
+  "height_m": 0.08,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.1,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "shell": [
+    "MAT-PNT-GBK-001",
+    "MAT-PNT-GWH-001",
+    "MAT-SLD-WHT-001"
+   ],
+   "light": [
+    "MAT-GLS-OPL-001"
+   ]
+  },
+  "default_materials": {
+   "shell": "MAT-PNT-GBK-001",
+   "light": "MAT-GLS-OPL-001"
+  },
+  "price_tier": "mid",
+  "price_sar": 980,
+  "price_estimated": true,
+  "spec_en": "Wall light 100 cm: the seam bar in black gloss, for over a mirror or a bed, (size to follow).",
+  "spec_ar": "أبليك 100 سم: نفس البار أسود لامع، فوق مراية أو سرير، (size to follow).",
+  "source": "Procedural (this library, tools/procedural/fut_b61.py, wall_light_seam_bar)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/lighting/WSC/WSC-SMB-FUT-100/WSC-SMB-FUT-100.blend",
+   "glb": "library/lighting/WSC/WSC-SMB-FUT-100/WSC-SMB-FUT-100.glb",
+   "web_glb": "library/lighting/WSC/WSC-SMB-FUT-100/WSC-SMB-FUT-100_web.glb",
+   "plan_svg": "library/lighting/WSC/WSC-SMB-FUT-100/WSC-SMB-FUT-100_plan.svg",
+   "ifc": "library/lighting/WSC/WSC-SMB-FUT-100/WSC-SMB-FUT-100.ifc",
+   "thumb": "library/lighting/WSC/WSC-SMB-FUT-100/WSC-SMB-FUT-100_thumb.png",
+   "textures": "library/lighting/WSC/WSC-SMB-FUT-100/textures/"
+  },
+  "web_glb_bytes": 105252,
+  "tris_full": 836,
+  "tris_web": 836,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Visual review: clean futuristic minimal-monolith form, reads as intended.",
+  "status": "approved",
+  "finish": {
+   "shell": {
+    "material": "MAT-PNT-GBK-001",
+    "type": "paint",
+    "name_en": "Black high-gloss lacquer (piano finish)",
+    "name_ar": "طلاء لاكيه أسود لامع جدًا (تشطيب بيانو)",
+    "colour_hex": "#101010",
+    "colour_family": "black",
+    "colour_ar": "أسود",
+    "colour_source": "from the material"
+   },
+   "light": {
+    "material": "MAT-GLS-OPL-001",
+    "type": "glass",
+    "name_en": "Opal (frosted white) glass",
+    "name_ar": "زجاج أوبال أبيض مصنفر",
+    "colour_hex": "#ebeae5",
+    "colour_family": "white",
+    "colour_ar": "أبيض",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "black",
+   "white"
+  ],
+  "colour_options": [
+   "black",
+   "white"
+  ],
+  "material_types": [
+   "paint",
+   "glass"
+  ],
+  "site_styles": {
+   "core": [
+    "monochrome",
+    "art_deco",
+    "futuristic",
+    "modern"
+   ],
+   "works": [
+    "gothic"
+   ]
+  }
+ },
+ {
+  "code": "VAN-MNS-FUT-120",
+  "type": "vanity",
+  "section": "furniture",
+  "form_family": "FUT",
+  "name_en": "Monolith vanity with light seam",
+  "name_ar": "وحدة حوض مونوليث بخط نور",
+  "styles": [
+   "modern"
+  ],
+  "rooms": [
+   "bathroom"
+  ],
+  "width_m": 1.2,
+  "depth_m": 0.5,
+  "height_m": 0.55,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.7,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "shell": [
+    "MAT-PNT-GWH-001",
+    "MAT-PNT-GBK-001",
+    "MAT-SLD-WHT-001"
+   ],
+   "light": [
+    "MAT-GLS-OPL-001"
+   ],
+   "ceramic": [
+    "MAT-CER-WHT-001",
+    "MAT-PNT-GBK-001"
+   ]
+  },
+  "default_materials": {
+   "shell": "MAT-PNT-GWH-001",
+   "light": "MAT-GLS-OPL-001",
+   "ceramic": "MAT-CER-WHT-001"
+  },
+  "price_tier": "premium",
+  "price_sar": 6600,
+  "price_estimated": true,
+  "spec_en": "Wall-hung vanity: a gloss monolith cabinet with a glowing seam under a gloss ceramic top with an integrated basin; fix at about 40 cm above the floor, (size to follow).",
+  "spec_ar": "وحدة حوض معلقة: دولاب مونوليث لامع بخط نور تحت سطح سيراميك لامع بحوض مدمج؛ يتركب على ارتفاع حوالي 40 سم، (size to follow).",
+  "source": "Procedural (this library, tools/procedural/fut_b61.py, vanity_monolith_seam)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/furniture/VAN/VAN-MNS-FUT-120/VAN-MNS-FUT-120.blend",
+   "glb": "library/furniture/VAN/VAN-MNS-FUT-120/VAN-MNS-FUT-120.glb",
+   "web_glb": "library/furniture/VAN/VAN-MNS-FUT-120/VAN-MNS-FUT-120_web.glb",
+   "plan_svg": "library/furniture/VAN/VAN-MNS-FUT-120/VAN-MNS-FUT-120_plan.svg",
+   "ifc": "library/furniture/VAN/VAN-MNS-FUT-120/VAN-MNS-FUT-120.ifc",
+   "thumb": "library/furniture/VAN/VAN-MNS-FUT-120/VAN-MNS-FUT-120_thumb.png",
+   "textures": "library/furniture/VAN/VAN-MNS-FUT-120/textures/"
+  },
+  "web_glb_bytes": 139856,
+  "tris_full": 348,
+  "tris_web": 348,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Visual review: clean futuristic minimal-monolith form, reads as intended.",
+  "status": "approved",
+  "finish": {
+   "shell": {
+    "material": "MAT-PNT-GWH-001",
+    "type": "paint",
+    "name_en": "White high-gloss lacquer",
+    "name_ar": "طلاء لاكيه أبيض لامع جدًا",
+    "colour_hex": "#f0efeb",
+    "colour_family": "white",
+    "colour_ar": "أبيض",
+    "colour_source": "from the material"
+   },
+   "light": {
+    "material": "MAT-GLS-OPL-001",
+    "type": "glass",
+    "name_en": "Opal (frosted white) glass",
+    "name_ar": "زجاج أوبال أبيض مصنفر",
+    "colour_hex": "#ebeae5",
+    "colour_family": "white",
+    "colour_ar": "أبيض",
+    "colour_source": "from the material"
+   },
+   "ceramic": {
+    "material": "MAT-CER-WHT-001",
+    "type": "ceramic",
+    "name_en": "Glazed ceramic, gloss white",
+    "name_ar": "سيراميك مزجج أبيض لامع",
+    "colour_hex": "#f9f9f9",
+    "colour_family": "white",
+    "colour_ar": "أبيض",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "white"
+  ],
+  "colour_options": [
+   "white",
+   "black"
+  ],
+  "material_types": [
+   "paint",
+   "glass",
+   "ceramic"
+  ],
+  "site_styles": {
+   "core": [
+    "futuristic",
+    "monochrome",
+    "modern"
+   ],
+   "works": []
+  }
+ },
+ {
+  "code": "VAN-MNS-FUT-080",
+  "type": "vanity",
+  "section": "furniture",
+  "form_family": "FUT",
+  "name_en": "Compact monolith vanity, black",
+  "name_ar": "وحدة حوض مونوليث صغيرة، أسود",
+  "styles": [
+   "modern"
+  ],
+  "rooms": [
+   "bathroom"
+  ],
+  "width_m": 0.8,
+  "depth_m": 0.46,
+  "height_m": 0.55,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.7,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "shell": [
+    "MAT-PNT-GBK-001",
+    "MAT-PNT-GWH-001",
+    "MAT-SLD-WHT-001"
+   ],
+   "light": [
+    "MAT-GLS-OPL-001"
+   ],
+   "ceramic": [
+    "MAT-CER-WHT-001",
+    "MAT-PNT-GBK-001"
+   ]
+  },
+  "default_materials": {
+   "shell": "MAT-PNT-GBK-001",
+   "light": "MAT-GLS-OPL-001",
+   "ceramic": "MAT-CER-WHT-001"
+  },
+  "price_tier": "premium",
+  "price_sar": 5300,
+  "price_estimated": true,
+  "spec_en": "Wall-hung vanity 80 cm: the monolith vanity in black gloss with a white top, (size to follow).",
+  "spec_ar": "وحدة حوض معلقة 80 سم: نفس الوحدة أسود لامع بسطح أبيض، (size to follow).",
+  "source": "Procedural (this library, tools/procedural/fut_b61.py, vanity_monolith_seam)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/furniture/VAN/VAN-MNS-FUT-080/VAN-MNS-FUT-080.blend",
+   "glb": "library/furniture/VAN/VAN-MNS-FUT-080/VAN-MNS-FUT-080.glb",
+   "web_glb": "library/furniture/VAN/VAN-MNS-FUT-080/VAN-MNS-FUT-080_web.glb",
+   "plan_svg": "library/furniture/VAN/VAN-MNS-FUT-080/VAN-MNS-FUT-080_plan.svg",
+   "ifc": "library/furniture/VAN/VAN-MNS-FUT-080/VAN-MNS-FUT-080.ifc",
+   "thumb": "library/furniture/VAN/VAN-MNS-FUT-080/VAN-MNS-FUT-080_thumb.png",
+   "textures": "library/furniture/VAN/VAN-MNS-FUT-080/textures/"
+  },
+  "web_glb_bytes": 140136,
+  "tris_full": 348,
+  "tris_web": 348,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Visual review: clean futuristic minimal-monolith form, reads as intended.",
+  "status": "approved",
+  "finish": {
+   "shell": {
+    "material": "MAT-PNT-GBK-001",
+    "type": "paint",
+    "name_en": "Black high-gloss lacquer (piano finish)",
+    "name_ar": "طلاء لاكيه أسود لامع جدًا (تشطيب بيانو)",
+    "colour_hex": "#101010",
+    "colour_family": "black",
+    "colour_ar": "أسود",
+    "colour_source": "from the material"
+   },
+   "light": {
+    "material": "MAT-GLS-OPL-001",
+    "type": "glass",
+    "name_en": "Opal (frosted white) glass",
+    "name_ar": "زجاج أوبال أبيض مصنفر",
+    "colour_hex": "#ebeae5",
+    "colour_family": "white",
+    "colour_ar": "أبيض",
+    "colour_source": "from the material"
+   },
+   "ceramic": {
+    "material": "MAT-CER-WHT-001",
+    "type": "ceramic",
+    "name_en": "Glazed ceramic, gloss white",
+    "name_ar": "سيراميك مزجج أبيض لامع",
+    "colour_hex": "#f9f9f9",
+    "colour_family": "white",
+    "colour_ar": "أبيض",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "black",
+   "white"
+  ],
+  "colour_options": [
+   "black",
+   "white"
+  ],
+  "material_types": [
+   "paint",
+   "glass",
+   "ceramic"
+  ],
+  "site_styles": {
+   "core": [
+    "monochrome",
+    "art_deco",
+    "futuristic",
+    "modern"
+   ],
+   "works": [
+    "gothic"
+   ]
+  }
+ },
+ {
+  "code": "VAS-CNP-FUT-042",
+  "type": "vase",
+  "section": "decor",
+  "form_family": "FUT",
+  "name_en": "Cone vase pair",
+  "name_ar": "زوج فازات مخروط",
+  "styles": [
+   "modern"
+  ],
+  "rooms": [
+   "living",
+   "entrance",
+   "dining",
+   "majlis",
+   "master_bedroom",
+   "home_office"
+  ],
+  "width_m": 0.33,
+  "depth_m": 0.18,
+  "height_m": 0.42,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.1,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "ceramic": [
+    "MAT-CER-WHT-001",
+    "MAT-PNT-GBK-001"
+   ]
+  },
+  "default_materials": {
+   "ceramic": "MAT-CER-WHT-001"
+  },
+  "price_tier": "budget",
+  "price_sar": 560,
+  "price_estimated": true,
+  "spec_en": "Vases: a tall gloss ceramic cone vase and a shorter inverted cone vase as a pair, (size to follow).",
+  "spec_ar": "فازات: فازة مخروط سيراميك لامع عالية وفازة مخروط مقلوب أقصر كزوج، (size to follow).",
+  "source": "Procedural (this library, tools/procedural/fut_b61.py, vase_cone_pair)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/decor/VAS/VAS-CNP-FUT-042/VAS-CNP-FUT-042.blend",
+   "glb": "library/decor/VAS/VAS-CNP-FUT-042/VAS-CNP-FUT-042.glb",
+   "web_glb": "library/decor/VAS/VAS-CNP-FUT-042/VAS-CNP-FUT-042_web.glb",
+   "plan_svg": "library/decor/VAS/VAS-CNP-FUT-042/VAS-CNP-FUT-042_plan.svg",
+   "ifc": "library/decor/VAS/VAS-CNP-FUT-042/VAS-CNP-FUT-042.ifc",
+   "thumb": "library/decor/VAS/VAS-CNP-FUT-042/VAS-CNP-FUT-042_thumb.png",
+   "textures": "library/decor/VAS/VAS-CNP-FUT-042/textures/"
+  },
+  "web_glb_bytes": 112616,
+  "tris_full": 1152,
+  "tris_web": 1152,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Visual review: clean futuristic minimal-monolith form, reads as intended.",
+  "status": "approved",
+  "finish": {
+   "ceramic": {
+    "material": "MAT-CER-WHT-001",
+    "type": "ceramic",
+    "name_en": "Glazed ceramic, gloss white",
+    "name_ar": "سيراميك مزجج أبيض لامع",
+    "colour_hex": "#f9f9f9",
+    "colour_family": "white",
+    "colour_ar": "أبيض",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "white"
+  ],
+  "colour_options": [
+   "white",
+   "black"
+  ],
+  "material_types": [
+   "ceramic"
+  ],
+  "site_styles": {
+   "core": [
+    "futuristic",
+    "monochrome",
+    "modern"
+   ],
+   "works": []
+  }
+ },
+ {
+  "code": "SCU-MNS-FUT-046",
+  "type": "sculpture",
+  "section": "decor",
+  "form_family": "FUT",
+  "name_en": "Light seam obelisk sculpture",
+  "name_ar": "تمثال مسلة بخطوط نور",
+  "styles": [
+   "modern"
+  ],
+  "rooms": [
+   "living",
+   "home_office",
+   "entrance",
+   "majlis",
+   "master_bedroom"
+  ],
+  "width_m": 0.12,
+  "depth_m": 0.12,
+  "height_m": 0.46,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.0,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "shell": [
+    "MAT-PNT-GWH-001",
+    "MAT-PNT-GBK-001",
+    "MAT-SLD-WHT-001"
+   ],
+   "light": [
+    "MAT-GLS-OPL-001"
+   ]
+  },
+  "default_materials": {
+   "shell": "MAT-PNT-GWH-001",
+   "light": "MAT-GLS-OPL-001"
+  },
+  "price_tier": "mid",
+  "price_sar": 900,
+  "price_estimated": true,
+  "spec_en": "Sculpture: a small gloss obelisk split horizontally by two glowing light seams, (size to follow).",
+  "spec_ar": "تمثال: مسلة لامعة صغيرة مقسومة بخطين نور أفقيين، (size to follow).",
+  "source": "Procedural (this library, tools/procedural/fut_b61.py, sculpture_seam_monolith)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/decor/SCU/SCU-MNS-FUT-046/SCU-MNS-FUT-046.blend",
+   "glb": "library/decor/SCU/SCU-MNS-FUT-046/SCU-MNS-FUT-046.glb",
+   "web_glb": "library/decor/SCU/SCU-MNS-FUT-046/SCU-MNS-FUT-046_web.glb",
+   "plan_svg": "library/decor/SCU/SCU-MNS-FUT-046/SCU-MNS-FUT-046_plan.svg",
+   "ifc": "library/decor/SCU/SCU-MNS-FUT-046/SCU-MNS-FUT-046.ifc",
+   "thumb": "library/decor/SCU/SCU-MNS-FUT-046/SCU-MNS-FUT-046_thumb.png",
+   "textures": "library/decor/SCU/SCU-MNS-FUT-046/textures/"
+  },
+  "web_glb_bytes": 128584,
+  "tris_full": 1260,
+  "tris_web": 1260,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Visual review: clean futuristic minimal-monolith form, reads as intended.",
+  "status": "approved",
+  "finish": {
+   "shell": {
+    "material": "MAT-PNT-GWH-001",
+    "type": "paint",
+    "name_en": "White high-gloss lacquer",
+    "name_ar": "طلاء لاكيه أبيض لامع جدًا",
+    "colour_hex": "#f0efeb",
+    "colour_family": "white",
+    "colour_ar": "أبيض",
+    "colour_source": "from the material"
+   },
+   "light": {
+    "material": "MAT-GLS-OPL-001",
+    "type": "glass",
+    "name_en": "Opal (frosted white) glass",
+    "name_ar": "زجاج أوبال أبيض مصنفر",
+    "colour_hex": "#ebeae5",
+    "colour_family": "white",
+    "colour_ar": "أبيض",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "white"
+  ],
+  "colour_options": [
+   "white",
+   "black"
+  ],
+  "material_types": [
+   "paint",
+   "glass"
+  ],
+  "site_styles": {
+   "core": [
+    "futuristic",
+    "monochrome",
+    "modern"
+   ],
+   "works": []
+  }
+ },
+ {
+  "code": "RUG-SML-FUT-200",
+  "type": "rug",
+  "section": "textiles",
+  "form_family": "FUT",
+  "name_en": "Seam line rug",
+  "name_ar": "سجادة خطوط رفيعة",
+  "styles": [
+   "modern"
+  ],
+  "rooms": [
+   "living",
+   "home_office",
+   "master_bedroom",
+   "majlis",
+   "dining",
+   "entrance"
+  ],
+  "width_m": 2.0,
+  "depth_m": 1.4,
+  "height_m": 0.014,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.0,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "fabric": [
+    "MAT-FAB-CHR-066",
+    "MAT-FAB-FOG-066",
+    "MAT-FAB-WHT-066"
+   ],
+   "accent": [
+    "MAT-FAB-WHT-066",
+    "MAT-FAB-CHR-066",
+    "MAT-FAB-FOG-066"
+   ]
+  },
+  "default_materials": {
+   "fabric": "MAT-FAB-CHR-066",
+   "accent": "MAT-FAB-WHT-066"
+  },
+  "price_tier": "mid",
+  "price_sar": 2100,
+  "price_estimated": true,
+  "spec_en": "Rug 200 x 140 cm: a rounded field crossed by fine straight lines in a second tone, (size to follow).",
+  "spec_ar": "سجادة 200 × 140 سم: أرضية مدورة الأركان بتقطعها خطوط رفيعة مستقيمة بلون تاني، (size to follow).",
+  "source": "Procedural (this library, tools/procedural/fut_b61.py, rug_seam_lines)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/textiles/RUG/RUG-SML-FUT-200/RUG-SML-FUT-200.blend",
+   "glb": "library/textiles/RUG/RUG-SML-FUT-200/RUG-SML-FUT-200.glb",
+   "web_glb": "library/textiles/RUG/RUG-SML-FUT-200/RUG-SML-FUT-200_web.glb",
+   "plan_svg": "library/textiles/RUG/RUG-SML-FUT-200/RUG-SML-FUT-200_plan.svg",
+   "ifc": "library/textiles/RUG/RUG-SML-FUT-200/RUG-SML-FUT-200.ifc",
+   "thumb": "library/textiles/RUG/RUG-SML-FUT-200/RUG-SML-FUT-200_thumb.png",
+   "textures": "library/textiles/RUG/RUG-SML-FUT-200/textures/"
+  },
+  "web_glb_bytes": 322108,
+  "tris_full": 1308,
+  "tris_web": 1308,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "First build failed no_degenerate_faces: crossing seam lines made T-junctions that triangulated into sliver faces. The vertical seams now stop 30 mm short of each horizontal seam (a dashed look), which removes the T-junctions; 0 zero-area faces. Rebuilt.",
+  "status": "approved",
+  "finish": {
+   "fabric": {
+    "material": "MAT-FAB-CHR-066",
+    "type": "fabric",
+    "name_en": "Wool-look upholstery fabric, charcoal",
+    "name_ar": "قماش تنجيد بمظهر الصوف، لون فحمي",
+    "colour_hex": "#494845",
+    "colour_family": "black",
+    "colour_ar": "أسود",
+    "colour_source": "from the material"
+   },
+   "accent": {
+    "material": "MAT-FAB-WHT-066",
+    "type": "fabric",
+    "name_en": "Cotton-linen bedding fabric, off-white",
+    "name_ar": "قماش مفارش قطن وكتان، أبيض مائل للعاجي",
+    "colour_hex": "#e5e2d6",
+    "colour_family": "cream",
+    "colour_ar": "أوف وايت / كريمي",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "black",
+   "cream"
+  ],
+  "colour_options": [
+   "black",
+   "grey",
+   "cream"
+  ],
+  "material_types": [
+   "fabric"
+  ],
+  "site_styles": {
+   "core": [
+    "modern",
+    "futuristic"
+   ],
+   "works": [
+    "urban_modern"
+   ]
+  }
  }
 ]

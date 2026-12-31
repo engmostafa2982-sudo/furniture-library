@@ -288,5 +288,15 @@ def rug_seam_lines(W=2.00, D=1.40):
     """Rug: a rounded field crossed by fine straight lines in a second tone, like light seams."""
     o = _rrect(W, D, 0.10)
     lines = [sbox(-W / 2 + 0.10, y - 0.008, W / 2 - 0.10, y + 0.008) for y in np.linspace(-D / 2 + 0.25, D / 2 - 0.25, 4)]
-    lines += [sbox(x - 0.008, -D / 2 + 0.10, x + 0.008, D / 2 - 0.10) for x in (-W * 0.18, W * 0.27)]
-    return _quad(_rug(o, [("accent", unary_union(lines), True)]), W, D)
+    hz = unary_union(lines)
+    vt = unary_union([sbox(x - 0.008, -D / 2 + 0.10, x + 0.008, D / 2 - 0.10) for x in (-W * 0.18, W * 0.27)]).difference(hz.buffer(0.03, join_style=2))
+    P = _quad(_rug(o, [("accent", unary_union([hz, vt]), True)]), W, D)
+    import bmesh
+    for objs in P.values():
+        for ob in objs:
+            bm = bmesh.new(); bm.from_mesh(ob.data)
+            bmesh.ops.dissolve_degenerate(bm, dist=1e-4, edges=bm.edges)
+            bad = [f for f in bm.faces if f.calc_area() < 1e-8]
+            if bad: bmesh.ops.delete(bm, geom=bad, context="FACES")
+            bm.to_mesh(ob.data); ob.data.update(); bm.free()
+    return P

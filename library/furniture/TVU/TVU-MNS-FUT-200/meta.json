@@ -1,0 +1,52 @@
+{
+ "code": "TVU-MNS-FUT-200",
+ "dims_m": [
+  2.0,
+  0.42,
+  0.44
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "shell",
+  "light",
+  "door"
+ ],
+ "full_tris": 1380,
+ "web_tris": 1380,
+ "web_bytes": 128976,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "TVU-MNS-FUT-200_GlassOpal001_Color_2k.jpg",
+  "TVU-MNS-FUT-200_GlassOpal001_NormalGL_2k.jpg",
+  "TVU-MNS-FUT-200_GlassOpal001_Roughness_2k.jpg",
+  "TVU-MNS-FUT-200_GlossWhite001_Color_2k.jpg",
+  "TVU-MNS-FUT-200_GlossWhite001_NormalGL_2k.jpg",
+  "TVU-MNS-FUT-200_GlossWhite001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/fut_b61.py, tv_unit_monolith)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/TVU/TVU-MNS-FUT-200/TVU-MNS-FUT-200.blend",
+  "glb": "library/furniture/TVU/TVU-MNS-FUT-200/TVU-MNS-FUT-200.glb",
+  "web_glb": "library/furniture/TVU/TVU-MNS-FUT-200/TVU-MNS-FUT-200_web.glb",
+  "plan_svg": "library/furniture/TVU/TVU-MNS-FUT-200/TVU-MNS-FUT-200_plan.svg",
+  "ifc": "library/furniture/TVU/TVU-MNS-FUT-200/TVU-MNS-FUT-200.ifc",
+  "thumb": "library/furniture/TVU/TVU-MNS-FUT-200/TVU-MNS-FUT-200_thumb.png",
+  "textures": "library/furniture/TVU/TVU-MNS-FUT-200/textures/"
+ },
+ "build_log": [
+  "   0.1s geometry ok dims=[2.0, 0.42, 0.44] faces=964 slots=['shell', 'light', 'door']",
+  "   0.1s seat height None",
+  "   0.5s blend + full glb ok, textures=6",
+  "   1.6s plan svg ok",
+  "   2.2s ifc ok",
+  " 330.0s thumbnail ok",
+  " 330.4s web glb 0.13 MB, tex 1024px q82, tris 1380, draco=False"
+ ]
+}

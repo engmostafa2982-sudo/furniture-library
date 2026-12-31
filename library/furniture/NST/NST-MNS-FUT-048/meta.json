@@ -1,0 +1,51 @@
+{
+ "code": "NST-MNS-FUT-048",
+ "dims_m": [
+  0.48,
+  0.4,
+  0.48
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "shell",
+  "light"
+ ],
+ "full_tris": 1028,
+ "web_tris": 1028,
+ "web_bytes": 115508,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "NST-MNS-FUT-048_GlassOpal001_Color_2k.jpg",
+  "NST-MNS-FUT-048_GlassOpal001_NormalGL_2k.jpg",
+  "NST-MNS-FUT-048_GlassOpal001_Roughness_2k.jpg",
+  "NST-MNS-FUT-048_GlossWhite001_Color_2k.jpg",
+  "NST-MNS-FUT-048_GlossWhite001_NormalGL_2k.jpg",
+  "NST-MNS-FUT-048_GlossWhite001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/fut_b61.py, nightstand_monolith)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/NST/NST-MNS-FUT-048/NST-MNS-FUT-048.blend",
+  "glb": "library/furniture/NST/NST-MNS-FUT-048/NST-MNS-FUT-048.glb",
+  "web_glb": "library/furniture/NST/NST-MNS-FUT-048/NST-MNS-FUT-048_web.glb",
+  "plan_svg": "library/furniture/NST/NST-MNS-FUT-048/NST-MNS-FUT-048_plan.svg",
+  "ifc": "library/furniture/NST/NST-MNS-FUT-048/NST-MNS-FUT-048.ifc",
+  "thumb": "library/furniture/NST/NST-MNS-FUT-048/NST-MNS-FUT-048_thumb.png",
+  "textures": "library/furniture/NST/NST-MNS-FUT-048/textures/"
+ },
+ "build_log": [
+  "   0.2s geometry ok dims=[0.48, 0.4, 0.48] faces=664 slots=['shell', 'light']",
+  "   0.2s seat height None",
+  "   0.8s blend + full glb ok, textures=6",
+  "   2.0s plan svg ok",
+  "   2.3s ifc ok",
+  " 376.3s thumbnail ok",
+  " 376.5s web glb 0.12 MB, tex 1024px q82, tris 1028, draco=False"
+ ]
+}
