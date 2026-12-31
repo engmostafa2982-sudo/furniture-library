@@ -1,0 +1,53 @@
+{
+ "code": "WRD-RED-CRV-200",
+ "dims_m": [
+  2.0,
+  0.6215,
+  2.3
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "base",
+  "body",
+  "door",
+  "handle"
+ ],
+ "full_tris": 1624,
+ "web_tris": 1624,
+ "web_bytes": 546112,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "WRD-RED-CRV-200_PaintWhite001_Color_2k.jpg",
+  "WRD-RED-CRV-200_PaintWhite001_NormalGL_2k.jpg",
+  "WRD-RED-CRV-200_PaintWhite001_Roughness_2k.jpg",
+  "WRD-RED-CRV-200_Wood068Oak_Color_2k.jpg",
+  "WRD-RED-CRV-200_Wood068Oak_NormalGL_2k.jpg",
+  "WRD-RED-CRV-200_Wood068Oak_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/contemp_b43.py, wardrobe_reeded)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/WRD/WRD-RED-CRV-200/WRD-RED-CRV-200.blend",
+  "glb": "library/furniture/WRD/WRD-RED-CRV-200/WRD-RED-CRV-200.glb",
+  "web_glb": "library/furniture/WRD/WRD-RED-CRV-200/WRD-RED-CRV-200_web.glb",
+  "plan_svg": "library/furniture/WRD/WRD-RED-CRV-200/WRD-RED-CRV-200_plan.svg",
+  "ifc": "library/furniture/WRD/WRD-RED-CRV-200/WRD-RED-CRV-200.ifc",
+  "thumb": "library/furniture/WRD/WRD-RED-CRV-200/WRD-RED-CRV-200_thumb.png",
+  "textures": "library/furniture/WRD/WRD-RED-CRV-200/textures/"
+ },
+ "build_log": [
+  "   0.9s geometry ok dims=[2.0, 0.6215, 2.3] faces=732 slots=['base', 'body', 'door', 'handle']",
+  "   0.9s seat height None",
+  "   4.6s blend + full glb ok, textures=6",
+  "   6.9s plan svg ok",
+  "   7.4s ifc ok",
+  " 385.2s thumbnail ok",
+  " 390.5s web glb 0.55 MB, tex 1024px q82, tris 1624, draco=False"
+ ]
+}

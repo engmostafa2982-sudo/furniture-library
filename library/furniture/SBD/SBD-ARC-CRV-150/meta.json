@@ -1,0 +1,52 @@
+{
+ "code": "SBD-ARC-CRV-150",
+ "dims_m": [
+  1.5,
+  0.47,
+  0.78
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "base",
+  "body",
+  "relief"
+ ],
+ "full_tris": 2052,
+ "web_tris": 2052,
+ "web_bytes": 491892,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "SBD-ARC-CRV-150_PaintBlack001_Color_2k.jpg",
+  "SBD-ARC-CRV-150_PaintBlack001_NormalGL_2k.jpg",
+  "SBD-ARC-CRV-150_PaintBlack001_Roughness_2k.jpg",
+  "SBD-ARC-CRV-150_Wood068Oak_Color_2k.jpg",
+  "SBD-ARC-CRV-150_Wood068Oak_NormalGL_2k.jpg",
+  "SBD-ARC-CRV-150_Wood068Oak_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/contemp_b43.py, sideboard_arched_relief)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/SBD/SBD-ARC-CRV-150/SBD-ARC-CRV-150.blend",
+  "glb": "library/furniture/SBD/SBD-ARC-CRV-150/SBD-ARC-CRV-150.glb",
+  "web_glb": "library/furniture/SBD/SBD-ARC-CRV-150/SBD-ARC-CRV-150_web.glb",
+  "plan_svg": "library/furniture/SBD/SBD-ARC-CRV-150/SBD-ARC-CRV-150_plan.svg",
+  "ifc": "library/furniture/SBD/SBD-ARC-CRV-150/SBD-ARC-CRV-150.ifc",
+  "thumb": "library/furniture/SBD/SBD-ARC-CRV-150/SBD-ARC-CRV-150_thumb.png",
+  "textures": "library/furniture/SBD/SBD-ARC-CRV-150/textures/"
+ },
+ "build_log": [
+  "   0.1s geometry ok dims=[1.5, 0.47, 0.78] faces=1267 slots=['base', 'body', 'relief']",
+  "   0.1s seat height None",
+  "   1.9s blend + full glb ok, textures=6",
+  "   3.5s plan svg ok",
+  "   4.1s ifc ok",
+  " 398.3s thumbnail ok",
+  " 400.0s web glb 0.49 MB, tex 1024px q82, tris 2052, draco=False"
+ ]
+}

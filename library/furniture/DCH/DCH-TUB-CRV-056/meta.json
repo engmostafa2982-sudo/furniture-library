@@ -1,0 +1,51 @@
+{
+ "code": "DCH-TUB-CRV-056",
+ "dims_m": [
+  0.56,
+  0.558,
+  0.7744
+ ],
+ "seat_height_m": 0.47,
+ "slots": [
+  "wood",
+  "fabric"
+ ],
+ "full_tris": 2664,
+ "web_tris": 2664,
+ "web_bytes": 917836,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "DCH-TUB-CRV-056_Fabric066Oat_Color_2k.jpg",
+  "DCH-TUB-CRV-056_Fabric066Oat_NormalGL_2k.jpg",
+  "DCH-TUB-CRV-056_Fabric066Oat_Roughness_2k.jpg",
+  "DCH-TUB-CRV-056_Wood068Oak_Color_2k.jpg",
+  "DCH-TUB-CRV-056_Wood068Oak_NormalGL_2k.jpg",
+  "DCH-TUB-CRV-056_Wood068Oak_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/contemp_b43.py, dining_tub_chair)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/DCH/DCH-TUB-CRV-056/DCH-TUB-CRV-056.blend",
+  "glb": "library/furniture/DCH/DCH-TUB-CRV-056/DCH-TUB-CRV-056.glb",
+  "web_glb": "library/furniture/DCH/DCH-TUB-CRV-056/DCH-TUB-CRV-056_web.glb",
+  "plan_svg": "library/furniture/DCH/DCH-TUB-CRV-056/DCH-TUB-CRV-056_plan.svg",
+  "ifc": "library/furniture/DCH/DCH-TUB-CRV-056/DCH-TUB-CRV-056.ifc",
+  "thumb": "library/furniture/DCH/DCH-TUB-CRV-056/DCH-TUB-CRV-056_thumb.png",
+  "textures": "library/furniture/DCH/DCH-TUB-CRV-056/textures/"
+ },
+ "build_log": [
+  "   0.4s geometry ok dims=[0.56, 0.558, 0.7744] faces=1440 slots=['wood', 'fabric']",
+  "   0.4s seat height 0.47",
+  "   4.1s blend + full glb ok, textures=6",
+  "   8.5s plan svg ok",
+  "   9.2s ifc ok",
+  " 400.7s thumbnail ok",
+  " 406.2s web glb 0.92 MB, tex 1024px q82, tris 2664, draco=False"
+ ]
+}

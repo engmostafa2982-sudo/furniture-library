@@ -1,0 +1,51 @@
+{
+ "code": "SOF-CMD-CRV-400",
+ "dims_m": [
+  3.2536,
+  1.3756,
+  0.74
+ ],
+ "seat_height_m": 0.42,
+ "slots": [
+  "fabric",
+  "base"
+ ],
+ "full_tris": 12204,
+ "web_tris": 12204,
+ "web_bytes": 841440,
+ "web_tex_px": 1024,
+ "web_draco": true,
+ "textures": [
+  "SOF-CMD-CRV-400_Fabric066Sand_Color_2k.jpg",
+  "SOF-CMD-CRV-400_Fabric066Sand_NormalGL_2k.jpg",
+  "SOF-CMD-CRV-400_Fabric066Sand_Roughness_2k.jpg",
+  "SOF-CMD-CRV-400_PaintBlack001_Color_2k.jpg",
+  "SOF-CMD-CRV-400_PaintBlack001_NormalGL_2k.jpg",
+  "SOF-CMD-CRV-400_PaintBlack001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/contemp_b43.py, sofa_curved_modular)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/SOF/SOF-CMD-CRV-400/SOF-CMD-CRV-400.blend",
+  "glb": "library/furniture/SOF/SOF-CMD-CRV-400/SOF-CMD-CRV-400.glb",
+  "web_glb": "library/furniture/SOF/SOF-CMD-CRV-400/SOF-CMD-CRV-400_web.glb",
+  "plan_svg": "library/furniture/SOF/SOF-CMD-CRV-400/SOF-CMD-CRV-400_plan.svg",
+  "ifc": "library/furniture/SOF/SOF-CMD-CRV-400/SOF-CMD-CRV-400.ifc",
+  "thumb": "library/furniture/SOF/SOF-CMD-CRV-400/SOF-CMD-CRV-400_thumb.png",
+  "textures": "library/furniture/SOF/SOF-CMD-CRV-400/textures/"
+ },
+ "build_log": [
+  "   0.1s geometry ok dims=[3.2536, 1.3756, 0.74] faces=7656 slots=['fabric', 'base']",
+  "   0.1s seat height 0.42",
+  "   1.0s blend + full glb ok, textures=6",
+  "  13.5s plan svg ok",
+  "  14.2s ifc ok",
+  " 408.9s thumbnail ok",
+  " 413.5s web glb 0.84 MB, tex 1024px q80, tris 12204, draco=True"
+ ]
+}

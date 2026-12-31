@@ -1,0 +1,51 @@
+{
+ "code": "PND-GCS-CRV-035",
+ "dims_m": [
+  0.3775,
+  0.3819,
+  1.2
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "glass",
+  "metal"
+ ],
+ "full_tris": 7848,
+ "web_tris": 7848,
+ "web_bytes": 507724,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "PND-GCS-CRV-035_GlassOpal001_Color_2k.jpg",
+  "PND-GCS-CRV-035_GlassOpal001_NormalGL_2k.jpg",
+  "PND-GCS-CRV-035_GlassOpal001_Roughness_2k.jpg",
+  "PND-GCS-CRV-035_MatteBlackPVD001_Color_2k.jpg",
+  "PND-GCS-CRV-035_MatteBlackPVD001_NormalGL_2k.jpg",
+  "PND-GCS-CRV-035_MatteBlackPVD001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/contemp_b43.py, pendant_globe_cascade)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/lighting/PND/PND-GCS-CRV-035/PND-GCS-CRV-035.blend",
+  "glb": "library/lighting/PND/PND-GCS-CRV-035/PND-GCS-CRV-035.glb",
+  "web_glb": "library/lighting/PND/PND-GCS-CRV-035/PND-GCS-CRV-035_web.glb",
+  "plan_svg": "library/lighting/PND/PND-GCS-CRV-035/PND-GCS-CRV-035_plan.svg",
+  "ifc": "library/lighting/PND/PND-GCS-CRV-035/PND-GCS-CRV-035.ifc",
+  "thumb": "library/lighting/PND/PND-GCS-CRV-035/PND-GCS-CRV-035_thumb.png",
+  "textures": "library/lighting/PND/PND-GCS-CRV-035/textures/"
+ },
+ "build_log": [
+  "   0.3s geometry ok dims=[0.3775, 0.3819, 1.2] faces=4044 slots=['glass', 'metal']",
+  "   0.3s seat height None",
+  "   0.9s blend + full glb ok, textures=6",
+  "  11.9s plan svg ok",
+  "  12.4s ifc ok",
+  " 315.3s thumbnail ok",
+  " 315.4s web glb 0.51 MB, tex 1024px q82, tris 7848, draco=False"
+ ]
+}

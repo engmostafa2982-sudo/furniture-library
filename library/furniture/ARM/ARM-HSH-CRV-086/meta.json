@@ -1,0 +1,52 @@
+{
+ "code": "ARM-HSH-CRV-086",
+ "dims_m": [
+  0.86,
+  0.825,
+  0.68
+ ],
+ "seat_height_m": 0.4,
+ "slots": [
+  "base",
+  "fabric",
+  "cushion"
+ ],
+ "full_tris": 17392,
+ "web_tris": 17392,
+ "web_bytes": 847044,
+ "web_tex_px": 1024,
+ "web_draco": true,
+ "textures": [
+  "ARM-HSH-CRV-086_Fabric066Oat_Color_2k.jpg",
+  "ARM-HSH-CRV-086_Fabric066Oat_NormalGL_2k.jpg",
+  "ARM-HSH-CRV-086_Fabric066Oat_Roughness_2k.jpg",
+  "ARM-HSH-CRV-086_Wood068Oak_Color_2k.jpg",
+  "ARM-HSH-CRV-086_Wood068Oak_NormalGL_2k.jpg",
+  "ARM-HSH-CRV-086_Wood068Oak_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/contemp_b43.py, armchair_horseshoe_low)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/ARM/ARM-HSH-CRV-086/ARM-HSH-CRV-086.blend",
+  "glb": "library/furniture/ARM/ARM-HSH-CRV-086/ARM-HSH-CRV-086.glb",
+  "web_glb": "library/furniture/ARM/ARM-HSH-CRV-086/ARM-HSH-CRV-086_web.glb",
+  "plan_svg": "library/furniture/ARM/ARM-HSH-CRV-086/ARM-HSH-CRV-086_plan.svg",
+  "ifc": "library/furniture/ARM/ARM-HSH-CRV-086/ARM-HSH-CRV-086.ifc",
+  "thumb": "library/furniture/ARM/ARM-HSH-CRV-086/ARM-HSH-CRV-086_thumb.png",
+  "textures": "library/furniture/ARM/ARM-HSH-CRV-086/textures/"
+ },
+ "build_log": [
+  "   0.1s geometry ok dims=[0.86, 0.825, 0.68] faces=9286 slots=['base', 'fabric', 'cushion']",
+  "   0.1s seat height 0.4",
+  "   2.7s blend + full glb ok, textures=6",
+  "  16.5s plan svg ok",
+  "  17.8s ifc ok",
+  " 483.2s thumbnail ok",
+  " 497.7s web glb 0.85 MB, tex 1024px q80, tris 17392, draco=True"
+ ]
+}

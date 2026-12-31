@@ -37,8 +37,8 @@ def sofa_curved_modular(R=1.60, n=3, D=0.95, H=0.74, seat_h=0.42, span=100):
     """Curved modular sofa: n soft seat modules set on an arc (concave to the front), each with
     its own curved back; small gaps between modules; on a recessed dark plinth."""
     P = {"fabric": [], "base": []}
-    cy = R - D / 2                                            # arc centre in front of the sofa
-    a_mid = -math.pi / 2; half = math.radians(span) / 2
+    cy = -(R - D / 2)                                         # arc centre in front of the sofa (-Y), back on +Y
+    a_mid = math.pi / 2; half = math.radians(span) / 2
     edges = np.linspace(a_mid - half, a_mid + half, n + 1)
     gap = 0.006 / R
     for k in range(n):
@@ -278,14 +278,16 @@ def mirror_arch_oak(W=0.70, H=1.20, f=0.06):
 
 
 def sculpture_arcs_pair(H=0.34):
-    """Sculpture: two thick stone half-rings standing interlocked at right angles on a square
-    plinth."""
+    """Sculpture: two thick stone arches, tall half-ellipses, standing crossed at right angles on a
+    square plinth."""
     P = {"stone": [], "base": []}
-    P["base"].append(pc.box("plinth", (0.18, 0.18, 0.03), (0, 0, 0.015), 0.003))
-    R = (H - 0.03)
-    ring = Point(0, 0).buffer(R, quad_segs=48).difference(Point(0, 0).buffer(R - 0.035, quad_segs=48)).intersection(sbox(-R, 0, R, R))
-    a = pc.extrude("arcA", ring, 0.035, "XZ", 0.0, 0.004); _move([a], (0, -0.03, 0.03)); P["stone"].append(a)
-    b = pc.extrude("arcB", ring, 0.035, "XZ", 0.0, 0.004); _rot([b], "z", 90); _move([b], (0.03, 0, 0.03)); P["stone"].append(b)
+    a_x = 0.11; t = 0.035
+    P["base"].append(pc.box("plinth", (2 * a_x + 0.06, 2 * a_x + 0.06, 0.03), (0, 0, 0.015), 0.003))
+    R = H - 0.03
+    ring = Point(0, 0).buffer(R, quad_segs=48).difference(Point(0, 0).buffer(R - t, quad_segs=48)).intersection(sbox(-R, 0, R, R))
+    ring = affinity.scale(ring, a_x / R, 1.0, origin=(0, 0))
+    a = pc.extrude("arcA", ring, t, "XZ", 0.0, 0.004); _move([a], (0, 0, 0.03)); P["stone"].append(a)
+    b = pc.extrude("arcB", ring, t, "XZ", 0.0, 0.004); _rot([b], "z", 90); _move([b], (0, 0, 0.03)); P["stone"].append(b)
     return P
 
 

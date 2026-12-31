@@ -213963,5 +213963,5126 @@
    ],
    "works": []
   }
+ },
+ {
+  "code": "SOF-CMD-CRV-300",
+  "type": "sofa",
+  "section": "furniture",
+  "form_family": "CRV",
+  "name_en": "Curved modular sofa, three modules, oat boucle",
+  "name_ar": "كنبة مقوسة موديولار 3 قطع، بوكليه شوفاني",
+  "styles": [
+   "warm_contemporary",
+   "modern"
+  ],
+  "rooms": [
+   "living",
+   "majlis"
+  ],
+  "width_m": 2.427,
+  "depth_m": 1.159,
+  "height_m": 0.74,
+  "seat_height_m": 0.42,
+  "seats": 4,
+  "clearance_m": {
+   "front": 0.9,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "fabric": [
+    "MAT-BCL-OAT-001",
+    "MAT-FAB-OAT-066",
+    "MAT-FAB-SND-066",
+    "MAT-FAB-STN-066",
+    "MAT-FAB-BCL-001"
+   ],
+   "base": [
+    "MAT-PNT-BLK-001",
+    "MAT-WOD-OAK-068"
+   ]
+  },
+  "default_materials": {
+   "fabric": "MAT-BCL-OAT-001",
+   "base": "MAT-PNT-BLK-001"
+  },
+  "price_tier": "luxury",
+  "price_sar": 13500,
+  "price_estimated": true,
+  "spec_en": "Curved modular sofa: three soft seat modules on a gentle arc, each with its own curved back, on a recessed dark plinth; modules can be used apart, (size to follow).",
+  "spec_ar": "كنبة مقوسة موديولار: 3 قطع قعدة طرية على قوس هادي كل واحدة بضهرها المقوس، على قاعدة غامقة داخلة؛ القطع ينفع تتفصل، (size to follow).",
+  "source": "Procedural (this library, tools/procedural/contemp_b43.py, sofa_curved_modular)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/furniture/SOF/SOF-CMD-CRV-300/SOF-CMD-CRV-300.blend",
+   "glb": "library/furniture/SOF/SOF-CMD-CRV-300/SOF-CMD-CRV-300.glb",
+   "web_glb": "library/furniture/SOF/SOF-CMD-CRV-300/SOF-CMD-CRV-300_web.glb",
+   "plan_svg": "library/furniture/SOF/SOF-CMD-CRV-300/SOF-CMD-CRV-300_plan.svg",
+   "ifc": "library/furniture/SOF/SOF-CMD-CRV-300/SOF-CMD-CRV-300.ifc",
+   "thumb": "library/furniture/SOF/SOF-CMD-CRV-300/SOF-CMD-CRV-300_thumb.png",
+   "textures": "library/furniture/SOF/SOF-CMD-CRV-300/textures/"
+  },
+  "web_glb_bytes": 594976,
+  "tris_full": 9068,
+  "tris_web": 9068,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Curved modular sofa; the first build faced backwards (QA front check) and was rebuilt with the back on +Y. Reads correctly.",
+  "status": "approved",
+  "finish": {
+   "fabric": {
+    "material": "MAT-BCL-OAT-001",
+    "type": "fabric",
+    "name_en": "Boucle upholstery fabric, oatmeal",
+    "name_ar": "قماش بوكليه، شوفاني",
+    "colour_hex": "#cebfaa",
+    "colour_family": "beige",
+    "colour_ar": "بيج",
+    "colour_source": "from the material"
+   },
+   "base": {
+    "material": "MAT-PNT-BLK-001",
+    "type": "metal",
+    "name_en": "Black matt powder coat",
+    "name_ar": "طلاء بودرة أسود مطفي",
+    "colour_hex": "#1e1e20",
+    "colour_family": "black",
+    "colour_ar": "أسود",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "beige",
+   "black"
+  ],
+  "colour_options": [
+   "beige",
+   "grey",
+   "cream",
+   "black"
+  ],
+  "material_types": [
+   "fabric",
+   "metal"
+  ],
+  "site_styles": {
+   "core": [
+    "organic_modern",
+    "contemporary",
+    "modern"
+   ],
+   "works": [
+    "futuristic",
+    "modern_luxury",
+    "quiet_luxury",
+    "de_stijl"
+   ]
+  }
+ },
+ {
+  "code": "SOF-CMD-CRV-400",
+  "type": "sofa",
+  "section": "furniture",
+  "form_family": "CRV",
+  "name_en": "Large curved modular sofa, four modules, sand",
+  "name_ar": "كنبة مقوسة موديولار كبيرة 4 قطع، رملي",
+  "styles": [
+   "warm_contemporary",
+   "modern"
+  ],
+  "rooms": [
+   "living",
+   "majlis"
+  ],
+  "width_m": 3.254,
+  "depth_m": 1.376,
+  "height_m": 0.74,
+  "seat_height_m": 0.42,
+  "seats": 5,
+  "clearance_m": {
+   "front": 0.9,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "fabric": [
+    "MAT-FAB-SND-066",
+    "MAT-BCL-OAT-001",
+    "MAT-FAB-OAT-066",
+    "MAT-FAB-STN-066",
+    "MAT-FAB-BCL-001"
+   ],
+   "base": [
+    "MAT-PNT-BLK-001",
+    "MAT-WOD-OAK-068"
+   ]
+  },
+  "default_materials": {
+   "fabric": "MAT-FAB-SND-066",
+   "base": "MAT-PNT-BLK-001"
+  },
+  "price_tier": "luxury",
+  "price_sar": 17500,
+  "price_estimated": true,
+  "spec_en": "Curved modular sofa: four modules on a wider arc in sand linen for a large living room or majlis, (size to follow).",
+  "spec_ar": "كنبة مقوسة موديولار: 4 قطع على قوس أوسع كتان رملي لليفنج أو مجلس كبير، (size to follow).",
+  "source": "Procedural (this library, tools/procedural/contemp_b43.py, sofa_curved_modular)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/furniture/SOF/SOF-CMD-CRV-400/SOF-CMD-CRV-400.blend",
+   "glb": "library/furniture/SOF/SOF-CMD-CRV-400/SOF-CMD-CRV-400.glb",
+   "web_glb": "library/furniture/SOF/SOF-CMD-CRV-400/SOF-CMD-CRV-400_web.glb",
+   "plan_svg": "library/furniture/SOF/SOF-CMD-CRV-400/SOF-CMD-CRV-400_plan.svg",
+   "ifc": "library/furniture/SOF/SOF-CMD-CRV-400/SOF-CMD-CRV-400.ifc",
+   "thumb": "library/furniture/SOF/SOF-CMD-CRV-400/SOF-CMD-CRV-400_thumb.png",
+   "textures": "library/furniture/SOF/SOF-CMD-CRV-400/textures/"
+  },
+  "web_glb_bytes": 841440,
+  "tris_full": 12204,
+  "tris_web": 12204,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Curved modular sofa; the first build faced backwards (QA front check) and was rebuilt with the back on +Y. Reads correctly.",
+  "status": "approved",
+  "finish": {
+   "fabric": {
+    "material": "MAT-FAB-SND-066",
+    "type": "fabric",
+    "name_en": "Linen-look upholstery fabric, sand",
+    "name_ar": "قماش تنجيد بمظهر الكتان، رملي",
+    "colour_hex": "#cdbca0",
+    "colour_family": "beige",
+    "colour_ar": "بيج",
+    "colour_source": "from the material"
+   },
+   "base": {
+    "material": "MAT-PNT-BLK-001",
+    "type": "metal",
+    "name_en": "Black matt powder coat",
+    "name_ar": "طلاء بودرة أسود مطفي",
+    "colour_hex": "#1e1e20",
+    "colour_family": "black",
+    "colour_ar": "أسود",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "beige",
+   "black"
+  ],
+  "colour_options": [
+   "beige",
+   "grey",
+   "cream",
+   "black"
+  ],
+  "material_types": [
+   "fabric",
+   "metal"
+  ],
+  "site_styles": {
+   "core": [
+    "organic_modern",
+    "contemporary",
+    "modern"
+   ],
+   "works": [
+    "futuristic",
+    "de_stijl",
+    "desert_modern"
+   ]
+  }
+ },
+ {
+  "code": "SOF-CMD-CRV-220",
+  "type": "sofa",
+  "section": "furniture",
+  "form_family": "CRV",
+  "name_en": "Curved two-module sofa, taupe velvet",
+  "name_ar": "كنبة مقوسة قطعتين، قطيفة توب",
+  "styles": [
+   "warm_contemporary",
+   "modern"
+  ],
+  "rooms": [
+   "living",
+   "master_bedroom"
+  ],
+  "width_m": 1.813,
+  "depth_m": 1.029,
+  "height_m": 0.74,
+  "seat_height_m": 0.42,
+  "seats": 2,
+  "clearance_m": {
+   "front": 0.9,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "fabric": [
+    "MAT-FAB-TAU-084",
+    "MAT-FAB-IVR-084",
+    "MAT-FAB-GRY-084"
+   ],
+   "base": [
+    "MAT-PNT-BLK-001"
+   ]
+  },
+  "default_materials": {
+   "fabric": "MAT-FAB-TAU-084",
+   "base": "MAT-PNT-BLK-001"
+  },
+  "price_tier": "luxury",
+  "price_sar": 9800,
+  "price_estimated": true,
+  "spec_en": "Curved modular sofa: two modules on a tight arc in taupe velvet, (size to follow).",
+  "spec_ar": "كنبة مقوسة موديولار: قطعتين على قوس ضيق قطيفة توب، (size to follow).",
+  "source": "Procedural (this library, tools/procedural/contemp_b43.py, sofa_curved_modular)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/furniture/SOF/SOF-CMD-CRV-220/SOF-CMD-CRV-220.blend",
+   "glb": "library/furniture/SOF/SOF-CMD-CRV-220/SOF-CMD-CRV-220.glb",
+   "web_glb": "library/furniture/SOF/SOF-CMD-CRV-220/SOF-CMD-CRV-220_web.glb",
+   "plan_svg": "library/furniture/SOF/SOF-CMD-CRV-220/SOF-CMD-CRV-220_plan.svg",
+   "ifc": "library/furniture/SOF/SOF-CMD-CRV-220/SOF-CMD-CRV-220.ifc",
+   "thumb": "library/furniture/SOF/SOF-CMD-CRV-220/SOF-CMD-CRV-220_thumb.png",
+   "textures": "library/furniture/SOF/SOF-CMD-CRV-220/textures/"
+  },
+  "web_glb_bytes": 783056,
+  "tris_full": 6196,
+  "tris_web": 6196,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Curved modular sofa; the first build faced backwards (QA front check) and was rebuilt with the back on +Y. Reads correctly.",
+  "status": "approved",
+  "finish": {
+   "fabric": {
+    "material": "MAT-FAB-TAU-084",
+    "type": "fabric",
+    "name_en": "Velvet-look microfibre upholstery, warm taupe",
+    "name_ar": "قماش تنجيد ميكروفايبر بمظهر المخمل، رمادي بني دافئ (توب)",
+    "colour_hex": "#7b6d63",
+    "colour_family": "beige",
+    "colour_ar": "بيج",
+    "colour_source": "from the material"
+   },
+   "base": {
+    "material": "MAT-PNT-BLK-001",
+    "type": "metal",
+    "name_en": "Black matt powder coat",
+    "name_ar": "طلاء بودرة أسود مطفي",
+    "colour_hex": "#1e1e20",
+    "colour_family": "black",
+    "colour_ar": "أسود",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "beige",
+   "black"
+  ],
+  "colour_options": [
+   "beige",
+   "cream",
+   "grey",
+   "black"
+  ],
+  "material_types": [
+   "fabric",
+   "metal"
+  ],
+  "site_styles": {
+   "core": [
+    "modern_luxury",
+    "contemporary",
+    "organic_modern",
+    "modern"
+   ],
+   "works": [
+    "quiet_luxury",
+    "hotel_luxe",
+    "futuristic",
+    "moody_modern",
+    "de_stijl",
+    "gothic",
+    "gulf_modern"
+   ]
+  }
+ },
+ {
+  "code": "ARM-HSH-CRV-086",
+  "type": "armchair",
+  "section": "furniture",
+  "form_family": "CRV",
+  "name_en": "Low horseshoe lounge chair, oat",
+  "name_ar": "كرسي استرخاء واطي حدوة، شوفاني",
+  "styles": [
+   "warm_contemporary",
+   "modern"
+  ],
+  "rooms": [
+   "living",
+   "majlis",
+   "master_bedroom",
+   "home_office"
+  ],
+  "width_m": 0.86,
+  "depth_m": 0.825,
+  "height_m": 0.68,
+  "seat_height_m": 0.4,
+  "seats": 1,
+  "clearance_m": {
+   "front": 0.7,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "fabric": [
+    "MAT-FAB-OAT-066",
+    "MAT-BCL-OAT-001",
+    "MAT-FAB-SND-066",
+    "MAT-FAB-STN-066",
+    "MAT-FAB-BCL-001"
+   ],
+   "cushion": [
+    "MAT-FAB-OAT-066",
+    "MAT-BCL-OAT-001",
+    "MAT-FAB-SND-066",
+    "MAT-FAB-STN-066",
+    "MAT-FAB-BCL-001"
+   ],
+   "base": [
+    "MAT-WOD-OAK-068",
+    "MAT-WOD-WAL-066",
+    "MAT-PNT-BLK-001"
+   ]
+  },
+  "default_materials": {
+   "fabric": "MAT-FAB-OAT-066",
+   "cushion": "MAT-FAB-OAT-066",
+   "base": "MAT-WOD-OAK-068"
+  },
+  "price_tier": "premium",
+  "price_sar": 3800,
+  "price_estimated": true,
+  "spec_en": "Lounge chair: back and arms in one rounded horseshoe of equal height around a deep loose seat cushion, on a recessed oak plinth, (size to follow).",
+  "spec_ar": "كرسي استرخاء: الضهر والمساند حدوة واحدة مدورة بنفس الارتفاع حوالين مخدة قعدة عميقة، على قاعدة بلوط داخلة، (size to follow).",
+  "source": "Procedural (this library, tools/procedural/contemp_b43.py, armchair_horseshoe_low)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/furniture/ARM/ARM-HSH-CRV-086/ARM-HSH-CRV-086.blend",
+   "glb": "library/furniture/ARM/ARM-HSH-CRV-086/ARM-HSH-CRV-086.glb",
+   "web_glb": "library/furniture/ARM/ARM-HSH-CRV-086/ARM-HSH-CRV-086_web.glb",
+   "plan_svg": "library/furniture/ARM/ARM-HSH-CRV-086/ARM-HSH-CRV-086_plan.svg",
+   "ifc": "library/furniture/ARM/ARM-HSH-CRV-086/ARM-HSH-CRV-086.ifc",
+   "thumb": "library/furniture/ARM/ARM-HSH-CRV-086/ARM-HSH-CRV-086_thumb.png",
+   "textures": "library/furniture/ARM/ARM-HSH-CRV-086/textures/"
+  },
+  "web_glb_bytes": 847044,
+  "tris_full": 17392,
+  "tris_web": 17392,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Small dark triangles show at the two top back corners of the shell (geometry seam); does not reach the photoreal bar.",
+  "status": "needs_review",
+  "finish": {
+   "fabric": {
+    "material": "MAT-FAB-OAT-066",
+    "type": "fabric",
+    "name_en": "Linen-look upholstery fabric, warm oat",
+    "name_ar": "قماش تنجيد بمظهر الكتان، لون الشوفان الدافئ",
+    "colour_hex": "#c4b397",
+    "colour_family": "beige",
+    "colour_ar": "بيج",
+    "colour_source": "from the material"
+   },
+   "cushion": {
+    "material": "MAT-FAB-OAT-066",
+    "type": "fabric",
+    "name_en": "Linen-look upholstery fabric, warm oat",
+    "name_ar": "قماش تنجيد بمظهر الكتان، لون الشوفان الدافئ",
+    "colour_hex": "#c4b397",
+    "colour_family": "beige",
+    "colour_ar": "بيج",
+    "colour_source": "from the material"
+   },
+   "base": {
+    "material": "MAT-WOD-OAK-068",
+    "type": "wood",
+    "name_en": "Oak veneer, natural matt lacquer",
+    "name_ar": "قشرة خشب بلوط بورنيش مطفي طبيعي",
+    "colour_hex": "#b29170",
+    "colour_family": "beige",
+    "colour_ar": "بيج",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "beige"
+  ],
+  "colour_options": [
+   "beige",
+   "grey",
+   "cream",
+   "brown",
+   "black"
+  ],
+  "material_types": [
+   "fabric",
+   "wood"
+  ],
+  "site_styles": {
+   "core": [
+    "warm_minimalism",
+    "japandi",
+    "contemporary",
+    "zen",
+    "ryokan",
+    "quiet_luxury",
+    "modern"
+   ],
+   "works": [
+    "organic_modern",
+    "minimalist",
+    "eco",
+    "modern_rustic",
+    "modern_farmhouse",
+    "korean_hanok"
+   ]
+  }
+ },
+ {
+  "code": "ARM-HSH-CRV-092",
+  "type": "armchair",
+  "section": "furniture",
+  "form_family": "CRV",
+  "name_en": "Wide horseshoe lounge chair, ivory boucle",
+  "name_ar": "كرسي استرخاء حدوة عريض، بوكليه أوف وايت",
+  "styles": [
+   "warm_contemporary",
+   "modern"
+  ],
+  "rooms": [
+   "living",
+   "master_bedroom",
+   "majlis",
+   "home_office"
+  ],
+  "width_m": 0.92,
+  "depth_m": 0.865,
+  "height_m": 0.68,
+  "seat_height_m": 0.4,
+  "seats": 1,
+  "clearance_m": {
+   "front": 0.7,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "fabric": [
+    "MAT-FAB-BCL-001",
+    "MAT-BCL-OAT-001",
+    "MAT-FAB-OAT-066",
+    "MAT-FAB-SND-066",
+    "MAT-FAB-STN-066"
+   ],
+   "cushion": [
+    "MAT-FAB-BCL-001",
+    "MAT-BCL-OAT-001",
+    "MAT-FAB-OAT-066",
+    "MAT-FAB-SND-066",
+    "MAT-FAB-STN-066"
+   ],
+   "base": [
+    "MAT-WOD-WAL-066",
+    "MAT-WOD-OAK-068"
+   ]
+  },
+  "default_materials": {
+   "fabric": "MAT-FAB-BCL-001",
+   "cushion": "MAT-FAB-BCL-001",
+   "base": "MAT-WOD-WAL-066"
+  },
+  "price_tier": "premium",
+  "price_sar": 4200,
+  "price_estimated": true,
+  "spec_en": "Lounge chair 92 cm: the horseshoe design in ivory boucle on walnut, (size to follow).",
+  "spec_ar": "كرسي استرخاء 92 سم: نفس تصميم الحدوة بوكليه أوف وايت على جوز، (size to follow).",
+  "source": "Procedural (this library, tools/procedural/contemp_b43.py, armchair_horseshoe_low)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/furniture/ARM/ARM-HSH-CRV-092/ARM-HSH-CRV-092.blend",
+   "glb": "library/furniture/ARM/ARM-HSH-CRV-092/ARM-HSH-CRV-092.glb",
+   "web_glb": "library/furniture/ARM/ARM-HSH-CRV-092/ARM-HSH-CRV-092_web.glb",
+   "plan_svg": "library/furniture/ARM/ARM-HSH-CRV-092/ARM-HSH-CRV-092_plan.svg",
+   "ifc": "library/furniture/ARM/ARM-HSH-CRV-092/ARM-HSH-CRV-092.ifc",
+   "thumb": "library/furniture/ARM/ARM-HSH-CRV-092/ARM-HSH-CRV-092_thumb.png",
+   "textures": "library/furniture/ARM/ARM-HSH-CRV-092/textures/"
+  },
+  "web_glb_bytes": 729920,
+  "tris_full": 17392,
+  "tris_web": 17392,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Same corner seams as ARM-HSH-CRV-086.",
+  "status": "needs_review",
+  "finish": {
+   "fabric": {
+    "material": "MAT-FAB-BCL-001",
+    "type": "fabric",
+    "name_en": "Boucle upholstery fabric, ivory",
+    "name_ar": "قماش بوكليه للتنجيد، عاجي",
+    "colour_hex": "#e3dccb",
+    "colour_family": "cream",
+    "colour_ar": "أوف وايت / كريمي",
+    "colour_source": "from the material"
+   },
+   "cushion": {
+    "material": "MAT-FAB-BCL-001",
+    "type": "fabric",
+    "name_en": "Boucle upholstery fabric, ivory",
+    "name_ar": "قماش بوكليه للتنجيد، عاجي",
+    "colour_hex": "#e3dccb",
+    "colour_family": "cream",
+    "colour_ar": "أوف وايت / كريمي",
+    "colour_source": "from the material"
+   },
+   "base": {
+    "material": "MAT-WOD-WAL-066",
+    "type": "wood",
+    "name_en": "Walnut, satin lacquer",
+    "name_ar": "خشب الجوز بورنيش ساتان",
+    "colour_hex": "#593413",
+    "colour_family": "brown",
+    "colour_ar": "بني",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "cream",
+   "brown"
+  ],
+  "colour_options": [
+   "cream",
+   "beige",
+   "grey",
+   "brown"
+  ],
+  "material_types": [
+   "fabric",
+   "wood"
+  ],
+  "site_styles": {
+   "core": [
+    "organic_modern",
+    "quiet_luxury",
+    "warm_minimalism",
+    "contemporary",
+    "modern"
+   ],
+   "works": [
+    "hotel_luxe",
+    "modern_luxury",
+    "japandi",
+    "dark_academia",
+    "mediterranean",
+    "arab_contemporary"
+   ]
+  }
+ },
+ {
+  "code": "DBD-BOL-CRV-190",
+  "type": "daybed",
+  "section": "furniture",
+  "form_family": "CRV",
+  "name_en": "Upholstered pill daybed with bolster, oat",
+  "name_ar": "شيزلونج كبسولة منجد بمسند مدور، شوفاني",
+  "styles": [
+   "warm_contemporary",
+   "modern"
+  ],
+  "rooms": [
+   "living",
+   "master_bedroom",
+   "majlis"
+  ],
+  "width_m": 1.9,
+  "depth_m": 0.8,
+  "height_m": 0.615,
+  "seat_height_m": 0.42,
+  "seats": 2,
+  "clearance_m": {
+   "front": 0.7,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "fabric": [
+    "MAT-FAB-OAT-066",
+    "MAT-BCL-OAT-001",
+    "MAT-FAB-SND-066",
+    "MAT-FAB-STN-066",
+    "MAT-FAB-BCL-001"
+   ],
+   "cushion": [
+    "MAT-FAB-SND-066",
+    "MAT-BCL-OAT-001",
+    "MAT-FAB-OAT-066",
+    "MAT-FAB-STN-066",
+    "MAT-FAB-BCL-001"
+   ],
+   "wood": [
+    "MAT-WOD-OAK-068",
+    "MAT-WOD-WAL-066"
+   ]
+  },
+  "default_materials": {
+   "fabric": "MAT-FAB-OAT-066",
+   "cushion": "MAT-FAB-SND-066",
+   "wood": "MAT-WOD-OAK-068"
+  },
+  "price_tier": "premium",
+  "price_sar": 4900,
+  "price_estimated": true,
+  "spec_en": "Daybed: an upholstered pill-shaped top on a slim recessed oak plinth with one round bolster at the end, (size to follow).",
+  "spec_ar": "شيزلونج: سطح منجد شكل كبسولة على قاعدة بلوط رفيعة داخلة بمسند مدور واحد عند الطرف، (size to follow).",
+  "source": "Procedural (this library, tools/procedural/contemp_b43.py, daybed_bolster)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/furniture/DBD/DBD-BOL-CRV-190/DBD-BOL-CRV-190.blend",
+   "glb": "library/furniture/DBD/DBD-BOL-CRV-190/DBD-BOL-CRV-190.glb",
+   "web_glb": "library/furniture/DBD/DBD-BOL-CRV-190/DBD-BOL-CRV-190_web.glb",
+   "plan_svg": "library/furniture/DBD/DBD-BOL-CRV-190/DBD-BOL-CRV-190_plan.svg",
+   "ifc": "library/furniture/DBD/DBD-BOL-CRV-190/DBD-BOL-CRV-190.ifc",
+   "thumb": "library/furniture/DBD/DBD-BOL-CRV-190/DBD-BOL-CRV-190_thumb.png",
+   "textures": "library/furniture/DBD/DBD-BOL-CRV-190/textures/"
+  },
+  "web_glb_bytes": 392164,
+  "tris_full": 2132,
+  "tris_web": 2132,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "New contemporary design; reads correctly in the studio thumbnail.",
+  "status": "approved",
+  "finish": {
+   "fabric": {
+    "material": "MAT-FAB-OAT-066",
+    "type": "fabric",
+    "name_en": "Linen-look upholstery fabric, warm oat",
+    "name_ar": "قماش تنجيد بمظهر الكتان، لون الشوفان الدافئ",
+    "colour_hex": "#c4b397",
+    "colour_family": "beige",
+    "colour_ar": "بيج",
+    "colour_source": "from the material"
+   },
+   "cushion": {
+    "material": "MAT-FAB-SND-066",
+    "type": "fabric",
+    "name_en": "Linen-look upholstery fabric, sand",
+    "name_ar": "قماش تنجيد بمظهر الكتان، رملي",
+    "colour_hex": "#cdbca0",
+    "colour_family": "beige",
+    "colour_ar": "بيج",
+    "colour_source": "from the material"
+   },
+   "wood": {
+    "material": "MAT-WOD-OAK-068",
+    "type": "wood",
+    "name_en": "Oak veneer, natural matt lacquer",
+    "name_ar": "قشرة خشب بلوط بورنيش مطفي طبيعي",
+    "colour_hex": "#b29170",
+    "colour_family": "beige",
+    "colour_ar": "بيج",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "beige"
+  ],
+  "colour_options": [
+   "beige",
+   "grey",
+   "cream",
+   "brown"
+  ],
+  "material_types": [
+   "fabric",
+   "wood"
+  ],
+  "site_styles": {
+   "core": [
+    "warm_minimalism",
+    "contemporary",
+    "minimalist",
+    "japandi",
+    "quiet_luxury",
+    "modern"
+   ],
+   "works": [
+    "organic_modern",
+    "zen",
+    "ryokan",
+    "eco",
+    "desert_modern",
+    "modern_rustic",
+    "modern_farmhouse"
+   ]
+  }
+ },
+ {
+  "code": "DBD-BOL-CRV-170",
+  "type": "daybed",
+  "section": "furniture",
+  "form_family": "CRV",
+  "name_en": "Compact daybed, sage boucle",
+  "name_ar": "شيزلونج صغير، بوكليه مريمية",
+  "styles": [
+   "warm_contemporary",
+   "modern"
+  ],
+  "rooms": [
+   "master_bedroom",
+   "living"
+  ],
+  "width_m": 1.7,
+  "depth_m": 0.75,
+  "height_m": 0.615,
+  "seat_height_m": 0.42,
+  "seats": 2,
+  "clearance_m": {
+   "front": 0.7,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "fabric": [
+    "MAT-BCL-SGE-001",
+    "MAT-BCL-OAT-001",
+    "MAT-FAB-OAT-066",
+    "MAT-FAB-SND-066",
+    "MAT-FAB-STN-066"
+   ],
+   "cushion": [
+    "MAT-BCL-OAT-001",
+    "MAT-FAB-OAT-066",
+    "MAT-FAB-SND-066",
+    "MAT-FAB-STN-066",
+    "MAT-FAB-BCL-001"
+   ],
+   "wood": [
+    "MAT-WOD-OAK-068"
+   ]
+  },
+  "default_materials": {
+   "fabric": "MAT-BCL-SGE-001",
+   "cushion": "MAT-BCL-OAT-001",
+   "wood": "MAT-WOD-OAK-068"
+  },
+  "price_tier": "premium",
+  "price_sar": 4300,
+  "price_estimated": true,
+  "spec_en": "Daybed 170 cm: the pill daybed in sage boucle with an oat bolster, (size to follow).",
+  "spec_ar": "شيزلونج 170 سم: نفس الشيزلونج الكبسولة بوكليه مريمية بمسند شوفاني، (size to follow).",
+  "source": "Procedural (this library, tools/procedural/contemp_b43.py, daybed_bolster)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/furniture/DBD/DBD-BOL-CRV-170/DBD-BOL-CRV-170.blend",
+   "glb": "library/furniture/DBD/DBD-BOL-CRV-170/DBD-BOL-CRV-170.glb",
+   "web_glb": "library/furniture/DBD/DBD-BOL-CRV-170/DBD-BOL-CRV-170_web.glb",
+   "plan_svg": "library/furniture/DBD/DBD-BOL-CRV-170/DBD-BOL-CRV-170_plan.svg",
+   "ifc": "library/furniture/DBD/DBD-BOL-CRV-170/DBD-BOL-CRV-170.ifc",
+   "thumb": "library/furniture/DBD/DBD-BOL-CRV-170/DBD-BOL-CRV-170_thumb.png",
+   "textures": "library/furniture/DBD/DBD-BOL-CRV-170/textures/"
+  },
+  "web_glb_bytes": 403260,
+  "tris_full": 2132,
+  "tris_web": 2132,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "New contemporary design; reads correctly in the studio thumbnail.",
+  "status": "approved",
+  "finish": {
+   "fabric": {
+    "material": "MAT-BCL-SGE-001",
+    "type": "fabric",
+    "name_en": "Boucle upholstery fabric, sage green",
+    "name_ar": "قماش بوكليه، أخضر مريمية",
+    "colour_hex": "#a0aa91",
+    "colour_family": "green",
+    "colour_ar": "أخضر",
+    "colour_source": "from the material"
+   },
+   "cushion": {
+    "material": "MAT-BCL-OAT-001",
+    "type": "fabric",
+    "name_en": "Boucle upholstery fabric, oatmeal",
+    "name_ar": "قماش بوكليه، شوفاني",
+    "colour_hex": "#cebfaa",
+    "colour_family": "beige",
+    "colour_ar": "بيج",
+    "colour_source": "from the material"
+   },
+   "wood": {
+    "material": "MAT-WOD-OAK-068",
+    "type": "wood",
+    "name_en": "Oak veneer, natural matt lacquer",
+    "name_ar": "قشرة خشب بلوط بورنيش مطفي طبيعي",
+    "colour_hex": "#b29170",
+    "colour_family": "beige",
+    "colour_ar": "بيج",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "green",
+   "beige"
+  ],
+  "colour_options": [
+   "green",
+   "beige",
+   "grey",
+   "cream"
+  ],
+  "material_types": [
+   "fabric",
+   "wood"
+  ],
+  "site_styles": {
+   "core": [
+    "organic_modern",
+    "contemporary",
+    "warm_minimalism",
+    "quiet_luxury",
+    "modern"
+   ],
+   "works": [
+    "eco",
+    "minimalist",
+    "japandi",
+    "zen",
+    "ryokan",
+    "modern_luxury",
+    "modern_rustic"
+   ]
+  }
+ },
+ {
+  "code": "CTB-PNS-CRV-110",
+  "type": "coffee_table",
+  "section": "furniture",
+  "form_family": "CRV",
+  "name_en": "Pebble nesting coffee tables, oak",
+  "name_ar": "ترابيزات قهوة حصاية متداخلة، بلوط",
+  "styles": [
+   "warm_contemporary",
+   "modern"
+  ],
+  "rooms": [
+   "living",
+   "majlis"
+  ],
+  "width_m": 1.064,
+  "depth_m": 0.672,
+  "height_m": 0.36,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.5,
+   "back": 0.5,
+   "left": 0.5,
+   "right": 0.5
+  },
+  "parts": {
+   "top": [
+    "MAT-WOD-OAK-068",
+    "MAT-WOD-WAL-066",
+    "MAT-STN-TRV-009"
+   ],
+   "base": [
+    "MAT-WOD-OAK-068",
+    "MAT-PLS-LIM-001",
+    "MAT-PNT-BLK-001"
+   ]
+  },
+  "default_materials": {
+   "top": "MAT-WOD-OAK-068",
+   "base": "MAT-WOD-OAK-068"
+  },
+  "price_tier": "premium",
+  "price_sar": 3600,
+  "price_estimated": true,
+  "spec_en": "Nesting coffee tables: a large pebble-shaped top and a smaller one 7 cm lower tucked under its edge, each on a solid recessed base, (size to follow).",
+  "spec_ar": "ترابيزات قهوة متداخلة: سطح كبير شكل حصاية وسطح أصغر أوطى 7 سم داخل تحت طرفه، كل واحد على قاعدة مصمتة داخلة، (size to follow).",
+  "source": "Procedural (this library, tools/procedural/contemp_b43.py, coffee_pebble_nesting)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/furniture/CTB/CTB-PNS-CRV-110/CTB-PNS-CRV-110.blend",
+   "glb": "library/furniture/CTB/CTB-PNS-CRV-110/CTB-PNS-CRV-110.glb",
+   "web_glb": "library/furniture/CTB/CTB-PNS-CRV-110/CTB-PNS-CRV-110_web.glb",
+   "plan_svg": "library/furniture/CTB/CTB-PNS-CRV-110/CTB-PNS-CRV-110_plan.svg",
+   "ifc": "library/furniture/CTB/CTB-PNS-CRV-110/CTB-PNS-CRV-110.ifc",
+   "thumb": "library/furniture/CTB/CTB-PNS-CRV-110/CTB-PNS-CRV-110_thumb.png",
+   "textures": "library/furniture/CTB/CTB-PNS-CRV-110/textures/"
+  },
+  "web_glb_bytes": 579988,
+  "tris_full": 8088,
+  "tris_web": 8088,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "New contemporary design; reads correctly in the studio thumbnail.",
+  "status": "approved",
+  "finish": {
+   "top": {
+    "material": "MAT-WOD-OAK-068",
+    "type": "wood",
+    "name_en": "Oak veneer, natural matt lacquer",
+    "name_ar": "قشرة خشب بلوط بورنيش مطفي طبيعي",
+    "colour_hex": "#b29170",
+    "colour_family": "beige",
+    "colour_ar": "بيج",
+    "colour_source": "from the material"
+   },
+   "base": {
+    "material": "MAT-WOD-OAK-068",
+    "type": "wood",
+    "name_en": "Oak veneer, natural matt lacquer",
+    "name_ar": "قشرة خشب بلوط بورنيش مطفي طبيعي",
+    "colour_hex": "#b29170",
+    "colour_family": "beige",
+    "colour_ar": "بيج",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "beige"
+  ],
+  "colour_options": [
+   "beige",
+   "brown",
+   "cream",
+   "black"
+  ],
+  "material_types": [
+   "wood"
+  ],
+  "site_styles": {
+   "core": [
+    "warm_minimalism",
+    "contemporary",
+    "modern"
+   ],
+   "works": [
+    "organic_modern",
+    "japandi",
+    "zen",
+    "minimalist",
+    "ryokan",
+    "eco",
+    "quiet_luxury",
+    "modern_rustic",
+    "modern_farmhouse",
+    "korean_hanok"
+   ]
+  }
+ },
+ {
+  "code": "CTB-PNS-CRV-130",
+  "type": "coffee_table",
+  "section": "furniture",
+  "form_family": "CRV",
+  "name_en": "Large pebble nesting tables, travertine",
+  "name_ar": "ترابيزات حصاية متداخلة كبيرة، ترافرتين",
+  "styles": [
+   "warm_contemporary",
+   "modern"
+  ],
+  "rooms": [
+   "living",
+   "majlis"
+  ],
+  "width_m": 1.258,
+  "depth_m": 0.77,
+  "height_m": 0.36,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.5,
+   "back": 0.5,
+   "left": 0.5,
+   "right": 0.5
+  },
+  "parts": {
+   "top": [
+    "MAT-STN-TRV-009",
+    "MAT-WOD-OAK-068"
+   ],
+   "base": [
+    "MAT-PLS-LIM-001",
+    "MAT-WOD-OAK-068"
+   ]
+  },
+  "default_materials": {
+   "top": "MAT-STN-TRV-009",
+   "base": "MAT-PLS-LIM-001"
+  },
+  "price_tier": "premium",
+  "price_sar": 4800,
+  "price_estimated": true,
+  "spec_en": "Nesting coffee tables 130 cm: the pebble pair with travertine tops on plaster bases, (size to follow).",
+  "spec_ar": "ترابيزات قهوة متداخلة 130 سم: نفس الزوج الحصاية بأسطح ترافرتين على قواعد جبس، (size to follow).",
+  "source": "Procedural (this library, tools/procedural/contemp_b43.py, coffee_pebble_nesting)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/furniture/CTB/CTB-PNS-CRV-130/CTB-PNS-CRV-130.blend",
+   "glb": "library/furniture/CTB/CTB-PNS-CRV-130/CTB-PNS-CRV-130.glb",
+   "web_glb": "library/furniture/CTB/CTB-PNS-CRV-130/CTB-PNS-CRV-130_web.glb",
+   "plan_svg": "library/furniture/CTB/CTB-PNS-CRV-130/CTB-PNS-CRV-130_plan.svg",
+   "ifc": "library/furniture/CTB/CTB-PNS-CRV-130/CTB-PNS-CRV-130.ifc",
+   "thumb": "library/furniture/CTB/CTB-PNS-CRV-130/CTB-PNS-CRV-130_thumb.png",
+   "textures": "library/furniture/CTB/CTB-PNS-CRV-130/textures/"
+  },
+  "web_glb_bytes": 888452,
+  "tris_full": 8104,
+  "tris_web": 8104,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "New contemporary design; reads correctly in the studio thumbnail.",
+  "status": "approved",
+  "finish": {
+   "top": {
+    "material": "MAT-STN-TRV-009",
+    "type": "stone",
+    "name_en": "Beige travertine, honed and filled",
+    "name_ar": "حجر ترافرتين بيج مصقول ومعبأ",
+    "colour_hex": "#dfcbac",
+    "colour_family": "beige",
+    "colour_ar": "بيج",
+    "colour_source": "from the material"
+   },
+   "base": {
+    "material": "MAT-PLS-LIM-001",
+    "type": "plaster",
+    "name_en": "Smooth lime plaster, off-white",
+    "name_ar": "لياسة جيرية ناعمة، أبيض مكسور",
+    "colour_hex": "#d7d3cf",
+    "colour_family": "cream",
+    "colour_ar": "أوف وايت / كريمي",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "beige",
+   "cream"
+  ],
+  "colour_options": [
+   "beige",
+   "cream"
+  ],
+  "material_types": [
+   "stone",
+   "plaster"
+  ],
+  "site_styles": {
+   "core": [
+    "warm_minimalism",
+    "organic_modern",
+    "wabi_sabi",
+    "desert_modern",
+    "contemporary",
+    "modern"
+   ],
+   "works": [
+    "minimalist",
+    "zen",
+    "quiet_luxury",
+    "modern_luxury",
+    "mediterranean",
+    "najdi_modern",
+    "futuristic",
+    "santorini"
+   ]
+  }
+ },
+ {
+  "code": "STB-MSH-CRV-042",
+  "type": "side_table",
+  "section": "furniture",
+  "form_family": "CRV",
+  "name_en": "Turned mushroom side table, oak",
+  "name_ar": "ترابيزة جنب مشروم مخروطة، بلوط",
+  "styles": [
+   "warm_contemporary",
+   "modern"
+  ],
+  "rooms": [
+   "living",
+   "master_bedroom",
+   "majlis",
+   "home_office"
+  ],
+  "width_m": 0.42,
+  "depth_m": 0.42,
+  "height_m": 0.48,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.3,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "wood": [
+    "MAT-WOD-OAK-068",
+    "MAT-WOD-WAL-066",
+    "MAT-PLS-LIM-001"
+   ]
+  },
+  "default_materials": {
+   "wood": "MAT-WOD-OAK-068"
+  },
+  "price_tier": "mid",
+  "price_sar": 1150,
+  "price_estimated": true,
+  "spec_en": "Side table: one turned mushroom form, a soft domed round top over a slim waisted stem and a round foot, (size to follow).",
+  "spec_ar": "ترابيزة جنب: شكل مشروم مخروط قطعة واحدة، سطح مدور مقبب طري فوق ساق رفيعة بوسط ضيق وقاعدة مدورة، (size to follow).",
+  "source": "Procedural (this library, tools/procedural/contemp_b43.py, side_mushroom_wood)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/furniture/STB/STB-MSH-CRV-042/STB-MSH-CRV-042.blend",
+   "glb": "library/furniture/STB/STB-MSH-CRV-042/STB-MSH-CRV-042.glb",
+   "web_glb": "library/furniture/STB/STB-MSH-CRV-042/STB-MSH-CRV-042_web.glb",
+   "plan_svg": "library/furniture/STB/STB-MSH-CRV-042/STB-MSH-CRV-042_plan.svg",
+   "ifc": "library/furniture/STB/STB-MSH-CRV-042/STB-MSH-CRV-042.ifc",
+   "thumb": "library/furniture/STB/STB-MSH-CRV-042/STB-MSH-CRV-042_thumb.png",
+   "textures": "library/furniture/STB/STB-MSH-CRV-042/textures/"
+  },
+  "web_glb_bytes": 277132,
+  "tris_full": 1920,
+  "tris_web": 1920,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "New contemporary design; reads correctly in the studio thumbnail.",
+  "status": "approved",
+  "finish": {
+   "wood": {
+    "material": "MAT-WOD-OAK-068",
+    "type": "wood",
+    "name_en": "Oak veneer, natural matt lacquer",
+    "name_ar": "قشرة خشب بلوط بورنيش مطفي طبيعي",
+    "colour_hex": "#b29170",
+    "colour_family": "beige",
+    "colour_ar": "بيج",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "beige"
+  ],
+  "colour_options": [
+   "beige",
+   "brown",
+   "cream"
+  ],
+  "material_types": [
+   "wood"
+  ],
+  "site_styles": {
+   "core": [
+    "warm_minimalism",
+    "minimalist",
+    "contemporary",
+    "modern"
+   ],
+   "works": [
+    "organic_modern",
+    "japandi",
+    "zen",
+    "ryokan",
+    "quiet_luxury",
+    "eco",
+    "modern_rustic",
+    "modern_farmhouse"
+   ]
+  }
+ },
+ {
+  "code": "STB-MSH-CRV-036",
+  "type": "side_table",
+  "section": "furniture",
+  "form_family": "CRV",
+  "name_en": "Small mushroom side table, walnut",
+  "name_ar": "ترابيزة جنب مشروم صغيرة، جوز",
+  "styles": [
+   "warm_contemporary",
+   "modern"
+  ],
+  "rooms": [
+   "living",
+   "master_bedroom",
+   "majlis",
+   "home_office"
+  ],
+  "width_m": 0.36,
+  "depth_m": 0.36,
+  "height_m": 0.44,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.3,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "wood": [
+    "MAT-WOD-WAL-066",
+    "MAT-WOD-OAK-068"
+   ]
+  },
+  "default_materials": {
+   "wood": "MAT-WOD-WAL-066"
+  },
+  "price_tier": "mid",
+  "price_sar": 980,
+  "price_estimated": true,
+  "spec_en": "Side table 36 cm: the mushroom form in walnut, (size to follow).",
+  "spec_ar": "ترابيزة جنب 36 سم: نفس شكل المشروم جوز، (size to follow).",
+  "source": "Procedural (this library, tools/procedural/contemp_b43.py, side_mushroom_wood)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/furniture/STB/STB-MSH-CRV-036/STB-MSH-CRV-036.blend",
+   "glb": "library/furniture/STB/STB-MSH-CRV-036/STB-MSH-CRV-036.glb",
+   "web_glb": "library/furniture/STB/STB-MSH-CRV-036/STB-MSH-CRV-036_web.glb",
+   "plan_svg": "library/furniture/STB/STB-MSH-CRV-036/STB-MSH-CRV-036_plan.svg",
+   "ifc": "library/furniture/STB/STB-MSH-CRV-036/STB-MSH-CRV-036.ifc",
+   "thumb": "library/furniture/STB/STB-MSH-CRV-036/STB-MSH-CRV-036_thumb.png",
+   "textures": "library/furniture/STB/STB-MSH-CRV-036/textures/"
+  },
+  "web_glb_bytes": 359496,
+  "tris_full": 1920,
+  "tris_web": 1920,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "New contemporary design; reads correctly in the studio thumbnail.",
+  "status": "approved",
+  "finish": {
+   "wood": {
+    "material": "MAT-WOD-WAL-066",
+    "type": "wood",
+    "name_en": "Walnut, satin lacquer",
+    "name_ar": "خشب الجوز بورنيش ساتان",
+    "colour_hex": "#593413",
+    "colour_family": "brown",
+    "colour_ar": "بني",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "brown"
+  ],
+  "colour_options": [
+   "brown",
+   "beige"
+  ],
+  "material_types": [
+   "wood"
+  ],
+  "site_styles": {
+   "core": [
+    "warm_minimalism",
+    "contemporary",
+    "modern"
+   ],
+   "works": [
+    "quiet_luxury",
+    "hotel_luxe",
+    "organic_modern",
+    "japandi",
+    "dark_academia",
+    "hijazi_modern",
+    "mediterranean",
+    "mid_century",
+    "arab_contemporary"
+   ]
+  }
+ },
+ {
+  "code": "CUS-LMB-CRV-060",
+  "type": "throw_cushion",
+  "section": "textiles",
+  "form_family": "CRV",
+  "name_en": "Lumbar and square cushion set, oat and sand",
+  "name_ar": "طقم خدديات لومبار ومربعة، شوفاني ورملي",
+  "styles": [
+   "warm_contemporary",
+   "modern"
+  ],
+  "rooms": [
+   "living",
+   "master_bedroom",
+   "majlis"
+  ],
+  "width_m": 1.048,
+  "depth_m": 0.328,
+  "height_m": 0.595,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.1,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "cushion_a": [
+    "MAT-FAB-OAT-066",
+    "MAT-BCL-OAT-001",
+    "MAT-FAB-SND-066"
+   ],
+   "cushion_b": [
+    "MAT-FAB-RST-066",
+    "MAT-FAB-SND-066",
+    "MAT-FAB-TAU-084"
+   ]
+  },
+  "default_materials": {
+   "cushion_a": "MAT-FAB-OAT-066",
+   "cushion_b": "MAT-FAB-RST-066"
+  },
+  "price_tier": "budget",
+  "price_sar": 520,
+  "price_estimated": true,
+  "spec_en": "Cushion set: one long lumbar cushion leaning in front of two 50 cm square cushions, plain woven fabrics with piped edges, (size to follow).",
+  "spec_ar": "طقم خدديات: خدادية لومبار طويلة مسنودة قدام خدديتين مربعين 50 سم، أقمشة منسوجة سادة بحواف بايبينج، (size to follow).",
+  "source": "Procedural (this library, tools/procedural/contemp_b43.py, cushions_lumbar_set)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/textiles/CUS/CUS-LMB-CRV-060/CUS-LMB-CRV-060.blend",
+   "glb": "library/textiles/CUS/CUS-LMB-CRV-060/CUS-LMB-CRV-060.glb",
+   "web_glb": "library/textiles/CUS/CUS-LMB-CRV-060/CUS-LMB-CRV-060_web.glb",
+   "plan_svg": "library/textiles/CUS/CUS-LMB-CRV-060/CUS-LMB-CRV-060_plan.svg",
+   "ifc": "library/textiles/CUS/CUS-LMB-CRV-060/CUS-LMB-CRV-060.ifc",
+   "thumb": "library/textiles/CUS/CUS-LMB-CRV-060/CUS-LMB-CRV-060_thumb.png",
+   "textures": "library/textiles/CUS/CUS-LMB-CRV-060/textures/"
+  },
+  "web_glb_bytes": 977512,
+  "tris_full": 73364,
+  "tris_web": 24000,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "New contemporary design; reads correctly in the studio thumbnail.",
+  "status": "approved",
+  "finish": {
+   "cushion_a": {
+    "material": "MAT-FAB-OAT-066",
+    "type": "fabric",
+    "name_en": "Linen-look upholstery fabric, warm oat",
+    "name_ar": "قماش تنجيد بمظهر الكتان، لون الشوفان الدافئ",
+    "colour_hex": "#c4b397",
+    "colour_family": "beige",
+    "colour_ar": "بيج",
+    "colour_source": "from the material"
+   },
+   "cushion_b": {
+    "material": "MAT-FAB-RST-066",
+    "type": "fabric",
+    "name_en": "Linen-look fabric, rust",
+    "name_ar": "قماش بمظهر الكتان، صدئي (قرميدي)",
+    "colour_hex": "#9f5031",
+    "colour_family": "orange",
+    "colour_ar": "برتقالي / تراكوتا",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "beige",
+   "orange"
+  ],
+  "colour_options": [
+   "beige",
+   "orange"
+  ],
+  "material_types": [
+   "fabric"
+  ],
+  "site_styles": {
+   "core": [
+    "warm_minimalism",
+    "contemporary",
+    "modern"
+   ],
+   "works": [
+    "minimalist",
+    "organic_modern",
+    "japandi",
+    "quiet_luxury",
+    "boho",
+    "futuristic"
+   ]
+  }
+ },
+ {
+  "code": "CUS-LMB-CRV-061",
+  "type": "throw_cushion",
+  "section": "textiles",
+  "form_family": "CRV",
+  "name_en": "Lumbar cushion set, sage and ivory",
+  "name_ar": "طقم خدديات لومبار، مريمية وأوف وايت",
+  "styles": [
+   "warm_contemporary",
+   "modern"
+  ],
+  "rooms": [
+   "living",
+   "master_bedroom",
+   "majlis"
+  ],
+  "width_m": 1.048,
+  "depth_m": 0.328,
+  "height_m": 0.595,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.1,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "cushion_a": [
+    "MAT-FAB-BCL-001",
+    "MAT-FAB-OAT-066"
+   ],
+   "cushion_b": [
+    "MAT-FAB-SGE-066",
+    "MAT-BCL-SGE-001"
+   ]
+  },
+  "default_materials": {
+   "cushion_a": "MAT-FAB-BCL-001",
+   "cushion_b": "MAT-FAB-SGE-066"
+  },
+  "price_tier": "budget",
+  "price_sar": 540,
+  "price_estimated": true,
+  "spec_en": "Cushion set: the lumbar set with ivory boucle squares and a sage lumbar, (size to follow).",
+  "spec_ar": "طقم خدديات: نفس الطقم بمربعات بوكليه أوف وايت ولومبار مريمية، (size to follow).",
+  "source": "Procedural (this library, tools/procedural/contemp_b43.py, cushions_lumbar_set)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/textiles/CUS/CUS-LMB-CRV-061/CUS-LMB-CRV-061.blend",
+   "glb": "library/textiles/CUS/CUS-LMB-CRV-061/CUS-LMB-CRV-061.glb",
+   "web_glb": "library/textiles/CUS/CUS-LMB-CRV-061/CUS-LMB-CRV-061_web.glb",
+   "plan_svg": "library/textiles/CUS/CUS-LMB-CRV-061/CUS-LMB-CRV-061_plan.svg",
+   "ifc": "library/textiles/CUS/CUS-LMB-CRV-061/CUS-LMB-CRV-061.ifc",
+   "thumb": "library/textiles/CUS/CUS-LMB-CRV-061/CUS-LMB-CRV-061_thumb.png",
+   "textures": "library/textiles/CUS/CUS-LMB-CRV-061/textures/"
+  },
+  "web_glb_bytes": 987268,
+  "tris_full": 73364,
+  "tris_web": 24000,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "New contemporary design; reads correctly in the studio thumbnail.",
+  "status": "approved",
+  "finish": {
+   "cushion_a": {
+    "material": "MAT-FAB-BCL-001",
+    "type": "fabric",
+    "name_en": "Boucle upholstery fabric, ivory",
+    "name_ar": "قماش بوكليه للتنجيد، عاجي",
+    "colour_hex": "#e3dccb",
+    "colour_family": "cream",
+    "colour_ar": "أوف وايت / كريمي",
+    "colour_source": "from the material"
+   },
+   "cushion_b": {
+    "material": "MAT-FAB-SGE-066",
+    "type": "fabric",
+    "name_en": "Linen-look fabric, sage green",
+    "name_ar": "قماش بمظهر الكتان، أخضر مريمي",
+    "colour_hex": "#98a488",
+    "colour_family": "green",
+    "colour_ar": "أخضر",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "cream",
+   "green"
+  ],
+  "colour_options": [
+   "cream",
+   "beige",
+   "green"
+  ],
+  "material_types": [
+   "fabric"
+  ],
+  "site_styles": {
+   "core": [
+    "organic_modern",
+    "warm_minimalism",
+    "contemporary",
+    "modern"
+   ],
+   "works": [
+    "futuristic",
+    "modern_luxury",
+    "quiet_luxury"
+   ]
+  }
+ },
+ {
+  "code": "RUG-WVY-CRV-240",
+  "type": "rug",
+  "section": "textiles",
+  "form_family": "CRV",
+  "name_en": "Wavy-edge two-tone rug, 240 x 170",
+  "name_ar": "سجادة بحرف مموج لونين، 240 × 170",
+  "styles": [
+   "warm_contemporary",
+   "modern"
+  ],
+  "rooms": [
+   "living",
+   "master_bedroom",
+   "majlis",
+   "dining",
+   "entrance",
+   "home_office"
+  ],
+  "width_m": 2.4,
+  "depth_m": 1.7,
+  "height_m": 0.012,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.0,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "rug": [
+    "MAT-FAB-OAT-066",
+    "MAT-FAB-SND-066",
+    "MAT-FAB-STN-066"
+   ],
+   "inner": [
+    "MAT-FAB-SND-066",
+    "MAT-FAB-OAT-066",
+    "MAT-FAB-TAU-084"
+   ]
+  },
+  "default_materials": {
+   "rug": "MAT-FAB-OAT-066",
+   "inner": "MAT-FAB-SND-066"
+  },
+  "price_tier": "premium",
+  "price_sar": 3200,
+  "price_estimated": true,
+  "spec_en": "Rug: a soft wavy outline with a slightly lower inner panel in a second tone, hand-tufted wool, (size to follow).",
+  "spec_ar": "سجادة: حرف مموج طري ولوح داخلي أوطى شوية بلون تاني، صوف تافتد يدوي، (size to follow).",
+  "source": "Procedural (this library, tools/procedural/contemp_b43.py, rug_wavy_edge)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/textiles/RUG/RUG-WVY-CRV-240/RUG-WVY-CRV-240.blend",
+   "glb": "library/textiles/RUG/RUG-WVY-CRV-240/RUG-WVY-CRV-240.glb",
+   "web_glb": "library/textiles/RUG/RUG-WVY-CRV-240/RUG-WVY-CRV-240_web.glb",
+   "plan_svg": "library/textiles/RUG/RUG-WVY-CRV-240/RUG-WVY-CRV-240_plan.svg",
+   "ifc": "library/textiles/RUG/RUG-WVY-CRV-240/RUG-WVY-CRV-240.ifc",
+   "thumb": "library/textiles/RUG/RUG-WVY-CRV-240/RUG-WVY-CRV-240_thumb.png",
+   "textures": "library/textiles/RUG/RUG-WVY-CRV-240/textures/"
+  },
+  "web_glb_bytes": 423968,
+  "tris_full": 3676,
+  "tris_web": 3676,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "New contemporary design; reads correctly in the studio thumbnail.",
+  "status": "approved",
+  "finish": {
+   "rug": {
+    "material": "MAT-FAB-OAT-066",
+    "type": "fabric",
+    "name_en": "Linen-look upholstery fabric, warm oat",
+    "name_ar": "قماش تنجيد بمظهر الكتان، لون الشوفان الدافئ",
+    "colour_hex": "#c4b397",
+    "colour_family": "beige",
+    "colour_ar": "بيج",
+    "colour_source": "from the material"
+   },
+   "inner": {
+    "material": "MAT-FAB-SND-066",
+    "type": "fabric",
+    "name_en": "Linen-look upholstery fabric, sand",
+    "name_ar": "قماش تنجيد بمظهر الكتان، رملي",
+    "colour_hex": "#cdbca0",
+    "colour_family": "beige",
+    "colour_ar": "بيج",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "beige"
+  ],
+  "colour_options": [
+   "beige",
+   "grey"
+  ],
+  "material_types": [
+   "fabric"
+  ],
+  "site_styles": {
+   "core": [
+    "contemporary",
+    "warm_minimalism",
+    "modern"
+   ],
+   "works": [
+    "organic_modern",
+    "japandi",
+    "quiet_luxury",
+    "desert_modern",
+    "futuristic"
+   ]
+  }
+ },
+ {
+  "code": "RUG-WVY-CRV-300",
+  "type": "rug",
+  "section": "textiles",
+  "form_family": "CRV",
+  "name_en": "Large wavy-edge rug, 300 x 220, sage",
+  "name_ar": "سجادة كبيرة بحرف مموج، 300 × 220، مريمية",
+  "styles": [
+   "warm_contemporary",
+   "modern"
+  ],
+  "rooms": [
+   "living",
+   "majlis",
+   "dining",
+   "master_bedroom",
+   "home_office"
+  ],
+  "width_m": 3.0,
+  "depth_m": 2.2,
+  "height_m": 0.012,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.0,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "rug": [
+    "MAT-FAB-OAT-066",
+    "MAT-FAB-STN-066"
+   ],
+   "inner": [
+    "MAT-FAB-SGE-066",
+    "MAT-FAB-SND-066"
+   ]
+  },
+  "default_materials": {
+   "rug": "MAT-FAB-OAT-066",
+   "inner": "MAT-FAB-SGE-066"
+  },
+  "price_tier": "premium",
+  "price_sar": 4900,
+  "price_estimated": true,
+  "spec_en": "Rug 300 x 220 cm: the wavy two-tone rug in ivory and sage, (size to follow).",
+  "spec_ar": "سجادة 300 × 220 سم: نفس السجادة المموجة أوف وايت ومريمية، (size to follow).",
+  "source": "Procedural (this library, tools/procedural/contemp_b43.py, rug_wavy_edge)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/textiles/RUG/RUG-WVY-CRV-300/RUG-WVY-CRV-300.blend",
+   "glb": "library/textiles/RUG/RUG-WVY-CRV-300/RUG-WVY-CRV-300.glb",
+   "web_glb": "library/textiles/RUG/RUG-WVY-CRV-300/RUG-WVY-CRV-300_web.glb",
+   "plan_svg": "library/textiles/RUG/RUG-WVY-CRV-300/RUG-WVY-CRV-300_plan.svg",
+   "ifc": "library/textiles/RUG/RUG-WVY-CRV-300/RUG-WVY-CRV-300.ifc",
+   "thumb": "library/textiles/RUG/RUG-WVY-CRV-300/RUG-WVY-CRV-300_thumb.png",
+   "textures": "library/textiles/RUG/RUG-WVY-CRV-300/textures/"
+  },
+  "web_glb_bytes": 451956,
+  "tris_full": 4276,
+  "tris_web": 4276,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "New contemporary design; reads correctly in the studio thumbnail.",
+  "status": "approved",
+  "finish": {
+   "rug": {
+    "material": "MAT-FAB-OAT-066",
+    "type": "fabric",
+    "name_en": "Linen-look upholstery fabric, warm oat",
+    "name_ar": "قماش تنجيد بمظهر الكتان، لون الشوفان الدافئ",
+    "colour_hex": "#c4b397",
+    "colour_family": "beige",
+    "colour_ar": "بيج",
+    "colour_source": "from the material"
+   },
+   "inner": {
+    "material": "MAT-FAB-SGE-066",
+    "type": "fabric",
+    "name_en": "Linen-look fabric, sage green",
+    "name_ar": "قماش بمظهر الكتان، أخضر مريمي",
+    "colour_hex": "#98a488",
+    "colour_family": "green",
+    "colour_ar": "أخضر",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "beige",
+   "green"
+  ],
+  "colour_options": [
+   "beige",
+   "grey",
+   "green"
+  ],
+  "material_types": [
+   "fabric"
+  ],
+  "site_styles": {
+   "core": [
+    "contemporary",
+    "warm_minimalism",
+    "modern"
+   ],
+   "works": [
+    "organic_modern",
+    "japandi",
+    "quiet_luxury",
+    "futuristic"
+   ]
+  }
+ },
+ {
+  "code": "DTB-TRP-CRV-120",
+  "type": "dining_table",
+  "section": "furniture",
+  "form_family": "CRV",
+  "name_en": "Round trumpet-base dining table, oak",
+  "name_ar": "ترابيزة سفرة مدورة بقاعدة بوق، بلوط",
+  "styles": [
+   "warm_contemporary",
+   "modern"
+  ],
+  "rooms": [
+   "dining"
+  ],
+  "width_m": 1.2,
+  "depth_m": 1.2,
+  "height_m": 0.75,
+  "seat_height_m": 0.75,
+  "seats": 5,
+  "clearance_m": {
+   "front": 0.9,
+   "back": 0.9,
+   "left": 0.9,
+   "right": 0.9
+  },
+  "parts": {
+   "top": [
+    "MAT-WOD-OAK-068",
+    "MAT-WOD-WAL-066",
+    "MAT-STN-TRV-009"
+   ],
+   "base": [
+    "MAT-WOD-OAK-068",
+    "MAT-PLS-LIM-001",
+    "MAT-PNT-BLK-001"
+   ]
+  },
+  "default_materials": {
+   "top": "MAT-WOD-OAK-068",
+   "base": "MAT-WOD-OAK-068"
+  },
+  "price_tier": "premium",
+  "price_sar": 4200,
+  "price_estimated": true,
+  "spec_en": "Dining table for 4-5: a round oak top on a single flared trumpet pedestal with a wide round foot, (size to follow).",
+  "spec_ar": "ترابيزة سفرة لـ4-5: سطح بلوط مدور على قاعدة واحدة شكل بوق مفرود بقدم مدور عريض، (size to follow).",
+  "source": "Procedural (this library, tools/procedural/contemp_b43.py, dining_round_trumpet)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/furniture/DTB/DTB-TRP-CRV-120/DTB-TRP-CRV-120.blend",
+   "glb": "library/furniture/DTB/DTB-TRP-CRV-120/DTB-TRP-CRV-120.glb",
+   "web_glb": "library/furniture/DTB/DTB-TRP-CRV-120/DTB-TRP-CRV-120_web.glb",
+   "plan_svg": "library/furniture/DTB/DTB-TRP-CRV-120/DTB-TRP-CRV-120_plan.svg",
+   "ifc": "library/furniture/DTB/DTB-TRP-CRV-120/DTB-TRP-CRV-120.ifc",
+   "thumb": "library/furniture/DTB/DTB-TRP-CRV-120/DTB-TRP-CRV-120_thumb.png",
+   "textures": "library/furniture/DTB/DTB-TRP-CRV-120/textures/"
+  },
+  "web_glb_bytes": 310288,
+  "tris_full": 2876,
+  "tris_web": 2876,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "New contemporary design; reads correctly in the studio thumbnail.",
+  "status": "approved",
+  "finish": {
+   "top": {
+    "material": "MAT-WOD-OAK-068",
+    "type": "wood",
+    "name_en": "Oak veneer, natural matt lacquer",
+    "name_ar": "قشرة خشب بلوط بورنيش مطفي طبيعي",
+    "colour_hex": "#b29170",
+    "colour_family": "beige",
+    "colour_ar": "بيج",
+    "colour_source": "from the material"
+   },
+   "base": {
+    "material": "MAT-WOD-OAK-068",
+    "type": "wood",
+    "name_en": "Oak veneer, natural matt lacquer",
+    "name_ar": "قشرة خشب بلوط بورنيش مطفي طبيعي",
+    "colour_hex": "#b29170",
+    "colour_family": "beige",
+    "colour_ar": "بيج",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "beige"
+  ],
+  "colour_options": [
+   "beige",
+   "brown",
+   "cream",
+   "black"
+  ],
+  "material_types": [
+   "wood"
+  ],
+  "site_styles": {
+   "core": [
+    "warm_minimalism",
+    "contemporary",
+    "modern"
+   ],
+   "works": [
+    "organic_modern",
+    "japandi",
+    "zen",
+    "minimalist",
+    "ryokan",
+    "eco",
+    "quiet_luxury",
+    "modern_rustic",
+    "modern_farmhouse",
+    "korean_hanok"
+   ]
+  }
+ },
+ {
+  "code": "DTB-TRP-CRV-130",
+  "type": "dining_table",
+  "section": "furniture",
+  "form_family": "CRV",
+  "name_en": "Round trumpet-base dining table, travertine",
+  "name_ar": "ترابيزة سفرة مدورة بقاعدة بوق، ترافرتين",
+  "styles": [
+   "warm_contemporary",
+   "modern"
+  ],
+  "rooms": [
+   "dining"
+  ],
+  "width_m": 1.3,
+  "depth_m": 1.3,
+  "height_m": 0.75,
+  "seat_height_m": 0.75,
+  "seats": 6,
+  "clearance_m": {
+   "front": 0.9,
+   "back": 0.9,
+   "left": 0.9,
+   "right": 0.9
+  },
+  "parts": {
+   "top": [
+    "MAT-STN-TRV-009",
+    "MAT-WOD-OAK-068"
+   ],
+   "base": [
+    "MAT-PLS-LIM-001",
+    "MAT-WOD-OAK-068"
+   ]
+  },
+  "default_materials": {
+   "top": "MAT-STN-TRV-009",
+   "base": "MAT-PLS-LIM-001"
+  },
+  "price_tier": "premium",
+  "price_sar": 6200,
+  "price_estimated": true,
+  "spec_en": "Dining table for 5-6: the 130 cm round top in travertine on a limewash plaster trumpet base, (size to follow).",
+  "spec_ar": "ترابيزة سفرة لـ5-6: سطح مدور 130 سم ترافرتين على قاعدة بوق جبس جيري، (size to follow).",
+  "source": "Procedural (this library, tools/procedural/contemp_b43.py, dining_round_trumpet)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/furniture/DTB/DTB-TRP-CRV-130/DTB-TRP-CRV-130.blend",
+   "glb": "library/furniture/DTB/DTB-TRP-CRV-130/DTB-TRP-CRV-130.glb",
+   "web_glb": "library/furniture/DTB/DTB-TRP-CRV-130/DTB-TRP-CRV-130_web.glb",
+   "plan_svg": "library/furniture/DTB/DTB-TRP-CRV-130/DTB-TRP-CRV-130_plan.svg",
+   "ifc": "library/furniture/DTB/DTB-TRP-CRV-130/DTB-TRP-CRV-130.ifc",
+   "thumb": "library/furniture/DTB/DTB-TRP-CRV-130/DTB-TRP-CRV-130_thumb.png",
+   "textures": "library/furniture/DTB/DTB-TRP-CRV-130/textures/"
+  },
+  "web_glb_bytes": 617536,
+  "tris_full": 2876,
+  "tris_web": 2876,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "New contemporary design; reads correctly in the studio thumbnail.",
+  "status": "approved",
+  "finish": {
+   "top": {
+    "material": "MAT-STN-TRV-009",
+    "type": "stone",
+    "name_en": "Beige travertine, honed and filled",
+    "name_ar": "حجر ترافرتين بيج مصقول ومعبأ",
+    "colour_hex": "#dfcbac",
+    "colour_family": "beige",
+    "colour_ar": "بيج",
+    "colour_source": "from the material"
+   },
+   "base": {
+    "material": "MAT-PLS-LIM-001",
+    "type": "plaster",
+    "name_en": "Smooth lime plaster, off-white",
+    "name_ar": "لياسة جيرية ناعمة، أبيض مكسور",
+    "colour_hex": "#d7d3cf",
+    "colour_family": "cream",
+    "colour_ar": "أوف وايت / كريمي",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "beige",
+   "cream"
+  ],
+  "colour_options": [
+   "beige",
+   "cream"
+  ],
+  "material_types": [
+   "stone",
+   "plaster"
+  ],
+  "site_styles": {
+   "core": [
+    "warm_minimalism",
+    "organic_modern",
+    "wabi_sabi",
+    "desert_modern",
+    "contemporary",
+    "modern"
+   ],
+   "works": [
+    "minimalist",
+    "zen",
+    "quiet_luxury",
+    "modern_luxury",
+    "mediterranean",
+    "najdi_modern",
+    "futuristic",
+    "santorini"
+   ]
+  }
+ },
+ {
+  "code": "DCH-TUB-CRV-056",
+  "type": "dining_chair",
+  "section": "furniture",
+  "form_family": "CRV",
+  "name_en": "Upholstered tub dining armchair, oat",
+  "name_ar": "كرسي سفرة بمساند تب منجد، شوفاني",
+  "styles": [
+   "warm_contemporary",
+   "modern"
+  ],
+  "rooms": [
+   "dining",
+   "home_office"
+  ],
+  "width_m": 0.56,
+  "depth_m": 0.558,
+  "height_m": 0.774,
+  "seat_height_m": 0.47,
+  "seats": 1,
+  "clearance_m": {
+   "front": 0.6,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "fabric": [
+    "MAT-FAB-OAT-066",
+    "MAT-BCL-OAT-001",
+    "MAT-FAB-SND-066",
+    "MAT-FAB-STN-066",
+    "MAT-FAB-BCL-001"
+   ],
+   "wood": [
+    "MAT-WOD-OAK-068",
+    "MAT-WOD-WAL-066"
+   ]
+  },
+  "default_materials": {
+   "fabric": "MAT-FAB-OAT-066",
+   "wood": "MAT-WOD-OAK-068"
+  },
+  "price_tier": "mid",
+  "price_sar": 1650,
+  "price_estimated": true,
+  "spec_en": "Dining armchair: a low upholstered tub whose back curves round into short arms, on four slim round oak legs, (size to follow).",
+  "spec_ar": "كرسي سفرة بمساند: تب منجد واطي ضهره بيلف لمساند قصيرة، على 4 رجول بلوط مدورة رفيعة، (size to follow).",
+  "source": "Procedural (this library, tools/procedural/contemp_b43.py, dining_tub_chair)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/furniture/DCH/DCH-TUB-CRV-056/DCH-TUB-CRV-056.blend",
+   "glb": "library/furniture/DCH/DCH-TUB-CRV-056/DCH-TUB-CRV-056.glb",
+   "web_glb": "library/furniture/DCH/DCH-TUB-CRV-056/DCH-TUB-CRV-056_web.glb",
+   "plan_svg": "library/furniture/DCH/DCH-TUB-CRV-056/DCH-TUB-CRV-056_plan.svg",
+   "ifc": "library/furniture/DCH/DCH-TUB-CRV-056/DCH-TUB-CRV-056.ifc",
+   "thumb": "library/furniture/DCH/DCH-TUB-CRV-056/DCH-TUB-CRV-056_thumb.png",
+   "textures": "library/furniture/DCH/DCH-TUB-CRV-056/textures/"
+  },
+  "web_glb_bytes": 917836,
+  "tris_full": 2664,
+  "tris_web": 2664,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "New contemporary design; reads correctly in the studio thumbnail.",
+  "status": "approved",
+  "finish": {
+   "fabric": {
+    "material": "MAT-FAB-OAT-066",
+    "type": "fabric",
+    "name_en": "Linen-look upholstery fabric, warm oat",
+    "name_ar": "قماش تنجيد بمظهر الكتان، لون الشوفان الدافئ",
+    "colour_hex": "#c4b397",
+    "colour_family": "beige",
+    "colour_ar": "بيج",
+    "colour_source": "from the material"
+   },
+   "wood": {
+    "material": "MAT-WOD-OAK-068",
+    "type": "wood",
+    "name_en": "Oak veneer, natural matt lacquer",
+    "name_ar": "قشرة خشب بلوط بورنيش مطفي طبيعي",
+    "colour_hex": "#b29170",
+    "colour_family": "beige",
+    "colour_ar": "بيج",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "beige"
+  ],
+  "colour_options": [
+   "beige",
+   "grey",
+   "cream",
+   "brown"
+  ],
+  "material_types": [
+   "fabric",
+   "wood"
+  ],
+  "site_styles": {
+   "core": [
+    "warm_minimalism",
+    "japandi",
+    "contemporary",
+    "minimalist",
+    "zen",
+    "ryokan",
+    "quiet_luxury",
+    "modern"
+   ],
+   "works": [
+    "organic_modern",
+    "eco",
+    "modern_rustic",
+    "modern_farmhouse",
+    "korean_hanok"
+   ]
+  }
+ },
+ {
+  "code": "DCH-TUB-CRV-059",
+  "type": "dining_chair",
+  "section": "furniture",
+  "form_family": "CRV",
+  "name_en": "Tub dining armchair, taupe velvet and walnut",
+  "name_ar": "كرسي سفرة تب، قطيفة توب وجوز",
+  "styles": [
+   "warm_contemporary",
+   "modern"
+  ],
+  "rooms": [
+   "dining"
+  ],
+  "width_m": 0.58,
+  "depth_m": 0.568,
+  "height_m": 0.774,
+  "seat_height_m": 0.47,
+  "seats": 1,
+  "clearance_m": {
+   "front": 0.6,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "fabric": [
+    "MAT-FAB-TAU-084",
+    "MAT-FAB-IVR-084",
+    "MAT-FAB-GRY-084"
+   ],
+   "wood": [
+    "MAT-WOD-WAL-066",
+    "MAT-WOD-OAK-068"
+   ]
+  },
+  "default_materials": {
+   "fabric": "MAT-FAB-TAU-084",
+   "wood": "MAT-WOD-WAL-066"
+  },
+  "price_tier": "mid",
+  "price_sar": 1750,
+  "price_estimated": true,
+  "spec_en": "Dining armchair: the tub design in taupe velvet on walnut legs, (size to follow).",
+  "spec_ar": "كرسي سفرة: نفس تصميم التب قطيفة توب على رجول جوز، (size to follow).",
+  "source": "Procedural (this library, tools/procedural/contemp_b43.py, dining_tub_chair)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/furniture/DCH/DCH-TUB-CRV-059/DCH-TUB-CRV-059.blend",
+   "glb": "library/furniture/DCH/DCH-TUB-CRV-059/DCH-TUB-CRV-059.glb",
+   "web_glb": "library/furniture/DCH/DCH-TUB-CRV-059/DCH-TUB-CRV-059_web.glb",
+   "plan_svg": "library/furniture/DCH/DCH-TUB-CRV-059/DCH-TUB-CRV-059_plan.svg",
+   "ifc": "library/furniture/DCH/DCH-TUB-CRV-059/DCH-TUB-CRV-059.ifc",
+   "thumb": "library/furniture/DCH/DCH-TUB-CRV-059/DCH-TUB-CRV-059_thumb.png",
+   "textures": "library/furniture/DCH/DCH-TUB-CRV-059/textures/"
+  },
+  "web_glb_bytes": 703676,
+  "tris_full": 2664,
+  "tris_web": 2664,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "New contemporary design; reads correctly in the studio thumbnail.",
+  "status": "approved",
+  "finish": {
+   "fabric": {
+    "material": "MAT-FAB-TAU-084",
+    "type": "fabric",
+    "name_en": "Velvet-look microfibre upholstery, warm taupe",
+    "name_ar": "قماش تنجيد ميكروفايبر بمظهر المخمل، رمادي بني دافئ (توب)",
+    "colour_hex": "#7b6d63",
+    "colour_family": "beige",
+    "colour_ar": "بيج",
+    "colour_source": "from the material"
+   },
+   "wood": {
+    "material": "MAT-WOD-WAL-066",
+    "type": "wood",
+    "name_en": "Walnut, satin lacquer",
+    "name_ar": "خشب الجوز بورنيش ساتان",
+    "colour_hex": "#593413",
+    "colour_family": "brown",
+    "colour_ar": "بني",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "beige",
+   "brown"
+  ],
+  "colour_options": [
+   "beige",
+   "cream",
+   "grey",
+   "brown"
+  ],
+  "material_types": [
+   "fabric",
+   "wood"
+  ],
+  "site_styles": {
+   "core": [
+    "quiet_luxury",
+    "hotel_luxe",
+    "modern_luxury",
+    "warm_minimalism",
+    "contemporary",
+    "modern"
+   ],
+   "works": [
+    "organic_modern",
+    "moody_modern",
+    "gulf_modern",
+    "japandi",
+    "dark_academia",
+    "arab_contemporary",
+    "hijazi_modern",
+    "mid_century",
+    "mediterranean",
+    "gothic"
+   ]
+  }
+ },
+ {
+  "code": "DCH-TUB-CRV-055",
+  "type": "dining_chair",
+  "section": "furniture",
+  "form_family": "CRV",
+  "name_en": "Tub dining armchair, sage boucle",
+  "name_ar": "كرسي سفرة تب، بوكليه مريمية",
+  "styles": [
+   "warm_contemporary",
+   "modern"
+  ],
+  "rooms": [
+   "dining",
+   "master_bedroom"
+  ],
+  "width_m": 0.55,
+  "depth_m": 0.548,
+  "height_m": 0.774,
+  "seat_height_m": 0.47,
+  "seats": 1,
+  "clearance_m": {
+   "front": 0.6,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "fabric": [
+    "MAT-BCL-SGE-001",
+    "MAT-BCL-OAT-001",
+    "MAT-FAB-OAT-066",
+    "MAT-FAB-SND-066",
+    "MAT-FAB-STN-066"
+   ],
+   "wood": [
+    "MAT-WOD-OAK-068"
+   ]
+  },
+  "default_materials": {
+   "fabric": "MAT-BCL-SGE-001",
+   "wood": "MAT-WOD-OAK-068"
+  },
+  "price_tier": "mid",
+  "price_sar": 1700,
+  "price_estimated": true,
+  "spec_en": "Dining armchair: the tub design in sage boucle on oak legs, (size to follow).",
+  "spec_ar": "كرسي سفرة: نفس تصميم التب بوكليه مريمية على رجول بلوط، (size to follow).",
+  "source": "Procedural (this library, tools/procedural/contemp_b43.py, dining_tub_chair)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/furniture/DCH/DCH-TUB-CRV-055/DCH-TUB-CRV-055.blend",
+   "glb": "library/furniture/DCH/DCH-TUB-CRV-055/DCH-TUB-CRV-055.glb",
+   "web_glb": "library/furniture/DCH/DCH-TUB-CRV-055/DCH-TUB-CRV-055_web.glb",
+   "plan_svg": "library/furniture/DCH/DCH-TUB-CRV-055/DCH-TUB-CRV-055_plan.svg",
+   "ifc": "library/furniture/DCH/DCH-TUB-CRV-055/DCH-TUB-CRV-055.ifc",
+   "thumb": "library/furniture/DCH/DCH-TUB-CRV-055/DCH-TUB-CRV-055_thumb.png",
+   "textures": "library/furniture/DCH/DCH-TUB-CRV-055/textures/"
+  },
+  "web_glb_bytes": 292168,
+  "tris_full": 2664,
+  "tris_web": 2664,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "New contemporary design; reads correctly in the studio thumbnail.",
+  "status": "approved",
+  "finish": {
+   "fabric": {
+    "material": "MAT-BCL-SGE-001",
+    "type": "fabric",
+    "name_en": "Boucle upholstery fabric, sage green",
+    "name_ar": "قماش بوكليه، أخضر مريمية",
+    "colour_hex": "#a0aa91",
+    "colour_family": "green",
+    "colour_ar": "أخضر",
+    "colour_source": "from the material"
+   },
+   "wood": {
+    "material": "MAT-WOD-OAK-068",
+    "type": "wood",
+    "name_en": "Oak veneer, natural matt lacquer",
+    "name_ar": "قشرة خشب بلوط بورنيش مطفي طبيعي",
+    "colour_hex": "#b29170",
+    "colour_family": "beige",
+    "colour_ar": "بيج",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "green",
+   "beige"
+  ],
+  "colour_options": [
+   "green",
+   "beige",
+   "grey"
+  ],
+  "material_types": [
+   "fabric",
+   "wood"
+  ],
+  "site_styles": {
+   "core": [
+    "organic_modern",
+    "warm_minimalism",
+    "contemporary",
+    "quiet_luxury",
+    "modern"
+   ],
+   "works": [
+    "minimalist",
+    "japandi",
+    "zen",
+    "eco",
+    "ryokan",
+    "modern_luxury",
+    "modern_rustic",
+    "modern_farmhouse"
+   ]
+  }
+ },
+ {
+  "code": "SBD-ARC-CRV-180",
+  "type": "sideboard",
+  "section": "furniture",
+  "form_family": "CRV",
+  "name_en": "Sideboard with arched door panels, plaster",
+  "name_ar": "بوفيه بأبواب عليها أقواس بارزة، جبس",
+  "styles": [
+   "warm_contemporary",
+   "modern"
+  ],
+  "rooms": [
+   "dining",
+   "living",
+   "majlis"
+  ],
+  "width_m": 1.8,
+  "depth_m": 0.47,
+  "height_m": 0.78,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.7,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "body": [
+    "MAT-PLS-LIM-001",
+    "MAT-WOD-OAK-068",
+    "MAT-PNT-WHT-001"
+   ],
+   "relief": [
+    "MAT-PLS-LIM-001",
+    "MAT-WOD-OAK-068",
+    "MAT-PNT-WHT-001"
+   ],
+   "base": [
+    "MAT-WOD-OAK-068",
+    "MAT-PNT-BLK-001"
+   ]
+  },
+  "default_materials": {
+   "body": "MAT-PLS-LIM-001",
+   "relief": "MAT-PLS-LIM-001",
+   "base": "MAT-WOD-OAK-068"
+  },
+  "price_tier": "premium",
+  "price_sar": 6900,
+  "price_estimated": true,
+  "spec_en": "Sideboard: a rounded-corner case with four push-open doors each carrying a raised round-arched panel, on a recessed plinth, (size to follow).",
+  "spec_ar": "بوفيه: علبة بأركان مدورة بـ4 أبواب بتتفتح بالضغط كل باب عليه لوح قوس بارز، على قاعدة داخلة، (size to follow).",
+  "source": "Procedural (this library, tools/procedural/contemp_b43.py, sideboard_arched_relief)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/furniture/SBD/SBD-ARC-CRV-180/SBD-ARC-CRV-180.blend",
+   "glb": "library/furniture/SBD/SBD-ARC-CRV-180/SBD-ARC-CRV-180.glb",
+   "web_glb": "library/furniture/SBD/SBD-ARC-CRV-180/SBD-ARC-CRV-180_web.glb",
+   "plan_svg": "library/furniture/SBD/SBD-ARC-CRV-180/SBD-ARC-CRV-180_plan.svg",
+   "ifc": "library/furniture/SBD/SBD-ARC-CRV-180/SBD-ARC-CRV-180.ifc",
+   "thumb": "library/furniture/SBD/SBD-ARC-CRV-180/SBD-ARC-CRV-180_thumb.png",
+   "textures": "library/furniture/SBD/SBD-ARC-CRV-180/textures/"
+  },
+  "web_glb_bytes": 663752,
+  "tris_full": 2600,
+  "tris_web": 2600,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "New contemporary design; reads correctly in the studio thumbnail.",
+  "status": "approved",
+  "finish": {
+   "body": {
+    "material": "MAT-PLS-LIM-001",
+    "type": "plaster",
+    "name_en": "Smooth lime plaster, off-white",
+    "name_ar": "لياسة جيرية ناعمة، أبيض مكسور",
+    "colour_hex": "#d7d3cf",
+    "colour_family": "cream",
+    "colour_ar": "أوف وايت / كريمي",
+    "colour_source": "from the material"
+   },
+   "relief": {
+    "material": "MAT-PLS-LIM-001",
+    "type": "plaster",
+    "name_en": "Smooth lime plaster, off-white",
+    "name_ar": "لياسة جيرية ناعمة، أبيض مكسور",
+    "colour_hex": "#d7d3cf",
+    "colour_family": "cream",
+    "colour_ar": "أوف وايت / كريمي",
+    "colour_source": "from the material"
+   },
+   "base": {
+    "material": "MAT-WOD-OAK-068",
+    "type": "wood",
+    "name_en": "Oak veneer, natural matt lacquer",
+    "name_ar": "قشرة خشب بلوط بورنيش مطفي طبيعي",
+    "colour_hex": "#b29170",
+    "colour_family": "beige",
+    "colour_ar": "بيج",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "cream",
+   "beige"
+  ],
+  "colour_options": [
+   "cream",
+   "beige",
+   "white",
+   "black"
+  ],
+  "material_types": [
+   "plaster",
+   "wood"
+  ],
+  "site_styles": {
+   "core": [
+    "warm_minimalism",
+    "minimalist",
+    "contemporary",
+    "modern"
+   ],
+   "works": [
+    "organic_modern",
+    "zen",
+    "wabi_sabi",
+    "japandi",
+    "desert_modern",
+    "mediterranean",
+    "ryokan",
+    "eco",
+    "santorini",
+    "quiet_luxury",
+    "najdi_modern",
+    "modern_rustic",
+    "korean_hanok"
+   ]
+  }
+ },
+ {
+  "code": "SBD-ARC-CRV-150",
+  "type": "sideboard",
+  "section": "furniture",
+  "form_family": "CRV",
+  "name_en": "Arched-panel sideboard, oak, three doors",
+  "name_ar": "بوفيه بأقواس بارزة، بلوط، 3 أبواب",
+  "styles": [
+   "warm_contemporary",
+   "modern"
+  ],
+  "rooms": [
+   "dining",
+   "living",
+   "entrance",
+   "majlis"
+  ],
+  "width_m": 1.5,
+  "depth_m": 0.47,
+  "height_m": 0.78,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.7,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "body": [
+    "MAT-WOD-OAK-068",
+    "MAT-WOD-WAL-066"
+   ],
+   "relief": [
+    "MAT-WOD-OAK-068",
+    "MAT-WOD-WAL-066"
+   ],
+   "base": [
+    "MAT-PNT-BLK-001"
+   ]
+  },
+  "default_materials": {
+   "body": "MAT-WOD-OAK-068",
+   "relief": "MAT-WOD-OAK-068",
+   "base": "MAT-PNT-BLK-001"
+  },
+  "price_tier": "premium",
+  "price_sar": 5900,
+  "price_estimated": true,
+  "spec_en": "Sideboard 150 cm: the arched-panel design in oak with three doors, (size to follow).",
+  "spec_ar": "بوفيه 150 سم: نفس تصميم الأقواس البارزة بلوط بـ3 أبواب، (size to follow).",
+  "source": "Procedural (this library, tools/procedural/contemp_b43.py, sideboard_arched_relief)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/furniture/SBD/SBD-ARC-CRV-150/SBD-ARC-CRV-150.blend",
+   "glb": "library/furniture/SBD/SBD-ARC-CRV-150/SBD-ARC-CRV-150.glb",
+   "web_glb": "library/furniture/SBD/SBD-ARC-CRV-150/SBD-ARC-CRV-150_web.glb",
+   "plan_svg": "library/furniture/SBD/SBD-ARC-CRV-150/SBD-ARC-CRV-150_plan.svg",
+   "ifc": "library/furniture/SBD/SBD-ARC-CRV-150/SBD-ARC-CRV-150.ifc",
+   "thumb": "library/furniture/SBD/SBD-ARC-CRV-150/SBD-ARC-CRV-150_thumb.png",
+   "textures": "library/furniture/SBD/SBD-ARC-CRV-150/textures/"
+  },
+  "web_glb_bytes": 491892,
+  "tris_full": 2052,
+  "tris_web": 2052,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "New contemporary design; reads correctly in the studio thumbnail.",
+  "status": "approved",
+  "finish": {
+   "body": {
+    "material": "MAT-WOD-OAK-068",
+    "type": "wood",
+    "name_en": "Oak veneer, natural matt lacquer",
+    "name_ar": "قشرة خشب بلوط بورنيش مطفي طبيعي",
+    "colour_hex": "#b29170",
+    "colour_family": "beige",
+    "colour_ar": "بيج",
+    "colour_source": "from the material"
+   },
+   "relief": {
+    "material": "MAT-WOD-OAK-068",
+    "type": "wood",
+    "name_en": "Oak veneer, natural matt lacquer",
+    "name_ar": "قشرة خشب بلوط بورنيش مطفي طبيعي",
+    "colour_hex": "#b29170",
+    "colour_family": "beige",
+    "colour_ar": "بيج",
+    "colour_source": "from the material"
+   },
+   "base": {
+    "material": "MAT-PNT-BLK-001",
+    "type": "metal",
+    "name_en": "Black matt powder coat",
+    "name_ar": "طلاء بودرة أسود مطفي",
+    "colour_hex": "#1e1e20",
+    "colour_family": "black",
+    "colour_ar": "أسود",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "beige",
+   "black"
+  ],
+  "colour_options": [
+   "beige",
+   "brown",
+   "black"
+  ],
+  "material_types": [
+   "wood",
+   "metal"
+  ],
+  "site_styles": {
+   "core": [
+    "contemporary",
+    "modern"
+   ],
+   "works": [
+    "organic_modern",
+    "japandi",
+    "zen",
+    "ryokan",
+    "minimalist",
+    "eco",
+    "quiet_luxury",
+    "de_stijl",
+    "modern_farmhouse",
+    "modern_rustic",
+    "korean_hanok"
+   ]
+  }
+ },
+ {
+  "code": "CNS-ARL-CRV-130",
+  "type": "console",
+  "section": "furniture",
+  "form_family": "CRV",
+  "name_en": "Console on arched panel legs, oak",
+  "name_ar": "كونسول على رجول ألواح بفتحات قوس، بلوط",
+  "styles": [
+   "warm_contemporary",
+   "modern"
+  ],
+  "rooms": [
+   "entrance",
+   "living",
+   "majlis",
+   "dining"
+  ],
+  "width_m": 1.3,
+  "depth_m": 0.38,
+  "height_m": 0.8,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.5,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "top": [
+    "MAT-WOD-OAK-068",
+    "MAT-STN-TRV-009",
+    "MAT-WOD-WAL-066"
+   ],
+   "legs": [
+    "MAT-WOD-OAK-068",
+    "MAT-PLS-LIM-001",
+    "MAT-WOD-WAL-066"
+   ]
+  },
+  "default_materials": {
+   "top": "MAT-WOD-OAK-068",
+   "legs": "MAT-WOD-OAK-068"
+  },
+  "price_tier": "premium",
+  "price_sar": 3300,
+  "price_estimated": true,
+  "spec_en": "Console: a thick rounded-corner top on two solid panel legs each pierced by a round-topped arch opening, (size to follow).",
+  "spec_ar": "كونسول: سطح تخين بأركان مدورة على رجلين ألواح مصمتة كل واحدة فيها فتحة قوس، (size to follow).",
+  "source": "Procedural (this library, tools/procedural/contemp_b43.py, console_arch_legs)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/furniture/CNS/CNS-ARL-CRV-130/CNS-ARL-CRV-130.blend",
+   "glb": "library/furniture/CNS/CNS-ARL-CRV-130/CNS-ARL-CRV-130.glb",
+   "web_glb": "library/furniture/CNS/CNS-ARL-CRV-130/CNS-ARL-CRV-130_web.glb",
+   "plan_svg": "library/furniture/CNS/CNS-ARL-CRV-130/CNS-ARL-CRV-130_plan.svg",
+   "ifc": "library/furniture/CNS/CNS-ARL-CRV-130/CNS-ARL-CRV-130.ifc",
+   "thumb": "library/furniture/CNS/CNS-ARL-CRV-130/CNS-ARL-CRV-130_thumb.png",
+   "textures": "library/furniture/CNS/CNS-ARL-CRV-130/textures/"
+  },
+  "web_glb_bytes": 261744,
+  "tris_full": 1212,
+  "tris_web": 1212,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "New contemporary design; reads correctly in the studio thumbnail.",
+  "status": "approved",
+  "finish": {
+   "top": {
+    "material": "MAT-WOD-OAK-068",
+    "type": "wood",
+    "name_en": "Oak veneer, natural matt lacquer",
+    "name_ar": "قشرة خشب بلوط بورنيش مطفي طبيعي",
+    "colour_hex": "#b29170",
+    "colour_family": "beige",
+    "colour_ar": "بيج",
+    "colour_source": "from the material"
+   },
+   "legs": {
+    "material": "MAT-WOD-OAK-068",
+    "type": "wood",
+    "name_en": "Oak veneer, natural matt lacquer",
+    "name_ar": "قشرة خشب بلوط بورنيش مطفي طبيعي",
+    "colour_hex": "#b29170",
+    "colour_family": "beige",
+    "colour_ar": "بيج",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "beige"
+  ],
+  "colour_options": [
+   "beige",
+   "brown",
+   "cream"
+  ],
+  "material_types": [
+   "wood"
+  ],
+  "site_styles": {
+   "core": [
+    "warm_minimalism",
+    "contemporary",
+    "modern"
+   ],
+   "works": [
+    "organic_modern",
+    "japandi",
+    "zen",
+    "minimalist",
+    "ryokan",
+    "mediterranean",
+    "eco",
+    "quiet_luxury",
+    "modern_rustic",
+    "modern_farmhouse",
+    "santorini",
+    "korean_hanok"
+   ]
+  }
+ },
+ {
+  "code": "CNS-ARL-CRV-110",
+  "type": "console",
+  "section": "furniture",
+  "form_family": "CRV",
+  "name_en": "Arched-leg console, plaster and travertine",
+  "name_ar": "كونسول برجول أقواس، جبس وترافرتين",
+  "styles": [
+   "warm_contemporary",
+   "modern"
+  ],
+  "rooms": [
+   "entrance",
+   "dining",
+   "majlis"
+  ],
+  "width_m": 1.1,
+  "depth_m": 0.38,
+  "height_m": 0.8,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.5,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "top": [
+    "MAT-STN-TRV-009",
+    "MAT-WOD-OAK-068"
+   ],
+   "legs": [
+    "MAT-PLS-LIM-001",
+    "MAT-WOD-OAK-068"
+   ]
+  },
+  "default_materials": {
+   "top": "MAT-STN-TRV-009",
+   "legs": "MAT-PLS-LIM-001"
+  },
+  "price_tier": "premium",
+  "price_sar": 3600,
+  "price_estimated": true,
+  "spec_en": "Console 110 cm: the arched-leg design with a travertine top on plaster legs, (size to follow).",
+  "spec_ar": "كونسول 110 سم: نفس تصميم رجول الأقواس بسطح ترافرتين على رجول جبس، (size to follow).",
+  "source": "Procedural (this library, tools/procedural/contemp_b43.py, console_arch_legs)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/furniture/CNS/CNS-ARL-CRV-110/CNS-ARL-CRV-110.blend",
+   "glb": "library/furniture/CNS/CNS-ARL-CRV-110/CNS-ARL-CRV-110.glb",
+   "web_glb": "library/furniture/CNS/CNS-ARL-CRV-110/CNS-ARL-CRV-110_web.glb",
+   "plan_svg": "library/furniture/CNS/CNS-ARL-CRV-110/CNS-ARL-CRV-110_plan.svg",
+   "ifc": "library/furniture/CNS/CNS-ARL-CRV-110/CNS-ARL-CRV-110.ifc",
+   "thumb": "library/furniture/CNS/CNS-ARL-CRV-110/CNS-ARL-CRV-110_thumb.png",
+   "textures": "library/furniture/CNS/CNS-ARL-CRV-110/textures/"
+  },
+  "web_glb_bytes": 568988,
+  "tris_full": 1212,
+  "tris_web": 1212,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "New contemporary design; reads correctly in the studio thumbnail.",
+  "status": "approved",
+  "finish": {
+   "top": {
+    "material": "MAT-STN-TRV-009",
+    "type": "stone",
+    "name_en": "Beige travertine, honed and filled",
+    "name_ar": "حجر ترافرتين بيج مصقول ومعبأ",
+    "colour_hex": "#dfcbac",
+    "colour_family": "beige",
+    "colour_ar": "بيج",
+    "colour_source": "from the material"
+   },
+   "legs": {
+    "material": "MAT-PLS-LIM-001",
+    "type": "plaster",
+    "name_en": "Smooth lime plaster, off-white",
+    "name_ar": "لياسة جيرية ناعمة، أبيض مكسور",
+    "colour_hex": "#d7d3cf",
+    "colour_family": "cream",
+    "colour_ar": "أوف وايت / كريمي",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "beige",
+   "cream"
+  ],
+  "colour_options": [
+   "beige",
+   "cream"
+  ],
+  "material_types": [
+   "stone",
+   "plaster"
+  ],
+  "site_styles": {
+   "core": [
+    "warm_minimalism",
+    "organic_modern",
+    "wabi_sabi",
+    "desert_modern",
+    "contemporary",
+    "modern"
+   ],
+   "works": [
+    "minimalist",
+    "zen",
+    "quiet_luxury",
+    "modern_luxury",
+    "mediterranean",
+    "najdi_modern",
+    "futuristic",
+    "santorini"
+   ]
+  }
+ },
+ {
+  "code": "BED-ARH-CRV-180",
+  "type": "bed",
+  "section": "furniture",
+  "form_family": "CRV",
+  "name_en": "Bed with tall arched upholstered headboard, oat",
+  "name_ar": "سرير بضهر منجد عالي مقوس، شوفاني",
+  "styles": [
+   "warm_contemporary",
+   "modern"
+  ],
+  "rooms": [
+   "master_bedroom"
+  ],
+  "width_m": 1.886,
+  "depth_m": 2.163,
+  "height_m": 1.4,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.6,
+   "back": 0,
+   "left": 0.6,
+   "right": 0.6
+  },
+  "parts": {
+   "frame": [
+    "MAT-FAB-OAT-066",
+    "MAT-BCL-OAT-001",
+    "MAT-FAB-SND-066",
+    "MAT-FAB-STN-066",
+    "MAT-FAB-BCL-001"
+   ],
+   "wood": [
+    "MAT-WOD-OAK-068",
+    "MAT-WOD-WAL-066"
+   ],
+   "bedding": [
+    "MAT-FAB-WHT-066",
+    "MAT-FAB-OAT-066",
+    "MAT-FAB-STN-066"
+   ],
+   "cushion": [
+    "MAT-FAB-OAT-066",
+    "MAT-FAB-BCL-001",
+    "MAT-FAB-STN-066",
+    "MAT-FAB-SND-066"
+   ]
+  },
+  "default_materials": {
+   "frame": "MAT-FAB-OAT-066",
+   "wood": "MAT-WOD-OAK-068",
+   "bedding": "MAT-FAB-WHT-066",
+   "cushion": "MAT-FAB-OAT-066"
+  },
+  "price_tier": "luxury",
+  "price_sar": 8400,
+  "price_estimated": true,
+  "spec_en": "King bed (180 x 200 mattress): a tall upholstered headboard with a full round-arched top on a slim upholstered frame with low round oak feet; shown made up, (size to follow).",
+  "spec_ar": "سرير كينج (مرتبة 180 × 200): ضهر منجد عالي فوقه قوس دايري كامل على فريم منجد رفيع برجول بلوط مدورة واطية؛ معروض بالمفارش، (size to follow).",
+  "source": "Procedural (this library, tools/procedural/contemp_b43.py, bed_arched_headboard)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/furniture/BED/BED-ARH-CRV-180/BED-ARH-CRV-180.blend",
+   "glb": "library/furniture/BED/BED-ARH-CRV-180/BED-ARH-CRV-180.glb",
+   "web_glb": "library/furniture/BED/BED-ARH-CRV-180/BED-ARH-CRV-180_web.glb",
+   "plan_svg": "library/furniture/BED/BED-ARH-CRV-180/BED-ARH-CRV-180_plan.svg",
+   "ifc": "library/furniture/BED/BED-ARH-CRV-180/BED-ARH-CRV-180.ifc",
+   "thumb": "library/furniture/BED/BED-ARH-CRV-180/BED-ARH-CRV-180_thumb.png",
+   "textures": "library/furniture/BED/BED-ARH-CRV-180/textures/"
+  },
+  "web_glb_bytes": 968508,
+  "tris_full": 107888,
+  "tris_web": 24000,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "New contemporary design; reads correctly in the studio thumbnail.",
+  "status": "approved",
+  "finish": {
+   "frame": {
+    "material": "MAT-FAB-OAT-066",
+    "type": "fabric",
+    "name_en": "Linen-look upholstery fabric, warm oat",
+    "name_ar": "قماش تنجيد بمظهر الكتان، لون الشوفان الدافئ",
+    "colour_hex": "#c4b397",
+    "colour_family": "beige",
+    "colour_ar": "بيج",
+    "colour_source": "from the material"
+   },
+   "wood": {
+    "material": "MAT-WOD-OAK-068",
+    "type": "wood",
+    "name_en": "Oak veneer, natural matt lacquer",
+    "name_ar": "قشرة خشب بلوط بورنيش مطفي طبيعي",
+    "colour_hex": "#b29170",
+    "colour_family": "beige",
+    "colour_ar": "بيج",
+    "colour_source": "from the material"
+   },
+   "bedding": {
+    "material": "MAT-FAB-WHT-066",
+    "type": "fabric",
+    "name_en": "Cotton-linen bedding fabric, off-white",
+    "name_ar": "قماش مفارش قطن وكتان، أبيض مائل للعاجي",
+    "colour_hex": "#e5e2d6",
+    "colour_family": "cream",
+    "colour_ar": "أوف وايت / كريمي",
+    "colour_source": "from the material"
+   },
+   "cushion": {
+    "material": "MAT-FAB-OAT-066",
+    "type": "fabric",
+    "name_en": "Linen-look upholstery fabric, warm oat",
+    "name_ar": "قماش تنجيد بمظهر الكتان، لون الشوفان الدافئ",
+    "colour_hex": "#c4b397",
+    "colour_family": "beige",
+    "colour_ar": "بيج",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "beige",
+   "cream"
+  ],
+  "colour_options": [
+   "beige",
+   "grey",
+   "cream",
+   "brown"
+  ],
+  "material_types": [
+   "fabric",
+   "wood"
+  ],
+  "site_styles": {
+   "core": [
+    "warm_minimalism",
+    "japandi",
+    "minimalist",
+    "zen",
+    "contemporary",
+    "ryokan",
+    "quiet_luxury",
+    "modern"
+   ],
+   "works": [
+    "organic_modern",
+    "eco",
+    "modern_rustic",
+    "hotel_luxe",
+    "modern_farmhouse",
+    "korean_hanok"
+   ]
+  }
+ },
+ {
+  "code": "BED-ARH-CRV-160",
+  "type": "bed",
+  "section": "furniture",
+  "form_family": "CRV",
+  "name_en": "Queen bed with arched headboard, sage boucle",
+  "name_ar": "سرير كوين بضهر مقوس، بوكليه مريمية",
+  "styles": [
+   "warm_contemporary",
+   "modern"
+  ],
+  "rooms": [
+   "master_bedroom"
+  ],
+  "width_m": 1.686,
+  "depth_m": 2.163,
+  "height_m": 1.3,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.6,
+   "back": 0,
+   "left": 0.6,
+   "right": 0.6
+  },
+  "parts": {
+   "frame": [
+    "MAT-BCL-SGE-001",
+    "MAT-BCL-OAT-001",
+    "MAT-FAB-OAT-066",
+    "MAT-FAB-SND-066",
+    "MAT-FAB-STN-066"
+   ],
+   "wood": [
+    "MAT-WOD-OAK-068"
+   ],
+   "bedding": [
+    "MAT-FAB-WHT-066",
+    "MAT-FAB-OAT-066",
+    "MAT-FAB-STN-066"
+   ],
+   "cushion": [
+    "MAT-FAB-OAT-066",
+    "MAT-FAB-BCL-001",
+    "MAT-FAB-STN-066",
+    "MAT-FAB-SND-066"
+   ]
+  },
+  "default_materials": {
+   "frame": "MAT-BCL-SGE-001",
+   "wood": "MAT-WOD-OAK-068",
+   "bedding": "MAT-FAB-WHT-066",
+   "cushion": "MAT-FAB-OAT-066"
+  },
+  "price_tier": "luxury",
+  "price_sar": 7300,
+  "price_estimated": true,
+  "spec_en": "Queen bed (160 x 200 mattress): the arched-headboard design in sage boucle; shown made up, (size to follow).",
+  "spec_ar": "سرير كوين (مرتبة 160 × 200): نفس تصميم الضهر المقوس بوكليه مريمية؛ معروض بالمفارش، (size to follow).",
+  "source": "Procedural (this library, tools/procedural/contemp_b43.py, bed_arched_headboard)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/furniture/BED/BED-ARH-CRV-160/BED-ARH-CRV-160.blend",
+   "glb": "library/furniture/BED/BED-ARH-CRV-160/BED-ARH-CRV-160.glb",
+   "web_glb": "library/furniture/BED/BED-ARH-CRV-160/BED-ARH-CRV-160_web.glb",
+   "plan_svg": "library/furniture/BED/BED-ARH-CRV-160/BED-ARH-CRV-160_plan.svg",
+   "ifc": "library/furniture/BED/BED-ARH-CRV-160/BED-ARH-CRV-160.ifc",
+   "thumb": "library/furniture/BED/BED-ARH-CRV-160/BED-ARH-CRV-160_thumb.png",
+   "textures": "library/furniture/BED/BED-ARH-CRV-160/textures/"
+  },
+  "web_glb_bytes": 589208,
+  "tris_full": 107888,
+  "tris_web": 100000,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "New contemporary design; reads correctly in the studio thumbnail.",
+  "status": "approved",
+  "finish": {
+   "frame": {
+    "material": "MAT-BCL-SGE-001",
+    "type": "fabric",
+    "name_en": "Boucle upholstery fabric, sage green",
+    "name_ar": "قماش بوكليه، أخضر مريمية",
+    "colour_hex": "#a0aa91",
+    "colour_family": "green",
+    "colour_ar": "أخضر",
+    "colour_source": "from the material"
+   },
+   "wood": {
+    "material": "MAT-WOD-OAK-068",
+    "type": "wood",
+    "name_en": "Oak veneer, natural matt lacquer",
+    "name_ar": "قشرة خشب بلوط بورنيش مطفي طبيعي",
+    "colour_hex": "#b29170",
+    "colour_family": "beige",
+    "colour_ar": "بيج",
+    "colour_source": "from the material"
+   },
+   "bedding": {
+    "material": "MAT-FAB-WHT-066",
+    "type": "fabric",
+    "name_en": "Cotton-linen bedding fabric, off-white",
+    "name_ar": "قماش مفارش قطن وكتان، أبيض مائل للعاجي",
+    "colour_hex": "#e5e2d6",
+    "colour_family": "cream",
+    "colour_ar": "أوف وايت / كريمي",
+    "colour_source": "from the material"
+   },
+   "cushion": {
+    "material": "MAT-FAB-OAT-066",
+    "type": "fabric",
+    "name_en": "Linen-look upholstery fabric, warm oat",
+    "name_ar": "قماش تنجيد بمظهر الكتان، لون الشوفان الدافئ",
+    "colour_hex": "#c4b397",
+    "colour_family": "beige",
+    "colour_ar": "بيج",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "green",
+   "beige",
+   "cream"
+  ],
+  "colour_options": [
+   "green",
+   "beige",
+   "grey",
+   "cream"
+  ],
+  "material_types": [
+   "fabric",
+   "wood"
+  ],
+  "site_styles": {
+   "core": [
+    "organic_modern",
+    "warm_minimalism",
+    "contemporary",
+    "japandi",
+    "quiet_luxury",
+    "modern"
+   ],
+   "works": [
+    "eco",
+    "minimalist",
+    "zen",
+    "ryokan",
+    "modern_luxury",
+    "hotel_luxe",
+    "modern_rustic",
+    "modern_farmhouse"
+   ]
+  }
+ },
+ {
+  "code": "NSW-PIL-CRV-048",
+  "type": "wall_nightstand",
+  "section": "furniture",
+  "form_family": "CRV",
+  "name_en": "Wall-hung pill nightstand, oak",
+  "name_ar": "كومودينو معلق شكل كبسولة، بلوط",
+  "styles": [
+   "warm_contemporary",
+   "modern"
+  ],
+  "rooms": [
+   "master_bedroom"
+  ],
+  "width_m": 0.48,
+  "depth_m": 0.32,
+  "height_m": 0.16,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.5,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "body": [
+    "MAT-WOD-OAK-068",
+    "MAT-WOD-WAL-066",
+    "MAT-PNT-WHT-001",
+    "MAT-PLS-LIM-001"
+   ]
+  },
+  "default_materials": {
+   "body": "MAT-WOD-OAK-068"
+  },
+  "price_tier": "mid",
+  "price_sar": 850,
+  "price_estimated": true,
+  "spec_en": "Wall-hung nightstand: a pill-plan drawer box with a shadow-gap pull, its top at 66 cm, (size to follow).",
+  "spec_ar": "كومودينو معلق: علبة درج شكل كبسولة بمقبض فاصل ضل، سطحها على 66 سم، (size to follow).",
+  "source": "Procedural (this library, tools/procedural/contemp_b43.py, nightstand_wall_pill)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/furniture/NSW/NSW-PIL-CRV-048/NSW-PIL-CRV-048.blend",
+   "glb": "library/furniture/NSW/NSW-PIL-CRV-048/NSW-PIL-CRV-048.glb",
+   "web_glb": "library/furniture/NSW/NSW-PIL-CRV-048/NSW-PIL-CRV-048_web.glb",
+   "plan_svg": "library/furniture/NSW/NSW-PIL-CRV-048/NSW-PIL-CRV-048_plan.svg",
+   "ifc": "library/furniture/NSW/NSW-PIL-CRV-048/NSW-PIL-CRV-048.ifc",
+   "thumb": "library/furniture/NSW/NSW-PIL-CRV-048/NSW-PIL-CRV-048_thumb.png",
+   "textures": "library/furniture/NSW/NSW-PIL-CRV-048/textures/"
+  },
+  "web_glb_bytes": 243760,
+  "tris_full": 852,
+  "tris_web": 852,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "New contemporary design; reads correctly in the studio thumbnail.",
+  "status": "approved",
+  "finish": {
+   "body": {
+    "material": "MAT-WOD-OAK-068",
+    "type": "wood",
+    "name_en": "Oak veneer, natural matt lacquer",
+    "name_ar": "قشرة خشب بلوط بورنيش مطفي طبيعي",
+    "colour_hex": "#b29170",
+    "colour_family": "beige",
+    "colour_ar": "بيج",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "beige"
+  ],
+  "colour_options": [
+   "beige",
+   "brown",
+   "white",
+   "cream"
+  ],
+  "material_types": [
+   "wood"
+  ],
+  "site_styles": {
+   "core": [
+    "warm_minimalism",
+    "contemporary",
+    "modern"
+   ],
+   "works": [
+    "organic_modern",
+    "minimalist",
+    "japandi",
+    "zen",
+    "ryokan",
+    "quiet_luxury",
+    "eco",
+    "modern_rustic",
+    "modern_farmhouse"
+   ]
+  }
+ },
+ {
+  "code": "NSW-PIL-CRV-060",
+  "type": "wall_nightstand",
+  "section": "furniture",
+  "form_family": "CRV",
+  "name_en": "Wide wall-hung pill nightstand, walnut",
+  "name_ar": "كومودينو معلق كبسولة عريض، جوز",
+  "styles": [
+   "warm_contemporary",
+   "modern"
+  ],
+  "rooms": [
+   "master_bedroom"
+  ],
+  "width_m": 0.6,
+  "depth_m": 0.35,
+  "height_m": 0.16,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.5,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "body": [
+    "MAT-WOD-WAL-066",
+    "MAT-WOD-OAK-068"
+   ]
+  },
+  "default_materials": {
+   "body": "MAT-WOD-WAL-066"
+  },
+  "price_tier": "mid",
+  "price_sar": 980,
+  "price_estimated": true,
+  "spec_en": "Wall-hung nightstand 60 cm: the pill drawer in walnut, (size to follow).",
+  "spec_ar": "كومودينو معلق 60 سم: نفس الدرج الكبسولة جوز، (size to follow).",
+  "source": "Procedural (this library, tools/procedural/contemp_b43.py, nightstand_wall_pill)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/furniture/NSW/NSW-PIL-CRV-060/NSW-PIL-CRV-060.blend",
+   "glb": "library/furniture/NSW/NSW-PIL-CRV-060/NSW-PIL-CRV-060.glb",
+   "web_glb": "library/furniture/NSW/NSW-PIL-CRV-060/NSW-PIL-CRV-060_web.glb",
+   "plan_svg": "library/furniture/NSW/NSW-PIL-CRV-060/NSW-PIL-CRV-060_plan.svg",
+   "ifc": "library/furniture/NSW/NSW-PIL-CRV-060/NSW-PIL-CRV-060.ifc",
+   "thumb": "library/furniture/NSW/NSW-PIL-CRV-060/NSW-PIL-CRV-060_thumb.png",
+   "textures": "library/furniture/NSW/NSW-PIL-CRV-060/textures/"
+  },
+  "web_glb_bytes": 326120,
+  "tris_full": 852,
+  "tris_web": 852,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "New contemporary design; reads correctly in the studio thumbnail.",
+  "status": "approved",
+  "finish": {
+   "body": {
+    "material": "MAT-WOD-WAL-066",
+    "type": "wood",
+    "name_en": "Walnut, satin lacquer",
+    "name_ar": "خشب الجوز بورنيش ساتان",
+    "colour_hex": "#593413",
+    "colour_family": "brown",
+    "colour_ar": "بني",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "brown"
+  ],
+  "colour_options": [
+   "brown",
+   "beige"
+  ],
+  "material_types": [
+   "wood"
+  ],
+  "site_styles": {
+   "core": [
+    "warm_minimalism",
+    "contemporary",
+    "modern"
+   ],
+   "works": [
+    "quiet_luxury",
+    "hotel_luxe",
+    "organic_modern",
+    "japandi",
+    "dark_academia",
+    "hijazi_modern",
+    "mediterranean",
+    "mid_century",
+    "arab_contemporary"
+   ]
+  }
+ },
+ {
+  "code": "WRD-RED-CRV-150",
+  "type": "wardrobe",
+  "section": "furniture",
+  "form_family": "CRV",
+  "name_en": "Reeded three-door wardrobe, oak",
+  "name_ar": "دولاب 3 أبواب مضلع رفيع، بلوط",
+  "styles": [
+   "warm_contemporary",
+   "modern"
+  ],
+  "rooms": [
+   "master_bedroom"
+  ],
+  "width_m": 1.5,
+  "depth_m": 0.622,
+  "height_m": 2.3,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.9,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "body": [
+    "MAT-WOD-OAK-068",
+    "MAT-WOD-WAL-066",
+    "MAT-PNT-WHT-001"
+   ],
+   "door": [
+    "MAT-WOD-OAK-068",
+    "MAT-WOD-WAL-066",
+    "MAT-PNT-WHT-001"
+   ],
+   "handle": [
+    "MAT-MET-BRS-007",
+    "MAT-WOD-OAK-068",
+    "MAT-MET-MBK-001"
+   ],
+   "base": [
+    "MAT-PNT-BLK-001",
+    "MAT-WOD-OAK-068"
+   ]
+  },
+  "default_materials": {
+   "body": "MAT-WOD-OAK-068",
+   "door": "MAT-WOD-OAK-068",
+   "handle": "MAT-MET-BRS-007",
+   "base": "MAT-PNT-BLK-001"
+  },
+  "price_tier": "luxury",
+  "price_sar": 9800,
+  "price_estimated": true,
+  "spec_en": "Wardrobe: three tall doors cut with fine vertical reeds, a plain top band, slim pulls in the door seams and a recessed plinth, (size to follow).",
+  "spec_ar": "دولاب: 3 أبواب طويلة مضلعة طولي رفيع، شريط فوق سادة، مقابض رفيعة عند فواصل الأبواب وقاعدة داخلة، (size to follow).",
+  "source": "Procedural (this library, tools/procedural/contemp_b43.py, wardrobe_reeded)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/furniture/WRD/WRD-RED-CRV-150/WRD-RED-CRV-150.blend",
+   "glb": "library/furniture/WRD/WRD-RED-CRV-150/WRD-RED-CRV-150.glb",
+   "web_glb": "library/furniture/WRD/WRD-RED-CRV-150/WRD-RED-CRV-150_web.glb",
+   "plan_svg": "library/furniture/WRD/WRD-RED-CRV-150/WRD-RED-CRV-150_plan.svg",
+   "ifc": "library/furniture/WRD/WRD-RED-CRV-150/WRD-RED-CRV-150.ifc",
+   "thumb": "library/furniture/WRD/WRD-RED-CRV-150/WRD-RED-CRV-150_thumb.png",
+   "textures": "library/furniture/WRD/WRD-RED-CRV-150/textures/"
+  },
+  "web_glb_bytes": 665112,
+  "tris_full": 1248,
+  "tris_web": 1248,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "New contemporary design; reads correctly in the studio thumbnail.",
+  "status": "approved",
+  "finish": {
+   "body": {
+    "material": "MAT-WOD-OAK-068",
+    "type": "wood",
+    "name_en": "Oak veneer, natural matt lacquer",
+    "name_ar": "قشرة خشب بلوط بورنيش مطفي طبيعي",
+    "colour_hex": "#b29170",
+    "colour_family": "beige",
+    "colour_ar": "بيج",
+    "colour_source": "from the material"
+   },
+   "door": {
+    "material": "MAT-WOD-OAK-068",
+    "type": "wood",
+    "name_en": "Oak veneer, natural matt lacquer",
+    "name_ar": "قشرة خشب بلوط بورنيش مطفي طبيعي",
+    "colour_hex": "#b29170",
+    "colour_family": "beige",
+    "colour_ar": "بيج",
+    "colour_source": "from the material"
+   },
+   "handle": {
+    "material": "MAT-MET-BRS-007",
+    "type": "metal",
+    "name_en": "Aged brass, satin finish",
+    "name_ar": "نحاس أصفر معتّق بلمسة ساتان",
+    "colour_hex": "#b99258",
+    "colour_family": "gold",
+    "colour_ar": "دهبي / نحاسي",
+    "colour_source": "from the material"
+   },
+   "base": {
+    "material": "MAT-PNT-BLK-001",
+    "type": "metal",
+    "name_en": "Black matt powder coat",
+    "name_ar": "طلاء بودرة أسود مطفي",
+    "colour_hex": "#1e1e20",
+    "colour_family": "black",
+    "colour_ar": "أسود",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "beige",
+   "gold",
+   "black"
+  ],
+  "colour_options": [
+   "beige",
+   "brown",
+   "white",
+   "gold",
+   "black"
+  ],
+  "material_types": [
+   "wood",
+   "metal"
+  ],
+  "site_styles": {
+   "core": [
+    "contemporary",
+    "minimalist"
+   ],
+   "works": [
+    "organic_modern",
+    "hotel_luxe",
+    "japandi",
+    "modern_luxury",
+    "ryokan",
+    "de_stijl",
+    "eco",
+    "art_deco",
+    "korean_hanok",
+    "gulf_modern",
+    "indian_mughal",
+    "modern_farmhouse",
+    "modern_rustic"
+   ]
+  }
+ },
+ {
+  "code": "WRD-RED-CRV-200",
+  "type": "wardrobe",
+  "section": "furniture",
+  "form_family": "CRV",
+  "name_en": "Reeded four-door wardrobe, white",
+  "name_ar": "دولاب 4 أبواب مضلع، أبيض",
+  "styles": [
+   "warm_contemporary",
+   "modern"
+  ],
+  "rooms": [
+   "master_bedroom",
+   "children_bedroom"
+  ],
+  "width_m": 2.0,
+  "depth_m": 0.622,
+  "height_m": 2.3,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.9,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "body": [
+    "MAT-PNT-WHT-001",
+    "MAT-WOD-OAK-068"
+   ],
+   "door": [
+    "MAT-PNT-WHT-001",
+    "MAT-WOD-OAK-068"
+   ],
+   "handle": [
+    "MAT-WOD-OAK-068",
+    "MAT-MET-BRS-007"
+   ],
+   "base": [
+    "MAT-WOD-OAK-068",
+    "MAT-PNT-BLK-001"
+   ]
+  },
+  "default_materials": {
+   "body": "MAT-PNT-WHT-001",
+   "door": "MAT-PNT-WHT-001",
+   "handle": "MAT-WOD-OAK-068",
+   "base": "MAT-WOD-OAK-068"
+  },
+  "price_tier": "luxury",
+  "price_sar": 12400,
+  "price_estimated": true,
+  "spec_en": "Wardrobe 200 cm: the reeded design with four doors in white lacquer and oak pulls, (size to follow).",
+  "spec_ar": "دولاب 200 سم: نفس التصميم المضلع بـ4 أبواب لاكيه أبيض ومقابض بلوط، (size to follow).",
+  "source": "Procedural (this library, tools/procedural/contemp_b43.py, wardrobe_reeded)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/furniture/WRD/WRD-RED-CRV-200/WRD-RED-CRV-200.blend",
+   "glb": "library/furniture/WRD/WRD-RED-CRV-200/WRD-RED-CRV-200.glb",
+   "web_glb": "library/furniture/WRD/WRD-RED-CRV-200/WRD-RED-CRV-200_web.glb",
+   "plan_svg": "library/furniture/WRD/WRD-RED-CRV-200/WRD-RED-CRV-200_plan.svg",
+   "ifc": "library/furniture/WRD/WRD-RED-CRV-200/WRD-RED-CRV-200.ifc",
+   "thumb": "library/furniture/WRD/WRD-RED-CRV-200/WRD-RED-CRV-200_thumb.png",
+   "textures": "library/furniture/WRD/WRD-RED-CRV-200/textures/"
+  },
+  "web_glb_bytes": 546112,
+  "tris_full": 1624,
+  "tris_web": 1624,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "New contemporary design; reads correctly in the studio thumbnail.",
+  "status": "approved",
+  "finish": {
+   "body": {
+    "material": "MAT-PNT-WHT-001",
+    "type": "paint",
+    "name_en": "White satin lacquer",
+    "name_ar": "طلاء لاكيه أبيض نصف لامع",
+    "colour_hex": "#ece9e2",
+    "colour_family": "white",
+    "colour_ar": "أبيض",
+    "colour_source": "from the material"
+   },
+   "door": {
+    "material": "MAT-PNT-WHT-001",
+    "type": "paint",
+    "name_en": "White satin lacquer",
+    "name_ar": "طلاء لاكيه أبيض نصف لامع",
+    "colour_hex": "#ece9e2",
+    "colour_family": "white",
+    "colour_ar": "أبيض",
+    "colour_source": "from the material"
+   },
+   "handle": {
+    "material": "MAT-WOD-OAK-068",
+    "type": "wood",
+    "name_en": "Oak veneer, natural matt lacquer",
+    "name_ar": "قشرة خشب بلوط بورنيش مطفي طبيعي",
+    "colour_hex": "#b29170",
+    "colour_family": "beige",
+    "colour_ar": "بيج",
+    "colour_source": "from the material"
+   },
+   "base": {
+    "material": "MAT-WOD-OAK-068",
+    "type": "wood",
+    "name_en": "Oak veneer, natural matt lacquer",
+    "name_ar": "قشرة خشب بلوط بورنيش مطفي طبيعي",
+    "colour_hex": "#b29170",
+    "colour_family": "beige",
+    "colour_ar": "بيج",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "white",
+   "beige"
+  ],
+  "colour_options": [
+   "white",
+   "beige",
+   "gold",
+   "black"
+  ],
+  "material_types": [
+   "paint",
+   "wood"
+  ],
+  "site_styles": {
+   "core": [
+    "contemporary",
+    "warm_minimalism",
+    "modern",
+    "modern_farmhouse",
+    "scandinavian",
+    "santorini"
+   ],
+   "works": [
+    "organic_modern",
+    "minimalist",
+    "japandi",
+    "zen",
+    "ryokan",
+    "eco",
+    "quiet_luxury",
+    "modern_rustic",
+    "riviera",
+    "hygge",
+    "korean_hanok",
+    "chinoiserie",
+    "hamptons",
+    "coastal"
+   ]
+  }
+ },
+ {
+  "code": "OST-RND-CRV-160",
+  "type": "storage_unit",
+  "section": "furniture",
+  "form_family": "CRV",
+  "name_en": "Rounded-end office storage with niches, oak",
+  "name_ar": "وحدة تخزين مكتب بأطراف مدورة ونيشات، بلوط",
+  "styles": [
+   "warm_contemporary",
+   "modern"
+  ],
+  "rooms": [
+   "home_office",
+   "living"
+  ],
+  "width_m": 1.6,
+  "depth_m": 0.44,
+  "height_m": 0.75,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.7,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "body": [
+    "MAT-WOD-OAK-068",
+    "MAT-WOD-WAL-066",
+    "MAT-PNT-WHT-001"
+   ],
+   "door": [
+    "MAT-WOD-OAK-068",
+    "MAT-WOD-WAL-066",
+    "MAT-PLS-LIM-001"
+   ],
+   "base": [
+    "MAT-PNT-BLK-001",
+    "MAT-WOD-OAK-068"
+   ]
+  },
+  "default_materials": {
+   "body": "MAT-WOD-OAK-068",
+   "door": "MAT-WOD-OAK-068",
+   "base": "MAT-PNT-BLK-001"
+  },
+  "price_tier": "premium",
+  "price_sar": 4700,
+  "price_estimated": true,
+  "spec_en": "Office storage: a low rounded-end case with two doors in the middle and an open rounded niche at each end, on a recessed plinth, (size to follow).",
+  "spec_ar": "وحدة تخزين مكتب: علبة واطية بأطراف مدورة ببابين في النص ونيشة مفتوحة مدورة عند كل طرف، على قاعدة داخلة، (size to follow).",
+  "source": "Procedural (this library, tools/procedural/contemp_b43.py, office_storage_rounded)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/furniture/OST/OST-RND-CRV-160/OST-RND-CRV-160.blend",
+   "glb": "library/furniture/OST/OST-RND-CRV-160/OST-RND-CRV-160.glb",
+   "web_glb": "library/furniture/OST/OST-RND-CRV-160/OST-RND-CRV-160_web.glb",
+   "plan_svg": "library/furniture/OST/OST-RND-CRV-160/OST-RND-CRV-160_plan.svg",
+   "ifc": "library/furniture/OST/OST-RND-CRV-160/OST-RND-CRV-160.ifc",
+   "thumb": "library/furniture/OST/OST-RND-CRV-160/OST-RND-CRV-160_thumb.png",
+   "textures": "library/furniture/OST/OST-RND-CRV-160/textures/"
+  },
+  "web_glb_bytes": 466732,
+  "tris_full": 1592,
+  "tris_web": 1592,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "New contemporary design; reads correctly in the studio thumbnail.",
+  "status": "approved",
+  "finish": {
+   "body": {
+    "material": "MAT-WOD-OAK-068",
+    "type": "wood",
+    "name_en": "Oak veneer, natural matt lacquer",
+    "name_ar": "قشرة خشب بلوط بورنيش مطفي طبيعي",
+    "colour_hex": "#b29170",
+    "colour_family": "beige",
+    "colour_ar": "بيج",
+    "colour_source": "from the material"
+   },
+   "door": {
+    "material": "MAT-WOD-OAK-068",
+    "type": "wood",
+    "name_en": "Oak veneer, natural matt lacquer",
+    "name_ar": "قشرة خشب بلوط بورنيش مطفي طبيعي",
+    "colour_hex": "#b29170",
+    "colour_family": "beige",
+    "colour_ar": "بيج",
+    "colour_source": "from the material"
+   },
+   "base": {
+    "material": "MAT-PNT-BLK-001",
+    "type": "metal",
+    "name_en": "Black matt powder coat",
+    "name_ar": "طلاء بودرة أسود مطفي",
+    "colour_hex": "#1e1e20",
+    "colour_family": "black",
+    "colour_ar": "أسود",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "beige",
+   "black"
+  ],
+  "colour_options": [
+   "beige",
+   "brown",
+   "white",
+   "cream",
+   "black"
+  ],
+  "material_types": [
+   "wood",
+   "metal"
+  ],
+  "site_styles": {
+   "core": [
+    "japandi",
+    "contemporary",
+    "zen",
+    "ryokan",
+    "modern",
+    "korean_hanok"
+   ],
+   "works": [
+    "organic_modern",
+    "minimalist",
+    "eco",
+    "quiet_luxury",
+    "de_stijl",
+    "modern_farmhouse",
+    "modern_rustic"
+   ]
+  }
+ },
+ {
+  "code": "OST-RND-CRV-200",
+  "type": "storage_unit",
+  "section": "furniture",
+  "form_family": "CRV",
+  "name_en": "Long rounded office storage, walnut",
+  "name_ar": "وحدة تخزين مكتب طويلة مدورة، جوز",
+  "styles": [
+   "warm_contemporary",
+   "modern"
+  ],
+  "rooms": [
+   "home_office",
+   "living",
+   "dining"
+  ],
+  "width_m": 2.0,
+  "depth_m": 0.44,
+  "height_m": 0.75,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.7,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "body": [
+    "MAT-WOD-WAL-066",
+    "MAT-WOD-OAK-068"
+   ],
+   "door": [
+    "MAT-WOD-WAL-066",
+    "MAT-WOD-OAK-068"
+   ],
+   "base": [
+    "MAT-PNT-BLK-001"
+   ]
+  },
+  "default_materials": {
+   "body": "MAT-WOD-WAL-066",
+   "door": "MAT-WOD-WAL-066",
+   "base": "MAT-PNT-BLK-001"
+  },
+  "price_tier": "premium",
+  "price_sar": 5600,
+  "price_estimated": true,
+  "spec_en": "Office storage 200 cm: the rounded-end design in walnut, (size to follow).",
+  "spec_ar": "وحدة تخزين مكتب 200 سم: نفس التصميم بالأطراف المدورة جوز، (size to follow).",
+  "source": "Procedural (this library, tools/procedural/contemp_b43.py, office_storage_rounded)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/furniture/OST/OST-RND-CRV-200/OST-RND-CRV-200.blend",
+   "glb": "library/furniture/OST/OST-RND-CRV-200/OST-RND-CRV-200.glb",
+   "web_glb": "library/furniture/OST/OST-RND-CRV-200/OST-RND-CRV-200_web.glb",
+   "plan_svg": "library/furniture/OST/OST-RND-CRV-200/OST-RND-CRV-200_plan.svg",
+   "ifc": "library/furniture/OST/OST-RND-CRV-200/OST-RND-CRV-200.ifc",
+   "thumb": "library/furniture/OST/OST-RND-CRV-200/OST-RND-CRV-200_thumb.png",
+   "textures": "library/furniture/OST/OST-RND-CRV-200/textures/"
+  },
+  "web_glb_bytes": 549076,
+  "tris_full": 1592,
+  "tris_web": 1592,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "New contemporary design; reads correctly in the studio thumbnail.",
+  "status": "approved",
+  "finish": {
+   "body": {
+    "material": "MAT-WOD-WAL-066",
+    "type": "wood",
+    "name_en": "Walnut, satin lacquer",
+    "name_ar": "خشب الجوز بورنيش ساتان",
+    "colour_hex": "#593413",
+    "colour_family": "brown",
+    "colour_ar": "بني",
+    "colour_source": "from the material"
+   },
+   "door": {
+    "material": "MAT-WOD-WAL-066",
+    "type": "wood",
+    "name_en": "Walnut, satin lacquer",
+    "name_ar": "خشب الجوز بورنيش ساتان",
+    "colour_hex": "#593413",
+    "colour_family": "brown",
+    "colour_ar": "بني",
+    "colour_source": "from the material"
+   },
+   "base": {
+    "material": "MAT-PNT-BLK-001",
+    "type": "metal",
+    "name_en": "Black matt powder coat",
+    "name_ar": "طلاء بودرة أسود مطفي",
+    "colour_hex": "#1e1e20",
+    "colour_family": "black",
+    "colour_ar": "أسود",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "brown",
+   "black"
+  ],
+  "colour_options": [
+   "brown",
+   "beige",
+   "black"
+  ],
+  "material_types": [
+   "wood",
+   "metal"
+  ],
+  "site_styles": {
+   "core": [
+    "contemporary",
+    "modern"
+   ],
+   "works": [
+    "quiet_luxury",
+    "hotel_luxe",
+    "de_stijl",
+    "dark_academia",
+    "organic_modern",
+    "japandi",
+    "hijazi_modern",
+    "mid_century",
+    "art_nouveau",
+    "arab_contemporary",
+    "gulf_modern",
+    "mediterranean"
+   ]
+  }
+ },
+ {
+  "code": "FLP-COL-CRV-150",
+  "type": "floor_lamp",
+  "section": "lighting",
+  "form_family": "CRV",
+  "name_en": "Linen column floor lamp, oak foot",
+  "name_ar": "أباجورة أرضي عمود كتان، قاعدة بلوط",
+  "styles": [
+   "warm_contemporary",
+   "modern"
+  ],
+  "rooms": [
+   "living",
+   "master_bedroom",
+   "majlis",
+   "home_office"
+  ],
+  "width_m": 0.36,
+  "depth_m": 0.36,
+  "height_m": 1.5,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.3,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "shade": [
+    "MAT-FAB-LIN-066",
+    "MAT-PAP-RIC-001",
+    "MAT-FAB-OAT-066"
+   ],
+   "wood": [
+    "MAT-WOD-OAK-068",
+    "MAT-WOD-WAL-066",
+    "MAT-PNT-BLK-001"
+   ]
+  },
+  "default_materials": {
+   "shade": "MAT-FAB-LIN-066",
+   "wood": "MAT-WOD-OAK-068"
+  },
+  "price_tier": "mid",
+  "price_sar": 1450,
+  "price_estimated": true,
+  "spec_en": "Floor lamp: a tall linen column shade from 25 cm to the top on a round oak foot; the whole column glows, (size to follow).",
+  "spec_ar": "أباجورة أرضي: شيد كتان عمود طويل من 25 سم لفوق على قاعدة بلوط مدورة؛ العمود كله بينور، (size to follow).",
+  "source": "Procedural (this library, tools/procedural/contemp_b43.py, floor_lamp_column)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/lighting/FLP/FLP-COL-CRV-150/FLP-COL-CRV-150.blend",
+   "glb": "library/lighting/FLP/FLP-COL-CRV-150/FLP-COL-CRV-150.glb",
+   "web_glb": "library/lighting/FLP/FLP-COL-CRV-150/FLP-COL-CRV-150_web.glb",
+   "plan_svg": "library/lighting/FLP/FLP-COL-CRV-150/FLP-COL-CRV-150_plan.svg",
+   "ifc": "library/lighting/FLP/FLP-COL-CRV-150/FLP-COL-CRV-150.ifc",
+   "thumb": "library/lighting/FLP/FLP-COL-CRV-150/FLP-COL-CRV-150_thumb.png",
+   "textures": "library/lighting/FLP/FLP-COL-CRV-150/textures/"
+  },
+  "web_glb_bytes": 902216,
+  "tris_full": 1432,
+  "tris_web": 1432,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "New contemporary design; reads correctly in the studio thumbnail.",
+  "status": "approved",
+  "finish": {
+   "shade": {
+    "material": "MAT-FAB-LIN-066",
+    "type": "fabric",
+    "name_en": "Linen-look woven upholstery, natural beige",
+    "name_ar": "قماش تنجيد منسوج بمظهر الكتان، بيج طبيعي",
+    "colour_hex": "#848274",
+    "colour_family": "beige",
+    "colour_ar": "بيج",
+    "colour_source": "from the material"
+   },
+   "wood": {
+    "material": "MAT-WOD-OAK-068",
+    "type": "wood",
+    "name_en": "Oak veneer, natural matt lacquer",
+    "name_ar": "قشرة خشب بلوط بورنيش مطفي طبيعي",
+    "colour_hex": "#b29170",
+    "colour_family": "beige",
+    "colour_ar": "بيج",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "beige"
+  ],
+  "colour_options": [
+   "beige",
+   "white",
+   "brown",
+   "black"
+  ],
+  "material_types": [
+   "fabric",
+   "wood"
+  ],
+  "site_styles": {
+   "core": [
+    "warm_minimalism",
+    "minimalist",
+    "japandi",
+    "ryokan",
+    "contemporary",
+    "modern_farmhouse",
+    "modern"
+   ],
+   "works": [
+    "organic_modern",
+    "wabi_sabi",
+    "zen",
+    "eco",
+    "modern_rustic",
+    "quiet_luxury",
+    "korean_hanok"
+   ]
+  }
+ },
+ {
+  "code": "FLP-COL-CRV-120",
+  "type": "floor_lamp",
+  "section": "lighting",
+  "form_family": "CRV",
+  "name_en": "Short paper column floor lamp",
+  "name_ar": "أباجورة أرضي عمود ورق قصيرة",
+  "styles": [
+   "warm_contemporary",
+   "modern"
+  ],
+  "rooms": [
+   "master_bedroom",
+   "living",
+   "majlis",
+   "home_office"
+  ],
+  "width_m": 0.32,
+  "depth_m": 0.32,
+  "height_m": 1.2,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.3,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "shade": [
+    "MAT-PAP-RIC-001",
+    "MAT-FAB-LIN-066"
+   ],
+   "wood": [
+    "MAT-PNT-BLK-001",
+    "MAT-WOD-OAK-068"
+   ]
+  },
+  "default_materials": {
+   "shade": "MAT-PAP-RIC-001",
+   "wood": "MAT-PNT-BLK-001"
+  },
+  "price_tier": "mid",
+  "price_sar": 1150,
+  "price_estimated": true,
+  "spec_en": "Floor lamp 120 cm: the column lamp with a rice-paper shade on a black foot, (size to follow).",
+  "spec_ar": "أباجورة أرضي 120 سم: نفس العمود بشيد ورق أرز على قاعدة سودا، (size to follow).",
+  "source": "Procedural (this library, tools/procedural/contemp_b43.py, floor_lamp_column)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/lighting/FLP/FLP-COL-CRV-120/FLP-COL-CRV-120.blend",
+   "glb": "library/lighting/FLP/FLP-COL-CRV-120/FLP-COL-CRV-120.glb",
+   "web_glb": "library/lighting/FLP/FLP-COL-CRV-120/FLP-COL-CRV-120_web.glb",
+   "plan_svg": "library/lighting/FLP/FLP-COL-CRV-120/FLP-COL-CRV-120_plan.svg",
+   "ifc": "library/lighting/FLP/FLP-COL-CRV-120/FLP-COL-CRV-120.ifc",
+   "thumb": "library/lighting/FLP/FLP-COL-CRV-120/FLP-COL-CRV-120_thumb.png",
+   "textures": "library/lighting/FLP/FLP-COL-CRV-120/textures/"
+  },
+  "web_glb_bytes": 549324,
+  "tris_full": 1432,
+  "tris_web": 1432,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "New contemporary design; reads correctly in the studio thumbnail.",
+  "status": "approved",
+  "finish": {
+   "shade": {
+    "material": "MAT-PAP-RIC-001",
+    "type": "paper",
+    "name_en": "Rice paper lamp shade, warm white",
+    "name_ar": "ورق أرز لغطاء الإضاءة، أبيض دافئ",
+    "colour_hex": "#ece6d8",
+    "colour_family": "white",
+    "colour_ar": "أبيض",
+    "colour_source": "from the material"
+   },
+   "wood": {
+    "material": "MAT-PNT-BLK-001",
+    "type": "metal",
+    "name_en": "Black matt powder coat",
+    "name_ar": "طلاء بودرة أسود مطفي",
+    "colour_hex": "#1e1e20",
+    "colour_family": "black",
+    "colour_ar": "أسود",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "white",
+   "black"
+  ],
+  "colour_options": [
+   "white",
+   "beige",
+   "black"
+  ],
+  "material_types": [
+   "paper",
+   "metal"
+  ],
+  "site_styles": {
+   "core": [
+    "ryokan",
+    "zen",
+    "contemporary",
+    "modern",
+    "korean_hanok"
+   ],
+   "works": [
+    "futuristic",
+    "de_stijl",
+    "organic_modern",
+    "postmodern"
+   ]
+  }
+ },
+ {
+  "code": "PND-GCS-CRV-050",
+  "type": "pendant",
+  "section": "lighting",
+  "form_family": "CRV",
+  "name_en": "Opal globe cascade pendant, brass",
+  "name_ar": "نجفة كور أوبال متدرجة، نحاسي",
+  "styles": [
+   "warm_contemporary",
+   "modern"
+  ],
+  "rooms": [
+   "entrance",
+   "dining",
+   "living",
+   "majlis",
+   "master_bedroom",
+   "home_office"
+  ],
+  "width_m": 0.491,
+  "depth_m": 0.455,
+  "height_m": 1.6,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.4,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "glass": [
+    "MAT-GLS-OPL-001"
+   ],
+   "metal": [
+    "MAT-MET-BRS-007",
+    "MAT-MET-MBK-001"
+   ]
+  },
+  "default_materials": {
+   "glass": "MAT-GLS-OPL-001",
+   "metal": "MAT-MET-BRS-007"
+  },
+  "price_tier": "premium",
+  "price_sar": 4200,
+  "price_estimated": true,
+  "spec_en": "Pendant cluster: five opal glass globes of mixed sizes hung at stepped drops from one round brushed-brass canopy, for stairwells and double-height spaces, (size to follow).",
+  "spec_ar": "نجفة عنقودية: 5 كور زجاج أوبال بأحجام مختلفة متعلقة على ارتفاعات متدرجة من سقفية نحاس مطفي مدورة واحدة، للسلالم والأسقف العالية، (size to follow).",
+  "source": "Procedural (this library, tools/procedural/contemp_b43.py, pendant_globe_cascade)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/lighting/PND/PND-GCS-CRV-050/PND-GCS-CRV-050.blend",
+   "glb": "library/lighting/PND/PND-GCS-CRV-050/PND-GCS-CRV-050.glb",
+   "web_glb": "library/lighting/PND/PND-GCS-CRV-050/PND-GCS-CRV-050_web.glb",
+   "plan_svg": "library/lighting/PND/PND-GCS-CRV-050/PND-GCS-CRV-050_plan.svg",
+   "ifc": "library/lighting/PND/PND-GCS-CRV-050/PND-GCS-CRV-050.ifc",
+   "thumb": "library/lighting/PND/PND-GCS-CRV-050/PND-GCS-CRV-050_thumb.png",
+   "textures": "library/lighting/PND/PND-GCS-CRV-050/textures/"
+  },
+  "web_glb_bytes": 605600,
+  "tris_full": 12888,
+  "tris_web": 12888,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "New contemporary design; reads correctly in the studio thumbnail.",
+  "status": "approved",
+  "finish": {
+   "glass": {
+    "material": "MAT-GLS-OPL-001",
+    "type": "glass",
+    "name_en": "Opal (frosted white) glass",
+    "name_ar": "زجاج أوبال أبيض مصنفر",
+    "colour_hex": "#ebeae5",
+    "colour_family": "white",
+    "colour_ar": "أبيض",
+    "colour_source": "from the material"
+   },
+   "metal": {
+    "material": "MAT-MET-BRS-007",
+    "type": "metal",
+    "name_en": "Aged brass, satin finish",
+    "name_ar": "نحاس أصفر معتّق بلمسة ساتان",
+    "colour_hex": "#b99258",
+    "colour_family": "gold",
+    "colour_ar": "دهبي / نحاسي",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "white",
+   "gold"
+  ],
+  "colour_options": [
+   "white",
+   "gold",
+   "black"
+  ],
+  "material_types": [
+   "glass",
+   "metal"
+  ],
+  "site_styles": {
+   "core": [
+    "hotel_luxe",
+    "modern_luxury",
+    "futuristic",
+    "contemporary",
+    "warm_minimalism"
+   ],
+   "works": [
+    "art_deco",
+    "omani",
+    "gulf_modern",
+    "organic_modern"
+   ]
+  }
+ },
+ {
+  "code": "PND-GCS-CRV-035",
+  "type": "pendant",
+  "section": "lighting",
+  "form_family": "CRV",
+  "name_en": "Three-globe cascade pendant, black",
+  "name_ar": "نجفة 3 كور أوبال متدرجة، أسود",
+  "styles": [
+   "warm_contemporary",
+   "modern"
+  ],
+  "rooms": [
+   "master_bedroom",
+   "living",
+   "majlis",
+   "dining",
+   "entrance",
+   "home_office"
+  ],
+  "width_m": 0.378,
+  "depth_m": 0.382,
+  "height_m": 1.2,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.3,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "glass": [
+    "MAT-GLS-OPL-001"
+   ],
+   "metal": [
+    "MAT-MET-MBK-001",
+    "MAT-MET-BRS-007"
+   ]
+  },
+  "default_materials": {
+   "glass": "MAT-GLS-OPL-001",
+   "metal": "MAT-MET-MBK-001"
+  },
+  "price_tier": "mid",
+  "price_sar": 2400,
+  "price_estimated": true,
+  "spec_en": "Pendant cluster: three opal globes at stepped drops from a matt black canopy, over a nightstand or side table, (size to follow).",
+  "spec_ar": "نجفة عنقودية: 3 كور أوبال على ارتفاعات متدرجة من سقفية سودا مطفي، فوق كومودينو أو ترابيزة جنب، (size to follow).",
+  "source": "Procedural (this library, tools/procedural/contemp_b43.py, pendant_globe_cascade)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/lighting/PND/PND-GCS-CRV-035/PND-GCS-CRV-035.blend",
+   "glb": "library/lighting/PND/PND-GCS-CRV-035/PND-GCS-CRV-035.glb",
+   "web_glb": "library/lighting/PND/PND-GCS-CRV-035/PND-GCS-CRV-035_web.glb",
+   "plan_svg": "library/lighting/PND/PND-GCS-CRV-035/PND-GCS-CRV-035_plan.svg",
+   "ifc": "library/lighting/PND/PND-GCS-CRV-035/PND-GCS-CRV-035.ifc",
+   "thumb": "library/lighting/PND/PND-GCS-CRV-035/PND-GCS-CRV-035_thumb.png",
+   "textures": "library/lighting/PND/PND-GCS-CRV-035/textures/"
+  },
+  "web_glb_bytes": 507724,
+  "tris_full": 7848,
+  "tris_web": 7848,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "New contemporary design; reads correctly in the studio thumbnail.",
+  "status": "approved",
+  "finish": {
+   "glass": {
+    "material": "MAT-GLS-OPL-001",
+    "type": "glass",
+    "name_en": "Opal (frosted white) glass",
+    "name_ar": "زجاج أوبال أبيض مصنفر",
+    "colour_hex": "#ebeae5",
+    "colour_family": "white",
+    "colour_ar": "أبيض",
+    "colour_source": "from the material"
+   },
+   "metal": {
+    "material": "MAT-MET-MBK-001",
+    "type": "metal",
+    "name_en": "Matte black (fittings finish)",
+    "name_ar": "أسود مطفي (تشطيب الخلاطات والإكسسوارات)",
+    "colour_hex": "#1d1d1d",
+    "colour_family": "black",
+    "colour_ar": "أسود",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "white",
+   "black"
+  ],
+  "colour_options": [
+   "white",
+   "black",
+   "gold"
+  ],
+  "material_types": [
+   "glass",
+   "metal"
+  ],
+  "site_styles": {
+   "core": [
+    "futuristic",
+    "contemporary",
+    "modern"
+   ],
+   "works": [
+    "organic_modern",
+    "hotel_luxe"
+   ]
+  }
+ },
+ {
+  "code": "WSC-PLS-CRV-031",
+  "type": "wall_sconce",
+  "section": "lighting",
+  "form_family": "CRV",
+  "name_en": "Plaster half-bowl wall up-light",
+  "name_ar": "أبليك حيطة نص طبق جبس لفوق",
+  "styles": [
+   "warm_contemporary",
+   "modern"
+  ],
+  "rooms": [
+   "living",
+   "master_bedroom",
+   "entrance",
+   "majlis",
+   "dining",
+   "home_office"
+  ],
+  "width_m": 0.3,
+  "depth_m": 0.17,
+  "height_m": 0.18,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.2,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "plaster": [
+    "MAT-PLS-LIM-001",
+    "MAT-PNT-WHT-001",
+    "MAT-PNT-TER-001"
+   ],
+   "metal": [
+    "MAT-MET-BRS-007",
+    "MAT-MET-MBK-001"
+   ]
+  },
+  "default_materials": {
+   "plaster": "MAT-PLS-LIM-001",
+   "metal": "MAT-MET-BRS-007"
+  },
+  "price_tier": "budget",
+  "price_sar": 680,
+  "price_estimated": true,
+  "spec_en": "Wall up-light: a half-round limewash plaster bowl open at the top on a small back plate, fixed at 1.8 m, (size to follow).",
+  "spec_ar": "أبليك حيطة: طبق جبس جيري نص دايرة مفتوح لفوق على قرص ضهر صغير، بيتركب على 1.8 م، (size to follow).",
+  "source": "Procedural (this library, tools/procedural/contemp_b43.py, sconce_plaster_shell)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/lighting/WSC/WSC-PLS-CRV-031/WSC-PLS-CRV-031.blend",
+   "glb": "library/lighting/WSC/WSC-PLS-CRV-031/WSC-PLS-CRV-031.glb",
+   "web_glb": "library/lighting/WSC/WSC-PLS-CRV-031/WSC-PLS-CRV-031_web.glb",
+   "plan_svg": "library/lighting/WSC/WSC-PLS-CRV-031/WSC-PLS-CRV-031_plan.svg",
+   "ifc": "library/lighting/WSC/WSC-PLS-CRV-031/WSC-PLS-CRV-031.ifc",
+   "thumb": "library/lighting/WSC/WSC-PLS-CRV-031/WSC-PLS-CRV-031_thumb.png",
+   "textures": "library/lighting/WSC/WSC-PLS-CRV-031/textures/"
+  },
+  "web_glb_bytes": 580352,
+  "tris_full": 908,
+  "tris_web": 908,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Reads as a curved plaster panel; the light source and wall fixing are not visible, so it does not read as a wall light.",
+  "status": "needs_review",
+  "finish": {
+   "plaster": {
+    "material": "MAT-PLS-LIM-001",
+    "type": "plaster",
+    "name_en": "Smooth lime plaster, off-white",
+    "name_ar": "لياسة جيرية ناعمة، أبيض مكسور",
+    "colour_hex": "#d7d3cf",
+    "colour_family": "cream",
+    "colour_ar": "أوف وايت / كريمي",
+    "colour_source": "from the material"
+   },
+   "metal": {
+    "material": "MAT-MET-BRS-007",
+    "type": "metal",
+    "name_en": "Aged brass, satin finish",
+    "name_ar": "نحاس أصفر معتّق بلمسة ساتان",
+    "colour_hex": "#b99258",
+    "colour_family": "gold",
+    "colour_ar": "دهبي / نحاسي",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "cream",
+   "gold"
+  ],
+  "colour_options": [
+   "cream",
+   "white",
+   "orange",
+   "gold",
+   "black"
+  ],
+  "material_types": [
+   "plaster",
+   "metal"
+  ],
+  "site_styles": {
+   "core": [
+    "warm_minimalism",
+    "contemporary"
+   ],
+   "works": [
+    "hotel_luxe",
+    "modern_luxury",
+    "mediterranean",
+    "desert_modern",
+    "organic_modern",
+    "futuristic",
+    "minimalist",
+    "najdi_modern",
+    "santorini",
+    "wabi_sabi"
+   ]
+  }
+ },
+ {
+  "code": "MIR-ARO-CRV-070",
+  "type": "mirror",
+  "section": "decor",
+  "form_family": "CRV",
+  "name_en": "Arched mirror, thick oak frame",
+  "name_ar": "مراية مقوسة ببرواز بلوط تخين",
+  "styles": [
+   "warm_contemporary",
+   "modern"
+  ],
+  "rooms": [
+   "entrance",
+   "master_bedroom",
+   "bathroom",
+   "majlis",
+   "dining"
+  ],
+  "width_m": 0.7,
+  "depth_m": 0.04,
+  "height_m": 1.2,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.3,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "frame": [
+    "MAT-WOD-OAK-068",
+    "MAT-WOD-WAL-066",
+    "MAT-PLS-LIM-001"
+   ],
+   "glass": [
+    "MAT-GLS-MIR-001"
+   ]
+  },
+  "default_materials": {
+   "frame": "MAT-WOD-OAK-068",
+   "glass": "MAT-GLS-MIR-001"
+  },
+  "price_tier": "mid",
+  "price_sar": 1350,
+  "price_estimated": true,
+  "spec_en": "Wall mirror: a round-arched mirror 70 x 120 cm in a thick rounded oak frame, (size to follow).",
+  "spec_ar": "مراية حيطة: مراية مقوسة 70 × 120 سم في برواز بلوط تخين مدور، (size to follow).",
+  "source": "Procedural (this library, tools/procedural/contemp_b43.py, mirror_arch_oak)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/decor/MIR/MIR-ARO-CRV-070/MIR-ARO-CRV-070.blend",
+   "glb": "library/decor/MIR/MIR-ARO-CRV-070/MIR-ARO-CRV-070.glb",
+   "web_glb": "library/decor/MIR/MIR-ARO-CRV-070/MIR-ARO-CRV-070_web.glb",
+   "plan_svg": "library/decor/MIR/MIR-ARO-CRV-070/MIR-ARO-CRV-070_plan.svg",
+   "ifc": "library/decor/MIR/MIR-ARO-CRV-070/MIR-ARO-CRV-070.ifc",
+   "thumb": "library/decor/MIR/MIR-ARO-CRV-070/MIR-ARO-CRV-070_thumb.png",
+   "textures": "library/decor/MIR/MIR-ARO-CRV-070/textures/"
+  },
+  "web_glb_bytes": 292468,
+  "tris_full": 1724,
+  "tris_web": 1724,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "The mirror glass does not show inside the arch frame in the thumbnail (reads as an empty frame); needs checking.",
+  "status": "needs_review",
+  "finish": {
+   "frame": {
+    "material": "MAT-WOD-OAK-068",
+    "type": "wood",
+    "name_en": "Oak veneer, natural matt lacquer",
+    "name_ar": "قشرة خشب بلوط بورنيش مطفي طبيعي",
+    "colour_hex": "#b29170",
+    "colour_family": "beige",
+    "colour_ar": "بيج",
+    "colour_source": "from the material"
+   },
+   "glass": {
+    "material": "MAT-GLS-MIR-001",
+    "type": "glass",
+    "name_en": "Mirror glass",
+    "name_ar": "زجاج مرآة",
+    "colour_hex": "#e8eae9",
+    "colour_family": "silver",
+    "colour_ar": "فضي / كروم",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "beige",
+   "silver"
+  ],
+  "colour_options": [
+   "beige",
+   "brown",
+   "cream",
+   "silver"
+  ],
+  "material_types": [
+   "wood",
+   "glass"
+  ],
+  "site_styles": {
+   "core": [
+    "contemporary",
+    "warm_minimalism",
+    "modern"
+   ],
+   "works": [
+    "organic_modern",
+    "minimalist",
+    "quiet_luxury",
+    "japandi",
+    "zen",
+    "ryokan",
+    "eco"
+   ]
+  }
+ },
+ {
+  "code": "MIR-ARO-CRV-090",
+  "type": "mirror",
+  "section": "decor",
+  "form_family": "CRV",
+  "name_en": "Large arched mirror, walnut frame",
+  "name_ar": "مراية مقوسة كبيرة، برواز جوز",
+  "styles": [
+   "warm_contemporary",
+   "modern"
+  ],
+  "rooms": [
+   "entrance",
+   "living",
+   "dining",
+   "majlis",
+   "master_bedroom"
+  ],
+  "width_m": 0.9,
+  "depth_m": 0.04,
+  "height_m": 1.6,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.3,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "frame": [
+    "MAT-WOD-WAL-066",
+    "MAT-WOD-OAK-068"
+   ],
+   "glass": [
+    "MAT-GLS-MIR-001"
+   ]
+  },
+  "default_materials": {
+   "frame": "MAT-WOD-WAL-066",
+   "glass": "MAT-GLS-MIR-001"
+  },
+  "price_tier": "mid",
+  "price_sar": 1850,
+  "price_estimated": true,
+  "spec_en": "Wall mirror 90 x 160 cm: the arched mirror in a walnut frame, (size to follow).",
+  "spec_ar": "مراية حيطة 90 × 160 سم: نفس المراية المقوسة ببرواز جوز، (size to follow).",
+  "source": "Procedural (this library, tools/procedural/contemp_b43.py, mirror_arch_oak)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/decor/MIR/MIR-ARO-CRV-090/MIR-ARO-CRV-090.blend",
+   "glb": "library/decor/MIR/MIR-ARO-CRV-090/MIR-ARO-CRV-090.glb",
+   "web_glb": "library/decor/MIR/MIR-ARO-CRV-090/MIR-ARO-CRV-090_web.glb",
+   "plan_svg": "library/decor/MIR/MIR-ARO-CRV-090/MIR-ARO-CRV-090_plan.svg",
+   "ifc": "library/decor/MIR/MIR-ARO-CRV-090/MIR-ARO-CRV-090.ifc",
+   "thumb": "library/decor/MIR/MIR-ARO-CRV-090/MIR-ARO-CRV-090_thumb.png",
+   "textures": "library/decor/MIR/MIR-ARO-CRV-090/textures/"
+  },
+  "web_glb_bytes": 374828,
+  "tris_full": 1724,
+  "tris_web": 1724,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Same as MIR-ARO-CRV-070.",
+  "status": "needs_review",
+  "finish": {
+   "frame": {
+    "material": "MAT-WOD-WAL-066",
+    "type": "wood",
+    "name_en": "Walnut, satin lacquer",
+    "name_ar": "خشب الجوز بورنيش ساتان",
+    "colour_hex": "#593413",
+    "colour_family": "brown",
+    "colour_ar": "بني",
+    "colour_source": "from the material"
+   },
+   "glass": {
+    "material": "MAT-GLS-MIR-001",
+    "type": "glass",
+    "name_en": "Mirror glass",
+    "name_ar": "زجاج مرآة",
+    "colour_hex": "#e8eae9",
+    "colour_family": "silver",
+    "colour_ar": "فضي / كروم",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "brown",
+   "silver"
+  ],
+  "colour_options": [
+   "brown",
+   "beige",
+   "silver"
+  ],
+  "material_types": [
+   "wood",
+   "glass"
+  ],
+  "site_styles": {
+   "core": [
+    "warm_minimalism",
+    "contemporary",
+    "modern"
+   ],
+   "works": [
+    "quiet_luxury",
+    "hotel_luxe",
+    "organic_modern",
+    "dark_academia",
+    "art_nouveau",
+    "hijazi_modern",
+    "mid_century",
+    "arab_contemporary"
+   ]
+  }
+ },
+ {
+  "code": "SCU-ARP-CRV-034",
+  "type": "sculpture",
+  "section": "decor",
+  "form_family": "CRV",
+  "name_en": "Interlocked stone arcs sculpture, travertine",
+  "name_ar": "منحوتة قوسين حجر متشابكين، ترافرتين",
+  "styles": [
+   "warm_contemporary",
+   "modern"
+  ],
+  "rooms": [
+   "living",
+   "entrance",
+   "home_office",
+   "majlis",
+   "master_bedroom"
+  ],
+  "width_m": 0.62,
+  "depth_m": 0.62,
+  "height_m": 0.34,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.1,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "stone": [
+    "MAT-STN-TRV-009",
+    "MAT-PLS-LIM-001"
+   ],
+   "base": [
+    "MAT-PNT-BLK-001",
+    "MAT-WOD-OAK-068"
+   ]
+  },
+  "default_materials": {
+   "stone": "MAT-STN-TRV-009",
+   "base": "MAT-PNT-BLK-001"
+  },
+  "price_tier": "mid",
+  "price_sar": 780,
+  "price_estimated": true,
+  "spec_en": "Sculpture: two thick travertine half-rings standing interlocked at right angles on a square plinth, (size to follow).",
+  "spec_ar": "منحوتة: نصين دايرة ترافرتين تخان واقفين متشابكين بزاوية قايمة على قاعدة مربعة، (size to follow).",
+  "source": "Procedural (this library, tools/procedural/contemp_b43.py, sculpture_arcs_pair)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/decor/SCU/SCU-ARP-CRV-034/SCU-ARP-CRV-034.blend",
+   "glb": "library/decor/SCU/SCU-ARP-CRV-034/SCU-ARP-CRV-034.glb",
+   "web_glb": "library/decor/SCU/SCU-ARP-CRV-034/SCU-ARP-CRV-034_web.glb",
+   "plan_svg": "library/decor/SCU/SCU-ARP-CRV-034/SCU-ARP-CRV-034_plan.svg",
+   "ifc": "library/decor/SCU/SCU-ARP-CRV-034/SCU-ARP-CRV-034.ifc",
+   "thumb": "library/decor/SCU/SCU-ARP-CRV-034/SCU-ARP-CRV-034_thumb.png",
+   "textures": "library/decor/SCU/SCU-ARP-CRV-034/textures/"
+  },
+  "web_glb_bytes": 516484,
+  "tris_full": 3204,
+  "tris_web": 3204,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "The arch does not sit on its base block; the parts read as separate and misplaced. Wrong; needs a rebuild.",
+  "status": "needs_review",
+  "finish": {
+   "stone": {
+    "material": "MAT-STN-TRV-009",
+    "type": "stone",
+    "name_en": "Beige travertine, honed and filled",
+    "name_ar": "حجر ترافرتين بيج مصقول ومعبأ",
+    "colour_hex": "#dfcbac",
+    "colour_family": "beige",
+    "colour_ar": "بيج",
+    "colour_source": "from the material"
+   },
+   "base": {
+    "material": "MAT-PNT-BLK-001",
+    "type": "metal",
+    "name_en": "Black matt powder coat",
+    "name_ar": "طلاء بودرة أسود مطفي",
+    "colour_hex": "#1e1e20",
+    "colour_family": "black",
+    "colour_ar": "أسود",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "beige",
+   "black"
+  ],
+  "colour_options": [
+   "beige",
+   "cream",
+   "black"
+  ],
+  "material_types": [
+   "stone",
+   "metal"
+  ],
+  "site_styles": {
+   "core": [
+    "organic_modern",
+    "zen",
+    "contemporary",
+    "modern"
+   ],
+   "works": [
+    "quiet_luxury",
+    "wabi_sabi",
+    "modern_luxury",
+    "desert_modern",
+    "de_stijl",
+    "futuristic"
+   ]
+  }
  }
 ]

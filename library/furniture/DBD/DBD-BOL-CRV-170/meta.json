@@ -1,0 +1,55 @@
+{
+ "code": "DBD-BOL-CRV-170",
+ "dims_m": [
+  1.7,
+  0.75,
+  0.615
+ ],
+ "seat_height_m": 0.42,
+ "slots": [
+  "wood",
+  "fabric",
+  "cushion"
+ ],
+ "full_tris": 2132,
+ "web_tris": 2132,
+ "web_bytes": 403260,
+ "web_tex_px": 512,
+ "web_draco": false,
+ "textures": [
+  "DBD-BOL-CRV-170_Boucle001Oat_Color_2k.jpg",
+  "DBD-BOL-CRV-170_Boucle001Oat_NormalGL_2k.jpg",
+  "DBD-BOL-CRV-170_Boucle001Oat_Roughness_2k.jpg",
+  "DBD-BOL-CRV-170_Boucle001Sage_Color_2k.jpg",
+  "DBD-BOL-CRV-170_Boucle001Sage_NormalGL_2k.jpg",
+  "DBD-BOL-CRV-170_Boucle001Sage_Roughness_2k.jpg",
+  "DBD-BOL-CRV-170_Wood068Oak_Color_2k.jpg",
+  "DBD-BOL-CRV-170_Wood068Oak_NormalGL_2k.jpg",
+  "DBD-BOL-CRV-170_Wood068Oak_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/contemp_b43.py, daybed_bolster)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/DBD/DBD-BOL-CRV-170/DBD-BOL-CRV-170.blend",
+  "glb": "library/furniture/DBD/DBD-BOL-CRV-170/DBD-BOL-CRV-170.glb",
+  "web_glb": "library/furniture/DBD/DBD-BOL-CRV-170/DBD-BOL-CRV-170_web.glb",
+  "plan_svg": "library/furniture/DBD/DBD-BOL-CRV-170/DBD-BOL-CRV-170_plan.svg",
+  "ifc": "library/furniture/DBD/DBD-BOL-CRV-170/DBD-BOL-CRV-170.ifc",
+  "thumb": "library/furniture/DBD/DBD-BOL-CRV-170/DBD-BOL-CRV-170_thumb.png",
+  "textures": "library/furniture/DBD/DBD-BOL-CRV-170/textures/"
+ },
+ "build_log": [
+  "   0.2s geometry ok dims=[1.7, 0.75, 0.615] faces=1214 slots=['wood', 'fabric', 'cushion']",
+  "   0.2s seat height 0.42",
+  "   2.5s blend + full glb ok, textures=9",
+  "   5.0s plan svg ok",
+  "   5.4s ifc ok",
+  " 332.5s thumbnail ok",
+  " 337.2s web glb 0.40 MB, tex 512px q75, tris 2132, draco=False"
+ ]
+}

@@ -1,0 +1,51 @@
+{
+ "code": "CNS-ARL-CRV-110",
+ "dims_m": [
+  1.1,
+  0.38,
+  0.8
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "top",
+  "legs"
+ ],
+ "full_tris": 1212,
+ "web_tris": 1212,
+ "web_bytes": 568988,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "CNS-ARL-CRV-110_Plaster001_Color_2k.jpg",
+  "CNS-ARL-CRV-110_Plaster001_NormalGL_2k.jpg",
+  "CNS-ARL-CRV-110_Plaster001_Roughness_2k.jpg",
+  "CNS-ARL-CRV-110_Travertine009Honed_Color_2k.jpg",
+  "CNS-ARL-CRV-110_Travertine009Honed_NormalGL_2k.jpg",
+  "CNS-ARL-CRV-110_Travertine009Honed_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/contemp_b43.py, console_arch_legs)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/CNS/CNS-ARL-CRV-110/CNS-ARL-CRV-110.blend",
+  "glb": "library/furniture/CNS/CNS-ARL-CRV-110/CNS-ARL-CRV-110.glb",
+  "web_glb": "library/furniture/CNS/CNS-ARL-CRV-110/CNS-ARL-CRV-110_web.glb",
+  "plan_svg": "library/furniture/CNS/CNS-ARL-CRV-110/CNS-ARL-CRV-110_plan.svg",
+  "ifc": "library/furniture/CNS/CNS-ARL-CRV-110/CNS-ARL-CRV-110.ifc",
+  "thumb": "library/furniture/CNS/CNS-ARL-CRV-110/CNS-ARL-CRV-110_thumb.png",
+  "textures": "library/furniture/CNS/CNS-ARL-CRV-110/textures/"
+ },
+ "build_log": [
+  "   0.8s geometry ok dims=[1.1, 0.38, 0.8] faces=504 slots=['top', 'legs']",
+  "   0.8s seat height None",
+  "   4.7s blend + full glb ok, textures=6",
+  "   5.9s plan svg ok",
+  "   6.4s ifc ok",
+  " 363.9s thumbnail ok",
+  " 367.9s web glb 0.57 MB, tex 1024px q82, tris 1212, draco=False"
+ ]
+}
