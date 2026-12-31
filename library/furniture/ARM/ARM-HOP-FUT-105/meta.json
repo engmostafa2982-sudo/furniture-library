@@ -1,0 +1,52 @@
+{
+ "code": "ARM-HOP-FUT-105",
+ "dims_m": [
+  1.09,
+  0.7237,
+  1.175
+ ],
+ "seat_height_m": 0.45,
+ "slots": [
+  "metal",
+  "base",
+  "fabric"
+ ],
+ "full_tris": 36216,
+ "web_tris": 36216,
+ "web_bytes": 721256,
+ "web_tex_px": 1024,
+ "web_draco": true,
+ "textures": [
+  "ARM-HOP-FUT-105_ChromePolished001_Color_2k.jpg",
+  "ARM-HOP-FUT-105_ChromePolished001_NormalGL_2k.jpg",
+  "ARM-HOP-FUT-105_ChromePolished001_Roughness_2k.jpg",
+  "ARM-HOP-FUT-105_Leather029White_Color_2k.jpg",
+  "ARM-HOP-FUT-105_Leather029White_NormalGL_2k.jpg",
+  "ARM-HOP-FUT-105_Leather029White_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/fut_b53.py, chair_hoop_lounge)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/ARM/ARM-HOP-FUT-105/ARM-HOP-FUT-105.blend",
+  "glb": "library/furniture/ARM/ARM-HOP-FUT-105/ARM-HOP-FUT-105.glb",
+  "web_glb": "library/furniture/ARM/ARM-HOP-FUT-105/ARM-HOP-FUT-105_web.glb",
+  "plan_svg": "library/furniture/ARM/ARM-HOP-FUT-105/ARM-HOP-FUT-105_plan.svg",
+  "ifc": "library/furniture/ARM/ARM-HOP-FUT-105/ARM-HOP-FUT-105.ifc",
+  "thumb": "library/furniture/ARM/ARM-HOP-FUT-105/ARM-HOP-FUT-105_thumb.png",
+  "textures": "library/furniture/ARM/ARM-HOP-FUT-105/textures/"
+ },
+ "build_log": [
+  "   0.2s geometry ok dims=[1.09, 0.7237, 1.175] faces=18768 slots=['metal', 'base', 'fabric']",
+  "   0.2s seat height 0.45",
+  "   1.2s blend + full glb ok, textures=6",
+  "  19.5s plan svg ok",
+  "  20.2s ifc ok",
+  " 520.2s thumbnail ok",
+  " 526.3s web glb 0.72 MB, tex 1024px q80, tris 36216, draco=True"
+ ]
+}

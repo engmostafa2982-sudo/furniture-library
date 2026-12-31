@@ -1,0 +1,47 @@
+{
+ "code": "VAS-RNH-FUT-030",
+ "dims_m": [
+  0.3,
+  0.09,
+  0.3
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "ceramic"
+ ],
+ "full_tris": 5680,
+ "web_tris": 5680,
+ "web_bytes": 324936,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "VAS-RNH-FUT-030_Porcelain001_Color_2k.jpg",
+  "VAS-RNH-FUT-030_Porcelain001_NormalGL_2k.jpg",
+  "VAS-RNH-FUT-030_Porcelain001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/fut_b52.py, vase_ring_hole)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/decor/VAS/VAS-RNH-FUT-030/VAS-RNH-FUT-030.blend",
+  "glb": "library/decor/VAS/VAS-RNH-FUT-030/VAS-RNH-FUT-030.glb",
+  "web_glb": "library/decor/VAS/VAS-RNH-FUT-030/VAS-RNH-FUT-030_web.glb",
+  "plan_svg": "library/decor/VAS/VAS-RNH-FUT-030/VAS-RNH-FUT-030_plan.svg",
+  "ifc": "library/decor/VAS/VAS-RNH-FUT-030/VAS-RNH-FUT-030.ifc",
+  "thumb": "library/decor/VAS/VAS-RNH-FUT-030/VAS-RNH-FUT-030_thumb.png",
+  "textures": "library/decor/VAS/VAS-RNH-FUT-030/textures/"
+ },
+ "build_log": [
+  "   0.3s geometry ok dims=[0.3, 0.09, 0.3] faces=3550 slots=['ceramic']",
+  "   0.3s seat height None",
+  "   1.5s blend + full glb ok, textures=3",
+  "   6.0s plan svg ok",
+  "   6.4s ifc ok",
+  " 343.3s thumbnail ok",
+  " 345.4s web glb 0.32 MB, tex 1024px q82, tris 5680, draco=False"
+ ]
+}

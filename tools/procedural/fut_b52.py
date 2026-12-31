@@ -218,8 +218,11 @@ def pendant_rings_stack(Dm=0.60, n=3, drop=0.9):
     top = 0.012 + 0.10 * (n - 1) + drop
     for j in range(3):
         a = 2 * math.pi * j / 3
-        P["metal"].append(_cable(f"c{j}", Dm / 2 * math.cos(a), Dm / 2 * math.sin(a), 0.024, top - 0.02, 0.0012))
-    P["metal"].append(pc.cyl("canopy", Dm / 2 + 0.01, 0.02, (0, 0, top - 0.02), 96, 0.003))
+        ca, sa = math.cos(a), math.sin(a)
+        pts = [(Dm / 2 * (1 - 0.22 * k) * ca, Dm / 2 * (1 - 0.22 * k) * sa, 0.012 + 0.10 * k) for k in range(n)]
+        pts.append((0.045 * ca, 0.045 * sa, top - 0.021))
+        P["metal"].append(pc.tube(f"c{j}", pts, [0.0015] * len(pts), 8))
+    P["metal"].append(pc.cyl("canopy", 0.065, 0.02, (0, 0, top - 0.02), 64, 0.003))
     return P
 
 

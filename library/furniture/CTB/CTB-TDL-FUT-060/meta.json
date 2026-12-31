@@ -1,0 +1,51 @@
+{
+ "code": "CTB-TDL-FUT-060",
+ "dims_m": [
+  0.6,
+  0.6,
+  0.3
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "shell",
+  "base"
+ ],
+ "full_tris": 2108,
+ "web_tris": 2108,
+ "web_bytes": 192200,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "CTB-TDL-FUT-060_ChromePolished001_Color_2k.jpg",
+  "CTB-TDL-FUT-060_ChromePolished001_NormalGL_2k.jpg",
+  "CTB-TDL-FUT-060_ChromePolished001_Roughness_2k.jpg",
+  "CTB-TDL-FUT-060_GlossBlack001_Color_2k.jpg",
+  "CTB-TDL-FUT-060_GlossBlack001_NormalGL_2k.jpg",
+  "CTB-TDL-FUT-060_GlossBlack001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/fut_b52.py, tea_disc_low)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/CTB/CTB-TDL-FUT-060/CTB-TDL-FUT-060.blend",
+  "glb": "library/furniture/CTB/CTB-TDL-FUT-060/CTB-TDL-FUT-060.glb",
+  "web_glb": "library/furniture/CTB/CTB-TDL-FUT-060/CTB-TDL-FUT-060_web.glb",
+  "plan_svg": "library/furniture/CTB/CTB-TDL-FUT-060/CTB-TDL-FUT-060_plan.svg",
+  "ifc": "library/furniture/CTB/CTB-TDL-FUT-060/CTB-TDL-FUT-060.ifc",
+  "thumb": "library/furniture/CTB/CTB-TDL-FUT-060/CTB-TDL-FUT-060_thumb.png",
+  "textures": "library/furniture/CTB/CTB-TDL-FUT-060/textures/"
+ },
+ "build_log": [
+  "   0.2s geometry ok dims=[0.6, 0.6, 0.3] faces=1058 slots=['shell', 'base']",
+  "   0.2s seat height None",
+  "   1.1s blend + full glb ok, textures=6",
+  "   4.1s plan svg ok",
+  "   4.6s ifc ok",
+  " 313.6s thumbnail ok",
+  " 313.8s web glb 0.19 MB, tex 1024px q82, tris 2108, draco=False"
+ ]
+}

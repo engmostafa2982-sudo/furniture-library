@@ -1,0 +1,47 @@
+{
+ "code": "ART-WVR-FUT-150",
+ "dims_m": [
+  1.5,
+  0.034,
+  1.0
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "panel"
+ ],
+ "full_tris": 8424,
+ "web_tris": 8424,
+ "web_bytes": 460252,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "ART-WVR-FUT-150_GlossBlack001_Color_2k.jpg",
+  "ART-WVR-FUT-150_GlossBlack001_NormalGL_2k.jpg",
+  "ART-WVR-FUT-150_GlossBlack001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/fut_b52.py, art_wave_relief)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/decor/ART/ART-WVR-FUT-150/ART-WVR-FUT-150.blend",
+  "glb": "library/decor/ART/ART-WVR-FUT-150/ART-WVR-FUT-150.glb",
+  "web_glb": "library/decor/ART/ART-WVR-FUT-150/ART-WVR-FUT-150_web.glb",
+  "plan_svg": "library/decor/ART/ART-WVR-FUT-150/ART-WVR-FUT-150_plan.svg",
+  "ifc": "library/decor/ART/ART-WVR-FUT-150/ART-WVR-FUT-150.ifc",
+  "thumb": "library/decor/ART/ART-WVR-FUT-150/ART-WVR-FUT-150_thumb.png",
+  "textures": "library/decor/ART/ART-WVR-FUT-150/textures/"
+ },
+ "build_log": [
+  "   0.3s geometry ok dims=[1.5, 0.034, 1.0] faces=5047 slots=['panel']",
+  "   0.3s seat height None",
+  "   1.0s blend + full glb ok, textures=3",
+  "   6.2s plan svg ok",
+  "   6.8s ifc ok",
+  " 322.2s thumbnail ok",
+  " 322.4s web glb 0.46 MB, tex 1024px q82, tris 8424, draco=False"
+ ]
+}

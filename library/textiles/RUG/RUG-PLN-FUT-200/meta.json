@@ -1,0 +1,52 @@
+{
+ "code": "RUG-PLN-FUT-200",
+ "dims_m": [
+  2.0,
+  2.0,
+  0.014
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "accent",
+  "accent2",
+  "fabric"
+ ],
+ "full_tris": 16988,
+ "web_tris": 16988,
+ "web_bytes": 315900,
+ "web_tex_px": 512,
+ "web_draco": true,
+ "textures": [
+  "RUG-PLN-FUT-200_Fabric066Charcoal_Color_2k.jpg",
+  "RUG-PLN-FUT-200_Fabric066Charcoal_NormalGL_2k.jpg",
+  "RUG-PLN-FUT-200_Fabric066Charcoal_Roughness_2k.jpg",
+  "RUG-PLN-FUT-200_Fabric066Fog_Color_2k.jpg",
+  "RUG-PLN-FUT-200_Fabric066Fog_NormalGL_2k.jpg",
+  "RUG-PLN-FUT-200_Fabric066Fog_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/fut_b52.py, kids_rug_planet)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/textiles/RUG/RUG-PLN-FUT-200/RUG-PLN-FUT-200.blend",
+  "glb": "library/textiles/RUG/RUG-PLN-FUT-200/RUG-PLN-FUT-200.glb",
+  "web_glb": "library/textiles/RUG/RUG-PLN-FUT-200/RUG-PLN-FUT-200_web.glb",
+  "plan_svg": "library/textiles/RUG/RUG-PLN-FUT-200/RUG-PLN-FUT-200_plan.svg",
+  "ifc": "library/textiles/RUG/RUG-PLN-FUT-200/RUG-PLN-FUT-200.ifc",
+  "thumb": "library/textiles/RUG/RUG-PLN-FUT-200/RUG-PLN-FUT-200_thumb.png",
+  "textures": "library/textiles/RUG/RUG-PLN-FUT-200/textures/"
+ },
+ "build_log": [
+  "   0.3s geometry ok dims=[2.0, 2.0, 0.014] faces=10616 slots=['accent', 'accent2', 'fabric']",
+  "   0.3s seat height None",
+  "   2.7s blend + full glb ok, textures=6",
+  "  21.0s plan svg ok",
+  "  21.8s ifc ok",
+  " 271.9s thumbnail ok",
+  " 289.7s web glb 0.32 MB, tex 512px q75, tris 16988, draco=True"
+ ]
+}

@@ -1,0 +1,56 @@
+{
+ "code": "ARM-HOP-FUT-095",
+ "dims_m": [
+  0.99,
+  0.6663,
+  1.075
+ ],
+ "seat_height_m": 0.43,
+ "slots": [
+  "metal",
+  "base",
+  "fabric"
+ ],
+ "full_tris": 36216,
+ "web_tris": 24000,
+ "web_bytes": 888048,
+ "web_tex_px": 512,
+ "web_draco": false,
+ "textures": [
+  "ARM-HOP-FUT-095_Boucle001Grey_Color_2k.jpg",
+  "ARM-HOP-FUT-095_Boucle001Grey_NormalGL_2k.jpg",
+  "ARM-HOP-FUT-095_Boucle001Grey_Roughness_2k.jpg",
+  "ARM-HOP-FUT-095_GlossBlack001_Color_2k.jpg",
+  "ARM-HOP-FUT-095_GlossBlack001_NormalGL_2k.jpg",
+  "ARM-HOP-FUT-095_GlossBlack001_Roughness_2k.jpg",
+  "ARM-HOP-FUT-095_Metal046A_Color_2k.jpg",
+  "ARM-HOP-FUT-095_Metal046A_Metalness_2k.jpg",
+  "ARM-HOP-FUT-095_Metal046A_NormalGL_2k.jpg",
+  "ARM-HOP-FUT-095_Metal046A_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/fut_b53.py, chair_hoop_lounge)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/ARM/ARM-HOP-FUT-095/ARM-HOP-FUT-095.blend",
+  "glb": "library/furniture/ARM/ARM-HOP-FUT-095/ARM-HOP-FUT-095.glb",
+  "web_glb": "library/furniture/ARM/ARM-HOP-FUT-095/ARM-HOP-FUT-095_web.glb",
+  "plan_svg": "library/furniture/ARM/ARM-HOP-FUT-095/ARM-HOP-FUT-095_plan.svg",
+  "ifc": "library/furniture/ARM/ARM-HOP-FUT-095/ARM-HOP-FUT-095.ifc",
+  "thumb": "library/furniture/ARM/ARM-HOP-FUT-095/ARM-HOP-FUT-095_thumb.png",
+  "textures": "library/furniture/ARM/ARM-HOP-FUT-095/textures/"
+ },
+ "build_log": [
+  "   0.2s geometry ok dims=[0.99, 0.6663, 1.075] faces=18768 slots=['metal', 'base', 'fabric']",
+  "   0.2s seat height 0.43",
+  "   1.1s blend + full glb ok, textures=10",
+  "  19.2s plan svg ok",
+  "  19.8s ifc ok",
+  " 506.6s thumbnail ok",
+  " 513.4s web glb 0.89 MB, tex 512px q75, tris 24000, draco=False"
+ ]
+}
