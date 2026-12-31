@@ -1,0 +1,56 @@
+{
+ "code": "LNT-CUB-MON-026",
+ "dims_m": [
+  0.26,
+  0.26,
+  0.47
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "metal",
+  "glass",
+  "wax"
+ ],
+ "full_tris": 1296,
+ "web_tris": 1296,
+ "web_bytes": 307868,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "LNT-CUB-MON-026_CandleWax001_Color_2k.jpg",
+  "LNT-CUB-MON-026_CandleWax001_NormalGL_2k.jpg",
+  "LNT-CUB-MON-026_CandleWax001_Roughness_2k.jpg",
+  "LNT-CUB-MON-026_GlassClear001_Color_2k.jpg",
+  "LNT-CUB-MON-026_GlassClear001_NormalGL_2k.jpg",
+  "LNT-CUB-MON-026_GlassClear001_Roughness_2k.jpg",
+  "LNT-CUB-MON-026_Metal046A_Color_2k.jpg",
+  "LNT-CUB-MON-026_Metal046A_Metalness_2k.jpg",
+  "LNT-CUB-MON-026_Metal046A_NormalGL_2k.jpg",
+  "LNT-CUB-MON-026_Metal046A_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/modern_b30.py, lantern_cube)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/lighting/LNT/LNT-CUB-MON-026/LNT-CUB-MON-026.blend",
+  "glb": "library/lighting/LNT/LNT-CUB-MON-026/LNT-CUB-MON-026.glb",
+  "web_glb": "library/lighting/LNT/LNT-CUB-MON-026/LNT-CUB-MON-026_web.glb",
+  "plan_svg": "library/lighting/LNT/LNT-CUB-MON-026/LNT-CUB-MON-026_plan.svg",
+  "ifc": "library/lighting/LNT/LNT-CUB-MON-026/LNT-CUB-MON-026.ifc",
+  "thumb": "library/lighting/LNT/LNT-CUB-MON-026/LNT-CUB-MON-026_thumb.png",
+  "textures": "library/lighting/LNT/LNT-CUB-MON-026/textures/"
+ },
+ "build_log": [
+  "   0.3s geometry ok dims=[0.26, 0.26, 0.47] faces=610 slots=['metal', 'glass', 'wax']",
+  "   0.3s seat height None",
+  "   2.5s blend + full glb ok, textures=10",
+  "   3.9s plan svg ok",
+  "   4.3s ifc ok",
+  " 755.0s thumbnail ok",
+  " 757.9s web glb 0.31 MB, tex 1024px q82, tris 1296, draco=False"
+ ]
+}

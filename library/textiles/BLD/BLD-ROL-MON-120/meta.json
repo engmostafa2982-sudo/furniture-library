@@ -1,0 +1,51 @@
+{
+ "code": "BLD-ROL-MON-120",
+ "dims_m": [
+  1.24,
+  0.07,
+  1.5995
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "metal",
+  "fabric"
+ ],
+ "full_tris": 256,
+ "web_tris": 256,
+ "web_bytes": 201160,
+ "web_tex_px": 512,
+ "web_draco": false,
+ "textures": [
+  "BLD-ROL-MON-120_Fabric066Fog_Color_2k.jpg",
+  "BLD-ROL-MON-120_Fabric066Fog_NormalGL_2k.jpg",
+  "BLD-ROL-MON-120_Fabric066Fog_Roughness_2k.jpg",
+  "BLD-ROL-MON-120_SteelBrushed001_Color_2k.jpg",
+  "BLD-ROL-MON-120_SteelBrushed001_NormalGL_2k.jpg",
+  "BLD-ROL-MON-120_SteelBrushed001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/modern_b34.py, blind_roller)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/textiles/BLD/BLD-ROL-MON-120/BLD-ROL-MON-120.blend",
+  "glb": "library/textiles/BLD/BLD-ROL-MON-120/BLD-ROL-MON-120.glb",
+  "web_glb": "library/textiles/BLD/BLD-ROL-MON-120/BLD-ROL-MON-120_web.glb",
+  "plan_svg": "library/textiles/BLD/BLD-ROL-MON-120/BLD-ROL-MON-120_plan.svg",
+  "ifc": "library/textiles/BLD/BLD-ROL-MON-120/BLD-ROL-MON-120.ifc",
+  "thumb": "library/textiles/BLD/BLD-ROL-MON-120/BLD-ROL-MON-120_thumb.png",
+  "textures": "library/textiles/BLD/BLD-ROL-MON-120/textures/"
+ },
+ "build_log": [
+  "   0.6s geometry ok dims=[1.24, 0.07, 1.5995] faces=124 slots=['metal', 'fabric']",
+  "   0.6s seat height None",
+  "   5.7s blend + full glb ok, textures=6",
+  "   6.6s plan svg ok",
+  "   7.6s ifc ok",
+  " 474.9s thumbnail ok",
+  " 482.0s web glb 0.20 MB, tex 512px q75, tris 256, draco=False"
+ ]
+}

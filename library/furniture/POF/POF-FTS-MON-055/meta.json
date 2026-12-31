@@ -1,0 +1,52 @@
+{
+ "code": "POF-FTS-MON-055",
+ "dims_m": [
+  0.55,
+  0.42,
+  0.41
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "legs",
+  "frame",
+  "fabric"
+ ],
+ "full_tris": 25800,
+ "web_tris": 25800,
+ "web_bytes": 867056,
+ "web_tex_px": 1024,
+ "web_draco": true,
+ "textures": [
+  "POF-FTS-MON-055_Fabric066Charcoal_Color_2k.jpg",
+  "POF-FTS-MON-055_Fabric066Charcoal_NormalGL_2k.jpg",
+  "POF-FTS-MON-055_Fabric066Charcoal_Roughness_2k.jpg",
+  "POF-FTS-MON-055_PaintCharcoal001_Color_2k.jpg",
+  "POF-FTS-MON-055_PaintCharcoal001_NormalGL_2k.jpg",
+  "POF-FTS-MON-055_PaintCharcoal001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/scandi_office.py, footstool_oak)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/POF/POF-FTS-MON-055/POF-FTS-MON-055.blend",
+  "glb": "library/furniture/POF/POF-FTS-MON-055/POF-FTS-MON-055.glb",
+  "web_glb": "library/furniture/POF/POF-FTS-MON-055/POF-FTS-MON-055_web.glb",
+  "plan_svg": "library/furniture/POF/POF-FTS-MON-055/POF-FTS-MON-055_plan.svg",
+  "ifc": "library/furniture/POF/POF-FTS-MON-055/POF-FTS-MON-055.ifc",
+  "thumb": "library/furniture/POF/POF-FTS-MON-055/POF-FTS-MON-055_thumb.png",
+  "textures": "library/furniture/POF/POF-FTS-MON-055/textures/"
+ },
+ "build_log": [
+  "   1.3s geometry ok dims=[0.55, 0.42, 0.41] faces=13384 slots=['legs', 'frame', 'fabric']",
+  "   1.3s seat height None",
+  "   5.3s blend + full glb ok, textures=6",
+  "  36.0s plan svg ok",
+  "  37.1s ifc ok",
+  " 421.2s thumbnail ok",
+  " 428.3s web glb 0.87 MB, tex 1024px q80, tris 25800, draco=True"
+ ]
+}

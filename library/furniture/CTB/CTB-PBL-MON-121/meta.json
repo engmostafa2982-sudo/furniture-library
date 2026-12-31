@@ -1,0 +1,48 @@
+{
+ "code": "CTB-PBL-MON-121",
+ "dims_m": [
+  1.2,
+  0.78,
+  0.34
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "top",
+  "base"
+ ],
+ "full_tris": 2560,
+ "web_tris": 2560,
+ "web_bytes": 377520,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "CTB-PBL-MON-121_PaintWhite001_Color_2k.jpg",
+  "CTB-PBL-MON-121_PaintWhite001_NormalGL_2k.jpg",
+  "CTB-PBL-MON-121_PaintWhite001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/warm_living.py, coffee_pebble)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/CTB/CTB-PBL-MON-121/CTB-PBL-MON-121.blend",
+  "glb": "library/furniture/CTB/CTB-PBL-MON-121/CTB-PBL-MON-121.glb",
+  "web_glb": "library/furniture/CTB/CTB-PBL-MON-121/CTB-PBL-MON-121_web.glb",
+  "plan_svg": "library/furniture/CTB/CTB-PBL-MON-121/CTB-PBL-MON-121_plan.svg",
+  "ifc": "library/furniture/CTB/CTB-PBL-MON-121/CTB-PBL-MON-121.ifc",
+  "thumb": "library/furniture/CTB/CTB-PBL-MON-121/CTB-PBL-MON-121_thumb.png",
+  "textures": "library/furniture/CTB/CTB-PBL-MON-121/textures/"
+ },
+ "build_log": [
+  "   0.3s geometry ok dims=[1.2, 0.78, 0.34] faces=1597 slots=['top', 'base']",
+  "   0.3s seat height None",
+  "   1.3s blend + full glb ok, textures=3",
+  "   4.4s plan svg ok",
+  "   4.9s ifc ok",
+  " 345.1s thumbnail ok",
+  " 345.4s web glb 0.38 MB, tex 1024px q82, tris 2560, draco=False"
+ ]
+}
