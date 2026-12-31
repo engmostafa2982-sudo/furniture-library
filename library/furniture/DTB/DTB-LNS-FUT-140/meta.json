@@ -1,0 +1,55 @@
+{
+ "code": "DTB-LNS-FUT-140",
+ "dims_m": [
+  1.4,
+  1.4,
+  0.75
+ ],
+ "seat_height_m": 0.75,
+ "slots": [
+  "top",
+  "glass",
+  "metal"
+ ],
+ "full_tris": 2300,
+ "web_tris": 2300,
+ "web_bytes": 222204,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "DTB-LNS-FUT-140_ChromePolished001_Color_2k.jpg",
+  "DTB-LNS-FUT-140_ChromePolished001_NormalGL_2k.jpg",
+  "DTB-LNS-FUT-140_ChromePolished001_Roughness_2k.jpg",
+  "DTB-LNS-FUT-140_GlassClear001_Color_2k.jpg",
+  "DTB-LNS-FUT-140_GlassClear001_NormalGL_2k.jpg",
+  "DTB-LNS-FUT-140_GlassClear001_Roughness_2k.jpg",
+  "DTB-LNS-FUT-140_GlossWhite001_Color_2k.jpg",
+  "DTB-LNS-FUT-140_GlossWhite001_NormalGL_2k.jpg",
+  "DTB-LNS-FUT-140_GlossWhite001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/fut_b54.py, dining_lens_top)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/DTB/DTB-LNS-FUT-140/DTB-LNS-FUT-140.blend",
+  "glb": "library/furniture/DTB/DTB-LNS-FUT-140/DTB-LNS-FUT-140.glb",
+  "web_glb": "library/furniture/DTB/DTB-LNS-FUT-140/DTB-LNS-FUT-140_web.glb",
+  "plan_svg": "library/furniture/DTB/DTB-LNS-FUT-140/DTB-LNS-FUT-140_plan.svg",
+  "ifc": "library/furniture/DTB/DTB-LNS-FUT-140/DTB-LNS-FUT-140.ifc",
+  "thumb": "library/furniture/DTB/DTB-LNS-FUT-140/DTB-LNS-FUT-140_thumb.png",
+  "textures": "library/furniture/DTB/DTB-LNS-FUT-140/textures/"
+ },
+ "build_log": [
+  "   0.2s geometry ok dims=[1.4, 1.4, 0.75] faces=1346 slots=['top', 'glass', 'metal']",
+  "   0.3s seat height 0.75",
+  "   0.9s blend + full glb ok, textures=9",
+  "   3.6s plan svg ok",
+  "   4.0s ifc ok",
+  " 514.9s thumbnail ok",
+  " 515.3s web glb 0.22 MB, tex 1024px q82, tris 2300, draco=False"
+ ]
+}

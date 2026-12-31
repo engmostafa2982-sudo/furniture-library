@@ -1,0 +1,55 @@
+{
+ "code": "CLK-LNS-FUT-040",
+ "dims_m": [
+  0.4,
+  0.049,
+  0.4
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "shell",
+  "glass",
+  "metal"
+ ],
+ "full_tris": 5240,
+ "web_tris": 5240,
+ "web_bytes": 294464,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "CLK-LNS-FUT-040_ChromePolished001_Color_2k.jpg",
+  "CLK-LNS-FUT-040_ChromePolished001_NormalGL_2k.jpg",
+  "CLK-LNS-FUT-040_ChromePolished001_Roughness_2k.jpg",
+  "CLK-LNS-FUT-040_GlassOpal001_Color_2k.jpg",
+  "CLK-LNS-FUT-040_GlassOpal001_NormalGL_2k.jpg",
+  "CLK-LNS-FUT-040_GlassOpal001_Roughness_2k.jpg",
+  "CLK-LNS-FUT-040_GlossWhite001_Color_2k.jpg",
+  "CLK-LNS-FUT-040_GlossWhite001_NormalGL_2k.jpg",
+  "CLK-LNS-FUT-040_GlossWhite001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/fut_b54.py, clock_lens_led)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/decor/CLK/CLK-LNS-FUT-040/CLK-LNS-FUT-040.blend",
+  "glb": "library/decor/CLK/CLK-LNS-FUT-040/CLK-LNS-FUT-040.glb",
+  "web_glb": "library/decor/CLK/CLK-LNS-FUT-040/CLK-LNS-FUT-040_web.glb",
+  "plan_svg": "library/decor/CLK/CLK-LNS-FUT-040/CLK-LNS-FUT-040_plan.svg",
+  "ifc": "library/decor/CLK/CLK-LNS-FUT-040/CLK-LNS-FUT-040.ifc",
+  "thumb": "library/decor/CLK/CLK-LNS-FUT-040/CLK-LNS-FUT-040_thumb.png",
+  "textures": "library/decor/CLK/CLK-LNS-FUT-040/textures/"
+ },
+ "build_log": [
+  "   0.3s geometry ok dims=[0.4, 0.049, 0.4] faces=2668 slots=['shell', 'glass', 'metal']",
+  "   0.3s seat height None",
+  "   1.0s blend + full glb ok, textures=9",
+  "   7.6s plan svg ok",
+  "   8.0s ifc ok",
+  " 435.0s thumbnail ok",
+  " 435.2s web glb 0.29 MB, tex 1024px q82, tris 5240, draco=False"
+ ]
+}

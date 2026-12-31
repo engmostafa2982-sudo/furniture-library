@@ -1,0 +1,56 @@
+{
+ "code": "DCH-RBS-FUT-051",
+ "dims_m": [
+  0.5,
+  0.544,
+  0.8196
+ ],
+ "seat_height_m": 0.46,
+ "slots": [
+  "shell",
+  "fabric",
+  "metal"
+ ],
+ "full_tris": 2488,
+ "web_tris": 2488,
+ "web_bytes": 313468,
+ "web_tex_px": 512,
+ "web_draco": false,
+ "textures": [
+  "DCH-RBS-FUT-051_Boucle001Grey_Color_2k.jpg",
+  "DCH-RBS-FUT-051_Boucle001Grey_NormalGL_2k.jpg",
+  "DCH-RBS-FUT-051_Boucle001Grey_Roughness_2k.jpg",
+  "DCH-RBS-FUT-051_GlossBlack001_Color_2k.jpg",
+  "DCH-RBS-FUT-051_GlossBlack001_NormalGL_2k.jpg",
+  "DCH-RBS-FUT-051_GlossBlack001_Roughness_2k.jpg",
+  "DCH-RBS-FUT-051_Metal046A_Color_2k.jpg",
+  "DCH-RBS-FUT-051_Metal046A_Metalness_2k.jpg",
+  "DCH-RBS-FUT-051_Metal046A_NormalGL_2k.jpg",
+  "DCH-RBS-FUT-051_Metal046A_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/fut_b54.py, dining_chair_ribbed_shell)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/DCH/DCH-RBS-FUT-051/DCH-RBS-FUT-051.blend",
+  "glb": "library/furniture/DCH/DCH-RBS-FUT-051/DCH-RBS-FUT-051.glb",
+  "web_glb": "library/furniture/DCH/DCH-RBS-FUT-051/DCH-RBS-FUT-051_web.glb",
+  "plan_svg": "library/furniture/DCH/DCH-RBS-FUT-051/DCH-RBS-FUT-051_plan.svg",
+  "ifc": "library/furniture/DCH/DCH-RBS-FUT-051/DCH-RBS-FUT-051.ifc",
+  "thumb": "library/furniture/DCH/DCH-RBS-FUT-051/DCH-RBS-FUT-051_thumb.png",
+  "textures": "library/furniture/DCH/DCH-RBS-FUT-051/textures/"
+ },
+ "build_log": [
+  "   0.3s geometry ok dims=[0.5, 0.544, 0.8196] faces=1398 slots=['shell', 'fabric', 'metal']",
+  "   0.3s seat height 0.46",
+  "   3.6s blend + full glb ok, textures=10",
+  "   9.0s plan svg ok",
+  "   9.9s ifc ok",
+  " 393.2s thumbnail ok",
+  " 401.5s web glb 0.31 MB, tex 512px q75, tris 2488, draco=False"
+ ]
+}

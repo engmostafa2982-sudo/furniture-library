@@ -196,7 +196,7 @@ def wardrobe_ribbed_gloss(W=1.60, D=0.60, H=2.20, n=2):
     LED reveal between each pair and a recessed plinth."""
     P = {"shell": [], "door": [], "light": [], "base": []}
     zb = 0.08
-    P["shell"].append(pc.box("body", (W, D - 0.03, H - zb), (0, 0.015, zb + (H - zb) / 2), 0.01))
+    P["shell"].append(pc.box("body", (W, D - 0.03, H - zb), (0, 0.015, zb + (H - zb) / 2), 0.006))
     m = 2 * n; dw = (W - 0.01) / m
     for k in range(m):
         x = -(W - 0.01) / 2 + dw * (k + 0.5)

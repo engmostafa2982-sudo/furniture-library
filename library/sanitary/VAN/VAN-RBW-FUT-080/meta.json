@@ -1,0 +1,52 @@
+{
+ "code": "VAN-RBW-FUT-080",
+ "dims_m": [
+  0.81,
+  0.494,
+  0.5
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "shell",
+  "door",
+  "ceramic"
+ ],
+ "full_tris": 2760,
+ "web_tris": 2760,
+ "web_bytes": 237004,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "VAN-RBW-FUT-080_GlossBlack001_Color_2k.jpg",
+  "VAN-RBW-FUT-080_GlossBlack001_NormalGL_2k.jpg",
+  "VAN-RBW-FUT-080_GlossBlack001_Roughness_2k.jpg",
+  "VAN-RBW-FUT-080_Porcelain001_Color_2k.jpg",
+  "VAN-RBW-FUT-080_Porcelain001_NormalGL_2k.jpg",
+  "VAN-RBW-FUT-080_Porcelain001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/fut_b54.py, vanity_ribbed_wall)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/sanitary/VAN/VAN-RBW-FUT-080/VAN-RBW-FUT-080.blend",
+  "glb": "library/sanitary/VAN/VAN-RBW-FUT-080/VAN-RBW-FUT-080.glb",
+  "web_glb": "library/sanitary/VAN/VAN-RBW-FUT-080/VAN-RBW-FUT-080_web.glb",
+  "plan_svg": "library/sanitary/VAN/VAN-RBW-FUT-080/VAN-RBW-FUT-080_plan.svg",
+  "ifc": "library/sanitary/VAN/VAN-RBW-FUT-080/VAN-RBW-FUT-080.ifc",
+  "thumb": "library/sanitary/VAN/VAN-RBW-FUT-080/VAN-RBW-FUT-080_thumb.png",
+  "textures": "library/sanitary/VAN/VAN-RBW-FUT-080/textures/"
+ },
+ "build_log": [
+  "   1.0s geometry ok dims=[0.81, 0.494, 0.5] faces=1074 slots=['shell', 'door', 'ceramic']",
+  "   1.0s seat height None",
+  "   3.4s blend + full glb ok, textures=6",
+  "   9.1s plan svg ok",
+  "   9.9s ifc ok",
+  " 456.8s thumbnail ok",
+  " 459.6s web glb 0.24 MB, tex 1024px q82, tris 2760, draco=False"
+ ]
+}

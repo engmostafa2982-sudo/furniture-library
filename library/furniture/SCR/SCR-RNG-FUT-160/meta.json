@@ -1,0 +1,52 @@
+{
+ "code": "SCR-RNG-FUT-160",
+ "dims_m": [
+  1.62,
+  0.36,
+  1.81
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "metal",
+  "shell"
+ ],
+ "full_tris": 47544,
+ "web_tris": 47544,
+ "web_bytes": 365668,
+ "web_tex_px": 1024,
+ "web_draco": true,
+ "textures": [
+  "SCR-RNG-FUT-160_GlossBlack001_Color_2k.jpg",
+  "SCR-RNG-FUT-160_GlossBlack001_NormalGL_2k.jpg",
+  "SCR-RNG-FUT-160_GlossBlack001_Roughness_2k.jpg",
+  "SCR-RNG-FUT-160_Metal046A_Color_2k.jpg",
+  "SCR-RNG-FUT-160_Metal046A_Metalness_2k.jpg",
+  "SCR-RNG-FUT-160_Metal046A_NormalGL_2k.jpg",
+  "SCR-RNG-FUT-160_Metal046A_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/fut_b54.py, room_divider_rings)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/SCR/SCR-RNG-FUT-160/SCR-RNG-FUT-160.blend",
+  "glb": "library/furniture/SCR/SCR-RNG-FUT-160/SCR-RNG-FUT-160.glb",
+  "web_glb": "library/furniture/SCR/SCR-RNG-FUT-160/SCR-RNG-FUT-160_web.glb",
+  "plan_svg": "library/furniture/SCR/SCR-RNG-FUT-160/SCR-RNG-FUT-160_plan.svg",
+  "ifc": "library/furniture/SCR/SCR-RNG-FUT-160/SCR-RNG-FUT-160.ifc",
+  "thumb": "library/furniture/SCR/SCR-RNG-FUT-160/SCR-RNG-FUT-160_thumb.png",
+  "textures": "library/furniture/SCR/SCR-RNG-FUT-160/textures/"
+ },
+ "build_log": [
+  "   1.3s geometry ok dims=[1.62, 0.36, 1.81] faces=29532 slots=['metal', 'shell']",
+  "   1.3s seat height None",
+  "   3.9s blend + full glb ok, textures=7",
+  "  22.2s plan svg ok",
+  "  22.8s ifc ok",
+  " 370.9s thumbnail ok",
+  " 377.5s web glb 0.37 MB, tex 1024px q80, tris 47544, draco=True"
+ ]
+}

@@ -1,0 +1,51 @@
+{
+ "code": "PTB-RPD-FUT-070",
+ "dims_m": [
+  0.7,
+  0.7,
+  0.52
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "shell",
+  "base"
+ ],
+ "full_tris": 1728,
+ "web_tris": 1728,
+ "web_bytes": 179612,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "PTB-RPD-FUT-070_GlossBlack001_Color_2k.jpg",
+  "PTB-RPD-FUT-070_GlossBlack001_NormalGL_2k.jpg",
+  "PTB-RPD-FUT-070_GlossBlack001_Roughness_2k.jpg",
+  "PTB-RPD-FUT-070_GlossWhite001_Color_2k.jpg",
+  "PTB-RPD-FUT-070_GlossWhite001_NormalGL_2k.jpg",
+  "PTB-RPD-FUT-070_GlossWhite001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/fut_b54.py, kids_table_round_pods)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/PTB/PTB-RPD-FUT-070/PTB-RPD-FUT-070.blend",
+  "glb": "library/furniture/PTB/PTB-RPD-FUT-070/PTB-RPD-FUT-070.glb",
+  "web_glb": "library/furniture/PTB/PTB-RPD-FUT-070/PTB-RPD-FUT-070_web.glb",
+  "plan_svg": "library/furniture/PTB/PTB-RPD-FUT-070/PTB-RPD-FUT-070_plan.svg",
+  "ifc": "library/furniture/PTB/PTB-RPD-FUT-070/PTB-RPD-FUT-070.ifc",
+  "thumb": "library/furniture/PTB/PTB-RPD-FUT-070/PTB-RPD-FUT-070_thumb.png",
+  "textures": "library/furniture/PTB/PTB-RPD-FUT-070/textures/"
+ },
+ "build_log": [
+  "   0.1s geometry ok dims=[0.7, 0.7, 0.52] faces=1056 slots=['shell', 'base']",
+  "   0.1s seat height None",
+  "   0.4s blend + full glb ok, textures=6",
+  "   1.9s plan svg ok",
+  "   2.4s ifc ok",
+  " 349.9s thumbnail ok",
+  " 350.2s web glb 0.18 MB, tex 1024px q82, tris 1728, draco=False"
+ ]
+}
