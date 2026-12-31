@@ -1,0 +1,48 @@
+{
+ "code": "DTB-HEX-FUT-130",
+ "dims_m": [
+  1.2935,
+  1.1432,
+  0.75
+ ],
+ "seat_height_m": 0.75,
+ "slots": [
+  "top",
+  "base"
+ ],
+ "full_tris": 852,
+ "web_tris": 852,
+ "web_bytes": 99728,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "DTB-HEX-FUT-130_GlossBlack001_Color_2k.jpg",
+  "DTB-HEX-FUT-130_GlossBlack001_NormalGL_2k.jpg",
+  "DTB-HEX-FUT-130_GlossBlack001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/fut_b60.py, dining_hex_top)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/DTB/DTB-HEX-FUT-130/DTB-HEX-FUT-130.blend",
+  "glb": "library/furniture/DTB/DTB-HEX-FUT-130/DTB-HEX-FUT-130.glb",
+  "web_glb": "library/furniture/DTB/DTB-HEX-FUT-130/DTB-HEX-FUT-130_web.glb",
+  "plan_svg": "library/furniture/DTB/DTB-HEX-FUT-130/DTB-HEX-FUT-130_plan.svg",
+  "ifc": "library/furniture/DTB/DTB-HEX-FUT-130/DTB-HEX-FUT-130.ifc",
+  "thumb": "library/furniture/DTB/DTB-HEX-FUT-130/DTB-HEX-FUT-130_thumb.png",
+  "textures": "library/furniture/DTB/DTB-HEX-FUT-130/textures/"
+ },
+ "build_log": [
+  "   0.2s geometry ok dims=[1.2935, 1.1432, 0.75] faces=528 slots=['top', 'base']",
+  "   0.2s seat height 0.75",
+  "   0.9s blend + full glb ok, textures=3",
+  "   1.8s plan svg ok",
+  "   2.3s ifc ok",
+  " 316.1s thumbnail ok",
+  " 316.4s web glb 0.10 MB, tex 1024px q82, tris 852, draco=False"
+ ]
+}

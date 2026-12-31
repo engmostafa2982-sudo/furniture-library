@@ -298594,8 +298594,8 @@
   "qa_pass": true,
   "qa_review_flags": [],
   "qa_failed_checks": [],
-  "photoreal_review": "not yet reviewed",
-  "status": "needs_review",
+  "photoreal_review": "Visual review: clean futuristic hex/glass-block/ribbed form, reads as intended.",
+  "status": "approved",
   "finish": {
    "fabric": {
     "material": "MAT-LEA-WHT-029",
@@ -298731,8 +298731,8 @@
   "qa_pass": true,
   "qa_review_flags": [],
   "qa_failed_checks": [],
-  "photoreal_review": "not yet reviewed",
-  "status": "needs_review",
+  "photoreal_review": "Visual review: clean futuristic hex/glass-block/ribbed form, reads as intended.",
+  "status": "approved",
   "finish": {
    "fabric": {
     "material": "MAT-BCL-GRY-001",
@@ -298872,8 +298872,8 @@
   "qa_pass": true,
   "qa_review_flags": [],
   "qa_failed_checks": [],
-  "photoreal_review": "not yet reviewed",
-  "status": "needs_review",
+  "photoreal_review": "Visual review: clean futuristic hex/glass-block/ribbed form, reads as intended.",
+  "status": "approved",
   "finish": {
    "shell": {
     "material": "MAT-PNT-GWH-001",
@@ -299012,8 +299012,8 @@
   "qa_pass": true,
   "qa_review_flags": [],
   "qa_failed_checks": [],
-  "photoreal_review": "not yet reviewed",
-  "status": "needs_review",
+  "photoreal_review": "Visual review: clean futuristic hex/glass-block/ribbed form, reads as intended.",
+  "status": "approved",
   "finish": {
    "shell": {
     "material": "MAT-PNT-GBK-001",
@@ -299074,6 +299074,4328 @@
     "urban_modern",
     "loft",
     "modern_luxury",
+    "art_deco"
+   ]
+  }
+ },
+ {
+  "code": "CTB-HXC-FUT-110",
+  "type": "coffee_table",
+  "section": "furniture",
+  "form_family": "FUT",
+  "name_en": "Hexagon cluster coffee table, three heights",
+  "name_ar": "ترابيزة قهوة عنقود سداسي، 3 ارتفاعات",
+  "styles": [
+   "modern"
+  ],
+  "rooms": [
+   "living",
+   "majlis"
+  ],
+  "width_m": 1.117,
+  "depth_m": 1.117,
+  "height_m": 0.36,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.6,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "shell": [
+    "MAT-PNT-GWH-001",
+    "MAT-PNT-GBK-001",
+    "MAT-SLD-WHT-001"
+   ]
+  },
+  "default_materials": {
+   "shell": "MAT-PNT-GWH-001"
+  },
+  "price_tier": "premium",
+  "price_sar": 3900,
+  "price_estimated": true,
+  "spec_en": "Coffee table: three gloss hexagonal tables of slightly different heights nested edge to edge as one cluster, (size to follow).",
+  "spec_ar": "ترابيزة قهوة: 3 ترابيزات سداسية لامعة بارتفاعات مختلفة شوية متلزقة حرف في حرف كعنقود واحد، (size to follow).",
+  "source": "Procedural (this library, tools/procedural/fut_b60.py, coffee_hex_cluster)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/furniture/CTB/CTB-HXC-FUT-110/CTB-HXC-FUT-110.blend",
+   "glb": "library/furniture/CTB/CTB-HXC-FUT-110/CTB-HXC-FUT-110.glb",
+   "web_glb": "library/furniture/CTB/CTB-HXC-FUT-110/CTB-HXC-FUT-110_web.glb",
+   "plan_svg": "library/furniture/CTB/CTB-HXC-FUT-110/CTB-HXC-FUT-110_plan.svg",
+   "ifc": "library/furniture/CTB/CTB-HXC-FUT-110/CTB-HXC-FUT-110.ifc",
+   "thumb": "library/furniture/CTB/CTB-HXC-FUT-110/CTB-HXC-FUT-110_thumb.png",
+   "textures": "library/furniture/CTB/CTB-HXC-FUT-110/textures/"
+  },
+  "web_glb_bytes": 101424,
+  "tris_full": 852,
+  "tris_web": 852,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Visual review: clean futuristic hex/glass-block/ribbed form, reads as intended.",
+  "status": "approved",
+  "finish": {
+   "shell": {
+    "material": "MAT-PNT-GWH-001",
+    "type": "paint",
+    "name_en": "White high-gloss lacquer",
+    "name_ar": "طلاء لاكيه أبيض لامع جدًا",
+    "colour_hex": "#f0efeb",
+    "colour_family": "white",
+    "colour_ar": "أبيض",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "white"
+  ],
+  "colour_options": [
+   "white",
+   "black"
+  ],
+  "material_types": [
+   "paint"
+  ],
+  "site_styles": {
+   "core": [
+    "futuristic",
+    "monochrome",
+    "modern"
+   ],
+   "works": []
+  }
+ },
+ {
+  "code": "CTB-HXC-FUT-090",
+  "type": "coffee_table",
+  "section": "furniture",
+  "form_family": "FUT",
+  "name_en": "Small hexagon cluster coffee table, black",
+  "name_ar": "ترابيزة قهوة سداسية صغيرة، أسود",
+  "styles": [
+   "modern"
+  ],
+  "rooms": [
+   "living",
+   "master_bedroom",
+   "majlis"
+  ],
+  "width_m": 0.909,
+  "depth_m": 0.907,
+  "height_m": 0.36,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.6,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "shell": [
+    "MAT-PNT-GBK-001",
+    "MAT-PNT-GWH-001",
+    "MAT-SLD-WHT-001"
+   ]
+  },
+  "default_materials": {
+   "shell": "MAT-PNT-GBK-001"
+  },
+  "price_tier": "premium",
+  "price_sar": 3200,
+  "price_estimated": true,
+  "spec_en": "Coffee table: the hexagon cluster with smaller cells in black gloss, (size to follow).",
+  "spec_ar": "ترابيزة قهوة: نفس العنقود بخلايا أصغر أسود لامع، (size to follow).",
+  "source": "Procedural (this library, tools/procedural/fut_b60.py, coffee_hex_cluster)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/furniture/CTB/CTB-HXC-FUT-090/CTB-HXC-FUT-090.blend",
+   "glb": "library/furniture/CTB/CTB-HXC-FUT-090/CTB-HXC-FUT-090.glb",
+   "web_glb": "library/furniture/CTB/CTB-HXC-FUT-090/CTB-HXC-FUT-090_web.glb",
+   "plan_svg": "library/furniture/CTB/CTB-HXC-FUT-090/CTB-HXC-FUT-090_plan.svg",
+   "ifc": "library/furniture/CTB/CTB-HXC-FUT-090/CTB-HXC-FUT-090.ifc",
+   "thumb": "library/furniture/CTB/CTB-HXC-FUT-090/CTB-HXC-FUT-090_thumb.png",
+   "textures": "library/furniture/CTB/CTB-HXC-FUT-090/textures/"
+  },
+  "web_glb_bytes": 101484,
+  "tris_full": 852,
+  "tris_web": 852,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Visual review: clean futuristic hex/glass-block/ribbed form, reads as intended.",
+  "status": "approved",
+  "finish": {
+   "shell": {
+    "material": "MAT-PNT-GBK-001",
+    "type": "paint",
+    "name_en": "Black high-gloss lacquer (piano finish)",
+    "name_ar": "طلاء لاكيه أسود لامع جدًا (تشطيب بيانو)",
+    "colour_hex": "#101010",
+    "colour_family": "black",
+    "colour_ar": "أسود",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "black"
+  ],
+  "colour_options": [
+   "black",
+   "white"
+  ],
+  "material_types": [
+   "paint"
+  ],
+  "site_styles": {
+   "core": [
+    "monochrome",
+    "modern",
+    "futuristic"
+   ],
+   "works": [
+    "gothic",
+    "art_deco"
+   ]
+  }
+ },
+ {
+  "code": "STB-BIA-FUT-042",
+  "type": "side_table",
+  "section": "furniture",
+  "form_family": "FUT",
+  "name_en": "Bias slot cylinder side table",
+  "name_ar": "ترابيزة جنب أسطوانة بشق مايل",
+  "styles": [
+   "modern"
+  ],
+  "rooms": [
+   "living",
+   "master_bedroom",
+   "home_office",
+   "majlis"
+  ],
+  "width_m": 0.42,
+  "depth_m": 0.42,
+  "height_m": 0.5,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.2,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "shell": [
+    "MAT-PNT-GWH-001",
+    "MAT-PNT-GBK-001",
+    "MAT-SLD-WHT-001"
+   ]
+  },
+  "default_materials": {
+   "shell": "MAT-PNT-GWH-001"
+  },
+  "price_tier": "mid",
+  "price_sar": 1300,
+  "price_estimated": true,
+  "spec_en": "Side table: a gloss cylinder with a slanted bias-cut slot through its front forming a tilted magazine recess under a level top, (size to follow).",
+  "spec_ar": "ترابيزة جنب: أسطوانة لامعة بشق مايل في وشها بيعمل مكان مايل للمجلات تحت سطح مستوي، (size to follow).",
+  "source": "Procedural (this library, tools/procedural/fut_b60.py, side_bias_cylinder)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/furniture/STB/STB-BIA-FUT-042/STB-BIA-FUT-042.blend",
+   "glb": "library/furniture/STB/STB-BIA-FUT-042/STB-BIA-FUT-042.glb",
+   "web_glb": "library/furniture/STB/STB-BIA-FUT-042/STB-BIA-FUT-042_web.glb",
+   "plan_svg": "library/furniture/STB/STB-BIA-FUT-042/STB-BIA-FUT-042_plan.svg",
+   "ifc": "library/furniture/STB/STB-BIA-FUT-042/STB-BIA-FUT-042.ifc",
+   "thumb": "library/furniture/STB/STB-BIA-FUT-042/STB-BIA-FUT-042_thumb.png",
+   "textures": "library/furniture/STB/STB-BIA-FUT-042/textures/"
+  },
+  "web_glb_bytes": 106816,
+  "tris_full": 1392,
+  "tris_web": 1392,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Visual review: clean futuristic hex/glass-block/ribbed form, reads as intended.",
+  "status": "approved",
+  "finish": {
+   "shell": {
+    "material": "MAT-PNT-GWH-001",
+    "type": "paint",
+    "name_en": "White high-gloss lacquer",
+    "name_ar": "طلاء لاكيه أبيض لامع جدًا",
+    "colour_hex": "#f0efeb",
+    "colour_family": "white",
+    "colour_ar": "أبيض",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "white"
+  ],
+  "colour_options": [
+   "white",
+   "black"
+  ],
+  "material_types": [
+   "paint"
+  ],
+  "site_styles": {
+   "core": [
+    "futuristic",
+    "monochrome",
+    "modern"
+   ],
+   "works": []
+  }
+ },
+ {
+  "code": "STB-BIA-FUT-036",
+  "type": "side_table",
+  "section": "furniture",
+  "form_family": "FUT",
+  "name_en": "Small bias slot side table, black",
+  "name_ar": "ترابيزة جنب شق مايل صغيرة، أسود",
+  "styles": [
+   "modern"
+  ],
+  "rooms": [
+   "living",
+   "master_bedroom",
+   "majlis",
+   "home_office"
+  ],
+  "width_m": 0.36,
+  "depth_m": 0.36,
+  "height_m": 0.52,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.2,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "shell": [
+    "MAT-PNT-GBK-001",
+    "MAT-PNT-GWH-001",
+    "MAT-SLD-WHT-001"
+   ]
+  },
+  "default_materials": {
+   "shell": "MAT-PNT-GBK-001"
+  },
+  "price_tier": "mid",
+  "price_sar": 1150,
+  "price_estimated": true,
+  "spec_en": "Side table 36 cm: the bias slot cylinder in black gloss, (size to follow).",
+  "spec_ar": "ترابيزة جنب 36 سم: نفس الأسطوانة أسود لامع، (size to follow).",
+  "source": "Procedural (this library, tools/procedural/fut_b60.py, side_bias_cylinder)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/furniture/STB/STB-BIA-FUT-036/STB-BIA-FUT-036.blend",
+   "glb": "library/furniture/STB/STB-BIA-FUT-036/STB-BIA-FUT-036.glb",
+   "web_glb": "library/furniture/STB/STB-BIA-FUT-036/STB-BIA-FUT-036_web.glb",
+   "plan_svg": "library/furniture/STB/STB-BIA-FUT-036/STB-BIA-FUT-036_plan.svg",
+   "ifc": "library/furniture/STB/STB-BIA-FUT-036/STB-BIA-FUT-036.ifc",
+   "thumb": "library/furniture/STB/STB-BIA-FUT-036/STB-BIA-FUT-036_thumb.png",
+   "textures": "library/furniture/STB/STB-BIA-FUT-036/textures/"
+  },
+  "web_glb_bytes": 107052,
+  "tris_full": 1392,
+  "tris_web": 1392,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Visual review: clean futuristic hex/glass-block/ribbed form, reads as intended.",
+  "status": "approved",
+  "finish": {
+   "shell": {
+    "material": "MAT-PNT-GBK-001",
+    "type": "paint",
+    "name_en": "Black high-gloss lacquer (piano finish)",
+    "name_ar": "طلاء لاكيه أسود لامع جدًا (تشطيب بيانو)",
+    "colour_hex": "#101010",
+    "colour_family": "black",
+    "colour_ar": "أسود",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "black"
+  ],
+  "colour_options": [
+   "black",
+   "white"
+  ],
+  "material_types": [
+   "paint"
+  ],
+  "site_styles": {
+   "core": [
+    "monochrome",
+    "modern",
+    "futuristic"
+   ],
+   "works": [
+    "gothic",
+    "art_deco"
+   ]
+  }
+ },
+ {
+  "code": "CNS-GLB-FUT-120",
+  "type": "console",
+  "section": "furniture",
+  "form_family": "FUT",
+  "name_en": "Clear glass block console",
+  "name_ar": "كونسول بلوكات زجاج شفاف",
+  "styles": [
+   "modern"
+  ],
+  "rooms": [
+   "entrance",
+   "living",
+   "majlis",
+   "dining"
+  ],
+  "width_m": 1.2,
+  "depth_m": 0.36,
+  "height_m": 0.8,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.4,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "glass": [
+    "MAT-GLS-CLR-001"
+   ],
+   "metal": [
+    "MAT-MET-CHR-001",
+    "MAT-MET-BLK-046"
+   ]
+  },
+  "default_materials": {
+   "glass": "MAT-GLS-CLR-001",
+   "metal": "MAT-MET-CHR-001"
+  },
+  "price_tier": "premium",
+  "price_sar": 5200,
+  "price_estimated": true,
+  "spec_en": "Console: a thick clear glass slab top on two stacked clear glass block legs with polished foot caps, (size to follow).",
+  "spec_ar": "كونسول: سطح زجاج شفاف تخين على رجلين من بلوكات زجاج شفاف فوق بعض بقواعد مصقولة، (size to follow).",
+  "source": "Procedural (this library, tools/procedural/fut_b60.py, console_glass_block)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/furniture/CNS/CNS-GLB-FUT-120/CNS-GLB-FUT-120.blend",
+   "glb": "library/furniture/CNS/CNS-GLB-FUT-120/CNS-GLB-FUT-120.glb",
+   "web_glb": "library/furniture/CNS/CNS-GLB-FUT-120/CNS-GLB-FUT-120_web.glb",
+   "plan_svg": "library/furniture/CNS/CNS-GLB-FUT-120/CNS-GLB-FUT-120_plan.svg",
+   "ifc": "library/furniture/CNS/CNS-GLB-FUT-120/CNS-GLB-FUT-120.ifc",
+   "thumb": "library/furniture/CNS/CNS-GLB-FUT-120/CNS-GLB-FUT-120_thumb.png",
+   "textures": "library/furniture/CNS/CNS-GLB-FUT-120/textures/"
+  },
+  "web_glb_bytes": 117204,
+  "tris_full": 1188,
+  "tris_web": 1188,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Visual review: clean futuristic hex/glass-block/ribbed form, reads as intended.",
+  "status": "approved",
+  "finish": {
+   "glass": {
+    "material": "MAT-GLS-CLR-001",
+    "type": "glass",
+    "name_en": "Clear glass",
+    "name_ar": "زجاج شفاف",
+    "colour_hex": "#f2f4f3",
+    "colour_family": "clear",
+    "colour_ar": "شفاف",
+    "colour_source": "from the material"
+   },
+   "metal": {
+    "material": "MAT-MET-CHR-001",
+    "type": "metal",
+    "name_en": "Polished chrome",
+    "name_ar": "كروم لامع",
+    "colour_hex": "#e2e3e7",
+    "colour_family": "silver",
+    "colour_ar": "فضي / كروم",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "clear",
+   "silver"
+  ],
+  "colour_options": [
+   "clear",
+   "silver",
+   "black"
+  ],
+  "material_types": [
+   "glass",
+   "metal"
+  ],
+  "site_styles": {
+   "core": [
+    "futuristic",
+    "modern",
+    "monochrome"
+   ],
+   "works": [
+    "bauhaus",
+    "brutalist"
+   ]
+  }
+ },
+ {
+  "code": "CNS-GLB-FUT-150",
+  "type": "console",
+  "section": "furniture",
+  "form_family": "FUT",
+  "name_en": "Long glass block console, black caps",
+  "name_ar": "كونسول بلوكات زجاج طويل، قواعد سودا",
+  "styles": [
+   "modern"
+  ],
+  "rooms": [
+   "entrance",
+   "living",
+   "dining",
+   "majlis"
+  ],
+  "width_m": 1.5,
+  "depth_m": 0.36,
+  "height_m": 0.8,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.4,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "glass": [
+    "MAT-GLS-CLR-001"
+   ],
+   "metal": [
+    "MAT-MET-BLK-046",
+    "MAT-MET-CHR-001"
+   ]
+  },
+  "default_materials": {
+   "glass": "MAT-GLS-CLR-001",
+   "metal": "MAT-MET-BLK-046"
+  },
+  "price_tier": "premium",
+  "price_sar": 6300,
+  "price_estimated": true,
+  "spec_en": "Console 150 cm: the glass block console with black foot caps, (size to follow).",
+  "spec_ar": "كونسول 150 سم: نفس الكونسول بقواعد سودا، (size to follow).",
+  "source": "Procedural (this library, tools/procedural/fut_b60.py, console_glass_block)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/furniture/CNS/CNS-GLB-FUT-150/CNS-GLB-FUT-150.blend",
+   "glb": "library/furniture/CNS/CNS-GLB-FUT-150/CNS-GLB-FUT-150.glb",
+   "web_glb": "library/furniture/CNS/CNS-GLB-FUT-150/CNS-GLB-FUT-150_web.glb",
+   "plan_svg": "library/furniture/CNS/CNS-GLB-FUT-150/CNS-GLB-FUT-150_plan.svg",
+   "ifc": "library/furniture/CNS/CNS-GLB-FUT-150/CNS-GLB-FUT-150.ifc",
+   "thumb": "library/furniture/CNS/CNS-GLB-FUT-150/CNS-GLB-FUT-150_thumb.png",
+   "textures": "library/furniture/CNS/CNS-GLB-FUT-150/textures/"
+  },
+  "web_glb_bytes": 229448,
+  "tris_full": 1188,
+  "tris_web": 1188,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Visual review: clean futuristic hex/glass-block/ribbed form, reads as intended.",
+  "status": "approved",
+  "finish": {
+   "glass": {
+    "material": "MAT-GLS-CLR-001",
+    "type": "glass",
+    "name_en": "Clear glass",
+    "name_ar": "زجاج شفاف",
+    "colour_hex": "#f2f4f3",
+    "colour_family": "clear",
+    "colour_ar": "شفاف",
+    "colour_source": "from the material"
+   },
+   "metal": {
+    "material": "MAT-MET-BLK-046",
+    "type": "metal",
+    "name_en": "Black powder-coated steel",
+    "name_ar": "حديد مطلي بالبودرة أسود",
+    "colour_hex": "#5c5c5e",
+    "colour_family": "black",
+    "colour_ar": "أسود",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "clear",
+   "black"
+  ],
+  "colour_options": [
+   "clear",
+   "black",
+   "silver"
+  ],
+  "material_types": [
+   "glass",
+   "metal"
+  ],
+  "site_styles": {
+   "core": [
+    "modern",
+    "futuristic",
+    "monochrome"
+   ],
+   "works": [
+    "industrial",
+    "loft",
+    "urban_modern",
+    "moody_modern",
+    "brutalist"
+   ]
+  }
+ },
+ {
+  "code": "WMU-HEX-FUT-240",
+  "type": "wall_unit",
+  "section": "furniture",
+  "form_family": "FUT",
+  "name_en": "Honeycomb hexagon wall unit",
+  "name_ar": "وحدة حيطة خلايا نحل سداسية",
+  "styles": [
+   "modern"
+  ],
+  "rooms": [
+   "living",
+   "home_office",
+   "majlis"
+  ],
+  "width_m": 2.349,
+  "depth_m": 0.3,
+  "height_m": 1.032,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.8,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "shell": [
+    "MAT-PNT-GWH-001",
+    "MAT-PNT-GBK-001",
+    "MAT-SLD-WHT-001"
+   ],
+   "door": [
+    "MAT-PNT-GBK-001",
+    "MAT-PNT-GWH-001",
+    "MAT-SLD-WHT-001"
+   ],
+   "light": [
+    "MAT-GLS-OPL-001"
+   ]
+  },
+  "default_materials": {
+   "shell": "MAT-PNT-GWH-001",
+   "door": "MAT-PNT-GBK-001",
+   "light": "MAT-GLS-OPL-001"
+  },
+  "price_tier": "luxury",
+  "price_sar": 9800,
+  "price_estimated": true,
+  "spec_en": "Wall media and storage unit 240 x 105 cm: a field of gloss hexagonal cells, open lit niches and closed push-open fronts; fix to the wall, (size to follow).",
+  "spec_ar": "وحدة حيطة للتلفزيون والتخزين 240 × 105 سم: خلايا سداسية لامعة، نيشات مفتوحة منورة ووشوش مقفولة بالضغط؛ تتثبت في الحيطة، (size to follow).",
+  "source": "Procedural (this library, tools/procedural/fut_b60.py, media_hex_wall)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/furniture/WMU/WMU-HEX-FUT-240/WMU-HEX-FUT-240.blend",
+   "glb": "library/furniture/WMU/WMU-HEX-FUT-240/WMU-HEX-FUT-240.glb",
+   "web_glb": "library/furniture/WMU/WMU-HEX-FUT-240/WMU-HEX-FUT-240_web.glb",
+   "plan_svg": "library/furniture/WMU/WMU-HEX-FUT-240/WMU-HEX-FUT-240_plan.svg",
+   "ifc": "library/furniture/WMU/WMU-HEX-FUT-240/WMU-HEX-FUT-240.ifc",
+   "thumb": "library/furniture/WMU/WMU-HEX-FUT-240/WMU-HEX-FUT-240_thumb.png",
+   "textures": "library/furniture/WMU/WMU-HEX-FUT-240/textures/"
+  },
+  "web_glb_bytes": 466904,
+  "tris_full": 4448,
+  "tris_web": 4448,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Visual review: clean futuristic hex/glass-block/ribbed form, reads as intended.",
+  "status": "approved",
+  "finish": {
+   "shell": {
+    "material": "MAT-PNT-GWH-001",
+    "type": "paint",
+    "name_en": "White high-gloss lacquer",
+    "name_ar": "طلاء لاكيه أبيض لامع جدًا",
+    "colour_hex": "#f0efeb",
+    "colour_family": "white",
+    "colour_ar": "أبيض",
+    "colour_source": "from the material"
+   },
+   "door": {
+    "material": "MAT-PNT-GBK-001",
+    "type": "paint",
+    "name_en": "Black high-gloss lacquer (piano finish)",
+    "name_ar": "طلاء لاكيه أسود لامع جدًا (تشطيب بيانو)",
+    "colour_hex": "#101010",
+    "colour_family": "black",
+    "colour_ar": "أسود",
+    "colour_source": "from the material"
+   },
+   "light": {
+    "material": "MAT-GLS-OPL-001",
+    "type": "glass",
+    "name_en": "Opal (frosted white) glass",
+    "name_ar": "زجاج أوبال أبيض مصنفر",
+    "colour_hex": "#ebeae5",
+    "colour_family": "white",
+    "colour_ar": "أبيض",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "white",
+   "black"
+  ],
+  "colour_options": [
+   "white",
+   "black"
+  ],
+  "material_types": [
+   "paint",
+   "glass"
+  ],
+  "site_styles": {
+   "core": [
+    "monochrome",
+    "futuristic",
+    "art_deco",
+    "modern"
+   ],
+   "works": []
+  }
+ },
+ {
+  "code": "WMU-HEX-FUT-180",
+  "type": "wall_unit",
+  "section": "furniture",
+  "form_family": "FUT",
+  "name_en": "Compact honeycomb wall unit, black",
+  "name_ar": "وحدة حيطة خلايا نحل صغيرة، أسود",
+  "styles": [
+   "modern"
+  ],
+  "rooms": [
+   "living",
+   "home_office",
+   "children_bedroom"
+  ],
+  "width_m": 1.656,
+  "depth_m": 0.3,
+  "height_m": 0.792,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.8,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "shell": [
+    "MAT-PNT-GBK-001",
+    "MAT-PNT-GWH-001",
+    "MAT-SLD-WHT-001"
+   ],
+   "door": [
+    "MAT-PNT-GWH-001",
+    "MAT-PNT-GBK-001",
+    "MAT-SLD-WHT-001"
+   ],
+   "light": [
+    "MAT-GLS-OPL-001"
+   ]
+  },
+  "default_materials": {
+   "shell": "MAT-PNT-GBK-001",
+   "door": "MAT-PNT-GWH-001",
+   "light": "MAT-GLS-OPL-001"
+  },
+  "price_tier": "luxury",
+  "price_sar": 7600,
+  "price_estimated": true,
+  "spec_en": "Wall unit 180 cm: the honeycomb unit in black gloss with white fronts, (size to follow).",
+  "spec_ar": "وحدة حيطة 180 سم: نفس الوحدة أسود لامع بوشوش بيضا، (size to follow).",
+  "source": "Procedural (this library, tools/procedural/fut_b60.py, media_hex_wall)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/furniture/WMU/WMU-HEX-FUT-180/WMU-HEX-FUT-180.blend",
+   "glb": "library/furniture/WMU/WMU-HEX-FUT-180/WMU-HEX-FUT-180.glb",
+   "web_glb": "library/furniture/WMU/WMU-HEX-FUT-180/WMU-HEX-FUT-180_web.glb",
+   "plan_svg": "library/furniture/WMU/WMU-HEX-FUT-180/WMU-HEX-FUT-180_plan.svg",
+   "ifc": "library/furniture/WMU/WMU-HEX-FUT-180/WMU-HEX-FUT-180.ifc",
+   "thumb": "library/furniture/WMU/WMU-HEX-FUT-180/WMU-HEX-FUT-180_thumb.png",
+   "textures": "library/furniture/WMU/WMU-HEX-FUT-180/textures/"
+  },
+  "web_glb_bytes": 305620,
+  "tris_full": 2368,
+  "tris_web": 2368,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Visual review: clean futuristic hex/glass-block/ribbed form, reads as intended.",
+  "status": "approved",
+  "finish": {
+   "shell": {
+    "material": "MAT-PNT-GBK-001",
+    "type": "paint",
+    "name_en": "Black high-gloss lacquer (piano finish)",
+    "name_ar": "طلاء لاكيه أسود لامع جدًا (تشطيب بيانو)",
+    "colour_hex": "#101010",
+    "colour_family": "black",
+    "colour_ar": "أسود",
+    "colour_source": "from the material"
+   },
+   "door": {
+    "material": "MAT-PNT-GWH-001",
+    "type": "paint",
+    "name_en": "White high-gloss lacquer",
+    "name_ar": "طلاء لاكيه أبيض لامع جدًا",
+    "colour_hex": "#f0efeb",
+    "colour_family": "white",
+    "colour_ar": "أبيض",
+    "colour_source": "from the material"
+   },
+   "light": {
+    "material": "MAT-GLS-OPL-001",
+    "type": "glass",
+    "name_en": "Opal (frosted white) glass",
+    "name_ar": "زجاج أوبال أبيض مصنفر",
+    "colour_hex": "#ebeae5",
+    "colour_family": "white",
+    "colour_ar": "أبيض",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "black",
+   "white"
+  ],
+  "colour_options": [
+   "black",
+   "white"
+  ],
+  "material_types": [
+   "paint",
+   "glass"
+  ],
+  "site_styles": {
+   "core": [
+    "monochrome",
+    "futuristic",
+    "art_deco",
+    "modern"
+   ],
+   "works": [
+    "gothic"
+   ]
+  }
+ },
+ {
+  "code": "DTB-HEX-FUT-150",
+  "type": "dining_table",
+  "section": "furniture",
+  "form_family": "FUT",
+  "name_en": "Hexagon dining table for six",
+  "name_ar": "ترابيزة سفرة سداسية لـ6",
+  "styles": [
+   "modern"
+  ],
+  "rooms": [
+   "dining",
+   "majlis"
+  ],
+  "width_m": 1.474,
+  "depth_m": 1.299,
+  "height_m": 0.75,
+  "seat_height_m": 0.75,
+  "seats": 6,
+  "clearance_m": {
+   "front": 0.9,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "top": [
+    "MAT-PNT-GWH-001",
+    "MAT-PNT-GBK-001",
+    "MAT-SLD-WHT-001"
+   ],
+   "base": [
+    "MAT-PNT-GWH-001",
+    "MAT-PNT-GBK-001",
+    "MAT-SLD-WHT-001"
+   ]
+  },
+  "default_materials": {
+   "top": "MAT-PNT-GWH-001",
+   "base": "MAT-PNT-GWH-001"
+  },
+  "price_tier": "luxury",
+  "price_sar": 8600,
+  "price_estimated": true,
+  "spec_en": "Dining table: a gloss hexagonal top with soft corners on a hexagonal gloss column and plate, seats six, (size to follow).",
+  "spec_ar": "ترابيزة سفرة: سطح سداسي لامع بأركان ناعمة على عمود وقاعدة سداسية لامعة، لـ6 أفراد، (size to follow).",
+  "source": "Procedural (this library, tools/procedural/fut_b60.py, dining_hex_top)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/furniture/DTB/DTB-HEX-FUT-150/DTB-HEX-FUT-150.blend",
+   "glb": "library/furniture/DTB/DTB-HEX-FUT-150/DTB-HEX-FUT-150.glb",
+   "web_glb": "library/furniture/DTB/DTB-HEX-FUT-150/DTB-HEX-FUT-150_web.glb",
+   "plan_svg": "library/furniture/DTB/DTB-HEX-FUT-150/DTB-HEX-FUT-150_plan.svg",
+   "ifc": "library/furniture/DTB/DTB-HEX-FUT-150/DTB-HEX-FUT-150.ifc",
+   "thumb": "library/furniture/DTB/DTB-HEX-FUT-150/DTB-HEX-FUT-150_thumb.png",
+   "textures": "library/furniture/DTB/DTB-HEX-FUT-150/textures/"
+  },
+  "web_glb_bytes": 99508,
+  "tris_full": 852,
+  "tris_web": 852,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Visual review: clean futuristic hex/glass-block/ribbed form, reads as intended.",
+  "status": "approved",
+  "finish": {
+   "top": {
+    "material": "MAT-PNT-GWH-001",
+    "type": "paint",
+    "name_en": "White high-gloss lacquer",
+    "name_ar": "طلاء لاكيه أبيض لامع جدًا",
+    "colour_hex": "#f0efeb",
+    "colour_family": "white",
+    "colour_ar": "أبيض",
+    "colour_source": "from the material"
+   },
+   "base": {
+    "material": "MAT-PNT-GWH-001",
+    "type": "paint",
+    "name_en": "White high-gloss lacquer",
+    "name_ar": "طلاء لاكيه أبيض لامع جدًا",
+    "colour_hex": "#f0efeb",
+    "colour_family": "white",
+    "colour_ar": "أبيض",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "white"
+  ],
+  "colour_options": [
+   "white",
+   "black"
+  ],
+  "material_types": [
+   "paint"
+  ],
+  "site_styles": {
+   "core": [
+    "futuristic",
+    "monochrome",
+    "modern"
+   ],
+   "works": []
+  }
+ },
+ {
+  "code": "DTB-HEX-FUT-130",
+  "type": "dining_table",
+  "section": "furniture",
+  "form_family": "FUT",
+  "name_en": "Hexagon dining table 130, black",
+  "name_ar": "ترابيزة سفرة سداسية 130، أسود",
+  "styles": [
+   "modern"
+  ],
+  "rooms": [
+   "dining"
+  ],
+  "width_m": 1.294,
+  "depth_m": 1.143,
+  "height_m": 0.75,
+  "seat_height_m": 0.75,
+  "seats": 6,
+  "clearance_m": {
+   "front": 0.9,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "top": [
+    "MAT-PNT-GBK-001",
+    "MAT-PNT-GWH-001",
+    "MAT-SLD-WHT-001"
+   ],
+   "base": [
+    "MAT-PNT-GBK-001",
+    "MAT-PNT-GWH-001",
+    "MAT-SLD-WHT-001"
+   ]
+  },
+  "default_materials": {
+   "top": "MAT-PNT-GBK-001",
+   "base": "MAT-PNT-GBK-001"
+  },
+  "price_tier": "luxury",
+  "price_sar": 7400,
+  "price_estimated": true,
+  "spec_en": "Dining table: the hexagon table at 130 cm across in black gloss, (size to follow).",
+  "spec_ar": "ترابيزة سفرة: نفس الترابيزة السداسية بعرض 130 سم أسود لامع، (size to follow).",
+  "source": "Procedural (this library, tools/procedural/fut_b60.py, dining_hex_top)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/furniture/DTB/DTB-HEX-FUT-130/DTB-HEX-FUT-130.blend",
+   "glb": "library/furniture/DTB/DTB-HEX-FUT-130/DTB-HEX-FUT-130.glb",
+   "web_glb": "library/furniture/DTB/DTB-HEX-FUT-130/DTB-HEX-FUT-130_web.glb",
+   "plan_svg": "library/furniture/DTB/DTB-HEX-FUT-130/DTB-HEX-FUT-130_plan.svg",
+   "ifc": "library/furniture/DTB/DTB-HEX-FUT-130/DTB-HEX-FUT-130.ifc",
+   "thumb": "library/furniture/DTB/DTB-HEX-FUT-130/DTB-HEX-FUT-130_thumb.png",
+   "textures": "library/furniture/DTB/DTB-HEX-FUT-130/textures/"
+  },
+  "web_glb_bytes": 99728,
+  "tris_full": 852,
+  "tris_web": 852,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Visual review: clean futuristic hex/glass-block/ribbed form, reads as intended.",
+  "status": "approved",
+  "finish": {
+   "top": {
+    "material": "MAT-PNT-GBK-001",
+    "type": "paint",
+    "name_en": "Black high-gloss lacquer (piano finish)",
+    "name_ar": "طلاء لاكيه أسود لامع جدًا (تشطيب بيانو)",
+    "colour_hex": "#101010",
+    "colour_family": "black",
+    "colour_ar": "أسود",
+    "colour_source": "from the material"
+   },
+   "base": {
+    "material": "MAT-PNT-GBK-001",
+    "type": "paint",
+    "name_en": "Black high-gloss lacquer (piano finish)",
+    "name_ar": "طلاء لاكيه أسود لامع جدًا (تشطيب بيانو)",
+    "colour_hex": "#101010",
+    "colour_family": "black",
+    "colour_ar": "أسود",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "black"
+  ],
+  "colour_options": [
+   "black",
+   "white"
+  ],
+  "material_types": [
+   "paint"
+  ],
+  "site_styles": {
+   "core": [
+    "monochrome",
+    "modern",
+    "futuristic"
+   ],
+   "works": [
+    "art_deco",
+    "gothic"
+   ]
+  }
+ },
+ {
+  "code": "DCH-RBB-FUT-048",
+  "type": "dining_chair",
+  "section": "furniture",
+  "form_family": "FUT",
+  "name_en": "Rib cage back dining chair",
+  "name_ar": "كرسي سفرة بضهر ضلوع",
+  "styles": [
+   "modern"
+  ],
+  "rooms": [
+   "dining",
+   "home_office"
+  ],
+  "width_m": 0.48,
+  "depth_m": 0.49,
+  "height_m": 0.842,
+  "seat_height_m": 0.46,
+  "seats": 1,
+  "clearance_m": {
+   "front": 0.3,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "fabric": [
+    "MAT-LEA-WHT-029",
+    "MAT-BCL-GRY-001",
+    "MAT-FAB-FOG-066",
+    "MAT-LEA-BLK-029",
+    "MAT-FAB-GRY-084"
+   ],
+   "metal": [
+    "MAT-MET-CHR-001",
+    "MAT-MET-BLK-046"
+   ],
+   "shell": [
+    "MAT-PNT-GWH-001",
+    "MAT-PNT-GBK-001",
+    "MAT-SLD-WHT-001"
+   ]
+  },
+  "default_materials": {
+   "fabric": "MAT-LEA-WHT-029",
+   "metal": "MAT-MET-CHR-001",
+   "shell": "MAT-PNT-GWH-001"
+  },
+  "price_tier": "mid",
+  "price_sar": 1450,
+  "price_estimated": true,
+  "spec_en": "Dining chair: a white leather seat on a gloss seat frame with a curved cage back of slim polished vertical ribs, on four slim legs, (size to follow).",
+  "spec_ar": "كرسي سفرة: قعدة جلد أبيض على فريم قعدة لامع بضهر قفص منحني من ضلوع رأسية رفيعة مصقولة، على 4 رجول رفيعة، (size to follow).",
+  "source": "Procedural (this library, tools/procedural/fut_b60.py, dining_chair_rib_back)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/furniture/DCH/DCH-RBB-FUT-048/DCH-RBB-FUT-048.blend",
+   "glb": "library/furniture/DCH/DCH-RBB-FUT-048/DCH-RBB-FUT-048.glb",
+   "web_glb": "library/furniture/DCH/DCH-RBB-FUT-048/DCH-RBB-FUT-048_web.glb",
+   "plan_svg": "library/furniture/DCH/DCH-RBB-FUT-048/DCH-RBB-FUT-048_plan.svg",
+   "ifc": "library/furniture/DCH/DCH-RBB-FUT-048/DCH-RBB-FUT-048.ifc",
+   "thumb": "library/furniture/DCH/DCH-RBB-FUT-048/DCH-RBB-FUT-048_thumb.png",
+   "textures": "library/furniture/DCH/DCH-RBB-FUT-048/textures/"
+  },
+  "web_glb_bytes": 794804,
+  "tris_full": 2120,
+  "tris_web": 2120,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Visual review: clean futuristic hex/glass-block/ribbed form, reads as intended.",
+  "status": "approved",
+  "finish": {
+   "fabric": {
+    "material": "MAT-LEA-WHT-029",
+    "type": "leather",
+    "name_en": "Full-grain leather, white",
+    "name_ar": "جلد طبيعي فل جرين، أبيض",
+    "colour_hex": "#e7e3da",
+    "colour_family": "white",
+    "colour_ar": "أبيض",
+    "colour_source": "from the material"
+   },
+   "metal": {
+    "material": "MAT-MET-CHR-001",
+    "type": "metal",
+    "name_en": "Polished chrome",
+    "name_ar": "كروم لامع",
+    "colour_hex": "#e2e3e7",
+    "colour_family": "silver",
+    "colour_ar": "فضي / كروم",
+    "colour_source": "from the material"
+   },
+   "shell": {
+    "material": "MAT-PNT-GWH-001",
+    "type": "paint",
+    "name_en": "White high-gloss lacquer",
+    "name_ar": "طلاء لاكيه أبيض لامع جدًا",
+    "colour_hex": "#f0efeb",
+    "colour_family": "white",
+    "colour_ar": "أبيض",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "white",
+   "silver"
+  ],
+  "colour_options": [
+   "white",
+   "grey",
+   "black",
+   "silver"
+  ],
+  "material_types": [
+   "leather",
+   "metal",
+   "paint"
+  ],
+  "site_styles": {
+   "core": [
+    "futuristic",
+    "monochrome",
+    "modern"
+   ],
+   "works": [
+    "bauhaus",
+    "loft",
+    "industrial",
+    "modern_luxury"
+   ]
+  }
+ },
+ {
+  "code": "DCH-RBB-FUT-049",
+  "type": "dining_chair",
+  "section": "furniture",
+  "form_family": "FUT",
+  "name_en": "Rib cage back dining chair, black",
+  "name_ar": "كرسي سفرة ضهر ضلوع، أسود",
+  "styles": [
+   "modern"
+  ],
+  "rooms": [
+   "dining"
+  ],
+  "width_m": 0.48,
+  "depth_m": 0.49,
+  "height_m": 0.842,
+  "seat_height_m": 0.46,
+  "seats": 1,
+  "clearance_m": {
+   "front": 0.3,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "fabric": [
+    "MAT-BCL-GRY-001",
+    "MAT-LEA-WHT-029",
+    "MAT-FAB-FOG-066",
+    "MAT-LEA-BLK-029",
+    "MAT-FAB-GRY-084"
+   ],
+   "metal": [
+    "MAT-MET-BLK-046",
+    "MAT-MET-CHR-001"
+   ],
+   "shell": [
+    "MAT-PNT-GBK-001",
+    "MAT-PNT-GWH-001",
+    "MAT-SLD-WHT-001"
+   ]
+  },
+  "default_materials": {
+   "fabric": "MAT-BCL-GRY-001",
+   "metal": "MAT-MET-BLK-046",
+   "shell": "MAT-PNT-GBK-001"
+  },
+  "price_tier": "mid",
+  "price_sar": 1450,
+  "price_estimated": true,
+  "spec_en": "Dining chair: the rib back chair in black with grey boucle, (size to follow).",
+  "spec_ar": "كرسي سفرة: نفس الكرسي أسود ببوكليه رمادي، (size to follow).",
+  "source": "Procedural (this library, tools/procedural/fut_b60.py, dining_chair_rib_back)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/furniture/DCH/DCH-RBB-FUT-049/DCH-RBB-FUT-049.blend",
+   "glb": "library/furniture/DCH/DCH-RBB-FUT-049/DCH-RBB-FUT-049.glb",
+   "web_glb": "library/furniture/DCH/DCH-RBB-FUT-049/DCH-RBB-FUT-049_web.glb",
+   "plan_svg": "library/furniture/DCH/DCH-RBB-FUT-049/DCH-RBB-FUT-049_plan.svg",
+   "ifc": "library/furniture/DCH/DCH-RBB-FUT-049/DCH-RBB-FUT-049.ifc",
+   "thumb": "library/furniture/DCH/DCH-RBB-FUT-049/DCH-RBB-FUT-049_thumb.png",
+   "textures": "library/furniture/DCH/DCH-RBB-FUT-049/textures/"
+  },
+  "web_glb_bytes": 290696,
+  "tris_full": 2120,
+  "tris_web": 2120,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Visual review: clean futuristic hex/glass-block/ribbed form, reads as intended.",
+  "status": "approved",
+  "finish": {
+   "fabric": {
+    "material": "MAT-BCL-GRY-001",
+    "type": "fabric",
+    "name_en": "Boucle upholstery fabric, grey",
+    "name_ar": "قماش بوكليه، رمادي",
+    "colour_hex": "#9f9c96",
+    "colour_family": "grey",
+    "colour_ar": "رمادي",
+    "colour_source": "from the material"
+   },
+   "metal": {
+    "material": "MAT-MET-BLK-046",
+    "type": "metal",
+    "name_en": "Black powder-coated steel",
+    "name_ar": "حديد مطلي بالبودرة أسود",
+    "colour_hex": "#5c5c5e",
+    "colour_family": "black",
+    "colour_ar": "أسود",
+    "colour_source": "from the material"
+   },
+   "shell": {
+    "material": "MAT-PNT-GBK-001",
+    "type": "paint",
+    "name_en": "Black high-gloss lacquer (piano finish)",
+    "name_ar": "طلاء لاكيه أسود لامع جدًا (تشطيب بيانو)",
+    "colour_hex": "#101010",
+    "colour_family": "black",
+    "colour_ar": "أسود",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "grey",
+   "black"
+  ],
+  "colour_options": [
+   "grey",
+   "white",
+   "black",
+   "silver"
+  ],
+  "material_types": [
+   "fabric",
+   "metal",
+   "paint"
+  ],
+  "site_styles": {
+   "core": [
+    "monochrome",
+    "modern",
+    "futuristic",
+    "gothic"
+   ],
+   "works": [
+    "moody_modern",
+    "industrial",
+    "urban_modern",
+    "loft",
+    "modern_luxury",
+    "art_deco"
+   ]
+  }
+ },
+ {
+  "code": "BED-HXH-FUT-180",
+  "type": "bed",
+  "section": "furniture",
+  "form_family": "FUT",
+  "name_en": "Honeycomb headboard bed, king",
+  "name_ar": "سرير بضهر خلايا نحل، كينج",
+  "styles": [
+   "modern"
+  ],
+  "rooms": [
+   "master_bedroom"
+  ],
+  "width_m": 1.928,
+  "depth_m": 2.188,
+  "height_m": 1.3,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.6,
+   "back": 0.0,
+   "left": 0.6,
+   "right": 0.6
+  },
+  "parts": {
+   "shell": [
+    "MAT-PNT-GWH-001",
+    "MAT-PNT-GBK-001",
+    "MAT-SLD-WHT-001"
+   ],
+   "fabric": [
+    "MAT-LEA-WHT-029",
+    "MAT-BCL-GRY-001",
+    "MAT-FAB-FOG-066",
+    "MAT-LEA-BLK-029",
+    "MAT-FAB-GRY-084"
+   ],
+   "base": [
+    "MAT-MET-BLK-046",
+    "MAT-MET-CHR-001"
+   ],
+   "light": [
+    "MAT-GLS-OPL-001"
+   ],
+   "bedding": [
+    "MAT-FAB-WHT-066",
+    "MAT-FAB-FOG-066",
+    "MAT-FAB-STN-066"
+   ],
+   "cushion": [
+    "MAT-FAB-FOG-066",
+    "MAT-BCL-GRY-001",
+    "MAT-LEA-WHT-029"
+   ]
+  },
+  "default_materials": {
+   "shell": "MAT-PNT-GWH-001",
+   "fabric": "MAT-LEA-WHT-029",
+   "base": "MAT-MET-BLK-046",
+   "light": "MAT-GLS-OPL-001",
+   "bedding": "MAT-FAB-WHT-066",
+   "cushion": "MAT-FAB-FOG-066"
+  },
+  "price_tier": "luxury",
+  "price_sar": 16200,
+  "price_estimated": true,
+  "spec_en": "Bed: a white leather base with a headboard of gloss hexagonal cells, some filled with puffed upholstered hexagon pads, LED glowing behind, (size to follow).",
+  "spec_ar": "سرير: قاعدة جلد أبيض بضهر من خلايا سداسية لامعة، بعضها مليان بمخدات سداسية منجدة، بإضاءة LED ورا، (size to follow).",
+  "source": "Procedural (this library, tools/procedural/fut_b60.py, bed_hex_headboard)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/furniture/BED/BED-HXH-FUT-180/BED-HXH-FUT-180.blend",
+   "glb": "library/furniture/BED/BED-HXH-FUT-180/BED-HXH-FUT-180.glb",
+   "web_glb": "library/furniture/BED/BED-HXH-FUT-180/BED-HXH-FUT-180_web.glb",
+   "plan_svg": "library/furniture/BED/BED-HXH-FUT-180/BED-HXH-FUT-180_plan.svg",
+   "ifc": "library/furniture/BED/BED-HXH-FUT-180/BED-HXH-FUT-180.ifc",
+   "thumb": "library/furniture/BED/BED-HXH-FUT-180/BED-HXH-FUT-180_thumb.png",
+   "textures": "library/furniture/BED/BED-HXH-FUT-180/textures/"
+  },
+  "web_glb_bytes": 577464,
+  "tris_full": 107544,
+  "tris_web": 100000,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Visual review: clean futuristic hex/glass-block/ribbed form, reads as intended.",
+  "status": "approved",
+  "finish": {
+   "shell": {
+    "material": "MAT-PNT-GWH-001",
+    "type": "paint",
+    "name_en": "White high-gloss lacquer",
+    "name_ar": "طلاء لاكيه أبيض لامع جدًا",
+    "colour_hex": "#f0efeb",
+    "colour_family": "white",
+    "colour_ar": "أبيض",
+    "colour_source": "from the material"
+   },
+   "fabric": {
+    "material": "MAT-LEA-WHT-029",
+    "type": "leather",
+    "name_en": "Full-grain leather, white",
+    "name_ar": "جلد طبيعي فل جرين، أبيض",
+    "colour_hex": "#e7e3da",
+    "colour_family": "white",
+    "colour_ar": "أبيض",
+    "colour_source": "from the material"
+   },
+   "base": {
+    "material": "MAT-MET-BLK-046",
+    "type": "metal",
+    "name_en": "Black powder-coated steel",
+    "name_ar": "حديد مطلي بالبودرة أسود",
+    "colour_hex": "#5c5c5e",
+    "colour_family": "black",
+    "colour_ar": "أسود",
+    "colour_source": "from the material"
+   },
+   "light": {
+    "material": "MAT-GLS-OPL-001",
+    "type": "glass",
+    "name_en": "Opal (frosted white) glass",
+    "name_ar": "زجاج أوبال أبيض مصنفر",
+    "colour_hex": "#ebeae5",
+    "colour_family": "white",
+    "colour_ar": "أبيض",
+    "colour_source": "from the material"
+   },
+   "bedding": {
+    "material": "MAT-FAB-WHT-066",
+    "type": "fabric",
+    "name_en": "Cotton-linen bedding fabric, off-white",
+    "name_ar": "قماش مفارش قطن وكتان، أبيض مائل للعاجي",
+    "colour_hex": "#e5e2d6",
+    "colour_family": "cream",
+    "colour_ar": "أوف وايت / كريمي",
+    "colour_source": "from the material"
+   },
+   "cushion": {
+    "material": "MAT-FAB-FOG-066",
+    "type": "fabric",
+    "name_en": "Linen-look fabric, light fog grey",
+    "name_ar": "قماش بمظهر الكتان، رمادي فاتح ضبابي",
+    "colour_hex": "#bdbeb9",
+    "colour_family": "grey",
+    "colour_ar": "رمادي",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "white",
+   "black",
+   "cream",
+   "grey"
+  ],
+  "colour_options": [
+   "white",
+   "black",
+   "grey",
+   "silver",
+   "cream"
+  ],
+  "material_types": [
+   "paint",
+   "leather",
+   "metal",
+   "glass",
+   "fabric"
+  ],
+  "site_styles": {
+   "core": [
+    "futuristic",
+    "monochrome",
+    "industrial",
+    "loft",
+    "modern",
+    "hotel_luxe"
+   ],
+   "works": [
+    "urban_modern",
+    "moody_modern",
+    "modern_luxury"
+   ]
+  }
+ },
+ {
+  "code": "BED-HXH-FUT-160",
+  "type": "bed",
+  "section": "furniture",
+  "form_family": "FUT",
+  "name_en": "Honeycomb headboard bed, queen, black",
+  "name_ar": "سرير خلايا نحل كوين، أسود",
+  "styles": [
+   "modern"
+  ],
+  "rooms": [
+   "master_bedroom"
+  ],
+  "width_m": 1.728,
+  "depth_m": 2.188,
+  "height_m": 1.3,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.6,
+   "back": 0.0,
+   "left": 0.6,
+   "right": 0.6
+  },
+  "parts": {
+   "shell": [
+    "MAT-PNT-GBK-001",
+    "MAT-PNT-GWH-001",
+    "MAT-SLD-WHT-001"
+   ],
+   "fabric": [
+    "MAT-BCL-GRY-001",
+    "MAT-LEA-WHT-029",
+    "MAT-FAB-FOG-066",
+    "MAT-LEA-BLK-029",
+    "MAT-FAB-GRY-084"
+   ],
+   "base": [
+    "MAT-MET-BLK-046",
+    "MAT-MET-CHR-001"
+   ],
+   "light": [
+    "MAT-GLS-OPL-001"
+   ],
+   "bedding": [
+    "MAT-FAB-WHT-066",
+    "MAT-FAB-FOG-066",
+    "MAT-FAB-STN-066"
+   ],
+   "cushion": [
+    "MAT-FAB-FOG-066",
+    "MAT-BCL-GRY-001",
+    "MAT-LEA-WHT-029"
+   ]
+  },
+  "default_materials": {
+   "shell": "MAT-PNT-GBK-001",
+   "fabric": "MAT-BCL-GRY-001",
+   "base": "MAT-MET-BLK-046",
+   "light": "MAT-GLS-OPL-001",
+   "bedding": "MAT-FAB-WHT-066",
+   "cushion": "MAT-FAB-FOG-066"
+  },
+  "price_tier": "luxury",
+  "price_sar": 14700,
+  "price_estimated": true,
+  "spec_en": "Bed 160: the honeycomb bed in black gloss with grey boucle pads, (size to follow).",
+  "spec_ar": "سرير 160: نفس السرير أسود لامع بمخدات بوكليه رمادي، (size to follow).",
+  "source": "Procedural (this library, tools/procedural/fut_b60.py, bed_hex_headboard)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/furniture/BED/BED-HXH-FUT-160/BED-HXH-FUT-160.blend",
+   "glb": "library/furniture/BED/BED-HXH-FUT-160/BED-HXH-FUT-160.glb",
+   "web_glb": "library/furniture/BED/BED-HXH-FUT-160/BED-HXH-FUT-160_web.glb",
+   "plan_svg": "library/furniture/BED/BED-HXH-FUT-160/BED-HXH-FUT-160_plan.svg",
+   "ifc": "library/furniture/BED/BED-HXH-FUT-160/BED-HXH-FUT-160.ifc",
+   "thumb": "library/furniture/BED/BED-HXH-FUT-160/BED-HXH-FUT-160_thumb.png",
+   "textures": "library/furniture/BED/BED-HXH-FUT-160/textures/"
+  },
+  "web_glb_bytes": 604936,
+  "tris_full": 107500,
+  "tris_web": 100000,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Visual review: clean futuristic hex/glass-block/ribbed form, reads as intended.",
+  "status": "approved",
+  "finish": {
+   "shell": {
+    "material": "MAT-PNT-GBK-001",
+    "type": "paint",
+    "name_en": "Black high-gloss lacquer (piano finish)",
+    "name_ar": "طلاء لاكيه أسود لامع جدًا (تشطيب بيانو)",
+    "colour_hex": "#101010",
+    "colour_family": "black",
+    "colour_ar": "أسود",
+    "colour_source": "from the material"
+   },
+   "fabric": {
+    "material": "MAT-BCL-GRY-001",
+    "type": "fabric",
+    "name_en": "Boucle upholstery fabric, grey",
+    "name_ar": "قماش بوكليه، رمادي",
+    "colour_hex": "#9f9c96",
+    "colour_family": "grey",
+    "colour_ar": "رمادي",
+    "colour_source": "from the material"
+   },
+   "base": {
+    "material": "MAT-MET-BLK-046",
+    "type": "metal",
+    "name_en": "Black powder-coated steel",
+    "name_ar": "حديد مطلي بالبودرة أسود",
+    "colour_hex": "#5c5c5e",
+    "colour_family": "black",
+    "colour_ar": "أسود",
+    "colour_source": "from the material"
+   },
+   "light": {
+    "material": "MAT-GLS-OPL-001",
+    "type": "glass",
+    "name_en": "Opal (frosted white) glass",
+    "name_ar": "زجاج أوبال أبيض مصنفر",
+    "colour_hex": "#ebeae5",
+    "colour_family": "white",
+    "colour_ar": "أبيض",
+    "colour_source": "from the material"
+   },
+   "bedding": {
+    "material": "MAT-FAB-WHT-066",
+    "type": "fabric",
+    "name_en": "Cotton-linen bedding fabric, off-white",
+    "name_ar": "قماش مفارش قطن وكتان، أبيض مائل للعاجي",
+    "colour_hex": "#e5e2d6",
+    "colour_family": "cream",
+    "colour_ar": "أوف وايت / كريمي",
+    "colour_source": "from the material"
+   },
+   "cushion": {
+    "material": "MAT-FAB-FOG-066",
+    "type": "fabric",
+    "name_en": "Linen-look fabric, light fog grey",
+    "name_ar": "قماش بمظهر الكتان، رمادي فاتح ضبابي",
+    "colour_hex": "#bdbeb9",
+    "colour_family": "grey",
+    "colour_ar": "رمادي",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "black",
+   "grey",
+   "white",
+   "cream"
+  ],
+  "colour_options": [
+   "black",
+   "white",
+   "grey",
+   "silver",
+   "cream"
+  ],
+  "material_types": [
+   "paint",
+   "fabric",
+   "metal",
+   "glass"
+  ],
+  "site_styles": {
+   "core": [
+    "monochrome",
+    "modern",
+    "futuristic",
+    "art_deco",
+    "gothic"
+   ],
+   "works": [
+    "moody_modern",
+    "urban_modern",
+    "industrial",
+    "loft",
+    "modern_luxury",
+    "hotel_luxe"
+   ]
+  }
+ },
+ {
+  "code": "WRD-GRB-FUT-160",
+  "type": "wardrobe",
+  "section": "furniture",
+  "form_family": "FUT",
+  "name_en": "Fluted glass door wardrobe with LED",
+  "name_ar": "دولاب ضلف زجاج مضلع بإضاءة LED",
+  "styles": [
+   "modern"
+  ],
+  "rooms": [
+   "master_bedroom",
+   "entrance"
+  ],
+  "width_m": 1.6,
+  "depth_m": 0.615,
+  "height_m": 2.2,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.9,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "shell": [
+    "MAT-PNT-GWH-001",
+    "MAT-PNT-GBK-001",
+    "MAT-SLD-WHT-001"
+   ],
+   "glass": [
+    "MAT-GLS-CLR-001"
+   ],
+   "metal": [
+    "MAT-MET-CHR-001",
+    "MAT-MET-BLK-046"
+   ],
+   "light": [
+    "MAT-GLS-OPL-001"
+   ],
+   "base": [
+    "MAT-MET-BLK-046",
+    "MAT-MET-CHR-001"
+   ]
+  },
+  "default_materials": {
+   "shell": "MAT-PNT-GWH-001",
+   "glass": "MAT-GLS-CLR-001",
+   "metal": "MAT-MET-CHR-001",
+   "light": "MAT-GLS-OPL-001",
+   "base": "MAT-MET-BLK-046"
+  },
+  "price_tier": "luxury",
+  "price_sar": 15800,
+  "price_estimated": true,
+  "spec_en": "Wardrobe: a gloss carcass with fluted clear glass doors in slim polished frames and LED lines inside, on a recessed plinth, (size to follow).",
+  "spec_ar": "دولاب: جسم لامع بضلف زجاج شفاف مضلع في فريمات رفيعة مصقولة وخطوط LED جوه، على قاعدة داخلة، (size to follow).",
+  "source": "Procedural (this library, tools/procedural/fut_b60.py, wardrobe_glass_rib)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/furniture/WRD/WRD-GRB-FUT-160/WRD-GRB-FUT-160.blend",
+   "glb": "library/furniture/WRD/WRD-GRB-FUT-160/WRD-GRB-FUT-160.glb",
+   "web_glb": "library/furniture/WRD/WRD-GRB-FUT-160/WRD-GRB-FUT-160_web.glb",
+   "plan_svg": "library/furniture/WRD/WRD-GRB-FUT-160/WRD-GRB-FUT-160_plan.svg",
+   "ifc": "library/furniture/WRD/WRD-GRB-FUT-160/WRD-GRB-FUT-160.ifc",
+   "thumb": "library/furniture/WRD/WRD-GRB-FUT-160/WRD-GRB-FUT-160_thumb.png",
+   "textures": "library/furniture/WRD/WRD-GRB-FUT-160/textures/"
+  },
+  "web_glb_bytes": 582432,
+  "tris_full": 6056,
+  "tris_web": 6056,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Visual review: clean futuristic hex/glass-block/ribbed form, reads as intended.",
+  "status": "approved",
+  "finish": {
+   "shell": {
+    "material": "MAT-PNT-GWH-001",
+    "type": "paint",
+    "name_en": "White high-gloss lacquer",
+    "name_ar": "طلاء لاكيه أبيض لامع جدًا",
+    "colour_hex": "#f0efeb",
+    "colour_family": "white",
+    "colour_ar": "أبيض",
+    "colour_source": "from the material"
+   },
+   "glass": {
+    "material": "MAT-GLS-CLR-001",
+    "type": "glass",
+    "name_en": "Clear glass",
+    "name_ar": "زجاج شفاف",
+    "colour_hex": "#f2f4f3",
+    "colour_family": "clear",
+    "colour_ar": "شفاف",
+    "colour_source": "from the material"
+   },
+   "metal": {
+    "material": "MAT-MET-CHR-001",
+    "type": "metal",
+    "name_en": "Polished chrome",
+    "name_ar": "كروم لامع",
+    "colour_hex": "#e2e3e7",
+    "colour_family": "silver",
+    "colour_ar": "فضي / كروم",
+    "colour_source": "from the material"
+   },
+   "light": {
+    "material": "MAT-GLS-OPL-001",
+    "type": "glass",
+    "name_en": "Opal (frosted white) glass",
+    "name_ar": "زجاج أوبال أبيض مصنفر",
+    "colour_hex": "#ebeae5",
+    "colour_family": "white",
+    "colour_ar": "أبيض",
+    "colour_source": "from the material"
+   },
+   "base": {
+    "material": "MAT-MET-BLK-046",
+    "type": "metal",
+    "name_en": "Black powder-coated steel",
+    "name_ar": "حديد مطلي بالبودرة أسود",
+    "colour_hex": "#5c5c5e",
+    "colour_family": "black",
+    "colour_ar": "أسود",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "white",
+   "clear",
+   "silver",
+   "black"
+  ],
+  "colour_options": [
+   "white",
+   "black",
+   "clear",
+   "silver"
+  ],
+  "material_types": [
+   "paint",
+   "glass",
+   "metal"
+  ],
+  "site_styles": {
+   "core": [
+    "futuristic",
+    "monochrome",
+    "modern"
+   ],
+   "works": [
+    "bauhaus",
+    "loft",
+    "urban_modern",
+    "industrial",
+    "moody_modern",
+    "art_deco"
+   ]
+  }
+ },
+ {
+  "code": "WRD-GRB-FUT-200",
+  "type": "wardrobe",
+  "section": "furniture",
+  "form_family": "FUT",
+  "name_en": "Wide fluted glass wardrobe, black",
+  "name_ar": "دولاب زجاج مضلع عريض، أسود",
+  "styles": [
+   "modern"
+  ],
+  "rooms": [
+   "master_bedroom"
+  ],
+  "width_m": 2.0,
+  "depth_m": 0.615,
+  "height_m": 2.2,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.9,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "shell": [
+    "MAT-PNT-GBK-001",
+    "MAT-PNT-GWH-001",
+    "MAT-SLD-WHT-001"
+   ],
+   "glass": [
+    "MAT-GLS-CLR-001"
+   ],
+   "metal": [
+    "MAT-MET-BLK-046",
+    "MAT-MET-CHR-001"
+   ],
+   "light": [
+    "MAT-GLS-OPL-001"
+   ],
+   "base": [
+    "MAT-MET-BLK-046",
+    "MAT-MET-CHR-001"
+   ]
+  },
+  "default_materials": {
+   "shell": "MAT-PNT-GBK-001",
+   "glass": "MAT-GLS-CLR-001",
+   "metal": "MAT-MET-BLK-046",
+   "light": "MAT-GLS-OPL-001",
+   "base": "MAT-MET-BLK-046"
+  },
+  "price_tier": "luxury",
+  "price_sar": 18900,
+  "price_estimated": true,
+  "spec_en": "Wardrobe 200 cm: the fluted glass wardrobe with a black carcass and black frames, (size to follow).",
+  "spec_ar": "دولاب 200 سم: نفس الدولاب بجسم أسود وفريمات سودا، (size to follow).",
+  "source": "Procedural (this library, tools/procedural/fut_b60.py, wardrobe_glass_rib)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/furniture/WRD/WRD-GRB-FUT-200/WRD-GRB-FUT-200.blend",
+   "glb": "library/furniture/WRD/WRD-GRB-FUT-200/WRD-GRB-FUT-200.glb",
+   "web_glb": "library/furniture/WRD/WRD-GRB-FUT-200/WRD-GRB-FUT-200_web.glb",
+   "plan_svg": "library/furniture/WRD/WRD-GRB-FUT-200/WRD-GRB-FUT-200_plan.svg",
+   "ifc": "library/furniture/WRD/WRD-GRB-FUT-200/WRD-GRB-FUT-200.ifc",
+   "thumb": "library/furniture/WRD/WRD-GRB-FUT-200/WRD-GRB-FUT-200_thumb.png",
+   "textures": "library/furniture/WRD/WRD-GRB-FUT-200/textures/"
+  },
+  "web_glb_bytes": 564952,
+  "tris_full": 6760,
+  "tris_web": 6760,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Visual review: clean futuristic hex/glass-block/ribbed form, reads as intended.",
+  "status": "approved",
+  "finish": {
+   "shell": {
+    "material": "MAT-PNT-GBK-001",
+    "type": "paint",
+    "name_en": "Black high-gloss lacquer (piano finish)",
+    "name_ar": "طلاء لاكيه أسود لامع جدًا (تشطيب بيانو)",
+    "colour_hex": "#101010",
+    "colour_family": "black",
+    "colour_ar": "أسود",
+    "colour_source": "from the material"
+   },
+   "glass": {
+    "material": "MAT-GLS-CLR-001",
+    "type": "glass",
+    "name_en": "Clear glass",
+    "name_ar": "زجاج شفاف",
+    "colour_hex": "#f2f4f3",
+    "colour_family": "clear",
+    "colour_ar": "شفاف",
+    "colour_source": "from the material"
+   },
+   "metal": {
+    "material": "MAT-MET-BLK-046",
+    "type": "metal",
+    "name_en": "Black powder-coated steel",
+    "name_ar": "حديد مطلي بالبودرة أسود",
+    "colour_hex": "#5c5c5e",
+    "colour_family": "black",
+    "colour_ar": "أسود",
+    "colour_source": "from the material"
+   },
+   "light": {
+    "material": "MAT-GLS-OPL-001",
+    "type": "glass",
+    "name_en": "Opal (frosted white) glass",
+    "name_ar": "زجاج أوبال أبيض مصنفر",
+    "colour_hex": "#ebeae5",
+    "colour_family": "white",
+    "colour_ar": "أبيض",
+    "colour_source": "from the material"
+   },
+   "base": {
+    "material": "MAT-MET-BLK-046",
+    "type": "metal",
+    "name_en": "Black powder-coated steel",
+    "name_ar": "حديد مطلي بالبودرة أسود",
+    "colour_hex": "#5c5c5e",
+    "colour_family": "black",
+    "colour_ar": "أسود",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "black",
+   "clear",
+   "white"
+  ],
+  "colour_options": [
+   "black",
+   "white",
+   "clear",
+   "silver"
+  ],
+  "material_types": [
+   "paint",
+   "glass",
+   "metal"
+  ],
+  "site_styles": {
+   "core": [
+    "monochrome",
+    "modern",
+    "futuristic",
+    "art_deco",
+    "gothic"
+   ],
+   "works": [
+    "loft",
+    "urban_modern",
+    "industrial",
+    "moody_modern"
+   ]
+  }
+ },
+ {
+  "code": "NST-HEX-FUT-050",
+  "type": "nightstand",
+  "section": "furniture",
+  "form_family": "FUT",
+  "name_en": "Hexagon prism bedside table",
+  "name_ar": "كومودينو منشور سداسي",
+  "styles": [
+   "modern"
+  ],
+  "rooms": [
+   "master_bedroom",
+   "children_bedroom"
+  ],
+  "width_m": 0.495,
+  "depth_m": 0.437,
+  "height_m": 0.5,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.2,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "shell": [
+    "MAT-PNT-GWH-001",
+    "MAT-PNT-GBK-001",
+    "MAT-SLD-WHT-001"
+   ],
+   "door": [
+    "MAT-PNT-GBK-001",
+    "MAT-PNT-GWH-001",
+    "MAT-SLD-WHT-001"
+   ]
+  },
+  "default_materials": {
+   "shell": "MAT-PNT-GWH-001",
+   "door": "MAT-PNT-GBK-001"
+  },
+  "price_tier": "mid",
+  "price_sar": 1500,
+  "price_estimated": true,
+  "spec_en": "Bedside table: a gloss hexagonal prism with one push-open drawer and an open niche below, (size to follow).",
+  "spec_ar": "كومودينو: منشور سداسي لامع بدرج واحد بالضغط ونيش مفتوح تحت، (size to follow).",
+  "source": "Procedural (this library, tools/procedural/fut_b60.py, nightstand_hex)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/furniture/NST/NST-HEX-FUT-050/NST-HEX-FUT-050.blend",
+   "glb": "library/furniture/NST/NST-HEX-FUT-050/NST-HEX-FUT-050.glb",
+   "web_glb": "library/furniture/NST/NST-HEX-FUT-050/NST-HEX-FUT-050_web.glb",
+   "plan_svg": "library/furniture/NST/NST-HEX-FUT-050/NST-HEX-FUT-050_plan.svg",
+   "ifc": "library/furniture/NST/NST-HEX-FUT-050/NST-HEX-FUT-050.ifc",
+   "thumb": "library/furniture/NST/NST-HEX-FUT-050/NST-HEX-FUT-050_thumb.png",
+   "textures": "library/furniture/NST/NST-HEX-FUT-050/textures/"
+  },
+  "web_glb_bytes": 138660,
+  "tris_full": 494,
+  "tris_web": 494,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Passed QA but looked broken: the hexagon had a corner facing front, and the flat drawer front (1.3 times one face width) sat across the corner and stuck out on both sides. The hexagon now has a flat face to the front; the drawer and niche fit inside that face, and the drawer sits in a recessed gap. Rebuilt.",
+  "status": "approved",
+  "finish": {
+   "shell": {
+    "material": "MAT-PNT-GWH-001",
+    "type": "paint",
+    "name_en": "White high-gloss lacquer",
+    "name_ar": "طلاء لاكيه أبيض لامع جدًا",
+    "colour_hex": "#f0efeb",
+    "colour_family": "white",
+    "colour_ar": "أبيض",
+    "colour_source": "from the material"
+   },
+   "door": {
+    "material": "MAT-PNT-GBK-001",
+    "type": "paint",
+    "name_en": "Black high-gloss lacquer (piano finish)",
+    "name_ar": "طلاء لاكيه أسود لامع جدًا (تشطيب بيانو)",
+    "colour_hex": "#101010",
+    "colour_family": "black",
+    "colour_ar": "أسود",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "white",
+   "black"
+  ],
+  "colour_options": [
+   "white",
+   "black"
+  ],
+  "material_types": [
+   "paint"
+  ],
+  "site_styles": {
+   "core": [
+    "monochrome",
+    "futuristic",
+    "modern"
+   ],
+   "works": [
+    "hotel_luxe",
+    "art_deco"
+   ]
+  }
+ },
+ {
+  "code": "NST-HEX-FUT-044",
+  "type": "nightstand",
+  "section": "furniture",
+  "form_family": "FUT",
+  "name_en": "Small hexagon bedside table, black",
+  "name_ar": "كومودينو سداسي صغير، أسود",
+  "styles": [
+   "modern"
+  ],
+  "rooms": [
+   "master_bedroom"
+  ],
+  "width_m": 0.435,
+  "depth_m": 0.385,
+  "height_m": 0.48,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.2,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "shell": [
+    "MAT-PNT-GBK-001",
+    "MAT-PNT-GWH-001",
+    "MAT-SLD-WHT-001"
+   ],
+   "door": [
+    "MAT-PNT-GWH-001",
+    "MAT-PNT-GBK-001",
+    "MAT-SLD-WHT-001"
+   ]
+  },
+  "default_materials": {
+   "shell": "MAT-PNT-GBK-001",
+   "door": "MAT-PNT-GWH-001"
+  },
+  "price_tier": "mid",
+  "price_sar": 1350,
+  "price_estimated": true,
+  "spec_en": "Bedside table: the hexagon nightstand, smaller, in black gloss with a white drawer, (size to follow).",
+  "spec_ar": "كومودينو: نفس الكومودينو السداسي أصغر أسود لامع بدرج أبيض، (size to follow).",
+  "source": "Procedural (this library, tools/procedural/fut_b60.py, nightstand_hex)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/furniture/NST/NST-HEX-FUT-044/NST-HEX-FUT-044.blend",
+   "glb": "library/furniture/NST/NST-HEX-FUT-044/NST-HEX-FUT-044.glb",
+   "web_glb": "library/furniture/NST/NST-HEX-FUT-044/NST-HEX-FUT-044_web.glb",
+   "plan_svg": "library/furniture/NST/NST-HEX-FUT-044/NST-HEX-FUT-044_plan.svg",
+   "ifc": "library/furniture/NST/NST-HEX-FUT-044/NST-HEX-FUT-044.ifc",
+   "thumb": "library/furniture/NST/NST-HEX-FUT-044/NST-HEX-FUT-044_thumb.png",
+   "textures": "library/furniture/NST/NST-HEX-FUT-044/textures/"
+  },
+  "web_glb_bytes": 138040,
+  "tris_full": 494,
+  "tris_web": 494,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Passed QA but looked broken: the hexagon had a corner facing front, and the flat drawer front (1.3 times one face width) sat across the corner and stuck out on both sides. The hexagon now has a flat face to the front; the drawer and niche fit inside that face, and the drawer sits in a recessed gap. Rebuilt.",
+  "status": "approved",
+  "finish": {
+   "shell": {
+    "material": "MAT-PNT-GBK-001",
+    "type": "paint",
+    "name_en": "Black high-gloss lacquer (piano finish)",
+    "name_ar": "طلاء لاكيه أسود لامع جدًا (تشطيب بيانو)",
+    "colour_hex": "#101010",
+    "colour_family": "black",
+    "colour_ar": "أسود",
+    "colour_source": "from the material"
+   },
+   "door": {
+    "material": "MAT-PNT-GWH-001",
+    "type": "paint",
+    "name_en": "White high-gloss lacquer",
+    "name_ar": "طلاء لاكيه أبيض لامع جدًا",
+    "colour_hex": "#f0efeb",
+    "colour_family": "white",
+    "colour_ar": "أبيض",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "black",
+   "white"
+  ],
+  "colour_options": [
+   "black",
+   "white"
+  ],
+  "material_types": [
+   "paint"
+  ],
+  "site_styles": {
+   "core": [
+    "monochrome",
+    "futuristic",
+    "modern"
+   ],
+   "works": [
+    "hotel_luxe",
+    "gothic",
+    "art_deco"
+   ]
+  }
+ },
+ {
+  "code": "PND-HXC-FUT-070",
+  "type": "pendant",
+  "section": "lighting",
+  "form_family": "FUT",
+  "name_en": "Honeycomb opal tile pendant",
+  "name_ar": "نجفة بلاطات أوبال خلايا نحل",
+  "styles": [
+   "modern"
+  ],
+  "rooms": [
+   "dining",
+   "home_office",
+   "living",
+   "majlis",
+   "entrance",
+   "master_bedroom"
+  ],
+  "width_m": 0.692,
+  "depth_m": 0.721,
+  "height_m": 0.932,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.0,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "glass": [
+    "MAT-GLS-OPL-001"
+   ],
+   "metal": [
+    "MAT-MET-CHR-001",
+    "MAT-MET-BLK-046"
+   ]
+  },
+  "default_materials": {
+   "glass": "MAT-GLS-OPL-001",
+   "metal": "MAT-MET-CHR-001"
+  },
+  "price_tier": "premium",
+  "price_sar": 3400,
+  "price_estimated": true,
+  "spec_en": "Pendant: seven opal glass hexagonal tiles in a honeycomb, each edged in a fine polished rim, hung flat on three cables, (size to follow).",
+  "spec_ar": "نجفة: 7 بلاطات زجاج أوبال سداسية زي خلية النحل، كل واحدة بحافة رفيعة مصقولة، متعلقة مسطحة بـ3 كابلات، (size to follow).",
+  "source": "Procedural (this library, tools/procedural/fut_b60.py, pendant_hex_cluster)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/lighting/PND/PND-HXC-FUT-070/PND-HXC-FUT-070.blend",
+   "glb": "library/lighting/PND/PND-HXC-FUT-070/PND-HXC-FUT-070.glb",
+   "web_glb": "library/lighting/PND/PND-HXC-FUT-070/PND-HXC-FUT-070_web.glb",
+   "plan_svg": "library/lighting/PND/PND-HXC-FUT-070/PND-HXC-FUT-070_plan.svg",
+   "ifc": "library/lighting/PND/PND-HXC-FUT-070/PND-HXC-FUT-070.ifc",
+   "thumb": "library/lighting/PND/PND-HXC-FUT-070/PND-HXC-FUT-070_thumb.png",
+   "textures": "library/lighting/PND/PND-HXC-FUT-070/textures/"
+  },
+  "web_glb_bytes": 128084,
+  "tris_full": 892,
+  "tris_web": 892,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Visual review: clean futuristic hex/glass-block/ribbed form, reads as intended.",
+  "status": "approved",
+  "finish": {
+   "glass": {
+    "material": "MAT-GLS-OPL-001",
+    "type": "glass",
+    "name_en": "Opal (frosted white) glass",
+    "name_ar": "زجاج أوبال أبيض مصنفر",
+    "colour_hex": "#ebeae5",
+    "colour_family": "white",
+    "colour_ar": "أبيض",
+    "colour_source": "from the material"
+   },
+   "metal": {
+    "material": "MAT-MET-CHR-001",
+    "type": "metal",
+    "name_en": "Polished chrome",
+    "name_ar": "كروم لامع",
+    "colour_hex": "#e2e3e7",
+    "colour_family": "silver",
+    "colour_ar": "فضي / كروم",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "white",
+   "silver"
+  ],
+  "colour_options": [
+   "white",
+   "silver",
+   "black"
+  ],
+  "material_types": [
+   "glass",
+   "metal"
+  ],
+  "site_styles": {
+   "core": [
+    "futuristic",
+    "monochrome",
+    "modern"
+   ],
+   "works": []
+  }
+ },
+ {
+  "code": "PND-HXC-FUT-100",
+  "type": "pendant",
+  "section": "lighting",
+  "form_family": "FUT",
+  "name_en": "Large honeycomb pendant, black rims",
+  "name_ar": "نجفة خلايا نحل كبيرة، حواف سودا",
+  "styles": [
+   "modern"
+  ],
+  "rooms": [
+   "dining",
+   "majlis",
+   "living",
+   "entrance",
+   "master_bedroom",
+   "home_office"
+  ],
+  "width_m": 0.992,
+  "depth_m": 1.032,
+  "height_m": 0.932,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.0,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "glass": [
+    "MAT-GLS-OPL-001"
+   ],
+   "metal": [
+    "MAT-MET-BLK-046",
+    "MAT-MET-CHR-001"
+   ]
+  },
+  "default_materials": {
+   "glass": "MAT-GLS-OPL-001",
+   "metal": "MAT-MET-BLK-046"
+  },
+  "price_tier": "premium",
+  "price_sar": 4600,
+  "price_estimated": true,
+  "spec_en": "Pendant 100 cm: the honeycomb pendant with larger tiles and black rims, (size to follow).",
+  "spec_ar": "نجفة 100 سم: نفس النجفة ببلاطات أكبر وحواف سودا، (size to follow).",
+  "source": "Procedural (this library, tools/procedural/fut_b60.py, pendant_hex_cluster)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/lighting/PND/PND-HXC-FUT-100/PND-HXC-FUT-100.blend",
+   "glb": "library/lighting/PND/PND-HXC-FUT-100/PND-HXC-FUT-100.glb",
+   "web_glb": "library/lighting/PND/PND-HXC-FUT-100/PND-HXC-FUT-100_web.glb",
+   "plan_svg": "library/lighting/PND/PND-HXC-FUT-100/PND-HXC-FUT-100_plan.svg",
+   "ifc": "library/lighting/PND/PND-HXC-FUT-100/PND-HXC-FUT-100.ifc",
+   "thumb": "library/lighting/PND/PND-HXC-FUT-100/PND-HXC-FUT-100_thumb.png",
+   "textures": "library/lighting/PND/PND-HXC-FUT-100/textures/"
+  },
+  "web_glb_bytes": 240352,
+  "tris_full": 892,
+  "tris_web": 892,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Visual review: clean futuristic hex/glass-block/ribbed form, reads as intended.",
+  "status": "approved",
+  "finish": {
+   "glass": {
+    "material": "MAT-GLS-OPL-001",
+    "type": "glass",
+    "name_en": "Opal (frosted white) glass",
+    "name_ar": "زجاج أوبال أبيض مصنفر",
+    "colour_hex": "#ebeae5",
+    "colour_family": "white",
+    "colour_ar": "أبيض",
+    "colour_source": "from the material"
+   },
+   "metal": {
+    "material": "MAT-MET-BLK-046",
+    "type": "metal",
+    "name_en": "Black powder-coated steel",
+    "name_ar": "حديد مطلي بالبودرة أسود",
+    "colour_hex": "#5c5c5e",
+    "colour_family": "black",
+    "colour_ar": "أسود",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "white",
+   "black"
+  ],
+  "colour_options": [
+   "white",
+   "black",
+   "silver"
+  ],
+  "material_types": [
+   "glass",
+   "metal"
+  ],
+  "site_styles": {
+   "core": [
+    "modern",
+    "monochrome",
+    "futuristic"
+   ],
+   "works": [
+    "loft",
+    "urban_modern",
+    "industrial",
+    "moody_modern",
+    "hotel_luxe"
+   ]
+  }
+ },
+ {
+  "code": "FLP-GLB-FUT-140",
+  "type": "floor_lamp",
+  "section": "lighting",
+  "form_family": "FUT",
+  "name_en": "Twisting glass block floor lamp",
+  "name_ar": "لمبة أرضية بلوكات زجاج ملفوفة",
+  "styles": [
+   "modern"
+  ],
+  "rooms": [
+   "living",
+   "master_bedroom",
+   "entrance",
+   "majlis",
+   "home_office"
+  ],
+  "width_m": 0.3,
+  "depth_m": 0.3,
+  "height_m": 1.338,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.1,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "glass": [
+    "MAT-GLS-OPL-001"
+   ],
+   "metal": [
+    "MAT-MET-CHR-001",
+    "MAT-MET-BLK-046"
+   ]
+  },
+  "default_materials": {
+   "glass": "MAT-GLS-OPL-001",
+   "metal": "MAT-MET-CHR-001"
+  },
+  "price_tier": "premium",
+  "price_sar": 2600,
+  "price_estimated": true,
+  "spec_en": "Floor lamp: a column of stacked opal glass blocks, each turned a few degrees on the one below, glowing, on a polished square base, (size to follow).",
+  "spec_ar": "لمبة أرضية: عمود بلوكات زجاج أوبال فوق بعض، كل واحد لافف درجات بسيطة عن اللي تحته، منورة، على قاعدة مربعة مصقولة، (size to follow).",
+  "source": "Procedural (this library, tools/procedural/fut_b60.py, floor_lamp_glass_blocks)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/lighting/FLP/FLP-GLB-FUT-140/FLP-GLB-FUT-140.blend",
+   "glb": "library/lighting/FLP/FLP-GLB-FUT-140/FLP-GLB-FUT-140.glb",
+   "web_glb": "library/lighting/FLP/FLP-GLB-FUT-140/FLP-GLB-FUT-140_web.glb",
+   "plan_svg": "library/lighting/FLP/FLP-GLB-FUT-140/FLP-GLB-FUT-140_plan.svg",
+   "ifc": "library/lighting/FLP/FLP-GLB-FUT-140/FLP-GLB-FUT-140.ifc",
+   "thumb": "library/lighting/FLP/FLP-GLB-FUT-140/FLP-GLB-FUT-140_thumb.png",
+   "textures": "library/lighting/FLP/FLP-GLB-FUT-140/textures/"
+  },
+  "web_glb_bytes": 322724,
+  "tris_full": 5356,
+  "tris_web": 5356,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Visual review: clean futuristic hex/glass-block/ribbed form, reads as intended.",
+  "status": "approved",
+  "finish": {
+   "glass": {
+    "material": "MAT-GLS-OPL-001",
+    "type": "glass",
+    "name_en": "Opal (frosted white) glass",
+    "name_ar": "زجاج أوبال أبيض مصنفر",
+    "colour_hex": "#ebeae5",
+    "colour_family": "white",
+    "colour_ar": "أبيض",
+    "colour_source": "from the material"
+   },
+   "metal": {
+    "material": "MAT-MET-CHR-001",
+    "type": "metal",
+    "name_en": "Polished chrome",
+    "name_ar": "كروم لامع",
+    "colour_hex": "#e2e3e7",
+    "colour_family": "silver",
+    "colour_ar": "فضي / كروم",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "white",
+   "silver"
+  ],
+  "colour_options": [
+   "white",
+   "silver",
+   "black"
+  ],
+  "material_types": [
+   "glass",
+   "metal"
+  ],
+  "site_styles": {
+   "core": [
+    "futuristic",
+    "monochrome",
+    "modern"
+   ],
+   "works": [
+    "postmodern"
+   ]
+  }
+ },
+ {
+  "code": "FLP-GLB-FUT-110",
+  "type": "floor_lamp",
+  "section": "lighting",
+  "form_family": "FUT",
+  "name_en": "Short twisting glass block lamp, black base",
+  "name_ar": "لمبة بلوكات زجاج قصيرة، قاعدة سودا",
+  "styles": [
+   "modern"
+  ],
+  "rooms": [
+   "master_bedroom",
+   "living",
+   "children_bedroom",
+   "majlis",
+   "home_office"
+  ],
+  "width_m": 0.3,
+  "depth_m": 0.3,
+  "height_m": 1.008,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.1,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "glass": [
+    "MAT-GLS-OPL-001"
+   ],
+   "metal": [
+    "MAT-MET-BLK-046",
+    "MAT-MET-CHR-001"
+   ]
+  },
+  "default_materials": {
+   "glass": "MAT-GLS-OPL-001",
+   "metal": "MAT-MET-BLK-046"
+  },
+  "price_tier": "mid",
+  "price_sar": 2100,
+  "price_estimated": true,
+  "spec_en": "Floor lamp 110 cm: the glass block column on a black base, (size to follow).",
+  "spec_ar": "لمبة أرضية 110 سم: نفس العمود على قاعدة سودا، (size to follow).",
+  "source": "Procedural (this library, tools/procedural/fut_b60.py, floor_lamp_glass_blocks)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/lighting/FLP/FLP-GLB-FUT-110/FLP-GLB-FUT-110.blend",
+   "glb": "library/lighting/FLP/FLP-GLB-FUT-110/FLP-GLB-FUT-110.glb",
+   "web_glb": "library/lighting/FLP/FLP-GLB-FUT-110/FLP-GLB-FUT-110_web.glb",
+   "plan_svg": "library/lighting/FLP/FLP-GLB-FUT-110/FLP-GLB-FUT-110_plan.svg",
+   "ifc": "library/lighting/FLP/FLP-GLB-FUT-110/FLP-GLB-FUT-110.ifc",
+   "thumb": "library/lighting/FLP/FLP-GLB-FUT-110/FLP-GLB-FUT-110_thumb.png",
+   "textures": "library/lighting/FLP/FLP-GLB-FUT-110/textures/"
+  },
+  "web_glb_bytes": 376704,
+  "tris_full": 4120,
+  "tris_web": 4120,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Visual review: clean futuristic hex/glass-block/ribbed form, reads as intended.",
+  "status": "approved",
+  "finish": {
+   "glass": {
+    "material": "MAT-GLS-OPL-001",
+    "type": "glass",
+    "name_en": "Opal (frosted white) glass",
+    "name_ar": "زجاج أوبال أبيض مصنفر",
+    "colour_hex": "#ebeae5",
+    "colour_family": "white",
+    "colour_ar": "أبيض",
+    "colour_source": "from the material"
+   },
+   "metal": {
+    "material": "MAT-MET-BLK-046",
+    "type": "metal",
+    "name_en": "Black powder-coated steel",
+    "name_ar": "حديد مطلي بالبودرة أسود",
+    "colour_hex": "#5c5c5e",
+    "colour_family": "black",
+    "colour_ar": "أسود",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "white",
+   "black"
+  ],
+  "colour_options": [
+   "white",
+   "black",
+   "silver"
+  ],
+  "material_types": [
+   "glass",
+   "metal"
+  ],
+  "site_styles": {
+   "core": [
+    "modern",
+    "monochrome",
+    "futuristic"
+   ],
+   "works": [
+    "loft",
+    "urban_modern",
+    "brutalist",
+    "industrial",
+    "moody_modern",
+    "postmodern"
+   ]
+  }
+ },
+ {
+  "code": "TLP-BIA-FUT-040",
+  "type": "table_lamp",
+  "section": "lighting",
+  "form_family": "FUT",
+  "name_en": "Bias cut opal cylinder table lamp",
+  "name_ar": "أباجورة أسطوانة أوبال مقطوعة مايل",
+  "styles": [
+   "modern"
+  ],
+  "rooms": [
+   "master_bedroom",
+   "living",
+   "home_office",
+   "majlis",
+   "entrance"
+  ],
+  "width_m": 0.148,
+  "depth_m": 0.14,
+  "height_m": 0.378,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.1,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "glass": [
+    "MAT-GLS-OPL-001"
+   ],
+   "metal": [
+    "MAT-MET-CHR-001",
+    "MAT-MET-BLK-046"
+   ]
+  },
+  "default_materials": {
+   "glass": "MAT-GLS-OPL-001",
+   "metal": "MAT-MET-CHR-001"
+  },
+  "price_tier": "mid",
+  "price_sar": 780,
+  "price_estimated": true,
+  "spec_en": "Table lamp: an opal glass cylinder cut on a bias with a polished cap on the slant, (size to follow).",
+  "spec_ar": "أباجورة: أسطوانة زجاج أوبال مقطوعة بالمايل بغطا مصقول على الميل، (size to follow).",
+  "source": "Procedural (this library, tools/procedural/fut_b60.py, table_lamp_bias_cylinder)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/lighting/TLP/TLP-BIA-FUT-040/TLP-BIA-FUT-040.blend",
+   "glb": "library/lighting/TLP/TLP-BIA-FUT-040/TLP-BIA-FUT-040.glb",
+   "web_glb": "library/lighting/TLP/TLP-BIA-FUT-040/TLP-BIA-FUT-040_web.glb",
+   "plan_svg": "library/lighting/TLP/TLP-BIA-FUT-040/TLP-BIA-FUT-040_plan.svg",
+   "ifc": "library/lighting/TLP/TLP-BIA-FUT-040/TLP-BIA-FUT-040.ifc",
+   "thumb": "library/lighting/TLP/TLP-BIA-FUT-040/TLP-BIA-FUT-040_thumb.png",
+   "textures": "library/lighting/TLP/TLP-BIA-FUT-040/textures/"
+  },
+  "web_glb_bytes": 114920,
+  "tris_full": 1272,
+  "tris_web": 1272,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Visual review: clean futuristic hex/glass-block/ribbed form, reads as intended.",
+  "status": "approved",
+  "finish": {
+   "glass": {
+    "material": "MAT-GLS-OPL-001",
+    "type": "glass",
+    "name_en": "Opal (frosted white) glass",
+    "name_ar": "زجاج أوبال أبيض مصنفر",
+    "colour_hex": "#ebeae5",
+    "colour_family": "white",
+    "colour_ar": "أبيض",
+    "colour_source": "from the material"
+   },
+   "metal": {
+    "material": "MAT-MET-CHR-001",
+    "type": "metal",
+    "name_en": "Polished chrome",
+    "name_ar": "كروم لامع",
+    "colour_hex": "#e2e3e7",
+    "colour_family": "silver",
+    "colour_ar": "فضي / كروم",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "white",
+   "silver"
+  ],
+  "colour_options": [
+   "white",
+   "silver",
+   "black"
+  ],
+  "material_types": [
+   "glass",
+   "metal"
+  ],
+  "site_styles": {
+   "core": [
+    "futuristic",
+    "monochrome",
+    "modern"
+   ],
+   "works": []
+  }
+ },
+ {
+  "code": "TLP-BIA-FUT-030",
+  "type": "table_lamp",
+  "section": "lighting",
+  "form_family": "FUT",
+  "name_en": "Small bias cut lamp, black cap",
+  "name_ar": "أباجورة مقطوعة مايل صغيرة، غطا أسود",
+  "styles": [
+   "modern"
+  ],
+  "rooms": [
+   "master_bedroom",
+   "children_bedroom",
+   "home_office"
+  ],
+  "width_m": 0.148,
+  "depth_m": 0.14,
+  "height_m": 0.278,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.1,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "glass": [
+    "MAT-GLS-OPL-001"
+   ],
+   "metal": [
+    "MAT-MET-BLK-046",
+    "MAT-MET-CHR-001"
+   ]
+  },
+  "default_materials": {
+   "glass": "MAT-GLS-OPL-001",
+   "metal": "MAT-MET-BLK-046"
+  },
+  "price_tier": "budget",
+  "price_sar": 650,
+  "price_estimated": true,
+  "spec_en": "Table lamp 30 cm: the bias cut cylinder with a black cap, (size to follow).",
+  "spec_ar": "أباجورة 30 سم: نفس الأسطوانة بغطا أسود، (size to follow).",
+  "source": "Procedural (this library, tools/procedural/fut_b60.py, table_lamp_bias_cylinder)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/lighting/TLP/TLP-BIA-FUT-030/TLP-BIA-FUT-030.blend",
+   "glb": "library/lighting/TLP/TLP-BIA-FUT-030/TLP-BIA-FUT-030.glb",
+   "web_glb": "library/lighting/TLP/TLP-BIA-FUT-030/TLP-BIA-FUT-030_web.glb",
+   "plan_svg": "library/lighting/TLP/TLP-BIA-FUT-030/TLP-BIA-FUT-030_plan.svg",
+   "ifc": "library/lighting/TLP/TLP-BIA-FUT-030/TLP-BIA-FUT-030.ifc",
+   "thumb": "library/lighting/TLP/TLP-BIA-FUT-030/TLP-BIA-FUT-030_thumb.png",
+   "textures": "library/lighting/TLP/TLP-BIA-FUT-030/textures/"
+  },
+  "web_glb_bytes": 227196,
+  "tris_full": 1272,
+  "tris_web": 1272,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Visual review: clean futuristic hex/glass-block/ribbed form, reads as intended.",
+  "status": "approved",
+  "finish": {
+   "glass": {
+    "material": "MAT-GLS-OPL-001",
+    "type": "glass",
+    "name_en": "Opal (frosted white) glass",
+    "name_ar": "زجاج أوبال أبيض مصنفر",
+    "colour_hex": "#ebeae5",
+    "colour_family": "white",
+    "colour_ar": "أبيض",
+    "colour_source": "from the material"
+   },
+   "metal": {
+    "material": "MAT-MET-BLK-046",
+    "type": "metal",
+    "name_en": "Black powder-coated steel",
+    "name_ar": "حديد مطلي بالبودرة أسود",
+    "colour_hex": "#5c5c5e",
+    "colour_family": "black",
+    "colour_ar": "أسود",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "white",
+   "black"
+  ],
+  "colour_options": [
+   "white",
+   "black",
+   "silver"
+  ],
+  "material_types": [
+   "glass",
+   "metal"
+  ],
+  "site_styles": {
+   "core": [
+    "modern",
+    "monochrome",
+    "futuristic"
+   ],
+   "works": [
+    "loft",
+    "urban_modern",
+    "industrial",
+    "moody_modern"
+   ]
+  }
+ },
+ {
+  "code": "WSC-HEX-FUT-028",
+  "type": "wall_light",
+  "section": "lighting",
+  "form_family": "FUT",
+  "name_en": "Hexagon halo wall light",
+  "name_ar": "أبليك سداسي بهالة",
+  "styles": [
+   "modern"
+  ],
+  "rooms": [
+   "master_bedroom",
+   "entrance",
+   "bathroom",
+   "living",
+   "majlis",
+   "dining",
+   "home_office"
+  ],
+  "width_m": 0.277,
+  "depth_m": 0.036,
+  "height_m": 0.242,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.1,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "shell": [
+    "MAT-PNT-GWH-001",
+    "MAT-PNT-GBK-001",
+    "MAT-SLD-WHT-001"
+   ],
+   "light": [
+    "MAT-GLS-OPL-001"
+   ]
+  },
+  "default_materials": {
+   "shell": "MAT-PNT-GWH-001",
+   "light": "MAT-GLS-OPL-001"
+  },
+  "price_tier": "budget",
+  "price_sar": 650,
+  "price_estimated": true,
+  "spec_en": "Wall light: a gloss hexagonal plate with an opal LED glowing round its edge onto the wall, (size to follow).",
+  "spec_ar": "أبليك: لوح سداسي لامع بـLED أوبال منور حوالين حرفه على الحيطة، (size to follow).",
+  "source": "Procedural (this library, tools/procedural/fut_b60.py, wall_light_hex)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/lighting/WSC/WSC-HEX-FUT-028/WSC-HEX-FUT-028.blend",
+   "glb": "library/lighting/WSC/WSC-HEX-FUT-028/WSC-HEX-FUT-028.glb",
+   "web_glb": "library/lighting/WSC/WSC-HEX-FUT-028/WSC-HEX-FUT-028_web.glb",
+   "plan_svg": "library/lighting/WSC/WSC-HEX-FUT-028/WSC-HEX-FUT-028_plan.svg",
+   "ifc": "library/lighting/WSC/WSC-HEX-FUT-028/WSC-HEX-FUT-028.ifc",
+   "thumb": "library/lighting/WSC/WSC-HEX-FUT-028/WSC-HEX-FUT-028_thumb.png",
+   "textures": "library/lighting/WSC/WSC-HEX-FUT-028/textures/"
+  },
+  "web_glb_bytes": 82356,
+  "tris_full": 332,
+  "tris_web": 332,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Visual review: clean futuristic hex/glass-block/ribbed form, reads as intended.",
+  "status": "approved",
+  "finish": {
+   "shell": {
+    "material": "MAT-PNT-GWH-001",
+    "type": "paint",
+    "name_en": "White high-gloss lacquer",
+    "name_ar": "طلاء لاكيه أبيض لامع جدًا",
+    "colour_hex": "#f0efeb",
+    "colour_family": "white",
+    "colour_ar": "أبيض",
+    "colour_source": "from the material"
+   },
+   "light": {
+    "material": "MAT-GLS-OPL-001",
+    "type": "glass",
+    "name_en": "Opal (frosted white) glass",
+    "name_ar": "زجاج أوبال أبيض مصنفر",
+    "colour_hex": "#ebeae5",
+    "colour_family": "white",
+    "colour_ar": "أبيض",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "white"
+  ],
+  "colour_options": [
+   "white",
+   "black"
+  ],
+  "material_types": [
+   "paint",
+   "glass"
+  ],
+  "site_styles": {
+   "core": [
+    "futuristic",
+    "monochrome",
+    "modern"
+   ],
+   "works": []
+  }
+ },
+ {
+  "code": "WSC-HEX-FUT-040",
+  "type": "wall_light",
+  "section": "lighting",
+  "form_family": "FUT",
+  "name_en": "Large hexagon halo wall light, black",
+  "name_ar": "أبليك سداسي كبير، أسود",
+  "styles": [
+   "modern"
+  ],
+  "rooms": [
+   "living",
+   "majlis",
+   "entrance",
+   "dining",
+   "master_bedroom",
+   "home_office"
+  ],
+  "width_m": 0.397,
+  "depth_m": 0.036,
+  "height_m": 0.346,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.1,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "shell": [
+    "MAT-PNT-GBK-001",
+    "MAT-PNT-GWH-001",
+    "MAT-SLD-WHT-001"
+   ],
+   "light": [
+    "MAT-GLS-OPL-001"
+   ]
+  },
+  "default_materials": {
+   "shell": "MAT-PNT-GBK-001",
+   "light": "MAT-GLS-OPL-001"
+  },
+  "price_tier": "mid",
+  "price_sar": 820,
+  "price_estimated": true,
+  "spec_en": "Wall light 40 cm: the hexagon halo light in black gloss, (size to follow).",
+  "spec_ar": "أبليك 40 سم: نفس الأبليك السداسي أسود لامع، (size to follow).",
+  "source": "Procedural (this library, tools/procedural/fut_b60.py, wall_light_hex)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/lighting/WSC/WSC-HEX-FUT-040/WSC-HEX-FUT-040.blend",
+   "glb": "library/lighting/WSC/WSC-HEX-FUT-040/WSC-HEX-FUT-040.glb",
+   "web_glb": "library/lighting/WSC/WSC-HEX-FUT-040/WSC-HEX-FUT-040_web.glb",
+   "plan_svg": "library/lighting/WSC/WSC-HEX-FUT-040/WSC-HEX-FUT-040_plan.svg",
+   "ifc": "library/lighting/WSC/WSC-HEX-FUT-040/WSC-HEX-FUT-040.ifc",
+   "thumb": "library/lighting/WSC/WSC-HEX-FUT-040/WSC-HEX-FUT-040_thumb.png",
+   "textures": "library/lighting/WSC/WSC-HEX-FUT-040/textures/"
+  },
+  "web_glb_bytes": 82740,
+  "tris_full": 332,
+  "tris_web": 332,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Visual review: clean futuristic hex/glass-block/ribbed form, reads as intended.",
+  "status": "approved",
+  "finish": {
+   "shell": {
+    "material": "MAT-PNT-GBK-001",
+    "type": "paint",
+    "name_en": "Black high-gloss lacquer (piano finish)",
+    "name_ar": "طلاء لاكيه أسود لامع جدًا (تشطيب بيانو)",
+    "colour_hex": "#101010",
+    "colour_family": "black",
+    "colour_ar": "أسود",
+    "colour_source": "from the material"
+   },
+   "light": {
+    "material": "MAT-GLS-OPL-001",
+    "type": "glass",
+    "name_en": "Opal (frosted white) glass",
+    "name_ar": "زجاج أوبال أبيض مصنفر",
+    "colour_hex": "#ebeae5",
+    "colour_family": "white",
+    "colour_ar": "أبيض",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "black",
+   "white"
+  ],
+  "colour_options": [
+   "black",
+   "white"
+  ],
+  "material_types": [
+   "paint",
+   "glass"
+  ],
+  "site_styles": {
+   "core": [
+    "monochrome",
+    "art_deco",
+    "futuristic",
+    "modern"
+   ],
+   "works": [
+    "gothic"
+   ]
+  }
+ },
+ {
+  "code": "MIR-HEX-FUT-080",
+  "type": "mirror",
+  "section": "decor",
+  "form_family": "FUT",
+  "name_en": "Hexagon LED halo mirror",
+  "name_ar": "مراية سداسية بهالة LED",
+  "styles": [
+   "modern"
+  ],
+  "rooms": [
+   "bathroom",
+   "entrance",
+   "master_bedroom",
+   "majlis",
+   "dining"
+  ],
+  "width_m": 0.8,
+  "depth_m": 0.03,
+  "height_m": 0.693,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.1,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "glass": [
+    "MAT-GLS-MIR-001"
+   ],
+   "light": [
+    "MAT-GLS-OPL-001"
+   ],
+   "shell": [
+    "MAT-PNT-GBK-001",
+    "MAT-PNT-GWH-001"
+   ]
+  },
+  "default_materials": {
+   "glass": "MAT-GLS-MIR-001",
+   "light": "MAT-GLS-OPL-001",
+   "shell": "MAT-PNT-GBK-001"
+  },
+  "price_tier": "mid",
+  "price_sar": 1700,
+  "price_estimated": true,
+  "spec_en": "Bathroom mirror: a hexagonal mirror with an LED halo glowing round its edge, (size to follow).",
+  "spec_ar": "مراية حمام: مراية سداسية بهالة LED منورة حوالين حرفها، (size to follow).",
+  "source": "Procedural (this library, tools/procedural/fut_b60.py, mirror_hex_led)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/decor/MIR/MIR-HEX-FUT-080/MIR-HEX-FUT-080.blend",
+   "glb": "library/decor/MIR/MIR-HEX-FUT-080/MIR-HEX-FUT-080.glb",
+   "web_glb": "library/decor/MIR/MIR-HEX-FUT-080/MIR-HEX-FUT-080_web.glb",
+   "plan_svg": "library/decor/MIR/MIR-HEX-FUT-080/MIR-HEX-FUT-080_plan.svg",
+   "ifc": "library/decor/MIR/MIR-HEX-FUT-080/MIR-HEX-FUT-080.ifc",
+   "thumb": "library/decor/MIR/MIR-HEX-FUT-080/MIR-HEX-FUT-080_thumb.png",
+   "textures": "library/decor/MIR/MIR-HEX-FUT-080/textures/"
+  },
+  "web_glb_bytes": 80668,
+  "tris_full": 112,
+  "tris_web": 112,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Frameless hex mirror; it reflects the studio so it reads faintly in the thumbnail. Approved.",
+  "status": "approved",
+  "finish": {
+   "glass": {
+    "material": "MAT-GLS-MIR-001",
+    "type": "glass",
+    "name_en": "Mirror glass",
+    "name_ar": "زجاج مرآة",
+    "colour_hex": "#e8eae9",
+    "colour_family": "silver",
+    "colour_ar": "فضي / كروم",
+    "colour_source": "from the material"
+   },
+   "light": {
+    "material": "MAT-GLS-OPL-001",
+    "type": "glass",
+    "name_en": "Opal (frosted white) glass",
+    "name_ar": "زجاج أوبال أبيض مصنفر",
+    "colour_hex": "#ebeae5",
+    "colour_family": "white",
+    "colour_ar": "أبيض",
+    "colour_source": "from the material"
+   },
+   "shell": {
+    "material": "MAT-PNT-GBK-001",
+    "type": "paint",
+    "name_en": "Black high-gloss lacquer (piano finish)",
+    "name_ar": "طلاء لاكيه أسود لامع جدًا (تشطيب بيانو)",
+    "colour_hex": "#101010",
+    "colour_family": "black",
+    "colour_ar": "أسود",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "silver",
+   "white",
+   "black"
+  ],
+  "colour_options": [
+   "silver",
+   "white",
+   "black"
+  ],
+  "material_types": [
+   "glass",
+   "paint"
+  ],
+  "site_styles": {
+   "core": [
+    "monochrome",
+    "art_deco",
+    "futuristic",
+    "modern"
+   ],
+   "works": []
+  }
+ },
+ {
+  "code": "MIR-HEX-FUT-060",
+  "type": "mirror",
+  "section": "decor",
+  "form_family": "FUT",
+  "name_en": "Small hexagon LED mirror",
+  "name_ar": "مراية سداسية LED صغيرة",
+  "styles": [
+   "modern"
+  ],
+  "rooms": [
+   "bathroom",
+   "children_bedroom"
+  ],
+  "width_m": 0.6,
+  "depth_m": 0.03,
+  "height_m": 0.52,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.1,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "glass": [
+    "MAT-GLS-MIR-001"
+   ],
+   "light": [
+    "MAT-GLS-OPL-001"
+   ],
+   "shell": [
+    "MAT-PNT-GBK-001",
+    "MAT-PNT-GWH-001"
+   ]
+  },
+  "default_materials": {
+   "glass": "MAT-GLS-MIR-001",
+   "light": "MAT-GLS-OPL-001",
+   "shell": "MAT-PNT-GBK-001"
+  },
+  "price_tier": "mid",
+  "price_sar": 1300,
+  "price_estimated": true,
+  "spec_en": "Bathroom mirror 60 cm: the hexagon halo mirror, smaller, (size to follow).",
+  "spec_ar": "مراية حمام 60 سم: نفس المراية السداسية أصغر، (size to follow).",
+  "source": "Procedural (this library, tools/procedural/fut_b60.py, mirror_hex_led)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/decor/MIR/MIR-HEX-FUT-060/MIR-HEX-FUT-060.blend",
+   "glb": "library/decor/MIR/MIR-HEX-FUT-060/MIR-HEX-FUT-060.glb",
+   "web_glb": "library/decor/MIR/MIR-HEX-FUT-060/MIR-HEX-FUT-060_web.glb",
+   "plan_svg": "library/decor/MIR/MIR-HEX-FUT-060/MIR-HEX-FUT-060_plan.svg",
+   "ifc": "library/decor/MIR/MIR-HEX-FUT-060/MIR-HEX-FUT-060.ifc",
+   "thumb": "library/decor/MIR/MIR-HEX-FUT-060/MIR-HEX-FUT-060_thumb.png",
+   "textures": "library/decor/MIR/MIR-HEX-FUT-060/textures/"
+  },
+  "web_glb_bytes": 80672,
+  "tris_full": 112,
+  "tris_web": 112,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Frameless hex mirror; it reflects the studio so it reads faintly in the thumbnail. Approved.",
+  "status": "approved",
+  "finish": {
+   "glass": {
+    "material": "MAT-GLS-MIR-001",
+    "type": "glass",
+    "name_en": "Mirror glass",
+    "name_ar": "زجاج مرآة",
+    "colour_hex": "#e8eae9",
+    "colour_family": "silver",
+    "colour_ar": "فضي / كروم",
+    "colour_source": "from the material"
+   },
+   "light": {
+    "material": "MAT-GLS-OPL-001",
+    "type": "glass",
+    "name_en": "Opal (frosted white) glass",
+    "name_ar": "زجاج أوبال أبيض مصنفر",
+    "colour_hex": "#ebeae5",
+    "colour_family": "white",
+    "colour_ar": "أبيض",
+    "colour_source": "from the material"
+   },
+   "shell": {
+    "material": "MAT-PNT-GBK-001",
+    "type": "paint",
+    "name_en": "Black high-gloss lacquer (piano finish)",
+    "name_ar": "طلاء لاكيه أسود لامع جدًا (تشطيب بيانو)",
+    "colour_hex": "#101010",
+    "colour_family": "black",
+    "colour_ar": "أسود",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "silver",
+   "white",
+   "black"
+  ],
+  "colour_options": [
+   "silver",
+   "white",
+   "black"
+  ],
+  "material_types": [
+   "glass",
+   "paint"
+  ],
+  "site_styles": {
+   "core": [
+    "monochrome",
+    "art_deco",
+    "futuristic",
+    "modern"
+   ],
+   "works": []
+  }
+ },
+ {
+  "code": "SHF-HXB-FUT-050",
+  "type": "wall_shelf",
+  "section": "furniture",
+  "form_family": "FUT",
+  "name_en": "Hexagon cell bathroom wall shelf",
+  "name_ar": "رف حمام خلايا سداسية",
+  "styles": [
+   "modern"
+  ],
+  "rooms": [
+   "bathroom",
+   "children_bedroom",
+   "entrance"
+  ],
+  "width_m": 0.514,
+  "depth_m": 0.14,
+  "height_m": 0.519,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.1,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "shell": [
+    "MAT-CER-WHT-001",
+    "MAT-PNT-GBK-001",
+    "MAT-PNT-GWH-001"
+   ]
+  },
+  "default_materials": {
+   "shell": "MAT-CER-WHT-001"
+  },
+  "price_tier": "budget",
+  "price_sar": 680,
+  "price_estimated": true,
+  "spec_en": "Bathroom wall shelf: three gloss open hexagonal cells in a cluster, (size to follow).",
+  "spec_ar": "رف حيطة للحمام: 3 خلايا سداسية لامعة مفتوحة في عنقود، (size to follow).",
+  "source": "Procedural (this library, tools/procedural/fut_b60.py, shelf_bath_hex_cluster)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/furniture/SHF/SHF-HXB-FUT-050/SHF-HXB-FUT-050.blend",
+   "glb": "library/furniture/SHF/SHF-HXB-FUT-050/SHF-HXB-FUT-050.glb",
+   "web_glb": "library/furniture/SHF/SHF-HXB-FUT-050/SHF-HXB-FUT-050_web.glb",
+   "plan_svg": "library/furniture/SHF/SHF-HXB-FUT-050/SHF-HXB-FUT-050_plan.svg",
+   "ifc": "library/furniture/SHF/SHF-HXB-FUT-050/SHF-HXB-FUT-050.ifc",
+   "thumb": "library/furniture/SHF/SHF-HXB-FUT-050/SHF-HXB-FUT-050_thumb.png",
+   "textures": "library/furniture/SHF/SHF-HXB-FUT-050/textures/"
+  },
+  "web_glb_bytes": 82460,
+  "tris_full": 288,
+  "tris_web": 288,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Visual review: clean futuristic hex/glass-block/ribbed form, reads as intended.",
+  "status": "approved",
+  "finish": {
+   "shell": {
+    "material": "MAT-CER-WHT-001",
+    "type": "ceramic",
+    "name_en": "Glazed ceramic, gloss white",
+    "name_ar": "سيراميك مزجج أبيض لامع",
+    "colour_hex": "#f9f9f9",
+    "colour_family": "white",
+    "colour_ar": "أبيض",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "white"
+  ],
+  "colour_options": [
+   "white",
+   "black"
+  ],
+  "material_types": [
+   "ceramic"
+  ],
+  "site_styles": {
+   "core": [
+    "futuristic",
+    "monochrome",
+    "modern"
+   ],
+   "works": []
+  }
+ },
+ {
+  "code": "SHF-HXB-FUT-070",
+  "type": "wall_shelf",
+  "section": "furniture",
+  "form_family": "FUT",
+  "name_en": "Large hexagon cell shelf, black",
+  "name_ar": "رف خلايا سداسية كبير، أسود",
+  "styles": [
+   "modern"
+  ],
+  "rooms": [
+   "bathroom",
+   "living",
+   "home_office"
+  ],
+  "width_m": 0.688,
+  "depth_m": 0.18,
+  "height_m": 0.694,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.1,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "shell": [
+    "MAT-PNT-GBK-001",
+    "MAT-PNT-GWH-001"
+   ]
+  },
+  "default_materials": {
+   "shell": "MAT-PNT-GBK-001"
+  },
+  "price_tier": "mid",
+  "price_sar": 860,
+  "price_estimated": true,
+  "spec_en": "Wall shelf: the hexagon cell cluster with larger cells in black gloss, (size to follow).",
+  "spec_ar": "رف حيطة: نفس العنقود بخلايا أكبر أسود لامع، (size to follow).",
+  "source": "Procedural (this library, tools/procedural/fut_b60.py, shelf_bath_hex_cluster)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/furniture/SHF/SHF-HXB-FUT-070/SHF-HXB-FUT-070.blend",
+   "glb": "library/furniture/SHF/SHF-HXB-FUT-070/SHF-HXB-FUT-070.glb",
+   "web_glb": "library/furniture/SHF/SHF-HXB-FUT-070/SHF-HXB-FUT-070_web.glb",
+   "plan_svg": "library/furniture/SHF/SHF-HXB-FUT-070/SHF-HXB-FUT-070_plan.svg",
+   "ifc": "library/furniture/SHF/SHF-HXB-FUT-070/SHF-HXB-FUT-070.ifc",
+   "thumb": "library/furniture/SHF/SHF-HXB-FUT-070/SHF-HXB-FUT-070_thumb.png",
+   "textures": "library/furniture/SHF/SHF-HXB-FUT-070/textures/"
+  },
+  "web_glb_bytes": 79536,
+  "tris_full": 288,
+  "tris_web": 288,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Visual review: clean futuristic hex/glass-block/ribbed form, reads as intended.",
+  "status": "approved",
+  "finish": {
+   "shell": {
+    "material": "MAT-PNT-GBK-001",
+    "type": "paint",
+    "name_en": "Black high-gloss lacquer (piano finish)",
+    "name_ar": "طلاء لاكيه أسود لامع جدًا (تشطيب بيانو)",
+    "colour_hex": "#101010",
+    "colour_family": "black",
+    "colour_ar": "أسود",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "black"
+  ],
+  "colour_options": [
+   "black",
+   "white"
+  ],
+  "material_types": [
+   "paint"
+  ],
+  "site_styles": {
+   "core": [
+    "monochrome",
+    "modern",
+    "futuristic"
+   ],
+   "works": [
+    "gothic",
+    "art_deco"
+   ]
+  }
+ },
+ {
+  "code": "VAS-BIA-FUT-034",
+  "type": "vase",
+  "section": "decor",
+  "form_family": "FUT",
+  "name_en": "Bias cut cylinder vase",
+  "name_ar": "فازة أسطوانة مقطوعة مايل",
+  "styles": [
+   "modern"
+  ],
+  "rooms": [
+   "living",
+   "entrance",
+   "dining",
+   "majlis",
+   "master_bedroom",
+   "home_office"
+  ],
+  "width_m": 0.13,
+  "depth_m": 0.13,
+  "height_m": 0.305,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.1,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "ceramic": [
+    "MAT-CER-WHT-001",
+    "MAT-PNT-GBK-001"
+   ]
+  },
+  "default_materials": {
+   "ceramic": "MAT-CER-WHT-001"
+  },
+  "price_tier": "budget",
+  "price_sar": 420,
+  "price_estimated": true,
+  "spec_en": "Vase: a gloss ceramic cylinder whose top is cut on a steep bias, with a round opening, (size to follow).",
+  "spec_ar": "فازة: أسطوانة سيراميك لامعة سطحها مقطوع بميل حاد، بفتحة مدورة، (size to follow).",
+  "source": "Procedural (this library, tools/procedural/fut_b60.py, vase_bias_cylinder)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/decor/VAS/VAS-BIA-FUT-034/VAS-BIA-FUT-034.blend",
+   "glb": "library/decor/VAS/VAS-BIA-FUT-034/VAS-BIA-FUT-034.glb",
+   "web_glb": "library/decor/VAS/VAS-BIA-FUT-034/VAS-BIA-FUT-034_web.glb",
+   "plan_svg": "library/decor/VAS/VAS-BIA-FUT-034/VAS-BIA-FUT-034_plan.svg",
+   "ifc": "library/decor/VAS/VAS-BIA-FUT-034/VAS-BIA-FUT-034.ifc",
+   "thumb": "library/decor/VAS/VAS-BIA-FUT-034/VAS-BIA-FUT-034_thumb.png",
+   "textures": "library/decor/VAS/VAS-BIA-FUT-034/textures/"
+  },
+  "web_glb_bytes": 88216,
+  "tris_full": 700,
+  "tris_web": 700,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Visual review: clean futuristic hex/glass-block/ribbed form, reads as intended.",
+  "status": "approved",
+  "finish": {
+   "ceramic": {
+    "material": "MAT-CER-WHT-001",
+    "type": "ceramic",
+    "name_en": "Glazed ceramic, gloss white",
+    "name_ar": "سيراميك مزجج أبيض لامع",
+    "colour_hex": "#f9f9f9",
+    "colour_family": "white",
+    "colour_ar": "أبيض",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "white"
+  ],
+  "colour_options": [
+   "white",
+   "black"
+  ],
+  "material_types": [
+   "ceramic"
+  ],
+  "site_styles": {
+   "core": [
+    "futuristic",
+    "monochrome",
+    "modern"
+   ],
+   "works": []
+  }
+ },
+ {
+  "code": "VAS-BIA-FUT-046",
+  "type": "vase",
+  "section": "decor",
+  "form_family": "FUT",
+  "name_en": "Tall bias cut vase, black",
+  "name_ar": "فازة مقطوعة مايل عالية، أسود",
+  "styles": [
+   "modern"
+  ],
+  "rooms": [
+   "living",
+   "entrance",
+   "majlis",
+   "dining",
+   "master_bedroom",
+   "home_office"
+  ],
+  "width_m": 0.13,
+  "depth_m": 0.13,
+  "height_m": 0.425,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.1,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "ceramic": [
+    "MAT-PNT-GBK-001",
+    "MAT-CER-WHT-001"
+   ]
+  },
+  "default_materials": {
+   "ceramic": "MAT-PNT-GBK-001"
+  },
+  "price_tier": "budget",
+  "price_sar": 520,
+  "price_estimated": true,
+  "spec_en": "Vase 46 cm: the bias cut vase in black gloss, (size to follow).",
+  "spec_ar": "فازة 46 سم: نفس الفازة أسود لامع، (size to follow).",
+  "source": "Procedural (this library, tools/procedural/fut_b60.py, vase_bias_cylinder)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/decor/VAS/VAS-BIA-FUT-046/VAS-BIA-FUT-046.blend",
+   "glb": "library/decor/VAS/VAS-BIA-FUT-046/VAS-BIA-FUT-046.glb",
+   "web_glb": "library/decor/VAS/VAS-BIA-FUT-046/VAS-BIA-FUT-046_web.glb",
+   "plan_svg": "library/decor/VAS/VAS-BIA-FUT-046/VAS-BIA-FUT-046_plan.svg",
+   "ifc": "library/decor/VAS/VAS-BIA-FUT-046/VAS-BIA-FUT-046.ifc",
+   "thumb": "library/decor/VAS/VAS-BIA-FUT-046/VAS-BIA-FUT-046_thumb.png",
+   "textures": "library/decor/VAS/VAS-BIA-FUT-046/textures/"
+  },
+  "web_glb_bytes": 85296,
+  "tris_full": 700,
+  "tris_web": 700,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Visual review: clean futuristic hex/glass-block/ribbed form, reads as intended.",
+  "status": "approved",
+  "finish": {
+   "ceramic": {
+    "material": "MAT-PNT-GBK-001",
+    "type": "paint",
+    "name_en": "Black high-gloss lacquer (piano finish)",
+    "name_ar": "طلاء لاكيه أسود لامع جدًا (تشطيب بيانو)",
+    "colour_hex": "#101010",
+    "colour_family": "black",
+    "colour_ar": "أسود",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "black"
+  ],
+  "colour_options": [
+   "black",
+   "white"
+  ],
+  "material_types": [
+   "paint"
+  ],
+  "site_styles": {
+   "core": [
+    "monochrome",
+    "modern",
+    "futuristic"
+   ],
+   "works": [
+    "gothic",
+    "art_deco"
+   ]
+  }
+ },
+ {
+  "code": "SCU-RBS-FUT-032",
+  "type": "sculpture",
+  "section": "decor",
+  "form_family": "FUT",
+  "name_en": "Meridian rib sphere sculpture",
+  "name_ar": "تمثال كرة ضلوع",
+  "styles": [
+   "modern"
+  ],
+  "rooms": [
+   "living",
+   "home_office",
+   "entrance",
+   "majlis",
+   "master_bedroom"
+  ],
+  "width_m": 0.328,
+  "depth_m": 0.328,
+  "height_m": 0.354,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.0,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "metal": [
+    "MAT-MET-CHR-001",
+    "MAT-MET-BLK-046"
+   ],
+   "shell": [
+    "MAT-PNT-GWH-001",
+    "MAT-PNT-GBK-001",
+    "MAT-SLD-WHT-001"
+   ]
+  },
+  "default_materials": {
+   "metal": "MAT-MET-CHR-001",
+   "shell": "MAT-PNT-GWH-001"
+  },
+  "price_tier": "mid",
+  "price_sar": 950,
+  "price_estimated": true,
+  "spec_en": "Sculpture: a sphere drawn by twelve slim polished meridian ribs on a gloss disc base, (size to follow).",
+  "spec_ar": "تمثال: كرة مرسومة بـ12 ضلع رفيع مصقول على قاعدة قرص لامعة، (size to follow).",
+  "source": "Procedural (this library, tools/procedural/fut_b60.py, sculpture_rib_sphere)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/decor/SCU/SCU-RBS-FUT-032/SCU-RBS-FUT-032.blend",
+   "glb": "library/decor/SCU/SCU-RBS-FUT-032/SCU-RBS-FUT-032.glb",
+   "web_glb": "library/decor/SCU/SCU-RBS-FUT-032/SCU-RBS-FUT-032_web.glb",
+   "plan_svg": "library/decor/SCU/SCU-RBS-FUT-032/SCU-RBS-FUT-032_plan.svg",
+   "ifc": "library/decor/SCU/SCU-RBS-FUT-032/SCU-RBS-FUT-032.ifc",
+   "thumb": "library/decor/SCU/SCU-RBS-FUT-032/SCU-RBS-FUT-032_thumb.png",
+   "textures": "library/decor/SCU/SCU-RBS-FUT-032/textures/"
+  },
+  "web_glb_bytes": 823624,
+  "tris_full": 19004,
+  "tris_web": 19004,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Visual review: clean futuristic hex/glass-block/ribbed form, reads as intended.",
+  "status": "approved",
+  "finish": {
+   "metal": {
+    "material": "MAT-MET-CHR-001",
+    "type": "metal",
+    "name_en": "Polished chrome",
+    "name_ar": "كروم لامع",
+    "colour_hex": "#e2e3e7",
+    "colour_family": "silver",
+    "colour_ar": "فضي / كروم",
+    "colour_source": "from the material"
+   },
+   "shell": {
+    "material": "MAT-PNT-GWH-001",
+    "type": "paint",
+    "name_en": "White high-gloss lacquer",
+    "name_ar": "طلاء لاكيه أبيض لامع جدًا",
+    "colour_hex": "#f0efeb",
+    "colour_family": "white",
+    "colour_ar": "أبيض",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "silver",
+   "white"
+  ],
+  "colour_options": [
+   "silver",
+   "black",
+   "white"
+  ],
+  "material_types": [
+   "metal",
+   "paint"
+  ],
+  "site_styles": {
+   "core": [
+    "futuristic",
+    "monochrome",
+    "modern"
+   ],
+   "works": [
+    "bauhaus"
+   ]
+  }
+ },
+ {
+  "code": "RUG-HEX-FUT-200",
+  "type": "rug",
+  "section": "textiles",
+  "form_family": "FUT",
+  "name_en": "Hexagon drift rug",
+  "name_ar": "سجادة سداسيات متناثرة",
+  "styles": [
+   "modern"
+  ],
+  "rooms": [
+   "living",
+   "home_office",
+   "children_bedroom",
+   "majlis",
+   "dining",
+   "entrance",
+   "master_bedroom"
+  ],
+  "width_m": 2.0,
+  "depth_m": 1.4,
+  "height_m": 0.014,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.0,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "fabric": [
+    "MAT-FAB-WHT-066",
+    "MAT-FAB-FOG-066",
+    "MAT-FAB-WHT-066"
+   ],
+   "accent": [
+    "MAT-FAB-CHR-066",
+    "MAT-FAB-CHR-066",
+    "MAT-FAB-FOG-066"
+   ]
+  },
+  "default_materials": {
+   "fabric": "MAT-FAB-WHT-066",
+   "accent": "MAT-FAB-CHR-066"
+  },
+  "price_tier": "mid",
+  "price_sar": 2100,
+  "price_estimated": true,
+  "spec_en": "Rug 200 x 140 cm: a rounded field with a drift of hexagon outlines in a second tone, (size to follow).",
+  "spec_ar": "سجادة 200 × 140 سم: أرضية مدورة الأركان عليها سداسيات متناثرة بلون تاني، (size to follow).",
+  "source": "Procedural (this library, tools/procedural/fut_b60.py, rug_hex_field)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/textiles/RUG/RUG-HEX-FUT-200/RUG-HEX-FUT-200.blend",
+   "glb": "library/textiles/RUG/RUG-HEX-FUT-200/RUG-HEX-FUT-200.glb",
+   "web_glb": "library/textiles/RUG/RUG-HEX-FUT-200/RUG-HEX-FUT-200_web.glb",
+   "plan_svg": "library/textiles/RUG/RUG-HEX-FUT-200/RUG-HEX-FUT-200_plan.svg",
+   "ifc": "library/textiles/RUG/RUG-HEX-FUT-200/RUG-HEX-FUT-200.ifc",
+   "thumb": "library/textiles/RUG/RUG-HEX-FUT-200/RUG-HEX-FUT-200_thumb.png",
+   "textures": "library/textiles/RUG/RUG-HEX-FUT-200/textures/"
+  },
+  "web_glb_bytes": 385352,
+  "tris_full": 2140,
+  "tris_web": 2140,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Visual review: clean futuristic hex/glass-block/ribbed form, reads as intended.",
+  "status": "approved",
+  "finish": {
+   "fabric": {
+    "material": "MAT-FAB-WHT-066",
+    "type": "fabric",
+    "name_en": "Cotton-linen bedding fabric, off-white",
+    "name_ar": "قماش مفارش قطن وكتان، أبيض مائل للعاجي",
+    "colour_hex": "#e5e2d6",
+    "colour_family": "cream",
+    "colour_ar": "أوف وايت / كريمي",
+    "colour_source": "from the material"
+   },
+   "accent": {
+    "material": "MAT-FAB-CHR-066",
+    "type": "fabric",
+    "name_en": "Wool-look upholstery fabric, charcoal",
+    "name_ar": "قماش تنجيد بمظهر الصوف، لون فحمي",
+    "colour_hex": "#494845",
+    "colour_family": "black",
+    "colour_ar": "أسود",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "cream",
+   "black"
+  ],
+  "colour_options": [
+   "cream",
+   "grey",
+   "black"
+  ],
+  "material_types": [
+   "fabric"
+  ],
+  "site_styles": {
+   "core": [
+    "modern",
+    "futuristic"
+   ],
+   "works": [
+    "urban_modern"
+   ]
+  }
+ },
+ {
+  "code": "RUG-HEX-FUT-280",
+  "type": "rug",
+  "section": "textiles",
+  "form_family": "FUT",
+  "name_en": "Large hexagon drift rug, charcoal",
+  "name_ar": "سجادة سداسيات كبيرة، فحمي",
+  "styles": [
+   "modern"
+  ],
+  "rooms": [
+   "living",
+   "majlis",
+   "dining",
+   "master_bedroom",
+   "home_office"
+  ],
+  "width_m": 2.8,
+  "depth_m": 2.0,
+  "height_m": 0.014,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.0,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "fabric": [
+    "MAT-FAB-CHR-066",
+    "MAT-FAB-FOG-066",
+    "MAT-FAB-WHT-066"
+   ],
+   "accent": [
+    "MAT-FAB-WHT-066",
+    "MAT-FAB-CHR-066",
+    "MAT-FAB-FOG-066"
+   ]
+  },
+  "default_materials": {
+   "fabric": "MAT-FAB-CHR-066",
+   "accent": "MAT-FAB-WHT-066"
+  },
+  "price_tier": "premium",
+  "price_sar": 3600,
+  "price_estimated": true,
+  "spec_en": "Rug 280 x 200 cm: the hexagon drift rug on a charcoal field, (size to follow).",
+  "spec_ar": "سجادة 280 × 200 سم: نفس السجادة على أرضية فحمي، (size to follow).",
+  "source": "Procedural (this library, tools/procedural/fut_b60.py, rug_hex_field)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/textiles/RUG/RUG-HEX-FUT-280/RUG-HEX-FUT-280.blend",
+   "glb": "library/textiles/RUG/RUG-HEX-FUT-280/RUG-HEX-FUT-280.glb",
+   "web_glb": "library/textiles/RUG/RUG-HEX-FUT-280/RUG-HEX-FUT-280_web.glb",
+   "plan_svg": "library/textiles/RUG/RUG-HEX-FUT-280/RUG-HEX-FUT-280_plan.svg",
+   "ifc": "library/textiles/RUG/RUG-HEX-FUT-280/RUG-HEX-FUT-280.ifc",
+   "thumb": "library/textiles/RUG/RUG-HEX-FUT-280/RUG-HEX-FUT-280_thumb.png",
+   "textures": "library/textiles/RUG/RUG-HEX-FUT-280/textures/"
+  },
+  "web_glb_bytes": 604556,
+  "tris_full": 5020,
+  "tris_web": 5020,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Visual review: clean futuristic hex/glass-block/ribbed form, reads as intended.",
+  "status": "approved",
+  "finish": {
+   "fabric": {
+    "material": "MAT-FAB-CHR-066",
+    "type": "fabric",
+    "name_en": "Wool-look upholstery fabric, charcoal",
+    "name_ar": "قماش تنجيد بمظهر الصوف، لون فحمي",
+    "colour_hex": "#494845",
+    "colour_family": "black",
+    "colour_ar": "أسود",
+    "colour_source": "from the material"
+   },
+   "accent": {
+    "material": "MAT-FAB-WHT-066",
+    "type": "fabric",
+    "name_en": "Cotton-linen bedding fabric, off-white",
+    "name_ar": "قماش مفارش قطن وكتان، أبيض مائل للعاجي",
+    "colour_hex": "#e5e2d6",
+    "colour_family": "cream",
+    "colour_ar": "أوف وايت / كريمي",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "black",
+   "cream"
+  ],
+  "colour_options": [
+   "black",
+   "grey",
+   "cream"
+  ],
+  "material_types": [
+   "fabric"
+  ],
+  "site_styles": {
+   "core": [
+    "modern",
+    "futuristic"
+   ],
+   "works": [
+    "urban_modern"
+   ]
+  }
+ },
+ {
+  "code": "SCU-RBS-FUT-048",
+  "type": "sculpture",
+  "section": "decor",
+  "form_family": "FUT",
+  "name_en": "Large meridian rib sphere, black",
+  "name_ar": "تمثال كرة ضلوع كبير، أسود",
+  "styles": [
+   "modern"
+  ],
+  "rooms": [
+   "living",
+   "majlis",
+   "entrance",
+   "master_bedroom",
+   "home_office"
+  ],
+  "width_m": 0.488,
+  "depth_m": 0.488,
+  "height_m": 0.514,
+  "seat_height_m": null,
+  "seats": null,
+  "clearance_m": {
+   "front": 0.0,
+   "back": 0.0,
+   "left": 0.0,
+   "right": 0.0
+  },
+  "parts": {
+   "metal": [
+    "MAT-MET-BLK-046",
+    "MAT-MET-CHR-001"
+   ],
+   "shell": [
+    "MAT-PNT-GBK-001",
+    "MAT-PNT-GWH-001",
+    "MAT-SLD-WHT-001"
+   ]
+  },
+  "default_materials": {
+   "metal": "MAT-MET-BLK-046",
+   "shell": "MAT-PNT-GBK-001"
+  },
+  "price_tier": "mid",
+  "price_sar": 1350,
+  "price_estimated": true,
+  "spec_en": "Sculpture 48 cm: the rib sphere with sixteen black ribs on a black base, (size to follow).",
+  "spec_ar": "تمثال 48 سم: نفس الكرة بـ16 ضلع أسود على قاعدة سودا، (size to follow).",
+  "source": "Procedural (this library, tools/procedural/fut_b60.py, sculpture_rib_sphere)",
+  "source_url": null,
+  "author": "asset-library pipeline",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "licence_url": null,
+  "files": {
+   "blend": "library/decor/SCU/SCU-RBS-FUT-048/SCU-RBS-FUT-048.blend",
+   "glb": "library/decor/SCU/SCU-RBS-FUT-048/SCU-RBS-FUT-048.glb",
+   "web_glb": "library/decor/SCU/SCU-RBS-FUT-048/SCU-RBS-FUT-048_web.glb",
+   "plan_svg": "library/decor/SCU/SCU-RBS-FUT-048/SCU-RBS-FUT-048_plan.svg",
+   "ifc": "library/decor/SCU/SCU-RBS-FUT-048/SCU-RBS-FUT-048.ifc",
+   "thumb": "library/decor/SCU/SCU-RBS-FUT-048/SCU-RBS-FUT-048_thumb.png",
+   "textures": "library/decor/SCU/SCU-RBS-FUT-048/textures/"
+  },
+  "web_glb_bytes": 345264,
+  "tris_full": 25148,
+  "tris_web": 25148,
+  "qa_pass": true,
+  "qa_review_flags": [],
+  "qa_failed_checks": [],
+  "photoreal_review": "Visual review: clean futuristic hex/glass-block/ribbed form, reads as intended.",
+  "status": "approved",
+  "finish": {
+   "metal": {
+    "material": "MAT-MET-BLK-046",
+    "type": "metal",
+    "name_en": "Black powder-coated steel",
+    "name_ar": "حديد مطلي بالبودرة أسود",
+    "colour_hex": "#5c5c5e",
+    "colour_family": "black",
+    "colour_ar": "أسود",
+    "colour_source": "from the material"
+   },
+   "shell": {
+    "material": "MAT-PNT-GBK-001",
+    "type": "paint",
+    "name_en": "Black high-gloss lacquer (piano finish)",
+    "name_ar": "طلاء لاكيه أسود لامع جدًا (تشطيب بيانو)",
+    "colour_hex": "#101010",
+    "colour_family": "black",
+    "colour_ar": "أسود",
+    "colour_source": "from the material"
+   }
+  },
+  "colours": [
+   "black"
+  ],
+  "colour_options": [
+   "black",
+   "silver",
+   "white"
+  ],
+  "material_types": [
+   "metal",
+   "paint"
+  ],
+  "site_styles": {
+   "core": [
+    "monochrome",
+    "modern",
+    "gothic",
+    "futuristic"
+   ],
+   "works": [
+    "moody_modern",
+    "industrial",
+    "loft",
+    "urban_modern",
     "art_deco"
    ]
   }

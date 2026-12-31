@@ -203,11 +203,13 @@ def wardrobe_glass_rib(W=1.60, D=0.60, H=2.20):
 def nightstand_hex(R=0.25, H=0.50):
     """Bedside table: a gloss hexagonal prism with one push-open drawer and an open hex niche below."""
     P = {"shell": [], "door": []}
-    hx = _soft(_hex(R, 0, 0, 30), 0.015)
+    hx = _soft(_hex(R, 0, 0, 0), 0.015)
     b = _ext("body", hx, 0.0, H, 0.008)
-    _cut(b, pc.box("niche", (R * 1.2, R * 2, H * 0.36), (0, -R * 0.4, H * 0.30), 0.02))
+    yf = -R * math.cos(math.pi / 6)
+    _cut(b, pc.box("niche", (R * 0.80, R * 1.4, H * 0.36), (0, yf + R * 0.55, H * 0.30), 0.02))
+    _cut(b, pc.box("gap", (R * 0.86, 0.012, H * 0.30), (0, yf + 0.002, H * 0.72), 0.0))
     P["shell"].append(b)
-    P["door"].append(pc.box("drw", (R * 1.30, 0.014, H * 0.28), (0, -R * math.cos(math.pi / 6) - 0.004, H * 0.72), 0.003))
+    P["door"].append(pc.box("drw", (R * 0.82, 0.016, H * 0.28), (0, yf + 0.004, H * 0.72), 0.003))
     return P
 
 

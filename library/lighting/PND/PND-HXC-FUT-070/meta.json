@@ -1,0 +1,51 @@
+{
+ "code": "PND-HXC-FUT-070",
+ "dims_m": [
+  0.692,
+  0.7205,
+  0.932
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "glass",
+  "metal"
+ ],
+ "full_tris": 892,
+ "web_tris": 892,
+ "web_bytes": 128084,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "PND-HXC-FUT-070_ChromePolished001_Color_2k.jpg",
+  "PND-HXC-FUT-070_ChromePolished001_NormalGL_2k.jpg",
+  "PND-HXC-FUT-070_ChromePolished001_Roughness_2k.jpg",
+  "PND-HXC-FUT-070_GlassOpal001_Color_2k.jpg",
+  "PND-HXC-FUT-070_GlassOpal001_NormalGL_2k.jpg",
+  "PND-HXC-FUT-070_GlassOpal001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/fut_b60.py, pendant_hex_cluster)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/lighting/PND/PND-HXC-FUT-070/PND-HXC-FUT-070.blend",
+  "glb": "library/lighting/PND/PND-HXC-FUT-070/PND-HXC-FUT-070.glb",
+  "web_glb": "library/lighting/PND/PND-HXC-FUT-070/PND-HXC-FUT-070_web.glb",
+  "plan_svg": "library/lighting/PND/PND-HXC-FUT-070/PND-HXC-FUT-070_plan.svg",
+  "ifc": "library/lighting/PND/PND-HXC-FUT-070/PND-HXC-FUT-070.ifc",
+  "thumb": "library/lighting/PND/PND-HXC-FUT-070/PND-HXC-FUT-070_thumb.png",
+  "textures": "library/lighting/PND/PND-HXC-FUT-070/textures/"
+ },
+ "build_log": [
+  "   0.3s geometry ok dims=[0.692, 0.7205, 0.932] faces=544 slots=['glass', 'metal']",
+  "   0.3s seat height None",
+  "   0.8s blend + full glb ok, textures=6",
+  "   8.2s plan svg ok",
+  "   8.8s ifc ok",
+  " 335.3s thumbnail ok",
+  " 335.5s web glb 0.13 MB, tex 1024px q82, tris 892, draco=False"
+ ]
+}
