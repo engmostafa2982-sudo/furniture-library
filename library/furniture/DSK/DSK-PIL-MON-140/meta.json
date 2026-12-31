@@ -1,0 +1,48 @@
+{
+ "code": "DSK-PIL-MON-140",
+ "dims_m": [
+  1.4,
+  0.65,
+  0.75
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "top",
+  "base"
+ ],
+ "full_tris": 1712,
+ "web_tris": 1712,
+ "web_bytes": 340400,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "DSK-PIL-MON-140_PaintWhite001_Color_2k.jpg",
+  "DSK-PIL-MON-140_PaintWhite001_NormalGL_2k.jpg",
+  "DSK-PIL-MON-140_PaintWhite001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/contemp_b38.py, desk_pill)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/DSK/DSK-PIL-MON-140/DSK-PIL-MON-140.blend",
+  "glb": "library/furniture/DSK/DSK-PIL-MON-140/DSK-PIL-MON-140.glb",
+  "web_glb": "library/furniture/DSK/DSK-PIL-MON-140/DSK-PIL-MON-140_web.glb",
+  "plan_svg": "library/furniture/DSK/DSK-PIL-MON-140/DSK-PIL-MON-140_plan.svg",
+  "ifc": "library/furniture/DSK/DSK-PIL-MON-140/DSK-PIL-MON-140.ifc",
+  "thumb": "library/furniture/DSK/DSK-PIL-MON-140/DSK-PIL-MON-140_thumb.png",
+  "textures": "library/furniture/DSK/DSK-PIL-MON-140/textures/"
+ },
+ "build_log": [
+  "   0.1s geometry ok dims=[1.4, 0.65, 0.75] faces=1052 slots=['top', 'base']",
+  "   0.1s seat height None",
+  "   0.4s blend + full glb ok, textures=3",
+  "   1.6s plan svg ok",
+  "   1.9s ifc ok",
+  " 405.9s thumbnail ok",
+  " 406.2s web glb 0.34 MB, tex 1024px q82, tris 1712, draco=False"
+ ]
+}

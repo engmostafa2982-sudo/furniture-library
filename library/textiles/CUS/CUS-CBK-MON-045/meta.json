@@ -1,0 +1,51 @@
+{
+ "code": "CUS-CBK-MON-045",
+ "dims_m": [
+  0.7161,
+  0.3989,
+  0.4698
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "fabric",
+  "accent"
+ ],
+ "full_tris": 50120,
+ "web_tris": 24000,
+ "web_bytes": 965880,
+ "web_tex_px": 512,
+ "web_draco": false,
+ "textures": [
+  "CUS-CBK-MON-045_Fabric066Charcoal_Color_2k.jpg",
+  "CUS-CBK-MON-045_Fabric066Charcoal_NormalGL_2k.jpg",
+  "CUS-CBK-MON-045_Fabric066Charcoal_Roughness_2k.jpg",
+  "CUS-CBK-MON-045_Fabric066Fog_Color_2k.jpg",
+  "CUS-CBK-MON-045_Fabric066Fog_NormalGL_2k.jpg",
+  "CUS-CBK-MON-045_Fabric066Fog_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/modern_b34.py, cushion_colour_block)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/textiles/CUS/CUS-CBK-MON-045/CUS-CBK-MON-045.blend",
+  "glb": "library/textiles/CUS/CUS-CBK-MON-045/CUS-CBK-MON-045.glb",
+  "web_glb": "library/textiles/CUS/CUS-CBK-MON-045/CUS-CBK-MON-045_web.glb",
+  "plan_svg": "library/textiles/CUS/CUS-CBK-MON-045/CUS-CBK-MON-045_plan.svg",
+  "ifc": "library/textiles/CUS/CUS-CBK-MON-045/CUS-CBK-MON-045.ifc",
+  "thumb": "library/textiles/CUS/CUS-CBK-MON-045/CUS-CBK-MON-045_thumb.png",
+  "textures": "library/textiles/CUS/CUS-CBK-MON-045/textures/"
+ },
+ "build_log": [
+  "   1.1s geometry ok dims=[0.7161, 0.3989, 0.4698] faces=26030 slots=['fabric', 'accent']",
+  "   1.1s seat height None",
+  "   5.1s blend + full glb ok, textures=6",
+  "  32.7s plan svg ok",
+  "  33.6s ifc ok",
+  " 411.9s thumbnail ok",
+  " 425.3s web glb 0.97 MB, tex 512px q75, tris 24000, draco=False"
+ ]
+}

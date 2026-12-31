@@ -1,0 +1,51 @@
+{
+ "code": "BEN-ARC-MON-160",
+ "dims_m": [
+  1.5165,
+  0.5143,
+  0.46
+ ],
+ "seat_height_m": 0.46,
+ "slots": [
+  "wood",
+  "fabric"
+ ],
+ "full_tris": 4308,
+ "web_tris": 4308,
+ "web_bytes": 830448,
+ "web_tex_px": 1024,
+ "web_draco": true,
+ "textures": [
+  "BEN-ARC-MON-160_Fabric066Charcoal_Color_2k.jpg",
+  "BEN-ARC-MON-160_Fabric066Charcoal_NormalGL_2k.jpg",
+  "BEN-ARC-MON-160_Fabric066Charcoal_Roughness_2k.jpg",
+  "BEN-ARC-MON-160_PaintCharcoal001_Color_2k.jpg",
+  "BEN-ARC-MON-160_PaintCharcoal001_NormalGL_2k.jpg",
+  "BEN-ARC-MON-160_PaintCharcoal001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/contemp_b38.py, bench_arc)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/BEN/BEN-ARC-MON-160/BEN-ARC-MON-160.blend",
+  "glb": "library/furniture/BEN/BEN-ARC-MON-160/BEN-ARC-MON-160.glb",
+  "web_glb": "library/furniture/BEN/BEN-ARC-MON-160/BEN-ARC-MON-160_web.glb",
+  "plan_svg": "library/furniture/BEN/BEN-ARC-MON-160/BEN-ARC-MON-160_plan.svg",
+  "ifc": "library/furniture/BEN/BEN-ARC-MON-160/BEN-ARC-MON-160.ifc",
+  "thumb": "library/furniture/BEN/BEN-ARC-MON-160/BEN-ARC-MON-160_thumb.png",
+  "textures": "library/furniture/BEN/BEN-ARC-MON-160/textures/"
+ },
+ "build_log": [
+  "   0.2s geometry ok dims=[1.5165, 0.5143, 0.46] faces=2686 slots=['wood', 'fabric']",
+  "   0.2s seat height 0.46",
+  "   2.0s blend + full glb ok, textures=6",
+  "   5.8s plan svg ok",
+  "   6.3s ifc ok",
+  " 358.5s thumbnail ok",
+  " 362.9s web glb 0.83 MB, tex 1024px q80, tris 4308, draco=True"
+ ]
+}

@@ -1,0 +1,48 @@
+{
+ "code": "BKC-CUB-MON-120",
+ "dims_m": [
+  1.2,
+  0.35,
+  1.2
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "wood",
+  "panel"
+ ],
+ "full_tris": 302,
+ "web_tris": 302,
+ "web_bytes": 276340,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "BKC-CUB-MON-120_PaintWhite001_Color_2k.jpg",
+  "BKC-CUB-MON-120_PaintWhite001_NormalGL_2k.jpg",
+  "BKC-CUB-MON-120_PaintWhite001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/modern_b35.py, bookcase_cube_grid)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/BKC/BKC-CUB-MON-120/BKC-CUB-MON-120.blend",
+  "glb": "library/furniture/BKC/BKC-CUB-MON-120/BKC-CUB-MON-120.glb",
+  "web_glb": "library/furniture/BKC/BKC-CUB-MON-120/BKC-CUB-MON-120_web.glb",
+  "plan_svg": "library/furniture/BKC/BKC-CUB-MON-120/BKC-CUB-MON-120_plan.svg",
+  "ifc": "library/furniture/BKC/BKC-CUB-MON-120/BKC-CUB-MON-120.ifc",
+  "thumb": "library/furniture/BKC/BKC-CUB-MON-120/BKC-CUB-MON-120_thumb.png",
+  "textures": "library/furniture/BKC/BKC-CUB-MON-120/textures/"
+ },
+ "build_log": [
+  "   0.5s geometry ok dims=[1.2, 0.35, 1.2] faces=132 slots=['wood', 'panel']",
+  "   0.5s seat height None",
+  "   1.4s blend + full glb ok, textures=3",
+  "   1.8s plan svg ok",
+  "   2.2s ifc ok",
+  " 493.9s thumbnail ok",
+  " 494.1s web glb 0.28 MB, tex 1024px q82, tris 302, draco=False"
+ ]
+}

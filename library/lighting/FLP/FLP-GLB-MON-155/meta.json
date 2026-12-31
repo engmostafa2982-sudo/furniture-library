@@ -1,0 +1,56 @@
+{
+ "code": "FLP-GLB-MON-155",
+ "dims_m": [
+  0.32,
+  0.32,
+  1.555
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "base",
+  "metal",
+  "glass"
+ ],
+ "full_tris": 5204,
+ "web_tris": 5204,
+ "web_bytes": 613872,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "FLP-GLB-MON-155_GlassOpal001_Color_2k.jpg",
+  "FLP-GLB-MON-155_GlassOpal001_NormalGL_2k.jpg",
+  "FLP-GLB-MON-155_GlassOpal001_Roughness_2k.jpg",
+  "FLP-GLB-MON-155_Marble016_Color_2k.jpg",
+  "FLP-GLB-MON-155_Marble016_NormalGL_2k.jpg",
+  "FLP-GLB-MON-155_Marble016_Roughness_2k.jpg",
+  "FLP-GLB-MON-155_Metal046A_Color_2k.jpg",
+  "FLP-GLB-MON-155_Metal046A_Metalness_2k.jpg",
+  "FLP-GLB-MON-155_Metal046A_NormalGL_2k.jpg",
+  "FLP-GLB-MON-155_Metal046A_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/contemp_b38.py, floor_lamp_globe_stem)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/lighting/FLP/FLP-GLB-MON-155/FLP-GLB-MON-155.blend",
+  "glb": "library/lighting/FLP/FLP-GLB-MON-155/FLP-GLB-MON-155.glb",
+  "web_glb": "library/lighting/FLP/FLP-GLB-MON-155/FLP-GLB-MON-155_web.glb",
+  "plan_svg": "library/lighting/FLP/FLP-GLB-MON-155/FLP-GLB-MON-155_plan.svg",
+  "ifc": "library/lighting/FLP/FLP-GLB-MON-155/FLP-GLB-MON-155.ifc",
+  "thumb": "library/lighting/FLP/FLP-GLB-MON-155/FLP-GLB-MON-155_thumb.png",
+  "textures": "library/lighting/FLP/FLP-GLB-MON-155/textures/"
+ },
+ "build_log": [
+  "   0.4s geometry ok dims=[0.32, 0.32, 1.555] faces=2558 slots=['base', 'metal', 'glass']",
+  "   0.4s seat height None",
+  "   4.3s blend + full glb ok, textures=10",
+  "  12.4s plan svg ok",
+  "  13.0s ifc ok",
+  " 320.9s thumbnail ok",
+  " 326.7s web glb 0.61 MB, tex 1024px q82, tris 5204, draco=False"
+ ]
+}

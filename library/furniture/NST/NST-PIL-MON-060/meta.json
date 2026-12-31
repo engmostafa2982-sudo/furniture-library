@@ -1,0 +1,56 @@
+{
+ "code": "NST-PIL-MON-060",
+ "dims_m": [
+  0.608,
+  0.408,
+  0.52
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "base",
+  "body",
+  "top"
+ ],
+ "full_tris": 3252,
+ "web_tris": 3252,
+ "web_bytes": 861672,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "NST-PIL-MON-060_Marble016_Color_2k.jpg",
+  "NST-PIL-MON-060_Marble016_NormalGL_2k.jpg",
+  "NST-PIL-MON-060_Marble016_Roughness_2k.jpg",
+  "NST-PIL-MON-060_Metal046A_Color_2k.jpg",
+  "NST-PIL-MON-060_Metal046A_Metalness_2k.jpg",
+  "NST-PIL-MON-060_Metal046A_NormalGL_2k.jpg",
+  "NST-PIL-MON-060_Metal046A_Roughness_2k.jpg",
+  "NST-PIL-MON-060_PaintWhite001_Color_2k.jpg",
+  "NST-PIL-MON-060_PaintWhite001_NormalGL_2k.jpg",
+  "NST-PIL-MON-060_PaintWhite001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/contemp_b38.py, nightstand_pill)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/NST/NST-PIL-MON-060/NST-PIL-MON-060.blend",
+  "glb": "library/furniture/NST/NST-PIL-MON-060/NST-PIL-MON-060.glb",
+  "web_glb": "library/furniture/NST/NST-PIL-MON-060/NST-PIL-MON-060_web.glb",
+  "plan_svg": "library/furniture/NST/NST-PIL-MON-060/NST-PIL-MON-060_plan.svg",
+  "ifc": "library/furniture/NST/NST-PIL-MON-060/NST-PIL-MON-060.ifc",
+  "thumb": "library/furniture/NST/NST-PIL-MON-060/NST-PIL-MON-060_thumb.png",
+  "textures": "library/furniture/NST/NST-PIL-MON-060/textures/"
+ },
+ "build_log": [
+  "   0.2s geometry ok dims=[0.608, 0.408, 0.52] faces=1980 slots=['base', 'body', 'top']",
+  "   0.2s seat height None",
+  "   4.2s blend + full glb ok, textures=10",
+  "   9.5s plan svg ok",
+  "  10.1s ifc ok",
+  " 420.2s thumbnail ok",
+  " 424.4s web glb 0.86 MB, tex 1024px q82, tris 3252, draco=False"
+ ]
+}

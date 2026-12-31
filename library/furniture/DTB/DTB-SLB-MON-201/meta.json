@@ -1,0 +1,48 @@
+{
+ "code": "DTB-SLB-MON-201",
+ "dims_m": [
+  2.0,
+  0.95,
+  0.75
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "top",
+  "base"
+ ],
+ "full_tris": 432,
+ "web_tris": 432,
+ "web_bytes": 276028,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "DTB-SLB-MON-201_PaintWhite001_Color_2k.jpg",
+  "DTB-SLB-MON-201_PaintWhite001_NormalGL_2k.jpg",
+  "DTB-SLB-MON-201_PaintWhite001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/modern_b37.py, table_slab_legs)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/DTB/DTB-SLB-MON-201/DTB-SLB-MON-201.blend",
+  "glb": "library/furniture/DTB/DTB-SLB-MON-201/DTB-SLB-MON-201.glb",
+  "web_glb": "library/furniture/DTB/DTB-SLB-MON-201/DTB-SLB-MON-201_web.glb",
+  "plan_svg": "library/furniture/DTB/DTB-SLB-MON-201/DTB-SLB-MON-201_plan.svg",
+  "ifc": "library/furniture/DTB/DTB-SLB-MON-201/DTB-SLB-MON-201.ifc",
+  "thumb": "library/furniture/DTB/DTB-SLB-MON-201/DTB-SLB-MON-201_thumb.png",
+  "textures": "library/furniture/DTB/DTB-SLB-MON-201/textures/"
+ },
+ "build_log": [
+  "   0.1s geometry ok dims=[2.0, 0.95, 0.75] faces=216 slots=['top', 'base']",
+  "   0.1s seat height None",
+  "   0.4s blend + full glb ok, textures=3",
+  "   0.6s plan svg ok",
+  "   0.7s ifc ok",
+  " 410.4s thumbnail ok",
+  " 410.5s web glb 0.28 MB, tex 1024px q82, tris 432, draco=False"
+ ]
+}
