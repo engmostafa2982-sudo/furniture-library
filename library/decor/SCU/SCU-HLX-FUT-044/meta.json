@@ -1,0 +1,51 @@
+{
+ "code": "SCU-HLX-FUT-044",
+ "dims_m": [
+  0.16,
+  0.16,
+  0.4452
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "shell",
+  "metal"
+ ],
+ "full_tris": 6964,
+ "web_tris": 6964,
+ "web_bytes": 378492,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "SCU-HLX-FUT-044_ChromePolished001_Color_2k.jpg",
+  "SCU-HLX-FUT-044_ChromePolished001_NormalGL_2k.jpg",
+  "SCU-HLX-FUT-044_ChromePolished001_Roughness_2k.jpg",
+  "SCU-HLX-FUT-044_GlossWhite001_Color_2k.jpg",
+  "SCU-HLX-FUT-044_GlossWhite001_NormalGL_2k.jpg",
+  "SCU-HLX-FUT-044_GlossWhite001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/fut_b62.py, sculpture_helix_pair)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/decor/SCU/SCU-HLX-FUT-044/SCU-HLX-FUT-044.blend",
+  "glb": "library/decor/SCU/SCU-HLX-FUT-044/SCU-HLX-FUT-044.glb",
+  "web_glb": "library/decor/SCU/SCU-HLX-FUT-044/SCU-HLX-FUT-044_web.glb",
+  "plan_svg": "library/decor/SCU/SCU-HLX-FUT-044/SCU-HLX-FUT-044_plan.svg",
+  "ifc": "library/decor/SCU/SCU-HLX-FUT-044/SCU-HLX-FUT-044.ifc",
+  "thumb": "library/decor/SCU/SCU-HLX-FUT-044/SCU-HLX-FUT-044_thumb.png",
+  "textures": "library/decor/SCU/SCU-HLX-FUT-044/textures/"
+ },
+ "build_log": [
+  "   0.2s geometry ok dims=[0.16, 0.16, 0.4452] faces=3426 slots=['shell', 'metal']",
+  "   0.2s seat height None",
+  "   0.8s blend + full glb ok, textures=6",
+  "   9.3s plan svg ok",
+  "   9.9s ifc ok",
+  " 280.7s thumbnail ok",
+  " 280.9s web glb 0.38 MB, tex 1024px q82, tris 6964, draco=False"
+ ]
+}

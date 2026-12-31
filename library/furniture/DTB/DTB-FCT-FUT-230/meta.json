@@ -1,0 +1,48 @@
+{
+ "code": "DTB-FCT-FUT-230",
+ "dims_m": [
+  2.3,
+  1.0,
+  0.75
+ ],
+ "seat_height_m": 0.75,
+ "slots": [
+  "top",
+  "base"
+ ],
+ "full_tris": 508,
+ "web_tris": 508,
+ "web_bytes": 84060,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "DTB-FCT-FUT-230_GlossBlack001_Color_2k.jpg",
+  "DTB-FCT-FUT-230_GlossBlack001_NormalGL_2k.jpg",
+  "DTB-FCT-FUT-230_GlossBlack001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/fut_b62.py, dining_faceted_base)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/DTB/DTB-FCT-FUT-230/DTB-FCT-FUT-230.blend",
+  "glb": "library/furniture/DTB/DTB-FCT-FUT-230/DTB-FCT-FUT-230.glb",
+  "web_glb": "library/furniture/DTB/DTB-FCT-FUT-230/DTB-FCT-FUT-230_web.glb",
+  "plan_svg": "library/furniture/DTB/DTB-FCT-FUT-230/DTB-FCT-FUT-230_plan.svg",
+  "ifc": "library/furniture/DTB/DTB-FCT-FUT-230/DTB-FCT-FUT-230.ifc",
+  "thumb": "library/furniture/DTB/DTB-FCT-FUT-230/DTB-FCT-FUT-230_thumb.png",
+  "textures": "library/furniture/DTB/DTB-FCT-FUT-230/textures/"
+ },
+ "build_log": [
+  "   0.3s geometry ok dims=[2.3, 1.0, 0.75] faces=316 slots=['top', 'base']",
+  "   0.3s seat height 0.75",
+  "   1.1s blend + full glb ok, textures=3",
+  "   2.0s plan svg ok",
+  "   2.5s ifc ok",
+  " 308.3s thumbnail ok",
+  " 308.5s web glb 0.08 MB, tex 1024px q82, tris 508, draco=False"
+ ]
+}

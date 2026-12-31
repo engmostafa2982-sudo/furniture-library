@@ -1,0 +1,146 @@
+{
+ "code": "DCH-FCT-FUT-051",
+ "checks": [
+  {
+   "check": "files_present",
+   "pass": true,
+   "detail": "missing=[]"
+  },
+  {
+   "check": "single_mesh_object",
+   "pass": true,
+   "detail": "[('DCH-FCT-FUT-051', 'MESH')]"
+  },
+  {
+   "check": "no_parent_identity_transform",
+   "pass": true,
+   "detail": "[array([1., 0., 0., 0.], dtype=float32), array([0., 1., 0., 0.], dtype=float32), array([0., 0., 1., 0.], dtype=float32), array([0., 0., 0., 1.], dtype=float32)]"
+  },
+  {
+   "check": "slot_names",
+   "pass": true,
+   "detail": "['DCH-FCT-FUT-051__fabric', 'DCH-FCT-FUT-051__metal', 'DCH-FCT-FUT-051__shell'] vs ['DCH-FCT-FUT-051__fabric', 'DCH-FCT-FUT-051__metal', 'DCH-FCT-FUT-051__shell']"
+  },
+  {
+   "check": "dims_match_catalogue",
+   "pass": true,
+   "detail": "[0.5    0.5291 0.8085] vs [0.5    0.5291 0.8085]"
+  },
+  {
+   "check": "origin_footprint_centre_on_floor",
+   "pass": true,
+   "detail": "centre_xy=[0. 0.] min_z=0.0000"
+  },
+  {
+   "check": "z_up_positive",
+   "pass": true,
+   "detail": "z range 0.000..0.808"
+  },
+  {
+   "check": "front_faces_minus_y",
+   "pass": true,
+   "detail": "mean y of top quarter = 0.251 (back must be +Y)"
+  },
+  {
+   "check": "normals_consistent",
+   "pass": true,
+   "detail": "0.00% of sampled faces point into the solid (0/114)"
+  },
+  {
+   "check": "no_duplicate_faces",
+   "pass": true,
+   "detail": "0 duplicate faces"
+  },
+  {
+   "check": "no_degenerate_faces",
+   "pass": true,
+   "detail": "0 zero-area faces"
+  },
+  {
+   "check": "uv_maps",
+   "pass": true,
+   "detail": "['UVMap', 'uv_world']"
+  },
+  {
+   "check": "blend_textures_exist_relative",
+   "pass": true,
+   "detail": "missing=[] absolute=[]"
+  },
+  {
+   "check": "glb_pbr_textures",
+   "pass": true,
+   "detail": "[]"
+  },
+  {
+   "check": "glb_no_extra_nodes",
+   "pass": true,
+   "detail": "nodes=1 meshes=1"
+  },
+  {
+   "check": "web_pbr_textures",
+   "pass": true,
+   "detail": "[]"
+  },
+  {
+   "check": "web_no_extra_nodes",
+   "pass": true,
+   "detail": "nodes=1 meshes=1"
+  },
+  {
+   "check": "glb_single_object",
+   "pass": true,
+   "detail": "['DCH-FCT-FUT-051']"
+  },
+  {
+   "check": "glb_import_matches_blend",
+   "pass": true,
+   "detail": "slots=['DCH-FCT-FUT-051__fabric', 'DCH-FCT-FUT-051__metal', 'DCH-FCT-FUT-051__shell'] bbox=[-0.25   -0.2645  0.    ]..[0.25   0.2645 0.8085]"
+  },
+  {
+   "check": "gltf_round_trip",
+   "pass": true,
+   "detail": "tris 276->276, slots equal=True"
+  },
+  {
+   "check": "web_glb_under_1MB",
+   "pass": true,
+   "detail": "0.841 MB"
+  },
+  {
+   "check": "web_same_name_slots",
+   "pass": true,
+   "detail": "['DCH-FCT-FUT-051'] ['DCH-FCT-FUT-051__fabric', 'DCH-FCT-FUT-051__metal', 'DCH-FCT-FUT-051__shell']"
+  },
+  {
+   "check": "web_same_silhouette_origin",
+   "pass": true,
+   "detail": "bbox diff max 0.0 mm, tris 276"
+  },
+  {
+   "check": "plan_svg_true_scale",
+   "pass": true,
+   "detail": "540.0x569.1 mm incl. 20 mm margin"
+  },
+  {
+   "check": "ifc_valid",
+   "pass": true,
+   "detail": "dims [0.5   0.529 0.808]"
+  },
+  {
+   "check": "thumbnail",
+   "pass": true,
+   "detail": "(1024, 1024)"
+  },
+  {
+   "check": "licence_cleared",
+   "pass": true,
+   "detail": "Owned (made for this library); textures CC0 1.0 (ambientCG)"
+  }
+ ],
+ "warnings": [],
+ "review_flags": [],
+ "pass": true,
+ "web_bytes": 841444,
+ "tris_full": 276,
+ "tris_web": 276
+}

@@ -1,0 +1,57 @@
+{
+ "code": "BED-FCT-FUT-180",
+ "dims_m": [
+  1.968,
+  2.164,
+  1.146
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "base",
+  "fabric",
+  "bedding",
+  "cushion"
+ ],
+ "full_tris": 107352,
+ "web_tris": 24000,
+ "web_bytes": 993876,
+ "web_tex_px": 512,
+ "web_draco": false,
+ "textures": [
+  "BED-FCT-FUT-180_Fabric066Fog_Color_2k.jpg",
+  "BED-FCT-FUT-180_Fabric066Fog_NormalGL_2k.jpg",
+  "BED-FCT-FUT-180_Fabric066Fog_Roughness_2k.jpg",
+  "BED-FCT-FUT-180_Fabric066White_Color_2k.jpg",
+  "BED-FCT-FUT-180_Fabric066White_NormalGL_2k.jpg",
+  "BED-FCT-FUT-180_Fabric066White_Roughness_2k.jpg",
+  "BED-FCT-FUT-180_Metal046A_Color_2k.jpg",
+  "BED-FCT-FUT-180_Metal046A_Metalness_2k.jpg",
+  "BED-FCT-FUT-180_Metal046A_NormalGL_2k.jpg",
+  "BED-FCT-FUT-180_Metal046A_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/fut_b62.py, bed_faceted_headboard)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/BED/BED-FCT-FUT-180/BED-FCT-FUT-180.blend",
+  "glb": "library/furniture/BED/BED-FCT-FUT-180/BED-FCT-FUT-180.glb",
+  "web_glb": "library/furniture/BED/BED-FCT-FUT-180/BED-FCT-FUT-180_web.glb",
+  "plan_svg": "library/furniture/BED/BED-FCT-FUT-180/BED-FCT-FUT-180_plan.svg",
+  "ifc": "library/furniture/BED/BED-FCT-FUT-180/BED-FCT-FUT-180.ifc",
+  "thumb": "library/furniture/BED/BED-FCT-FUT-180/BED-FCT-FUT-180_thumb.png",
+  "textures": "library/furniture/BED/BED-FCT-FUT-180/textures/"
+ },
+ "build_log": [
+  "   0.7s geometry ok dims=[1.968, 2.164, 1.146] faces=56022 slots=['base', 'fabric', 'bedding', 'cushion']",
+  "   0.7s seat height None",
+  "   6.4s blend + full glb ok, textures=10",
+  "  29.5s plan svg ok",
+  "  30.2s ifc ok",
+  " 429.5s thumbnail ok",
+  " 448.0s web glb 0.99 MB, tex 512px q75, tris 24000, draco=False"
+ ]
+}

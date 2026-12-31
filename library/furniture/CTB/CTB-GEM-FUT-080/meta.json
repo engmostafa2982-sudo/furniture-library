@@ -1,0 +1,47 @@
+{
+ "code": "CTB-GEM-FUT-080",
+ "dims_m": [
+  0.7945,
+  0.7945,
+  0.34
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "shell"
+ ],
+ "full_tris": 64,
+ "web_tris": 64,
+ "web_bytes": 61136,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "CTB-GEM-FUT-080_GlossBlack001_Color_2k.jpg",
+  "CTB-GEM-FUT-080_GlossBlack001_NormalGL_2k.jpg",
+  "CTB-GEM-FUT-080_GlossBlack001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/fut_b62.py, coffee_faceted_gem)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/CTB/CTB-GEM-FUT-080/CTB-GEM-FUT-080.blend",
+  "glb": "library/furniture/CTB/CTB-GEM-FUT-080/CTB-GEM-FUT-080.glb",
+  "web_glb": "library/furniture/CTB/CTB-GEM-FUT-080/CTB-GEM-FUT-080_web.glb",
+  "plan_svg": "library/furniture/CTB/CTB-GEM-FUT-080/CTB-GEM-FUT-080_plan.svg",
+  "ifc": "library/furniture/CTB/CTB-GEM-FUT-080/CTB-GEM-FUT-080.ifc",
+  "thumb": "library/furniture/CTB/CTB-GEM-FUT-080/CTB-GEM-FUT-080_thumb.png",
+  "textures": "library/furniture/CTB/CTB-GEM-FUT-080/textures/"
+ },
+ "build_log": [
+  "   0.2s geometry ok dims=[0.7945, 0.7945, 0.34] faces=40 slots=['shell']",
+  "   0.2s seat height None",
+  "   0.6s blend + full glb ok, textures=3",
+  "   0.8s plan svg ok",
+  "   1.2s ifc ok",
+  " 333.9s thumbnail ok",
+  " 334.1s web glb 0.06 MB, tex 1024px q82, tris 64, draco=False"
+ ]
+}

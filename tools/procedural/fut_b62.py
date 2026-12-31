@@ -189,9 +189,10 @@ def nightstand_faceted(W=0.46, H=0.50):
     """Bedside table: a gloss faceted pentagonal prism with a push-open drawer."""
     P = {"shell": [], "door": []}
     R = W / 2
-    o = _facet("body", [(0, 0), (R * 0.86, 0), (R, H * 0.5), (R * 0.92, H), (0, H)], 5, 90 + 36)
+    o = _facet("body", [(0, 0), (R * 0.86, 0), (R, H * 0.5), (R * 0.92, H), (0, H)], 5, 18)
     P["shell"].append(o)
-    P["door"].append(pc.box("drw", (R * 0.95, 0.012, H * 0.22), (0, -R * 0.93, H * 0.72), 0.002))
+    ap = R * 0.965 * math.cos(math.pi / 5)
+    P["door"].append(pc.box("drw", (R * 0.90, 0.012, H * 0.22), (0, -ap - 0.002, H * 0.72), 0.002))
     return P
 
 

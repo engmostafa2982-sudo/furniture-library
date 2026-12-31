@@ -1,0 +1,51 @@
+{
+ "code": "NST-FCT-FUT-046",
+ "dims_m": [
+  0.4375,
+  0.4176,
+  0.5
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "shell",
+  "door"
+ ],
+ "full_tris": 138,
+ "web_tris": 138,
+ "web_bytes": 120828,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "NST-FCT-FUT-046_GlossBlack001_Color_2k.jpg",
+  "NST-FCT-FUT-046_GlossBlack001_NormalGL_2k.jpg",
+  "NST-FCT-FUT-046_GlossBlack001_Roughness_2k.jpg",
+  "NST-FCT-FUT-046_GlossWhite001_Color_2k.jpg",
+  "NST-FCT-FUT-046_GlossWhite001_NormalGL_2k.jpg",
+  "NST-FCT-FUT-046_GlossWhite001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/fut_b62.py, nightstand_faceted)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/NST/NST-FCT-FUT-046/NST-FCT-FUT-046.blend",
+  "glb": "library/furniture/NST/NST-FCT-FUT-046/NST-FCT-FUT-046.glb",
+  "web_glb": "library/furniture/NST/NST-FCT-FUT-046/NST-FCT-FUT-046_web.glb",
+  "plan_svg": "library/furniture/NST/NST-FCT-FUT-046/NST-FCT-FUT-046_plan.svg",
+  "ifc": "library/furniture/NST/NST-FCT-FUT-046/NST-FCT-FUT-046.ifc",
+  "thumb": "library/furniture/NST/NST-FCT-FUT-046/NST-FCT-FUT-046_thumb.png",
+  "textures": "library/furniture/NST/NST-FCT-FUT-046/textures/"
+ },
+ "build_log": [
+  "   0.1s geometry ok dims=[0.4375, 0.4176, 0.5] faces=98 slots=['shell', 'door']",
+  "   0.1s seat height None",
+  "   0.3s blend + full glb ok, textures=6",
+  "   0.5s plan svg ok",
+  "   0.7s ifc ok",
+  " 361.7s thumbnail ok",
+  " 361.8s web glb 0.12 MB, tex 1024px q82, tris 138, draco=False"
+ ]
+}

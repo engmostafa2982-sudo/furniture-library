@@ -1,0 +1,55 @@
+{
+ "code": "DCH-FCT-FUT-050",
+ "dims_m": [
+  0.5,
+  0.5291,
+  0.8085
+ ],
+ "seat_height_m": 0.46,
+ "slots": [
+  "shell",
+  "fabric",
+  "metal"
+ ],
+ "full_tris": 276,
+ "web_tris": 276,
+ "web_bytes": 712996,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "DCH-FCT-FUT-050_ChromePolished001_Color_2k.jpg",
+  "DCH-FCT-FUT-050_ChromePolished001_NormalGL_2k.jpg",
+  "DCH-FCT-FUT-050_ChromePolished001_Roughness_2k.jpg",
+  "DCH-FCT-FUT-050_GlossWhite001_Color_2k.jpg",
+  "DCH-FCT-FUT-050_GlossWhite001_NormalGL_2k.jpg",
+  "DCH-FCT-FUT-050_GlossWhite001_Roughness_2k.jpg",
+  "DCH-FCT-FUT-050_Leather029White_Color_2k.jpg",
+  "DCH-FCT-FUT-050_Leather029White_NormalGL_2k.jpg",
+  "DCH-FCT-FUT-050_Leather029White_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/fut_b62.py, dining_chair_faceted)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/DCH/DCH-FCT-FUT-050/DCH-FCT-FUT-050.blend",
+  "glb": "library/furniture/DCH/DCH-FCT-FUT-050/DCH-FCT-FUT-050.glb",
+  "web_glb": "library/furniture/DCH/DCH-FCT-FUT-050/DCH-FCT-FUT-050_web.glb",
+  "plan_svg": "library/furniture/DCH/DCH-FCT-FUT-050/DCH-FCT-FUT-050_plan.svg",
+  "ifc": "library/furniture/DCH/DCH-FCT-FUT-050/DCH-FCT-FUT-050.ifc",
+  "thumb": "library/furniture/DCH/DCH-FCT-FUT-050/DCH-FCT-FUT-050_thumb.png",
+  "textures": "library/furniture/DCH/DCH-FCT-FUT-050/textures/"
+ },
+ "build_log": [
+  "   0.2s geometry ok dims=[0.5, 0.5291, 0.8085] faces=114 slots=['shell', 'fabric', 'metal']",
+  "   0.2s seat height 0.46",
+  "   2.7s blend + full glb ok, textures=9",
+  "   3.7s plan svg ok",
+  "   4.2s ifc ok",
+  " 351.6s thumbnail ok",
+  " 354.1s web glb 0.71 MB, tex 1024px q82, tris 276, draco=False"
+ ]
+}

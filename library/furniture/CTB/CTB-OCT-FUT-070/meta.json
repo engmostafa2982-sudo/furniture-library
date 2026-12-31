@@ -1,0 +1,47 @@
+{
+ "code": "CTB-OCT-FUT-070",
+ "dims_m": [
+  0.6467,
+  0.6467,
+  0.32
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "shell"
+ ],
+ "full_tris": 64,
+ "web_tris": 64,
+ "web_bytes": 60600,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "CTB-OCT-FUT-070_GlossWhite001_Color_2k.jpg",
+  "CTB-OCT-FUT-070_GlossWhite001_NormalGL_2k.jpg",
+  "CTB-OCT-FUT-070_GlossWhite001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/fut_b62.py, majlis_tea_faceted)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/CTB/CTB-OCT-FUT-070/CTB-OCT-FUT-070.blend",
+  "glb": "library/furniture/CTB/CTB-OCT-FUT-070/CTB-OCT-FUT-070.glb",
+  "web_glb": "library/furniture/CTB/CTB-OCT-FUT-070/CTB-OCT-FUT-070_web.glb",
+  "plan_svg": "library/furniture/CTB/CTB-OCT-FUT-070/CTB-OCT-FUT-070_plan.svg",
+  "ifc": "library/furniture/CTB/CTB-OCT-FUT-070/CTB-OCT-FUT-070.ifc",
+  "thumb": "library/furniture/CTB/CTB-OCT-FUT-070/CTB-OCT-FUT-070_thumb.png",
+  "textures": "library/furniture/CTB/CTB-OCT-FUT-070/textures/"
+ },
+ "build_log": [
+  "   0.2s geometry ok dims=[0.6467, 0.6467, 0.32] faces=40 slots=['shell']",
+  "   0.2s seat height None",
+  "   0.9s blend + full glb ok, textures=3",
+  "   1.1s plan svg ok",
+  "   1.6s ifc ok",
+  " 352.7s thumbnail ok",
+  " 352.9s web glb 0.06 MB, tex 1024px q82, tris 64, draco=False"
+ ]
+}

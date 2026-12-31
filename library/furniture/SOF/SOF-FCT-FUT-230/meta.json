@@ -1,0 +1,52 @@
+{
+ "code": "SOF-FCT-FUT-230",
+ "dims_m": [
+  2.3,
+  0.95,
+  0.72
+ ],
+ "seat_height_m": 0.42,
+ "slots": [
+  "fabric",
+  "base"
+ ],
+ "full_tris": 524,
+ "web_tris": 524,
+ "web_bytes": 779632,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "SOF-FCT-FUT-230_Leather029White_Color_2k.jpg",
+  "SOF-FCT-FUT-230_Leather029White_NormalGL_2k.jpg",
+  "SOF-FCT-FUT-230_Leather029White_Roughness_2k.jpg",
+  "SOF-FCT-FUT-230_Metal046A_Color_2k.jpg",
+  "SOF-FCT-FUT-230_Metal046A_Metalness_2k.jpg",
+  "SOF-FCT-FUT-230_Metal046A_NormalGL_2k.jpg",
+  "SOF-FCT-FUT-230_Metal046A_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/fut_b62.py, sofa_faceted)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/SOF/SOF-FCT-FUT-230/SOF-FCT-FUT-230.blend",
+  "glb": "library/furniture/SOF/SOF-FCT-FUT-230/SOF-FCT-FUT-230.glb",
+  "web_glb": "library/furniture/SOF/SOF-FCT-FUT-230/SOF-FCT-FUT-230_web.glb",
+  "plan_svg": "library/furniture/SOF/SOF-FCT-FUT-230/SOF-FCT-FUT-230_plan.svg",
+  "ifc": "library/furniture/SOF/SOF-FCT-FUT-230/SOF-FCT-FUT-230.ifc",
+  "thumb": "library/furniture/SOF/SOF-FCT-FUT-230/SOF-FCT-FUT-230_thumb.png",
+  "textures": "library/furniture/SOF/SOF-FCT-FUT-230/textures/"
+ },
+ "build_log": [
+  "   0.1s geometry ok dims=[2.3, 0.95, 0.72] faces=320 slots=['fabric', 'base']",
+  "   0.1s seat height 0.42",
+  "   1.4s blend + full glb ok, textures=7",
+  "   1.9s plan svg ok",
+  "   2.2s ifc ok",
+  " 593.0s thumbnail ok",
+  " 598.4s web glb 0.78 MB, tex 1024px q82, tris 524, draco=False"
+ ]
+}

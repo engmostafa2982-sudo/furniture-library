@@ -1,0 +1,51 @@
+{
+ "code": "ARM-FCT-FUT-090",
+ "dims_m": [
+  0.8774,
+  0.8496,
+  0.76
+ ],
+ "seat_height_m": 0.4,
+ "slots": [
+  "shell",
+  "fabric"
+ ],
+ "full_tris": 160,
+ "web_tris": 160,
+ "web_bytes": 158364,
+ "web_tex_px": 512,
+ "web_draco": false,
+ "textures": [
+  "ARM-FCT-FUT-090_Boucle001Grey_Color_2k.jpg",
+  "ARM-FCT-FUT-090_Boucle001Grey_NormalGL_2k.jpg",
+  "ARM-FCT-FUT-090_Boucle001Grey_Roughness_2k.jpg",
+  "ARM-FCT-FUT-090_GlossBlack001_Color_2k.jpg",
+  "ARM-FCT-FUT-090_GlossBlack001_NormalGL_2k.jpg",
+  "ARM-FCT-FUT-090_GlossBlack001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/fut_b62.py, chair_faceted)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/ARM/ARM-FCT-FUT-090/ARM-FCT-FUT-090.blend",
+  "glb": "library/furniture/ARM/ARM-FCT-FUT-090/ARM-FCT-FUT-090.glb",
+  "web_glb": "library/furniture/ARM/ARM-FCT-FUT-090/ARM-FCT-FUT-090_web.glb",
+  "plan_svg": "library/furniture/ARM/ARM-FCT-FUT-090/ARM-FCT-FUT-090_plan.svg",
+  "ifc": "library/furniture/ARM/ARM-FCT-FUT-090/ARM-FCT-FUT-090.ifc",
+  "thumb": "library/furniture/ARM/ARM-FCT-FUT-090/ARM-FCT-FUT-090_thumb.png",
+  "textures": "library/furniture/ARM/ARM-FCT-FUT-090/textures/"
+ },
+ "build_log": [
+  "   0.1s geometry ok dims=[0.8774, 0.8496, 0.76] faces=83 slots=['shell', 'fabric']",
+  "   0.1s seat height 0.4",
+  "   0.5s blend + full glb ok, textures=6",
+  "   1.2s plan svg ok",
+  "   1.4s ifc ok",
+  " 572.3s thumbnail ok",
+  " 574.1s web glb 0.16 MB, tex 512px q75, tris 160, draco=False"
+ ]
+}

@@ -1,0 +1,52 @@
+{
+ "code": "FLP-HLX-FUT-120",
+ "dims_m": [
+  0.3,
+  0.3,
+  1.2
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "metal",
+  "glass"
+ ],
+ "full_tris": 6632,
+ "web_tris": 6632,
+ "web_bytes": 425052,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "FLP-HLX-FUT-120_GlassOpal001_Color_2k.jpg",
+  "FLP-HLX-FUT-120_GlassOpal001_NormalGL_2k.jpg",
+  "FLP-HLX-FUT-120_GlassOpal001_Roughness_2k.jpg",
+  "FLP-HLX-FUT-120_Metal046A_Color_2k.jpg",
+  "FLP-HLX-FUT-120_Metal046A_Metalness_2k.jpg",
+  "FLP-HLX-FUT-120_Metal046A_NormalGL_2k.jpg",
+  "FLP-HLX-FUT-120_Metal046A_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/fut_b62.py, floor_lamp_helix)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/lighting/FLP/FLP-HLX-FUT-120/FLP-HLX-FUT-120.blend",
+  "glb": "library/lighting/FLP/FLP-HLX-FUT-120/FLP-HLX-FUT-120.glb",
+  "web_glb": "library/lighting/FLP/FLP-HLX-FUT-120/FLP-HLX-FUT-120_web.glb",
+  "plan_svg": "library/lighting/FLP/FLP-HLX-FUT-120/FLP-HLX-FUT-120_plan.svg",
+  "ifc": "library/lighting/FLP/FLP-HLX-FUT-120/FLP-HLX-FUT-120.ifc",
+  "thumb": "library/lighting/FLP/FLP-HLX-FUT-120/FLP-HLX-FUT-120_thumb.png",
+  "textures": "library/lighting/FLP/FLP-HLX-FUT-120/textures/"
+ },
+ "build_log": [
+  "   0.4s geometry ok dims=[0.3, 0.3, 1.2] faces=3394 slots=['metal', 'glass']",
+  "   0.4s seat height None",
+  "   2.7s blend + full glb ok, textures=7",
+  "  10.4s plan svg ok",
+  "  10.9s ifc ok",
+  " 291.3s thumbnail ok",
+  " 294.0s web glb 0.43 MB, tex 1024px q82, tris 6632, draco=False"
+ ]
+}
