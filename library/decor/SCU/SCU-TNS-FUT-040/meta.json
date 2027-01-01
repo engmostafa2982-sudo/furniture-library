@@ -1,0 +1,51 @@
+{
+ "code": "SCU-TNS-FUT-040",
+ "dims_m": [
+  0.1907,
+  0.2024,
+  0.3837
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "shell",
+  "metal"
+ ],
+ "full_tris": 824,
+ "web_tris": 824,
+ "web_bytes": 163232,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "SCU-TNS-FUT-040_ChromePolished001_Color_2k.jpg",
+  "SCU-TNS-FUT-040_ChromePolished001_NormalGL_2k.jpg",
+  "SCU-TNS-FUT-040_ChromePolished001_Roughness_2k.jpg",
+  "SCU-TNS-FUT-040_GlossWhite001_Color_2k.jpg",
+  "SCU-TNS-FUT-040_GlossWhite001_NormalGL_2k.jpg",
+  "SCU-TNS-FUT-040_GlossWhite001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/fut_b63.py, sculpture_tensegrity)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/decor/SCU/SCU-TNS-FUT-040/SCU-TNS-FUT-040.blend",
+  "glb": "library/decor/SCU/SCU-TNS-FUT-040/SCU-TNS-FUT-040.glb",
+  "web_glb": "library/decor/SCU/SCU-TNS-FUT-040/SCU-TNS-FUT-040_web.glb",
+  "plan_svg": "library/decor/SCU/SCU-TNS-FUT-040/SCU-TNS-FUT-040_plan.svg",
+  "ifc": "library/decor/SCU/SCU-TNS-FUT-040/SCU-TNS-FUT-040.ifc",
+  "thumb": "library/decor/SCU/SCU-TNS-FUT-040/SCU-TNS-FUT-040_thumb.png",
+  "textures": "library/decor/SCU/SCU-TNS-FUT-040/textures/"
+ },
+ "build_log": [
+  "   0.2s geometry ok dims=[0.1907, 0.2024, 0.3837] faces=356 slots=['shell', 'metal']",
+  "   0.2s seat height None",
+  "   0.9s blend + full glb ok, textures=6",
+  "   2.2s plan svg ok",
+  "   2.7s ifc ok",
+  " 277.4s thumbnail ok",
+  " 277.5s web glb 0.16 MB, tex 1024px q82, tris 824, draco=False"
+ ]
+}

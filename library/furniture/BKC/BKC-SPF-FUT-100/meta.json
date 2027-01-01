@@ -1,0 +1,51 @@
+{
+ "code": "BKC-SPF-FUT-100",
+ "dims_m": [
+  1.0,
+  0.34,
+  1.8
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "metal",
+  "shell"
+ ],
+ "full_tris": 4188,
+ "web_tris": 4188,
+ "web_bytes": 329004,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "BKC-SPF-FUT-100_ChromePolished001_Color_2k.jpg",
+  "BKC-SPF-FUT-100_ChromePolished001_NormalGL_2k.jpg",
+  "BKC-SPF-FUT-100_ChromePolished001_Roughness_2k.jpg",
+  "BKC-SPF-FUT-100_GlossWhite001_Color_2k.jpg",
+  "BKC-SPF-FUT-100_GlossWhite001_NormalGL_2k.jpg",
+  "BKC-SPF-FUT-100_GlossWhite001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/fut_b63.py, bookcase_spaceframe)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/BKC/BKC-SPF-FUT-100/BKC-SPF-FUT-100.blend",
+  "glb": "library/furniture/BKC/BKC-SPF-FUT-100/BKC-SPF-FUT-100.glb",
+  "web_glb": "library/furniture/BKC/BKC-SPF-FUT-100/BKC-SPF-FUT-100_web.glb",
+  "plan_svg": "library/furniture/BKC/BKC-SPF-FUT-100/BKC-SPF-FUT-100_plan.svg",
+  "ifc": "library/furniture/BKC/BKC-SPF-FUT-100/BKC-SPF-FUT-100.ifc",
+  "thumb": "library/furniture/BKC/BKC-SPF-FUT-100/BKC-SPF-FUT-100_thumb.png",
+  "textures": "library/furniture/BKC/BKC-SPF-FUT-100/textures/"
+ },
+ "build_log": [
+  "   0.8s geometry ok dims=[1.0, 0.34, 1.8] faces=2246 slots=['metal', 'shell']",
+  "   0.8s seat height None",
+  "   1.5s blend + full glb ok, textures=6",
+  "   8.0s plan svg ok",
+  "   8.4s ifc ok",
+  " 326.5s thumbnail ok",
+  " 326.7s web glb 0.33 MB, tex 1024px q82, tris 4188, draco=False"
+ ]
+}

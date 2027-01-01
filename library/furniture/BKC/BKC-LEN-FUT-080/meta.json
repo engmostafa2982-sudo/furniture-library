@@ -1,0 +1,47 @@
+{
+ "code": "BKC-LEN-FUT-080",
+ "dims_m": [
+  0.8,
+  0.4521,
+  1.9
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "shell"
+ ],
+ "full_tris": 596,
+ "web_tris": 596,
+ "web_bytes": 84688,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "BKC-LEN-FUT-080_GlossWhite001_Color_2k.jpg",
+  "BKC-LEN-FUT-080_GlossWhite001_NormalGL_2k.jpg",
+  "BKC-LEN-FUT-080_GlossWhite001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/fut_b64.py, bookcase_lean)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/BKC/BKC-LEN-FUT-080/BKC-LEN-FUT-080.blend",
+  "glb": "library/furniture/BKC/BKC-LEN-FUT-080/BKC-LEN-FUT-080.glb",
+  "web_glb": "library/furniture/BKC/BKC-LEN-FUT-080/BKC-LEN-FUT-080_web.glb",
+  "plan_svg": "library/furniture/BKC/BKC-LEN-FUT-080/BKC-LEN-FUT-080_plan.svg",
+  "ifc": "library/furniture/BKC/BKC-LEN-FUT-080/BKC-LEN-FUT-080.ifc",
+  "thumb": "library/furniture/BKC/BKC-LEN-FUT-080/BKC-LEN-FUT-080_thumb.png",
+  "textures": "library/furniture/BKC/BKC-LEN-FUT-080/textures/"
+ },
+ "build_log": [
+  "   0.5s geometry ok dims=[0.8, 0.4521, 1.9] faces=422 slots=['shell']",
+  "   0.5s seat height None",
+  "   1.9s blend + full glb ok, textures=3",
+  "   4.8s plan svg ok",
+  "   6.0s ifc ok",
+  " 661.6s thumbnail ok",
+  " 661.9s web glb 0.08 MB, tex 1024px q82, tris 596, draco=False"
+ ]
+}

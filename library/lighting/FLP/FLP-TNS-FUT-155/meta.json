@@ -1,0 +1,51 @@
+{
+ "code": "FLP-TNS-FUT-155",
+ "dims_m": [
+  0.34,
+  0.34,
+  1.55
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "metal",
+  "glass"
+ ],
+ "full_tris": 1312,
+ "web_tris": 1312,
+ "web_bytes": 119652,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "FLP-TNS-FUT-155_ChromePolished001_Color_2k.jpg",
+  "FLP-TNS-FUT-155_ChromePolished001_NormalGL_2k.jpg",
+  "FLP-TNS-FUT-155_ChromePolished001_Roughness_2k.jpg",
+  "FLP-TNS-FUT-155_GlassOpal001_Color_2k.jpg",
+  "FLP-TNS-FUT-155_GlassOpal001_NormalGL_2k.jpg",
+  "FLP-TNS-FUT-155_GlassOpal001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/fut_b63.py, floor_lamp_tension)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/lighting/FLP/FLP-TNS-FUT-155/FLP-TNS-FUT-155.blend",
+  "glb": "library/lighting/FLP/FLP-TNS-FUT-155/FLP-TNS-FUT-155.glb",
+  "web_glb": "library/lighting/FLP/FLP-TNS-FUT-155/FLP-TNS-FUT-155_web.glb",
+  "plan_svg": "library/lighting/FLP/FLP-TNS-FUT-155/FLP-TNS-FUT-155_plan.svg",
+  "ifc": "library/lighting/FLP/FLP-TNS-FUT-155/FLP-TNS-FUT-155.ifc",
+  "thumb": "library/lighting/FLP/FLP-TNS-FUT-155/FLP-TNS-FUT-155_thumb.png",
+  "textures": "library/lighting/FLP/FLP-TNS-FUT-155/textures/"
+ },
+ "build_log": [
+  "   0.2s geometry ok dims=[0.34, 0.34, 1.55] faces=682 slots=['metal', 'glass']",
+  "   0.2s seat height None",
+  "   0.7s blend + full glb ok, textures=6",
+  "   2.0s plan svg ok",
+  "   2.3s ifc ok",
+  " 242.1s thumbnail ok",
+  " 242.3s web glb 0.12 MB, tex 1024px q82, tris 1312, draco=False"
+ ]
+}

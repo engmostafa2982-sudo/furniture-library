@@ -1,0 +1,51 @@
+{
+ "code": "SOF-SPF-FUT-180",
+ "dims_m": [
+  1.808,
+  0.904,
+  0.734
+ ],
+ "seat_height_m": 0.42,
+ "slots": [
+  "metal",
+  "fabric"
+ ],
+ "full_tris": 17396,
+ "web_tris": 17396,
+ "web_bytes": 675372,
+ "web_tex_px": 1024,
+ "web_draco": true,
+ "textures": [
+  "SOF-SPF-FUT-180_ChromePolished001_Color_2k.jpg",
+  "SOF-SPF-FUT-180_ChromePolished001_NormalGL_2k.jpg",
+  "SOF-SPF-FUT-180_ChromePolished001_Roughness_2k.jpg",
+  "SOF-SPF-FUT-180_Leather029White_Color_2k.jpg",
+  "SOF-SPF-FUT-180_Leather029White_NormalGL_2k.jpg",
+  "SOF-SPF-FUT-180_Leather029White_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/fut_b63.py, sofa_spaceframe)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/SOF/SOF-SPF-FUT-180/SOF-SPF-FUT-180.blend",
+  "glb": "library/furniture/SOF/SOF-SPF-FUT-180/SOF-SPF-FUT-180.glb",
+  "web_glb": "library/furniture/SOF/SOF-SPF-FUT-180/SOF-SPF-FUT-180_web.glb",
+  "plan_svg": "library/furniture/SOF/SOF-SPF-FUT-180/SOF-SPF-FUT-180_plan.svg",
+  "ifc": "library/furniture/SOF/SOF-SPF-FUT-180/SOF-SPF-FUT-180.ifc",
+  "thumb": "library/furniture/SOF/SOF-SPF-FUT-180/SOF-SPF-FUT-180_thumb.png",
+  "textures": "library/furniture/SOF/SOF-SPF-FUT-180/textures/"
+ },
+ "build_log": [
+  "   0.4s geometry ok dims=[1.808, 0.904, 0.734] faces=9154 slots=['metal', 'fabric']",
+  "   0.4s seat height 0.42",
+  "   2.3s blend + full glb ok, textures=6",
+  "  14.4s plan svg ok",
+  "  14.9s ifc ok",
+  " 352.3s thumbnail ok",
+  " 356.7s web glb 0.68 MB, tex 1024px q80, tris 17396, draco=True"
+ ]
+}

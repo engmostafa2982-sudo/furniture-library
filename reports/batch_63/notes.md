@@ -1,0 +1,6 @@
+# Batch 63 review notes (futuristic O)
+
+- 40 items built; 37 passed QA first time. Space-frame and tensegrity family.
+- RUG-LTC x3 (triangulated-lattice rug): failed `no_degenerate_faces` (13, 14 and 44 zero-area faces). The builder output itself was clean. The slivers are triangles a few micrometres high along the lattice lines, which collapse to exactly zero area once the rug is shifted about 1 m into place (single-precision rounding). Fix in the builder: snap the lattice to a 1 mm grid, beauty-triangulate, and remove triangles thinner than 20 micrometres (no visible effect). All three now have 0 zero-area faces. Triangulation is limited to the flat top and bottom faces; on the first try it also split the tiny corner-bevel quads, which gave RUG-LTC-FUT-280 four duplicate faces. The dashed-line fix used in batch 61 was not used here, because it would break the lattice design.
+- PND-SPR x3 (space-frame ring pendant): the cables ran vertically from the ring to three separate ceiling points while the canopy sat unconnected in the centre. Cables now converge on the canopy. Rebuilt.
+- Each design ships in a white and a black colourway; these are pairs of one design, not separate designs.

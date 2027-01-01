@@ -1,0 +1,56 @@
+{
+ "code": "NST-SPF-FUT-040",
+ "dims_m": [
+  0.404,
+  0.364,
+  0.48
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "metal",
+  "shell",
+  "door"
+ ],
+ "full_tris": 1668,
+ "web_tris": 1668,
+ "web_bytes": 369036,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "NST-SPF-FUT-040_GlossBlack001_Color_2k.jpg",
+  "NST-SPF-FUT-040_GlossBlack001_NormalGL_2k.jpg",
+  "NST-SPF-FUT-040_GlossBlack001_Roughness_2k.jpg",
+  "NST-SPF-FUT-040_GlossWhite001_Color_2k.jpg",
+  "NST-SPF-FUT-040_GlossWhite001_NormalGL_2k.jpg",
+  "NST-SPF-FUT-040_GlossWhite001_Roughness_2k.jpg",
+  "NST-SPF-FUT-040_Metal046A_Color_2k.jpg",
+  "NST-SPF-FUT-040_Metal046A_Metalness_2k.jpg",
+  "NST-SPF-FUT-040_Metal046A_NormalGL_2k.jpg",
+  "NST-SPF-FUT-040_Metal046A_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/fut_b63.py, nightstand_spaceframe)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/NST/NST-SPF-FUT-040/NST-SPF-FUT-040.blend",
+  "glb": "library/furniture/NST/NST-SPF-FUT-040/NST-SPF-FUT-040.glb",
+  "web_glb": "library/furniture/NST/NST-SPF-FUT-040/NST-SPF-FUT-040_web.glb",
+  "plan_svg": "library/furniture/NST/NST-SPF-FUT-040/NST-SPF-FUT-040_plan.svg",
+  "ifc": "library/furniture/NST/NST-SPF-FUT-040/NST-SPF-FUT-040.ifc",
+  "thumb": "library/furniture/NST/NST-SPF-FUT-040/NST-SPF-FUT-040_thumb.png",
+  "textures": "library/furniture/NST/NST-SPF-FUT-040/textures/"
+ },
+ "build_log": [
+  "   0.5s geometry ok dims=[0.404, 0.364, 0.48] faces=938 slots=['metal', 'shell', 'door']",
+  "   0.5s seat height None",
+  "   3.2s blend + full glb ok, textures=10",
+  "   6.1s plan svg ok",
+  "   6.7s ifc ok",
+  " 358.8s thumbnail ok",
+  " 361.9s web glb 0.37 MB, tex 1024px q82, tris 1668, draco=False"
+ ]
+}

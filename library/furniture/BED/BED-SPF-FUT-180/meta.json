@@ -1,0 +1,60 @@
+{
+ "code": "BED-SPF-FUT-180",
+ "dims_m": [
+  1.904,
+  2.084,
+  1.056
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "metal",
+  "shell",
+  "fabric",
+  "bedding",
+  "cushion"
+ ],
+ "full_tris": 94060,
+ "web_tris": 94060,
+ "web_bytes": 418384,
+ "web_tex_px": 512,
+ "web_draco": true,
+ "textures": [
+  "BED-SPF-FUT-180_ChromePolished001_Color_2k.jpg",
+  "BED-SPF-FUT-180_ChromePolished001_NormalGL_2k.jpg",
+  "BED-SPF-FUT-180_ChromePolished001_Roughness_2k.jpg",
+  "BED-SPF-FUT-180_Fabric066Fog_Color_2k.jpg",
+  "BED-SPF-FUT-180_Fabric066Fog_NormalGL_2k.jpg",
+  "BED-SPF-FUT-180_Fabric066Fog_Roughness_2k.jpg",
+  "BED-SPF-FUT-180_Fabric066White_Color_2k.jpg",
+  "BED-SPF-FUT-180_Fabric066White_NormalGL_2k.jpg",
+  "BED-SPF-FUT-180_Fabric066White_Roughness_2k.jpg",
+  "BED-SPF-FUT-180_GlossWhite001_Color_2k.jpg",
+  "BED-SPF-FUT-180_GlossWhite001_NormalGL_2k.jpg",
+  "BED-SPF-FUT-180_GlossWhite001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/fut_b63.py, bed_spaceframe)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/BED/BED-SPF-FUT-180/BED-SPF-FUT-180.blend",
+  "glb": "library/furniture/BED/BED-SPF-FUT-180/BED-SPF-FUT-180.glb",
+  "web_glb": "library/furniture/BED/BED-SPF-FUT-180/BED-SPF-FUT-180_web.glb",
+  "plan_svg": "library/furniture/BED/BED-SPF-FUT-180/BED-SPF-FUT-180_plan.svg",
+  "ifc": "library/furniture/BED/BED-SPF-FUT-180/BED-SPF-FUT-180.ifc",
+  "thumb": "library/furniture/BED/BED-SPF-FUT-180/BED-SPF-FUT-180_thumb.png",
+  "textures": "library/furniture/BED/BED-SPF-FUT-180/textures/"
+ },
+ "build_log": [
+  "   1.3s geometry ok dims=[1.904, 2.084, 1.056] faces=49140 slots=['metal', 'shell', 'fabric', 'bedding', 'cushion']",
+  "   1.3s seat height None",
+  "   5.1s blend + full glb ok, textures=12",
+  "  30.5s plan svg ok",
+  "  31.3s ifc ok",
+  " 407.2s thumbnail ok",
+  " 422.3s web glb 0.42 MB, tex 512px q75, tris 94060, draco=True"
+ ]
+}

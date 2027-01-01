@@ -245,8 +245,8 @@ def pendant_spaceframe_ring(Dm=0.80, drop=0.9):
         P["glass"].append(_strut(f"g{k}", lo[k], lo[(k + 1) % n], 0.010))
     top = 0.02 + h + drop
     for k in range(3):
-        x, y, z = hi[4 * k]
-        P["metal"].append(_cable(f"c{k}", x, y, z, top - 0.02, 0.0012))
+        x, y, z = hi[4 * k]; a = math.atan2(y, x)
+        P["metal"].append(pc.tube(f"c{k}", [(x, y, z), (0.045 * math.cos(a), 0.045 * math.sin(a), top - 0.021)], [0.0012, 0.0012], 8))
     P["metal"].append(pc.cyl("canopy", 0.06, 0.02, (0, 0, top - 0.02), 48, 0.003))
     return _ground(P)
 
@@ -313,5 +313,17 @@ def rug_lattice(W=2.00, D=1.40):
         lines.append(LineString([(-W, k * s * 0.866 * 2 / 2 + W * 0.577), (W, k * s * 0.866 * 2 / 2 - W * 0.577)]))
     for k in range(-8, 9):
         lines.append(LineString([(-W, k * s * 0.866), (W, k * s * 0.866)]))
-    grid = unary_union([l.buffer(0.008) for l in lines]).intersection(o.buffer(-0.10))
-    return _quad(_rug(o, [("accent", grid, True)]), W, D)
+    import shapely, bmesh
+    grid = unary_union([l.buffer(0.008, join_style=2) for l in lines]).intersection(o.buffer(-0.10))
+    grid = shapely.set_precision(grid, 0.001).buffer(0).simplify(0.0008)
+    P = _quad(_rug(o, [("accent", grid, True)]), W, D)
+    for objs in P.values():
+        for ob in objs:
+            bm = bmesh.new(); bm.from_mesh(ob.data)
+            bmesh.ops.dissolve_degenerate(bm, dist=1e-4, edges=bm.edges)
+            ng = [f for f in bm.faces if len(f.verts) > 3 and abs(f.normal.z) > 0.99]
+            if ng: bmesh.ops.triangulate(bm, faces=ng, quad_method="BEAUTY", ngon_method="BEAUTY")
+            bad = [f for f in bm.faces if 2 * f.calc_area() / max(e.calc_length() for e in f.edges) < 2e-5]
+            if bad: bmesh.ops.delete(bm, geom=bad, context="FACES")
+            bm.to_mesh(ob.data); ob.data.update(); bm.free()
+    return P
