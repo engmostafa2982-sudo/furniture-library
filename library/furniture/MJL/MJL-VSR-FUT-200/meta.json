@@ -1,0 +1,55 @@
+{
+ "code": "MJL-VSR-FUT-200",
+ "dims_m": [
+  2.0,
+  0.8385,
+  0.6228
+ ],
+ "seat_height_m": 0.3,
+ "slots": [
+  "shell",
+  "light",
+  "fabric"
+ ],
+ "full_tris": 46600,
+ "web_tris": 46600,
+ "web_bytes": 724308,
+ "web_tex_px": 1024,
+ "web_draco": true,
+ "textures": [
+  "MJL-VSR-FUT-200_GlassOpal001_Color_2k.jpg",
+  "MJL-VSR-FUT-200_GlassOpal001_NormalGL_2k.jpg",
+  "MJL-VSR-FUT-200_GlassOpal001_Roughness_2k.jpg",
+  "MJL-VSR-FUT-200_GlossWhite001_Color_2k.jpg",
+  "MJL-VSR-FUT-200_GlossWhite001_NormalGL_2k.jpg",
+  "MJL-VSR-FUT-200_GlossWhite001_Roughness_2k.jpg",
+  "MJL-VSR-FUT-200_Leather029White_Color_2k.jpg",
+  "MJL-VSR-FUT-200_Leather029White_NormalGL_2k.jpg",
+  "MJL-VSR-FUT-200_Leather029White_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/fut_b64.py, majlis_seat_visor)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/MJL/MJL-VSR-FUT-200/MJL-VSR-FUT-200.blend",
+  "glb": "library/furniture/MJL/MJL-VSR-FUT-200/MJL-VSR-FUT-200.glb",
+  "web_glb": "library/furniture/MJL/MJL-VSR-FUT-200/MJL-VSR-FUT-200_web.glb",
+  "plan_svg": "library/furniture/MJL/MJL-VSR-FUT-200/MJL-VSR-FUT-200_plan.svg",
+  "ifc": "library/furniture/MJL/MJL-VSR-FUT-200/MJL-VSR-FUT-200.ifc",
+  "thumb": "library/furniture/MJL/MJL-VSR-FUT-200/MJL-VSR-FUT-200_thumb.png",
+  "textures": "library/furniture/MJL/MJL-VSR-FUT-200/textures/"
+ },
+ "build_log": [
+  "   1.0s geometry ok dims=[2.0, 0.8385, 0.6228] faces=24378 slots=['shell', 'light', 'fabric']",
+  "   1.0s seat height 0.3",
+  "   3.0s blend + full glb ok, textures=9",
+  "  23.9s plan svg ok",
+  "  24.6s ifc ok",
+  " 381.9s thumbnail ok",
+  " 387.6s web glb 0.72 MB, tex 1024px q80, tris 46600, draco=True"
+ ]
+}

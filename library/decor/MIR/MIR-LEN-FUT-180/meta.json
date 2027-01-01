@@ -1,0 +1,55 @@
+{
+ "code": "MIR-LEN-FUT-180",
+ "dims_m": [
+  0.7,
+  0.2167,
+  1.792
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "shell",
+  "glass",
+  "light"
+ ],
+ "full_tris": 720,
+ "web_tris": 720,
+ "web_bytes": 107800,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "MIR-LEN-FUT-180_GlassOpal001_Color_2k.jpg",
+  "MIR-LEN-FUT-180_GlassOpal001_NormalGL_2k.jpg",
+  "MIR-LEN-FUT-180_GlassOpal001_Roughness_2k.jpg",
+  "MIR-LEN-FUT-180_GlossWhite001_Color_2k.jpg",
+  "MIR-LEN-FUT-180_GlossWhite001_NormalGL_2k.jpg",
+  "MIR-LEN-FUT-180_GlossWhite001_Roughness_2k.jpg",
+  "MIR-LEN-FUT-180_Mirror001_Color_2k.jpg",
+  "MIR-LEN-FUT-180_Mirror001_NormalGL_2k.jpg",
+  "MIR-LEN-FUT-180_Mirror001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/fut_b64.py, mirror_lean_visor)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/decor/MIR/MIR-LEN-FUT-180/MIR-LEN-FUT-180.blend",
+  "glb": "library/decor/MIR/MIR-LEN-FUT-180/MIR-LEN-FUT-180.glb",
+  "web_glb": "library/decor/MIR/MIR-LEN-FUT-180/MIR-LEN-FUT-180_web.glb",
+  "plan_svg": "library/decor/MIR/MIR-LEN-FUT-180/MIR-LEN-FUT-180_plan.svg",
+  "ifc": "library/decor/MIR/MIR-LEN-FUT-180/MIR-LEN-FUT-180.ifc",
+  "thumb": "library/decor/MIR/MIR-LEN-FUT-180/MIR-LEN-FUT-180_thumb.png",
+  "textures": "library/decor/MIR/MIR-LEN-FUT-180/textures/"
+ },
+ "build_log": [
+  "   0.3s geometry ok dims=[0.7, 0.2167, 1.792] faces=434 slots=['shell', 'glass', 'light']",
+  "   0.3s seat height None",
+  "   0.8s blend + full glb ok, textures=9",
+  "   1.6s plan svg ok",
+  "   2.0s ifc ok",
+  " 332.6s thumbnail ok",
+  " 332.8s web glb 0.11 MB, tex 1024px q82, tris 720, draco=False"
+ ]
+}

@@ -1,0 +1,51 @@
+{
+ "code": "FLP-LEN-FUT-170",
+ "dims_m": [
+  0.16,
+  0.3942,
+  1.6797
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "shell",
+  "glass"
+ ],
+ "full_tris": 532,
+ "web_tris": 532,
+ "web_bytes": 90752,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "FLP-LEN-FUT-170_GlassOpal001_Color_2k.jpg",
+  "FLP-LEN-FUT-170_GlassOpal001_NormalGL_2k.jpg",
+  "FLP-LEN-FUT-170_GlassOpal001_Roughness_2k.jpg",
+  "FLP-LEN-FUT-170_GlossWhite001_Color_2k.jpg",
+  "FLP-LEN-FUT-170_GlossWhite001_NormalGL_2k.jpg",
+  "FLP-LEN-FUT-170_GlossWhite001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/fut_b64.py, floor_lamp_lean_bar)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/lighting/FLP/FLP-LEN-FUT-170/FLP-LEN-FUT-170.blend",
+  "glb": "library/lighting/FLP/FLP-LEN-FUT-170/FLP-LEN-FUT-170.glb",
+  "web_glb": "library/lighting/FLP/FLP-LEN-FUT-170/FLP-LEN-FUT-170_web.glb",
+  "plan_svg": "library/lighting/FLP/FLP-LEN-FUT-170/FLP-LEN-FUT-170_plan.svg",
+  "ifc": "library/lighting/FLP/FLP-LEN-FUT-170/FLP-LEN-FUT-170.ifc",
+  "thumb": "library/lighting/FLP/FLP-LEN-FUT-170/FLP-LEN-FUT-170_thumb.png",
+  "textures": "library/lighting/FLP/FLP-LEN-FUT-170/textures/"
+ },
+ "build_log": [
+  "   0.2s geometry ok dims=[0.16, 0.3942, 1.6797] faces=340 slots=['shell', 'glass']",
+  "   0.2s seat height None",
+  "   0.7s blend + full glb ok, textures=6",
+  "   1.4s plan svg ok",
+  "   1.9s ifc ok",
+  " 272.6s thumbnail ok",
+  " 272.8s web glb 0.09 MB, tex 1024px q82, tris 532, draco=False"
+ ]
+}

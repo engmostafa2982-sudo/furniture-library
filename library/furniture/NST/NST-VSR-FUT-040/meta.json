@@ -1,0 +1,52 @@
+{
+ "code": "NST-VSR-FUT-040",
+ "dims_m": [
+  0.4,
+  0.366,
+  0.46
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "shell",
+  "light",
+  "door"
+ ],
+ "full_tris": 636,
+ "web_tris": 636,
+ "web_bytes": 97380,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "NST-VSR-FUT-040_GlassOpal001_Color_2k.jpg",
+  "NST-VSR-FUT-040_GlassOpal001_NormalGL_2k.jpg",
+  "NST-VSR-FUT-040_GlassOpal001_Roughness_2k.jpg",
+  "NST-VSR-FUT-040_GlossBlack001_Color_2k.jpg",
+  "NST-VSR-FUT-040_GlossBlack001_NormalGL_2k.jpg",
+  "NST-VSR-FUT-040_GlossBlack001_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/fut_b64.py, nightstand_visor)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/NST/NST-VSR-FUT-040/NST-VSR-FUT-040.blend",
+  "glb": "library/furniture/NST/NST-VSR-FUT-040/NST-VSR-FUT-040.glb",
+  "web_glb": "library/furniture/NST/NST-VSR-FUT-040/NST-VSR-FUT-040_web.glb",
+  "plan_svg": "library/furniture/NST/NST-VSR-FUT-040/NST-VSR-FUT-040_plan.svg",
+  "ifc": "library/furniture/NST/NST-VSR-FUT-040/NST-VSR-FUT-040.ifc",
+  "thumb": "library/furniture/NST/NST-VSR-FUT-040/NST-VSR-FUT-040_thumb.png",
+  "textures": "library/furniture/NST/NST-VSR-FUT-040/textures/"
+ },
+ "build_log": [
+  "   0.2s geometry ok dims=[0.4, 0.366, 0.46] faces=390 slots=['shell', 'light', 'door']",
+  "   0.2s seat height None",
+  "   0.7s blend + full glb ok, textures=6",
+  "   1.7s plan svg ok",
+  "   2.3s ifc ok",
+  " 347.9s thumbnail ok",
+  " 348.1s web glb 0.10 MB, tex 1024px q82, tris 636, draco=False"
+ ]
+}

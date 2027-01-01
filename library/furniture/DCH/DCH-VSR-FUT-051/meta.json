@@ -1,0 +1,60 @@
+{
+ "code": "DCH-VSR-FUT-051",
+ "dims_m": [
+  0.5,
+  0.5722,
+  0.8448
+ ],
+ "seat_height_m": 0.46,
+ "slots": [
+  "shell",
+  "light",
+  "fabric",
+  "metal"
+ ],
+ "full_tris": 1964,
+ "web_tris": 1964,
+ "web_bytes": 919656,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "DCH-VSR-FUT-051_GlassOpal001_Color_2k.jpg",
+  "DCH-VSR-FUT-051_GlassOpal001_NormalGL_2k.jpg",
+  "DCH-VSR-FUT-051_GlassOpal001_Roughness_2k.jpg",
+  "DCH-VSR-FUT-051_GlossBlack001_Color_2k.jpg",
+  "DCH-VSR-FUT-051_GlossBlack001_NormalGL_2k.jpg",
+  "DCH-VSR-FUT-051_GlossBlack001_Roughness_2k.jpg",
+  "DCH-VSR-FUT-051_Leather029Black_Color_2k.jpg",
+  "DCH-VSR-FUT-051_Leather029Black_NormalGL_2k.jpg",
+  "DCH-VSR-FUT-051_Leather029Black_Roughness_2k.jpg",
+  "DCH-VSR-FUT-051_Metal046A_Color_2k.jpg",
+  "DCH-VSR-FUT-051_Metal046A_Metalness_2k.jpg",
+  "DCH-VSR-FUT-051_Metal046A_NormalGL_2k.jpg",
+  "DCH-VSR-FUT-051_Metal046A_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/fut_b64.py, dining_chair_visor)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/DCH/DCH-VSR-FUT-051/DCH-VSR-FUT-051.blend",
+  "glb": "library/furniture/DCH/DCH-VSR-FUT-051/DCH-VSR-FUT-051.glb",
+  "web_glb": "library/furniture/DCH/DCH-VSR-FUT-051/DCH-VSR-FUT-051_web.glb",
+  "plan_svg": "library/furniture/DCH/DCH-VSR-FUT-051/DCH-VSR-FUT-051_plan.svg",
+  "ifc": "library/furniture/DCH/DCH-VSR-FUT-051/DCH-VSR-FUT-051.ifc",
+  "thumb": "library/furniture/DCH/DCH-VSR-FUT-051/DCH-VSR-FUT-051_thumb.png",
+  "textures": "library/furniture/DCH/DCH-VSR-FUT-051/textures/"
+ },
+ "build_log": [
+  "   0.3s geometry ok dims=[0.5, 0.5722, 0.8448] faces=1098 slots=['shell', 'light', 'fabric', 'metal']",
+  "   0.3s seat height 0.46",
+  "   4.5s blend + full glb ok, textures=13",
+  "   7.0s plan svg ok",
+  "   7.6s ifc ok",
+  " 309.1s thumbnail ok",
+  " 314.5s web glb 0.92 MB, tex 1024px q82, tris 1964, draco=False"
+ ]
+}

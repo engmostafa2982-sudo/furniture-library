@@ -1,0 +1,51 @@
+{
+ "code": "RUG-VSR-FUT-200",
+ "dims_m": [
+  2.0,
+  1.4,
+  0.014
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "accent",
+  "fabric"
+ ],
+ "full_tris": 604,
+ "web_tris": 604,
+ "web_bytes": 268596,
+ "web_tex_px": 512,
+ "web_draco": false,
+ "textures": [
+  "RUG-VSR-FUT-200_Fabric066Charcoal_Color_2k.jpg",
+  "RUG-VSR-FUT-200_Fabric066Charcoal_NormalGL_2k.jpg",
+  "RUG-VSR-FUT-200_Fabric066Charcoal_Roughness_2k.jpg",
+  "RUG-VSR-FUT-200_Fabric066White_Color_2k.jpg",
+  "RUG-VSR-FUT-200_Fabric066White_NormalGL_2k.jpg",
+  "RUG-VSR-FUT-200_Fabric066White_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/fut_b64.py, rug_visor_bands)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/textiles/RUG/RUG-VSR-FUT-200/RUG-VSR-FUT-200.blend",
+  "glb": "library/textiles/RUG/RUG-VSR-FUT-200/RUG-VSR-FUT-200.glb",
+  "web_glb": "library/textiles/RUG/RUG-VSR-FUT-200/RUG-VSR-FUT-200_web.glb",
+  "plan_svg": "library/textiles/RUG/RUG-VSR-FUT-200/RUG-VSR-FUT-200_plan.svg",
+  "ifc": "library/textiles/RUG/RUG-VSR-FUT-200/RUG-VSR-FUT-200.ifc",
+  "thumb": "library/textiles/RUG/RUG-VSR-FUT-200/RUG-VSR-FUT-200_thumb.png",
+  "textures": "library/textiles/RUG/RUG-VSR-FUT-200/textures/"
+ },
+ "build_log": [
+  "   0.2s geometry ok dims=[2.0, 1.4, 0.014] faces=376 slots=['accent', 'fabric']",
+  "   0.2s seat height None",
+  "   3.6s blend + full glb ok, textures=6",
+  "   4.7s plan svg ok",
+  "   5.0s ifc ok",
+  " 239.1s thumbnail ok",
+  " 250.1s web glb 0.27 MB, tex 512px q75, tris 604, draco=False"
+ ]
+}

@@ -1,0 +1,65 @@
+{
+ "code": "BED-VSR-FUT-180",
+ "dims_m": [
+  1.96,
+  2.2,
+  1.05
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "base",
+  "shell",
+  "light",
+  "fabric",
+  "bedding",
+  "cushion"
+ ],
+ "full_tris": 92428,
+ "web_tris": 24000,
+ "web_bytes": 991436,
+ "web_tex_px": 512,
+ "web_draco": false,
+ "textures": [
+  "BED-VSR-FUT-180_Fabric066Fog_Color_2k.jpg",
+  "BED-VSR-FUT-180_Fabric066Fog_NormalGL_2k.jpg",
+  "BED-VSR-FUT-180_Fabric066Fog_Roughness_2k.jpg",
+  "BED-VSR-FUT-180_Fabric066White_Color_2k.jpg",
+  "BED-VSR-FUT-180_Fabric066White_NormalGL_2k.jpg",
+  "BED-VSR-FUT-180_Fabric066White_Roughness_2k.jpg",
+  "BED-VSR-FUT-180_GlassOpal001_Color_2k.jpg",
+  "BED-VSR-FUT-180_GlassOpal001_NormalGL_2k.jpg",
+  "BED-VSR-FUT-180_GlassOpal001_Roughness_2k.jpg",
+  "BED-VSR-FUT-180_GlossWhite001_Color_2k.jpg",
+  "BED-VSR-FUT-180_GlossWhite001_NormalGL_2k.jpg",
+  "BED-VSR-FUT-180_GlossWhite001_Roughness_2k.jpg",
+  "BED-VSR-FUT-180_Metal046A_Color_2k.jpg",
+  "BED-VSR-FUT-180_Metal046A_Metalness_2k.jpg",
+  "BED-VSR-FUT-180_Metal046A_NormalGL_2k.jpg",
+  "BED-VSR-FUT-180_Metal046A_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/fut_b64.py, bed_visor_headboard)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/BED/BED-VSR-FUT-180/BED-VSR-FUT-180.blend",
+  "glb": "library/furniture/BED/BED-VSR-FUT-180/BED-VSR-FUT-180.glb",
+  "web_glb": "library/furniture/BED/BED-VSR-FUT-180/BED-VSR-FUT-180_web.glb",
+  "plan_svg": "library/furniture/BED/BED-VSR-FUT-180/BED-VSR-FUT-180_plan.svg",
+  "ifc": "library/furniture/BED/BED-VSR-FUT-180/BED-VSR-FUT-180.ifc",
+  "thumb": "library/furniture/BED/BED-VSR-FUT-180/BED-VSR-FUT-180_thumb.png",
+  "textures": "library/furniture/BED/BED-VSR-FUT-180/textures/"
+ },
+ "build_log": [
+  "   1.8s geometry ok dims=[1.96, 2.2, 1.05] faces=48330 slots=['base', 'shell', 'light', 'fabric', 'bedding', 'cushion']",
+  "   1.8s seat height None",
+  "   9.5s blend + full glb ok, textures=16",
+  "  34.9s plan svg ok",
+  "  35.6s ifc ok",
+  " 444.2s thumbnail ok",
+  " 466.5s web glb 0.99 MB, tex 512px q75, tris 24000, draco=False"
+ ]
+}

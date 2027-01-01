@@ -1,0 +1,52 @@
+{
+ "code": "PND-GYR-FUT-090",
+ "dims_m": [
+  0.9,
+  0.7331,
+  1.82
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "metal",
+  "glass"
+ ],
+ "full_tris": 10104,
+ "web_tris": 10104,
+ "web_bytes": 526288,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "PND-GYR-FUT-090_GlassOpal001_Color_2k.jpg",
+  "PND-GYR-FUT-090_GlassOpal001_NormalGL_2k.jpg",
+  "PND-GYR-FUT-090_GlassOpal001_Roughness_2k.jpg",
+  "PND-GYR-FUT-090_Metal046A_Color_2k.jpg",
+  "PND-GYR-FUT-090_Metal046A_Metalness_2k.jpg",
+  "PND-GYR-FUT-090_Metal046A_NormalGL_2k.jpg",
+  "PND-GYR-FUT-090_Metal046A_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/fut_b64.py, pendant_gyro)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/lighting/PND/PND-GYR-FUT-090/PND-GYR-FUT-090.blend",
+  "glb": "library/lighting/PND/PND-GYR-FUT-090/PND-GYR-FUT-090.glb",
+  "web_glb": "library/lighting/PND/PND-GYR-FUT-090/PND-GYR-FUT-090_web.glb",
+  "plan_svg": "library/lighting/PND/PND-GYR-FUT-090/PND-GYR-FUT-090_plan.svg",
+  "ifc": "library/lighting/PND/PND-GYR-FUT-090/PND-GYR-FUT-090.ifc",
+  "thumb": "library/lighting/PND/PND-GYR-FUT-090/PND-GYR-FUT-090_thumb.png",
+  "textures": "library/lighting/PND/PND-GYR-FUT-090/textures/"
+ },
+ "build_log": [
+  "   0.5s geometry ok dims=[0.9, 0.7331, 1.82] faces=5052 slots=['metal', 'glass']",
+  "   0.5s seat height None",
+  "   2.5s blend + full glb ok, textures=7",
+  "  15.1s plan svg ok",
+  "  15.7s ifc ok",
+  " 275.4s thumbnail ok",
+  " 278.4s web glb 0.53 MB, tex 1024px q82, tris 10104, draco=False"
+ ]
+}

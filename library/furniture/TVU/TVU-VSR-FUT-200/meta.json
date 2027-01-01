@@ -1,0 +1,57 @@
+{
+ "code": "TVU-VSR-FUT-200",
+ "dims_m": [
+  2.0,
+  0.428,
+  0.44
+ ],
+ "seat_height_m": null,
+ "slots": [
+  "base",
+  "shell",
+  "light",
+  "door"
+ ],
+ "full_tris": 1388,
+ "web_tris": 1388,
+ "web_bytes": 302636,
+ "web_tex_px": 1024,
+ "web_draco": false,
+ "textures": [
+  "TVU-VSR-FUT-200_GlassOpal001_Color_2k.jpg",
+  "TVU-VSR-FUT-200_GlassOpal001_NormalGL_2k.jpg",
+  "TVU-VSR-FUT-200_GlassOpal001_Roughness_2k.jpg",
+  "TVU-VSR-FUT-200_GlossWhite001_Color_2k.jpg",
+  "TVU-VSR-FUT-200_GlossWhite001_NormalGL_2k.jpg",
+  "TVU-VSR-FUT-200_GlossWhite001_Roughness_2k.jpg",
+  "TVU-VSR-FUT-200_Metal046A_Color_2k.jpg",
+  "TVU-VSR-FUT-200_Metal046A_Metalness_2k.jpg",
+  "TVU-VSR-FUT-200_Metal046A_NormalGL_2k.jpg",
+  "TVU-VSR-FUT-200_Metal046A_Roughness_2k.jpg"
+ ],
+ "texture_res": "2k",
+ "licence": {
+  "source": "Procedural (this library, tools/procedural/fut_b64.py, tv_unit_visor)",
+  "licence": "Owned (made for this library); textures CC0 1.0 (ambientCG)",
+  "source_url": null,
+  "author": "asset-library pipeline"
+ },
+ "files": {
+  "blend": "library/furniture/TVU/TVU-VSR-FUT-200/TVU-VSR-FUT-200.blend",
+  "glb": "library/furniture/TVU/TVU-VSR-FUT-200/TVU-VSR-FUT-200.glb",
+  "web_glb": "library/furniture/TVU/TVU-VSR-FUT-200/TVU-VSR-FUT-200_web.glb",
+  "plan_svg": "library/furniture/TVU/TVU-VSR-FUT-200/TVU-VSR-FUT-200_plan.svg",
+  "ifc": "library/furniture/TVU/TVU-VSR-FUT-200/TVU-VSR-FUT-200.ifc",
+  "thumb": "library/furniture/TVU/TVU-VSR-FUT-200/TVU-VSR-FUT-200_thumb.png",
+  "textures": "library/furniture/TVU/TVU-VSR-FUT-200/textures/"
+ },
+ "build_log": [
+  "   0.7s geometry ok dims=[2.0, 0.428, 0.44] faces=884 slots=['base', 'shell', 'light', 'door']",
+  "   0.7s seat height None",
+  "   5.1s blend + full glb ok, textures=10",
+  "   9.0s plan svg ok",
+  "  10.2s ifc ok",
+  " 494.5s thumbnail ok",
+  " 497.3s web glb 0.30 MB, tex 1024px q82, tris 1388, draco=False"
+ ]
+}
